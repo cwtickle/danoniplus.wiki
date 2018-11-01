@@ -6,6 +6,12 @@ Clone or Download より、一式をダウンロードします。
 ![Download Source](http://cw7.sakura.ne.jp/danoni/wiki/parafla1.png)
 
 ## ソースの構成
-「img」「js」「css」はこの構成で、階層を変えないでください。  
+「js」「css」「img」はこの構成で、階層を変えないでください。  
 ![](http://cw7.sakura.ne.jp/danoni/wiki/parafla2.png)
 
+|フォルダ名|内容|
+|----|----|
+|js|Dan☆Oniのメイン。必須。|
+|css|Dan☆Oniの色変化や、Canvasのサイズ管理など。必須。|
+|img|Dan☆Oniの矢印やおにぎりの画像。必須。|
+|danoni|作品フォルダ。「danoni」の名前は作品名に合わせて自由に変えて良い。 <br> 同じ階層であれば、作品別にフォルダをいくつでも切って良い（現行のswfの公開形式と同じ）。<br>同一フォルダ上にまとめることも可能。|
