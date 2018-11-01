@@ -40,6 +40,7 @@ Clone or Download より、一式をダウンロードします。
 `
 |musicUrl=music.mp3|blankFrame=200|
 `  
+
 blankFrameは、ParaFla!ソースで言うところの開始前の「何もしない」フレームに相当します。  
 デフォルトのままなら200のはず。  
 
