@@ -1,0 +1,17 @@
+# Dancing☆Onigiri (for HTML5)  
+
+## Dancing☆Onigiriとは？ (What's Dancing☆Onigiri?)
+
+Dancing☆Onigiri(通称ダンおに)とは、ブラウザで動作するリズムゲームです。  
+2003年にO-ToroさんがFlashソースとして公開して以来、多くの作品が公開されています。  
+
+ここで公開しているソースは、そのHTML5版です。  
+現状公開されている、ParaFla!ソースで作成した作品の後継、置き換え先の受け皿として作成しています。  
+
+### Dancing☆Onigiriとその派生作品について
+[Dancing☆Onigiri と多鍵について (多鍵祭'18のページへリンクします)](https://cw7.sakura.ne.jp/nfes18/keys.html)
+
+### まとめサイト  
+[Dancing☆Onigiri サイト一覧](https://cw7.sakura.ne.jp/danonidb/)  
+[Dancing☆Onigiri作品一覧](https://cw7.sakura.ne.jp/lst/)  
+
