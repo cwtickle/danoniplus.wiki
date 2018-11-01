@@ -25,31 +25,53 @@ Clone or Download より、一式をダウンロードします。
 ### 譜面のコンバート
 
 譜面ファイルについて、"&"を "|" で全置換します。  
-- Before
+- Before  
 `
 &left_data=230,250,270,...&down_data=250,290,310,...&
 `
-- After
+- After  
 `
 |left_data=230,250,270,...|down_data=250,290,310,...|
 `
 
-次の情報を付加します。  
+次の情報を譜面ファイルに付加します。  
 music.mp3はmp3のファイル名に置き換えてください。  
 blankFrameは、ParaFla!ソースで言うところの開始前の「何もしない」フレームに相当します。  
-デフォルトのままなら200のはず。
+デフォルトのままなら200のはず。  
 `
 |musicUrl=music.mp3|blankFrame=200|
 `
 
+
 この状態で、譜面ファイルの中身を全て選択し、  
-サンプルページのソースにある下記の間に入れます。
+サンプルページのソースにある下記の間に入れます。  
 `
-<input type="hidden" name="dos" id="dos" value='＜ここに譜面ファイルを入れる＞'>
+<input type="hidden" name="dos" id="dos" value='＜ここに譜面ファイルを入れる＞'>  
 `
 
-### 音楽ファイルの格納
+実際にはこんな感じになるはずです。改行OK。
+この中で囲ったものがDan☆Oniのコア部分になります。    
+```  
+<input type="hidden" name="dos" id="dos" value='
+   |musicTitle=プチ・マギエ,Napi,http://mart.kitunebi.com/|
+   |difData=11W,Normal,3.5,x,10,5$11W,Hard,3.5,70,2,7|
+   |setColor=0x9999ff,0xccffff,0xffffff,0xffff99,0xff9966|
+   |frzColor=0x00ffff,0x6600ff,0xffff66,0xffff66|
+   |startFrame=0|blankFrame=195|
+   |musicUrl=PetitMagie.mp3|
+   |left_data=264,857,1704,1873,1916,2043|leftdia_data=603,920,1492,1619,4351|down_data=899,1471,1556,1958,2170|
+   |color_data=200,34,0xcc99ff,200,35,0x9966ff|
+   |tuning=ティックル,http://cw7.sakura.ne.jp/|
+'>
+<div id="canvas-frame" style="width:600px;margin:auto;">
+   <canvas id="layer0" width="600" height="500"></canvas>
+   <canvas id="layer1" width="600" height="500"></canvas>
+   <canvas id="layer2" width="600" height="500"></canvas>
+</div>
+```
+
+### 音楽ファイルの格納  
 
 上で指定した音楽ファイル(mp3)を、「music」フォルダに入れてください。  
-この状態でhtmlファイルを開けば、一通り動作すると思います。
+この状態でhtmlファイルを開けば、一通り動作すると思います。  
 
