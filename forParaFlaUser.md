@@ -70,6 +70,13 @@ blankFrameは、ParaFla!ソースで言うところの開始前の「何もし�
 </div>
 ```
 
+サンプルのhtmlファイルを利用しない場合は、  
+以下の2行を&lt;head&gt;タグ内に入れてください。  
+```  
+<script src="../js/danoni_main.js" charset="UTF-8"></script>
+<link rel="stylesheet" type="text/css" href="../css/danoni_main.css">
+```  
+
 ### 音楽ファイルの格納  
 
 上で指定した音楽ファイル(mp3)を、「music」フォルダに入れてください。  
