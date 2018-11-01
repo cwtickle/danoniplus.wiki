@@ -49,7 +49,7 @@ blankFrameは、ParaFla!ソースで言うところの開始前の「何もし�
 <input type="hidden" name="dos" id="dos" value='＜ここに譜面ファイルを入れる＞'>  
 `
 
-実際にはこんな感じになるはずです。改行OK。
+実際にはこんな感じになるはずです。改行OK。  
 この中で囲ったものがDan☆Oniのコア部分になります。    
 ```  
 <input type="hidden" name="dos" id="dos" value='
