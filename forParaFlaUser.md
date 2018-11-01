@@ -82,3 +82,21 @@ blankFrameは、ParaFla!ソースで言うところの開始前の「何もし�
 上で指定した音楽ファイル(mp3)を、「music」フォルダに入れてください。  
 この状態でhtmlファイルを開けば、一通り動作すると思います。  
 
+### 注意点  
+- 譜面ファイル内の半角シングルクォートについて  
+データを半角シングルクォートで括っているため、使用できません。  
+エスケープ(&#39;)するか、全角のシングルクォート（’）を使ってください。  
+
+- 「music」フォルダについて  
+.htaccess が使えるサーバであれば、入れておくのが無難です。  
+以下のように指定します。
+<pre>
+SetEnvIf Request_URI "\.(mp3|wav|ogg)$" deny_ref
+SetEnvIf Referer <b>"cw7\.sakura\.ne\.jp"</b> !deny_ref
+Order Allow,Deny
+Allow from all
+Deny from env=deny_ref
+</pre>
+太字のところはサーバによって読み替えてください。「.」は「\.」で置き換えます。  
+
+
