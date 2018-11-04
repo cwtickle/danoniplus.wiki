@@ -1,4 +1,4 @@
-# Dancing☆Onigiri (for HTML5)  
+# Dancing☆Onigiri (CW Edition)  
 
 ## Dancing☆Onigiriとは？ (What's Dancing☆Onigiri?)
 
