@@ -1,4 +1,4 @@
-## 補足) オブジェクト構成
+## 補足) オブジェクト構成とボタン
 Dancing☆Onigiri(CW Edition)ソースでは、  
 基本的にjavascriptのDOMと呼ばれるオブジェクト構成を使っています。  
   
@@ -14,7 +14,16 @@ Dancing☆Onigiri(CW Edition)ソースでは、
 ![dom1](http://cw7.sakura.ne.jp/danoni/wiki/dom1.png)
 
 ここでは基本、「divRoot」というオブジェクトしか出てきません。  
-特に記載はしていませんが、「divRoot」上にタイトル文字やボタンが乗っかってきます。  
+特に記載はしていませんが、「divRoot」上にタイトル文字やボタンが乗っかってきます。 
+
+主なボタン  
+
+|ボタン|機能|
+|----|----|
+|Click Here!|設定・オプション画面へ移行します。|
+|Maker:XXX|製作者のページへリンクします。(別窓)|
+|Artist:XXX|アーティストさんのページへリンクします。(別窓)|
+|&copy;2018 ティックル, CW Ver...|このGitHubのページへリンクします。(別窓)|
 
 ### 設定・オプション画面 (optionInit)
 ![dom2](http://cw7.sakura.ne.jp/danoni/wiki/dom2.png)
@@ -22,6 +31,29 @@ Dancing☆Onigiri(CW Edition)ソースでは、
 「divRoot」の上の階層の「optionSprite」が出てきました。  
 「optionSprite」上には、Difficultyなどの設定項目や、それに対応するボタンが乗っかります。  
 オプション表示項目だけデザインを変える、といったことができるようになっています。
+
+主なボタン  
+
+|ボタン|機能|
+|----|----|
+|Back|タイトル画面へ戻ります。|
+|KeyConfig|キーコンフィグ画面へ移動します。|
+|Play|今の設定でゲームを開始します。|
+
+### キーコンフィグ画面 (keyconfigInit)
+![dom5](http://cw7.sakura.ne.jp/danoni/wiki/dom5.png)
+
+設定・オプション画面と構成は同じです。  
+サンプルとなるステップゾーンやカーソルが上の階層である「keyconSprite」に乗っています。  
+
+主なボタン  
+
+|ボタン|機能|
+|----|----|
+|Back|設定・オプション画面へ戻ります。|
+|PtnChange|同一キーで別パターンがある場合、それを表示します。|
+|Reset|キーの割り当てを元の状態に戻します。|
+
 
 ### 読込画面 (loadingInit)
 ![dom1](http://cw7.sakura.ne.jp/danoni/wiki/dom1.png)
@@ -47,3 +79,11 @@ mainSpriteの中で作られたオブジェクトはinfoSpriteのいずれのオ
 ![dom4](http://cw7.sakura.ne.jp/danoni/wiki/dom4.png)
 
 設定・オプション画面と構成はほぼ同じです。  
+
+主なボタン  
+
+|ボタン|機能|
+|----|----|
+|Back|タイトル画面へ戻ります。|
+|Tweet|結果内容をTwitter用に加工して、ツイート画面を表示します。|
+|Retry|もう一度同じ設定でプレイします。|
