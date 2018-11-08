@@ -55,7 +55,7 @@ Dancing☆Onigiri(CW Edition)ソースでは、
 |Reset|キーの割り当てを元の状態に戻します。|
 
 
-### 読込画面 (loadingInit)
+### 読込画面 (loadingScoreInit)
 ![dom1](http://cw7.sakura.ne.jp/danoni/wiki/dom1.png)
 
 ここもタイトルと同じです。  
