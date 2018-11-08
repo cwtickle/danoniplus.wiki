@@ -60,7 +60,7 @@ Dancing☆Onigiri(CW Edition)ソースでは、
 
 ここもタイトルと同じです。  
 ただし、ここは計算が終わるとすぐにメイン画面に飛んでしまうため、  
-あまり画面としての位置づけは無いに等しいです。  
+画面としての位置づけは無いに等しいです。  
 
 ### メイン画面 (mainInit)
 ![dom3](http://cw7.sakura.ne.jp/danoni/wiki/dom3.png)
