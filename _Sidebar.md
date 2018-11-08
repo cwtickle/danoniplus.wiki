@@ -7,3 +7,5 @@
 ## Others
 
 * [キーの仕様について](https://github.com/cwtickle/danoniplus/wiki/keys) [:pencil:](https://github.com/cwtickle/danoniplus/wiki/keys/_edit)
+
+* [オブジェクト構成](https://github.com/cwtickle/danoniplus/wiki/DOM) [:pencil:](https://github.com/cwtickle/danoniplus/wiki/DOM/_edit)
