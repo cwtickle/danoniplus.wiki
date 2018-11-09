@@ -118,7 +118,16 @@ ParaFlaではこういう場合、基本的には矢印色変化を行う必要�
 ```
 ### 説明
 楽曲ファイル名を入れます。実際のファイルは「music」フォルダに入れてください。  
-
+また ".htaccess" が使えるサーバであれば、下記を ".htaccess" ファイルとして保存して、  
+「music」フォルダに入れてください。以下のように指定します。
+<pre>
+SetEnvIf Request_URI "\.(mp3|wav|ogg)$" deny_ref
+SetEnvIf Referer <b>"cw7\.sakura\.ne\.jp"</b> !deny_ref
+Order Allow,Deny
+Allow from all
+Deny from env=deny_ref
+</pre>
+太字のところはサーバによって読み替えてください。「\.」は「\\\.」で置き換えます。  
 
 ## tuning (*)
 
