@@ -1,4 +1,4 @@
-## 補足) オブジェクト構成とボタン
+# 補足) オブジェクト構成とボタン
 Dancing☆Onigiri(CW Edition)ソースでは、  
 基本的にJavaScriptでDOMと呼ばれるオブジェクト構成を操作しています。 
   
@@ -10,7 +10,7 @@ Dancing☆Onigiri(CW Edition)ソースでは、
 「divRoot」上のオブジェクトを全て消せば、画面をクリアしたこととほぼ同じです。  
 (関数で言うと、clearWindow()が同じことをやっています)  
 
-### タイトル画面 (titleInit)
+## タイトル画面 (titleInit)
 ![dom1](http://cw7.sakura.ne.jp/danoni/wiki/dom1.png)
 
 ここでは基本、「divRoot」というオブジェクトしか出てきません。  
@@ -25,7 +25,7 @@ Dancing☆Onigiri(CW Edition)ソースでは、
 |Artist:XXX|アーティストさんのページへリンクします。(別窓)|
 |&copy;2018 ティックル, CW Ver...|このGitHubのページへリンクします。(別窓)|
 
-### 設定・オプション画面 (optionInit)
+## 設定・オプション画面 (optionInit)
 ![dom2](http://cw7.sakura.ne.jp/danoni/wiki/dom2.png)
 
 「divRoot」の上の階層の「optionSprite」が出てきました。  
@@ -40,7 +40,7 @@ Dancing☆Onigiri(CW Edition)ソースでは、
 |KeyConfig|キーコンフィグ画面へ移動します。|
 |Play|今の設定でゲームを開始します。|
 
-### キーコンフィグ画面 (keyconfigInit)
+## キーコンフィグ画面 (keyconfigInit)
 ![dom5](http://cw7.sakura.ne.jp/danoni/wiki/dom5.png)
 
 設定・オプション画面と構成は同じです。  
@@ -55,14 +55,14 @@ Dancing☆Onigiri(CW Edition)ソースでは、
 |Reset|キーの割り当てを元の状態に戻します。|
 
 
-### 読込画面 (loadingScoreInit)
+## 読込画面 (loadingScoreInit)
 ![dom1](http://cw7.sakura.ne.jp/danoni/wiki/dom1.png)
 
 ここもタイトルと同じです。  
 ただし、ここは計算が終わるとすぐにメイン画面に飛んでしまうため、  
 画面としての位置づけは無いに等しいです。  
 
-### メイン画面 (mainInit)
+## メイン画面 (mainInit)
 ![dom3](http://cw7.sakura.ne.jp/danoni/wiki/dom3.png)
 
 画面内で最もDOMを使っている箇所です。  
@@ -75,7 +75,10 @@ mainSpriteの中で作られたオブジェクトはinfoSpriteのいずれのオ
 それぞれの位置・座標を変えたり、  
 そのオブジェクトだけアルファを掛けるといったことができます。  
 
-### 結果画面 (resultInit)
+
+
+
+## 結果画面 (resultInit)
 ![dom4](http://cw7.sakura.ne.jp/danoni/wiki/dom4.png)
 
 設定・オプション画面と構成はほぼ同じです。  
