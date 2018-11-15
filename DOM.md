@@ -75,8 +75,24 @@ mainSpriteの中で作られたオブジェクトはinfoSpriteのいずれのオ
 それぞれの位置・座標を変えたり、  
 そのオブジェクトだけアルファを掛けるといったことができます。  
 
+### ステップゾーン  
+![arrow_tree](http://cw7.sakura.ne.jp/danoni/wiki/arrow_tree.png)  
 
+ステップゾーンは本体(stepj)と矢印がヒットしたときのモーション(stepHitj)の2つの組み合わせで構成されています。  
+(jは矢印番号で、左から右、上から下の順で0から順に数字が割り振られます。)
+ヒットモーション(stepHitj)は普段は隠れていますが、矢印とステップゾーンが重なったときに表示されます。  
 
+### 矢印 
+![arrow](http://cw7.sakura.ne.jp/danoni/wiki/arrow.png)  
+
+矢印は単純に1つのオブジェクト(arrowj_k)のみです。  
+jは矢印番号、kはその矢印が何番目の矢印かを表します。  
+
+### フリーズアロー 
+![frzarrow](http://cw7.sakura.ne.jp/danoni/wiki/frzArrow.png)  
+
+フリーズアローは開始矢印(本体・塗り）、帯、終了矢印（本体・塗り）で構成されます。  
+ヒット時（押しっぱなし時）は開始矢印（本体）が隠れ、開始矢印（塗り）が白色に変化します。  
 
 ## 結果画面 (resultInit)
 ![dom4](http://cw7.sakura.ne.jp/danoni/wiki/dom4.png)
