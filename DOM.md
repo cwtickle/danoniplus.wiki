@@ -63,7 +63,7 @@ Dancing☆Onigiri(CW Edition)ソースでは、
 画面としての位置づけは無いに等しいです。  
 
 ## メイン画面 (mainInit)
-![dom3](http://cw7.sakura.ne.jp/danoni/wiki/dom3.png)
+![dom3](http://cw7.sakura.ne.jp/danoni/wiki/dom3_1.png)
 
 画面内で最もDOMを使っている箇所です。  
 mainSprite/infoSprite/judgeSpriteは上下関係があり、  
