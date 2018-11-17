@@ -9,3 +9,4 @@
 * [キーの仕様について](https://github.com/cwtickle/danoniplus/wiki/keys) [:pencil:](https://github.com/cwtickle/danoniplus/wiki/keys/_edit)  
 * [オブジェクト構成](https://github.com/cwtickle/danoniplus/wiki/DOM) [:pencil:](https://github.com/cwtickle/danoniplus/wiki/DOM/_edit)
 * [譜面ヘッダー仕様](https://github.com/cwtickle/danoniplus/wiki/dos_header) [:pencil:](https://github.com/cwtickle/danoniplus/wiki/dos_header/_edit)
+* [譜面データによる画面効果](https://github.com/cwtickle/danoniplus/wiki/dos_effect) [:pencil:](https://github.com/cwtickle/danoniplus/wiki/dos_effect/_edit)
