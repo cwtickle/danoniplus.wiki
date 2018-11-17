@@ -158,3 +158,13 @@ ParaFla版では読込完了用の一変数でしたが、CW Editionではヘッ
 ### 説明
 イベント開催時にハッシュタグを付加したい場合に指定します。  
 指定すると、Tweet用のリザルトコピーに付与されます。通常は不要です。  
+
+
+## preloadImages (ver0.67.1以降)
+
+### 使い方
+```
+|preloadImages=myimage.png,myImage2.png,../img/otherfile.jpg|
+```
+### 説明
+プリロードしたい画像をカンマ区切りで指定します。相対パスも可。    
