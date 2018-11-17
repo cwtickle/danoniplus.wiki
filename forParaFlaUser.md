@@ -68,7 +68,6 @@ blankFrameは、ParaFla!ソースで言うところの開始前の「何もし�
 <div id="canvas-frame" style="width:600px;margin:auto;">
    <canvas id="layer0" width="600" height="500"></canvas>
    <canvas id="layer1" width="600" height="500"></canvas>
-   <canvas id="layer2" width="600" height="500"></canvas>
 </div>
 ```
 
