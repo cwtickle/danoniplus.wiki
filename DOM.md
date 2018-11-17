@@ -76,7 +76,7 @@ mainSpriteの中で作られたオブジェクトはinfoSpriteのいずれのオ
 そのオブジェクトだけアルファを掛けるといったことができます。  
 
 ### ステップゾーン  
-![arrow_tree](http://cw7.sakura.ne.jp/danoni/wiki/arrow_tree.png)  
+![arrow_tree](http://cw7.sakura.ne.jp/danoni/wiki/arrow_tree_1.png)  
 
 ステップゾーンは本体(stepj)と矢印がヒットしたときのモーション(stepHitj)の2つの組み合わせで構成されています。  
 (jは矢印番号で、左から右、上から下の順で0から順に数字が割り振られます。)  
