@@ -1,4 +1,4 @@
-## 補足) 各キーを構成する要素
+## 各キーを構成する要素
 ![keys](http://cw7.sakura.ne.jp/danoni/wiki/keys1.png)
 
 Dan☆Oniの各キーは、キーとパターンの組み合わせから成っています。  
@@ -70,3 +70,27 @@ pos<b>11</b>_<b>0</b>
 キーコードが書かれています。  
 これだけだとピンときませんが、3番目だけ要素が2つあるのが確認できると思います。  
 この部分は代替キーがあることを表します。  
+
+
+## カスタムキーの場合  
+
+自分で作ったキーを公開する場合、譜面データに記述が必要です。  
+基本的な考え方は上述と全く同じですが、記述方法が少し異なります。  
+
+### keyExtraList
+追加するキーのリストです。カンマ区切りでいくつでも追加できます。  
+<pre>
+|keyExtraList=6|
+</pre>
+
+### colorX, charaX, divX, stepRtnX, keyCtrlX
+それぞれ、colorX_Y, charaX_Y, divX_Y, stepRtnX_Y, keyCtrlX_Yに相当します。複数指定の場合は"$"で区切ります。  
+keyCtrlの場合、代替キー指定はスラッシュ(/)で区切ります。    
+
+|要素|指定の仕方|
+|----|----|
+|colorX|color6=0,1,0,1,0,2|
+|charaX|chara6=arrowA,arrowB,arrowC,arrowD,arrowE,arrowF|
+|divX|div6=6|
+|stepRtnX|stepRtn6=0,45,-90,135,180,onigiri|
+|keyCtrlX|keyCtrl6=75,79,76,80,187,32/0|
