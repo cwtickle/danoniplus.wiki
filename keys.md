@@ -1,4 +1,4 @@
-## 各キーを構成する要素
+# キー定義仕様について
 ![keys](http://cw7.sakura.ne.jp/danoni/wiki/keys1.png)
 
 Dan☆Oniの各キーは、キーとパターンの組み合わせから成っています。  
