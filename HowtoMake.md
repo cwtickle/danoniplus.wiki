@@ -50,7 +50,7 @@
 |startFrame=0|
 |musicUrl=nosound.mp3|
 
-|left_data=300|down_data=|up_data=|right_data=|space_data=200|
+|left_data=200|down_data=|up_data=|right_data=|space_data=300|
 
 |tuning=(製作者名),http://www.google.co.jp/|
 
