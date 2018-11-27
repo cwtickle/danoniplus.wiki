@@ -50,7 +50,7 @@
 |startFrame=0|
 |musicUrl=nosound.mp3|
 
-|left_data=|down_data=|up_data=|right_data=|space_data=|
+|left_data=300|down_data=|up_data=|right_data=|space_data=200|
 
 |tuning=(製作者名),http://www.google.co.jp/|
 
@@ -78,7 +78,7 @@
 
 6. 作成した譜面データを、2. で作成したhtmlファイル内の下記の部分と置き換えます。  
 ```
-|left_data=|down_data=|up_data=|right_data=|space_data=|
+|left_data=300|down_data=|up_data=|right_data=|space_data=200|
 ```
 
 7. htmlファイルを保存して、楽曲・譜面が流れるか確認してください。  
