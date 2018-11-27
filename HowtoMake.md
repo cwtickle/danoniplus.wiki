@@ -53,6 +53,7 @@
 |left_data=|down_data=|up_data=|right_data=|space_data=|
 
 |tuning=(製作者名),http://www.google.co.jp/|
+
     '>
     <!--// Dancing☆Onigiri(CW Edition)本体。widthの値は変更可能。500px以上推奨。 //-->
     <div id="canvas-frame" style="width:500px;margin:auto;">
