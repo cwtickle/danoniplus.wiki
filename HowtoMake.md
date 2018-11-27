@@ -4,7 +4,8 @@
 - Dancing☆Onigiri(CW Edition)ソース一式 (GitHubの[Releases](https://github.com/cwtickle/danoniplus/releases), もしくはGit Cloneにてダウンロード)
 - Dancing☆Onigiriエディター　※どちらかをダウンロード
   - [Cross Walker](http://cw7.sakura.ne.jp/) -> [Tools] -> Dan★Oniエディター(Ver3.6.0以降)
-  - [気分転換にRPG](http://www.kt-rpg.sakura.ne.jp/) -> [ツール類] -> editor200.lzh (5/7/7i/9/11key用) または nkeyeditor.lzh (他キー用)
+  - [気分転換にRPG](http://www.kt-rpg.sakura.ne.jp/) -> [ツール類] -> editor200.lzh (5/7/7i/9/11key用) または nkeyeditor.lzh (他キー用)  
+-> 「気分転換にRPG」のエディターを利用する場合、[こちら](https://cw7.sakura.ne.jp/gift/editorFuji_templateHTML5.zip)よりテンプレートファイルのダウンロード＆置き換えをお願いします。  
 - テキストエディター (使いやすいものを利用して良い。以下はおススメを記載。)  
   - [サクラエディタ](https://sakura-editor.github.io/) : HTML, CSS編集用  
   - [Visual Studio Code](https://code.visualstudio.com/) : HTML, CSS + JavaScriptも触る人向け  
@@ -74,7 +75,8 @@
 また、[Click Here!]->[Play]と進んで、指定した楽曲ファイルが読み込まれていることを確認します。  
 
 5. 準備物の[Dancing☆Onigiriエディター]を開いて、譜面を作成します。  
-※作り方はエディター内のヘルプを参照してください。  
+   - 作り方はエディター内のヘルプを参照してください。  
+   - Flash版を作ったことがある方は、この手順は全く同じです。  
 
 6. 作成した譜面データを、2. で作成したhtmlファイル内の下記の部分と置き換えます。  
 ```
