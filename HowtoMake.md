@@ -1,0 +1,84 @@
+# Dan☆Oni作品の作り方
+
+## 準備するもの
+- Dancing☆Onigiri(CW Edition)ソース一式 (GitHubの[Releases](https://github.com/cwtickle/danoniplus/releases), もしくはGit Cloneにてダウンロード)
+- Dancing☆Onigiriエディター　※どちらかをダウンロード
+  - [Cross Walker](http://cw7.sakura.ne.jp/) -> [Tools] -> Dan★Oniエディター(Ver3.6.0以降)
+  - [気分転換にRPG](http://www.kt-rpg.sakura.ne.jp/) -> [ツール類] -> editor200.lzh (5/7/7i/9/11key用) または nkeyeditor.lzh (他キー用)
+- テキストエディター (使いやすいものを利用して良い。以下はおススメを記載。)  
+  - [サクラエディタ](https://sakura-editor.github.io/) : HTML, CSS編集用  
+  - [Visual Studio Code](https://code.visualstudio.com/) : HTML, CSS + JavaScriptも触る人向け  
+
+## 譜面作成の概要
+
+1. Dancing☆Onigiri(CW Edition)ソース一式を任意のフォルダに保存します。  
+2. ソース一式にある、[danoni/danoni1.html]を参考に、htmlのベースを作成します。  
+最低限、下記の記述が必要です。(コピペ可)  
+保存先は、[danoni]フォルダもしくは、同じ階層の任意のフォルダに置いてください。  
+これだけの記述でも、起動はできるはずです。  
+```
+<!DOCTYPE html>
+<html>
+  <head>
+    <!--// 文字コードの指定(Shift_jis, UTF-8など、htmlの文字コードを指定) //-->
+    <meta http-equiv="Content-Type" content="text/html;charset=shift_jis">
+
+    <!--// Javascript, CSSの利用定義 //-->
+    <meta http-equiv="Content-Script-Type" content="text/javascript">
+    <meta http-equiv="Content-Style-Type" content="text/css">
+
+    <!--// Dan☆Oniで使用するJavascript, CSSファイル。このページ用の別CSSファイル等も指定できる。下記は必須。 //-->
+    <script src="../js/danoni_main.js" charset="UTF-8"></script>
+    <link rel="stylesheet" type="text/css" href="../css/danoni_main.css">
+
+  </head>
+  <body>
+    <!--//
+      譜面ファイル本体。最低限、下記の記述が必要です。
+      括弧書きの部分とhttp://～の箇所は実際のアドレスに直す必要があります。
+        musicTitle: 楽曲情報
+        difData: 譜面情報 (キー数, 譜面名, 初期速度の順に指定。$区切りで複数譜面。)
+        musicUrl: [music]フォルダに格納する楽曲のファイル名を指定します。
+        tuning: 製作者情報
+    //-->
+    <input type="hidden" name="dos" id="dos" value='
+
+|musicTitle=(曲名),(アーティスト名),http://www.google.co.jp/|
+|difData=5,Normal,3.5$5,Hard,3.5|
+|setColor=#99ffff,#ffff33,#ffffff,#ff0066,#ff9966|
+|frzColor=#66ffff,#6666ff,#ffff66,#ffff66|
+|startFrame=0|
+|musicUrl=nosound.mp3|
+
+|left_data=|down_data=|up_data=|right_data=|space_data=|
+
+|tuning=(製作者名),http://www.google.co.jp/|
+    '>
+    <!--// Dancing☆Onigiri(CW Edition)本体。widthの値は変更可能。500px以上推奨。 //-->
+    <div id="canvas-frame" style="width:500px;margin:auto;">
+      <canvas id="layer0" width="500" height="500"></canvas>
+      <canvas id="layer1" width="500" height="500"></canvas>
+    </div>
+  </body>
+</html>
+```
+
+3. 楽曲ファイルを[music]フォルダに置きます。  
+2.で記載したhtmlファイルの中の |musicUrl=nosound.mp3| という記述について、  
+保存した楽曲ファイルの名前に置き換えます。  
+   - サーバーにアップする際に全角文字があると支障が出ることがあるので、  
+楽曲ファイルを半角英数字に置き換えることをおススメします。  
+
+4. 作成したhtmlファイルを開いて、画面が表示されることを確認します。  
+また、[Click Here!]->[Play]と進んで、指定した楽曲ファイルが読み込まれていることを確認します。  
+
+5. 準備物の[Dancing☆Onigiriエディター]を開いて、譜面を作成します。  
+※作り方はエディター内のヘルプを参照してください。  
+
+6. 作成した譜面データを、2. で作成したhtmlファイル内の下記の部分と置き換えます。  
+```
+|left_data=|down_data=|up_data=|right_data=|space_data=|
+```
+
+7. htmlファイルを保存して、楽曲・譜面が流れるか確認してください。  
+タイミングはエディターを使って適宜調整してみてください。  
