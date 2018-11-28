@@ -173,7 +173,7 @@ ParaFla版では読込完了用の一変数でしたが、CW Editionではヘッ
 最大2ファイルをカンマ区切りで指定できます。  
 
 
-## preloadImages (ver0.67.1以降)
+## preloadImages
 
 ### 使い方
 ```
