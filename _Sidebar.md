@@ -4,6 +4,7 @@
 
 * [ParaFla!ユーザ向け](https://github.com/cwtickle/danoniplus/wiki/forParaFlaUser) [:pencil:](https://github.com/cwtickle/danoniplus/wiki/forParaFlaUser/_edit)
 * [譜面の作成概要](https://github.com/cwtickle/danoniplus/wiki/HowToMake) [:pencil:](https://github.com/cwtickle/danoniplus/wiki/HowToMake/_edit)
+* [ソースの構成](https://github.com/cwtickle/danoniplus/wiki/AboutSource) [:pencil:](https://github.com/cwtickle/danoniplus/wiki/AboutSource/_edit)
 
 ## Others
 
