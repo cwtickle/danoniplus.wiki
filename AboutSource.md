@@ -23,6 +23,6 @@ Dancing☆Onigiri(CW Edition)ソースの各ファイルの詳細説明です。
 |js|danoni_main.js|メインソース。danoni_main.cssとセットで使用。<br>ライブラリのような位置づけで、通常このファイルがバージョンアップのたびに差し替えられる。<br>改造したいときは、下記customファイルの利用を推奨。|
 |js|danoni_custom.js|ユーザカスタム用ソースその１。<br>danoni_main.jsから呼び出して使う。背景、Ready?モーションはここで行っている。|
 |js|danoni_custom2.js|ユーザカスタム用ソースその２。<br>danoni_main.jsから呼び出して使う。利用は任意。|
-|music|---|音楽ファイルの格納場所。譜面ヘッダにて変えることもできる。|
+|music|---|音楽ファイルの格納場所。<br>譜面ヘッダー#musicFolder(https://github.com/cwtickle/danoniplus/wiki/dos_header#musicFolder)にて変えることもできる。|
 |music|nosound.mp3|最初から入っている無音ファイル。|
 
