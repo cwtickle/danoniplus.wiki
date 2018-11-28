@@ -1,4 +1,4 @@
-# 譜面ヘッダーについて
+# 譜面ヘッダー仕様
 ParaFla版をベースとしているため、ほとんどの項目は同じです。  
 また区切り文字として"|"を使用していますが、"&"も一応使えます。  
 注意点は[ParaFlaユーザ向け使い方](https://github.com/cwtickle/danoniplus/wiki/forParaFlaUser)もご覧ください。  
