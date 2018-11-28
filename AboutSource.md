@@ -19,7 +19,7 @@ Dancing☆Onigiri(CW Edition)ソースの各ファイルの詳細説明です。
 ||morara_600.png|AA(モララー)|
 ||onigiri_600.png|AA(おにぎり)|
 ||aaShadow_500.png|AAキャラクタの裏側描画用。フリーズアローで使う。|
-|js|---|Dancing☆Onigiri(CW Edition)のソースの多くはここで記載されている。|
+|js|---|Dancing☆Onigiri(CW Edition)のソースの多くはここで記載されている。<br>danoni_main.jsは必須。他のcustomファイルは作品別に設定を分けたり、名前を変えたりできる。譜面ヘッダーにて設定が可能。|
 ||danoni_main.js|メインソース。danoni_main.cssとセットで使用。|
 ||danoni_custom.js|ユーザカスタム用ソースその１。<br>danoni_main.jsから呼び出して使う。背景、Ready?モーションはここで行っている。|
 ||danoni_custom2.js|ユーザカスタム用ソースその２。<br>danoni_main.jsから呼び出して使う。利用は任意。|
