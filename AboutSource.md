@@ -1,0 +1,28 @@
+# Dan☆Oniソースの構成
+Dancing☆Onigiri(CW Edition)ソースの各ファイルの詳細説明です。  
+中身の説明は別ページにて。  
+
+|第1階層|第2階層|内容|
+|----|----|----|
+|css|danoni_main.css|矢印の色変化、Resultモーション、スライダー表示などを担う。|
+|danoni|---|Dan☆Oniの動作サンプルページ。|
+|img|---|画像ファイル。矢印やAAキャラクタなどのセット。|
+||cursor.png|キーコンフィグのカーソル|
+||frzbar.png|フリーズアローバー、ライフゲージ本体|
+||borderline.png|ノルマ制ゲージのとき、ボーダー位置を表示する画像。|
+||arrow_500.png|矢印本体|
+||arrowShadow_500.png|矢印の裏側描画用。フリーズアローで使う。|
+||c_600.png|AA(しぃ)|
+||giko_600.png|AA(ギコ)|
+||iyo_600.png|AA(ぃょぅ)|
+||monar_600.png|AA(モナー)|
+||morara_600.png|AA(モララー)|
+||onigiri_600.png|AA(おにぎり)|
+||aaShadow_500.png|AAキャラクタの裏側描画用。フリーズアローで使う。|
+|js|---|Dancing☆Onigiri(CW Edition)のソースの多くはここで記載されている。|
+||danoni_main.js|メインソース。danoni_main.cssとセットで使用。|
+||danoni_custom.js|ユーザカスタム用ソースその１。<br>danoni_main.jsから呼び出して使う。背景、Ready?モーションはここで行っている。|
+||danoni_custom2.js|ユーザカスタム用ソースその２。<br>danoni_main.jsから呼び出して使う。利用は任意。|
+|music|---|音楽ファイルの格納場所。譜面ヘッダにて変えることもできる。|
+||nosound.mp3|最初から入っている無音ファイル。|
+
