@@ -2,7 +2,7 @@
 
 ## 準備するもの
 - Dancing☆Onigiri(CW Edition)ソース一式  
-(GitHubの[Releases](https://github.com/cwtickle/danoniplus/releases), もしくはGit Cloneにてダウンロード)
+(GitHubの[Releases](https://github.com/cwtickle/danoniplus/releases), もしくは`git clone`にてダウンロード)
 - Dancing☆Onigiriエディター　※どちらかをダウンロード
   - [Cross Walker](http://cw7.sakura.ne.jp/)   
 -> [Tools]   
