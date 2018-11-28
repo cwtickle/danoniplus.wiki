@@ -1,4 +1,4 @@
-# Dan☆Oni譜面の作成方法概要
+# 譜面の作成概要
 
 ## 準備するもの
 - Dancing☆Onigiri(CW Edition)ソース一式  
