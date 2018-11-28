@@ -1,4 +1,4 @@
-# Dan☆Oniソースの構成
+# ソースの構成
 Dancing☆Onigiri(CW Edition)ソースの各ファイルの詳細説明です。  
 中身の説明は別ページにて。  
 
