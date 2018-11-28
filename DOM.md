@@ -1,4 +1,4 @@
-# オブジェクト構成とボタン
+# オブジェクト構成・ボタン
 Dancing☆Onigiri(CW Edition)ソースでは、  
 基本的にJavaScriptでDOMと呼ばれるオブジェクト構成を操作しています。 
   
