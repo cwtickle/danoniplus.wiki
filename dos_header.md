@@ -161,6 +161,18 @@ ParaFla版では読込完了用の一変数でしたが、CW Editionではヘッ
 指定すると、Tweet用のリザルトコピーに付与されます。通常は不要です。  
 
 
+## customjs
+
+### 使い方
+```
+|customjs=danoni_custom.js,danoni_custom-0190.js|
+```
+### 説明
+作品別の割り込み処理が行えるcustomのjsファイルを指定します。  
+デフォルトは「danoni_custom.js」を読み込みます。  
+最大2ファイルをカンマ区切りで指定できます。  
+
+
 ## preloadImages (ver0.67.1以降)
 
 ### 使い方
