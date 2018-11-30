@@ -53,7 +53,7 @@ blankFrameは、ParaFla!ソースで言うところの開始前の「何もし�
 
 実際にはこんな感じになるはずです。改行OK。  
 この中で囲ったものがDan☆Oniのコア部分になります。    
-```  
+```html  
 <input type="hidden" name="dos" id="dos" value='
    |musicTitle=プチ・マギエ,Napi,http://mart.kitunebi.com/|
    |difData=11W,Normal,3.5,x,10,5$11W,Hard,3.5,70,2,7|
@@ -73,7 +73,7 @@ blankFrameは、ParaFla!ソースで言うところの開始前の「何もし�
 
 サンプルのhtmlファイルを利用しない場合は、  
 以下の2行を&lt;head&gt;タグ内に入れてください。  
-```  
+```html  
 <script src="../js/danoni_main.js" charset="UTF-8"></script>
 <link rel="stylesheet" type="text/css" href="../css/danoni_main.css">
 ```  
