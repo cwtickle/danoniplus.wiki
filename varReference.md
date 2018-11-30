@@ -57,3 +57,9 @@ g_rankObj.rankColor = ["#00ccff", "#6600ff", "#ff9900", "#ff0000", "#00ff00", "#
 |_defaultStr|string|型チェックがNGの場合のデフォルト値|
 |_type|string|チェックする型<br>("number":整数, "float":小数, "string":文字列)|
 
+### 使用例
+```javascript
+const checkStr = "abc123";
+const returnStr1 = setVal(checkStr, "a", "string");  // abc123
+const returnStr2 = setVal(checkStr, 0, "number");    // 0
+```
