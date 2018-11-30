@@ -47,4 +47,13 @@ g_rankObj.rankColor = ["#00ccff", "#6600ff", "#ff9900", "#ff0000", "#00ff00", "#
 - rankMarksと同じ配列数とすること。  
 
 
+## function: setVal
+- 変数の中身の型をチェックし、指定された型に変換する。
+- 不適切な値の場合は、デフォルト値を返却する。
+
+|引数|型|内容|
+|----|----|----|
+|_checkStr|string|型チェック対象の変数|
+|_defaultStr|string|型チェックがNGの場合のデフォルト値|
+|_type|string|チェックする型<br>("number":整数, "float":小数, "string":文字列)|
 
