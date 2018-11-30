@@ -6,6 +6,9 @@
 * [譜面の作成概要](https://github.com/cwtickle/danoniplus/wiki/HowToMake) [:pencil:](https://github.com/cwtickle/danoniplus/wiki/HowToMake/_edit)
 * [ソースの構成](https://github.com/cwtickle/danoniplus/wiki/AboutSource) [:pencil:](https://github.com/cwtickle/danoniplus/wiki/AboutSource/_edit)
 
+## Customize
+* [オブジェクトリファレンス](https://github.com/cwtickle/danoniplus/wiki/varReference) [:pencil:](https://github.com/cwtickle/danoniplus/wiki/varReference/_edit)
+
 ## Others
 
 * [キーの仕様について](https://github.com/cwtickle/danoniplus/wiki/keys) [:pencil:](https://github.com/cwtickle/danoniplus/wiki/keys/_edit)  
