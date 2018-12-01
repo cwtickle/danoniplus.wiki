@@ -16,34 +16,40 @@
 ### arrowJ
 - 矢印の許容フレーム数。  
 左から「イイ」「シャキン」「マターリ」「ショボーン」の許容フレーム数、  
-「ウワァン」の判定開始フレーム数を表す。　　
+「ウワァン」の判定開始フレーム数を表す。  
+```javascript
+g_judgObj.arrowJ = [2, 4, 6, 8, 8];
+```
 
 ### frzJ
 - フリーズアローの許容フレーム数。  
 左から「キター」「セフセフ」の許容フレーム数、  
 「イクナイ」の判定開始フレーム数を表す。　※セフセフは未実装
+```javascript
+g_judgObj.frzJ = [2, 4, 8];
+```
 
 ## ランク表示 (g_rankObj)
 
 ### rankMarks
-```
+```javascript
 g_rankObj.rankMarks = ["SS", "S", "SA", "AAA", "AA", "A", "B"];
 ```
 - ランク文字の定義。上位ランク順に記載する。
 - PF, C, Fランクは別定義。
 
 ### rankRate
-```
+```javascript
 g_rankObj.rankRate = [97, 90, 85, 80, 75, 70, 50];
 ```
 - ランクの獲得条件(総スコアのパーセント表記)。数字必須。  
 - rankMarksと同じ配列数とすること。  
 
 ### rankColor
-```
+```javascript
 g_rankObj.rankColor = ["#00ccff", "#6600ff", "#ff9900", "#ff0000", "#00ff00", "#ff00ff", "#cc00ff"];
 ```
-- ランクの色。  
+- ランクの色。カラーコード指定。  
 - rankMarksと同じ配列数とすること。  
 
 
