@@ -113,3 +113,56 @@ const mysprite = createSprite("divRoot", "mysprite", 100, 50, 400, 300);
 ```javascript
 deleteChildspriteAll("mysprite");
 ```
+
+## function: createButton
+- 汎用ボタンを作成する。  
+- ボタンを押したときの処理を記述できる。  
+- オンマウス時のポインタ変更、ボタン色変更は関数の中で自動適用されている。  
+
+|引数|型|内容|
+|----|----|----|
+|_obj|object|ボタンのスタイル設定|
+|_func|function|ボタンを押したときの処理|
+
+### _objで保持が必要なプロパティ
+
+|プロパティ|型|内容|
+|----|----|----|
+|id|string|ボタンオブジェクト名|
+|name|string|ボタンに表示するテキスト|
+|x|number|作成先のx座標 (appendChildする親に対する位置)|
+|y|number|作成先のy座標 (appendChildする親に対する位置)|
+|width|number|ボタンの幅|
+|height|number|ボタンの高さ|
+|fontsize|number|文字サイズ|
+|normalColor|string|通常時のボタンの背景色(カラーコード指定)|
+|hoverColor|string|オンマウス時のボタンの背景色(カラーコード指定)|
+|align|string|テキスト表示位置|
+
+### 返却値
+- ボタンオブジェクト
+
+### 使用例
+```javascript
+
+// ボタン描画
+const btnStart = createButton({
+  id: "btnStart",
+  name: "Click Here!!",
+  x: 0,
+  y: g_sHeight - 100,
+  width: g_sWidth,
+  height: C_BTN_HEIGHT,
+  fontsize: C_LBL_TITLESIZE,
+  normalColor: C_CLR_DEFAULT,
+  hoverColor: C_CLR_DEFHOVER,
+  align: C_ALIGN_CENTER
+}, function () {
+  // ボタン押下後の処理
+  clearWindow();
+  optionInit();
+});
+
+// ボタン作成後はappendChildが必須
+divRoot.appendChild(btnStart);
+```
