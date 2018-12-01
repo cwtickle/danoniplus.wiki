@@ -166,3 +166,47 @@ const btnStart = createButton({
 // ボタン作成後はappendChildが必須
 divRoot.appendChild(btnStart);
 ```
+
+## function: g_handler.addListener
+- イベントハンドラの追加
+- addEventListenerと異なり、リスナーキーを返却するためListenerの消し忘れに有効。   
+
+|引数|型|内容|
+|----|----|----|
+|_target|object|対象スプライト|
+|_type|string|対象のイベント名(click, touchstartなど)|
+|_listener|function|イベントをトリガーとする処理|
+|_capture|boolean|イベント伝播方法。addEventListenerのuseCaptureと同じ。|
+
+### 返却値
+- リスナーキー(number)
+
+### 使用例
+```javascript
+// divオブジェクトに対してタップしたときのイベントを追加
+const lsnrkeyTS = g_handler.addListener(div, "touchstart", function () {
+  div.style.backgroundColor = _obj.hoverColor;
+  div.style.cursor = "pointer";
+}, false);
+
+// イベントリスナー用のキーをセット
+div.setAttribute("lsnrkeyTS", lsnrkeyTS);
+```
+
+## function: g_handler.removeListener
+- イベントハンドラの削除   
+
+|引数|型|内容|
+|----|----|----|
+|_key|number|リスナーキー|
+
+### 返却値
+- 無し
+
+### 使用例
+```javascript
+// divRootの子要素のイベントハンドラを削除
+while (divRoot.hasChildNodes()) {
+  g_handler.removeListener(divRoot.firstChild.getAttribute("lsnrkeyTS"));
+}
+```
