@@ -65,9 +65,51 @@ g_rankObj.rankColor = ["#00ccff", "#6600ff", "#ff9900", "#ff0000", "#00ff00", "#
 |_defaultStr|string|型チェックがNGの場合のデフォルト値|
 |_type|string|チェックする型<br>("number":整数, "float":小数, "string":文字列)|
 
+### 返却値
+- _checkStrを指定された型に変換した値 (変換できない場合は _defaultStr を返却)
+
 ### 使用例
 ```javascript
 const checkStr = "abc123";
 const returnStr1 = setVal(checkStr, "a", "string");  // abc123
 const returnStr2 = setVal(checkStr, 0, "number");    // 0
+```
+
+## function: createSprite
+- 空のスプライト(オブジェクト)を作成する。  
+- すでに同じ名前のスプライトが存在する場合は、作成済のスプライトを返却する。  
+- 関数内でappendChild(子要素追加)を呼び出しているため、即画面反映される。  
+
+|引数|型|内容|
+|----|----|----|
+|_parentObjName|string|親スプライト名|
+|_newObjName|string|作成する子スプライト名|
+|_x|number|作成するスプライトのx座標（親スプライト基準）|
+|_y|number|作成するスプライトのy座標（親スプライト基準）|
+|_width|number|作成するスプライトの幅|
+|_height|number|作成するスプライトの高さ|
+
+### 返却値
+- _newObjNameで指定したスプライト(オブジェクト)
+
+### 使用例
+```javascript
+// divRoot上の座標(x, y) = (100, 50)の位置に、400px × 300pxの空スプライト「mysprite」を作成する。
+const mysprite = createSprite("divRoot", "mysprite", 100, 50, 400, 300);
+```
+
+## function: deleteChildspriteAll
+- 親スプライト(オブジェクト)配下のスプライトを全削除する。  
+- 親スプライト自体は削除されない。  
+
+|引数|型|内容|
+|----|----|----|
+|_parentObjName|string|親スプライト名|
+
+### 返却値
+- 無し
+
+### 使用例
+```javascript
+deleteChildspriteAll("mysprite");
 ```
