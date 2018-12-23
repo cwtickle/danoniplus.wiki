@@ -89,7 +89,7 @@ blankFrameは、ParaFla!ソースで言うところの開始前の「何もし�
 エスケープ(&amp;#39;)するか、全角のシングルクォート（’）を使ってください。  
 
 - 「music」フォルダについて  
-.htaccess が使えるサーバであれば、入れておくのが無難です。  
+.htaccess が使えるサーバであれば、入れておくことを推奨します。  
 以下のように指定します。
 <pre>
 SetEnvIf Request_URI "\.(mp3|wav|ogg)$" deny_ref
