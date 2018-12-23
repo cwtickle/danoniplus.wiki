@@ -103,6 +103,7 @@ Deny from env=deny_ref
 
 ### 譜面ヘッダー補足  
 ParaFla!ソースで作ったswfでは出てこない、設定可能な譜面ヘッダーを記載します。  
+他については [譜面ヘッダー仕様](https://github.com/cwtickle/danoniplus/wiki/dos_header)を参照してください。  
 
 |変数名|内容・使用例|
 |----|----|
