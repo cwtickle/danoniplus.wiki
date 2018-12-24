@@ -117,21 +117,12 @@ endFrameを使った場合、結果画面終了後も曲が尺余りしている
 ### 使い方
 ```
 |musicUrl=PetitMagie.mp3|
+|musicUrl=PetitMagie.js|
 ```
 ### 説明
-- 楽曲ファイル名を入れます。実際のファイルは「music」フォルダ※に入れてください。  
-- mp3データをbase64エンコードしたデータも使用可能です。  
-jsファイルもしくはtxtファイルとして指定してください。  
-この場合、以下の書式で保存したものを「music」フォルダ※に入れることになります。  
-
-```javascript
-function musicInit(){
-  g_musicdata='base64エンコードされた音楽データ';
-}
-```
-※フォルダの名前は後述の「musicFolder」変数にて変更が可能です。  
-
-またmp3/wav/oggファイルをアップロードする場合で、  
+1. 楽曲ファイル本体(mp3/wav/ogg)を指定する場合
+   - 楽曲ファイル名(mp3/wav/ogg)を入れます。実際のファイルは「music」フォルダ※に入れてください。  
+   - またmp3/wav/oggファイルをアップロードする場合で、  
 ".htaccess" が使えるサーバであれば、下記を ".htaccess" ファイルとして保存して、  
 「music」フォルダに入れてください。以下のように指定します。
 <pre>
@@ -143,6 +134,21 @@ Deny from env=deny_ref
 </pre>
 太字のところはサーバによって読み替えてください。「\.」は「\\\.」で置き換えます。  
 
+2. 楽曲データをbase64変換したデータを利用する場合
+   - 最初に、mp3データをbase64エンコードしたデータを用意します。  
+musicUrlの値は、「jsファイル」もしくは「txtファイル」として指定してください。  
+この場合、以下の書式で保存したものを「music」フォルダ※に入れることになります。  
+
+```javascript
+function musicInit(){
+  g_musicdata='base64エンコードされた音楽データ';
+}
+```
+※フォルダの名前は後述の「musicFolder」変数にて変更が可能です。  
+
+（補足）base64変換ができるサイト・ソフト  
+https://tool-taro.com/base64_encode_binary/  
+https://www.vector.co.jp/soft/win95/util/se128122.html  
 
 ## musicFolder
 
