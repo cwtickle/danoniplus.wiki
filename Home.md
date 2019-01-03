@@ -2,7 +2,8 @@
 
 ## Dancing☆Onigiriとは？ (What's Dancing☆Onigiri?)
 
-Dancing☆Onigiri(通称ダンおに)とは、ブラウザで動作するリズムゲームです。  
+Dancing☆Onigiri(通称ダンおに)とは、  
+ブラウザで動作するキーボードを使ったリズムゲームです。  
 2003年にO-ToroさんがFlashソースとして公開して以来、多くの作品が公開されています。  
 
 ここで公開しているソースは、そのHTML5版です。  
