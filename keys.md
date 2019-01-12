@@ -83,8 +83,8 @@ pos<b>11</b>_<b>0</b>
 |keyExtraList=6|
 </pre>
 
-### colorX, charaX, divX, stepRtnX, keyCtrlX
-それぞれ、colorX_Y, charaX_Y, divX_Y, stepRtnX_Y, keyCtrlX_Yに相当します。複数指定の場合は"$"で区切ります。  
+### colorX, charaX, divX, stepRtnX, keyCtrlX, blankX
+それぞれ、colorX_Y, charaX_Y, divX_Y, stepRtnX_Y, keyCtrlX_Y, blankX_Yに相当します。複数指定の場合は"$"で区切ります。  
 keyCtrlの場合、代替キー指定はスラッシュ(/)で区切ります。    
 
 |要素|指定の仕方|
@@ -94,3 +94,4 @@ keyCtrlの場合、代替キー指定はスラッシュ(/)で区切ります。
 |divX|div6=6|
 |stepRtnX|stepRtn6=0,45,-90,135,180,onigiri|
 |keyCtrlX|keyCtrl6=75,79,76,80,187,32/0|
+|blankX|blank6=60|
