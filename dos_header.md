@@ -173,6 +173,14 @@ https://www.vector.co.jp/soft/win95/util/se128122.html
 製作者名及び製作者のホームページを指定します。  
 ParaFla版では読込完了用の一変数でしたが、CW Editionではヘッダー扱いです。  
 
+### 補足
+「danoni_custom.js」（ユーザカスタムファイル）の customTitleInit() に以下を追加することで、  
+製作者ホームページのデフォルト値を指定することができます。  
+```javascript
+if (g_headerObj.creatorUrl == location.href) {
+	g_headerObj.creatorUrl = "http://(製作者ホームページのデフォルト値)";
+}
+```
 
 ## hashTag
 
