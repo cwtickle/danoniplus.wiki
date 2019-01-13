@@ -177,7 +177,7 @@ ParaFla版では読込完了用の一変数でしたが、CW Editionではヘッ
 「danoni_custom.js」（ユーザカスタムファイル）の customTitleInit() に以下を追加することで、  
 製作者ホームページのデフォルト値を指定することができます。  
 ```javascript
-if (g_headerObj.creatorUrl == location.href) {
+if (g_headerObj.creatorUrl === location.href) {
 	g_headerObj.creatorUrl = "http://(製作者ホームページのデフォルト値)";
 }
 ```
