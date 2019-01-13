@@ -181,6 +181,10 @@ if (g_headerObj.creatorUrl == location.href) {
 	g_headerObj.creatorUrl = "http://(製作者ホームページのデフォルト値)";
 }
 ```
+この記述を入れた場合、製作者ホームページの省略が可能となります。
+```
+|tuning=ティックル|
+```
 
 ## hashTag
 
