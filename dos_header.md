@@ -264,3 +264,59 @@ gaugeNormal, gaugeEasy, gaugeHardがそれぞれNormal, Easy, Hardゲージの�
 フルコンボ演出の有無を設定します。  
 "none"を指定することでフルコンボ演出を表示せず、通常のコンボ表示を行います。  
 コンボ表示も消す場合は、danoni_custom.js等で設定してください。   
+
+
+## customTitleUse
+
+### 使い方
+```
+|customTitleUse=false|
+```
+### 説明
+タイトル画面の曲名文字の形式を個別に設定するか、デフォルトのものを使用するかを指定。  
+true: 個別設定(特に指定しない), false: デフォルトの形式を採用  
+
+
+## customTitleArrowUse
+
+### 使い方
+```
+|customTitleArrowUse=false|
+```
+### 説明
+タイトル画面の背景矢印を個別に設定するか、デフォルトのものを使用するかを指定。  
+true: 個別設定(特に指定しない), false: デフォルトの形式を採用  
+
+
+## customBackUse
+
+### 使い方
+```
+|customBackUse=false|
+```
+### 説明
+タイトル画面の背景を個別に設定するか、デフォルトのものを使用するかを指定。  
+true: 個別設定(特に指定しない), false: デフォルトの形式を採用  
+
+
+## customBackMainUse
+
+### 使い方
+```
+|customBackMainUse=false|
+```
+### 説明
+タイトル画面の背景を個別に設定するか、デフォルトのものを使用するかを指定。  
+customBackUseとは異なり、メイン画面のみに適用される。  
+true: 個別設定(特に指定しない), false: デフォルトの形式を採用  
+
+
+## titlesize
+
+### 使い方
+```
+|titlesize=40|
+```
+### 説明
+デフォルトの曲名表示を使用した場合に、曲名のフォントサイズを指定。  
+指定しない場合は、曲名の文字数に合わせて自動でサイズが決定される。  
