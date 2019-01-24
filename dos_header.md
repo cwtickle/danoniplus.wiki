@@ -266,7 +266,7 @@ gaugeNormal, gaugeEasy, gaugeHardがそれぞれNormal, Easy, Hardゲージの�
 コンボ表示も消す場合は、danoni_custom.js等で設定してください。   
 
 ## ver2.1.0以降で使用可能な変数
-## customTitleUse <a href="#1">[^1]</a>
+## customTitleUse (^1)
 
 ### 使い方
 ```
@@ -278,7 +278,7 @@ gaugeNormal, gaugeEasy, gaugeHardがそれぞれNormal, Easy, Hardゲージの�
 true: 個別設定(特に指定しない), false: デフォルトの形式を採用  
 
 
-## customTitleArrowUse
+## customTitleArrowUse (^1)
 
 ### 使い方
 ```
@@ -290,7 +290,7 @@ true: 個別設定(特に指定しない), false: デフォルトの形式を採
 true: 個別設定(特に指定しない), false: デフォルトの形式を採用  
 
 
-## customBackUse
+## customBackUse (^1)
 
 ### 使い方
 ```
@@ -302,7 +302,7 @@ true: 個別設定(特に指定しない), false: デフォルトの形式を採
 true: 個別設定(特に指定しない), false: デフォルトの形式を採用  
 
 
-## customBackMainUse
+## customBackMainUse (^1)
 
 ### 使い方
 ```
@@ -314,6 +314,16 @@ true: 個別設定(特に指定しない), false: デフォルトの形式を採
 customBackUseとは異なり、メイン画面のみに適用されます。  
 true: 個別設定(特に指定しない), false: デフォルトの形式を採用  
 
+## customReadyUse (^1)
+
+### 使い方
+```
+|customReadyUse=false|
+```
+### 説明
+メイン画面のReady?を個別に設定(もしくは非表示)するか、デフォルトのものを使用するかを指定します。  
+指定しない場合は true。  
+true: 個別設定(特に指定しない), false: デフォルトの形式を採用  
 
 ## titlesize
 
@@ -349,4 +359,11 @@ Webフォント以外のフォントが表示されます。
 指定すると、バージョン名の右に表示。ページ更新日などの用途に利用できます。    
 
 
-<a id="^1">[^1]</a>
+(^1) これらの変数を使用する場合、danoni_custom.js (カスタムファイル1つ目)の以下の記述をコメント化する必要があります。  
+```javascript
+	g_headerObj.customTitleUse = `false`;
+	g_headerObj.customTitleArrowUse = `false`;
+	g_headerObj.customBackUse = `false`;
+	g_headerObj.customBackMainUse = `false`;
+	g_headerObj.customReadyUse = `false`;
+```
