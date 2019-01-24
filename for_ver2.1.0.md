@@ -55,6 +55,8 @@ ver2.1.0より、danoni_custom.js側にあった記述がdanoni_main.js側に移
 ```
 ＜After＞
 ```javascript
+	// 以下は全体設定です。作品別に設定する場合は不要です。
+
 	// タイトル曲名表示のカスタム利用有無 (false:デフォルトを利用 / true:カスタムを利用(これまで通り))
 	g_headerObj.customTitleUse = `false`;
 	// タイトル背景矢印表示のカスタム利用有無 (false:デフォルトを利用 / true:カスタムを利用(これまで通り))
@@ -63,6 +65,8 @@ ver2.1.0より、danoni_custom.js側にあった記述がdanoni_main.js側に移
 	g_headerObj.customBackUse = `false`;
 	// タイトル背景表示（メイン画面のみ適用）のカスタム利用有無 (false:デフォルトを利用 / true:カスタムを利用(これまで通り))
 	g_headerObj.customBackMainUse = `false`;
+	// Ready表示のカスタム利用有無 (false:デフォルトを利用 / true:カスタムを利用(これまで通り))
+	g_headerObj.customReadyUse = `false`;
 ```
 
 ### customOptionInit
