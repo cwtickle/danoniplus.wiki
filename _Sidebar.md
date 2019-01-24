@@ -8,6 +8,7 @@
 
 ## Customize
 * [オブジェクトリファレンス](https://github.com/cwtickle/danoniplus/wiki/varReference) [:pencil:](https://github.com/cwtickle/danoniplus/wiki/varReference/_edit)
+* [ver2.1.0対応](https://github.com/cwtickle/danoniplus/wiki/for_ver2.1.0) [:pencil:](https://github.com/cwtickle/danoniplus/wiki/for_ver2.1.0/_edit)
 
 ## Others
 
