@@ -265,7 +265,7 @@ gaugeNormal, gaugeEasy, gaugeHardがそれぞれNormal, Easy, Hardゲージの�
 "none"を指定することでフルコンボ演出を表示せず、通常のコンボ表示を行います。  
 コンボ表示も消す場合は、danoni_custom.js等で設定してください。   
 
-# ver2.1.0以降で使用可能な変数
+## ver2.1.0以降で使用可能な変数
 ## customTitleUse
 
 ### 使い方
