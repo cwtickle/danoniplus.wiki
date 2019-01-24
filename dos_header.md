@@ -266,7 +266,7 @@ gaugeNormal, gaugeEasy, gaugeHardがそれぞれNormal, Easy, Hardゲージの�
 コンボ表示も消す場合は、danoni_custom.js等で設定してください。   
 
 ## ver2.1.0以降で使用可能な変数
-## customTitleUse
+## customTitleUse <a href="#1">[^1]</a>
 
 ### 使い方
 ```
@@ -347,3 +347,6 @@ Webフォント以外のフォントが表示されます。
 ```
 ### 説明
 指定すると、バージョン名の右に表示。ページ更新日などの用途に利用できます。    
+
+
+<a id="^1">[^1]</a>
