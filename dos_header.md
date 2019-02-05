@@ -368,3 +368,14 @@ Webフォント以外のフォントが表示されます。
 	g_headerObj.customBackMainUse = `false`;
 	g_headerObj.customReadyUse = `false`;
 ```
+
+## adjustment
+
+### 使い方
+```
+|adjustment=3$0$0|
+```
+### 説明
+この値を指定することで、譜面の流れるタイミングを指定フレーム数遅く(早く)設定できます。  
+$区切りで譜面単位に設定でき、単一指定で全譜面に対して適用できます。  
+デフォルトは0（タイミング調整なし）です。  
