@@ -95,7 +95,8 @@ swfファイルはFlash版のみの話なので、上記のhtmlファイルが�
 タイミングはエディターを使って適宜調整してみてください。  
 
 ## 譜面データを外部ファイルで記述する場合 (ver2.5.0以降)
-記述方法が異なるだけで、変数等は同じです。
+記述方法が異なるだけで、変数等は同じです。  
+上の方法との組み合わせも可能です。
 
 ```html
 <!DOCTYPE html>
@@ -114,7 +115,7 @@ swfファイルはFlash版のみの話なので、上記のhtmlファイルが�
 
   </head>
   <body>
-    <!--// 譜面データ本体は別ファイルに記載。埋め込みと組み合わせも可能 //-->
+    <!--// 譜面データ本体を別ファイルに記載する場合の記述 //-->
     <input type="hidden" name="externalDos" id="externalDos" value="dos1.txt">
     <!--// 譜面ファイルの文字コード設定。ページと譜面ファイル双方が同じ文字コードなら不要 //-->
     <input type="hidden" name="externalDosCharset" id="externalDosCharset" value="Shift_JIS">
