@@ -93,3 +93,56 @@ swfファイルはFlash版のみの話なので、上記のhtmlファイルが�
 
 7. htmlファイルを保存して、楽曲・譜面が流れるか確認してください。  
 タイミングはエディターを使って適宜調整してみてください。  
+
+## 譜面データを外部ファイルで記述する場合 (ver2.5.0以降)
+記述方法が異なるだけで、変数等は同じです。
+
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <!--// 文字コードの指定(Shift_jis, UTF-8など、htmlの文字コードを指定) //-->
+    <meta http-equiv="Content-Type" content="text/html;charset=shift_jis">
+
+    <!--// Javascript, CSSの利用定義 //-->
+    <meta http-equiv="Content-Script-Type" content="text/javascript">
+    <meta http-equiv="Content-Style-Type" content="text/css">
+
+    <!--// Dan☆Oniで使用するJavascript, CSSファイル。このページ用の別CSSファイル等も指定できる。下記は必須。 //-->
+    <script src="../js/danoni_main.js" charset="UTF-8"></script>
+    <link rel="stylesheet" type="text/css" href="../css/danoni_main.css">
+
+  </head>
+  <body>
+    <!--// 譜面データ本体は別ファイルに記載。埋め込みと組み合わせも可能 //-->
+    <input type="hidden" name="externalDos" id="externalDos" value="dos1.txt">
+    <!--// 譜面ファイルをShift-JISにした場合に必要。ページと譜面ファイル双方がShift-JISなら不要 //-->
+    <input type="hidden" name="externalDosCharset" id="externalDosCharset" value="Shift_JIS">
+    <!--// Dancing☆Onigiri(CW Edition)本体。widthの値は変更可能。500px以上推奨。 //-->
+    <div id="canvas-frame" style="width:500px;margin:auto;">
+      <canvas id="layer0" width="500" height="500"></canvas>
+      <canvas id="layer1" width="500" height="500"></canvas>
+    </div>
+  </body>
+</html>
+```
+
+外部ファイル(この場合はdos1.txt)の中身
+```javascript
+function externalDosInit() {
+  g_externalDos = `
+
+|musicTitle=(曲名),(アーティスト名),http://www.google.co.jp/|
+|difData=5,Normal,3.5$5,Hard,3.5|
+|setColor=#99ffff,#ffff33,#ffffff,#ff0066,#ff9966|
+|frzColor=#66ffff,#6666ff,#ffff66,#ffff66|
+|startFrame=0|
+|musicUrl=nosound.mp3|
+
+|left_data=200|down_data=|up_data=|right_data=|space_data=300|
+
+|tuning=(製作者名),http://www.google.co.jp/|
+
+  `;
+}
+```
