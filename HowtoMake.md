@@ -129,9 +129,10 @@ swfファイルはFlash版のみの話なので、上記のhtmlファイルが�
 ```
 
 外部ファイル(この場合はdos1.txt)の中身
+（上下2行ずつの文字は必須）
 ```javascript
-function externalDosInit() {
-  g_externalDos = `
+function externalDosInit() {   // ←　必須
+  g_externalDos = `            // ←  必須
 
 |musicTitle=(曲名),(アーティスト名),http://www.google.co.jp/|
 |difData=5,Normal,3.5$5,Hard,3.5|
@@ -144,6 +145,6 @@ function externalDosInit() {
 
 |tuning=(製作者名),http://www.google.co.jp/|
 
-  `;
-}
+  `;                           // ←  必須
+}                              // ←  必須
 ```
