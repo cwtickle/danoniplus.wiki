@@ -128,7 +128,7 @@ swfファイルはFlash版のみの話なので、上記のhtmlファイルが�
 </html>
 ```
 
-外部ファイル(この場合はdos1.txt)の中身
+外部ファイル(この場合はdos1.txt)の中身  
 （上下2行ずつの文字は必須）
 ```javascript
 function externalDosInit() {   // ←　必須
