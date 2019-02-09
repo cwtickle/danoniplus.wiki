@@ -116,7 +116,7 @@ swfファイルはFlash版のみの話なので、上記のhtmlファイルが�
   <body>
     <!--// 譜面データ本体は別ファイルに記載。埋め込みと組み合わせも可能 //-->
     <input type="hidden" name="externalDos" id="externalDos" value="dos1.txt">
-    <!--// 譜面ファイルをShift-JISにした場合に必要。ページと譜面ファイル双方がShift-JISなら不要 //-->
+    <!--// 譜面ファイルの文字コード設定。ページと譜面ファイル双方がShift-JISなら不要 //-->
     <input type="hidden" name="externalDosCharset" id="externalDosCharset" value="Shift_JIS">
     <!--// Dancing☆Onigiri(CW Edition)本体。widthの値は変更可能。500px以上推奨。 //-->
     <div id="canvas-frame" style="width:500px;margin:auto;">
