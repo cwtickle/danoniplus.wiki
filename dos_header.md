@@ -383,6 +383,21 @@ $区切りで譜面単位に設定でき、単一指定で全譜面に対して�
 ※danoni_custom.js等でタイミングを別途調整している場合、ずれることがあります。  
 
 
+## ver3.1.0以降で使用可能な変数
+## motionUse / shuffleUse / autoPlayUse / gaugeUse
+
+### 使い方
+```
+|motionUse=false|
+|shuffleUse=false|
+|autoPlayUse=false|
+|gaugeUse=false|
+```
+### 説明
+設定画面の項目「Motion」「Shuffle」「AutoPlay」「Gauge」を作品の都合上使用させない場合に使用します。  
+true: 使用(デフォルト), false: 未使用  
+
+
 ## 補足
 
 (^1) これらの変数を使用する場合、danoni_custom.js (カスタムファイル1つ目)の以下の記述をコメント化する必要があります。  
