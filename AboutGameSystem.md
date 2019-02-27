@@ -69,7 +69,7 @@
 
 ## Keyconfig / キーコンフィグ（矢印に対応するキーの割り当て）
 - 画面が表示されている間に対応するキーを押すことで、  
-割り当てるキーを変えることができます。
+割り当てるキーを変えることができます。  
 1つの矢印に2つ以上のキーを割り当てることが可能な場合があり、  
 この場合は左上の「ConfigType」を「Replaced」「ALL」にすることで変更が可能です。
 
@@ -78,11 +78,16 @@
 ![22game-keyconfig2](https://cw7.sakura.ne.jp/danoni/wiki/22game-keyconfig2.png)
 
 ## Main / プレイ画面
+- Ready? が出た後にゲームが始まります。  
+※ゲームによって、表示の仕方が異なる場合があります。
 
 ![31game-main1](https://cw7.sakura.ne.jp/danoni/wiki/31game-main1.png)
 
 ![32game-main2](https://cw7.sakura.ne.jp/danoni/wiki/32game-main2.png)
 
 ## Result / 結果画面
+- ゲームが終わると、結果画面へ移行します。  
+最終的な判定やランクが画面に表示されます。  
+「Tweet」ボタンを押すことでTwitterへ投稿も可能です。  
 
 ![41game-resultView1](https://cw7.sakura.ne.jp/danoni/wiki/41game-resultView1.png)
