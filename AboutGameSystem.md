@@ -68,6 +68,10 @@
 ![12game-setting2](https://cw7.sakura.ne.jp/danoni/wiki/12game-setting2.png)
 
 ## Keyconfig / キーコンフィグ（矢印に対応するキーの割り当て）
+- 画面が表示されている間に対応するキーを押すことで、  
+割り当てるキーを変えることができます。
+1つの矢印に2つ以上のキーを割り当てることが可能な場合があり、  
+この場合は左上の「ConfigType」を「Replaced」「ALL」にすることで変更が可能です。
 
 ![21game-keyconfig1](https://cw7.sakura.ne.jp/danoni/wiki/21game-keyconfig1.png)
 
