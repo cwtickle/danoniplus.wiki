@@ -84,7 +84,7 @@ pos<b>11</b>_<b>0</b>
 |keyExtraList=6|
 </pre>
 
-### colorX, charaX, divX, stepRtnX, keyCtrlX, blankX
+### colorX, charaX, divX, stepRtnX, keyCtrlX, blankX, shuffleX
 それぞれ、colorX_Y, charaX_Y, divX_Y, stepRtnX_Y, keyCtrlX_Y, blankX_Y, shuffleX_Yに相当します。複数指定の場合は"$"で区切ります。  
 keyCtrlの場合、代替キー指定はスラッシュ(/)で区切ります。    
 
