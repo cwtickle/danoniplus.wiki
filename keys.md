@@ -20,6 +20,7 @@ pos<b>11</b>_<b>0</b>
 |divX_Y|上段/下段折り返し位置|ステップゾーンの上段、下段を折り返す位置を指定する。<br>指定対象は、posX_Yの値を使用。初めて下段となる数字を指定する。<br>上段/下段の括りがない場合は、最後の数字+1を指定する。|
 |blankX_Y|ステップゾーン間隔(X座標)|ステップゾーンの間隔を指定。指定がない場合は、通常55pxとなる。|
 |keyCtrlX_Y|キーコンフィグ|各ステップに対応するキーコードを指定。多次元配列で表現する。同じステップに対して複数のキーを割り当てることも可能。|
+|shuffleX_Y|シャッフルグループ|シャッフルするグループを指定。Mirror, Random, S-Randomにて適用される。|
 
 ## 少しだけ具体例 (11keyの場合)  
 
@@ -84,7 +85,7 @@ pos<b>11</b>_<b>0</b>
 </pre>
 
 ### colorX, charaX, divX, stepRtnX, keyCtrlX, blankX
-それぞれ、colorX_Y, charaX_Y, divX_Y, stepRtnX_Y, keyCtrlX_Y, blankX_Yに相当します。複数指定の場合は"$"で区切ります。  
+それぞれ、colorX_Y, charaX_Y, divX_Y, stepRtnX_Y, keyCtrlX_Y, blankX_Y, shuffleX_Yに相当します。複数指定の場合は"$"で区切ります。  
 keyCtrlの場合、代替キー指定はスラッシュ(/)で区切ります。    
 
 |要素|指定の仕方|
@@ -95,3 +96,4 @@ keyCtrlの場合、代替キー指定はスラッシュ(/)で区切ります。
 |stepRtnX|stepRtn6=0,45,-90,135,180,onigiri|
 |keyCtrlX|keyCtrl6=75,79,76,80,187,32/0|
 |blankX|blank6=60|
+|shuffleX|shuffle6=0,0,0,0,0,1|
