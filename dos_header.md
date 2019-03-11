@@ -416,7 +416,7 @@ true: 使用(デフォルト), false: 未使用
 グラデーションの方向を変えたい場合は、先頭に「45deg」「to top right」などをつけることで  
 変更することができます。  
 カラーコード指定が原則です。色名指定も可能ですが、意図しない動きになることがありますのでご注意ください。  
-(参考：Pull Request #223 )  
+(参考：Pull Request [#223](https://github.com/cwtickle/danoniplus/pull/223) )  
 
 customTitleUseがfalseに設定されているとき、この値は無視されます。  
 
