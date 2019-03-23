@@ -110,4 +110,4 @@ ParaFla!ソースで作ったswfでは出てこない、設定可能な譜面ヘ
 |blankFrame|楽曲が始まる前のフレーム数。<br>blankFrame=200|
 |endFrame|楽曲終了時のフレーム数。<br>通常は楽曲データから取得するため不要だが、尺余りするときに使う。<br>endFrame=6000|
 |fadeFrame|フェードアウトするタイミングのフレーム数。<br>譜面別に指定が可能で、$で区切る。<br>fadeFrame=3600$7200|
-|titlesize|タイトル画面の曲名の文字サイズを変更します。<br>titlesize=40|
+|titlesize|タイトル画面の曲名の文字サイズを変更。枠から外れる場合に使用。<br>titlesize=40|
