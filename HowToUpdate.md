@@ -1,0 +1,29 @@
+# ソースのバージョンアップ方法
+
+## 事前に確認するもの
+1. 最初に、ソースのバージョンを確認します。  
+バージョンは、Dan★Oniを起動したタイトル画面で確認できます。
+<img src="http://cw7.sakura.ne.jp/danoni/wiki/danoniVersion.png" width="400">
+
+## バージョンアップ方法（Gitを利用しない場合）
+2. [Releases](https://github.com/cwtickle/danoniplus/releases)へアクセスします。 
+
+<img src="http://cw7.sakura.ne.jp/danoni/wiki/danoniRelease1.png" width="600">
+<img src="http://cw7.sakura.ne.jp/danoni/wiki/danoniRelease2.png" width="600">
+
+現在のバージョンから最新バージョンの間の赤枠の部分を確認します  
+（別ファイルになっている箇所が、更新箇所です）。   
+通常は「danoni_main.js」のみをダウンロードすれば問題ありません。  
+上記のように、他のファイルも対象になっている場合は合わせてダウンロードします。  
+
+3. [danoniplus]フォルダの直下（ダウンロード直下のフォルダ）にある
+[css][js]フォルダを一旦退避します。
+
+4. 2.でダウンロードしたファイルを[css][js]フォルダへ上書きコピーします。  
+
+5. Dan★Oniを起動し、バージョン番号が新しいものになっていればバージョンアップ完了です。  
+
+## 注意点
+「danoni_custom.js」「danoni_custom2.js」は利用者がカスタム可能なフォーマットファイルです。  
+通常特別な記載がない限り、入れ替えの必要はありません。  
+カスタムしている場合、個別に設定しているソースが上書きされてしまうため注意が必要です。  
