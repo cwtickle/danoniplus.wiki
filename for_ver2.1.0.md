@@ -53,7 +53,7 @@ ver2.1.0より、danoni_custom.js側にあった記述がdanoni_main.js側に移
 	createLabel(l0ctx, g_headerObj[`musicTitle`], g_sWidth / 2, g_sHeight / 2,
 		titlefontsize, `メイリオ`, grd, `center`);
 ```
-＜After＞
+＜After＞　※ver3.6.0以降は下記記載も不要です。
 ```javascript
 	// 以下は全体設定です。作品別に設定する場合は不要です。
 
