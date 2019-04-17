@@ -32,4 +32,7 @@
 ## 現バージョンと最新バージョンとの差分を確認する方法
 - GitHub上のReleaseより確認可能です。  
 ソース差分を確認する方向けで、通常意識する必要はありません。 
+
+また、変更内容からリンクされている部分には、Pull RequestやIssueへのリンクがあり、
+変更理由や背景を記録しています。  
 <img src="http://cw7.sakura.ne.jp/danoni/wiki/danoniRelease3.png" width="600">
