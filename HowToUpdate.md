@@ -41,3 +41,17 @@
 - また、変更内容からリンクされている部分には、Pull RequestやIssueへのリンクがあり、
 変更理由や背景を記録しています。  
 <img src="http://cw7.sakura.ne.jp/danoni/wiki/danoniRelease3.png" width="600">
+
+### バージョンアップしてもうまく動作しないとき
+- 上記の「現バージョンと最新バージョンとの差分を確認する方法」に記載の  
+「XX Commits」をクリックすると下記画面になります。  
+このとき、「XX files changed」と書かれた部分に着目してください。  
+<img src="http://cw7.sakura.ne.jp/danoni/wiki/danoniRelease4.png" width="600">
+
+- 下にスクロールさせると、「XX changed files」というリンクがあるので  
+クリックすると、最新バージョンまでに変更のあったファイルの一覧が表示されます。  
+この一覧より、拡張子が「.js」「.css」に変更があったファイルで、
+ダウンロードしていないものがあれば最新の「Release」より、  
+「Source code(zip)」一式をダウンロードして表示されたファイルを上書きしてください。  
+(ただし、danoni_custom.jsは中身を確認したうえで上書きが必要か確認してください。)
+<img src="http://cw7.sakura.ne.jp/danoni/wiki/danoniRelease5.png" width="600">
