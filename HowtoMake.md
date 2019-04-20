@@ -24,6 +24,7 @@
 最低限、下記の記述が必要です。(コピペ可)  
 保存先は、[danoni]フォルダもしくは、同じ階層の任意のフォルダに置いてください。  
 これだけの記述でも、起動はできるはずです。  
+譜面ヘッダーで、細かい設定が可能です。詳細は[譜面ヘッダー仕様](https://github.com/cwtickle/danoniplus/wiki/dos_header)をご覧ください。  
 ```html
 <!DOCTYPE html>
 <html>
