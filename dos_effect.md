@@ -23,6 +23,13 @@
 ### 使い方
 ```
 |color_data=202,20,0xffffff,204,21,0xcccccc,206,23,0xccccff,1283,23,0xaa99ff|
+
+|color_data=
+202,20,0xffffff
+204,21,0xcccccc
+206,23,0xccccff
+1283,23,0xaa99ff
+|
 ```
 3つで1セット。"acolor_data"が画面全体の矢印色変化(全体即時適用)、  
 "color_data"が指定フレーム以降の矢印色変化です。  
