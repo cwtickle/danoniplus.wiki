@@ -48,7 +48,7 @@
 - 上記の「現バージョンと最新バージョンとの差分を確認する方法」に記載の  
 「XX Commits」をクリックすると下記画面になります。  
 このとき、「XX files changed」と書かれた部分に着目してください。  
-<img src="http://cw7.sakura.ne.jp/danoni/wiki/danoniRelease4.png" width="600">
+<img src="http://cw7.sakura.ne.jp/danoni/wiki/danoniRelease4_2.png" width="600">
 
 - 下にスクロールさせると、「XX changed files」というリンクがあるので  
 クリックすると、最新バージョンまでに変更のあったファイルの一覧が表示されます。  
