@@ -10,15 +10,21 @@ ParaFla版をベースとしているため、ほとんどの項目は同じで�
 ### 使い方
 ```
 |musicTitle=プチ・マギエ,Napi,http://mart.kitunebi.com/|
+|musicTitle=にじいろクレヨン,四葉かげろう,http://www.kagerow.net/$にじいろクレヨン -DR style mix-,AOiRO_Manbow,http://manbow.org/|
+|musicTitle=曲名がとても長い曲<br>テストテストテスト,アーティスト名,http://...|
 ```
 ### 説明
 楽曲情報を記述します。  
 カンマ区切りで、「曲名」「アーティスト名」「アーティストのサイトURL」を指定します。  
+また、ver4.0.0以降は"$"区切りで2曲目以降を指定できます。
 
-ver3.5.0以降、曲名については途中に&lt;br&gt;をつけることで2行に分けることができます。
-```
-|musicTitle=曲名がとても長い曲<br>テストテストテスト,アーティスト名,http://...|
-```
+|番号|設定例|内容|既定値|
+|----|----|----|----|
+|1|にじいろクレヨン|曲名を指定。タイトルの曲名もここで指定します。<br>※ver3.5.0以降、途中に&lt;br&gt;をつけることで2行に分けることができます。|MusicName|
+|2|四葉かげろう|アーティスト名|ArtistName|
+|3|http://www.kagerow.net/|アーティストのサイトURL||
+|4||複数曲搭載の際に、1曲目の曲名を指定。1と分けたいときに使用します。||
+
 
 ## difData (*)
 
@@ -128,6 +134,7 @@ endFrameを使った場合、結果画面終了後も曲が尺余りしている
 ```
 |musicUrl=PetitMagie.mp3|
 |musicUrl=PetitMagie.js|
+|musicUrl=rainbow.mp3$rainbow2.js|
 ```
 ### 説明
 1. 楽曲ファイル本体(mp3/wav/ogg)を指定する場合
@@ -160,6 +167,21 @@ function musicInit(){
 https://tool-taro.com/base64_encode_binary/  
 https://www.vector.co.jp/soft/win95/util/se128122.html  
 
+### 補足
+ver4.0.0以降、"$"区切りで複数曲指定できるようになりました。  
+musicTitleの"$"区切り、musicNoの番号と連動します。
+
+## musicNo
+
+### 使い方
+```
+|musicNo=0$0$1|
+```
+### 説明
+譜面毎にどの曲を対象にするか指定します。"$"区切り。  
+musicTitle, musicUrlと連動しており、1曲目＝0, 2曲目＝1, 3曲目＝2 のように指定します。
+
+
 ## musicFolder
 
 ### 使い方
@@ -169,7 +191,7 @@ https://www.vector.co.jp/soft/win95/util/se128122.html
 ### 説明
 楽曲を入れるフォルダ名を指定します。デフォルトは「music」フォルダ。  
 
-## tuning (*)
+## tuning
 
 ### 使い方
 ```
@@ -180,7 +202,16 @@ https://www.vector.co.jp/soft/win95/util/se128122.html
 ParaFla版では読込完了用の一変数でしたが、CW Editionではヘッダー扱いです。  
 
 ### 補足
-「danoni_custom.js」（ユーザカスタムファイル）の customTitleInit() に以下を追加することで、  
+「danoni_setting.js」に以下の記述を行うことでデフォルト値を指定できます。  
+```javascript
+// 譜面製作者名
+const g_presetTuning = `name`;
+
+// 譜面製作者URL
+const g_presetTuningUrl = `https://www.google.co.jp/`;
+```
+
+ver2以前の場合は、「danoni_custom.js」（ユーザカスタムファイル）の customTitleInit() に以下を追加することで、  
 製作者ホームページのデフォルト値を指定することができます。  
 ```javascript
 if (g_headerObj.creatorUrl === location.href) {
@@ -271,8 +302,8 @@ gaugeNormal, gaugeEasy, gaugeHardがそれぞれNormal, Easy, Hardゲージの�
 "none"を指定することでフルコンボ演出を表示せず、通常のコンボ表示を行います。  
 コンボ表示も消す場合は、danoni_custom.js等で設定してください。   
 
-## ver2.1.0以降で使用可能な変数
 ## customTitleUse (^1)
+[ver2.x以降]
 
 ### 使い方
 ```
@@ -285,6 +316,7 @@ true: 個別設定(特に指定しない), false: デフォルトの形式を採
 
 
 ## customTitleArrowUse (^1)
+[ver2.x以降]
 
 ### 使い方
 ```
@@ -297,6 +329,7 @@ true: 個別設定(特に指定しない), false: デフォルトの形式を採
 
 
 ## customBackUse (^1)
+[ver2.x以降]
 
 ### 使い方
 ```
@@ -309,6 +342,7 @@ true: 個別設定(特に指定しない), false: デフォルトの形式を採
 
 
 ## customBackMainUse (^1)
+[ver2.x以降]
 
 ### 使い方
 ```
@@ -321,6 +355,7 @@ customBackUseとは異なり、メイン画面のみに適用されます。
 true: 個別設定(特に指定しない), false: デフォルトの形式を採用  
 
 ## customReadyUse (^1)
+[ver2.x以降]
 
 ### 使い方
 ```
@@ -332,6 +367,7 @@ true: 個別設定(特に指定しない), false: デフォルトの形式を採
 true: 個別設定(特に指定しない), false: デフォルトの形式を採用  
 
 ## titlesize
+[ver2.x以降]
 
 ### 使い方
 ```
@@ -345,6 +381,7 @@ ver3.5.0より曲名表示が最大2行となり、カンマ区切りで2行目�
 
 
 ## titlefont
+[ver2.x以降]
 
 ### 使い方
 ```
@@ -360,6 +397,7 @@ Webフォント以外のフォントが表示されます。
 
 
 ## releaseDate
+[ver2.x以降]
 
 ### 使い方
 ```
@@ -370,6 +408,7 @@ Webフォント以外のフォントが表示されます。
 
 
 ## adjustment
+[ver2.x以降]
 
 ### 使い方
 ```
@@ -381,6 +420,7 @@ $区切りで譜面単位に設定でき、単一指定で全譜面に対して�
 デフォルトは0（タイミング調整なし）です。  
 
 ## playbackRate
+[ver2.x以降]
 
 ### 使い方
 ```
@@ -392,8 +432,8 @@ $区切りで譜面単位に設定でき、単一指定で全譜面に対して�
 ※danoni_custom.js等でタイミングを別途調整している場合、ずれることがあります。  
 
 
-## ver3.1.0以降で使用可能な変数
 ## motionUse / shuffleUse / autoPlayUse / gaugeUse
+[ver3.x以降]
 
 ### 使い方
 ```
@@ -407,6 +447,7 @@ $区切りで譜面単位に設定でき、単一指定で全譜面に対して�
 true: 使用(デフォルト), false: 未使用  
 
 ## titlegrd
+[ver3.x以降]
 
 ### 使い方
 ```
@@ -429,6 +470,7 @@ true: 使用(デフォルト), false: 未使用
 customTitleUseがfalseに設定されているとき、この値は無視されます。  
 
 ## titlepos
+[ver3.x以降]
 
 ### 使い方
 ```
@@ -441,6 +483,7 @@ customTitleUseがfalseに設定されているとき、この値は無視され�
 customTitleUseがfalseに設定されているとき、この値は無視されます。  
 
 ## titlelineheight
+[ver3.x以降]
 
 ### 使い方
 ```
