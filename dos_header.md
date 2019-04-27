@@ -127,6 +127,31 @@ endFrameを使った場合、結果画面終了後も曲が尺余りしている
 「endFrame」との併用が可能で、  
 フェードアウトに合わせて結果画面に移行させることもできます。  
 
+## adjustment
+[ver2.x以降]
+
+### 使い方
+```
+|adjustment=3$0$0|
+```
+### 説明
+この値を指定することで、譜面の流れるタイミングを指定フレーム数遅く(早く)設定できます。  
+$区切りで譜面単位に設定でき、単一指定で全譜面に対して適用できます。  
+デフォルトは0（タイミング調整なし）です。  
+
+## playbackRate
+[ver2.x以降]
+
+### 使い方
+```
+|playbackRate=0.5|
+```
+### 説明
+この値を指定することで、楽曲の再生速度を変更できます。  
+デフォルトは1 (1倍)。楽曲の再生速度に合わせ、譜面も自動的に修正されます。    
+※danoni_custom.js等でタイミングを別途調整している場合、ずれることがあります。  
+
+
 
 ## musicUrl (*)
 
@@ -398,56 +423,6 @@ Webフォント以外のフォントが表示されます。
 （→ Ver3.2.0以降より、この事象は解消されました。）  
 
 
-## releaseDate
-[ver2.x以降]
-
-### 使い方
-```
-|releaseDate=2019-01-24|
-```
-### 説明
-指定すると、バージョン名の右に表示。ページ更新日などの用途に利用できます。    
-
-
-## adjustment
-[ver2.x以降]
-
-### 使い方
-```
-|adjustment=3$0$0|
-```
-### 説明
-この値を指定することで、譜面の流れるタイミングを指定フレーム数遅く(早く)設定できます。  
-$区切りで譜面単位に設定でき、単一指定で全譜面に対して適用できます。  
-デフォルトは0（タイミング調整なし）です。  
-
-## playbackRate
-[ver2.x以降]
-
-### 使い方
-```
-|playbackRate=0.5|
-```
-### 説明
-この値を指定することで、楽曲の再生速度を変更できます。  
-デフォルトは1 (1倍)。楽曲の再生速度に合わせ、譜面も自動的に修正されます。    
-※danoni_custom.js等でタイミングを別途調整している場合、ずれることがあります。  
-
-
-## motionUse / shuffleUse / autoPlayUse / gaugeUse
-[ver3.x以降]
-
-### 使い方
-```
-|motionUse=false|
-|shuffleUse=false|
-|autoPlayUse=false|
-|gaugeUse=false|
-```
-### 説明
-設定画面の項目「Motion」「Shuffle」「AutoPlay」「Gauge」を作品の都合上使用させない場合に使用します。  
-true: 使用(デフォルト), false: 未使用  
-
 ## titlegrd
 [ver3.x以降]
 
@@ -495,6 +470,32 @@ customTitleUseがfalseに設定されているとき、この値は無視され�
 デフォルトの曲名表示を使用した場合で曲名が2行になる場合、行間を指定します。  
 デフォルトはタイトル1行目のフォントサイズ+10pxです。  
 customTitleUseがfalseに設定されているとき、この値は無視されます。  
+
+
+## motionUse / shuffleUse / autoPlayUse / gaugeUse
+[ver3.x以降]
+
+### 使い方
+```
+|motionUse=false|
+|shuffleUse=false|
+|autoPlayUse=false|
+|gaugeUse=false|
+```
+### 説明
+設定画面の項目「Motion」「Shuffle」「AutoPlay」「Gauge」を作品の都合上使用させない場合に使用します。  
+true: 使用(デフォルト), false: 未使用  
+
+## releaseDate
+[ver2.x以降]
+
+### 使い方
+```
+|releaseDate=2019-01-24|
+```
+### 説明
+指定すると、バージョン名の右に表示。ページ更新日などの用途に利用できます。    
+
 
 ## 補足
 
