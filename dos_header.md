@@ -213,7 +213,7 @@ const g_presetTuningUrl = `https://www.google.co.jp/`;
 ```
 
 ver2以前の場合は、「danoni_custom.js」（ユーザカスタムファイル）の
-customTitleInit() に以下を追加することで、  
+customTitleInit() に以下を追加することで、
 製作者ホームページのデフォルト値を指定することができます。  
 ```javascript
 if (g_headerObj.creatorUrl === location.href) {
