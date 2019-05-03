@@ -9,7 +9,7 @@
 ## Settings / 設定画面
 - 譜面(Difficulty)や矢印の流れる速度などを変更できます。  
 
-![11game-setting1](https://cw7.sakura.ne.jp/danoni/wiki/11game-setting1.png)
+![11game-setting1](https://cw7.sakura.ne.jp/danoni/wiki/11game-setting1-1.png)
 
 ### Difficulty (譜面)
 譜面が複数あれば、変更することができます。
