@@ -72,8 +72,9 @@
 割り当てるキーを変えることができます。  
 1つの矢印に2つ以上のキーを割り当てることが可能な場合があり、  
 この場合は左上の「ConfigType」を「Replaced」「ALL」にすることで変更が可能です。
+- ColorTypeでは矢印色の配色パターンを変更できます。
 
-![21game-keyconfig1](https://cw7.sakura.ne.jp/danoni/wiki/21game-keyconfig1.png)
+![21game-keyconfig1](https://cw7.sakura.ne.jp/danoni/wiki/21game-keyconfig1-1.png)
 
 ![22game-keyconfig2](https://cw7.sakura.ne.jp/danoni/wiki/22game-keyconfig2.png)
 
