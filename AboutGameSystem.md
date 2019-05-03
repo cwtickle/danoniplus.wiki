@@ -75,6 +75,10 @@
 次回以降、設定したキーコンフィグをパターンとして丸ごと保存します。  
 保存したキーは青色で表示されます。  
 
+![21game-keyconfig1](https://cw7.sakura.ne.jp/danoni/wiki/21game-keyconfig1-1.png)
+
+![22game-keyconfig2](https://cw7.sakura.ne.jp/danoni/wiki/22game-keyconfig2.png)
+
 ### ConfigType
 キーコンフィグ対象の矢印群を切り替えます。  
 Dan★Oniでは、1つの矢印に2つ以上のキーを割り当てることが可能な場合があり、  
@@ -89,10 +93,6 @@ Dan★Oniでは、1つの矢印に2つ以上のキーを割り当てることが
 
 ### Reset (KeyConfigのリセット)
 キーコンフィグのキー配列をデフォルトのキーパターンに戻します。  
-
-![21game-keyconfig1](https://cw7.sakura.ne.jp/danoni/wiki/21game-keyconfig1-1.png)
-
-![22game-keyconfig2](https://cw7.sakura.ne.jp/danoni/wiki/22game-keyconfig2.png)
 
 ## Main / プレイ画面
 - Ready? が出た後にゲームが始まります。  
