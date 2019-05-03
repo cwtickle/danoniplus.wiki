@@ -65,7 +65,7 @@
 ## Display Settings / 画面の見え方
 - プレイ画面上に存在するものの表示／非表示を切り替えます。
 
-![12game-setting2](https://cw7.sakura.ne.jp/danoni/wiki/12game-setting2.png)
+![12game-setting2](https://cw7.sakura.ne.jp/danoni/wiki/12game-setting2-1.png)
 
 ## Keyconfig / キーコンフィグ（矢印に対応するキーの割り当て）
 - 画面が表示されている間に対応するキーを押すことで、  
