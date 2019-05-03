@@ -4,7 +4,7 @@
 - Click Here!! を押してゲームをスタートします。  
 ※作品により、画面の見た目が異なる場合があります。  
 
-![01game-title](https://cw7.sakura.ne.jp/danoni/wiki/01game-title.png)
+![01game-title](https://cw7.sakura.ne.jp/danoni/wiki/01game-title-1.png)
 
 ## Settings / 設定画面
 - 譜面(Difficulty)や矢印の流れる速度などを変更できます。  
