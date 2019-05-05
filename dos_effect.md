@@ -129,7 +129,7 @@ ParaFla版と比較して、フェードイン・アウトなどの機能が追�
 |3|Fadein/Out|[fadein]|キーワード指定。<br>[fadein] 歌詞フェードイン(徐々に表示)<br>[fadeout] 歌詞フェードアウト(徐々に非表示)<br>[left] 歌詞表示を左揃え<br>[center] 歌詞表示を中央揃え<br>[right] 歌詞表示を右揃え|
 
 
-## 背景表示 ( back_data ), マスク表示 ( mask_data ), タイトルモーション ( back_title_data )
+## 背景表示 ( back_data ), マスク表示 ( mask_data ), <br>タイトルモーション ( back_title_data )
 ### 使い方
 ```
 |mask_data=
