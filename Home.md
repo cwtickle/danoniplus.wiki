@@ -15,5 +15,5 @@ Dancing☆Onigiri(通称ダンおに)とは、
 
 ### まとめサイト  
 [Dancing☆Onigiri サイト一覧](https://cw7.sakura.ne.jp/danonidb/)  
-[Dancing☆Onigiri作品一覧](https://cw7.sakura.ne.jp/lst/)  
-
+[Dancing☆Onigiri 作品一覧](https://cw7.sakura.ne.jp/lst/)  
+[Dancing☆Onigiri 難易度表 for.js](http://dodl4.g3.xrea.com/) 
