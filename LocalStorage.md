@@ -12,7 +12,7 @@ Dancing☆Onigiri (CW Edition)で使用しているローカルストレージ�
 |volume|75|作品別のVolume(音量)の初期値|
 |highscores|7k-Normal:<br>{ii:700, shakin:20, matari:3, ...}<br>11k-Hard:<br>{ii:1100, shakin:15, matari:2, ...}|譜面別のハイスコア情報を判定数別とスコアに分けて格納。<br>キー数＋譜面名で区別しているため、<br>この組み合わせで重複が起こらないよう譜面名を決める必要がある|
 
-## キー別
+## キー別 (keyExtraList指定作品を除く)
 - キー：danonicw-Nk (Nにはキー数が入る)
 - 設定値
 
