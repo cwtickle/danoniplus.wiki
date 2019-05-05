@@ -11,7 +11,7 @@ Dancing☆Onigiri(通称ダンおに)とは、
 置き換え先の受け皿として作成しています。  
 
 ### Dancing☆Onigiriとその派生作品について
-[Dancing☆Onigiri と多鍵について (多鍵祭'18のページへリンクします)](https://cw7.sakura.ne.jp/event/nfes19/keys.html)
+[Dancing☆Onigiri と多鍵について (多鍵祭'19のページへリンクします)](https://cw7.sakura.ne.jp/event/nfes19/keys.html)
 
 ### まとめサイト  
 [Dancing☆Onigiri サイト一覧](https://cw7.sakura.ne.jp/danonidb/)  
