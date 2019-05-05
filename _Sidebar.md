@@ -19,4 +19,5 @@
 ## Others
 
 * [キーの仕様について](https://github.com/cwtickle/danoniplus/wiki/keys) [:pencil:](https://github.com/cwtickle/danoniplus/wiki/keys/_edit)  
-* [オブジェクト構成・ボタン](https://github.com/cwtickle/danoniplus/wiki/DOM) [:pencil:](https://github.com/cwtickle/danoniplus/wiki/DOM/_edit)
+* [オブジェクト構成・ボタン](https://github.com/cwtickle/danoniplus/wiki/DOM) [:pencil:](https://github.com/cwtickle/danoniplus/wiki/DOM/_edit)  
+* [ローカルストレージ仕様](https://github.com/cwtickle/danoniplus/wiki/LocalStorage) [:pencil:](https://github.com/cwtickle/danoniplus/wiki/LocalStorage/_edit)  
