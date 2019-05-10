@@ -21,6 +21,7 @@ pos<b>11</b>_<b>0</b>
 |blankX_Y|ステップゾーン間隔(X座標)|ステップゾーンの間隔を指定。指定がない場合は、通常55pxとなる。|
 |keyCtrlX_Y|キーコンフィグ|各ステップに対応するキーコードを指定。多次元配列で表現する。同じステップに対して複数のキーを割り当てることも可能。|
 |shuffleX_Y|シャッフルグループ|Mirror, Random, S-Random使用時、同じグループ同士で入れ替える。同じ数字が同じグループになる。|
+|transKeyX_Y|別キーモードの設定|指定されたキーパターンが別キーのものである場合にそのキーの名前を指定。<br>同一の場合は指定不要。<br>指定した場合、結果画面にてここで指定したキーが補足情報として表示される。<br>また、ハイスコアやキーコンフィグ等の保存対象外となる。|
 
 ## 少しだけ具体例 (11keyの場合)  
 
@@ -90,10 +91,11 @@ keyCtrlの場合、代替キー指定はスラッシュ(/)で区切ります。
 
 |要素|指定の仕方|
 |----|----|
-|colorX|color6=0,1,0,1,0,2|
-|charaX|chara6=arrowA,arrowB,arrowC,arrowD,arrowE,arrowF|
-|divX|div6=6|
-|stepRtnX|stepRtn6=0,45,-90,135,180,onigiri|
-|keyCtrlX|keyCtrl6=75,79,76,80,187,32/0|
-|blankX|blank6=60|
-|shuffleX|shuffle6=0,0,0,0,0,1|
+|colorX|color6=0,1,0,1,0,2$0,1,0,1,0,2|
+|charaX|chara6=arrowA,arrowB,arrowC,arrowD,arrowE,arrowF$arrowA,arrowB,arrowC,arrowD,arrowE,arrowF|
+|divX|div6=6$3|
+|stepRtnX|stepRtn6=0,45,-90,135,180,onigiri$0,45,-90,135,180,onigiri|
+|keyCtrlX|keyCtrl6=75,79,76,80,187,32/0$75,79,76,80,187,32/0|
+|blankX|blank6=60$60|
+|shuffleX|shuffle6=0,0,0,0,0,1$0,0,0,0,0,1|
+|transKeyX|transKey6=$6i|
