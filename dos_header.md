@@ -329,6 +329,18 @@ gaugeNormal, gaugeEasy, gaugeHardがそれぞれNormal, Easy, Hardゲージの�
 "none"を指定することでフルコンボ演出を表示せず、通常のコンボ表示を行います。  
 コンボ表示も消す場合は、danoni_custom.js等で設定してください。   
 
+## transKeyUse (^1)
+[ver4.8以降]
+
+### 使い方
+```
+|transKeyUse=false|
+```
+### 説明
+11key⇔11Lkeyのように別キーとしてプレイすることを許可するかどうかを指定します。  
+指定しない場合は true。  
+true: 別キー利用を許可する, false: 別キー利用を許可しない  
+
 ## customTitleUse (^1)
 [ver2.x以降]
 
