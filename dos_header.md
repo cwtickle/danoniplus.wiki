@@ -329,7 +329,7 @@ gaugeNormal, gaugeEasy, gaugeHardがそれぞれNormal, Easy, Hardゲージの�
 "none"を指定することでフルコンボ演出を表示せず、通常のコンボ表示を行います。  
 コンボ表示も消す場合は、danoni_custom.js等で設定してください。   
 
-## transKeyUse (^1)
+## transKeyUse
 [ver4.8以降]
 
 ### 使い方
