@@ -24,8 +24,8 @@ Dancing☆Onigiri (CW Edition)で使用しているローカルストレージ�
 |kita|70|ハイスコアのキターの判定数|
 |iknai|3|ハイスコアのイクナイの判定数|
 |maxCombo|200|ハイスコアのMaxCombo数|
-|fmaxCombo|200|ハイスコアのフリーズアローのMaxCombo数|
-|score|200|ハイスコア|
+|fmaxCombo|50|ハイスコアのフリーズアローのMaxCombo数|
+|score|947000|ハイスコア|
 
 ## キー別 (keyExtraList指定作品を除く)
 - キー：danonicw-Nk (Nにはキー数が入る)
