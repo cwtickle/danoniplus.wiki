@@ -337,7 +337,7 @@ gaugeNormal, gaugeEasy, gaugeHardがそれぞれNormal, Easy, Hardゲージの�
 |transKeyUse=false|
 ```
 ### 説明
-11key⇔11Lkeyのように別キーとしてプレイすることを許可するかどうかを指定します。  
+11keyの譜面を11Lkeyとしてプレイするような、別キーモードを許可するかどうかを指定します。  
 指定しない場合は true。  
 true: 別キー利用を許可する, false: 別キー利用を許可しない  
 
