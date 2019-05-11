@@ -12,6 +12,21 @@ Dancing☆Onigiri (CW Edition)で使用しているローカルストレージ�
 |volume|75|作品別のVolume(音量)の初期値|
 |highscores|7k-Normal:<br>{ii:700, shakin:20, matari:3, ...}<br>11k-Hard:<br>{ii:1100, shakin:15, matari:2, ...}|譜面別のハイスコア情報を判定数別とスコアに分けて格納。<br>キー数＋譜面名で区別しているため、<br>この組み合わせで重複が起こらないよう譜面名を決める必要がある|
 
+### ハイスコア(highscores)詳細
+
+|キー|設定値の例|補足|
+|----|----|----|
+|ii|700|ハイスコアのイイの判定数|
+|shakin|20|ハイスコアのシャキンの判定数|
+|matari|3|ハイスコアのマターリの判定数|
+|shobon|0|ハイスコアのショボーンの判定数|
+|uwan|0|ハイスコアのウワァンの判定数|
+|kita|70|ハイスコアのキターの判定数|
+|iknai|3|ハイスコアのイクナイの判定数|
+|maxCombo|200|ハイスコアのMaxCombo数|
+|fmaxCombo|200|ハイスコアのフリーズアローのMaxCombo数|
+|score|200|ハイスコア|
+
 ## キー別 (keyExtraList指定作品を除く)
 - キー：danonicw-Nk (Nにはキー数が入る)
 - 設定値
