@@ -1,0 +1,26 @@
+## titlegrd
+[ver3.x以降]
+
+### 使い方
+※4, 5番目の指定は ver5.1以降
+```
+|titlegrd=#ff0000,#ff4500,#ffff00,#008000,#00ffff,#0000ff,#800080|
+|titlegrd=to top right,#DDDD99,#ffff00|
+|titlegrd=45deg,#DDDD99,#ffff00|
+|titlegrd=0xffff99,0xffffff|
+|titlegrd=180deg,#9999ff,#ffffff$180deg,#ffff66,#888888,#ff9999|
+```
+### 説明
+デフォルトの曲名表示を使用した場合に、  
+タイトル文字のグラデーションを設定できます。カンマ区切りでいくつでも指定可能です。  
+ver5.1以降は、$区切りで2行目のグラデーションを指定できます。  
+
+指定がない場合は、これまで通りsetColorの1番目・3番目の値が適用されます。  
+1つだけ色指定した場合、2つ目の色として#ffffffが自動補完されます。  
+
+グラデーションの方向を変えたい場合は、先頭に「45deg」「to top right」などをつけることで  
+変更することができます。  
+カラーコード指定が原則です。色名指定も可能ですが、意図しない動きになることがありますのでご注意ください。  
+(参考：Pull Request [#223](https://github.com/cwtickle/danoniplus/pull/223) )  
+
+customTitleUseがfalseに設定されているとき、この値は無視されます。  
