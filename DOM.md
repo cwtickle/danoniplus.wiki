@@ -66,7 +66,7 @@ Dancing☆Onigiri(CW Edition)ソースでは、
 ![dom3](http://cw7.sakura.ne.jp/danoni/wiki/dom3_1.png)
 
 画面内で最もDOMを使っている箇所です。  
-backSprite/mainSprite/infoSprite/judgeSpriteは上下関係があり、  
+backSprite/mainSprite/infoSprite/judgeSprite/maskSpriteは上下関係があり、  
 mainSpriteの中で作られたオブジェクトはinfoSpriteのいずれのオブジェクトよりも  
 上に来ることはありません。  
 これを利用して、infoSprite上に前面に表示したいオブジェクトを置くこともできます。  
