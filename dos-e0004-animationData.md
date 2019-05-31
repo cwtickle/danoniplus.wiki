@@ -96,3 +96,13 @@ back_dataやmask_dataと利用方法は同じですが、
 |3|Keyword|[jump]|キーワード指定。<br>[loop]指定フレームへ戻ります。<br>[jump]ループ条件付きで指定フレームへ移動します。|
 |4|gotoAndPlay|1200|移動先のフレームを指定します。|
 |5|LoopCondition|2|[jump]のみ指定。<br>ここで指定した回数分のループが終わっていれば、4で指定したフレームへ移動します。|
+
+### バージョン履歴
+- [v4.7.0](../releases/tag/v4.7.0)
+  - タイトルモーション(backtitle_data)に対してループ・フレームジャンプを実装
+- [v4.4.0](../releases/tag/v4.4.0)
+  - タイトルモーション(backtitle_data)を実装
+- [v4.2.0](../releases/tag/v4.2.0)
+  - マスク表示(mask_data)を実装
+- [v1.0.0 (v0.67.0)](../releases/tag/v1.0.1)
+  - 背景表示(back_data) 初回実装
