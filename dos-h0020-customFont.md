@@ -8,3 +8,7 @@
 タイトル文字を除く、基本文字のフォントを指定します。  
 表示できない文字は「Meiryo UI」「Sans-Serif」にて補完されます。    
 [Google Fonts](https://fonts.google.com/)などのWebフォントを指定することをおススメします。  
+
+### バージョン履歴
+- [v1.12.0](../releases/tag/v1.12.0)
+  - 初回実装
