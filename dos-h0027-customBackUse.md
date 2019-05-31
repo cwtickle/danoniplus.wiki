@@ -1,4 +1,4 @@
-## customBackUse (^1)
+## customBackUse
 [ver2.x以降]
 
 ### 使い方
