@@ -11,7 +11,7 @@ Noは上から下、左から右になるように割り振っています。パ
 |3|上|right_data|frzRight_data|0|
 |4|上|space_data|frzSpace_data|2|
 
-## 7key, 7ikey
+## 7key
 |No|位置|矢印データ名|フリーズアローデータ名|色グループ|
 |----|----|----|----|----|
 |0|上|left_data|frzLeft_data|0|
@@ -21,6 +21,18 @@ Noは上から下、左から右になるように割り振っています。パ
 |4|上|up_data|frzUp_data|0|
 |5|上|rightdia_data|frzRdia_data|1|
 |6|上|right_data|frzRight_data|0|
+
+## 7ikey
+|No|位置|矢印データ名|フリーズアローデータ名|色グループ|
+|----|----|----|----|----|
+|0|上|left_data|frzLeft_data|2|
+|1|上|leftdia_data|frzLdia_data|2|
+|2|上|down_data|frzDown_data|2|
+|3|上|space_data|frzSpace_data|0|
+|4|上|up_data|frzUp_data|0|
+|5|上|rightdia_data|frzRdia_data|0|
+|6|上|right_data|frzRight_data|0|
+
 
 ## 8key
 |No|位置|矢印データ名|フリーズアローデータ名|色グループ|
