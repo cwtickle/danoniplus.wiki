@@ -21,3 +21,7 @@ gaugeNormal, gaugeEasy, gaugeHardがそれぞれNormal, Easy, Hardゲージの�
 
 1譜面目の設定をgauge***で行っているが2譜面目の設定はない場合、一律以下の設定になります。  
 →ノルマ70%、ライフ増加2、ライフ減少7、初期ライフ
+
+### バージョン履歴
+- [v1.5.0](../releases/tag/v1.5.0)
+  - 初回実装
