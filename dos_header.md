@@ -5,6 +5,8 @@ ParaFla版をベースとしているため、ほとんどの項目はそのま�
 
 必須項目には(*)がついています。  
 
+- [musicTitle](/wiki/dos-h0001-musicTitle)
+
 ## musicTitle (*)
 
 ### 使い方
