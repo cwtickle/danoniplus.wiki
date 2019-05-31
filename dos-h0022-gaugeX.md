@@ -1,3 +1,4 @@
+[← 譜面ヘッダー仕様に戻る](dos_header)
 ## gaugeNormal / gaugeEasy / gaugeHard
 
 ### 使い方
