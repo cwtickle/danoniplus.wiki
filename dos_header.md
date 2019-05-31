@@ -3,17 +3,17 @@ ParaFla版をベースとしているため、ほとんどの項目はそのま�
 また区切り文字として"|"を使用していますが、"&"も一応使えます。  
 注意点は[ParaFlaユーザ向け使い方](https://github.com/cwtickle/danoniplus/wiki/forParaFlaUser)もご覧ください。  
 
-必須項目には(*)がついています。  
+必須項目には(*)、ParaFlaソースとの共用項目には(★)をつけています。  
 
 ## 楽曲・譜面情報
-- [musicTitle](dos-h0001-musicTitle) (*) [:pencil:](dos-h0001-musicTitle/_edit) 楽曲／楽曲クレジット
-- [difData](dos-h0002-difData) (*) [:pencil:](dos-h0002-difData/_edit) 譜面情報 
+- [musicTitle](dos-h0001-musicTitle) (*, ★) [:pencil:](dos-h0001-musicTitle/_edit) 楽曲／楽曲クレジット
+- [difData](dos-h0002-difData) (*, ★) [:pencil:](dos-h0002-difData/_edit) 譜面情報 
 - [musicUrl](dos-h0011-musicUrl) (*) [:pencil:](dos-h0011-musicUrl/_edit) 楽曲ファイル名
 - [musicNo](dos-h0012-musicNo) [:pencil:](dos-h0012-musicNo/_edit) 楽曲ファイルとの対応付け
 - [musicFolder](dos-h0013-musicFolder) [:pencil:](dos-h0013-musicFolder/_edit) 楽曲ファイルの格納先
 
 ## プレイ時間制御・譜面位置調整
-- [startFrame](dos-h0005-startFrame) [:pencil:](dos-h0005-startFrame/_edit) プレイ開始フレーム数
+- [startFrame](dos-h0005-startFrame) (★) [:pencil:](dos-h0005-startFrame/_edit) プレイ開始フレーム数
 - [blankFrame](dos-h0006-blankFrame) [:pencil:](dos-h0006-blankFrame/_edit) 曲開始までの空白フレーム数
 - [endFrame](dos-h0007-endFrame) [:pencil:](dos-h0007-endFrame/_edit) プレイ終了フレーム数
 - [fadeFrame](dos-h0008-fadeFrame) [:pencil:](dos-h0008-fadeFrame/_edit) フェードアウト開始フレーム数
@@ -29,8 +29,8 @@ ParaFla版をベースとしているため、ほとんどの項目はそのま�
 - [minSpeed](dos-h0015-minSpeed) [:pencil:](dos-h0015-minSpeed/_edit) 設定できる最低速度
 - [maxSpeed](dos-h0016-maxSpeed) [:pencil:](dos-h0016-maxSpeed/_edit) 設定できる最高速度
 - [stepY](dos-h0014-stepY) [:pencil:](dos-h0014-stepY/_edit) ステップゾーンのY座標位置
-- [setColor](dos-h0003-setColor) (*) [:pencil:](dos-h0003-setColor/_edit) 矢印色
-- [frzColor](dos-h0004-frzColor) (*) [:pencil:](dos-h0004-frzColor/_edit) フリーズアロー色
+- [setColor](dos-h0003-setColor) (*, ★) [:pencil:](dos-h0003-setColor/_edit) 矢印色
+- [frzColor](dos-h0004-frzColor) (*, ★) [:pencil:](dos-h0004-frzColor/_edit) フリーズアロー色
 - [gaugeX](dos-h0022-gaugeX) [:pencil:](dos-h0022-gaugeX/_edit) ゲージ設定の詳細
 - [finishView](dos-h0023-finishView) [:pencil:](dos-h0023-finishView/_edit) フルコンボ演出の有無
 
@@ -53,6 +53,6 @@ ParaFla版をベースとしているため、ほとんどの項目はそのま�
 - [titlelineheight](dos-h0034-titlelineheight) [:pencil:](dos-h0034-titlelineheight/_edit) 複数行の際の行間
 
 ## クレジット関連
-- [tuning](dos-h0017-tuning) [:pencil:](dos-h0017-tuning/_edit) 製作者クレジット
+- [tuning](dos-h0017-tuning) (★) [:pencil:](dos-h0017-tuning/_edit) 製作者クレジット
 - [hashTag](dos-h0018-hashTag) [:pencil:](dos-h0018-hashTag/_edit) ハッシュタグ
 - [releaseDate](dos-h0036-releaseDate) [:pencil:](dos-h0036-releaseDate/_edit) 作品公開日
