@@ -1,3 +1,4 @@
+[← 譜面ヘッダー仕様に戻る](dos_header)
 ## minSpeed
 [Ver5.x以降]
 
