@@ -21,7 +21,7 @@
 |5|上|rightdia_data|frzRdia_data|
 |6|上|right_data|frzRight_data|
 
-## 9Akey(DP), 9Bkey, 9ikey
+## 9Akey(DP), 9Bkey
 |No|位置|矢印データ名|フリーズアローデータ名|
 |----|----|----|----|
 |0|上|left_data|frzLeft_data|
@@ -33,6 +33,20 @@
 |6|上|sdown_data|sfrzDown_data|
 |7|上|sup_data|sfrzUp_data|
 |8|上|sright_data|sfrzRight_data|
+
+## 9ikey
+|No|位置|矢印データ名|フリーズアローデータ名|
+|----|----|----|----|
+|0|上|sleft_data|sfrzLeft_data|
+|1|上|sdown_data|sfrzDown_data|
+|2|上|sup_data|sfrzUp_data|
+|3|上|sright_data|sfrzRight_data|
+|4|下|left_data|frzLeft_data|
+|5|下|down_data|frzDown_data|
+|6|下|up_data|frzUp_data|
+|7|下|right_data|frzRight_data|
+|8|下|space_data|frzSpace_data|
+
 
 ## 11key, 11Lkey, 11Wkey
 |No|位置|矢印データ名|フリーズアローデータ名|
