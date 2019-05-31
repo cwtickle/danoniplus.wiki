@@ -1,4 +1,4 @@
-## customTitleUse (^1)
+## customTitleUse
 [ver2.x以降]
 
 ### 使い方
