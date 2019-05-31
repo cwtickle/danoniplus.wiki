@@ -1,3 +1,4 @@
+[← 譜面ヘッダー仕様に戻る](dos_header)
 ## customReadyUse
 [ver2.x以降]
 
