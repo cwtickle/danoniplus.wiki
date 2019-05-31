@@ -30,3 +30,7 @@ if (g_headerObj.creatorUrl === location.href) {
 ```
 |tuning=ティックル|
 ```
+
+### バージョン履歴
+- [v1.0.0](../releases/tag/v1.0.1)
+  - 初回実装
