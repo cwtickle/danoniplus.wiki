@@ -13,7 +13,7 @@ ver3.11.0以降は譜面ごとに設定することも可能で、その場合�
 (詳しくはfadeFrame, endFrameの項を参照）
 
 ### バージョン履歴
-- [v3.11.0](../../releases/tag/v3.11.0)
+- [v3.11.0](../releases/tag/v3.11.0)
   - "$"区切りで譜面毎にstartFrameを設定できるように変更
-- [v1.0.0](../../releases/tag/v1.0.1)
+- [v1.0.0](../releases/tag/v1.0.1)
   - 初回実装
