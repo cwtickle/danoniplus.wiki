@@ -40,3 +40,12 @@ https://www.vector.co.jp/soft/win95/util/se128122.html
 ### 補足
 ver4.0.0以降、"$"区切りで複数曲指定できるようになりました。  
 musicTitleの"$"区切り、musicNoの番号と連動します。
+
+
+### バージョン履歴
+- [v4.0.0](../releases/tag/v4.0.0)
+  - "$"区切りで複数曲指定できるように変更
+- [v1.7.0](../releases/tag/v1.7.0)
+  - base64変換したmp3データ(jsファイル)を指定できるように変更
+- [v1.0.0](../releases/tag/v1.0.1)
+  - 初回実装
