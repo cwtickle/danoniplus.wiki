@@ -1,3 +1,4 @@
+[← 譜面ヘッダー仕様に戻る](dos_header)
 ## motionUse / shuffleUse / autoPlayUse / gaugeUse
 [ver3.x以降]
 
