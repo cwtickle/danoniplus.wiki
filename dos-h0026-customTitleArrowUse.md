@@ -1,4 +1,4 @@
-## customTitleArrowUse (^1)
+## customTitleArrowUse
 [ver2.x以降]
 
 ### 使い方
