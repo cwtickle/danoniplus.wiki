@@ -1,4 +1,4 @@
-## customReadyUse (^1)
+## customReadyUse
 [ver2.x以降]
 
 ### 使い方
