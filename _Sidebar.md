@@ -1,7 +1,7 @@
 ## [Home](https://github.com/cwtickle/danoniplus/wiki/)
 
 ## How To Play
-* [ゲーム画面の説明](https://github.com/cwtickle/danoniplus/wiki/AboutGameSystem) [:pencil:](https://github.com/cwtickle/danoniplus/wiki/AboutGameSystem/_edit)
+* [ゲーム画面の説明](AboutGameSystem) [:pencil:](AboutGameSystem/_edit)
 
 ## How To Make
 
