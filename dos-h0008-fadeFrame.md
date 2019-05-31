@@ -1,3 +1,4 @@
+[← 譜面ヘッダー仕様に戻る](dos_header)
 ## fadeFrame
 
 ### 使い方
