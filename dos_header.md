@@ -33,7 +33,10 @@ ParaFla版をベースとしているため、ほとんどの項目はそのま�
 - [frzColor](dos-h0004-frzColor) (*, ★) [:pencil:](dos-h0004-frzColor/_edit) フリーズアロー色
 - [gaugeX](dos-h0022-gaugeX) [:pencil:](dos-h0022-gaugeX/_edit) ゲージ設定の詳細
 - [frzStartjdgUse](dos-h0037-frzStartjdgUse) [:pencil:](dos-h0037-frzStartjdgUse/_edit) フリーズアロー開始判定の設定有無
+- frzAttempt フリーズアローヒット時の許容フレーム数
 - [finishView](dos-h0023-finishView) [:pencil:](dos-h0023-finishView/_edit) フルコンボ演出の有無
+- keyRetry リトライを行うショートカットキーのキーコード
+- keyTitleBack タイトルバックを行うショートカットキーのキーコード
 
 ## 🏙 カスタムデータの取込
 - [customjs](dos-h0019-customjs) [:pencil:](dos-h0019-customjs/_edit) カスタムjsファイルの指定
