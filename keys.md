@@ -101,3 +101,5 @@ keyCtrlの場合、代替キー指定はスラッシュ(/)で区切ります。
 |blankX|blank6=60$60|
 |shuffleX|shuffle6=0,0,0,0,0,1$0,0,0,0,0,1|
 |transKeyX|transKey6=$6i|
+|keyRetryX|keyRetry6=9|
+|keyTitleBackX|keyTitleBack6=46|
