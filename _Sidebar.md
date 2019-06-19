@@ -16,6 +16,7 @@
 
 ## Customize
 * [オブジェクトリファレンス](varReference) [:pencil:](varReference/_edit)
+* [主要オブジェクトのプロパティ](objectMainRef) [:pencil:](objectMainRef/_edit)
 * [ver2.1.0への移行について](for_ver2.1.0) [:pencil:](for_ver2.1.0/_edit)
 
 ## Others
