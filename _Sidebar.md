@@ -20,7 +20,7 @@
 * [ver2.1.0への移行について](for_ver2.1.0) [:pencil:](for_ver2.1.0/_edit)
 
 ## tips
-* [XXX-tipsテンプレート](tips-XXXX-templates) [:pencil:](tips-XXXX-templates/_edit)
+* [XXXX-tipsテンプレート](tips-XXXX-template) [:pencil:](tips-XXXX-template/_edit)
 
 ## Others
 
