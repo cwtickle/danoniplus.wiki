@@ -19,6 +19,9 @@
 * [主要オブジェクトのプロパティ](objectMainRef) [:pencil:](objectMainRef/_edit)
 * [ver2.1.0への移行について](for_ver2.1.0) [:pencil:](for_ver2.1.0/_edit)
 
+## tips
+* [XXX-tipsテンプレート](tips-XXXX-templates) [:pencil:](tips-XXXX-templates/_edit)
+
 ## Others
 
 * [オブジェクト構成・ボタン](DOM) [:pencil:](DOM/_edit)  
