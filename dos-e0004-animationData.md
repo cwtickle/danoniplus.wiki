@@ -1,5 +1,5 @@
 [← 譜面データによる画面効果に戻る](dos_effect)
-## 背景表示 ( back_data ), マスク表示 ( mask_data ), <br>タイトルモーション ( backtitle_data )
+## 背景・マスクモーション (back_data, mask_data)
 ### 使い方
 ```
 |mask_data=
@@ -38,13 +38,22 @@
 1300,0
 |
 ```
+設定を行う画面により、データ名が異なります。  
+back_data, mask_dataはメイン画面用のため、譜面別にデータを持たせることができます。  
+メイン(リバース)は未指定の場合、メイン(通常)のものが採用されます。  
+
+|画面|背景用モーション|マスク用モーション|
+|----|----|----|
+|タイトル|backtitle_data|masktitle_data|
+|メイン(通常)|back_data, <br>back2_data, <br>...|mask_data, <br>mask2_data, <br>...|
+|メイン(リバース)|backRev_data, <br>backRev2_data, <br>...|maskRev_data, <br>maskRev2_data, <br>...|
+|リザルト|backresult_data|maskresult_data|
 
 1行1セット。他と異なり、改行区切りです。  
 それぞれはカンマ区切りで、最初の2つ以外は省略が可能です。  
 
 設定により、&lt;img&gt;タグ版と&lt;span&gt;タグ版の2種類に分けられます。  
-backtitle_dataはメイン画面ではなく、タイトル画面で使用できる画面効果です。  
-back_dataやmask_dataと利用方法は同じですが、  
+メイン画面以外のモーションでは、back_dataやmask_dataと利用方法は同じですが、  
 フレーム移動やループ操作が可能となっています。  
 
 ### &lt;img&gt;タグ版
@@ -87,7 +96,7 @@ back_dataやmask_dataと利用方法は同じですが、
 |2|Depth|0|背景の深度を数字で指定します。0以上の値を指定。<br>深度は大きくすることもできますが、その分背景スプライトの数が増えるので重くなる可能性があります。|
 |3|Display||空にすると、画像・文字を消去できます。以降の指定は不要です。|
 
-### ループ・フレームジャンプ (タイトルモーションのみ)
+### ループ・フレームジャンプ (タイトル/リザルトモーションのみ)
 
 |番号|論理名|設定例|内容|
 |----|----|----|----|
@@ -98,6 +107,9 @@ back_dataやmask_dataと利用方法は同じですが、
 |5|LoopCondition|2|[jump]のみ指定。<br>ここで指定した回数分のループが終わっていれば、4で指定したフレームへ移動します。|
 
 ### バージョン履歴
+- [v6.3.0](../releases/tag/v6.3.0)
+  - タイトルモーション(masktitle_data), リザルトモーション(backresult_data, maskresult_data)を実装
+  - リバース用背景・マスクモーション(backRev_data, maskRev_data)の実装
 - [v4.7.0](../releases/tag/v4.7.0)
   - タイトルモーション(backtitle_data)に対してループ・フレームジャンプを実装
 - [v4.4.0](../releases/tag/v4.4.0)
