@@ -11,6 +11,7 @@ ParaFla版をベースとしているため、ほとんどの項目はそのま�
 - [musicUrl](dos-h0011-musicUrl) (*) [:pencil:](dos-h0011-musicUrl/_edit) 楽曲ファイル名
 - [musicNo](dos-h0012-musicNo) [:pencil:](dos-h0012-musicNo/_edit) 楽曲ファイルと譜面の対応付け
 - [musicFolder](dos-h0013-musicFolder) [:pencil:](dos-h0013-musicFolder/_edit) 楽曲ファイルの格納先
+- [dummyId](dos-h0042-dummyId) ダミー譜面の指定
 
 ## ⏳ プレイ時間制御・譜面位置調整
 - [startFrame](dos-h0005-startFrame) (★) [:pencil:](dos-h0005-startFrame/_edit) プレイ開始フレーム数
