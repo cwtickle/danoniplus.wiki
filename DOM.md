@@ -11,10 +11,11 @@ Dancing☆Onigiri(CW Edition)ソースでは、
 (関数で言うと、clearWindow()が同じことをやっています)  
 
 ## タイトル画面 (titleInit)
-![dom1](http://cw7.sakura.ne.jp/danoni/wiki/dom1.png)
+![dom1](http://cw7.sakura.ne.jp/danoni/wiki/dom1_1.png)
 
-ここでは基本、「divRoot」というオブジェクトしか出てきません。  
-特に記載はしていませんが、「divRoot」上にタイトル文字やボタンが乗っかってきます。 
+「divRoot」というオブジェクトの上に、タイトル・背景矢印・曲名があり、  
+その上に背景モーションが入ります。  
+ボタンを隠したい場合、その上のマスクモーションを使用します。 
 
 主なボタン  
 
@@ -63,7 +64,7 @@ Dancing☆Onigiri(CW Edition)ソースでは、
 画面としての位置づけは無いに等しいです。  
 
 ## メイン画面 (mainInit)
-![dom3](http://cw7.sakura.ne.jp/danoni/wiki/dom3_1.png)
+![dom3](http://cw7.sakura.ne.jp/danoni/wiki/dom3_2.png)
 
 画面内で最もDOMを使っている箇所です。  
 backSprite/mainSprite/infoSprite/judgeSprite/maskSpriteは上下関係があり、  
@@ -95,9 +96,9 @@ jは矢印番号、kはその矢印が何番目の矢印かを表します。
 ヒット時（押しっぱなし時）は開始矢印（本体）が隠れ、開始矢印（塗り）が白色に変化します。  
 
 ## 結果画面 (resultInit)
-![dom4](http://cw7.sakura.ne.jp/danoni/wiki/dom4.png)
+![dom4](http://cw7.sakura.ne.jp/danoni/wiki/dom4_1.png)
 
-設定・オプション画面と構成はほぼ同じです。  
+タイトル画面と構成はほぼ同じです。  
 
 主なボタン  
 
