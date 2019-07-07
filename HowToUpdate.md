@@ -44,6 +44,9 @@
 <img src="http://cw7.sakura.ne.jp/danoni/wiki/danoniReleaseB.png" width="600">
 
 ### Release上に表記される記号について
+- Dancing☆Onigiri (CW Edition)では、以下のように区分することで  
+変更内容がわかるように記述しています。  
+- 変更点については、関連するPull Request/Issueの番号をリンクしています。  
 
 |名称|概要|
 |----|----|
