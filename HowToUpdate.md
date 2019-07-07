@@ -9,8 +9,7 @@
 ## バージョンアップ方法（Gitを利用しない場合）
 2. [Releases](https://github.com/cwtickle/danoniplus/releases)へアクセスします。 
 
-<img src="http://cw7.sakura.ne.jp/danoni/wiki/danoniRelease1.png" width="600">
-<img src="http://cw7.sakura.ne.jp/danoni/wiki/danoniRelease2.png" width="600">
+<img src="http://cw7.sakura.ne.jp/danoni/wiki/danoniReleaseA.png" width="600">
 
 現在のバージョンから最新バージョンの間の赤枠の部分を確認します  
 （別ファイルになっている箇所が、更新箇所です）。   
@@ -42,7 +41,18 @@
 
 - また、変更内容からリンクされている部分には、Pull RequestやIssueへのリンクがあり、
 変更理由や背景を記録しています。  
-<img src="http://cw7.sakura.ne.jp/danoni/wiki/danoniRelease3.png" width="600">
+<img src="http://cw7.sakura.ne.jp/danoni/wiki/danoniReleaseB.png" width="600">
+
+### Release上に表記される記号について
+
+|名称|概要|
+|----|----|
+|:star: **New Features**|新機能について記述しています。|
+|:hammer_and_wrench: **Improvements**|新機能ではないが、コードの構成を見直した場合に記述します。|
+|:beetle: **Bug Fixes**|前バージョンの不具合を修正した場合に記述します。|
+|:notebook_with_decorative_cover: **Documentation**|今回の機能変更に関連するWikiなどのリンク先を記述します。|
+|:heart: **Contributors**|新機能の起案、不具合情報の提供、Pull Requestを行ったなど<br>今回のリリースにご協力いただいた方を掲載します。|
+|:four_leaf_clover: **Remarks**|今回の変更に関する詳細や注意点があれば、記述します。|
 
 ### バージョンアップしてもうまく動作しないとき
 - 上記の「現バージョンと最新バージョンとの差分を確認する方法」に記載の  
