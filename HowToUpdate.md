@@ -56,7 +56,7 @@
 
 ### バージョンアップしてもうまく動作しないとき
 - 上記の「現バージョンと最新バージョンとの差分を確認する方法」に記載の  
-「XX Commits」をクリックすると下記画面になります。  
+「v6.4.0 -> v6.5.0」もしくは「XX Commits」をクリックすると下記画面になります。  
 このとき、「XX files changed」と書かれた部分に着目してください。  
 <img src="http://cw7.sakura.ne.jp/danoni/wiki/danoniRelease4_2.png" width="600">
 
