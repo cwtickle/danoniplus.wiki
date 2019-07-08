@@ -40,6 +40,7 @@
 ただし`animation-duration`属性は自動で設定されるため、設定不要です。
 - 設定するkeyframesでは、必ず終了時(100％)に座標位置が元の位置(`translateX`, `translateY`がそれぞれ`0px`)になるようにして下さい。
 ```css
+/* motionDataで指定するCSSクラス */
 .toSpin {
     animation-name: spinY;
 }
