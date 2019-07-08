@@ -11,6 +11,9 @@ Dancing☆Onigiri (CW Edition)で使用しているローカルストレージ�
 |adjustment|0|作品別のAdjustmentの初期値|
 |volume|75|作品別のVolume(音量)の初期値|
 |highscores|7k-Normal:<br>{ii:700, shakin:20, matari:3, ...}<br>11k-Hard:<br>{ii:1100, shakin:15, matari:2, ...}|譜面別のハイスコア情報を判定数別とスコアに分けて格納。<br>キー数＋譜面名で区別しているため、<br>この組み合わせで重複が起こらないよう譜面名を決める必要がある|
+|reverseX|ON|keyExtraList指定キー(Xkey)におけるReverseの初期値|
+|keyCtrlX|37, 40, (38,0), 39, 83, 68, <br>70, 32, 74, 75, 76|keyExtraList指定キー(Xkey)におけるキーコンフィグの初期値|
+|keyCtrlPtnX|0|keyExtraList指定キー(Xkey)におけるベースとするキーコンフィグパターン|
 
 ### ハイスコア(highscores)詳細
 
