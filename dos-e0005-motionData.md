@@ -35,12 +35,22 @@
 |20～24|矢印グループ1～5|setColorで1～5番目に指定した矢印群を指定。|
 
 ### 指定するCSSクラスについて
-対応するCSSクラスをCSSファイル上に指定します。  
-animationに関する属性を設定したCSSクラスにします。  
+- 対応するCSSクラスをCSSファイル上に指定します。  
+- animationに関する属性を設定したCSSクラスにします。  
 ただし`animation-duration`属性は自動で設定されるため、設定不要です。
+- 設定するkeyframesでは、必ず終了時(100％)に座標位置が元の位置(`translateX`, `translateY`がそれぞれ`0px`)になるようにして下さい。
 ```css
 .toSpin {
     animation-name: spinY;
+}
+/* Y軸回転 */
+@keyframes spinY {
+	0% {
+		transform: rotateY(0deg);
+	}
+	100% {
+		transform: rotateY(360deg);
+	}
 }
 ```
 
