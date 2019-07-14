@@ -134,7 +134,7 @@ You can change the key assigned.
 The changed key is displayed in "yellow".
 Also, if "Data Save" is set to "ON" on the setting screen,
 From the next time, the set key configuration will be saved as a whole pattern.
-Saved keys are displayed in blue.)
+Saved keys are displayed in "blue".)
 
 ![21game-keyconfig1](https://cw7.sakura.ne.jp/danoni/wiki/21game-keyconfig1-1.png)
 
@@ -143,22 +143,31 @@ Saved keys are displayed in blue.)
 ### ConfigType
 キーコンフィグ対象の矢印群を切り替えます。  
 Dan★Oniでは、1つの矢印に2つ以上のキーを割り当てることが可能な場合があり、  
-この場合は左上の「ConfigType」を「Replaced」「ALL」にすることで変更が可能です。
+この場合は左上の「ConfigType」を「Replaced」「ALL」にすることで変更が可能です。  
+(Switches sequences for key configuration.
+DanOni may be able to assign more than one key per sequence,
+In this case, you can change it by setting "ConfigType" on the top left to "Replaced" or "ALL".)
 
 ### ColorType
 矢印色の配色パターンを変更できます。  
+(You can change the color scheme of the arrow color.)
 
 ### PtnChange (KeyConfigパターン変更)
 キーコンフィグの配列パターンを変更します。  
 「前回のキーコンフィグパターン」→「パターン1」(→「パターン2」→・・・)  
 の順に切り替わります。  
+(Change the array pattern of key configuration.
+"Previous key configuration pattern" → "pattern 1" (→ "pattern 2" → ...)
+It changes in order of.)
 
 ### Reset (KeyConfigのリセット)
 キーコンフィグのキー配列をデフォルトのキーパターンに戻します。  
+(Restore key configuration key layout to default key pattern.)
 
 ## Main / プレイ画面
 - Ready? が出た後にゲームが始まります。  
 ※ゲームによって、表示の仕方が異なる場合があります。
+(The game starts after "Ready?".)
 
 ![31game-main1](https://cw7.sakura.ne.jp/danoni/wiki/31game-main1.png)
 
@@ -168,5 +177,8 @@ Dan★Oniでは、1つの矢印に2つ以上のキーを割り当てることが
 - ゲームが終わると、結果画面へ移行します。  
 最終的な判定やランクが画面に表示されます。  
 「Tweet」ボタンを押すことでTwitterへ投稿も可能です。  
+(When the game is over, the screen shifts to the result screen.
+The final judgment or rank is displayed on the screen.
+You can post to Twitter by pressing the "Tweet" button.)
 
 ![41game-resultView1](https://cw7.sakura.ne.jp/danoni/wiki/41game-resultView1.png)
