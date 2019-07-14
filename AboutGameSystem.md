@@ -8,7 +8,7 @@
 ![01game-title](https://cw7.sakura.ne.jp/danoni/wiki/01game-title-1.png)
 
 ## Settings / 設定画面
-- 譜面(Difficulty)や矢印の流れる速度などを変更できます。 
+- 譜面(Difficulty)や矢印の流れる速度などを変更できます。  
 (You can change the charts (Difficulty) and the speed of the sequences.
  In DanOni, we call the sequences "arrows".)
 
@@ -29,7 +29,7 @@
 
 |種類|内容|
 |----|----|
-|OFF|変化なし|
+|OFF|変化なし<br>(Same speed from beginning to end)|
 |Boost|初めは初速、ステップゾーンに近づくにつれて速くなる<br>(Initially initial speed, faster as it gets closer to the step zone)|
 |Brake|初めは速く、ステップゾーンに近づくにつれて初速になる<br>(Initially fast, and becomes initial speed as it gets closer to the step zone)|
 
