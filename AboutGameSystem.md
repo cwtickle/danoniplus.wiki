@@ -108,7 +108,7 @@ The greater the number of sequences, the smaller the amount of recovery and dama
 
 ### Fadein (フェードイン)
 譜面を途中から再生します。  
-途中から開始した場合は**ハイスコアを保存しません。**
+途中から開始した場合は**ハイスコアを保存しません。**  
 (Play the music from the middle.
 High score is not saved if you start from the middle.)
 
@@ -129,6 +129,12 @@ High score is not saved if you start from the middle.)
 - また、設定画面で「Data Save」を「ON」にしていれば、  
 次回以降、設定したキーコンフィグをパターンとして丸ごと保存します。  
 保存したキーは青色で表示されます。  
+(By pressing the corresponding key while the screen is displayed,
+You can change the key assigned.
+The changed key is displayed in "yellow".
+Also, if "Data Save" is set to "ON" on the setting screen,
+From the next time, the set key configuration will be saved as a whole pattern.
+Saved keys are displayed in blue.)
 
 ![21game-keyconfig1](https://cw7.sakura.ne.jp/danoni/wiki/21game-keyconfig1-1.png)
 
