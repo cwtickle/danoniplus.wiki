@@ -16,16 +16,16 @@
 
 ### Difficulty (譜面)
 譜面が複数あれば、変更することができます。  
-(You can set the charts if the works have multiple charts.)
+(Set the charts if the works have multiple charts.)
 
 ### Speed (速度)
 1x から 10x の間で矢印の流れる速度を変更できます。  
 ※譜面により、これ以上(以下)の速度で矢印が流れてくる場合があります。  
-(You can set the speed of the sequences between 1x and 10x.)
+(Set the speed of the sequences between 1x and 10x.)
 
 ### Motion (矢印の流れるモーションの変化)
 矢印の速度を一定ではなく、変動させるモーションをつけるか設定します。  
-(You can set the motion of sequences to make it faster or slower on the way.)
+(Set the motion of sequences to make it faster or slower on the way.)
 
 |種類|内容|
 |----|----|
@@ -35,73 +35,90 @@
 
 ### Reverse (矢印の流れる向き)
 矢印の流れる向きを設定します。  
-(You can set the flow direction of the sequences.)
+(Set the flow direction of the sequences.)
 
 |種類|内容|
 |----|----|
-|OFF|下から上へ流れます。<br>（両方にステップゾーンがある場合は一部上から下へも流れます）|
-|ON|上から下へ流れます。<br>両方にステップゾーンがある場合は、OFFの状態に対してそれぞれ逆になります。|
+|OFF|下から上へ流れます。<br>両方にステップゾーンがある場合は一部上から下へも流れます。<br>(Generally, it flows from bottom to top.)|
+|ON|上から下へ流れます。<br>両方にステップゾーンがある場合は、OFFの状態に対してそれぞれ逆になります。<br>(Generally, it flows from  top to bottom.)|
 
 ### Shuffle (ミラー、ランダム)
 譜面を左右反転したり、ランダムにします。  
-ランダムにした場合は別譜面扱いとなり、**ハイスコアは保存されません。**
+ランダムにした場合は別譜面扱いとなり、**ハイスコアは保存されません。**  
+(Flip the sequences left or right or make it random.
+If you make it random, it will be treated as another sequences, and the high score will not be saved.)
 
 |種類|内容|
 |----|----|
 |OFF|変化なし|
-|Mirror|譜面をグループレーンごとに左右反転する。|
-|Random|譜面をグループレーンごとにランダムに再配置する。|
-|Random+|譜面をグループに関係なくレーンごとにランダムに再配置する。|
-|S-Random|譜面をグループごとに矢印個別にランダムに再配置する。|
-|S-Random+|譜面をグループに関係なく矢印個別にランダムに再配置する。|
+|Mirror|譜面をグループレーンごとに左右反転する。<br>(Flip the sequences horizontally for each group lane.)|
+|Random|譜面をグループレーンごとにランダムに再配置する。<br>(Rearrange the sequences randomly for each group lane.)|
+|Random+|譜面をグループに関係なくレーンごとにランダムに再配置する。<br>(Rearrange the sequences randomly for each lane regardless of the group.)|
+|S-Random|譜面をグループごとに矢印個別にランダムに再配置する。<br>(Arrange the sequences randomly for each group by arrows.)|
+|S-Random+|譜面をグループに関係なく矢印個別にランダムに再配置する。<br>(Arrange the sequences randomly regardless of the groups and arrows individually.)|
 
 ### AutoPlay (オートプレイ)
 オートプレイにするかどうかを設定します。  
-オートプレイ時は**ハイスコアを保存しません。**
+オートプレイ時は**ハイスコアを保存しません。**  
+(Set whether to play auto play.
+High score is not saved during auto play.)
 
 ### Gauge (ライフゲージ設定)
 クリア条件を設定します。  
 Dancing☆Onigiri (CW Edition)の場合、  
 クリア条件設定は譜面により大きくライフ制ゲージ・ノルマ制ゲージに分かれます。  
 詳細は下記の通りです。  
+(Set the clear condition. The details are as follows.)
 
-■ ライフ制ゲージ（回復・ダメージ固定）
+■ ライフ制ゲージ（回復・ダメージ固定） / Life-Left Mode
 - プレイ終了までにライフゲージが1でも残っていたらクリアです。  
 ライフゲージが0になった場合、途中終了します。  
 回復・ダメージ量は矢印数によらず固定です。  
+(It is clear if there is **one** life gauge left by the end of play.
+If the life gauge reaches 0, it will stop prematurely.
+The amount of recovery and damage is fixed regardless of the number of sequences.)
 
 |種類|概要|
 |----|----|
-|Original|回復・ダメージ量固定のデフォルトゲージです。|
-|Light|Originalと同じですが、Originalよりも回復量が大きくなっています。|
-|NoRecovery|ゲージが最初からMAXの状態で開始しますが、回復しません。|
-|SuddenDeath|1ミス(ウワァン/イクナイ)で終了するモードです。|
+|Original|回復・ダメージ量固定のデフォルトゲージです。<br>(Default)|
+|Light|Originalと同じですが、Originalよりも回復量が大きくなっています。<br>(Same as Original, but with greater recovery than Original)|
+|NoRecovery|ゲージが最初からMAXの状態で開始しますが、回復しません。<br>(The gauge starts from the beginning in the state of MAX but does not recover.)|
+|SuddenDeath|1ミス(ウワァン/イクナイ)で終了するモードです。<br>(It is a mode to end with 1 mistake.)|
 
-■ ノルマ制ゲージ（回復・ダメージ変動）
+■ ノルマ制ゲージ（回復・ダメージ変動） / Norm Mode
 - プレイ終了時、ライフゲージがノルマに達している必要があります。  
 ノルマが0の場合は、ライフ制ゲージと同じです。  
 回復・ダメージ量は矢印数に応じて変動します。（SuddenDeathを除く）  
 矢印数が多くなると、回復・ダメージ量の幅は小さくなります。  
+(At the end of play, the life gauge needs to reach the norm.
+If the norm is 0, it is the same as a "Life-Left Mode".
+The amount of recovery and damage changes according to the number of sequences. (Except SuddenDeath)
+The greater the number of sequences, the smaller the amount of recovery and damage.)
 
 |種類|概要|
 |----|----|
-|Normal|ノルマ制ゲージが指定された場合のデフォルトゲージです。<br>目標ノルマ到達でクリアです。|
-|Easy|Normalと同じですが、Normalよりも回復量が大きくなっています。|
-|Hard|ゲージが最初からMAXの状態で開始しますが、回復量が微小でダメージ量が大きいモードです。<br>最後までゲージが残っていればクリアです。|
-|SuddenDeath|1ミス(ウワァン/イクナイ)で終了するモードです。|
+|Normal|ノルマ制ゲージが指定された場合のデフォルトゲージです。<br>目標ノルマ到達でクリアです。<br>(It is clear by reaching the target quota at the end of the play.)|
+|Easy|Normalと同じですが、Normalよりも回復量が大きくなっています。<br>(Same as Normal, but with greater recovery than Normal)|
+|Hard|ゲージが最初からMAXの状態で開始しますが、回復量が微小でダメージ量が大きいモードです。<br>最後までゲージが残っていればクリアです。<br>(The gauge starts from the beginning in the state of MAX, but it is a mode with a small amount of recovery and a large amount of damage. It is clear if the gauge remains to the end.)|
+|SuddenDeath|1ミス(ウワァン/イクナイ)で終了するモードです。<br>(It is a mode to end with 1 mistake.)|
 
 ### Adjustment (タイミング調整)
-タイミングにズレを感じる場合、数値を変えることでズレを直すことができます。
+タイミングにズレを感じる場合、数値を変えることでズレを直すことができます。  
+(If you feel a gap in timing, you can correct the gap by changing the value.)
 
 ### Fadein (フェードイン)
 譜面を途中から再生します。  
 途中から開始した場合は**ハイスコアを保存しません。**
+(Play the music from the middle.
+High score is not saved if you start from the middle.)
 
 ### Volume (音量)
-ゲーム内の音量を設定します。
+ゲーム内の音量を設定します。  
+(Set the in-game volume.)
 
 ## Display Settings / 画面の見え方
-- プレイ画面上に存在するものの表示／非表示を切り替えます。
+- プレイ画面上に存在するものの表示／非表示を切り替えます。  
+(Switch between showing and hiding what exists on the play screen.)
 
 ![12game-setting2](https://cw7.sakura.ne.jp/danoni/wiki/12game-setting2-1.png)
 
