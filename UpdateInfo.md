@@ -68,3 +68,15 @@
 [musicTitle](dos-h0001-musicTitle) / [titlesize](dos-h0030-titlesize) /  [titlelineheight](dos-h0034-titlelineheight) / 
 [startFrame](dos-h0005-startFrame) )
 - 譜面データによる画面効果 ( [acolor/color_data](dos-e0002-colorData) / [word_data](dos-e0003-wordData) )
+
+## ⭐️ v1.x -> v2.x
+- 譜面データの外部ファイル化に対応
+- ロード画面の実装
+- オンライン時にWebAudioAPIで楽曲を再生するように変更 
+- 譜面ヘッダーで曲の再生速度を指定できる機能を追加
+- 譜面ヘッダーにて、譜面別に（製作者側が）タイミング調整できるように変更
+- タイトル文字のフォント設定に対応
+
+### 📔 Documentation
+- 譜面ヘッダー仕様 ( [adjustment](dos-h0009-adjustment) / [playbackRate](dos-h0010-playbackRate) )
+- [譜面の作成概要](HowToMake)
