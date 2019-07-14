@@ -13,7 +13,7 @@
 - ダミー矢印・フリーズアロー機能の実装
 - 配点と最大スコアを変数化し、danoni_custom/setting.jsから変更できるように対応
 - リバース用背景・マスクモーション(backRev_data, maskRev_data)の実装
-- リバースモーション(backresult_data, maskresult_data)の実装
+- リザルトモーション(backresult_data, maskresult_data)の実装
 - タイトルに対してマスクモーション(masktitle_data)を実装
 - ライフ上限値の設定を追加
 - ライフ制ゲージ (Original, Light, NoRecovery)の設定を譜面ヘッダーから設定できるように変更
