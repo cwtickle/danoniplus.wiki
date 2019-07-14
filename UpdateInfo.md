@@ -16,7 +16,7 @@
 - リバースモーション(backresult_data, maskresult_data)の実装
 - タイトルに対してマスクモーション(masktitle_data)を実装
 - ライフ上限値の設定を追加
-- ライフ制ゲージ（Original, Light, NoRecovery）の設定を譜面ヘッダーから設定できるように変更
+- ライフ制ゲージ (Original, Light, NoRecovery)の設定を譜面ヘッダーから設定できるように変更
 
 ### 📔 Documentation
 - 譜面ヘッダー仕様 ( [dummyId](dos-h0042-dummyId) / [maxLifeVal](dos-h0045-maxLifeVal) / [gaugeOriginal / gaugeLight / gaugeNoRecovery](dos-h0022-gaugeX) )
