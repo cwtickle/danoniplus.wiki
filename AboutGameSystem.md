@@ -1,4 +1,4 @@
-# ゲーム画面の説明
+# ゲーム画面の説明 (About Game System)
 
 ## GameTitle / ゲームタイトル
 - Click Here!! を押してゲームをスタートします。  
@@ -166,7 +166,7 @@ It changes in order of.)
 
 ## Main / プレイ画面
 - Ready? が出た後にゲームが始まります。  
-※ゲームによって、表示の仕方が異なる場合があります。
+※ゲームによって、表示の仕方が異なる場合があります。  
 (The game starts after "Ready?".)
 
 ![31game-main1](https://cw7.sakura.ne.jp/danoni/wiki/31game-main1.png)
