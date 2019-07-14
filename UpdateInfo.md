@@ -52,3 +52,19 @@
 - [ローカルストレージ仕様](LocalStorage)
 - 譜面ヘッダー仕様 ( [musicUrl](dos-h0011-musicUrl) / [musicNo](dos-h0012-musicNo) / [transKeyUse](dos-h0024-transKeyUse) )
 - 譜面データによる画面効果 ( [mask_data / backtitle_data](dos-e0004-animationData) )
+
+## ⭐️ v2.x -> v3.x
+- 製作者別設定ファイルを追加
+- Shuffle機能（Mirror, Randomなど）を追加
+- 曲名タイトル（デフォルト）の複数行、モーション、グラデーション対応
+- 速度変化、色変化、歌詞表示のセット毎改行区切りに対応
+- 譜面ヘッダー「startFrame」について、譜面毎に設定できるように変更
+- キーコンフィグ画面で作品毎の矢印色ではない、  
+共通デフォルト色を指定できるように変更 (ColorTypeの追加)
+
+### 📔 Documentation
+- [ソースの構成](AboutSource)
+- 譜面ヘッダー仕様 ( [motionUse / shuffleUse / autoPlayUse / gaugeUse](dos-h0035-settingUse) /   
+[musicTitle](dos-h0001-musicTitle) / [titlesize](dos-h0030-titlesize) /  [titlelineheight](dos-h0034-titlelineheight) / 
+[startFrame](dos-h0005-startFrame) )
+- 譜面データによる画面効果 ( [acolor/color_data](dos-e0002-colorData) / [word_data](dos-e0003-wordData) )
