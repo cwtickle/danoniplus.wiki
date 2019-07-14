@@ -3,32 +3,39 @@
 ## GameTitle / ゲームタイトル
 - Click Here!! を押してゲームをスタートします。  
 ※作品により、画面の見た目が異なる場合があります。  
+(Press Click Here !! to start the game.)
 
 ![01game-title](https://cw7.sakura.ne.jp/danoni/wiki/01game-title-1.png)
 
 ## Settings / 設定画面
-- 譜面(Difficulty)や矢印の流れる速度などを変更できます。  
+- 譜面(Difficulty)や矢印の流れる速度などを変更できます。 
+(You can change the charts (Difficulty) and the speed of the sequences.
+ In DanOni, we call the sequences "arrows".)
 
 ![11game-setting1](https://cw7.sakura.ne.jp/danoni/wiki/11game-setting1-1.png)
 
 ### Difficulty (譜面)
-譜面が複数あれば、変更することができます。
+譜面が複数あれば、変更することができます。  
+(You can set the charts if the works have multiple charts.)
 
 ### Speed (速度)
 1x から 10x の間で矢印の流れる速度を変更できます。  
-※譜面により、これ以上(以下)の速度で矢印が流れてくる場合があります。
+※譜面により、これ以上(以下)の速度で矢印が流れてくる場合があります。  
+(You can set the speed of the sequences between 1x and 10x.)
 
 ### Motion (矢印の流れるモーションの変化)
-矢印の速度を一定ではなく、変動させるモーションをつけるか設定します。
+矢印の速度を一定ではなく、変動させるモーションをつけるか設定します。  
+(You can set the motion of sequences to make it faster or slower on the way.)
 
 |種類|内容|
 |----|----|
 |OFF|変化なし|
-|Boost|初めは初速、ステップゾーンに近づくにつれて速くなる|
-|Brake|初めは速く、ステップゾーンに近づくにつれて初速になる|
+|Boost|初めは初速、ステップゾーンに近づくにつれて速くなる<br>(Initially initial speed, faster as it gets closer to the step zone)|
+|Brake|初めは速く、ステップゾーンに近づくにつれて初速になる<br>(Initially fast, and becomes initial speed as it gets closer to the step zone)|
 
 ### Reverse (矢印の流れる向き)
-矢印の流れる向きを設定します。
+矢印の流れる向きを設定します。  
+(You can set the flow direction of the sequences.)
 
 |種類|内容|
 |----|----|
