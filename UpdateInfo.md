@@ -53,5 +53,5 @@
 
 ### 📔 Documentation
 - [ローカルストレージ仕様](LocalStorage)
-- 譜面ヘッダー仕様 ( [transKeyUse](dos-h0024-transKeyUse) / [musicUrl](dos-h0011-musicUrl) / [musicNo](dos-h0012-musicNo) )
+- 譜面ヘッダー仕様 ( [musicUrl](dos-h0011-musicUrl) / [musicNo](dos-h0012-musicNo) / [transKeyUse](dos-h0024-transKeyUse) )
 - 譜面データによる画面効果 ( [mask_data / backtitle_data](dos-e0004-animationData) )
