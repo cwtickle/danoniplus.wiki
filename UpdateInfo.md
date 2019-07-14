@@ -1,0 +1,44 @@
+# 更新情報 (UpdateInfo)
+- 新機能を中心にまとめています。
+- 最新の情報は[Release](../../releases)をご覧ください。
+- アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
+
+## ⭐️ v6.x -> v7.x
+- 矢印・フリーズアローにCSSモーション機能を実装
+
+### 📔 Documentation
+- 譜面データによる画面効果 ( [矢印・フリーズアローモーション](dos-e0005-motionData) )
+
+## ⭐️ v5.x -> v6.x
+- ダミー矢印・フリーズアロー機能の実装
+- 配点と最大スコアを変数化し、danoni_custom/setting.jsから変更できるように対応
+- リバース用背景・マスクモーション(backRev_data, maskRev_data)の実装
+- リバースモーション(backresult_data, maskresult_data)の実装
+- タイトルに対してマスクモーション(masktitle_data)を実装
+- ライフ上限値の設定を追加
+- ライフ制ゲージ（Original, Light, NoRecovery）の設定を譜面ヘッダーから設定できるように変更
+
+### 📔 Documentation
+- 譜面ヘッダー仕様 ( [dummyId](dos-h0042-dummyId) / [maxLifeVal](dos-h0045-maxLifeVal) / [gaugeOriginal / gaugeLight / gaugeNoRecovery](dos-h0022-gaugeX) )
+- 譜面データによる画面効果 ( [back_data / mask_data](dos-e0004-animationData) )
+
+## ⭐️ v4.x -> v5.x
+- タイトル（デフォルト）の行別グラデーションに対応
+- 縦方向のスケーリングに対応
+- 最低・最高速度、譜面変更ボタン(setDifficulty)に対してカスタム関数を追加
+- 歌詞表示(word_data)の複数階層化に対応
+- 歌詞フェードイン・アウトの時間の可変対応
+- フリーズアロー開始判定の実装
+- 見かけフレーム数(g_scoreObj.baseFrame)の実装
+- 譜面データのURIデコードに対応
+- 譜面データの&区切り可否の切替機能を追加
+- 特殊キーの折り返し位置（下段終了位置）を指定できるように変更
+- フリーズアローの許容フレームを譜面ヘッダーから指定できるように変更
+- キー毎にタイトルバック、リトライ用ショートカットキーの指定を行えるように変更
+- 通常矢印の内側を塗りつぶす機能を追加
+
+### 📔 Documentation
+- 譜面ヘッダー仕様 ( [titlegrd](dos-h0032-titlegrd) / [minSpeed](dos-h0015-minSpeed) / [maxSpeed](dos-h0016-maxSpeed) / [frzStartjdgUse](dos-h0037-frzStartjdgUse) / [frzAttempt](dos-h0038-frzAttempt) / [keyRetry](dos-h0039-keyRetry) / [keyTitleBack](dos-h0040-keyTitleBack) )
+- 譜面データによる画面効果 ( [word_data](dos-e0003-wordData) )
+- [キーの仕様について](keys)
+
