@@ -12,7 +12,7 @@
 * [譜面データによる画面効果](dos_effect) [:pencil:](dos_effect/_edit)
 * [キーの仕様について](keys) [:pencil:](keys/_edit)  
 * [ソースの構成](AboutSource) [:pencil:](AboutSource/_edit)
-* [ソースのバージョンアップ](HowToUpdate) [:pencil:](HowToUpdate/_edit)
+* [本体のバージョンアップ](HowToUpdate) [:pencil:](HowToUpdate/_edit)
 
 ## Customize
 * [オブジェクトリファレンス](varReference) [:pencil:](varReference/_edit)
