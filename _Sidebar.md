@@ -13,6 +13,7 @@
 * [キーの仕様について](keys) [:pencil:](keys/_edit)  
 * [ソースの構成](AboutSource) [:pencil:](AboutSource/_edit)
 * [本体のバージョンアップ](HowToUpdate) [:pencil:](HowToUpdate/_edit)
+* [アップグレードガイド](MigrationGuide) [:pencil:](MigrationGuide/_edit)
 
 ## Customize
 * [オブジェクトリファレンス](varReference) [:pencil:](varReference/_edit)
