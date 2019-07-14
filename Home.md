@@ -10,6 +10,12 @@ Dancing☆Onigiri(通称ダンおに)とは、
 現状公開されている、ParaFla!ソースで作成した作品の後継、  
 置き換え先の受け皿として作成しています。  
 
+Dancing☆Onigiri (commonly called Dan Oni) is a rhythm game   
+using a keyboard with working a browser.  
+Many works have been published since O-Toro published as Flash source in 2003.  
+
+The source published here is its HTML5 version.  
+
 ### Dancing☆Onigiriとその派生作品について
 [Dancing☆Onigiri と多鍵について (多鍵祭'19のページへリンクします)](https://cw7.sakura.ne.jp/event/nfes19/keys.html)
 
