@@ -14,6 +14,7 @@
 * [ソースの構成](AboutSource) [:pencil:](AboutSource/_edit)
 * [本体のバージョンアップ](HowToUpdate) [:pencil:](HowToUpdate/_edit)
 * [アップグレードガイド](MigrationGuide) [:pencil:](MigrationGuide/_edit)
+* [更新情報概要](UpdateInfo) [:pencil:](UpdateInfo/_edit)
 
 ## Customize
 * [オブジェクトリファレンス](varReference) [:pencil:](varReference/_edit)
