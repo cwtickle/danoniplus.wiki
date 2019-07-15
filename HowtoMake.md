@@ -150,3 +150,26 @@ function externalDosInit() {   /* 必須行 */
   `;                           /* 必須行 */
 }                              /* 必須行 */
 ```
+
+### (補足)FUJIさんエディターを使って外部譜面ファイルを作成する場合
+- 以下のように設定しておくことで、テキストファイルへ直接譜面データを出力できます。
+
+#### ヘッダ部
+```javascript
+function externalDosInit() {
+  g_externalDos = `
+
+|musicTitle=(曲名),(アーティスト名),http://www.google.co.jp/|
+|difData=5,Normal,3.5$5,Hard,3.5|
+|setColor=#99ffff,#ffff33,#ffffff,#ff0066,#ff9966|
+|frzColor=#66ffff,#6666ff,#ffff66,#ffff66|
+|startFrame=0|
+|musicUrl=nosound.mp3|
+```
+#### フッタ部
+- 後ろに `&tuning=NAME`が入るため、jsエラーを防ぐために最後に `//`を入れます。
+```javascript
+|
+`;
+}//
+```
