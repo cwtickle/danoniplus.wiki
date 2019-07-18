@@ -5,6 +5,8 @@
 
 ## ⭐️ v6.x -> v7.x
 - 矢印・フリーズアローにCSSモーション機能を実装
+- フリーズアローヒット時の個別色変化のタイミングを変更
+- デフォルトで選択状態にする譜面をURLで指定できる機能を実装
 
 ### 📔 Documentation
 - 譜面データによる画面効果 ( [矢印・フリーズアローモーション](dos-e0005-motionData) )
@@ -17,10 +19,12 @@
 - タイトルに対してマスクモーション(masktitle_data)を実装
 - ライフ上限値の設定を追加
 - ライフ制ゲージ (Original, Light, NoRecovery)の設定を譜面ヘッダーから設定できるように変更
+- 特殊キー(keyExtraList指定キー)に対してリバース、キーコンフィグ保存に対応
 
 ### 📔 Documentation
 - 譜面ヘッダー仕様 ( [dummyId](dos-h0042-dummyId) / [maxLifeVal](dos-h0045-maxLifeVal) / [gaugeOriginal / gaugeLight / gaugeNoRecovery](dos-h0022-gaugeX) )
 - 譜面データによる画面効果 ( [back_data / mask_data](dos-e0004-animationData) )
+- [ローカルストレージ仕様](LocalStorage)
 
 ## ⭐️ v4.x -> v5.x
 - タイトル（デフォルト）の行別グラデーションに対応
