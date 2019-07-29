@@ -4,10 +4,19 @@
 ### 使い方
 ```
 |preloadImages=myimage.png,myImage2.png,../img/otherfile.jpg|
+|preloadImages=file*.png@4|     // -> file1.png ~ file4.png
+|preloadImages=file*.png@2-9|   // -> file2.png ~ file9.png
+|preloadImages=file*.png@5-10|     // -> file05.png ~ file10.png
+|preloadImages=file*.png@01-08|     // -> file01.png ~ file08.png
 ```
 ### 説明
-プリロードしたい画像をカンマ区切りで指定します。相対パスも可。  
+- プリロードしたい画像をカンマ区切りで指定します。相対パスも可。  
+- アスタリスク（＊）とアットマーク（@）の利用により、複数ファイルのまとめ指定が可能です。  
+`ファイル名*.拡張子@[開始番号-]終了番号`の形で指定すると、  
+アスタリスク（＊）の部分が範囲指定した数字に置き換えられます。
 
 ### バージョン履歴
+- [v7.5.0](../releases/tag/v7.5.0)
+  - 連番指定により、複数ファイルのまとめ記述に対応
 - [v1.0.0 (v0.67.1)](../releases/tag/v1.0.1)
   - 初回実装
