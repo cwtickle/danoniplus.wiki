@@ -11,5 +11,7 @@
 [Google Fonts](https://fonts.google.com/)などのWebフォントを指定することをおススメします。  
 
 ### バージョン履歴
-- [v1.12.0](../releases/tag/v1.12.0)
-  - 初回実装
+
+|Version|変更内容|
+|----|----|
+|[v1.12.0](../releases/tag/v1.12.0)|初回実装|

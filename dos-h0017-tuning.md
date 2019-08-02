@@ -33,5 +33,7 @@ if (g_headerObj.creatorUrl === location.href) {
 ```
 
 ### バージョン履歴
-- [v1.0.0](../releases/tag/v1.0.1)
-  - 初回実装
+
+|Version|変更内容|
+|----|----|
+|[v1.0.0<br>(v0.40.0)](../releases/tag/v1.0.1)|初回実装|

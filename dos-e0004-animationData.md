@@ -107,14 +107,11 @@ back_data, mask_dataはメイン画面用のため、譜面別にデータを持
 |5|LoopCondition|2|[jump]のみ指定。<br>ここで指定した回数分のループが終わっていれば、4で指定したフレームへ移動します。|
 
 ### バージョン履歴
-- [v6.3.0](../releases/tag/v6.3.0)
-  - タイトルモーション(masktitle_data), リザルトモーション(backresult_data, maskresult_data)を実装
-  - リバース用背景・マスクモーション(backRev_data, maskRev_data)の実装
-- [v4.7.0](../releases/tag/v4.7.0)
-  - タイトルモーション(backtitle_data)に対してループ・フレームジャンプを実装
-- [v4.4.0](../releases/tag/v4.4.0)
-  - タイトルモーション(backtitle_data)を実装
-- [v4.2.0](../releases/tag/v4.2.0)
-  - マスク表示(mask_data)を実装
-- [v1.0.0 (v0.67.0)](../releases/tag/v1.0.1)
-  - 背景表示(back_data) 初回実装
+
+|Version|変更内容|
+|----|----|
+|[v6.3.0](../releases/tag/v6.3.0)|・タイトルモーション(masktitle_data), <br>　リザルトモーション(backresult_data, maskresult_data)を実装<br>・リバース用背景・マスクモーション(backRev_data, maskRev_data)の実装|
+|[v4.7.0](../releases/tag/v4.7.0)|・タイトルモーション(backtitle_data)に対して<br>　ループ・フレームジャンプを実装|
+|[v4.4.0](../releases/tag/v4.4.0)|・タイトルモーション(backtitle_data)を実装|
+|[v4.2.0](../releases/tag/v4.2.0)|・マスク表示(mask_data)を実装|
+|[v1.0.0<br>(v0.67.0)](../releases/tag/v1.0.1)|背景表示(back_data) 初回実装|
