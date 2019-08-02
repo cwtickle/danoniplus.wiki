@@ -114,4 +114,4 @@ back_data, mask_dataはメイン画面用のため、譜面別にデータを持
 |[v4.7.0](../releases/tag/v4.7.0)|・タイトルモーション(backtitle_data)に対して<br>　ループ・フレームジャンプを実装|
 |[v4.4.0](../releases/tag/v4.4.0)|・タイトルモーション(backtitle_data)を実装|
 |[v4.2.0](../releases/tag/v4.2.0)|・マスク表示(mask_data)を実装|
-|[v1.0.0<br>(v0.67.0)](../releases/tag/v1.0.1)|背景表示(back_data) 初回実装|
+|[v1.0.0<br>(v0.67.0)](../releases/tag/v1.0.1)|・背景表示(back_data) 初回実装|
