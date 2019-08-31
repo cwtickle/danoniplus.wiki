@@ -27,8 +27,6 @@ ParaFla版をベースとしているため、ほとんどの項目はそのま�
 - [settingUse](dos-h0035-settingUse) [:pencil:](dos-h0035-settingUse/_edit) 設定項目の利用有無
 - [transKeyUse](dos-h0024-transKeyUse) [:pencil:](dos-h0024-transKeyUse/_edit) 別キーモードの利用有無
 - [customFont](dos-h0020-customFont) [:pencil:](dos-h0020-customFont/_edit) 画面全般のフォント
-- [masktitleButton](dos-h0043-masktitleButton) [:pencil:](dos-h0043-masktitleButton/_edit) タイトル画面上のボタン群の有効/無効設定
-- [maskresultButton](dos-h0044-maskresultButton) [:pencil:](dos-h0044-maskresultButton/_edit) リザルト画面上のボタン群の有効/無効設定
 - [colorDataType](dos-h0046-colorDataType) [:pencil:](dos-h0046-colorDataType/_edit) 色変化の過去互換設定
 - [colorCdPaddingUse](dos-h0047-colorCdPaddingUse) [:pencil:](dos-h0047-colorCdPaddingUse/_edit) 初期矢印色/フリーズアロー色のゼロパディング有無設定
 
@@ -44,6 +42,11 @@ ParaFla版をベースとしているため、ほとんどの項目はそのま�
 - [finishView](dos-h0023-finishView) [:pencil:](dos-h0023-finishView/_edit) フルコンボ演出の有無
 - [keyRetry](dos-h0039-keyRetry) [:pencil:](dos-h0039-keyRetry/_edit) リトライを行うショートカットキーのキーコード
 - [keyTitleBack](dos-h0040-keyTitleBack) [:pencil:](dos-h0040-keyTitleBack/_edit) タイトルバックを行うショートカットキーのキーコード
+
+## ⚓️ タイトル・結果画面の初期設定
+- [masktitleButton](dos-h0043-masktitleButton) [:pencil:](dos-h0043-masktitleButton/_edit) タイトル画面上のボタン群の有効/無効設定
+- [maskresultButton](dos-h0044-maskresultButton) [:pencil:](dos-h0044-maskresultButton/_edit) リザルト画面上のボタン群の有効/無効設定
+- [resultMotionSet](dos-h0048-resultMotionSet) [:pencil:](dos-h0048-resultMotionSet/_edit) リザルトモーションのON/OFF設定
 
 ## 🏙 カスタムデータの取込
 - [customjs](dos-h0019-customjs) [:pencil:](dos-h0019-customjs/_edit) カスタムjsファイルの指定
