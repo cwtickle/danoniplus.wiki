@@ -35,8 +35,9 @@ function musicInit(){
 ※フォルダの名前は後述の「musicFolder」変数にて変更が可能です。  
 
 （補足）base64変換ができるサイト・ソフト  
-https://tool-taro.com/base64_encode_binary/  
-https://www.vector.co.jp/soft/win95/util/se128122.html  
+- [ダンおに曲データjs化ツール](https://suzme.github.io/danoni-base64/)  ( [GitHub](https://github.com/suzme/danoni-base64) )  
+- https://tool-taro.com/base64_encode_binary/  
+- https://www.vector.co.jp/soft/win95/util/se128122.html  
 
 ### 補足
 ver4.0.0以降、"$"区切りで複数曲指定できるようになりました。  
