@@ -47,7 +47,9 @@ back_data, mask_dataはメイン画面用のため、譜面別にデータを持
 |タイトル|backtitle_data|masktitle_data|
 |メイン(通常)|back_data, <br>back2_data, <br>...|mask_data, <br>mask2_data, <br>...|
 |メイン(リバース)|backRev_data, <br>backRev2_data, <br>...|maskRev_data, <br>maskRev2_data, <br>...|
-|リザルト|backresult_data|maskresult_data|
+|リザルト(クリア時)|backresult_data|maskresult_data|
+|リザルト(途中終了時)|backfailedS_data|maskfailedS_data|
+|リザルト(ノルマ失敗時)|backfailedB_data|maskfailedB_data|
 
 1行1セット。他と異なり、改行区切りです。  
 それぞれはカンマ区切りで、最初の2つ以外は省略が可能です。  
