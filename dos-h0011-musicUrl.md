@@ -36,6 +36,7 @@ function musicInit(){
 
 （補足）base64変換ができるサイト・ソフト  
 - [ダンおに曲データjs化ツール](https://suzme.github.io/danoni-base64/)  ( [GitHub](https://github.com/suzme/danoni-base64) )  
+  - 音楽データを上記の指定フォーマットに変換し、そのまま使うことができます。
 - https://tool-taro.com/base64_encode_binary/  
 - https://www.vector.co.jp/soft/win95/util/se128122.html  
 
