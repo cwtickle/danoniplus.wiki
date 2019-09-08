@@ -10,6 +10,10 @@
 - 速度変化表記 (speed_data/change) の統一
 - ステップゾーン(下)位置を変更できる設定を追加
 
+### 📔 Documentation
+- 譜面データによる画面効果 ( [back_data / mask_data](dos-e0004-animationData) / [speed_data/change / boost_data](dos-e0001-speedData) )
+- 譜面ヘッダー仕様 ( [fadeFrame](dos-h0008-fadeFrame) / [stepYR](dos-h0049-stepYR) )
+
 ## ⭐️ v6.x -> v7.x
 - 矢印・フリーズアローにCSSモーション機能を実装
 - フリーズアローヒット時の個別色変化のタイミングを変更
@@ -26,6 +30,7 @@
 
 ### 📔 Documentation
 - 譜面データによる画面効果 ( [矢印・フリーズアローモーション](dos-e0005-motionData) / [back_data / mask_data](dos-e0004-animationData) )
+- 譜面ヘッダー仕様 ( [colorDataType](dos-h0046-colorDataType) / [colorCdPaddingUse](dos-h0047-colorCdPaddingUse) / [resultMotionSet](dos-h0048-resultMotionSet) )
 
 ## ⭐️ v5.x -> v6.x
 - ダミー矢印・フリーズアロー機能の実装
