@@ -47,9 +47,9 @@ back_data, mask_dataはメイン画面用のため、譜面別にデータを持
 |タイトル|backtitle_data|masktitle_data|
 |メイン(通常)|back_data, <br>back2_data, <br>...|mask_data, <br>mask2_data, <br>...|
 |メイン(リバース)|backRev_data, <br>backRev2_data, <br>...|maskRev_data, <br>maskRev2_data, <br>...|
-|リザルト(クリア時)|backresult_data|maskresult_data|
-|リザルト(途中終了時)|backfailedS_data|maskfailedS_data|
-|リザルト(ノルマ失敗時)|backfailedB_data|maskfailedB_data|
+|リザルト(クリア時)|backresult_data<br>backresult2_data<br>...|maskresult_data<br>maskresult2_data<br>...|
+|リザルト(途中終了時)|backfailedS_data<br>backfailedS2_data<br>...|maskfailedS_data<br>maskfailedS2_data<br>...|
+|リザルト(ノルマ失敗時)|backfailedB_data<br>backfailedB2_data<br>...|maskfailedB_data<br>maskfailedB2_data<br>...|
 
 1行1セット。他と異なり、改行区切りです。  
 それぞれはカンマ区切りで、最初の2つ以外は省略が可能です。  
@@ -57,6 +57,16 @@ back_data, mask_dataはメイン画面用のため、譜面別にデータを持
 設定により、&lt;img&gt;タグ版と&lt;span&gt;タグ版の2種類に分けられます。  
 メイン画面以外のモーションでは、back_dataやmask_dataと利用方法は同じですが、  
 フレーム移動やループ操作が可能となっています。  
+
+リザルトモーションについては指定が無い場合、  
+例えば 2譜面目のリザルト(ノルマ失敗時) については以下の順で適用されます。
+
+|適用順|適用モーション|意味|
+|----|----|----|
+|1|backfailedB2_data|リザルト(ノルマ失敗時)の２譜面目|
+|2|backfailedB_data|リザルト(ノルマ失敗時)の１譜面目|
+|3|backresult2_data|リザルト(クリア時)の２譜面目|
+|4|backresult_data|リザルト(クリア時)の１譜面目|
 
 ### &lt;img&gt;タグ版
 
@@ -120,6 +130,7 @@ back_data, mask_dataはメイン画面用のため、譜面別にデータを持
 
 |Version|変更内容|
 |----|----|
+|[v8.0.0](../releases/tag/v8.0.0)|・リザルトモーションの譜面別設定を実装|
 |[v7.9.0](../releases/tag/v7.9.0)|・クリア失敗時のリザルトモーション実装<br>・コメント行を実装|
 |[v7.7.0](../releases/tag/v7.7.0)|・表示の消去において深度「ALL」（全消去）を実装|
 |[v7.6.0](../releases/tag/v7.6.0)|・タイトル／リザルトモーションのループ・フレームジャンプを拡張|
