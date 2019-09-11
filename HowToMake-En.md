@@ -66,7 +66,8 @@ See [Score Header Specification](dos_header-En) for details.
 |tuning=(Maker name),http://www.google.co.jp/|
 
     '>
-    <!--// Dancing☆Onigiri(CW Edition) itself。The width value can be changed. 500px or more recommended. //-->
+    <!--// Dancing☆Onigiri(CW Edition) itself. 
+           The width value can be changed. 500px or more recommended. //-->
     <div id="canvas-frame" style="width:500px;margin:auto;">
       <canvas id="layer0" width="500" height="500"></canvas>
       <canvas id="layer1" width="500" height="500"></canvas>
