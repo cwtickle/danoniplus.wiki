@@ -1,4 +1,6 @@
 # Migration overview for ParaFla! Users
+[<- Menu Title](Sidebar-En)
+
 ## Download source  
 Download the source from "Clone or Download".  
 (If you know Git or want to do source control in the future, you may want to Clone.)  
