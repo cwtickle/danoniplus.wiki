@@ -5,7 +5,7 @@
 
 ## How To Make
 
-* [ParaFla!ユーザ向け移行概要](forParaFlaUser) [:pencil:](forParaFlaUser/_edit)
+* [Migration overview for ParaFla! Users](forParaFlaUser-En) [:pencil:](forParaFlaUser-En/_edit)
 * [譜面の作成概要](HowToMake) [:pencil:](HowToMake/_edit)
 * [譜面ヘッダー仕様](dos_header) [:pencil:](dos_header/_edit)
 * [譜面データ仕様](dos_score) [:pencil:](dos_score/_edit)
