@@ -9,7 +9,7 @@
   - [Cross Walker](http://cw7.sakura.ne.jp/)   
 -> [Tools]   
 　-> Dancing Onigiri Editor (Ver3.6.0 or later)
-  - [Kibuntenkan ni RPG](http://www.kt-rpg.sakura.ne.jp/)  
+  - [Kibuntenkan ni RPG](http://www.kt-rpg.sakura.ne.jp/) (FUJI's Editor)  
 -> [Tools]   
 　-> editor200.lzh (5, 7, 7i, 9, 11keys) or nkeyeditor.lzh (Others keys)  
     - If you want to use "Kibuntenkan ni RPG" editor, please download and replace the template file [here](https://cw7.sakura.ne.jp/gift/editorFuji_templateHTML5.zip).  
