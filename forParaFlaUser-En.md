@@ -108,6 +108,6 @@ For others, please refer to [Charts Header Specification](dos_header-En).
 |Variable name|Description|Usage examples|
 |----|----|----|
 |adjustment|Specify how many frames to advance(slow) the current score.|adjustment=40|
-|endFrame|The number of frames at the end of the music. <br> It is usually unnecessary because it is obtained from music data, <br>but it is used when there is a surplus.|endFrame=6000|
+|endFrame|The number of frames at the end of the music. <br> It is usually unnecessary because it is obtained from music data, but it is used when there is a surplus.|endFrame=6000|
 |fadeFrame|Number of frames to fade out.<br>Can be specified for each chart, separated by "$".|fadeFrame=3600$7200|
 |titlesize|Changed the text size of the title on the title screen. <br>Used when out of the frame.|titlesize=40|
