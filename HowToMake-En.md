@@ -36,7 +36,8 @@ See [Score Header Specification](dos_header-En) for details.
     <meta http-equiv="Content-Script-Type" content="text/javascript">
     <meta http-equiv="Content-Style-Type" content="text/css">
 
-    <!--// Javascript and CSS files used by DanOni. You can also specify another CSS file for this page. The following are required. //-->
+    <!--// Javascript and CSS files used by DanOni. 
+           You can also specify another CSS file for this page. The following are required. //-->
     <script src="../js/danoni_main.js" charset="UTF-8"></script>
     <link rel="stylesheet" type="text/css" href="../css/danoni_main.css">
 
@@ -81,46 +82,48 @@ with the name of the saved music file.
 4. Open the created html file and check that the screen is displayed.  
 Also, go to [Click Here!]-> [Play] and check that the specified music file is loaded.  
 
-5. 準備物の[Dancing☆Onigiriエディター]を開いて、譜面を作成します。  
-   - 作り方はエディター内のヘルプを参照してください。[こことか。](http://cw7.sakura.ne.jp/gift/editor/editorhelp.html)  
-   - Flash版を作ったことがある方は、この手順は全く同じです。  
-   - 手順にある「dos.txt」は、上記の譜面データ本体に相当します。  
-swfファイルはFlash版のみの話なので、上記のhtmlファイルがあればOKです。  
+5. Open the "Dancing Onigiri Editor".
+   - Please refer to the help in the editor for how to make. [Example (Japanese)](http://cw7.sakura.ne.jp/gift/editor/editorhelp.html)  
+   - If you have made a Flash version, the procedure is exactly the same.  
+   - "dos.txt" in the procedure corresponds to the above-mentioned chart data itself.  
+The swf file is only for the Flash version.  
 
-6. 作成した譜面データを、2. で作成したhtmlファイル内の下記の部分と置き換えます。  
+6. Replace the created chart data with the following part in the html file created in 2.  
 ```
 |left_data=300|down_data=|up_data=|right_data=|space_data=200|
 ```
 
-7. htmlファイルを保存して、楽曲・譜面が流れるか確認してください。  
-タイミングはエディターを使って適宜調整してみてください。  
+7. Save the html file and check if the music and charts plays.  
+Please adjust the timing appropriately using the editor.  
 
-## 譜面データを外部ファイルで記述する場合 (ver2.5.0以降)
-記述方法が異なるだけで、変数等は同じです。  
-上の方法との組み合わせも可能です。
+## When writing chart data in an external file (ver2.5.0 or later)
+Variables are the same except for the description method.  
+Combination with the above method is also possible.
 
 ```html
 <!DOCTYPE html>
 <html>
   <head>
-    <!--// 文字コードの指定(Shift_jis, UTF-8など、htmlの文字コードを指定) //-->
+    <!--// Character code specification (specify html character code such as Shift_jis, UTF-8) //-->
     <meta http-equiv="Content-Type" content="text/html;charset=shift_jis">
 
-    <!--// Javascript, CSSの利用定義 //-->
+    <!--// Usage definition of Javascript and CSS //-->
     <meta http-equiv="Content-Script-Type" content="text/javascript">
     <meta http-equiv="Content-Style-Type" content="text/css">
 
-    <!--// Dan☆Oniで使用するJavascript, CSSファイル。このページ用の別CSSファイル等も指定できる。下記は必須。 //-->
+    <!--// Javascript and CSS files used by DanOni. 
+           You can also specify another CSS file for this page. The following are required. //-->
     <script src="../js/danoni_main.js" charset="UTF-8"></script>
     <link rel="stylesheet" type="text/css" href="../css/danoni_main.css">
 
   </head>
   <body>
-    <!--// 譜面データ本体を別ファイルに記載する場合の記述 //-->
+    <!--// Description when the chart data is written in a separate file //-->
     <input type="hidden" name="externalDos" id="externalDos" value="dos1.txt">
-    <!--// 譜面ファイルの文字コード設定。ページと譜面ファイル双方が同じ文字コードなら不要 //-->
+    <!--// Set the character code of the score file. 
+           Unnecessary if both page and music file have the same character code. //-->
     <input type="hidden" name="externalDosCharset" id="externalDosCharset" value="Shift_JIS">
-    <!--// Dancing☆Onigiri(CW Edition)本体。widthの値は変更可能。500px以上推奨。 //-->
+    <!--// Dancing☆Onigiri(CW Edition) itself. The width value can be changed. 500px or more recommended. //-->
     <div id="canvas-frame" style="width:500px;margin:auto;">
       <canvas id="layer0" width="500" height="500"></canvas>
       <canvas id="layer1" width="500" height="500"></canvas>
@@ -129,13 +132,13 @@ swfファイルはFlash版のみの話なので、上記のhtmlファイルが�
 </html>
 ```
 
-外部ファイル(この場合はdos1.txt)の中身  
-（上下2行ずつの文字は必須）
+Contents of external file (dos1.txt in this case)  
+(Characters in two lines above and below are required)
 ```javascript
-function externalDosInit() {   /* 必須行 */
-  g_externalDos = `            /* 必須行 */
+function externalDosInit() {   /* required */
+  g_externalDos = `            /* required */
 
-|musicTitle=(曲名),(アーティスト名),http://www.google.co.jp/|
+|musicTitle=(Music name),(Artist name),http://www.google.co.jp/|
 |difData=5,Normal,3.5$5,Hard,3.5|
 |setColor=#99ffff,#ffff33,#ffffff,#ff0066,#ff9966|
 |frzColor=#66ffff,#6666ff,#ffff66,#ffff66|
@@ -144,29 +147,29 @@ function externalDosInit() {   /* 必須行 */
 
 |left_data=200|down_data=|up_data=|right_data=|space_data=300|
 
-|tuning=(製作者名),http://www.google.co.jp/|
+|tuning=(Maker name),http://www.google.co.jp/|
 
-  `;                           /* 必須行 */
-}                              /* 必須行 */
+  `;                           /* required */
+}                              /* required */
 ```
 
-### (補足)FUJIさんエディターを使って外部譜面ファイルを作成する場合
-- 以下のように設定しておくことで、テキストファイルへ直接譜面データを出力できます。
+### When creating an external chart file using FUJI's editor
+- By setting as follows, chart data can be output directly to a text file.
 
-#### ヘッダ部
+#### Header
 ```javascript
 function externalDosInit() {
   g_externalDos = `
 
-|musicTitle=(曲名),(アーティスト名),http://www.google.co.jp/|
+|musicTitle=(Music name),(Artist name),http://www.google.co.jp/|
 |difData=5,Normal,3.5$5,Hard,3.5|
 |setColor=#99ffff,#ffff33,#ffffff,#ff0066,#ff9966|
 |frzColor=#66ffff,#6666ff,#ffff66,#ffff66|
 |startFrame=0|
 |musicUrl=nosound.mp3|
 ```
-#### フッタ部
-- 後ろに `&tuning=NAME`が入るため、jsエラーを防ぐために最後に `//`を入れます。
+#### Footer
+- Since `&tuning=NAME` follows, put`//`at the end to prevent js errors.
 ```javascript
 |
 `;
