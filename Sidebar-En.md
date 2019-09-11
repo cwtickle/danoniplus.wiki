@@ -1,13 +1,13 @@
 ## [Home](https://github.com/cwtickle/danoniplus/wiki/)
 
 ## How To Play
-* [AboutGameSystem](AboutGameSystem-En) [:pencil:](AboutGameSystem-En/_edit)
+* [About game system](AboutGameSystem-En) [:pencil:](AboutGameSystem-En/_edit)
 
 ## How To Make
 
 * [Migration overview for ParaFla! Users](forParaFlaUser-En) [:pencil:](forParaFlaUser-En/_edit)
-* [譜面の作成概要](HowToMake) [:pencil:](HowToMake/_edit)
-* [譜面ヘッダー仕様](dos_header) [:pencil:](dos_header/_edit)
+* [How to make charts overview](HowToMake-En) [:pencil:](HowToMake-En/_edit)
+* [Charts Header Specification](dos_header-En) [:pencil:](dos_header-En/_edit)
 * [譜面データ仕様](dos_score) [:pencil:](dos_score/_edit)
 * [譜面データによる画面効果](dos_effect) [:pencil:](dos_effect/_edit)
 * [キーの仕様について](keys) [:pencil:](keys/_edit)  
