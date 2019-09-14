@@ -20,23 +20,23 @@
 - [playbackRate](dos-h0010-playbackRate) [:pencil:](dos-h0010-playbackRate/_edit) Music playback speed (mainly for test play)
 
 ## 🛠 Initial setting
-- [minSpeed](dos-h0015-minSpeed) [:pencil:](dos-h0015-minSpeed/_edit) Minimum speed that can be set
-- [maxSpeed](dos-h0016-maxSpeed) [:pencil:](dos-h0016-maxSpeed/_edit) Maximum speed that can be set
+- [minSpeed](dos-h0015-minSpeed) [:pencil:](dos-h0015-minSpeed/_edit) Minimum speed of sequences that can be set
+- [maxSpeed](dos-h0016-maxSpeed) [:pencil:](dos-h0016-maxSpeed/_edit) Maximum speed of sequences that can be set
 - [settingUse](dos-h0035-settingUse) [:pencil:](dos-h0035-settingUse/_edit) Use of setting items
 - [transKeyUse](dos-h0024-transKeyUse) [:pencil:](dos-h0024-transKeyUse/_edit) Use of different key mode
 - [customFont](dos-h0020-customFont) [:pencil:](dos-h0020-customFont/_edit) General screen font
-- [colorDataType](dos-h0046-colorDataType) [:pencil:](dos-h0046-colorDataType/_edit) Past compatible settings for color change
-- [colorCdPaddingUse](dos-h0047-colorCdPaddingUse) [:pencil:](dos-h0047-colorCdPaddingUse/_edit) Zero padding setting for initial arrow color &amp; freeze arrow color
+- [colorDataType](dos-h0046-colorDataType) [:pencil:](dos-h0046-colorDataType/_edit) Past compatible settings for color change of sequences
+- [colorCdPaddingUse](dos-h0047-colorCdPaddingUse) [:pencil:](dos-h0047-colorCdPaddingUse/_edit) Zero padding setting for initial sequences color
 
 ## ⏯ Initial settings during play
 - [stepY](dos-h0014-stepY) [:pencil:](dos-h0014-stepY/_edit) Y coordinate position of step zone
 - [stepYR](dos-h0049-stepYR) [:pencil:](dos-h0049-stepYR/_edit) Difference from the current Y coordinate position of the step zone (bottom)
-- [setColor](dos-h0003-setColor) (*, ★) [:pencil:](dos-h0003-setColor/_edit) Arrow color
-- [frzColor](dos-h0004-frzColor) (*, ★) [:pencil:](dos-h0004-frzColor/_edit) Freeze arrow color
-- [setShadowColor](dos-h0041-setShadowColor) [:pencil:](dos-h0041-setShadowColor/_edit) Settings for filling the inside of the arrow and color settings
+- [setColor](dos-h0003-setColor) (*, ★) [:pencil:](dos-h0003-setColor/_edit) Arrow (sequences) color
+- [frzColor](dos-h0004-frzColor) (*, ★) [:pencil:](dos-h0004-frzColor/_edit) Freeze arrow (sequences) color
+- [setShadowColor](dos-h0041-setShadowColor) [:pencil:](dos-h0041-setShadowColor/_edit) Settings for filling the inside of the arrow of sequences and color settings
 - [maxLifeVal](dos-h0045-maxLifeVal) [:pencil:](dos-h0045-maxLifeVal/_edit) Life limit
 - [gaugeX](dos-h0022-gaugeX) [:pencil:](dos-h0022-gaugeX/_edit) Gauge setting details
-- [frzStartjdgUse](dos-h0037-frzStartjdgUse) [:pencil:](dos-h0037-frzStartjdgUse/_edit) Whether freeze arrow start is set
+- [frzStartjdgUse](dos-h0037-frzStartjdgUse) [:pencil:](dos-h0037-frzStartjdgUse/_edit) Whether to make judgements at the start of the freeze arrow
 - [frzAttempt](dos-h0038-frzAttempt) [:pencil:](dos-h0038-frzAttempt/_edit) Number of frames allowed at freeze arrow hit
 - [finishView](dos-h0023-finishView) [:pencil:](dos-h0023-finishView/_edit) Full combo production
 - [keyRetry](dos-h0039-keyRetry) [:pencil:](dos-h0039-keyRetry/_edit) Key code of shortcut key to retry
