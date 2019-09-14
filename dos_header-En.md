@@ -45,7 +45,7 @@
 ## ⚓️ Initial setting of title &amp; result screen
 - [masktitleButton](dos-h0043-masktitleButton) [:pencil:](dos-h0043-masktitleButton/_edit) Enable or disable setting of buttons on title screen
 - [maskresultButton](dos-h0044-maskresultButton) [:pencil:](dos-h0044-maskresultButton/_edit) Valid or invalid setting of buttons on the result screen
-- [resultMotionSet](dos-h0048-resultMotionSet) [:pencil:](dos-h0048-resultMotionSet/_edit) Result motion ON / OFF setting
+- [resultMotionSet](dos-h0048-resultMotionSet) [:pencil:](dos-h0048-resultMotionSet/_edit) Result effect ON / OFF setting
 
 ## 🏙 Import custom data
 - [customjs](dos-h0019-customjs) [:pencil:](dos-h0019-customjs/_edit) Specify customjs file
