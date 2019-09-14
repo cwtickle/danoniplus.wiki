@@ -6,13 +6,13 @@
 ([Releases](https://github.com/cwtickle/danoniplus/releases) in Github, or download from `git clone`)
   - When downloading from "Releases", press "Source code (zip)" to download a complete set.
 - DancingOnigiri Editor　* Download either
-  - [Cross Walker](http://cw7.sakura.ne.jp/)   
+  - [Cross Walker](http://cw7.sakura.ne.jp/) (tickle's Editor)  
 -> [Tools]   
 　-> Dancing Onigiri Editor (Ver3.6.0 or later)
   - [Kibuntenkan ni RPG](http://www.kt-rpg.sakura.ne.jp/) (FUJI's Editor)  
 -> [Tools]   
 　-> editor200.lzh (5, 7, 7i, 9, 11keys) or nkeyeditor.lzh (Others keys)  
-    - If you want to use "Kibuntenkan ni RPG" editor, please download and replace the template file [here](https://cw7.sakura.ne.jp/gift/editorFuji_templateHTML5.zip).  
+    - If you want to use "FUJI's Editor", please download and replace the template file [here](https://cw7.sakura.ne.jp/gift/editorFuji_templateHTML5.zip).  
 - Text editor (You can use an easy-to-use one. The following is recommended.)  
   - [Sakura Editor](https://sakura-editor.github.io/) : for HTML, CSS  
   - [Visual Studio Code](https://code.visualstudio.com/) : from HTML, CSS, JavaScript  
