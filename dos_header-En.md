@@ -33,7 +33,7 @@
 - [stepYR](dos-h0049-stepYR) [:pencil:](dos-h0049-stepYR/_edit) Difference from the current Y coordinate position of the step zone (bottom)
 - [setColor](dos-h0003-setColor) (*, ★) [:pencil:](dos-h0003-setColor/_edit) Arrow (sequences) color
 - [frzColor](dos-h0004-frzColor) (*, ★) [:pencil:](dos-h0004-frzColor/_edit) Freeze arrow (sequences) color
-- [setShadowColor](dos-h0041-setShadowColor) [:pencil:](dos-h0041-setShadowColor/_edit) Settings for filling the inside of the arrow of sequences and color settings
+- [setShadowColor](dos-h0041-setShadowColor) [:pencil:](dos-h0041-setShadowColor/_edit) Settings for filling the inside of the arrow of sequences and it's color
 - [maxLifeVal](dos-h0045-maxLifeVal) [:pencil:](dos-h0045-maxLifeVal/_edit) Life limit
 - [gaugeX](dos-h0022-gaugeX) [:pencil:](dos-h0022-gaugeX/_edit) Gauge setting details
 - [frzStartjdgUse](dos-h0037-frzStartjdgUse) [:pencil:](dos-h0037-frzStartjdgUse/_edit) Whether to make judgements at the start of the freeze arrow
