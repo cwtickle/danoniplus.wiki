@@ -8,7 +8,7 @@
 * [Migration overview for ParaFla! Users](forParaFlaUser-En) [:pencil:](forParaFlaUser-En/_edit)
 * [How to make charts overview](HowToMake-En) [:pencil:](HowToMake-En/_edit)
 * [Charts Header Specification](dos_header-En) [:pencil:](dos_header-En/_edit)
-* [Charts Data Specification](dos_score-En) [:pencil:](dos_score-En/_edit)
+* [Charts Body Specification](dos_score-En) [:pencil:](dos_score-En/_edit)
 * [譜面データによる画面効果](dos_effect) [:pencil:](dos_effect/_edit)
 * [キーの仕様について](keys) [:pencil:](keys/_edit)  
 * [ソースの構成](AboutSource) [:pencil:](AboutSource/_edit)
