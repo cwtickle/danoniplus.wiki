@@ -1,5 +1,5 @@
+[<- Menu Title (English)](Sidebar-En)
 # How to make charts overview
-[<- Menu Title](Sidebar-En)
 
 ## Preparation
 - DancingOnigiri(CW Edition) Source  
