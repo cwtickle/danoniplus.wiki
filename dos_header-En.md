@@ -19,7 +19,7 @@
 - [adjustment](dos-h0009-adjustment) [:pencil:](dos-h0009-adjustment/_edit) Initial adjustment of chart position
 - [playbackRate](dos-h0010-playbackRate) [:pencil:](dos-h0010-playbackRate/_edit) Music playback speed (mainly for test play)
 
-## 🛠 Initial setting
+## 🛠 Initial settings
 - [minSpeed](dos-h0015-minSpeed) [:pencil:](dos-h0015-minSpeed/_edit) Minimum speed of sequences that can be set
 - [maxSpeed](dos-h0016-maxSpeed) [:pencil:](dos-h0016-maxSpeed/_edit) Maximum speed of sequences that can be set
 - [settingUse](dos-h0035-settingUse) [:pencil:](dos-h0035-settingUse/_edit) Use of setting items
@@ -42,7 +42,7 @@
 - [keyRetry](dos-h0039-keyRetry) [:pencil:](dos-h0039-keyRetry/_edit) Key code of shortcut key to retry
 - [keyTitleBack](dos-h0040-keyTitleBack) [:pencil:](dos-h0040-keyTitleBack/_edit) Key code of shortcut key for title back
 
-## ⚓️ Initial setting of title &amp; result screen
+## ⚓️ Initial settings of title &amp; result screen
 - [masktitleButton](dos-h0043-masktitleButton) [:pencil:](dos-h0043-masktitleButton/_edit) Enable or disable setting of buttons on title screen
 - [maskresultButton](dos-h0044-maskresultButton) [:pencil:](dos-h0044-maskresultButton/_edit) Valid or invalid setting of buttons on the result screen
 - [resultMotionSet](dos-h0048-resultMotionSet) [:pencil:](dos-h0048-resultMotionSet/_edit) Result effect ON / OFF setting
