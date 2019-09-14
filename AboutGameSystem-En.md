@@ -1,3 +1,4 @@
+[<- Menu Title (English)](Sidebar-En)
 # About Game System
 
 ## GameTitle
