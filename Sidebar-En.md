@@ -12,7 +12,7 @@
 * [Screen Effect Specification (Chart Footer)](dos_effect-En) [:pencil:](dos_effect-En/_edit)
 * [Keys Specification](keys-En) [:pencil:](keys-En/_edit)  
 * [Source hierarchy](AboutSource-En) [:pencil:](AboutSource-En/_edit)
-* [本体のバージョンアップ](HowToUpdate) [:pencil:](HowToUpdate/_edit)
+* [How to upgrade](HowToUpdate-En) [:pencil:](HowToUpdate-En/_edit)
 * [アップグレードガイド](MigrationGuide) [:pencil:](MigrationGuide/_edit)
 * [更新情報概要](UpdateInfo) [:pencil:](UpdateInfo/_edit)
 
