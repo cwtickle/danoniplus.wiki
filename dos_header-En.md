@@ -1,5 +1,5 @@
 [<- Menu Title (English)](Sidebar-En)
-# Charts Header Specification 
+# Chart Header Specification 
 - Please see [Migration overview for ParaFla! Users](forParaFlaUser-En) for notes.  
 - Required items are marked with (*) and shared items with ParaFla source are marked with (★).  
 
