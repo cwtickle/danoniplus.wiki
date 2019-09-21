@@ -19,7 +19,7 @@ Download the source from "Clone or Download".
 |danoni|Works folder. The name of "Danoni" can be changed freely according to the title of the work. <br> You can cut as many folders as you like in the same hierarchy <br> (same as the current SWF format). <br> It is also possible to group them in the same folder.|
 
 ## Things to prepare (for charts conversion) 
-- Charts file (dos.txt)
+- Chart file (dos.txt)
 - Music file (mp3, wav, ogg file)
 - HTML file (Recommend diversion of sample in "Danoni" folder)
 
