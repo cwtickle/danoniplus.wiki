@@ -97,7 +97,7 @@ The swf file is only for the Flash version.
 7. Save the html file and check if the music and charts plays.  
 Please adjust the timing appropriately using the editor.  
 
-## When writing chart data in an external file (ver2.5.0 or later)
+## How to make chart data in an external file (ver2.5.0 or later)
 Variables are the same except for the description method.  
 Combination with the above method is also possible.
 
@@ -154,7 +154,7 @@ function externalDosInit() {   /* required */
 }                              /* required */
 ```
 
-### When creating an external chart file using FUJI's editor
+### How to create an external chart file using FUJI's editor
 - By setting as follows, chart data can be output directly to a text file.
 
 #### Header
