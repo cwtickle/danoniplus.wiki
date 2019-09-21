@@ -54,16 +54,11 @@ The reason for change and background are recorded.
 |:heart: **Contributors**|Introducing new features, providing bug information, pull requests, etc. <br> Those who cooperated in this release are listed.|
 |:four_leaf_clover: **Remarks**|If there are any details or notes regarding this change, please describe them.|
 
-### バージョンアップしてもうまく動作しないとき
-- 上記の「現バージョンと最新バージョンとの差分を確認する方法」に記載の  
-「v6.4.0 -> v6.5.0」もしくは「XX Commits」をクリックすると下記画面になります。  
-このとき、「XX files changed」と書かれた部分に着目してください。  
+### When it does not work well even after upgrading
+- Click "v6.4.0-> v6.5.0" or "XX Commits" in "How to check the difference between the current version and the latest version" above, and the following screen appears.  
 <img src="http://cw7.sakura.ne.jp/danoni/wiki/danoniRelease4_2.png" width="600">
 
-- 下にスクロールさせると、「XX changed files」というリンクがあるので  
-クリックすると、最新バージョンまでに変更のあったファイルの一覧が表示されます。  
-この一覧より、拡張子が「.js」「.css」に変更があったファイルで、  
-ダウンロードしていないものがあれば最新の「Release」より、  
-「Source code(zip)」一式をダウンロードして表示されたファイルを上書きしてください。  
-(ただし、danoni_custom.jsは中身を確認したうえで上書きが必要か確認してください。)
+- When you scroll down, there is a link called "XX changed files", so clicking on it will display a list of files that have changed up to the latest version.
+From this list, if there is a file whose extension has been changed to ".js" or ".css", and there is something that has not been downloaded, download the "Source code (zip)" set from the latest "Release" Overwrite the displayed file.
+(However, please confirm whether "danoni_custom.js" needs to be overwritten after checking the contents.)  
 <img src="http://cw7.sakura.ne.jp/danoni/wiki/danoniRelease5.png" width="600">
