@@ -8,7 +8,7 @@
 
 ## Settings
 - You can change the charts (Difficulty) and the speed of the sequences.  
- In DanOni, we call the sequences "arrows".
+ In Dancing Onigiri, we call the sequences "arrows".
 
 ![11game-setting1](https://cw7.sakura.ne.jp/danoni/wiki/11game-setting1-1.png)
 
@@ -33,11 +33,11 @@
 |Items|Description|
 |----|----|
 |OFF|Generally, it flows from bottom to top.|
-|ON|Generally, it flows from  top to bottom.|
+|ON|Generally, it flows from top to bottom.|
 
 ### Shuffle
 - Flip the sequences left or right or make it random.
-If you make it random, it will be treated as another sequences, and the high score will not be saved.
+If you make it random, it will be treated as other sequences, and the high score will not be saved.
 
 |Items|Description|
 |----|----|
@@ -49,14 +49,14 @@ If you make it random, it will be treated as another sequences, and the high sco
 |S-Random+|Arrange the sequences randomly regardless of the groups and arrows individually.|
 
 ### AutoPlay
-- Set whether to play auto play.
-High score is not saved during auto play.
+- Set whether to play autoplay.
+A high score is not saved during autoplay.
 
 ### Gauge
 - Set the clear condition. The details are as follows.
 
 #### Life-Left Mode
-- It is clear if there is **one** life gauge left by the end of play.
+- It is clear if there is **one** life gauge left by the end of playing.
 If the life gauge reaches 0, it will stop prematurely.
 The amount of recovery and damage is fixed regardless of the number of sequences.
 
@@ -68,7 +68,7 @@ The amount of recovery and damage is fixed regardless of the number of sequences
 |SuddenDeath|It is a mode to end with 1 mistake.|
 
 #### Norm Mode
-- At the end of play, the life gauge needs to reach the norm.
+- At the end of playing, the life gauge needs to reach the norm.
 If the norm is 0, it is the same as a "Life-Left Mode".
 The amount of recovery and damage changes according to the number of sequences. (Except SuddenDeath)
 The greater the number of sequences, the smaller the amount of recovery and damage.
@@ -83,9 +83,9 @@ The greater the number of sequences, the smaller the amount of recovery and dama
 ### Adjustment
 If you feel a gap in timing, you can correct the gap by changing the value.
 
-### Fadein
+### Fade in
 Play the music from the middle.
-High score is not saved if you start from the middle.
+A high score is not saved if you start from the middle.
 
 ### Volume  
 Set the in-game volume.
@@ -109,7 +109,7 @@ Saved keys are displayed in "blue".
 
 ### ConfigType
 - Switches sequences for key configuration.  
-DanOni may be able to assign more than one key per sequence,  
+Dancing Onigiri may be able to assign more than one key per sequence,  
 In this case, you can change it by setting "ConfigType" on the top left to "Replaced" or "ALL".  
 
 ### ColorType
