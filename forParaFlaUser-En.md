@@ -16,12 +16,12 @@ Download the source from "Clone or Download".
 |css|Performs DanOni color change and Canvas size management. Required.|
 |img|Contains images of DanOni's arrows and rice balls. Required.|
 |music|Music folder. Put mp3 data here. Folder creation is required.|
-|danoni|Works folder. The name of "danoni" can be changed freely according to the title of the work. <br> You can cut as many folders as you like in the same hierarchy <br> (same as the current swf format). <br> It is also possible to group them in the same folder.|
+|danoni|Works folder. The name of "Danoni" can be changed freely according to the title of the work. <br> You can cut as many folders as you like in the same hierarchy <br> (same as the current SWF format). <br> It is also possible to group them in the same folder.|
 
 ## Things to prepare (for charts conversion) 
 - Charts file (dos.txt)
 - Music file (mp3, wav, ogg file)
-- html file (Recommend diversion of sample in "danoni" folder)
+- HTML file (Recommend diversion of sample in "Danoni" folder)
 
 ## How to Convert  
 ### Charts Conversion
@@ -83,7 +83,7 @@ Put the following two lines in the &lt;head&gt; tag.
 ### Storing music files  
 
 Put the music file (mp3) specified above into the "music" folder.  
-If you open an html file in this state, it will work.  
+If you open an HTML file in this state, it will work.  
 
 ### Warning  
 - About single-byte single quotes in the charts files  
@@ -104,7 +104,7 @@ Replace the bold text with the server. Replace "\." With "\\\."
 
 
 ### Charts header supplement  
-Lists the configurable score headers that do not appear in swf created with ParaFla! Source.  
+Lists the configurable score headers that do not appear in SWF created with ParaFla! Source.  
 For others, please refer to [Charts Header Specification](dos_header-En).  
 
 |Variable name|Description|Usage examples|
