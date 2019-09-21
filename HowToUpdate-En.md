@@ -45,14 +45,14 @@ The reason for change and background are recorded.
 - In "Dancing Onigiri (CW Edition)", it is described so that the change contents can be understood by dividing as follows. 
 - For changes, the relevant Pull Request or Issue numbers are linked.  
 
-|名称|概要|
+|Display|Description|
 |----|----|
-|:star: **New Features**|新機能について記述しています。|
-|:hammer_and_wrench: **Improvements**|新機能ではないが、コードの構成を見直した場合に記述します。|
-|:beetle: **Bug Fixes**|前バージョンの不具合を修正した場合に記述します。|
-|:notebook_with_decorative_cover: **Documentation**|今回の機能変更に関連するWikiなどのリンク先を記述します。|
-|:heart: **Contributors**|新機能の起案、不具合情報の提供、Pull Requestを行ったなど<br>今回のリリースにご協力いただいた方を掲載します。|
-|:four_leaf_clover: **Remarks**|今回の変更に関する詳細や注意点があれば、記述します。|
+|:star: **New Features**|Describes new features.|
+|:hammer_and_wrench: **Improvements**|Although it is not a new function, it is described when the code structure is reviewed.|
+|:beetle: **Bug Fixes**|Described when the bug of the previous version is corrected.|
+|:notebook_with_decorative_cover: **Documentation**|Describe the link destination of Wiki etc. related to this function change.|
+|:heart: **Contributors**|Introducing new features, providing bug information, pull requests, etc. <br> Those who cooperated in this release are listed.|
+|:four_leaf_clover: **Remarks**|If there are any details or notes regarding this change, please describe them.|
 
 ### バージョンアップしてもうまく動作しないとき
 - 上記の「現バージョンと最新バージョンとの差分を確認する方法」に記載の  
