@@ -10,7 +10,7 @@
 * [Charts Header Specification](dos_header-En) [:pencil:](dos_header-En/_edit)
 * [Charts Body Specification](dos_score-En) [:pencil:](dos_score-En/_edit)
 * [Screen Effect Specification (Charts Footer)](dos_effect-En) [:pencil:](dos_effect-En/_edit)
-* [キーの仕様について](keys) [:pencil:](keys/_edit)  
+* [Keys Specification](keys-En) [:pencil:](keys-En/_edit)  
 * [ソースの構成](AboutSource) [:pencil:](AboutSource/_edit)
 * [本体のバージョンアップ](HowToUpdate) [:pencil:](HowToUpdate/_edit)
 * [アップグレードガイド](MigrationGuide) [:pencil:](MigrationGuide/_edit)
