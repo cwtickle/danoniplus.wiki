@@ -7,9 +7,9 @@
 
 * [Migration overview for ParaFla! Users](forParaFlaUser-En) [:pencil:](forParaFlaUser-En/_edit)
 * [How to make charts overview](HowToMake-En) [:pencil:](HowToMake-En/_edit)
-* [Charts Header Specification](dos_header-En) [:pencil:](dos_header-En/_edit)
-* [Charts Body Specification](dos_score-En) [:pencil:](dos_score-En/_edit)
-* [Screen Effect Specification (Charts Footer)](dos_effect-En) [:pencil:](dos_effect-En/_edit)
+* [Chart Header Specification](dos_header-En) [:pencil:](dos_header-En/_edit)
+* [Chart Body Specification](dos_score-En) [:pencil:](dos_score-En/_edit)
+* [Screen Effect Specification (Chart Footer)](dos_effect-En) [:pencil:](dos_effect-En/_edit)
 * [Keys Specification](keys-En) [:pencil:](keys-En/_edit)  
 * [Source hierarchy](AboutSource-En) [:pencil:](AboutSource-En/_edit)
 * [本体のバージョンアップ](HowToUpdate) [:pencil:](HowToUpdate/_edit)
