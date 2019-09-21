@@ -6,7 +6,7 @@
 ## How To Make
 
 * [Migration overview for ParaFla! Users](forParaFlaUser-En) [:pencil:](forParaFlaUser-En/_edit)
-* [How to make charts overview](HowToMake-En) [:pencil:](HowToMake-En/_edit)
+* [How to make chart overview](HowToMake-En) [:pencil:](HowToMake-En/_edit)
 * [Chart Header Specification](dos_header-En) [:pencil:](dos_header-En/_edit)
 * [Chart Body Specification](dos_score-En) [:pencil:](dos_score-En/_edit)
 * [Screen Effect Specification (Chart Footer)](dos_effect-En) [:pencil:](dos_effect-En/_edit)
