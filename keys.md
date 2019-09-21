@@ -1,92 +1,98 @@
-# Keys Specification
+# キーの仕様について
 ![keys](http://cw7.sakura.ne.jp/danoni/wiki/keys1.png)
 
-Each key of "Dancing Onigiri" consists of a combination of keys and petterns.  
-The following indicates that it is the 1st(0th) pattern of "11key".  
+
+Dan☆Oniの各キーは、キーとパターンの組み合わせから成っています。  
+以下であれば、11keyの1番目（0番目）のパターンであることを示します。
 <pre>
 pos<b>11</b>_<b>0</b>
 </pre>
 
-The settings for patterns belonging to the same key are similar, but they are treated as completely different keys.   Settings can also be changed individually.  
-The order in which the sequences are listed must be from left to right and top to bottom.  
+同じキーに属するパターンの設定は似ていますが、  
+全く別のキーの扱いです。設定も個別に変更できます。  
+配列の記載順は、必ず左から右、上から下になるよう記載が必要です。  
 
-|Element|Description|Details|
+|要素|意味|詳細|
 |----|----|----|
-|charaX_Y|Read variable prefix|Represents a character string before "_data" such as "left_data", "down_data".|
-|colorX_Y|Arrow color assignment|Allocate the color code described in "setColor" in the musical score data. <br> Normally, 0 to 4 can be used, and the color corresponding to the number when "setColor" is arranged is assigned as the initial color.|
-|stepRtnX_Y|Angle / ASCII Art type|This indicates how many times the rotated arrow is arranged based on the left-pointing arrow. <br> Alternatively, specify the target ASCII art (AA). <br>6 types of ASCII Art can be specified: "onigiri", "giko", "iyo", "c", "morara", "monar".|
-|posX_Y|Step zone position|A number indicating where to place step zones when they are spaced equally. See image above. <br> If you don't want to be evenly spaced, you can skip the step zone by skipping numbers as in the example above.|
-|divX_Y|Upper or lower folding position|Specify the position to fold the upper and lower steps of the step zone. <br> The value specified is posX_Y. Specify the lower number for the first time. <br> If there is no upper or lower binding, specify the last digit +1.|
-|blankX_Y|Step zone interval (X coordinate)|Specify the step zone interval. If not specified, it will normally be 55px.|
-|keyCtrlX_Y|Key config|Specify the key code corresponding to each step. Expressed as a multidimensional array. Multiple keys can be assigned to the same step.|
-|shuffleX_Y|Shuffle group|When using Mirror, Random, S-Random, swap with the same group. The same number is in the same group.|
-|transKeyX_Y|Set different key mode|Specifies the name of the key if the specified key pattern is for another key. <u>Do not specify for the same key. </u><br>If specified, the key specified here will be displayed as supplementary information on the result screen. <br> Also, while playing in another key mode, high score, key config, etc. are not saved.|
-|keyRetryX_Y|Retry key|Specify the key code of the key that can be retried with the shortcut during play. <br>The default is 8 (BackSpace).|
-|keyTitleBackX_Y|Title back key|Specify the key code of the key that can be used for title back with the shortcut during play. <br> The default is 46 (Delete).|
+|charaX_Y|読込変数の接頭辞|left_data, down_dataなどの _dataより前の文字列を表す。|
+|colorX_Y|矢印色の割り当て|譜面データ内「setColor」で記載のカラーコードを割り振る。<br>通常0～4が利用可能で、それぞれ「setColor」を配列にした場合の番号に対応した色が初期色として割り当てられる。|
+|stepRtnX_Y|角度/AAの種類|左向き矢印を基準に、何度回転した矢印を配置するかを表す。<br>もしくは、対象のアスキーアート(AA)を指定する。<br>指定できるAAは、「onigiri」「giko」「iyo」「c」「morara」「monar」の6種類。|
+|posX_Y|ステップゾーン位置|ステップゾーンを等間隔で置いた場合に、どこに置くかを示した数字。上記画像参照。<br>等間隔にしたくない場合は、上の例のように番号をスキップすることでステップゾーンを置かないこともできる。|
+|divX_Y|上段/下段折り返し位置|ステップゾーンの上段、下段を折り返す位置を指定する。<br>指定対象は、posX_Yの値を使用。初めて下段となる数字を指定する。<br>上段/下段の括りがない場合は、最後の数字+1を指定する。|
+|blankX_Y|ステップゾーン間隔(X座標)|ステップゾーンの間隔を指定。指定がない場合は、通常55pxとなる。|
+|keyCtrlX_Y|キーコンフィグ|各ステップに対応するキーコードを指定。多次元配列で表現する。同じステップに対して複数のキーを割り当てることも可能。|
+|shuffleX_Y|シャッフルグループ|Mirror, Random, S-Random使用時、同じグループ同士で入れ替える。同じ数字が同じグループになる。|
+|transKeyX_Y|別キーモードの設定|指定されたキーパターンが別キーのものである場合にそのキーの名前を指定。<u>同一キーの場合は指定しない。</u><br>指定した場合、結果画面にてここで指定したキーが補足情報として表示される。<br>また、別キーモードでプレイ中はハイスコアやキーコンフィグ等の保存対象外となる。|
+|keyRetryX_Y|リトライキー|プレイ中ショートカットで、リトライが行えるキーのキーコードを指定。<br>デフォルトは8(BackSpace)。|
+|keyTitleBackX_Y|タイトルバックキー|プレイ中ショートカットで、タイトルバックが行えるキーのキーコードを指定。<br>デフォルトは46(Delete)。|
 
-## A little concrete example (in case of 11key) 
+## 少しだけ具体例 (11keyの場合)  
 
-Since it may not come with a pin even if it is written in letters, let's look specifically at the example of 11key pattern 0 (first).
-The setting value looks like this. The order is left to right and top to bottom.  
+文字で書いてもピンと来ないかもしれないので、  
+具体的に11keyのパターン0(1番目)の例を見ていきましょう。  
+設定値はこんな感じになっています。並び順は左から右、上から下の順です。  
   
-|Element|Example|
+|要素|実際の値|
 |----|----|
 |chara11_0|["sleft", "sdown", "sup", "sright", "left", "leftdia", "down", "space", "up", "rightdia", "right"]|
 
-In this case, you can import in the following musical score format. (Numbers omitted) 
+この場合、下記のような譜面形式で読み込みができます。(数字は省略)  
 <pre>
 |sleft_data=...|sdown_data=...|...|right_data=...|
 </pre>
 
-|Element|Example|
+|要素|実際の値|
 |----|----|
 |color11_0|[3, 3, 3, 3, 0, 1, 0, 2, 0, 1, 0]|
 |setColor|0xcc99ff, 0xffccff, 0xffffff, 0xffff99, 0xff9966|
 
-In the top image, the upper row is 3 (#ffff99, yellow), the lower odd number is 0 (#cc99ff, purple), the even number is 1 (#ffccff, pink), Onigiri is 2 (#ffffff, white).  
+一番上の画像において、上段は3(=#ffff99, 黄色)、  
+下段の奇数番目は0(=#cc99ff, 紫色)、偶数番目は1(=#ffccff, ピンク)、  
+おにぎりは2(=#ffffff, 白色)となっています。  
 
 
-|Element|Example|
+|要素|実際の値|
 |----|----|
 |stepRtn11_0|[0, -90, 90, 180, 0, -45, -90, "onigiri", 90, 135, 180]|
 
-In the top image, with respect to the left arrow, -90° is a down arrow, 90° is an up arrow, and 180° is a right arrow.
-The part of "onigiri" is a rice ball. 
+一番上の画像において、左矢印を基準にすると  
+-90°は下矢印、90°は上矢印、180°は右矢印となります。  
+"onigiri"の箇所はおにぎりになっていますね。  
 
-|Element|Example|
+|要素|実際の値|
 |----|----|
 |pos11_0|[2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]|
 |div11_0|6|
 
-I put numbers in yellow letters in the top image.
-It wraps to the bottom from where the number is written as 6.
-Since 0 and 1 are not specified, the arrow is not displayed.
+一番上の画像の黄色文字で数字を入れました。  
+数字が6と書いてあるところから下段に折り返しています。  
+0と1は指定が無いので、矢印が表示されていません。  
 
-|Element|Example|
+|要素|実際の値|
 |----|----|
 |keyCtrl11_0|[ [37], [40], [38, 0], [39], [83], [68], [70], [32], [74], [75], [76] ]|
 
-The key code is written.
-This isn't a pinch, but you can see that there are only two third elements.
-This part indicates that there is a substitute key.
+キーコードが書かれています。  
+これだけだとピンときませんが、3番目だけ要素が2つあるのが確認できると思います。  
+この部分は代替キーがあることを表します。  
 
 
-## For custom keys  
+## カスタムキーの場合  
 
-If you want to publish your own key, you need to describe it in the musical score data.
-The basic idea is exactly the same as above, but the description method is slightly different.
+自分で作ったキーを公開する場合、譜面データに記述が必要です。  
+基本的な考え方は上述と全く同じですが、記述方法が少し異なります。  
 
 ### keyExtraList
-A list of keys to add. You can add any number separated by commas.  
+追加するキーのリストです。カンマ区切りでいくつでも追加できます。  
 <pre>
 |keyExtraList=6|
 </pre>
 
 ### colorX, charaX, divX, stepRtnX, keyCtrlX, blankX, shuffleX
-They correspond to colorX_Y, charaX_Y, divX_Y, stepRtnX_Y, keyCtrlX_Y, blankX_Y, shuffleX_Y, respectively. Separate multiple specifications with "$".  
-For keyCtrl, separate alternate key specifications with a slash (/).    
+それぞれ、colorX_Y, charaX_Y, divX_Y, stepRtnX_Y, keyCtrlX_Y, blankX_Y, shuffleX_Yに相当します。複数指定の場合は"$"で区切ります。  
+keyCtrlの場合、代替キー指定はスラッシュ(/)で区切ります。    
 
-|Element|Example|
+|要素|指定の仕方|
 |----|----|
 |colorX|color6=0,1,0,1,0,2$0,1,0,1,0,2|
 |charaX|chara6=arrowA,arrowB,arrowC,arrowD,arrowE,arrowF$arrowA,arrowB,arrowC,arrowD,arrowE,arrowF|
