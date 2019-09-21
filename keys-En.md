@@ -34,7 +34,7 @@ The setting value looks like this. The order is left to right and top to bottom.
 |----|----|
 |chara11_0|["sleft", "sdown", "sup", "sright", "left", "leftdia", "down", "space", "up", "rightdia", "right"]|
 
-In this case, you can import in the following musical score format. (Numbers omitted) 
+In this case, you can import in the following chart format. (Numbers omitted) 
 <pre>
 |sleft_data=...|sdown_data=...|...|right_data=...|
 </pre>
@@ -74,7 +74,7 @@ This part indicates that there is a substitute key.
 
 ## For custom keys  
 
-If you want to publish your own key, you need to describe it in the musical score data.
+If you want to publish your own key, you need to describe it in the chart data.
 The basic idea is exactly the same as above, but the description method is slightly different.
 
 ### keyExtraList
