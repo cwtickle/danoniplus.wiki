@@ -1,9 +1,9 @@
 [<- Menu Title (English)](Sidebar-En)
 # Charts Body Specification
-The charts data consists of the charts header, the charts body, and screen effect data (charts footer).  
-The specifications of the charts body are almost the same as those of the ParaFla source.  
+The chart data consists of the charts header, the chart body, and screen effect data (charts footer).  
+The specifications of the chart body are almost the same as those of the ParaFla source.  
 
-Here, the specifications of the charts body are described.
+Here, the specifications of the chart body are described.
 Number(No.) is assigned from top to bottom and left to right. Pattern 1 is the standard.
 
 ## 5key
