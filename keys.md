@@ -1,19 +1,18 @@
-# キーの仕様について
+# Keys Specification
 ![keys](http://cw7.sakura.ne.jp/danoni/wiki/keys1.png)
 
-Dan☆Oniの各キーは、キーとパターンの組み合わせから成っています。  
-以下であれば、11keyの1番目（0番目）のパターンであることを示します。
+Each key of "Dancing Onigiri" consists of a combination of keys and petterns.  
+The following indicates that it is the 1st(0th) pattern of "11key".  
 <pre>
 pos<b>11</b>_<b>0</b>
 </pre>
 
-同じキーに属するパターンの設定は似ていますが、  
-全く別のキーの扱いです。設定も個別に変更できます。  
-配列の記載順は、必ず左から右、上から下になるよう記載が必要です。  
+The settings for patterns belonging to the same key are similar, but they are treated as completely different keys.   Settings can also be changed individually.  
+The order in which the sequences are listed must be from left to right and top to bottom.  
 
-|要素|意味|詳細|
+|Element|Description|Details|
 |----|----|----|
-|charaX_Y|読込変数の接頭辞|left_data, down_dataなどの _dataより前の文字列を表す。|
+|charaX_Y|Read variable prefix|Represents a character string before "_data" such as "left_data", "down_data".|
 |colorX_Y|矢印色の割り当て|譜面データ内「setColor」で記載のカラーコードを割り振る。<br>通常0～4が利用可能で、それぞれ「setColor」を配列にした場合の番号に対応した色が初期色として割り当てられる。|
 |stepRtnX_Y|角度/AAの種類|左向き矢印を基準に、何度回転した矢印を配置するかを表す。<br>もしくは、対象のアスキーアート(AA)を指定する。<br>指定できるAAは、「onigiri」「giko」「iyo」「c」「morara」「monar」の6種類。|
 |posX_Y|ステップゾーン位置|ステップゾーンを等間隔で置いた場合に、どこに置くかを示した数字。上記画像参照。<br>等間隔にしたくない場合は、上の例のように番号をスキップすることでステップゾーンを置かないこともできる。|
