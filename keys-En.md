@@ -14,7 +14,7 @@ The order in which the sequences are listed must be from left to right and top t
 |Element|Description|Details|
 |----|----|----|
 |charaX_Y|Read variable prefix|Represents a character string before "_data" such as "left_data", "down_data".|
-|colorX_Y|Arrow color assignment|Allocate the color code described in "setColor" in the musical score data. <br> Normally, 0 to 4 can be used, and the color corresponding to the number when "setColor" is arranged is assigned as the initial color.|
+|colorX_Y|Arrow color assignment|Allocate the color code described in "setColor" in the chart data. <br>Normally, 0 to 4 can be used, and the color corresponding to the number when "setColor" is arranged is assigned as the initial color.|
 |stepRtnX_Y|Angle / ASCII Art type|This indicates how many times the rotated arrow is arranged based on the left-pointing arrow. <br> Alternatively, specify the target ASCII art (AA). <br>6 types of ASCII Art can be specified: "onigiri", "giko", "iyo", "c", "morara", "monar".|
 |posX_Y|Step zone position|A number indicating where to place step zones when they are spaced equally. See image above. <br> If you don't want to be evenly spaced, you can skip the step zone by skipping numbers as in the example above.|
 |divX_Y|Upper or lower folding position|Specify the position to fold the upper and lower steps of the step zone. <br> The value specified is posX_Y. Specify the lower number for the first time. <br> If there is no upper or lower binding, specify the last digit +1.|
