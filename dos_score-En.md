@@ -1,5 +1,5 @@
 [<- Menu Title (English)](Sidebar-En)
-# Charts Body Specification
+# Chart Body Specification
 The chart data consists of the charts header, the chart body, and screen effect data (charts footer).  
 The specifications of the chart body are almost the same as those of the ParaFla source.  
 
