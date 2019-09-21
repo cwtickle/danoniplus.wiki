@@ -1,5 +1,5 @@
 [<- Menu Title (English)](Sidebar-En)
-# Screen Effect Specification (Charts Footer)
+# Screen Effect Specification (Chart Footer)
 
 Charts data has functions to give various effects on the screen, such as "speed change" and "color change".  
 Compatible with ParaFla version specifications.  
