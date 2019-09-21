@@ -1,5 +1,5 @@
 [<- Menu Title (English)](Sidebar-En)
-# How to make charts overview
+# How to make chart overview
 
 ## Preparation
 - DancingOnigiri(CW Edition) Source  
@@ -20,7 +20,7 @@
 ## Overview of creating charts
 
 1. Save the source set to any folder.  
-2. Use [danoni/danoni0.html] as a reference to create a html base.  
+2. Use [danoni/danoni0.html] as a reference to create an HTML base.  
 At a minimum, the following description is required. (Copy and paste available)    
 Place the save destination in the [danoni] folder or any folder in the same hierarchy.  
 Detailed settings are possible in the charts header.  
@@ -77,29 +77,29 @@ See [Charts Header Specification](dos_header-En) for details.
 ```
 
 3. Place the music file in the [music] folder.  
-Replace the description of |musicUrl=nosound.mp3| in the html file described in 2.   
+Replace the description of |musicUrl=nosound.mp3| in the HTML file described in 2.   
 with the name of the saved music file.  
 
-4. Open the created html file and check that the screen is displayed.  
+4. Open the created HTML file and check that the screen is displayed.  
 Also, go to [Click Here!]-> [Play] and check that the specified music file is loaded.  
 
 5. Open the "Dancing Onigiri Editor".
    - Please refer to the help in the editor for how to make. [Example (Japanese)](http://cw7.sakura.ne.jp/gift/editor/editorhelp.html)  
    - If you have made a Flash version, the procedure is exactly the same.  
    - "dos.txt" in the procedure corresponds to the above-mentioned chart data itself.  
-The swf file is only for the Flash version.  
+The SWF file is only for the Flash version.  
 
 6. Replace the created chart data with the following part in the html file created in 2.  
 ```
 |left_data=300|down_data=|up_data=|right_data=|space_data=200|
 ```
 
-7. Save the html file and check if the music and charts plays.  
+7. Save the HTML file and check if the music and charts play.  
 Please adjust the timing appropriately using the editor.  
 
 ## How to make chart data in an external file (ver2.5.0 or later)
-Variables are the same except for the description method.  
-Combination with the above method is also possible.
+Variables are the same except for the described method.  
+A combination with the above method is also possible.
 
 ```html
 <!DOCTYPE html>
