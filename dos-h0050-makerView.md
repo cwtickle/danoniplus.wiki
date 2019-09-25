@@ -1,5 +1,5 @@
 [← 譜面ヘッダー仕様に戻る](dos_header)
-## resultMotionSet
+## makerView
 
 ### 使い方
 ```
