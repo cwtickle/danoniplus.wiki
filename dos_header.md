@@ -69,5 +69,6 @@ ParaFla版をベースとしているため、ほとんどの項目はそのま�
 
 ## 📋 クレジット関連
 - [tuning](dos-h0017-tuning) (★) [:pencil:](dos-h0017-tuning/_edit) 製作者クレジット
+- [makerView](dos-h0050-makerView) [:pencil:](dos-h0050-makerView/_edit) 譜面別の制作者名表示設定 
 - [hashTag](dos-h0018-hashTag) [:pencil:](dos-h0018-hashTag/_edit) ハッシュタグ
 - [releaseDate](dos-h0036-releaseDate) [:pencil:](dos-h0036-releaseDate/_edit) 作品公開日
