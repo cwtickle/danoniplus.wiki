@@ -3,7 +3,7 @@
 
 ### 使い方
 ```
-|difSelectorUse=false|
+|difSelectorUse=true|
 ```
 ### 説明
 設定画面の譜面選択を矢印カーソルだけでなく、一覧から選択させたい場合に使用します。  
