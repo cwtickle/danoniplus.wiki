@@ -24,6 +24,7 @@ ParaFla版をベースとしているため、ほとんどの項目はそのま�
 ## 🛠 設定時の初期設定
 - [minSpeed](dos-h0015-minSpeed) [:pencil:](dos-h0015-minSpeed/_edit) 設定できる最低速度
 - [maxSpeed](dos-h0016-maxSpeed) [:pencil:](dos-h0016-maxSpeed/_edit) 設定できる最高速度
+- [difSelectorUse](dos-h0051-difSelectorUse) [:pencil:](dos-h0051-difSelectorUse/_edit) 設定項目の利用有無
 - [settingUse](dos-h0035-settingUse) [:pencil:](dos-h0035-settingUse/_edit) 設定項目の利用有無
 - [transKeyUse](dos-h0024-transKeyUse) [:pencil:](dos-h0024-transKeyUse/_edit) 別キーモードの利用有無
 - [customFont](dos-h0020-customFont) [:pencil:](dos-h0020-customFont/_edit) 画面全般のフォント
