@@ -9,10 +9,15 @@
 - 楽曲のフェードアウト長を指定できるように変更
 - 速度変化表記 (speed_data/change) の統一
 - ステップゾーン(下)位置を変更できる設定を追加
+- 制作者表示の複数化に対応（設定画面・結果画面・リザルトコピー）
+- 曲名（複数行）を1行で表示する場合に間を空白で埋めない（全角で埋める）設定を追加
+- 譜面変更用のセレクターを実装
+- 譜面毎のファイル分割に対応
 
 ### 📔 Documentation
 - 譜面データによる画面効果 ( [back_data / mask_data](dos-e0004-animationData) / [speed_data/change / boost_data](dos-e0001-speedData) )
-- 譜面ヘッダー仕様 ( [fadeFrame](dos-h0008-fadeFrame) / [stepYR](dos-h0049-stepYR) )
+- 譜面ヘッダー仕様 ( [musicTitle](dos-h0001-musicTitle) / [difData](dos-h0002-difData) / [fadeFrame](dos-h0008-fadeFrame) / [stepYR](dos-h0049-stepYR) / [makerView](dos-h0050-makerView) / [difSelectorUse](dos-h0051-difSelectorUse) )
+- [ローカルストレージ仕様](LocalStorage)
 
 ## ⭐️ v6.x -> v7.x
 - 矢印・フリーズアローにCSSモーション機能を実装
