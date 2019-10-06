@@ -173,3 +173,19 @@ function externalDosInit() {
 `;
 }//
 ```
+
+## 参考：その他の設定
+### 譜面データのURIデコード設定
+- 例えば「%26」が「&」に変換されます。デフォルトはURIデコードしません。
+有効化するには、HTML側に以下を記述する必要があります。
+```HTML
+<input type="hidden" name="enableDecodeURI" id="enableDecodeURI" value="true">
+```
+
+### 譜面データの&区切り可否の設定
+- &区切りをやめることで、曲名やURLに&が使えるようになります。
+デフォルトは&, |区切りの両方を許容します。
+&区切りをやめるには、HTML側に以下を記述します。
+```HTML
+<input type="hidden" name="enableAmpersandSplit" id="enableAmpersandSplit" value="false">
+```
