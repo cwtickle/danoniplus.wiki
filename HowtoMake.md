@@ -189,3 +189,22 @@ function externalDosInit() {
 ```HTML
 <input type="hidden" name="enableAmpersandSplit" id="enableAmpersandSplit" value="false">
 ```
+### 譜面毎のファイル分割設定
+- `externalDos`と組み合わせて使用します。デフォルトは分割しない（false）設定です。  
+分割した場合、下記の例であれば1譜面目は「musicscore.txt」、2譜面目は「musicscore2.txt」、3譜面目は「musicscore3.txt」、・・・となります。
+```html
+<!--// 外部dos定義 //-->
+<input type="hidden" name="externalDos" id="externalDos" value="musicscore.txt">
+
+<!--// 譜面分割フラグ（valueを"true"にすると譜面毎にファイル分割） //-->
+<input type="hidden" name="externalDosDivide" id="externalDosDivide" value="true">
+```
+
+- また通常の場合、譜面番号は2譜面目なら「2」、3譜面目なら「3」となりますが、
+ファイル分割しても譜面番号を変えたくないケースもあると思います。
+その場合は下記の設定を追加すれば可能です。
+（常に`left_data`, `down_data`のように数字無しの譜面データが読み込まれる）
+```html
+<!--// 譜面番号固定フラグ（valueを"true"にすると譜面番号が変わっても譜面番号は1譜面目と同じ） //-->
+<input type="hidden" name="externalDosLock" id="externalDosLock" value="true">
+```
