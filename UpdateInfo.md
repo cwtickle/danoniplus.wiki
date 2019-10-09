@@ -7,7 +7,7 @@
 - Appearanceオプションの実装
 
 ### 📔 Documentation
-- 譜面ヘッダー仕様 ( [appearanceUse](dos-h0035-settingUse)
+- 譜面ヘッダー仕様 ( [appearanceUse](dos-h0035-settingUse) )
 
 ## ⭐️ v7.x -> v8.x
 - タイトル/リザルトモーションの音楽同期に対応
