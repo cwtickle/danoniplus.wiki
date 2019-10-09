@@ -3,6 +3,12 @@
 - 最新の情報は[Release](../../releases)をご覧ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
+## ⭐️ v8.x -> v9.x
+- Appearanceオプションの実装
+
+### 📔 Documentation
+- 譜面ヘッダー仕様 ( [appearanceUse / gaugeUse](dos-h0035-settingUse)
+
 ## ⭐️ v7.x -> v8.x
 - タイトル/リザルトモーションの音楽同期に対応
 - リザルトモーションを譜面別に作成できるように変更
