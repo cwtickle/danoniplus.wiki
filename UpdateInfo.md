@@ -19,8 +19,10 @@
 - 曲名（複数行）を1行で表示する場合に間を空白で埋めない（全角で埋める）設定を追加
 - 譜面変更用のセレクターを実装
 - 譜面毎のファイル分割に対応
+- 譜面をファイル分割した場合に、譜面番号を常時固定するかどうかの設定を追加
 
 ### 📔 Documentation
+- [譜面の作成概要](HowToMake)
 - 譜面データによる画面効果 ( [back_data / mask_data](dos-e0004-animationData) / [speed_data/change / boost_data](dos-e0001-speedData) )
 - 譜面ヘッダー仕様 ( [musicTitle](dos-h0001-musicTitle) / [difData](dos-h0002-difData) / [fadeFrame](dos-h0008-fadeFrame) / [stepYR](dos-h0049-stepYR) / [makerView](dos-h0050-makerView) / [difSelectorUse](dos-h0051-difSelectorUse) )
 - [ローカルストレージ仕様](LocalStorage)
