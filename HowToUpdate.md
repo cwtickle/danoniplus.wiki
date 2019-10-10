@@ -56,6 +56,8 @@
 |:notebook_with_decorative_cover: **Documentation**|今回の機能変更に関連するWikiなどのリンク先を記述します。|
 |:heart: **Contributors**|新機能の起案、不具合情報の提供、Pull Requestを行ったなど<br>今回のリリースにご協力いただいた方を掲載します。|
 |:four_leaf_clover: **Remarks**|今回の変更に関する詳細や注意点があれば、記述します。|
+|:fishing_pole_and_fish: **Related Releases**|今回の変更の起因となったバージョン及び、同様の変更を行った過去バージョン・リンクを記述します。|
+|:bulb: **Recent Changes**|直近で更新されたバージョン・リンクを記述します。|
 
 ### バージョンアップしてもうまく動作しないとき
 - 上記の「現バージョンと最新バージョンとの差分を確認する方法」に記載の  
