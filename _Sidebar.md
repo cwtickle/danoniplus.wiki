@@ -24,6 +24,9 @@
 ## Tips
 * [XXXX-tipsテンプレート](tips-XXXX-template) [:pencil:](tips-XXXX-template/_edit)
 
+## For Developers
+* [ブランチポリシー](BranchesPolicy) [:pencil:](BranchesPolicy/_edit)
+
 ## Others
 
 * [オブジェクト構成・ボタン](DOM) [:pencil:](DOM/_edit)  
