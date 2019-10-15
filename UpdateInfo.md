@@ -3,13 +3,13 @@
 - 最新の情報は[Release](../../releases)をご覧ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
-## ⭐️ v9.x
+## ⭐️ v9
 - Appearanceオプションの実装
 
 ### 📔 Documentation
 - 譜面ヘッダー仕様 ( [appearanceUse](dos-h0035-settingUse) )
 
-## ⭐️ v8.x
+## ⭐️ v8
 - タイトル/リザルトモーションの音楽同期に対応
 - リザルトモーションを譜面別に作成できるように変更
 - 楽曲のフェードアウト長を指定できるように変更
@@ -27,7 +27,7 @@
 - 譜面ヘッダー仕様 ( [musicTitle](dos-h0001-musicTitle) / [difData](dos-h0002-difData) / [fadeFrame](dos-h0008-fadeFrame) / [stepYR](dos-h0049-stepYR) / [makerView](dos-h0050-makerView) / [difSelectorUse](dos-h0051-difSelectorUse) )
 - [ローカルストレージ仕様](LocalStorage)
 
-## ⭐️ v7.x
+## ⭐️ v7
 - 矢印・フリーズアローにCSSモーション機能を実装
 - フリーズアローヒット時の個別色変化のタイミングを変更
 - デフォルトで選択状態にする譜面をURLで指定できる機能を実装
@@ -45,7 +45,7 @@
 - 譜面データによる画面効果 ( [矢印・フリーズアローモーション](dos-e0005-motionData) / [back_data / mask_data](dos-e0004-animationData) )
 - 譜面ヘッダー仕様 ( [colorDataType](dos-h0046-colorDataType) / [colorCdPaddingUse](dos-h0047-colorCdPaddingUse) / [resultMotionSet](dos-h0048-resultMotionSet) )
 
-## ⭐️ v6.x
+## ⭐️ v6
 - ダミー矢印・フリーズアロー機能の実装
 - 配点と最大スコアを変数化し、danoni_custom/setting.jsから変更できるように対応
 - リバース用背景・マスクモーション(backRev_data, maskRev_data)の実装
@@ -60,7 +60,7 @@
 - 譜面データによる画面効果 ( [back_data / mask_data](dos-e0004-animationData) )
 - [ローカルストレージ仕様](LocalStorage)
 
-## ⭐️ v5.x
+## ⭐️ v5
 - タイトル（デフォルト）の行別グラデーションに対応
 - 縦方向のスケーリングに対応
 - 最低・最高速度、譜面変更ボタン(setDifficulty)に対してカスタム関数を追加
@@ -78,7 +78,7 @@
 - 譜面データによる画面効果 ( [word_data](dos-e0003-wordData) )
 - [キーの仕様について](keys)
 
-## ⭐️ v4.x
+## ⭐️ v4
 - 譜面別の複数曲読込に対応
 - ローカルストレージ(作品別、キー別)を実装
 - 画面全体にマスクを設定するためのデータ(mask_data)を実装
@@ -91,7 +91,7 @@
 - 譜面ヘッダー仕様 ( [musicUrl](dos-h0011-musicUrl) / [musicNo](dos-h0012-musicNo) / [transKeyUse](dos-h0024-transKeyUse) )
 - 譜面データによる画面効果 ( [mask_data / backtitle_data](dos-e0004-animationData) )
 
-## ⭐️ v3.x
+## ⭐️ v3
 - 製作者別設定ファイルを追加
 - Shuffle機能（Mirror, Randomなど）を追加
 - 曲名タイトル（デフォルト）の複数行、モーション、グラデーション対応
@@ -107,7 +107,7 @@
 [startFrame](dos-h0005-startFrame) )
 - 譜面データによる画面効果 ( [acolor/color_data](dos-e0002-colorData) / [word_data](dos-e0003-wordData) )
 
-## ⭐️ v2.x
+## ⭐️ v2
 - 譜面データの外部ファイル化に対応
 - ロード画面の実装
 - オンライン時にWebAudioAPIで楽曲を再生するように変更 
@@ -119,7 +119,7 @@
 - 譜面ヘッダー仕様 ( [adjustment](dos-h0009-adjustment) / [playbackRate](dos-h0010-playbackRate) )
 - [譜面の作成概要](HowToMake)
 
-## ⭐️ v1.x
+## ⭐️ v1
 - Gaugeオプションの実装
 - ノルマ制ゲージ (Normal, Easy, Hard)の設定を譜面ヘッダーから設定できるように変更
 - 音楽ファイルについてbase64エンコードに対応
