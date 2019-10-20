@@ -10,7 +10,8 @@
 - カスタムゲージ設定の実装
 
 ### 📔 Documentation
-- 譜面ヘッダー仕様 ( [appearanceUse](dos-h0035-settingUse) / [readyDelayFrame](../../wiki/dos-h0052-readyDelayFrame) / [customGauge](../../wiki/dos-h0053-customGauge) / [gaugeX](../../wiki/dos-h0022-gaugeX))
+- 譜面ヘッダー仕様 ( [appearanceUse](dos-h0035-settingUse) / [readyDelayFrame](../../wiki/dos-h0052-readyDelayFrame) / [customGauge](../../wiki/dos-h0053-customGauge) / [gaugeX](../../wiki/dos-h0022-gaugeX) )
+- 譜面データによる画面効果 ( [back_data / mask_data](dos-e0004-animationData) / [word_data](dos-e0003-wordData) )
 
 ## ⭐️ v8
 - タイトル/リザルトモーションの音楽同期に対応
