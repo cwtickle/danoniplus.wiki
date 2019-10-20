@@ -69,5 +69,6 @@ gaugeOriginal, gaugeLight, gaugeNoRecoveryがそれぞれOriginal, Light, NoReco
 
 |Version|変更内容|
 |----|----|
+|[v9.4.0](../releases/tag/v9.4.0)|・gaugeXXXを実装（XXXは任意のカスタムゲージ名）。|
 |[v6.5.0](../releases/tag/v6.5.0)|・gaugeOriginal / gaugeLight / gaugeNoRecovery (ライフ制ゲージ)を実装。<br>・既定値をゲージ設定ごとに個別設定できるように変更。|
 |[v1.5.0](../releases/tag/v1.5.0)|初回実装|
