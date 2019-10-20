@@ -5,9 +5,12 @@
 
 ## ⭐️ v9
 - Appearanceオプションの実装
+- Ready表示の遅延フレーム設定を追加
+- リバース用のword_dataを実装
+- カスタムゲージ設定の実装
 
 ### 📔 Documentation
-- 譜面ヘッダー仕様 ( [appearanceUse](dos-h0035-settingUse) )
+- 譜面ヘッダー仕様 ( [appearanceUse](dos-h0035-settingUse) / [readyDelayFrame](../../wiki/dos-h0052-readyDelayFrame) / [customGauge](../../wiki/dos-h0053-customGauge) / [gaugeX](../../wiki/dos-h0022-gaugeX))
 
 ## ⭐️ v8
 - タイトル/リザルトモーションの音楽同期に対応
