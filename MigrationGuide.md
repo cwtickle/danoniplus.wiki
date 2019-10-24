@@ -15,12 +15,55 @@
 - 通常は変更不要です。  
 矢印・フリーズアローを作成・削除する処理を外部から行っている場合、変更が必要です。  
 
-### 2. danoni_main.cssの更新
+### 2. danoni_main.cssの更新（v9.4.0にて更新あり）
 - Appearance用のクリッピングマスクとして、CSSクラスを追加しています。
 - 設定画面のGaugeオプションの詳細表示で、新たにCSSクラスを追加しています。
 
 #### 🛠 修正事項（必須）
 - danoni_main.css を入れ替えてください。
+
+### 3. danoni_setting.jsの更新（v9.4.2にて更新あり）
+- カスタムゲージ実装によりデフォルト設定以外のゲージの再設定が必要なため、一部追加が必要です。
+
+#### 🛠 修正事項（カスタムゲージ利用時必須）
+- danoni_setting.js のg_presetGaugeCustom を、以下のように変更してください。  
+SuddenDeath以外の各数値は必要に応じて変更して問題ありません。
+
+```javascript
+// ゲージ設定（デフォルト以外）
+const g_presetGaugeCustom = {
+	Easy: {
+		Border: 70,
+		Recovery: 4,
+		Damage: 7,
+		Init: 25,
+	},
+	Hard: {
+		Border: `x`,
+		Recovery: 1,
+		Damage: 50,
+		Init: 100,
+	},
+	NoRecovery: {
+		Border: `x`,
+		Recovery: 0,
+		Damage: 50,
+		Init: 100,
+	},
+	SuddenDeath: {
+		Border: `x`,
+		Recovery: 0,
+		Damage: setVal(g_rootObj.maxLifeVal, C_VAL_MAXLIFE, C_TYP_FLOAT),
+		Init: 100,
+	},
+	Practice: {
+		Border: `x`,
+		Recovery: 0,
+		Damage: 0,
+		Init: 50,
+	}
+};
+```
 
 ## ⭐️ v7 -> v8
 ### 1. リザルトモーションの音楽同期化
