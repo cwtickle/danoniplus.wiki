@@ -142,7 +142,8 @@ document.querySelector(`#lblArrow`).style.left = `0px`;
 `createArrowEffect`, `createColorObject`についてはそのまま使えるので名前を変えていません。
 
 ## 6. danoni_custom.js, danoni_setting.js の任意化
-- 外部ファイルの読み込み関数の仕様が変わり、エラー時でも続行可となったことで実現しました。
+- 外部ファイルの読み込み関数の仕様が変わり、  
+エラー時でも続行可となったことで実現しました。
 ```javascript
 /**
  * 外部jsファイルの読込
