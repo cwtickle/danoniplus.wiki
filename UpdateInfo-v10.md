@@ -5,15 +5,22 @@
 ## 変更ファイル一式
 - 多くのファイルで変更があります。ただし、必要なファイルまで上書きしないよう注意してください。
 
-|フォルダ名|状態|変更ファイル名|
-|----|----|----|
-|js|変更|danoni_main.js|
-|css|変更|danoni_main.css|
-|img|名称変更|aaShadow.png|
-|img|名称変更|arrow.png|
-|img|名称変更|arrowShadow.png|
-|img|めい
-
+|フォルダ名|状態|変更ファイル名|備考|
+|----|----|----|----|
+|js|変更|danoni_main.js|本体jsファイル|
+|css|変更|danoni_main.css|本体cssファイル|
+|img|名称変更|aaShadow.png|アスキーアートの影部分画像|
+|img|名称変更|arrow.png|矢印画像|
+|img|名称変更|arrowShadow.png|矢印の影部分画像|
+|img|名称変更|c.png|しぃ画像|
+|img|名称変更|giko.png|ギコ画像|
+|img|名称変更|iyo.png|ぃょぅ画像|
+|img|名称変更|monar.png|モナー画像|
+|img|名称変更|morara.png|モララー画像|
+|img|名称変更|onigiri.png|おにぎり画像|
+|skin|追加|danoni_skin_default.css|デフォルトスキン|
+|skin|追加|danoni_skin_default.js|デフォルトスキン拡張|
+|skin|追加|danoni_skin_light.css|白背景スキン|
 
 ## ファイル構成
 - スキンが実装され、スキン用のフォルダができました。
