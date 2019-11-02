@@ -23,7 +23,11 @@
 |skin|追加|danoni_skin_default.js|デフォルトスキン拡張|
 |skin|追加|danoni_skin_light.css|白背景スキン|
 
-## ファイル構成
+## 新機能と使い方
+## 1. スキン
+- スキンファイルを使って、全体的な色替えが行えるようになりました。
+
+### ファイル構成
 - スキンが実装され、スキン用のフォルダができました。
 - danoni_skin_XXX.css (.js) の形で使用します。 XXX の部分はスキン名で、譜面ヘッダーより指定が可能です。
 
@@ -34,7 +38,7 @@
 |skin|danoni_skin_light.css||白背景スキン。|
 |skin|danoni_skin_light.js||白背景スキンのjs拡張。<br>無くても動作するため、同梱していません。|
 
-## スキンの使い方
+### 使い方
 - スキンをデフォルト以外に設定する場合、作品ページの**Canvasタグを取る**必要があります。  
 canvasに対して画像を貼っている場合、注意してください。
 ```HTML
@@ -62,8 +66,77 @@ jsファイルは拡張のため、任意です。
 |skinType=(..)original|
 ```
 
-## スキンのカスタマイズ
+### スキンのカスタマイズ
 - スキンは複製して名前を変えれば、カスタマイズすることができます。  
 `danoni_skin_default.css`が暗背景、`danoni_skin_light.css`が明背景用です。
 - 今後のバージョンアップにより、若干の項目追加が発生する可能性があります。
 
+#### cssファイルの変更
+- cssファイル側は基本的にカラーコード情報のみです。  
+カラーコードを変更することで、画面の見た目を変えることができます。  
+- 下記であれば、設定画面の`Difficulty`, `Speed`の先頭文字の色が変更できます。
+```css
+.settings_Difficulty::first-letter {
+	color:#990000;
+}
+.settings_Speed::first-letter {
+	color:#777700;
+}
+```
+
+#### jsファイルの変更
+- jsファイル側は基本フリーフォーマットです。
+画面ごとに関数が分かれているため、画面毎に設定値を直接設定します。  
+cssファイル側では設定が難しい、座標やサイズを変更することができます。
+
+- 簡易に書けるように、`$id(変更したいラベルやボタンのid名)`で対象のスタイルが取れるようにしています。  
+下記2つは同じ内容です。  
+```javascript
+$id(`lblArrow`).left = `0px`;
+document.querySelector(`#lblArrow`).style.left = `0px`;
+```
+
+## 2. customjs, musicUrlのカレントディレクトリ設定
+- 上記のスキンと同様に、ダンおに本体と同じフォルダ上にjsファイルを置いて読み込ませることが可能になりました。
+```
+|skinType=(..)light| 
+ -> ダンおに本体フォルダから danoni_skin_light.css, danoni_skin_light.js をスキンファイルとして読込
+|settingType=(..)tickle| 
+ -> ダンおに本体フォルダから danoni_setting_tickle.js を共通設定として読込
+|musicUrl=(..)music.mp3| 
+ -> ダンおに本体フォルダからmusic.mp3を読込
+|customjs=danoni_custom.js,(..)75.js| 
+ -> jsフォルダからdanoni_custom.jsを、ダンおに本体フォルダから75.jsを読込
+```
+
+## 3. danoni_setting.jsのグルーピング設定
+- danoni_setting.js以外のファイルを共通設定として指定することができます。  
+指定できるファイルはこれまで通り1つのままです。  
+下記を指定した場合、「danoni_setting_**tickle**.js」がその作品の共通設定ファイルとなります。
+```
+|settingType=tickle| 
+```
+
+## 4. 画像ファイルの自動プリロード設定
+- word/mask_data などの背景・マスクモーションに(.bmp/.png/.gif/.jpg)の記述があれば、  
+譜面ヘッダー `preloadImages`に記述をしなくても自動でプリロードされるようになる機能を追加しました。  
+譜面ヘッダー `autoPreload` を設定するだけで設定完了です。
+```
+|autoPreload=true|
+```
+
+## 5. 関数名の変更 (customjs利用者向け)
+- 多くの箇所でCSSクラスを参照することになったため、関数名が変わりました。  
+従来の関数はそのまま利用できます。
+
+|v9まで|v10以後|
+|----|----|
+|createButton|createCssButton|
+|createDivLabel|createDivCssLabel|
+|makeSettingLblButton|makeSettingLblCssButton|
+|makeDifLblButton|makeDifLblCssButton|
+|makeMiniButton|makeMiniCssButton|
+|makeResultPlayData|makeCssResultPlayData|
+|makeResultSymbol|makeCssResultSymbol|
+
+`createArrowEffect`, `createColorObject`についてはそのまま使えるので名前を変えていません。
