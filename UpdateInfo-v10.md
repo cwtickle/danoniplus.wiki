@@ -24,7 +24,7 @@
 |skin|追加|danoni_skin_light.css|白背景スキン|
 
 ## 新機能と使い方
-## 1. スキン
+## 1. スキンの実装
 - スキンファイルを使って、全体的な色替えが行えるようになりました。
 
 ### ファイル構成
@@ -140,3 +140,30 @@ document.querySelector(`#lblArrow`).style.left = `0px`;
 |makeResultSymbol|makeCssResultSymbol|
 
 `createArrowEffect`, `createColorObject`についてはそのまま使えるので名前を変えていません。
+
+## 6. danoni_custom.js, danoni_setting.js の任意化
+- 外部ファイルの読み込み関数の仕様が変わり、エラー時でも続行可となったことで実現しました。
+```javascript
+/**
+ * 外部jsファイルの読込
+ * @param {string} _url 
+ * @param {function} _callback 
+ * @param {boolean} _requiredFlg (default : true / 読込必須)
+ * @param {string} _charset (default : UTF-8)
+ */
+function loadScript(_url, _callback, _requiredFlg = true, _charset = `UTF-8`) {
+	const script = document.createElement(`script`);
+	script.type = `text/javascript`;
+	script.src = _url;
+	script.charset = _charset;
+	script.onload = _ => _callback();
+	script.onerror = _ => {
+		if (_requiredFlg) {
+			makeWarningWindow(C_MSG_E_0041.split(`{0}`).join(_url.split(`?`)[0]));
+		} else {
+			_callback();
+		}
+	};
+	document.querySelector(`head`).appendChild(script);
+}
+```
