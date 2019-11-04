@@ -26,6 +26,7 @@
 |skin|追加|danoni_skin_light.js|白背景スキン拡張|
 |skin|追加|danoni_skin_skyblue.css|スカイブルースキン|
 |skin|追加|danoni_skin_skyblue.js|スカイブルースキン拡張|
+|skin|追加|danoni_skin_background.css|背景用スキンテンプレート|
 
 ※ jsファイルは任意です。無くても動作します。
 
