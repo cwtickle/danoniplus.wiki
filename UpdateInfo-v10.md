@@ -5,6 +5,7 @@
 ## 変更ファイル一式
 - 多くのファイルで変更があります。
 必要なファイルまで上書きしないよう注意してください。
+- `danoni_custom.js`, `danoni_setting.js`の変更はありません。
 
 |フォルダ名|状態|変更ファイル名|備考|
 |----|----|----|----|
@@ -138,8 +139,7 @@ document.querySelector(`#lblArrow`).style.left = `0px`;
 |makeMiniButton|makeMiniCssButton|
 |makeResultPlayData|makeCssResultPlayData|
 |makeResultSymbol|makeCssResultSymbol|
-
-`createArrowEffect`, `createColorObject`についてはそのまま使えるので名前を変えていません。
+|createArrowEffect<br>createColorObject|createColorObject (統一)|
 
 ## 6. danoni_custom.js, danoni_setting.js の任意化
 - 外部ファイルの読み込み関数の仕様が変わり、  
