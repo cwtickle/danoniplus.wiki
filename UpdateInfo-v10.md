@@ -21,11 +21,11 @@
 |img|名称変更|morara.png|モララー画像|
 |img|名称変更|onigiri.png|おにぎり画像|
 |skin|追加|danoni_skin_default.css|デフォルトスキン|
-|skin|追加|danoni_skin_default.js|デフォルトスキン拡張※|
+|skin|追加|danoni_skin_default.js|デフォルトスキン拡張|
 |skin|追加|danoni_skin_light.css|白背景スキン|
-|skin|追加|danoni_skin_light.js|白背景スキン拡張※|
+|skin|追加|danoni_skin_light.js|白背景スキン拡張|
 |skin|追加|danoni_skin_skyblue.css|スカイブルースキン|
-|skin|追加|danoni_skin_skyblue.js|スカイブルースキン拡張※|
+|skin|追加|danoni_skin_skyblue.js|スカイブルースキン拡張|
 
 ※ jsファイルは任意です。無くても動作します。
 
