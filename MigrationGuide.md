@@ -12,6 +12,12 @@
 また、skinフォルダをcss, imgフォルダと同じ階層に置いてください。  
 ※danoni_custom.js, danoni_setting.jsの入れ替えは不要です。
 
+### 2. 設定画面のoptionsprite位置変更
+- 設定画面の各項目を覆うoptionspriteについて、背景色を塗ったときに欠けが起こらないよう、位置を調整しました。
+
+#### 🛠 修正事項
+- optionsprite上に別オブジェクトを配置している場合、X方向に25px, Y方向に20pxを足してください。
+
 ## ⭐️ v8 -> v9
 ### 1. 矢印・フリーズアローのオブジェクトルート変更
 - 以下のように変更しました。arrowSprite0/1は、mainSpriteの子要素です。
