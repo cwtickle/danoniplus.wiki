@@ -6,6 +6,7 @@
 |musicUrl=PetitMagie.mp3|
 |musicUrl=PetitMagie.js|
 |musicUrl=rainbow.mp3$rainbow2.js|
+|musicUrl=(..)PetitMagie.mp3|  // 作品ページと同じフォルダを参照
 ```
 ### 説明
 1. 楽曲ファイル本体(mp3/wav/ogg)を指定する場合
@@ -49,6 +50,7 @@ musicTitleの"$"区切り、musicNoの番号と連動します。
 
 |Version|変更内容|
 |----|----|
+|[v10.0.0](../releases/tag/v10.0.0)|`(..)`を先頭に指定することで作品ページと同じフォルダを参照するように変更|
 |[v4.0.0](../releases/tag/v4.0.0)|"$"区切りで複数曲指定できるように変更|
 |[v1.7.0](../releases/tag/v1.7.0)|base64変換したmp3データ(jsファイル)を指定できるように変更|
 |[v1.0.0<br>(v0.40.0)](../releases/tag/v1.0.1)|初回実装|
