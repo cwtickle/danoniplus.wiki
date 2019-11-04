@@ -26,6 +26,7 @@ Dancing☆Onigiri(CW Edition)ソースの各ファイルの詳細説明です。
 |js|danoni_custom2.js|ユーザカスタム用ソースその２（作品別カスタム）。<br>danoni_main.jsから呼び出して使う。利用は任意。<br>使用の際は、[譜面ヘッダー#customjs](dos-h0019-customjs)にて設定しないと使用できない。|
 |music|---|音楽ファイルの格納場所。[譜面ヘッダー#musicFolder](dos-h0013-musicFolder)にて作品別に変えることもできる。|
 |music|nosound.mp3|最初から入っている無音ファイル。|
+|skin|---|スキン用のcss/jsファイルの格納場所。<br>danoni_skin_XXX.cssの形で指定。|
 |skin|danoni_skin_default.css|デフォルトスキン|
 |skin|danoni_skin_default.js|デフォルトスキン拡張|
 |skin|danoni_skin_light.css|白背景スキン|
