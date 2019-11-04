@@ -3,6 +3,17 @@
 - 最新の情報は[Release](../../releases)をご覧ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
+## ⭐️ v10
+- スキン機能の実装
+- 背景・マスクに対象拡張子のデータがあれば、自動でpreloadする機能を実装
+- danoni_setting.js をグループごとに分けられるように変更
+- js, css, skinフォルダ配下のファイル指定に対してカレントディレクトリ指定に対応
+- danoni_custom.js や danoni_setting.js が無くても動作するように変更
+- Canvasタグを使用しなくても動作するように変更
+
+### 📔 Documentation
+- [更新情報-v10](UpdateInfo-v10)
+
 ## ⭐️ v9
 - Appearanceオプションの実装
 - Ready表示の遅延フレーム設定を追加
