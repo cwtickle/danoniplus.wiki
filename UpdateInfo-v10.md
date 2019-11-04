@@ -21,8 +21,13 @@
 |img|名称変更|morara.png|モララー画像|
 |img|名称変更|onigiri.png|おにぎり画像|
 |skin|追加|danoni_skin_default.css|デフォルトスキン|
-|skin|追加|danoni_skin_default.js|デフォルトスキン拡張|
+|skin|追加|danoni_skin_default.js|デフォルトスキン拡張※|
 |skin|追加|danoni_skin_light.css|白背景スキン|
+|skin|追加|danoni_skin_light.js|白背景スキン拡張※|
+|skin|追加|danoni_skin_skyblue.css|スカイブルースキン|
+|skin|追加|danoni_skin_skyblue.js|スカイブルースキン拡張※|
+
+※ jsファイルは任意です。無くても動作します。
 
 ## 新機能・変更点
 ## 1. スキンの実装
@@ -35,9 +40,9 @@
 |フォルダ名|ファイル名|必須|役割|
 |----|----|----|----|
 |skin|danoni_skin_default.css|*|スキン指定が無い場合のデフォルトスキン。<br>v9までのデザインはこのファイルに移行されています。|
-|skin|danoni_skin_default.js||デフォルトスキンのjs拡張。フォーマットのみ。<br>無くても動作します。|
+|skin|danoni_skin_default.js||デフォルトスキンのjs拡張。フォーマットのみ。無くても動作します。|
 |skin|danoni_skin_light.css||白背景スキン。|
-|skin|danoni_skin_light.js||白背景スキンのjs拡張。<br>無くても動作するため、同梱していません。|
+|skin|danoni_skin_light.js||白背景スキンのjs拡張。デフォルト色パターンを変更しています。|
 
 ### 使い方
 - スキンをデフォルト以外に設定する場合、作品ページの**Canvasタグを取る**必要があります。  
