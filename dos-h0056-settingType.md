@@ -1,0 +1,17 @@
+[← 譜面ヘッダー仕様に戻る](dos_header)
+## settingType
+### 使い方
+```
+|settingType=original|
+|skinType=(..)special|
+```
+### 説明
+適用する共通設定名を指定します。  
+未指定の場合、jsフォルダ内の`danoni_setting.js`が適用されます。  
+上記1番目の場合、`danoni_setting_original.js`となり、2番目の場合は作品ページと同じ場所にある`danoni_setting_special.js`が読み込まれます。
+
+### バージョン履歴
+
+|Version|変更内容|
+|----|----|
+|[v10.0.0](../releases/tag/v10.0.0)|初回実装|
