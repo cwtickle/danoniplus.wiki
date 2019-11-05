@@ -12,7 +12,9 @@
 - Canvasタグを使用しなくても動作するように変更
 
 ### 📔 Documentation
-- [更新情報-v10](UpdateInfo-v10)
+- [更新情報 (UpdateInfo-v10)](UpdateInfo-v10)
+- [アップグレードガイド](MigrationGuide)
+- 譜面ヘッダー仕様 ( [musicUrl](dos-h0011-musicUrl) / [customjs](dos-h0019-customjs) / [skinType](dos-h0054-skinType) / [settingType](dos-h0056-settingType) / [autoPreload](dos-h0055-autoPreload) )
 
 ## ⭐️ v9
 - Appearanceオプションの実装
