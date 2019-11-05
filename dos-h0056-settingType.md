@@ -3,7 +3,7 @@
 ### 使い方
 ```
 |settingType=original|
-|skinType=(..)special|
+|settingType=(..)special|
 ```
 ### 説明
 適用する共通設定名を指定します。  
