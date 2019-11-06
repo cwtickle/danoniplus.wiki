@@ -66,8 +66,8 @@ blankFrameは、ParaFla!ソースで言うところの開始前の「何もし�
    |tuning=ティックル,http://cw7.sakura.ne.jp/|
 '>
 <div id="canvas-frame" style="width:600px;margin:auto;">
-   <canvas id="layer0" width="600" height="500"></canvas>
-   <canvas id="layer1" width="600" height="500"></canvas>
+   <canvas id="layer0" width="600" height="500"></canvas> <!-- v10以降、この行は不要 -->
+   <canvas id="layer1" width="600" height="500"></canvas> <!-- v10以降、この行は不要 -->
 </div>
 ```
 
