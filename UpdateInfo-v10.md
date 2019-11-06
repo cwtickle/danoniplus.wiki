@@ -175,3 +175,12 @@ function loadScript(_url, _callback, _requiredFlg = true, _charset = `UTF-8`) {
 	document.querySelector(`head`).appendChild(script);
 }
 ```
+
+## 7. customBackUse, customBackMainUse の無効化 (スキン利用時)
+- スキン利用時（Canvas未使用時）は背景描画のON/OFF機能は無効化されます。
+- 代わりに、スキンのjs側で必要に応じて設定します。`#divBack`が背景用オブジェクトです。
+
+### 設定例
+```javascript
+    divBack.style.background = `linear-gradient(#000000, #222222)`;
+```
