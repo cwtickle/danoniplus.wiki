@@ -66,8 +66,9 @@
     '>
     <!--// Dancing☆Onigiri(CW Edition)本体。widthの値は変更可能。500px以上推奨。 //-->
     <div id="canvas-frame" style="width:500px;margin:auto;">
-      <canvas id="layer0" width="500" height="500"></canvas>
-      <canvas id="layer1" width="500" height="500"></canvas>
+	<p>ゲームを準備しています...</p>
+	<p>このメッセージがいつまでも消えない場合、<br>
+		Google ChromeやFirefox等、HTML5に対応したブラウザをご利用ください。</p>
     </div>
   </body>
 </html>
@@ -123,8 +124,9 @@ swfファイルはFlash版のみの話なので、上記のhtmlファイルが�
     <input type="hidden" name="externalDosCharset" id="externalDosCharset" value="Shift_JIS">
     <!--// Dancing☆Onigiri(CW Edition)本体。widthの値は変更可能。500px以上推奨。 //-->
     <div id="canvas-frame" style="width:500px;margin:auto;">
-      <canvas id="layer0" width="500" height="500"></canvas>
-      <canvas id="layer1" width="500" height="500"></canvas>
+	<p>ゲームを準備しています...</p>
+	<p>このメッセージがいつまでも消えない場合、<br>
+		Google ChromeやFirefox等、HTML5に対応したブラウザをご利用ください。</p>
     </div>
   </body>
 </html>
