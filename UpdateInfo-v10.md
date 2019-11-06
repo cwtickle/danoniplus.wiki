@@ -177,10 +177,65 @@ function loadScript(_url, _callback, _requiredFlg = true, _charset = `UTF-8`) {
 ```
 
 ## 7. customBackUse, customBackMainUse の無効化 (スキン利用時)
-- スキン利用時（Canvas未使用時）は背景描画のON/OFF機能は無効化されます。
+- スキン利用時（Canvas未使用時）は背景描画のON/OFF機能が無効化されます。
 - 代わりに、スキンのjs側で必要に応じて設定します。`#divBack`が背景用オブジェクトです。
 
 ### 設定例
 ```javascript
     divBack.style.background = `linear-gradient(#000000, #222222)`;
+```
+
+## 8. 矢印オブジェクトのグループ化
+- 矢印やおにぎり画像について、`g_imgObj`でまとめて定義するようになりました。  
+これにより、`g_imgObj`の値を変更することでオブジェクトの変更が可能となります。
+
+```javascript
+const g_imgObj = {
+	// 矢印及び塗りつぶし部分
+	arrow: C_IMG_ARROW,
+	arrowShadow: C_IMG_ARROWSD,
+	onigiri: C_IMG_ONIGIRI,
+	onigiriShadow: C_IMG_AASD,
+	giko: C_IMG_GIKO,
+	gikoShadow: C_IMG_AASD,
+	iyo: C_IMG_GIKO,
+	iyoShadow: C_IMG_AASD,
+	c: C_IMG_C,
+	cShadow: C_IMG_AASD,
+	morara: C_IMG_MORARA,
+	moraraShadow: C_IMG_AASD,
+	monar: C_IMG_MONAR,
+	monarShadow: C_IMG_AASD,
+
+	// ステップゾーン
+	arrowStep: C_IMG_ARROW,
+	arrowShadowStep: C_IMG_ARROWSD,
+	onigiriStep: C_IMG_ONIGIRI,
+	onigiriShadowStep: C_IMG_AASD,
+	gikoStep: C_IMG_GIKO,
+	gikoShadowStep: C_IMG_AASD,
+	iyoStep: C_IMG_GIKO,
+	iyoShadowStep: C_IMG_AASD,
+	cStep: C_IMG_C,
+	cShadowStep: C_IMG_AASD,
+	moraraStep: C_IMG_MORARA,
+	moraraShadowStep: C_IMG_AASD,
+	monarStep: C_IMG_MONAR,
+	monarShadowStep: C_IMG_AASD,
+
+	// ヒットゾーン
+	arrowStepHit: C_IMG_ARROW,
+	onigiriStepHit: C_IMG_ONIGIRI,
+	gikoStepHit: C_IMG_GIKO,
+	iyoStepHit: C_IMG_GIKO,
+	cStepHit: C_IMG_C,
+	moraraStepHit: C_IMG_MORARA,
+	monarStepHit: C_IMG_MONAR,
+
+	// カーソル、フリーズアローバー、ライフ用バー、ボーダー表示
+	cursor: C_IMG_CURSOR,
+	frzBar: C_IMG_FRZBAR,
+	lifeBar: C_IMG_LIFEBAR,
+	lifeBorder: C_IMG_LIFEBORDER,
+};
 ```
