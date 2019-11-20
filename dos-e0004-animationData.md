@@ -43,12 +43,14 @@
 設定を行う画面により、データ名が異なります。  
 back_data, mask_dataはメイン画面用のため、譜面別にデータを持たせることができます。  
 メイン(リバース)は未指定の場合、メイン(通常)のものが採用されます。  
+メイン(Cross, Split 他)についても同様です。  
 
 |画面|背景用モーション|マスク用モーション|
 |----|----|----|
 |タイトル|backtitle_data|masktitle_data|
 |メイン(通常)|back_data, <br>back2_data, <br>...|mask_data, <br>mask2_data, <br>...|
 |メイン(リバース)|backRev_data, <br>backRev2_data, <br>...|maskRev_data, <br>maskRev2_data, <br>...|
+|メイン(Cross, Split 他)|backAlt_data, <br>backAlt2_data, <br>...|maskAlt_data, <br>maskAlt2_data, <br>...|
 |リザルト(クリア時)|backresult_data<br>backresult2_data<br>...|maskresult_data<br>maskresult2_data<br>...|
 |リザルト(途中終了時)|backfailedS_data<br>backfailedS2_data<br>...|maskfailedS_data<br>maskfailedS2_data<br>...|
 |リザルト(ノルマ失敗時)|backfailedB_data<br>backfailedB2_data<br>...|maskfailedB_data<br>maskfailedB2_data<br>...|
@@ -132,6 +134,7 @@ back_data, mask_dataはメイン画面用のため、譜面別にデータを持
 
 |Version|変更内容|
 |----|----|
+|[v10.2.1](../releases/tag/v10.2.1)|・スクロール拡張設定用背景・マスクモーション(backAlt_data, maskAlt_data)の実装|
 |[v9.1.0](../releases/tag/v9.1.0)|・背景／マスクモーションの適用順序設定を追加<br>（リザルトモーションと同様の設定）|
 |[v8.0.0](../releases/tag/v8.0.0)|・リザルトモーションの譜面別設定を実装|
 |[v7.9.0](../releases/tag/v7.9.0)|・クリア失敗時のリザルトモーション実装<br>・コメント行を実装|
