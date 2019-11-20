@@ -1,17 +1,18 @@
 [← 譜面ヘッダー仕様に戻る](dos_header)
-## motionUse / shuffleUse / autoPlayUse / gaugeUse / appearanceUse
-[ver3.x以降]
+## motionUse / scrollUse / shuffleUse / autoPlayUse / gaugeUse / appearanceUse
 
 ### 使い方
 ```
 |motionUse=false|
+|scrollUse=false|
 |shuffleUse=false|
 |autoPlayUse=false|
 |gaugeUse=false|
 |appearanceUse=false|
 ```
 ### 説明
-設定画面の項目「Motion」「Shuffle」「AutoPlay」「Gauge」「Appearance」を作品の都合上使用させない場合に使用します。  
+設定画面の項目「Motion」「Scroll」「Shuffle」「AutoPlay」「Gauge」「Appearance」を作品の都合上使用させない場合に使用します。  
+「ScrollUse」については、falseにした場合でもReverseは設定可能です。  
 
 |値|既定|内容|
 |----|----|----|
@@ -22,5 +23,6 @@
 
 |Version|変更内容|
 |----|----|
+|[v10.2.1](../releases/tag/v10.2.1)|スクロール拡張実装に伴い、Scrollの利用有無設定を追加|
 |[v9.0.0](../releases/tag/v9.0.0)|Appearance実装に伴い、Appearanceの利用有無設定を追加|
 |[v3.1.0](../releases/tag/v3.1.0)|初回実装|
