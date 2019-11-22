@@ -10,11 +10,14 @@
 - js, css, skinフォルダ配下のファイル指定に対してカレントディレクトリ指定に対応
 - danoni_custom.js や danoni_setting.js が無くても動作するように変更
 - Canvasタグを使用しなくても動作するように変更
+- MacOS, iOS (Safari)において動作しない問題を修正 (v5, v8, v9にも適用済)
+- スクロール拡張（Cross / Split / Flat 他）に対応
 
 ### 📔 Documentation
 - [更新情報 (UpdateInfo-v10)](UpdateInfo-v10)
 - [アップグレードガイド](MigrationGuide)
-- 譜面ヘッダー仕様 ( [musicUrl](dos-h0011-musicUrl) / [customjs](dos-h0019-customjs) / [skinType](dos-h0054-skinType) / [settingType](dos-h0056-settingType) / [autoPreload](dos-h0055-autoPreload) )
+- 譜面ヘッダー仕様 ( [musicUrl](dos-h0011-musicUrl) / [customjs](dos-h0019-customjs) / [skinType](dos-h0054-skinType) / [settingType](dos-h0056-settingType) / [autoPreload](dos-h0055-autoPreload) / [scrollUse](dos-h0035-settingUse) )
+- 譜面データによる画面効果 ( [word_data](dos-e0003-wordData) / [back_data / mask_data](dos-e0004-animationData) )
 
 ## ⭐️ v9
 - Appearanceオプションの実装
