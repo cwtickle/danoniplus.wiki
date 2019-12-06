@@ -51,7 +51,8 @@
 |----|----|----|----|
 |lblDifficulty|Difficulty|x=0<br>y=-5||
 |lnkDifficulty|Difficulty変更ボタン|x=160<br>y=0||
-|lnkDifficultyR|Difficulty変更ボタン(右回り)|x=160<br>y=0||
+|lnkDifficultyL|Difficulty変更ボタン(左回り)|x=120<br>y=0||
+|lnkDifficultyR|Difficulty変更ボタン(右回り)|x=200<br>y=0||
 
 ### 表示系、リンク
 |ID名|概要|位置|補足|
