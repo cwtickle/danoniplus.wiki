@@ -2,6 +2,7 @@
 
 ## How To Play
 * [ゲーム画面の説明](AboutGameSystem) [:pencil:](AboutGameSystem/_edit)
+* [ローカルでのプレイ方法](HowToLocalPlay) [:pencil:](HowToLocalPlay/_edit)
 
 ## How To Make
 
