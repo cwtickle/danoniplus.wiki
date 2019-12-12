@@ -11,7 +11,7 @@ Chromeの「設定」を開きます。
 」の**チェックを外します。**  
 ※下記は Chrome 79の場合であり、後継バージョンの場合は表示が異なる場合があります。
 
-![91local](https://cw7.sakura.ne.jp/danoni/wiki/91local.png)
+
 
 ![92local](https://cw7.sakura.ne.jp/danoni/wiki/92local.png)
 
