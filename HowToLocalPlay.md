@@ -13,7 +13,7 @@ Chromeの「設定」を開きます。
 
 
 
-![92local](https://cw7.sakura.ne.jp/danoni/wiki/92local.png)
+![92local](https://cw7.sakura.ne.jp/danoni/wiki/92local_.png)
 
 ### 2. Chromeの終了
 
