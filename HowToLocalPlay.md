@@ -5,9 +5,45 @@
 最初に以下A, Bどちらかの設定が必要です。
 
 ## A. ローカルサーバーを立てる
-- 最終的にはこの方法になると思います。  
-方法は追って掲載予定。
+- 初回の設定が終われば、次回以降は1～3は省略できます。
 
+### 1. Xampp をダウンロード
+https://www.apachefriends.org/jp/index.html
+
+### 2. Xampp をインストール
+- 基本的に「Next」を押すだけでインストール可能です。
+<details>
+<summary>詳細はこちらを展開してください。</summary>
+
+![81-0xampp](https://cw7.sakura.ne.jp/danoni/wiki/81-0xampp.png)  
+![81-1xampp](https://cw7.sakura.ne.jp/danoni/wiki/81-1xampp.png)  
+![81-2xampp](https://cw7.sakura.ne.jp/danoni/wiki/81-2xampp.png)  
+![81-3xampp](https://cw7.sakura.ne.jp/danoni/wiki/81-3xampp.png)  
+![81-4xampp](https://cw7.sakura.ne.jp/danoni/wiki/81-4xampp.png)  
+![81-5xampp](https://cw7.sakura.ne.jp/danoni/wiki/81-5xampp.png)  
+![81-6xampp](https://cw7.sakura.ne.jp/danoni/wiki/81-6xampp.png)  
+![81-7xampp](https://cw7.sakura.ne.jp/danoni/wiki/81-7xampp.png)  
+![81-8xampp](https://cw7.sakura.ne.jp/danoni/wiki/81-8xampp.png)  
+![81-9xampp](https://cw7.sakura.ne.jp/danoni/wiki/81-9xampp.png)  
+</details>
+
+### 3. Xamppの起動・設定
+- Config -> httpd.conf をクリックします。
+![81-10xampp](https://cw7.sakura.ne.jp/danoni/wiki/81-10xampp.png)  
+![81-11xampp](https://cw7.sakura.ne.jp/danoni/wiki/81-11xampp.png)
+
+- DocumentRoot 及び Directoryの値を、ダンおにを作成しているフォルダーに設定します。  
+- 例) C:/danoniplus　※"￥"は"/"に変更してください。  
+![81-12xampp](https://cw7.sakura.ne.jp/danoni/wiki/81-12xampp.png)  
+
+### 4. Apacheの起動
+- Apacheの「Start」ボタンを押してApacheを起動します。
+![81-13xampp](https://cw7.sakura.ne.jp/danoni/wiki/81-13xampp.png)
+
+### 5. ブラウザを起動して、ダンおにが起動することを確認します。
+例えば、`C:\danoniplus\danoni\danoni1.html`にあるファイルを確認するときは  
+`http://localhost/danoni/danoni1.html`へアクセスすればOKです。  
+![81-14xampp](https://cw7.sakura.ne.jp/danoni/wiki/81-14xampp.png)
 
 参考
 https://qiita.com/massie_g/items/2913066e596dae197539
