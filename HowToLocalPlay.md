@@ -48,6 +48,10 @@ https://www.apachefriends.org/jp/index.html
 `http://localhost/danoni/danoni1.html`へアクセスすればOKです。  
 ![81-14xampp](https://cw7.sakura.ne.jp/danoni/wiki/81-14xampp.png)
 
+- danoni_main.jsを入れ替えるときはキャッシュが残っていることがあるので、  
+スーパーリロード（Ctrl + F5キー）を行ってください。  
+- 終了するときは、Apacheの「Stop」ボタンを押して終了してください。
+
 参考
 https://qiita.com/massie_g/items/2913066e596dae197539
 
