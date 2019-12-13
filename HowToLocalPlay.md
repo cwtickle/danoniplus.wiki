@@ -14,7 +14,7 @@ https://www.apachefriends.org/jp/index.html
 ### 2. Xampp をインストール
 - 基本的に「Next」を押すだけでインストール可能です。
 <details>
-<summary>詳細は**ここをクリック**してください。</summary>
+<summary>詳細は[ここをクリック]してください。</summary>
 
 ![81-0xampp](https://cw7.sakura.ne.jp/danoni/wiki/81-0xampp.png)  
 ![81-1xampp](https://cw7.sakura.ne.jp/danoni/wiki/81-1xampp.png)  
