@@ -30,6 +30,8 @@ https://www.apachefriends.org/jp/index.html
 ### 3. Xamppの起動・設定
 - Config -> httpd.conf をクリックします。
 ![81-10xampp](https://cw7.sakura.ne.jp/danoni/wiki/81-10xampp.png)  
+
+- Windowsの場合、次回以降すぐに起動できるよう、「ピン止め」しておくと便利です。
 ![81-11xampp](https://cw7.sakura.ne.jp/danoni/wiki/81-11xampp.png)
 
 - DocumentRoot 及び Directoryの値を、ダンおにを作成しているフォルダーに設定します。  
