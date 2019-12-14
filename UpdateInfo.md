@@ -3,6 +3,17 @@
 - 最新の情報は[Release](../../releases)をご覧ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
+## ⭐️ v11
+- Displayオプションのデフォルト設定を追加
+- カスタム用のDisplayオプション「Special」を追加
+- 判定キャラクタの下にFast/Slow/Just表記を追加
+- 判定キャラクタの位置調整機能を追加
+- 5keyのKeyPattern: 3(おにぎり中央)の既定のキーコンフィグを変更
+- 7keyの既定のキーコンフィグを追加
+
+### 📔 Documentation
+- 譜面ヘッダー仕様 ( [settingType](dos-h0056-settingType) )
+
 ## ⭐️ v10
 - スキン機能の実装
 - 背景・マスクに対象拡張子のデータがあれば、自動でpreloadする機能を実装
@@ -12,6 +23,9 @@
 - Canvasタグを使用しなくても動作するように変更
 - MacOS, iOS (Safari)において動作しない問題を修正 (v5, v8, v9にも適用済)
 - スクロール拡張（Cross / Split / Flat 他）に対応
+- 矢印のヒット部分を押したタイミングに応じて変わるように変更
+- 矢印名で指定できる種類を拡張  
+（ある程度任意の名前を指定しても、フリーズアローが自動で対応するように変更）
 
 ### 📔 Documentation
 - [更新情報 (UpdateInfo-v10)](UpdateInfo-v10)
