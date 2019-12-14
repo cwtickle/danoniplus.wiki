@@ -12,7 +12,7 @@
 - 7keyの既定のキーコンフィグを追加
 
 ### 📔 Documentation
-- 譜面ヘッダー仕様 ( [displayUse](dos-h0057-displayUse) )
+- 譜面ヘッダー仕様 ( [displayUse](dos-h0057-displayUse) / [arrowJdgY / frzJdgY](dos-h0058-jdgY) )
 
 ## ⭐️ v10
 - スキン機能の実装
