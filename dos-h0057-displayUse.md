@@ -1,5 +1,5 @@
 [← 譜面ヘッダー仕様に戻る](dos_header)
-## stepZoneUse / judgementUse / lifeGaugeUse / musicInfoUse / speedUse / colorUse / lyricsUse / backgroundUse / arrowEffectUse / specialUse
+## displayUse<br>(stepZone, judgement, lifeGauge, musicInfo, speed, color, lyrics, background, arrowEffect, special)
 
 ### 使い方
 ```
