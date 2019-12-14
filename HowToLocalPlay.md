@@ -48,9 +48,17 @@ https://www.apachefriends.org/jp/index.html
 `http://localhost/danoni/danoni1.html`へアクセスすればOKです。  
 ![81-14xampp](https://cw7.sakura.ne.jp/danoni/wiki/81-14xampp.png)
 
-- danoni_main.jsを入れ替えるときはキャッシュが残っていることがあるので、  
-スーパーリロード（Ctrl + F5キー）を行ってください。  
+- danoni_main.jsを入れ替えるときはキャッシュが残っていることがあります。  
+スーパーリロード（Ctrl + F5キー）を行うか、  
+.htaccessというファイルを DocumentRoot に指定したフォルダに置いてください。  
+中身は下記のように記載します。
+```
+FileEtag None
+RequestHeader unset If-Modified-Since
+Header set Cache-Control no-store
+```
 - 終了するときは、Apacheの「Stop」ボタンを押して終了してください。
+![81-13xampp](https://cw7.sakura.ne.jp/danoni/wiki/81-13xampp.png)
 
 参考
 https://qiita.com/massie_g/items/2913066e596dae197539
