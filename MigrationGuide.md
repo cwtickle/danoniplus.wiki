@@ -2,6 +2,13 @@
 - 最新の情報は[Release](../../releases)をご覧ください。
 - 更新情報の概要については[更新情報(UpdateInfo)](UpdateInfo)もご覧ください。
 
+## ⭐️ v10 -> v11
+### 1. danoni_contents.jsの更新
+- キーコンフィグの見直しを行っています。
+
+#### 🛠 修正事項（必須）
+- danoni_contents.js を入れ替えてください。（./js/lib にあります）
+
 ## ⭐️ v9 -> v10
 ### 1. スキンファイル追加・画像ファイル名変更
 - [更新情報(UpdateInfo-v10)](UpdateInfo-v10)にも追記していますが、  
