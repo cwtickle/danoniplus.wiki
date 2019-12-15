@@ -5,6 +5,7 @@
 ```Batchfile
 mklink /D C:\danoniplus C:\xampp\htdocs\danoniplus
 ```
+※ C:\xampp\htdocs にドキュメントルートがあることが前提です。(Xamppの既定値)
 
 これにより、httpd.confを変更しなくても `http://localhost/danoniplus/`にアクセスすればダンおに用フォルダーへアクセスできます。
 
