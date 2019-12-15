@@ -36,6 +36,8 @@ https://www.apachefriends.org/jp/index.html
 ![81-11xampp](./wiki/81-11xampp.png)
 
 - DocumentRoot 及び Directoryの値を、ダンおにを作成しているフォルダーに設定します。  
+※すでにXamppが導入済みで、Directoryを変えたくない場合は[こちら](HowToLocalPlay-Appendix)をご覧ください。
+
 - 例) C:/danoniplus　※"￥"は"/"に変更してください。  
 ![81-12xampp](./wiki/81-12xampp.png)  
 
