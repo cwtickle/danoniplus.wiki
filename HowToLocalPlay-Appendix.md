@@ -3,9 +3,9 @@
 - シンボリックリンクを使用します。  
 ダンおにフォルダーが`C:\danoniplus`の場合、コマンドプロンプト もしくは PowerShell(管理者)にて下記のように指定します。
 ```Batchfile
-mklink /D C:\danoniplus C:\xampp\htdocs\danoniplus
+mklink /D C:\danoniplus C:\xampp\apache\htdocs\danoniplus
 ```
-※ C:\xampp\htdocs にドキュメントルートがあることが前提です。(Xamppの既定値)
+※ C:\xampp\apache\htdocs にドキュメントルートがあることが前提です。(Xamppの既定値)
 
 これにより、httpd.confを変更しなくても `http://localhost/danoniplus/`にアクセスすればダンおに用フォルダーへアクセスできます。
 
