@@ -27,7 +27,7 @@ Dancing☆Onigiri(CW Edition)ソースでは、
 |&copy;2018 ティックル, CW Ver...|このGitHubのページへリンクします。(別窓)|
 
 ## 設定・オプション画面 (optionInit)
-![dom2](http://cw7.sakura.ne.jp/danoni/wiki/dom2.png)
+![dom2](./wiki/dom2.png)
 
 「divRoot」の上の階層の「optionSprite」が出てきました。  
 「optionSprite」上には、Difficultyなどの設定項目や、それに対応するボタンが乗っかります。  
@@ -42,7 +42,7 @@ Dancing☆Onigiri(CW Edition)ソースでは、
 |Play|今の設定でゲームを開始します。|
 
 ## キーコンフィグ画面 (keyconfigInit)
-![dom5](http://cw7.sakura.ne.jp/danoni/wiki/dom5.png)
+![dom5](./wiki/dom5.png)
 
 設定・オプション画面と構成は同じです。  
 サンプルとなるステップゾーンやカーソルが上の階層である「keyconSprite」に乗っています。  
@@ -57,14 +57,14 @@ Dancing☆Onigiri(CW Edition)ソースでは、
 
 
 ## 読込画面 (loadingScoreInit)
-![dom1](http://cw7.sakura.ne.jp/danoni/wiki/dom1.png)
+![dom1](./wiki/dom1.png)
 
 ここもタイトルと同じです。  
 ただし、ここは計算が終わるとすぐにメイン画面に飛んでしまうため、  
 画面としての位置づけは無いに等しいです。  
 
 ## メイン画面 (mainInit)
-![dom3](http://cw7.sakura.ne.jp/danoni/wiki/dom3_2.png)
+![dom3](./wiki/dom3_2.png)
 
 画面内で最もDOMを使っている箇所です。  
 backSprite/mainSprite/infoSprite/judgeSprite/maskSpriteは上下関係があり、  
@@ -77,26 +77,26 @@ mainSpriteの中で作られたオブジェクトはinfoSpriteのいずれのオ
 そのオブジェクトだけアルファを掛けるといったことができます。  
 
 ### ステップゾーン  
-![arrow_tree](http://cw7.sakura.ne.jp/danoni/wiki/arrow_tree_1.png)  
+![arrow_tree](./wiki/arrow_tree_1.png)  
 
 ステップゾーンは本体(stepj)と空押し部分(stepDivj)、矢印がヒットしたときのモーション(stepHitj)の3つの組み合わせで構成されています。  
 (jは矢印番号で、左から右、上から下の順で0から順に数字が割り振られます。)  
 ヒットモーション(stepHitj)は普段は隠れていますが、矢印とステップゾーンが重なったときに表示されます。  
 
 ### 矢印 
-![arrow](http://cw7.sakura.ne.jp/danoni/wiki/arrow.png)  
+![arrow](./wiki/arrow.png)  
 
 矢印は単純に1つのオブジェクト(arrowj_k)のみです。  
 jは矢印番号、kはその矢印が何番目の矢印かを表します。  
 
 ### フリーズアロー 
-![frzarrow](http://cw7.sakura.ne.jp/danoni/wiki/frzArrow.png)  
+![frzarrow](./wiki/frzArrow.png)  
 
 フリーズアローは開始矢印(本体・塗り）、帯、終了矢印（本体・塗り）で構成されます。  
 ヒット時（押しっぱなし時）は開始矢印（本体）が隠れ、開始矢印（塗り）が白色に変化します。  
 
 ## 結果画面 (resultInit)
-![dom4](http://cw7.sakura.ne.jp/danoni/wiki/dom4_1.png)
+![dom4](./wiki/dom4_1.png)
 
 タイトル画面と構成はほぼ同じです。  
 
