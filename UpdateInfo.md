@@ -30,6 +30,7 @@
 ### 📔 Documentation
 - [更新情報 (UpdateInfo-v10)](UpdateInfo-v10)
 - [アップグレードガイド](MigrationGuide)
+- [ソースの構成](AboutSource)
 - 譜面ヘッダー仕様 ( [musicUrl](dos-h0011-musicUrl) / [customjs](dos-h0019-customjs) / [skinType](dos-h0054-skinType) / [settingType](dos-h0056-settingType) / [autoPreload](dos-h0055-autoPreload) / [scrollUse](dos-h0035-settingUse) )
 - 譜面データによる画面効果 ( [word_data](dos-e0003-wordData) / [back_data / mask_data](dos-e0004-animationData) )
 
