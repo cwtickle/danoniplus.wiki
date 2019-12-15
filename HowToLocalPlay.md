@@ -28,7 +28,7 @@ https://www.apachefriends.org/jp/index.html
 ![81-9xampp](./wiki/81-9xampp.png)  
 </details>
 
-### 3. Xamppの起動・設定
+### 3. Xampp（Apache）の設定
 - Config -> httpd.conf をクリックします。
 ![81-10xampp](./wiki/81-10xampp.png)  
 
