@@ -5,14 +5,14 @@
 ※作品により、画面の見た目が異なる場合があります。  
 (Press Click Here !! to start the game.)
 
-![01game-title](https://cw7.sakura.ne.jp/danoni/wiki/01game-title-1_v10.png)
+![01game-title](./wiki/01game-title-1_v10.png)
 
 ## Settings / 設定画面
 - 譜面(Difficulty)や矢印の流れる速度などを変更できます。  
 (You can change the charts (Difficulty) and the speed of the sequences.
  In DanOni, we call the sequences "arrows".)
 
-![11game-setting1](https://cw7.sakura.ne.jp/danoni/wiki/11game-setting1-1_v10.png)
+![11game-setting1](./wiki/11game-setting1-1_v10.png)
 
 ### Difficulty (譜面)
 譜面が複数あれば、変更することができます。  
@@ -120,7 +120,7 @@ High score is not saved if you start from the middle.)
 - プレイ画面上に存在するものの表示／非表示を切り替えます。  
 (Switch between showing and hiding what exists on the play screen.)
 
-![12game-setting2](https://cw7.sakura.ne.jp/danoni/wiki/12game-setting2-1_v10.png)
+![12game-setting2](./wiki/12game-setting2-1_v10.png)
 
 ## Keyconfig / キーコンフィグ（矢印に対応するキーの割り当て）
 - 画面が表示されている間に対応するキーを押すことで、  
@@ -167,9 +167,9 @@ It changes in order of.)
 ※ゲームによって、表示の仕方が異なる場合があります。  
 (The game starts after "Ready?".)
 
-![31game-main1](https://cw7.sakura.ne.jp/danoni/wiki/31game-main1.png)
+![31game-main1](./wiki/31game-main1.png)
 
-![32game-main2](https://cw7.sakura.ne.jp/danoni/wiki/32game-main2.png)
+![32game-main2](./wiki/32game-main2.png)
 
 ## Result / 結果画面
 - ゲームが終わると、結果画面へ移行します。  
@@ -179,4 +179,4 @@ It changes in order of.)
 The final judgment or rank is displayed on the screen.
 You can post to Twitter by pressing the "Tweet" button.)
 
-![41game-resultView1](https://cw7.sakura.ne.jp/danoni/wiki/41game-resultView1_v10.png)
+![41game-resultView1](./wiki/41game-resultView1_v10.png)
