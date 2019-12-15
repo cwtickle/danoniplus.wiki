@@ -11,7 +11,7 @@ Dancing☆Onigiri(CW Edition)ソースでは、
 (関数で言うと、clearWindow()が同じことをやっています)  
 
 ## タイトル画面 (titleInit)
-![dom1](http://cw7.sakura.ne.jp/danoni/wiki/dom1_2.png)
+![dom1](./wiki/dom1_2.png)
 
 「divRoot」というオブジェクトの上に、背景矢印があり、  
 その上に背景モーションが入ります。  
