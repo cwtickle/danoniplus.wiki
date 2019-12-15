@@ -16,37 +16,37 @@ https://www.apachefriends.org/jp/index.html
 <details>
 <summary>詳細は[ここをクリック]してください。</summary>
 
-![81-0xampp](https://cw7.sakura.ne.jp/danoni/wiki/81-0xampp.png)  
-![81-1xampp](https://cw7.sakura.ne.jp/danoni/wiki/81-1xampp.png)  
-![81-2xampp](https://cw7.sakura.ne.jp/danoni/wiki/81-2xampp.png)  
-![81-3xampp](https://cw7.sakura.ne.jp/danoni/wiki/81-3xampp.png)  
-![81-4xampp](https://cw7.sakura.ne.jp/danoni/wiki/81-4xampp.png)  
-![81-5xampp](https://cw7.sakura.ne.jp/danoni/wiki/81-5xampp.png)  
-![81-6xampp](https://cw7.sakura.ne.jp/danoni/wiki/81-6xampp.png)  
-![81-7xampp](https://cw7.sakura.ne.jp/danoni/wiki/81-7xampp.png)  
-![81-8xampp](https://cw7.sakura.ne.jp/danoni/wiki/81-8xampp.png)  
-![81-9xampp](https://cw7.sakura.ne.jp/danoni/wiki/81-9xampp.png)  
+![81-0xampp](./wiki/81-0xampp.png)  
+![81-1xampp](./wiki/81-1xampp.png)  
+![81-2xampp](./wiki/81-2xampp.png)  
+![81-3xampp](./wiki/81-3xampp.png)  
+![81-4xampp](./wiki/81-4xampp.png)  
+![81-5xampp](./wiki/81-5xampp.png)  
+![81-6xampp](./wiki/81-6xampp.png)  
+![81-7xampp](./wiki/81-7xampp.png)  
+![81-8xampp](./wiki/81-8xampp.png)  
+![81-9xampp](./wiki/81-9xampp.png)  
 </details>
 
 ### 3. Xamppの起動・設定
 - Config -> httpd.conf をクリックします。
-![81-10xampp](https://cw7.sakura.ne.jp/danoni/wiki/81-10xampp.png)  
+![81-10xampp](./wiki/81-10xampp.png)  
 
 - Windowsの場合、次回以降すぐに起動できるよう、「ピン留め」しておくと便利です。
-![81-11xampp](https://cw7.sakura.ne.jp/danoni/wiki/81-11xampp.png)
+![81-11xampp](./wiki/81-11xampp.png)
 
 - DocumentRoot 及び Directoryの値を、ダンおにを作成しているフォルダーに設定します。  
 - 例) C:/danoniplus　※"￥"は"/"に変更してください。  
-![81-12xampp](https://cw7.sakura.ne.jp/danoni/wiki/81-12xampp.png)  
+![81-12xampp](./wiki/81-12xampp.png)  
 
 ### 4. Apacheの起動
 - Apacheの「Start」ボタンを押してApacheを起動します。
-![81-13xampp](https://cw7.sakura.ne.jp/danoni/wiki/81-13xampp.png)
+![81-13xampp](./wiki/81-13xampp.png)
 
 ### 5. ブラウザを起動して、ダンおにが起動することを確認します。
 例えば、`C:\danoniplus\danoni\danoni1.html`にあるファイルを確認するときは  
 `http://localhost/danoni/danoni1.html`へアクセスすればOKです。  
-![81-14xampp](https://cw7.sakura.ne.jp/danoni/wiki/81-14xampp.png)
+![81-14xampp](./wiki/81-14xampp.png)
 
 - danoni_main.jsを入れ替えるときはキャッシュが残っていることがあります。  
 スーパーリロード（Ctrl + F5キー）を行うか、  
@@ -58,7 +58,7 @@ RequestHeader unset If-Modified-Since
 Header set Cache-Control no-store
 ```
 - 終了するときは、Apacheの「Stop」ボタンを押して終了してください。
-![81-13xampp](https://cw7.sakura.ne.jp/danoni/wiki/81-13xampp.png)
+![81-13xampp](./wiki/81-13xampp.png)
 
 参考
 https://qiita.com/massie_g/items/2913066e596dae197539
@@ -73,7 +73,7 @@ Chromeの「設定」を開きます。
 
 
 
-![92local](https://cw7.sakura.ne.jp/danoni/wiki/92local_.png)
+![92local](./wiki/92local_.png)
 
 ### 2. Chromeの終了
 
@@ -82,14 +82,14 @@ Chromeの画面を全て閉じます。
 ### 3. Chromeに起動オプションをつけたショートカットを作成
 
 既存のChromeのショートカットをコピーします。  
-![93local](https://cw7.sakura.ne.jp/danoni/wiki/93local.png)
+![93local](./wiki/93local.png)
 
 コピーしたショートカットを右クリック -> プロパティ を選びます。  
 「リンク先」の最後に、「 --allow-file-access-from-files」を追加します。  
-![94local](https://cw7.sakura.ne.jp/danoni/wiki/94local.png)
+![94local](./wiki/94local.png)
 
 「詳細設定」ボタンを押し、「管理者として実行」にチェックを入れて「OK」を押します。
-![95local](https://cw7.sakura.ne.jp/danoni/wiki/95local.png)
+![95local](./wiki/95local.png)
 
 作成したショートカットよりChromeを起動して、その中でダンおに用のHTMLファイルを開けば、  
 ローカルでもプレイが可能になります。  
