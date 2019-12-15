@@ -71,9 +71,7 @@ Chromeの「設定」を開きます。
 」の**チェックを外します。**  
 ※下記は Chrome 79の場合であり、後継バージョンの場合は表示が異なる場合があります。
 
-
-
-![92local](./wiki/92local_.png)
+![92local](./wiki/92local.png)
 
 ### 2. Chromeの終了
 
