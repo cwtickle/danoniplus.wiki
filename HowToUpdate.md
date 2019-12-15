@@ -4,12 +4,12 @@
 1. 最初に、本体のバージョンを確認します。  
 バージョンは、Dan★Oniを起動したタイトル画面で確認できます。  
 （この場合はVer3.9.0となります）
-<img src="http://cw7.sakura.ne.jp/danoni/wiki/danoniVersion.png" width="400">
+<img src="./wiki/danoniVersion.png" width="400">
 
 ## バージョンアップ方法（Gitを利用しない場合）
 2. [Releases](https://github.com/cwtickle/danoniplus/releases)へアクセスします。 
 
-<img src="http://cw7.sakura.ne.jp/danoni/wiki/danoniReleaseA.png" width="600">
+<img src="./wiki/danoniReleaseA.png" width="600">
 
 現在のバージョンから最新バージョンの間の赤枠の部分を確認します  
 （別ファイルになっている箇所が、更新箇所です）。   
@@ -41,7 +41,7 @@
 
 - また、変更内容からリンクされている部分には、Pull RequestやIssueへのリンクがあり、
 変更理由や背景を記録しています。  
-<img src="http://cw7.sakura.ne.jp/danoni/wiki/danoniReleaseB.png" width="600">
+<img src="./wiki/danoniReleaseB.png" width="600">
 
 ### Release上に表記される記号について
 - Dancing☆Onigiri (CW Edition)では、以下のように区分することで  
@@ -63,7 +63,7 @@
 - 上記の「現バージョンと最新バージョンとの差分を確認する方法」に記載の  
 「v6.4.0 -> v6.5.0」もしくは「XX Commits」をクリックすると下記画面になります。  
 このとき、「XX files changed」と書かれた部分に着目してください。  
-<img src="http://cw7.sakura.ne.jp/danoni/wiki/danoniRelease4_2.png" width="600">
+<img src="./wiki/danoniRelease4_2.png" width="600">
 
 - 下にスクロールさせると、「XX changed files」というリンクがあるので  
 クリックすると、最新バージョンまでに変更のあったファイルの一覧が表示されます。  
@@ -71,4 +71,4 @@
 ダウンロードしていないものがあれば最新の「Release」より、  
 「Source code(zip)」一式をダウンロードして表示されたファイルを上書きしてください。  
 (ただし、danoni_custom.jsは中身を確認したうえで上書きが必要か確認してください。)
-<img src="http://cw7.sakura.ne.jp/danoni/wiki/danoniRelease5.png" width="600">
+<img src="./wiki/danoniRelease5.png" width="600">
