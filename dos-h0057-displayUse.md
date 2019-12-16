@@ -23,6 +23,9 @@
 |false||設定変更不可、デフォルトOFF|
 |true|*|設定変更可|
 
+### 関連項目
+- [settingUse](dos-h0035-settingUse)
+
 ### バージョン履歴
 
 |Version|変更内容|
