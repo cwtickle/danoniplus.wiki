@@ -8,8 +8,8 @@
 |フォルダ名|状態|変更ファイル名|備考|
 |----|----|----|----|
 |js|変更|danoni_main.js|本体jsファイル|
-|js/lib|追加|danoni_constants.js|定数管理用jsファイル　※v10.2.1以降|
-|js/lib|追加|danoni_legacy_function.js|過去互換関数用jsファイル　※v10.2.1以降|
+|js/lib|追加|danoni_constants.js|定数管理用jsファイル<br>※v10.2.1以降|
+|js/lib|追加|danoni_legacy_function.js|過去互換関数用jsファイル<br>※v10.2.1以降|
 |css|変更|danoni_main.css|本体cssファイル|
 |img|名称変更|aaShadow.png|アスキーアートの影部分画像|
 |img|名称変更|arrow.png|矢印画像|
