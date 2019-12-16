@@ -19,6 +19,9 @@
 |false||設定変更不可|
 |true|*|設定変更可|
 
+### 関連項目
+- [displayUse](dos-h0057-displayUse)
+
 ### バージョン履歴
 
 |Version|変更内容|
