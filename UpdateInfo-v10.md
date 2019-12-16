@@ -273,3 +273,11 @@ const g_imgObj = {
     document.querySelector(`#stepHit0`).style.transform = `rotate(180deg)`; 
     document.querySelector(`#stepDiv0`).style.transform = `rotate(180deg)`;   // 新たに追加
 ```
+
+## 11. 特殊キーのスクロール拡張について（v10.2.1以降）
+- 特殊キーについてもスクロール拡張が可能です。以下のように設定できます。
+複数パターンある場合は$区切りですべて指定してください。
+ただし、デフォルトの設定は不要です。
+```
+|scroll6=Cross::1,1,-1,-1,1,1/Split::1,1,1,-1,-1,-1/Alternate::1,-1,1,-1,1,-1$Cross::1,1,-1,-1,1,1/Split::1,1,1,-1,-1,-1/Alternate::1,-1,1,-1,1,-1|
+```
