@@ -25,6 +25,29 @@
 #### 🛠 修正事項
 - optionsprite上に別オブジェクトを配置している場合、X方向に25px, Y方向に20pxを足してください。
 
+### 3. ステップゾーンのグループ化
+- ステップゾーン関係のオブジェクトが`stepRootX`で一律管理されるようになりました。
+
+#### 🛠 修正事項
+1. 座標変更している作品は`stepX` -> `stepRootX` へ変更が必要です。
+```javascript
+    document.querySelector(`#step0`).style.left = `50px`;  // 変更前
+    document.querySelector(`#stepRoot0`).style.left = `50px`;  // 変更後
+```
+
+2. またステップゾーンに回転を加えている場合、
+指定するオブジェクトにより指定する回転数が異なります。
+（既存作品については、手間でも構成オブジェクト個々に回転数を指定した方が無難です。）
+    - `stepRootX` (ステップゾーンルート)：
+生成時点からの**相対値** (最初が60度、移動後が90度なら指定する値は30度)
+    - `stepX`, `stepDivX`, `stepHitX` (ステップゾーン構成オブジェクト)：
+指定した**絶対値**そのまま (移動後が90度なら、指定する値は最初によらず90度固定)
+```javascript
+    document.querySelector(`#step0`).style.transform = `rotate(180deg)`; 
+    document.querySelector(`#stepHit0`).style.transform = `rotate(180deg)`; 
+    document.querySelector(`#stepDiv0`).style.transform = `rotate(180deg)`;   // 新たに追加
+```
+
 ## ⭐️ v8 -> v9
 ### 1. 矢印・フリーズアローのオブジェクトルート変更
 - 以下のように変更しました。arrowSprite0/1は、mainSpriteの子要素です。
