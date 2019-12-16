@@ -242,3 +242,34 @@ const g_imgObj = {
 	lifeBorder: C_IMG_LIFEBORDER,
 };
 ```
+
+## 9. スクロール拡張に伴う派生機能について（v10.2.1以降）
+- これまで通り、スクロール拡張をON/OFFする譜面ヘッダーとして`scrollUse`を用意しています。
+以下のように指定することで無効化が可能です。
+```
+|scrollUse=false|
+```
+- 歌詞表示・背景／マスクモーション用に、スクロール拡張版を用意しています。
+`wordAlt_data`, `backAlt_data`, `maskAlt_data` の3つで、使い方はリバース版と同じです。
+「Cross」「Split」「Flat」などが指定された場合に優先的に適用されます。
+
+## 10. ステップゾーンのグループ化について（重要）（v10.2.1以降）
+- ステップゾーン関係のオブジェクトが`stepRootX`で一律管理されるようになりました。
+座標変更している作品は`stepX` -> `stepRootX` へ変更が必要です。
+```javascript
+    document.querySelector(`#step0`).style.left = `50px`;  // 変更前
+    document.querySelector(`#stepRoot0`).style.left = `50px`;  // 変更後
+```
+
+- またステップゾーンに回転を加えている場合、
+指定するオブジェクトにより指定する回転数が異なります。
+（既存作品については、手間でも構成オブジェクト個々に回転数を指定した方が無難です。）
+    - `stepRootX` (ステップゾーンルート)：
+生成時点からの**相対値** (最初が60度、移動後が90度なら指定する値は30度)
+    - `stepX`, `stepDivX`, `stepHitX` (ステップゾーン構成オブジェクト)：
+指定した**絶対値**そのまま (移動後が90度なら、指定する値は最初によらず90度固定)
+```javascript
+    document.querySelector(`#step0`).style.transform = `rotate(180deg)`; 
+    document.querySelector(`#stepHit0`).style.transform = `rotate(180deg)`; 
+    document.querySelector(`#stepDiv0`).style.transform = `rotate(180deg)`;   // 新たに追加
+```
