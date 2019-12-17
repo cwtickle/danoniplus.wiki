@@ -21,7 +21,21 @@
 |6|7|対象譜面のライフ減少割合を0～100で指定します。|40|
 |7|40|対象譜面の初期ライフ割合を0～100で指定します。|25|
 
-### バージョン履歴
+### 関連項目
+- [**musicTitle**](dos-h0001-musicTitle) (*, ★) [:pencil:](dos-h0001-musicTitle/_edit) 楽曲／楽曲クレジット
+- [**musicUrl**](dos-h0011-musicUrl) (*) [:pencil:](dos-h0011-musicUrl/_edit) 楽曲ファイル名
+- [musicNo](dos-h0012-musicNo) [:pencil:](dos-h0012-musicNo/_edit) 楽曲ファイルと譜面の対応付け
+- [dummyId](dos-h0042-dummyId) [:pencil:](dos-h0042-dummyId/_edit) ダミー譜面の指定
+- [startFrame](dos-h0005-startFrame) (★) [:pencil:](dos-h0005-startFrame/_edit) プレイ開始フレーム数
+- [**endFrame**](dos-h0007-endFrame) [:pencil:](dos-h0007-endFrame/_edit) プレイ終了フレーム数
+- [**fadeFrame**](dos-h0008-fadeFrame) [:pencil:](dos-h0008-fadeFrame/_edit) フェードアウト開始フレーム数
+- [**adjustment**](dos-h0009-adjustment) [:pencil:](dos-h0009-adjustment/_edit) 譜面位置の初期調整
+- [customGauge](dos-h0053-customGauge) [:pencil:](dos-h0053-customGauge/_edit) カスタムゲージ設定
+- [**gaugeX**](dos-h0022-gaugeX) [:pencil:](dos-h0022-gaugeX/_edit) ゲージ設定の詳細
+- [**makerView**](dos-h0050-makerView) [:pencil:](dos-h0050-makerView/_edit) 譜面別の制作者名表示設定
+
+
+### 更新履歴
 
 |Version|変更内容|
 |----|----|
