@@ -20,9 +20,11 @@
 |true|*|設定変更可|
 
 ### 関連項目
-- [displayUse](dos-h0057-displayUse)
+- [displayUse](dos-h0057-displayUse) [:pencil:](dos-h0035-displayUse/_edit) Display項目の利用有無
+- [customGauge](dos-h0053-customGauge) [:pencil:](dos-h0053-customGauge/_edit) カスタムゲージ設定
+- [**gaugeX**](dos-h0022-gaugeX) [:pencil:](dos-h0022-gaugeX/_edit) ゲージ設定の詳細
 
-### バージョン履歴
+### 更新履歴
 
 |Version|変更内容|
 |----|----|
