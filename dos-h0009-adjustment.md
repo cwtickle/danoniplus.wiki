@@ -11,7 +11,12 @@
 $区切りで譜面単位に設定でき、単一指定で全譜面に対して適用できます。  
 デフォルトは0（タイミング調整なし）です。  
 
-### バージョン履歴
+### 関連項目
+- [**difData**](dos-h0002-difData) (*, ★) [:pencil:](dos-h0002-difData/_edit) 譜面情報 
+- [startFrame](dos-h0005-startFrame) (★) [:pencil:](dos-h0005-startFrame/_edit) プレイ開始フレーム数
+- [blankFrame](dos-h0006-blankFrame) [:pencil:](dos-h0006-blankFrame/_edit) 曲開始までの空白フレーム数
+
+### 更新履歴
 
 |Version|変更内容|
 |----|----|
