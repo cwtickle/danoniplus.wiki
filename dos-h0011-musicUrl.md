@@ -46,8 +46,10 @@ ver4.0.0以降、"$"区切りで複数曲指定できるようになりました
 musicTitleの"$"区切り、musicNoの番号と連動します。
 
 ### 関連項目
-- [musicTitle](dos-h0001-musicTitle)
-- [musicNo](dos-h0012-musicNo)
+- [**musicTitle**](dos-h0001-musicTitle) (*, ★) [:pencil:](dos-h0001-musicTitle/_edit) 楽曲／楽曲クレジット
+- [**difData**](dos-h0002-difData) (*, ★) [:pencil:](dos-h0002-difData/_edit) 譜面情報 
+- [musicNo](dos-h0012-musicNo) [:pencil:](dos-h0012-musicNo/_edit) 楽曲ファイルと譜面の対応付け
+- [musicFolder](dos-h0013-musicFolder) [:pencil:](dos-h0013-musicFolder/_edit) 楽曲ファイルの格納先
 
 ### 更新履歴
 
