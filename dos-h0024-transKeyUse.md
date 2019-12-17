@@ -15,7 +15,11 @@
 |false|*|別キー利用を許可しない|
 |true||別キー利用を許可する|
 
-### バージョン履歴
+### 関連項目
+- [**settingUse**](dos-h0035-settingUse) [:pencil:](dos-h0035-settingUse/_edit) 設定項目の利用有無
+- [displayUse](dos-h0057-displayUse) [:pencil:](dos-h0035-displayUse/_edit) Display項目の利用有無
+
+### 更新履歴
 
 |Version|変更内容|
 |----|----|
