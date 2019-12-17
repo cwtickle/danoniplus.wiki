@@ -45,8 +45,11 @@ function musicInit(){
 ver4.0.0以降、"$"区切りで複数曲指定できるようになりました。  
 musicTitleの"$"区切り、musicNoの番号と連動します。
 
+### 関連項目
+- [musicTitle](dos-h0001-musicTitle)
+- [musicNo](dos-h0012-musicNo)
 
-### バージョン履歴
+### 更新履歴
 
 |Version|変更内容|
 |----|----|
