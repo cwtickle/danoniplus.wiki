@@ -13,7 +13,13 @@
 ver3.11.0以降は譜面ごとに設定することも可能で、その場合は"$"で区切って使います。  
 (詳しくはfadeFrame, endFrameの項を参照）
 
-### バージョン履歴
+### 関連項目
+- [**difData**](dos-h0002-difData) (*, ★) [:pencil:](dos-h0002-difData/_edit) 譜面情報 
+- [blankFrame](dos-h0006-blankFrame) [:pencil:](dos-h0006-blankFrame/_edit) 曲開始までの空白フレーム数
+- [**endFrame**](dos-h0007-endFrame) [:pencil:](dos-h0007-endFrame/_edit) プレイ終了フレーム数
+- [**fadeFrame**](dos-h0008-fadeFrame) [:pencil:](dos-h0008-fadeFrame/_edit) フェードアウト開始フレーム数
+
+### 更新履歴
 
 |Version|変更内容|
 |----|----|
