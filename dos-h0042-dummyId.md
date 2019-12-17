@@ -14,7 +14,10 @@
 |left101_data=380,389|down101_data=360,389|
 ```
 
-### バージョン履歴
+### 関連項目
+- [**difData**](dos-h0002-difData) (*, ★) [:pencil:](dos-h0002-difData/_edit) 譜面情報 
+
+### 更新履歴
 
 |Version|変更内容|
 |----|----|
