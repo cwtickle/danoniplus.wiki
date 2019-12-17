@@ -10,7 +10,11 @@
 譜面毎にどの曲を対象にするか指定します。"$"区切り。  
 musicTitle, musicUrlと連動しており、1曲目＝0, 2曲目＝1, 3曲目＝2 のように指定します。
 
-### バージョン履歴
+### 関連項目
+- [musicTitle](dos-h0001-musicTitle)
+- [musicUrl](dos-h0011-musicUrl)
+
+### 更新履歴
 
 |Version|変更内容|
 |----|----|
