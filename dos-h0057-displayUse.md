@@ -24,9 +24,12 @@
 |true|*|設定変更可|
 
 ### 関連項目
-- [settingUse](dos-h0035-settingUse)
+- [**settingUse**](dos-h0035-settingUse) [:pencil:](dos-h0035-settingUse/_edit) 設定項目の利用有無
+- [stepY](dos-h0014-stepY) [:pencil:](dos-h0014-stepY/_edit) ステップゾーンのY座標位置
+- [stepYR](dos-h0049-stepYR) [:pencil:](dos-h0049-stepYR/_edit) ステップゾーン(下)のY座標現位置からの差分
+- [arrowJdgY / frzJdgY](dos-h0058-jdgY) [:pencil:](dos-h0058-jdgY/_edit) 判定キャラクタのY座標位置
 
-### バージョン履歴
+### 更新履歴
 
 |Version|変更内容|
 |----|----|
