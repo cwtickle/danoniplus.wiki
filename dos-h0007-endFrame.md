@@ -13,7 +13,12 @@ endFrameを使った場合、結果画面終了後も曲が尺余りしている
 
 単一の値を指定した場合、全ての譜面に対してそのフレーム数で終了するようになります。  
 
-### バージョン履歴
+### 関連項目
+- [**difData**](dos-h0002-difData) (*, ★) [:pencil:](dos-h0002-difData/_edit) 譜面情報 
+- [startFrame](dos-h0005-startFrame) (★) [:pencil:](dos-h0005-startFrame/_edit) プレイ開始フレーム数
+- [**fadeFrame**](dos-h0008-fadeFrame) [:pencil:](dos-h0008-fadeFrame/_edit) フェードアウト開始フレーム数
+
+### 更新履歴
 
 |Version|変更内容|
 |----|----|
