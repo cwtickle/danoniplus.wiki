@@ -11,8 +11,8 @@
 musicTitle, musicUrlと連動しており、1曲目＝0, 2曲目＝1, 3曲目＝2 のように指定します。
 
 ### 関連項目
-- [musicTitle](dos-h0001-musicTitle)
-- [musicUrl](dos-h0011-musicUrl)
+- [**musicTitle**](dos-h0001-musicTitle) (*, ★) [:pencil:](dos-h0001-musicTitle/_edit) 楽曲／楽曲クレジット
+- [**musicUrl**](dos-h0011-musicUrl) (*) [:pencil:](dos-h0011-musicUrl/_edit) 楽曲ファイル名
 
 ### 更新履歴
 
