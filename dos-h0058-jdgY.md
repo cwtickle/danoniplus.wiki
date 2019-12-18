@@ -10,7 +10,12 @@
 判定キャラクタ(矢印、フリーズアロー)のY座標位置を変更します。  
 デフォルトはそれぞれ`0px`です。
 
-### バージョン履歴
+### 関連項目
+- [displayUse](dos-h0057-displayUse) [:pencil:](dos-h0035-displayUse/_edit) Display項目の利用有無
+- [stepY](dos-h0014-stepY) [:pencil:](dos-h0014-stepY/_edit) ステップゾーンのY座標位置
+- [stepYR](dos-h0049-stepYR) [:pencil:](dos-h0049-stepYR/_edit) ステップゾーン(下)のY座標現位置からの差分
+
+### 更新履歴
 
 |Version|変更内容|
 |----|----|
