@@ -11,6 +11,13 @@
 デフォルトは「danoni_custom.js」を読み込みます。  
 最大2ファイルをカンマ区切りで指定できます。  
 
+### 関連項目
+- [masktitleButton](dos-h0043-masktitleButton) [:pencil:](dos-h0043-masktitleButton/_edit) タイトル画面上のボタン群の有効/無効設定
+- [maskresultButton](dos-h0044-maskresultButton) [:pencil:](dos-h0044-maskresultButton/_edit) リザルト画面上のボタン群の有効/無効設定
+- [**skinType**](dos-h0054-skinType) [:pencil:](dos-h0054-skinType/_edit) スキン設定
+- [settingType](dos-h0056-settingType) [:pencil:](dos-h0056-settingType/_edit) 共通設定名
+
+### 更新履歴
 
 |Version|変更内容|
 |----|----|
