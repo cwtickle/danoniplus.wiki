@@ -17,7 +17,13 @@
 
 2つ目のスキン ＞ 1つ目のスキン ＞ ページ直指定 ＞ danoni_main.css
 
-### バージョン履歴
+### 関連項目
+- [**setColor**](dos-h0003-setColor) (*, ★) [:pencil:](dos-h0003-setColor/_edit) 矢印色
+- [**frzColor**](dos-h0004-frzColor) (*, ★) [:pencil:](dos-h0004-frzColor/_edit) フリーズアロー色
+- [setShadowColor](dos-h0041-setShadowColor) [:pencil:](dos-h0041-setShadowColor/_edit) 矢印の内側を塗りつぶす設定および色の設定
+- [settingType](dos-h0056-settingType) [:pencil:](dos-h0056-settingType/_edit) 共通設定名
+
+### 更新履歴
 
 |Version|変更内容|
 |----|----|
