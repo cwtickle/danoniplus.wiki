@@ -16,7 +16,11 @@
 |false|*|譜面別の制作者表示はリザルトコピーのみ<br>LocalStorageのハイスコアキー項目：キー数＋譜面名|
 |true||譜面別の制作者表示を設定・結果画面へ拡大する<br>LocalStorageのハイスコアキー項目：キー数＋譜面名＋制作者名|
 
-### バージョン履歴
+### 関連項目
+- [difSelectorUse](dos-h0051-difSelectorUse) [:pencil:](dos-h0051-difSelectorUse/_edit) 譜面選択セレクターの利用有無
+- [**tuning**](dos-h0017-tuning) (★) [:pencil:](dos-h0017-tuning/_edit) 製作者クレジット
+
+### 更新履歴
 
 |Version|変更内容|
 |----|----|
