@@ -15,7 +15,6 @@ Webフォント以外のフォントが表示されます。
 （→ Ver3.2.0以降より、この事象は解消されました。）  
 
 ### 関連項目
-- [**musicTitle**](dos-h0001-musicTitle) (*, ★) [:pencil:](dos-h0001-musicTitle/_edit) 楽曲／楽曲クレジット
 - [**customFont**](dos-h0020-customFont) [:pencil:](dos-h0020-customFont/_edit) 画面全般のフォント
 - [**titlesize**](dos-h0030-titlesize) [:pencil:](dos-h0030-titlesize/_edit) 文字サイズ
 - [titlegrd](dos-h0032-titlegrd) [:pencil:](dos-h0032-titlegrd/_edit) グラデーション
