@@ -10,7 +10,10 @@
 表示できない文字は「Meiryo UI」「Sans-Serif」にて補完されます。    
 [Google Fonts](https://fonts.google.com/)などのWebフォントを指定することをおススメします。  
 
-### バージョン履歴
+### 関連項目
+- [**titlefont**](dos-h0031-titlefont) [:pencil:](dos-h0031-titlefont/_edit) フォント
+
+### 更新履歴
 
 |Version|変更内容|
 |----|----|
