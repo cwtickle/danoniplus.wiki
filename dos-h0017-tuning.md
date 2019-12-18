@@ -32,7 +32,11 @@ if (g_headerObj.creatorUrl === location.href) {
 |tuning=ティックル|
 ```
 
-### バージョン履歴
+### 関連項目
+- [**makerView**](dos-h0050-makerView) [:pencil:](dos-h0050-makerView/_edit) 譜面別の制作者名表示設定 
+- [releaseDate](dos-h0036-releaseDate) [:pencil:](dos-h0036-releaseDate/_edit) 作品公開日
+
+### 更新履歴
 
 |Version|変更内容|
 |----|----|
