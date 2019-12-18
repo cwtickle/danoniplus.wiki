@@ -10,7 +10,12 @@
 未指定の場合、jsフォルダ内の`danoni_setting.js`が適用されます。  
 上記1番目の場合、`danoni_setting_original.js`となり、2番目の場合は作品ページと同じ場所にある`danoni_setting_special.js`が読み込まれます。
 
-### バージョン履歴
+### 関連項目
+- [**settingUse**](dos-h0035-settingUse) [:pencil:](dos-h0035-settingUse/_edit) 設定項目の利用有無
+- [displayUse](dos-h0057-displayUse) [:pencil:](dos-h0035-displayUse/_edit) Display項目の利用有無
+- [**skinType**](dos-h0054-skinType) [:pencil:](dos-h0054-skinType/_edit) スキン設定
+
+### 更新履歴
 
 |Version|変更内容|
 |----|----|
