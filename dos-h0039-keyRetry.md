@@ -9,7 +9,11 @@
 デフォルトは8(BackSpace)。  
 キー毎の設定である、[keyRetryX_Y](keys)よりも優先されます。  
 
-### バージョン履歴
+### 関連項目
+- [keyTitleBack](dos-h0040-keyTitleBack) [:pencil:](dos-h0040-keyTitleBack/_edit) タイトルバックを行うショートカットキーのキーコード
+- [キーの仕様について](keys)
+
+### 更新履歴
 
 |Version|変更内容|
 |----|----|
