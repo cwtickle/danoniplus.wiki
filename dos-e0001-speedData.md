@@ -23,6 +23,9 @@
 |2|Position|-|ハイフン固定。|
 |3|Comment|＜コメント入力＞|コメント文を自由に入力できます。|
 
+### 関連項目
+- [displayUse](dos-h0057-displayUse) [:pencil:](dos-h0035-displayUse/_edit) Display項目の利用有無
+
 ### 更新履歴
 
 |Version|変更内容|
