@@ -130,7 +130,13 @@ back_data, mask_dataはメイン画面用のため、譜面別にデータを持
 |4|gotoAndPlay|1200|移動先のフレームを指定します。<br>コロン（：）指定で、どのフレームに飛ぶかを確率で分岐できます。<br>例）300:1500 → 1/2の確率で300フレーム、1/2の確率で1500フレーム<br>例）300:300:1200 → 2/3の確率で300フレーム、1/3の確率で1200フレーム|
 |5|LoopCondition|2|[jump]のみ指定。<br>ここで指定した回数分のループが終わっていれば、4で指定したフレームへ移動します。|
 
-### バージョン履歴
+### 関連項目
+- [displayUse](dos-h0057-displayUse) [:pencil:](dos-h0035-displayUse/_edit) Display項目の利用有無
+- [**preloadImages**](dos-h0021-preloadImages) [:pencil:](dos-h0021-preloadImages/_edit) 画像ファイルの事前読み込み設定
+- [**autoPreload**](dos-h0055-autoPreload) [:pencil:](dos-h0055-autoPreload/_edit) 画像ファイルの自動読み込み設定
+- [歌詞表示 (word_data)](dos-e0003-wordData)(★) [:pencil:](dos-e0003-wordData/_edit) 
+
+### 更新履歴
 
 |Version|変更内容|
 |----|----|
