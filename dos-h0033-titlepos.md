@@ -12,7 +12,12 @@
 単位はpxです。  
 customTitleUseがfalseに設定されているとき、この値は無視されます。  
 
-### バージョン履歴
+### 関連項目
+- [**titlesize**](dos-h0030-titlesize) [:pencil:](dos-h0030-titlesize/_edit) 文字サイズ
+- [**titlefont**](dos-h0031-titlefont) [:pencil:](dos-h0031-titlefont/_edit) フォント
+- [**titlelineheight**](dos-h0034-titlelineheight) [:pencil:](dos-h0034-titlelineheight/_edit) 複数行の際の行間
+
+### 更新履歴
 
 |Version|変更内容|
 |----|----|
