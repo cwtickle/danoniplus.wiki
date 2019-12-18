@@ -12,7 +12,16 @@
 指定しない場合は、曲名の文字数に合わせて自動でサイズが決定されます。  
 ver3.5.0より曲名表示が最大2行となり、カンマ区切りで2行目が指定できるようになりました。  
 
-### バージョン履歴
+### 関連項目
+- [**musicTitle**](dos-h0001-musicTitle) (*, ★) [:pencil:](dos-h0001-musicTitle/_edit) 楽曲／楽曲クレジット
+- [**customTitleUse**](dos-h0025-customTitleUse) [:pencil:](dos-h0025-customTitleUse/_edit) タイトルの曲名文字
+- [customTitleArrowUse](dos-h0026-customTitleArrowUse) [:pencil:](dos-h0026-customTitleArrowUse/_edit) タイトルの背景矢印
+- [**titlefont**](dos-h0031-titlefont) [:pencil:](dos-h0031-titlefont/_edit) フォント
+- [titlegrd](dos-h0032-titlegrd) [:pencil:](dos-h0032-titlegrd/_edit) グラデーション
+- [titlepos](dos-h0033-titlepos) [:pencil:](dos-h0033-titlepos/_edit) X, Y座標位置
+- [**titlelineheight**](dos-h0034-titlelineheight) [:pencil:](dos-h0034-titlelineheight/_edit) 複数行の際の行間
+
+### 更新履歴
 
 |Version|変更内容|
 |----|----|
