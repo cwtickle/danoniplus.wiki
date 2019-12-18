@@ -16,7 +16,11 @@
 |false|*|画像をプリロードしない|
 |true||画像をプリロードする|
 
-### バージョン履歴
+### 関連項目
+- [**preloadImages**](dos-h0021-preloadImages) [:pencil:](dos-h0021-preloadImages/_edit) 画像ファイルの事前読み込み設定
+- [背景・マスクモーション (back_data, mask_data)](dos-e0004-animationData) [:pencil:](dos-e0004-animationData/_edit) 
+
+### 更新履歴
 
 |Version|変更内容|
 |----|----|
