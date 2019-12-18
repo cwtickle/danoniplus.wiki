@@ -8,7 +8,11 @@
 ### 説明
 最大ライフ値を設定します。デフォルトは1000。  
 
-### バージョン履歴
+### 関連項目
+- [customGauge](dos-h0053-customGauge) [:pencil:](dos-h0053-customGauge/_edit) カスタムゲージ設定
+- [**gaugeX**](dos-h0022-gaugeX) [:pencil:](dos-h0022-gaugeX/_edit) ゲージ設定の詳細
+
+### 更新履歴
 
 |Version|変更内容|
 |----|----|
