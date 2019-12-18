@@ -10,7 +10,15 @@
 カンマ区切りで5つの色を指定すると、キー数によって自動で色を振り分けてくれます。  
 (ランダムではなく、キー数によって決まっています)  
 
-### バージョン履歴
+### 関連項目
+- [colorCdPaddingUse](dos-h0047-colorCdPaddingUse) [:pencil:](dos-h0047-colorCdPaddingUse/_edit) 初期矢印色/フリーズアロー色のゼロパディング有無設定
+- [**frzColor**](dos-h0004-frzColor) (*, ★) [:pencil:](dos-h0004-frzColor/_edit) フリーズアロー色
+- [setShadowColor](dos-h0041-setShadowColor) [:pencil:](dos-h0041-setShadowColor/_edit) 矢印の内側を塗りつぶす設定および色の設定
+- [titlegrd](dos-h0032-titlegrd) [:pencil:](dos-h0032-titlegrd/_edit) タイトルグラデーション
+- [色変化 (acolor_data, color_data)](dos-e0002-colorData)(★) [:pencil:](dos-e0002-colorData/_edit) 
+
+
+### 更新履歴
 
 |Version|変更内容|
 |----|----|
