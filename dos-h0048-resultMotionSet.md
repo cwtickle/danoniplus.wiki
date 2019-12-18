@@ -15,7 +15,11 @@
 |false||設定と連動しない|
 |true|*|設定と連動する|
 
-### バージョン履歴
+### 関連項目
+- [maskresultButton](dos-h0044-maskresultButton) [:pencil:](dos-h0044-maskresultButton/_edit) リザルト画面上のボタン群の有効/無効設定
+- [背景・マスクモーション (back_data, mask_data)](dos-e0004-animationData) [:pencil:](dos-e0004-animationData/_edit) 
+
+### 更新履歴
 
 |Version|変更内容|
 |----|----|
