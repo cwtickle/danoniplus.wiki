@@ -11,7 +11,7 @@
 [Google Fonts](https://fonts.google.com/)などのWebフォントを指定することをおススメします。  
 
 ### 関連項目
-- [**titlefont**](dos-h0031-titlefont) [:pencil:](dos-h0031-titlefont/_edit) フォント
+- [**titlefont**](dos-h0031-titlefont) [:pencil:](dos-h0031-titlefont/_edit) タイトルフォント
 
 ### 更新履歴
 
