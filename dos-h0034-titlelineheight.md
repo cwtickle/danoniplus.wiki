@@ -11,7 +11,12 @@
 デフォルトはタイトル1行目のフォントサイズ+10pxです。  
 customTitleUseがfalseに設定されているとき、この値は無視されます。
 
-### バージョン履歴
+### 関連項目
+- [**titlesize**](dos-h0030-titlesize) [:pencil:](dos-h0030-titlesize/_edit) 文字サイズ
+- [**titlefont**](dos-h0031-titlefont) [:pencil:](dos-h0031-titlefont/_edit) フォント
+- [titlepos](dos-h0033-titlepos) [:pencil:](dos-h0033-titlepos/_edit) X, Y座標位置
+
+### 更新履歴
 
 |Version|変更内容|
 |----|----|
