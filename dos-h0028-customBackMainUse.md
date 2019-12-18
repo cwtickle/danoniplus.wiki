@@ -16,7 +16,12 @@ v10以降はskin側で設定できるため、Canvas未使用時は無効とな�
 |false|*|デフォルトの形式を採用|
 |true||個別設定|
 
-### バージョン履歴
+### 関連項目
+- [customBackUse](dos-h0027-customBackUse) [:pencil:](dos-h0027-customBackUse/_edit) 背景(プレイ画面以外)
+- [customReadyUse](dos-h0029-customReadyUse) [:pencil:](dos-h0029-customReadyUse/_edit) プレイ開始時演出
+- [背景・マスクモーション (back_data, mask_data)](dos-e0004-animationData) [:pencil:](dos-e0004-animationData/_edit) 
+
+### 更新履歴
 
 |Version|変更内容|
 |----|----|
