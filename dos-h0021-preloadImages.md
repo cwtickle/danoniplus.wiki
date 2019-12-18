@@ -16,7 +16,11 @@
 `ファイル名*.拡張子@[開始番号-]終了番号`の形で指定すると、  
 アスタリスク（＊）の部分が範囲指定した数字に置き換えられます。
 
-### バージョン履歴
+### 関連項目
+- [**autoPreload**](dos-h0055-autoPreload) [:pencil:](dos-h0055-autoPreload/_edit) 画像ファイルの自動読み込み設定
+- [背景・マスクモーション (back_data, mask_data)](dos-e0004-animationData) [:pencil:](dos-e0004-animationData/_edit) 
+
+### 更新履歴
 
 |Version|変更内容|
 |----|----|
