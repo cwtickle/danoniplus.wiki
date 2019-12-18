@@ -26,7 +26,14 @@ ver5.1以降は、$区切りで2行目のグラデーションを指定できま
 
 customTitleUseがfalseに設定されているとき、この値は無視されます。  
 
-### バージョン履歴
+### 関連項目
+- [**musicTitle**](dos-h0001-musicTitle) (*, ★) [:pencil:](dos-h0001-musicTitle/_edit) 楽曲／楽曲クレジット
+- [**titlesize**](dos-h0030-titlesize) [:pencil:](dos-h0030-titlesize/_edit) 文字サイズ
+- [**titlefont**](dos-h0031-titlefont) [:pencil:](dos-h0031-titlefont/_edit) フォント
+- [titlepos](dos-h0033-titlepos) [:pencil:](dos-h0033-titlepos/_edit) X, Y座標位置
+- [**titlelineheight**](dos-h0034-titlelineheight) [:pencil:](dos-h0034-titlelineheight/_edit) 複数行の際の行間
+
+### 更新履歴
 
 |Version|変更内容|
 |----|----|
