@@ -43,7 +43,14 @@ const g_presetGaugeCustom = {
 };
 ```
 
-### バージョン履歴
+### 関連項目
+- [**difData**](dos-h0002-difData) (*, ★) [:pencil:](dos-h0002-difData/_edit) 譜面情報 
+- [**gaugeX**](dos-h0022-gaugeX) [:pencil:](dos-h0022-gaugeX/_edit) ゲージ設定の詳細
+- [maxLifeVal](dos-h0045-maxLifeVal) [:pencil:](dos-h0045-maxLifeVal/_edit) ライフの上限値
+- [frzStartjdgUse](dos-h0037-frzStartjdgUse) [:pencil:](dos-h0037-frzStartjdgUse/_edit) フリーズアロー開始判定の設定有無
+- [frzAttempt](dos-h0038-frzAttempt) [:pencil:](dos-h0038-frzAttempt/_edit) フリーズアローヒット時の許容フレーム数
+
+### 更新履歴
 
 |Version|変更内容|
 |----|----|
