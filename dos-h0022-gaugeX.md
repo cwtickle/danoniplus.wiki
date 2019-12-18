@@ -65,7 +65,14 @@ gaugeOriginal, gaugeLight, gaugeNoRecoveryがそれぞれOriginal, Light, NoReco
 |Light|-|12|40|25%|
 |NoRecovery|-|0|50|100%|
 
-### バージョン履歴
+### 関連項目
+- [**difData**](dos-h0002-difData) (*, ★) [:pencil:](dos-h0002-difData/_edit) 譜面情報 
+- [customGauge](dos-h0053-customGauge) [:pencil:](dos-h0053-customGauge/_edit) カスタムゲージ設定
+- [maxLifeVal](dos-h0045-maxLifeVal) [:pencil:](dos-h0045-maxLifeVal/_edit) ライフの上限値
+- [frzStartjdgUse](dos-h0037-frzStartjdgUse) [:pencil:](dos-h0037-frzStartjdgUse/_edit) フリーズアロー開始判定の設定有無
+- [frzAttempt](dos-h0038-frzAttempt) [:pencil:](dos-h0038-frzAttempt/_edit) フリーズアローヒット時の許容フレーム数
+
+### 更新履歴
 
 |Version|変更内容|
 |----|----|
