@@ -9,7 +9,11 @@
 デフォルトは46(Delete)。  
 キー毎の設定である、[keyTitleBackX_Y](keys)よりも優先されます。  
 
-### バージョン履歴
+### 関連項目
+- [keyRetry](dos-h0039-keyRetry) [:pencil:](dos-h0039-keyRetry/_edit) リトライを行うショートカットキーのキーコード
+- [キーの仕様について](keys) [:pencil:](keys/_edit)
+
+### 更新履歴
 
 |Version|変更内容|
 |----|----|
