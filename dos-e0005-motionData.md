@@ -55,7 +55,10 @@
 }
 ```
 
-### バージョン履歴
+### 関連項目
+- [displayUse](dos-h0057-displayUse) [:pencil:](dos-h0035-displayUse/_edit) Display項目の利用有無
+
+### 更新履歴
 
 |Version|変更内容|
 |----|----|
