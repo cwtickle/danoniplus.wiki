@@ -11,7 +11,7 @@
 
 ### 関連項目
 - [keyTitleBack](dos-h0040-keyTitleBack) [:pencil:](dos-h0040-keyTitleBack/_edit) タイトルバックを行うショートカットキーのキーコード
-- [キーの仕様について](keys)
+- [キーの仕様について](keys) [:pencil:](keys/_edit)
 
 ### 更新履歴
 
