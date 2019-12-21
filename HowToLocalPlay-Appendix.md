@@ -28,7 +28,7 @@ https://dev.classmethod.jp/etc/make_windows_symbolic_link/
 - Apacheではポート80番を利用していますが、他のアプリケーション（Skypeなど）で
 すでにポート80番を使用している場合があります。
 
-- 下記のリンクのように、Skype側のポートを変更することで解消できます。
+- 下記のリンクのように、Skype側のポートを変更することで解消できます。  
 https://web-generalist.com/skype-port-off/
 
 - 何らかの理由で、他のアプリケーションのポートが変更できない場合は、  
