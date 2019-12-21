@@ -9,6 +9,15 @@
 #### 🛠 修正事項（必須）
 - danoni_contents.js を入れ替えてください。（./js/lib にあります）
 
+### 2. danoni_skin_default(light, skyblue).css の更新（v10.1.1以前からの更新のみ）
+- v10.2.1より、Reverse / Scroll の色設定を追加しています。  
+
+#### 🛠 修正事項
+- v10.1.1以前からの更新の場合、skinフォルダにある以下のファイルを入れ替えてください。
+  - danoni_skin_default.css
+  - danoni_skin_light.css
+  - danoni_skin_skyblue.css
+
 ## ⭐️ v9 -> v10
 ### 1. スキンファイル追加・画像ファイル名変更
 - [更新情報(UpdateInfo-v10)](UpdateInfo-v10)にも追記していますが、  
