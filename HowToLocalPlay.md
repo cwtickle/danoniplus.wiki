@@ -6,7 +6,8 @@
 将来性を考慮し、Aの方法で作ることを推奨します。
 
 ## A. ローカルサーバーを立てる
-- 1～3は初回のみです。次回以降は[4から](#4-apache%E3%81%AE%E8%B5%B7%E5%8B%95)行えばOKです。
+- 1～3は初回のみです。次回以降は[4から](#4-apache%E3%81%AE%E8%B5%B7%E5%8B%95)行えばOKです。  
+うまく行かない場合は[こちら](HowToLocalPlay-Appendix)もご覧ください。
 
 ### 1. Xampp をダウンロード
 https://www.apachefriends.org/jp/index.html
