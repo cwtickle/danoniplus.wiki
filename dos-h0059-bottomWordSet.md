@@ -1,9 +1,9 @@
 [← 譜面ヘッダー仕様に戻る](dos_header)
-## buttomWordSet
+## bottomWordSet
 
 ### 使い方
 ```
-|buttomWordSet=true|
+|bottomWordSet=true|
 ```
 ### 説明
 下側の歌詞表示位置を、ステップゾーン位置に連動させるかを設定します。    
