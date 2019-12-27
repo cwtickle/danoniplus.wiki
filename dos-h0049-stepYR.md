@@ -11,6 +11,7 @@
 ### 関連項目
 - [stepY](dos-h0014-stepY) [:pencil:](dos-h0014-stepY/_edit) ステップゾーンのY座標位置
 - [arrowJdgY / frzJdgY](dos-h0058-jdgY) [:pencil:](dos-h0058-jdgY/_edit) 判定キャラクタのY座標位置
+- [buttomWordSet](dos-h0059-buttomWordSet) [:pencil:](dos-h0059-buttomWordSet/_edit) 下側の歌詞表示位置をステップゾーン位置に連動させる設定
 
 ### 更新履歴
 
