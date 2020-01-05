@@ -13,6 +13,9 @@ endFrameを使った場合、結果画面終了後も曲が尺余りしている
 
 単一の値を指定した場合、全ての譜面に対してそのフレーム数で終了するようになります。  
 
+### fadeFrameとendFrame、リザルト画面突入時間の関係
+![dos-h0008-01.png](./wiki/dos-h0008-01.png)
+
 ### 関連項目
 - [**difData**](dos-h0002-difData) (*, ★) [:pencil:](dos-h0002-difData/_edit) 譜面情報 
 - [startFrame](dos-h0005-startFrame) (★) [:pencil:](dos-h0005-startFrame/_edit) プレイ開始フレーム数
