@@ -14,6 +14,9 @@
 Webフォント以外のフォントが表示されます。  
 （→ Ver3.2.0以降より、この事象は解消されました。）  
 
+### タイトル曲名文字(デフォルトデザイン)の設定箇所について
+![dos-h0030-01.png](./wiki/dos-h0030-01.png)
+
 ### 関連項目
 - [**customFont**](dos-h0020-customFont) [:pencil:](dos-h0020-customFont/_edit) 画面全般のフォント
 - [**titlesize**](dos-h0030-titlesize) [:pencil:](dos-h0030-titlesize/_edit) 文字サイズ
