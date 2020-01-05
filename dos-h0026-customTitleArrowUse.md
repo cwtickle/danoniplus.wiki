@@ -14,6 +14,9 @@
 |false|*|デフォルトの形式を採用|
 |true||個別設定|
 
+### customTitleArrowUse の適用範囲
+![dos-h0026-01.png](./wiki/dos-h0026-01.png)
+
 ### 関連項目
 - [**customTitleUse**](dos-h0025-customTitleUse) [:pencil:](dos-h0025-customTitleUse/_edit) タイトルの曲名文字
 - [customBackUse](dos-h0027-customBackUse) [:pencil:](dos-h0027-customBackUse/_edit) 背景(プレイ画面以外)
