@@ -39,6 +39,12 @@
 ```
 - 1行にすると「曲名が長い曲＿全角スペース入り」("＿" は全角スペース)と表記。
 
+#### 使用例
+```
+|musicTitle=Careless Prince Came Back<br>from the Adventure - Web Style -,ASK,https://cw7.sakura.ne.jp/rdart/?artistId=20|
+```
+![dos-h0001-01.png](./wiki/dos-h0001-01.png)
+
 ### 関連項目
 - [**difData**](dos-h0002-difData) (*, ★) [:pencil:](dos-h0002-difData/_edit) 譜面情報 
 - [**musicUrl**](dos-h0011-musicUrl) (*) [:pencil:](dos-h0011-musicUrl/_edit) 楽曲ファイル名
