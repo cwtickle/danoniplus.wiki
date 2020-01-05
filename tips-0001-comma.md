@@ -26,3 +26,7 @@
 
 ## ページ作成者
 - すずめ
+
+## 関連項目
+- [譜面作成の概要](HowtoMake)
+- [歌詞表示 (word_data)](dos-e0003-wordData)
