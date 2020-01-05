@@ -8,6 +8,12 @@
 ### 説明
 ステップゾーン(下)のY座標の差分を指定します。単位はpx。デフォルトは0pxです。    
 
+### 使用例
+- stepYRの値を変えると、ステップゾーン(下)のY座標だけが変わります。  
+ステップゾーン(上)は変化しません。
+
+![dos-h0049-01.png](./wiki/dos-h0049-01.png)
+
 ### 関連項目
 - [stepY](dos-h0014-stepY) [:pencil:](dos-h0014-stepY/_edit) ステップゾーンのY座標位置
 - [arrowJdgY / frzJdgY](dos-h0058-jdgY) [:pencil:](dos-h0058-jdgY/_edit) 判定キャラクタのY座標位置
