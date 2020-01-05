@@ -10,6 +10,11 @@
 カンマ区切りで5つの色を指定すると、キー数によって自動で色を振り分けてくれます。  
 (ランダムではなく、キー数によって決まっています)  
 
+### 参考：setColorで割り当てられた色について
+- 割り当て色は、キーコンフィグ画面で確認できます。
+
+![dos-h0003-01.png](./wiki/dos-h0003-01.png)
+
 ### 関連項目
 - [colorCdPaddingUse](dos-h0047-colorCdPaddingUse) [:pencil:](dos-h0047-colorCdPaddingUse/_edit) 初期矢印色/フリーズアロー色のゼロパディング有無設定
 - [**frzColor**](dos-h0004-frzColor) (*, ★) [:pencil:](dos-h0004-frzColor/_edit) フリーズアロー色
