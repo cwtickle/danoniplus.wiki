@@ -15,6 +15,13 @@
 |false|*|別キー利用を許可しない|
 |true||別キー利用を許可する|
 
+### 別キーモードの例
+- 11Lkeyの譜面だが、11keyを別キーとしてプレイできることを示す例。  
+別キーモード時は正規譜面として扱われず、ハイスコアやキーコンフィグ保存が使用できない。  
+キーが変わるとステップゾーンの描画位置が変わることがあるため、必要に応じて譜面ヘッダー「transKeyUse」を使用する。
+
+![dos-h0024-01.png](./wiki/dos-h0024-01.png)
+
 ### 関連項目
 - [**settingUse**](dos-h0035-settingUse) [:pencil:](dos-h0035-settingUse/_edit) 設定項目の利用有無
 - [displayUse](dos-h0057-displayUse) [:pencil:](dos-h0035-displayUse/_edit) Display項目の利用有無
