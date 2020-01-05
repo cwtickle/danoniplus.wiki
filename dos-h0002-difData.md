@@ -21,6 +21,12 @@
 |6|7|対象譜面のライフ減少割合を0～100で指定します。|40|
 |7|40|対象譜面の初期ライフ割合を0～100で指定します。|25|
 
+### 使用例
+```
+|difData=11,Moving::izkdic＆ティックル,2.5,70,1,5|
+```
+![dos-h0002-01.png](./wiki/dos-h0002-01.png)
+
 ### 関連項目
 - [**musicTitle**](dos-h0001-musicTitle) (*, ★) [:pencil:](dos-h0001-musicTitle/_edit) 楽曲／楽曲クレジット
 - [**musicUrl**](dos-h0011-musicUrl) (*) [:pencil:](dos-h0011-musicUrl/_edit) 楽曲ファイル名
