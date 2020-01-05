@@ -39,7 +39,7 @@
 ```
 - 1行にすると「曲名が長い曲＿全角スペース入り」("＿" は全角スペース)と表記。
 
-#### 使用例
+### 使用例
 ```
 |musicTitle=Careless Prince Came Back<br>from the Adventure - Web Style -,ASK,https://cw7.sakura.ne.jp/rdart/?artistId=20|
 ```
