@@ -16,6 +16,9 @@
 |1|3600|フェードアウト開始フレーム|
 |2|1000|フェードアウト長(フレーム)。省略した場合は420フレーム(7秒)。|
 
+### fadeFrameとendFrame、リザルト画面突入時間の関係
+![dos-h0008-01.png](./wiki/dos-h0008-01.png)
+
 ### 関連項目
 - [**difData**](dos-h0002-difData) (*, ★) [:pencil:](dos-h0002-difData/_edit) 譜面情報 
 - [**endFrame**](dos-h0007-endFrame) [:pencil:](dos-h0007-endFrame/_edit) プレイ終了フレーム数
