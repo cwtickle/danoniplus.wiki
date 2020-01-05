@@ -19,6 +19,11 @@
 |false||設定変更不可|
 |true|*|設定変更可|
 
+### 使用例
+- 上記の「使い方」に記載のオプションを全て適用（使用禁止）した場合
+
+![dos-h0035-01.png](./wiki/dos-h0035-01.png)
+
 ### 関連項目
 - [displayUse](dos-h0057-displayUse) [:pencil:](dos-h0035-displayUse/_edit) Display項目の利用有無
 - [transKeyUse](dos-h0024-transKeyUse) [:pencil:](dos-h0024-transKeyUse/_edit) 別キーモードの利用有無
