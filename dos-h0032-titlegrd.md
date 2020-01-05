@@ -26,6 +26,9 @@ ver5.1以降は、$区切りで2行目のグラデーションを指定できま
 
 customTitleUseがfalseに設定されているとき、この値は無視されます。  
 
+### タイトル曲名文字(デフォルトデザイン)の設定箇所について
+![dos-h0030-01.png](./wiki/dos-h0030-01.png)
+
 ### 関連項目
 - [**musicTitle**](dos-h0001-musicTitle) (*, ★) [:pencil:](dos-h0001-musicTitle/_edit) 楽曲／楽曲クレジット
 - [**titlesize**](dos-h0030-titlesize) [:pencil:](dos-h0030-titlesize/_edit) 文字サイズ
