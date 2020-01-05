@@ -12,6 +12,9 @@
 指定しない場合は、曲名の文字数に合わせて自動でサイズが決定されます。  
 ver3.5.0より曲名表示が最大2行となり、カンマ区切りで2行目が指定できるようになりました。  
 
+### タイトル曲名文字(デフォルトデザイン)の設定箇所について
+![dos-h0030-01.png](./wiki/dos-h0030-01.png)
+
 ### 関連項目
 - [**musicTitle**](dos-h0001-musicTitle) (*, ★) [:pencil:](dos-h0001-musicTitle/_edit) 楽曲／楽曲クレジット
 - [**customTitleUse**](dos-h0025-customTitleUse) [:pencil:](dos-h0025-customTitleUse/_edit) タイトルの曲名文字
