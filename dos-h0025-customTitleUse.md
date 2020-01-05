@@ -14,6 +14,9 @@
 |false|*|デフォルトの形式を採用|
 |true||個別設定|
 
+### customTitleUse の適用範囲
+![dos-h0025-01.png](./wiki/dos-h0025-01.png)
+
 ### 関連項目
 - [customTitleArrowUse](dos-h0026-customTitleArrowUse) [:pencil:](dos-h0026-customTitleArrowUse/_edit) タイトルの背景矢印
 - [customBackUse](dos-h0027-customBackUse) [:pencil:](dos-h0027-customBackUse/_edit) 背景(プレイ画面以外)
