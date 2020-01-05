@@ -14,6 +14,9 @@
 |false|*|譜面リストを生成しない（譜面選択はカーソルによる移動のみ）|
 |true||譜面リストを生成する（譜面一覧から選択、ランダム選択が可能）|
 
+### 譜面リスト例
+![dos-h0051-01.png](./wiki/dos-h0051-01.png)
+
 ### 関連項目
 - [**makerView**](dos-h0050-makerView) [:pencil:](dos-h0050-makerView/_edit) 譜面別の制作者名表示設定 
 - [**hashTag**](dos-h0018-hashTag) [:pencil:](dos-h0018-hashTag/_edit) ハッシュタグ
