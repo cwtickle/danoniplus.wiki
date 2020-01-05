@@ -11,6 +11,9 @@
 デフォルトはタイトル1行目のフォントサイズ+10pxです。  
 customTitleUseがfalseに設定されているとき、この値は無視されます。
 
+### タイトル曲名文字(デフォルトデザイン)の設定箇所について
+![dos-h0030-01.png](./wiki/dos-h0030-01.png)
+
 ### 関連項目
 - [**titlesize**](dos-h0030-titlesize) [:pencil:](dos-h0030-titlesize/_edit) 文字サイズ
 - [**titlefont**](dos-h0031-titlefont) [:pencil:](dos-h0031-titlefont/_edit) フォント
