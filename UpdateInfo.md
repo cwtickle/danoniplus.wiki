@@ -10,9 +10,12 @@
 - 判定キャラクタの位置調整機能を追加
 - 5keyのKeyPattern: 3(おにぎり中央)の既定のキーコンフィグを変更
 - 7keyの既定のキーコンフィグを追加
+- 下側の歌詞表示位置をステップゾーン位置に追随させる設定を追加
+- 判定キャラクタ、ReadyのY座標を下側のステップゾーン位置(stepYR)に合わせて  
+自動調整するように変更
 
 ### 📔 Documentation
-- 譜面ヘッダー仕様 ( [displayUse](dos-h0057-displayUse) / [arrowJdgY / frzJdgY](dos-h0058-jdgY) )
+- 譜面ヘッダー仕様 ( [displayUse](dos-h0057-displayUse) / [arrowJdgY / frzJdgY](dos-h0058-jdgY) / [bottomWordSet](dos-h0059-bottomWordSet) )
 
 ## ⭐️ v10
 - スキン機能の実装
