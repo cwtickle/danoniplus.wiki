@@ -13,9 +13,10 @@
 - 下側の歌詞表示位置をステップゾーン位置に追随させる設定を追加
 - 判定キャラクタ、ReadyのY座標を下側のステップゾーン位置(stepYR)に合わせて  
 自動調整するように変更
+- 速度変化の遷移グラフ、譜面密度分布グラフの実装
 
 ### 📔 Documentation
-- 譜面ヘッダー仕様 ( [displayUse](dos-h0057-displayUse) / [arrowJdgY / frzJdgY](dos-h0058-jdgY) / [bottomWordSet](dos-h0059-bottomWordSet) )
+- 譜面ヘッダー仕様 ( [displayUse](dos-h0057-displayUse) / [arrowJdgY / frzJdgY](dos-h0058-jdgY) / [bottomWordSet](dos-h0059-bottomWordSet) / [scoreDetailUse](dos-h0060-scoreDetailUse) )
 
 ## ⭐️ v10
 - スキン機能の実装
