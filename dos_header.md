@@ -26,6 +26,7 @@ ParaFla版をベースとしているため、ほとんどの項目はそのま�
 - [minSpeed](dos-h0015-minSpeed) [:pencil:](dos-h0015-minSpeed/_edit) 設定できる最低速度
 - [maxSpeed](dos-h0016-maxSpeed) [:pencil:](dos-h0016-maxSpeed/_edit) 設定できる最高速度
 - [difSelectorUse](dos-h0051-difSelectorUse) [:pencil:](dos-h0051-difSelectorUse/_edit) 譜面選択セレクターの利用有無
+- [scoreDetailUse](dos-h0060-scoreDetailUse) [:pencil:](dos-h0060-scoreDetailUse/_edit) 譜面明細表示の利用有無
 - [**settingUse**](dos-h0035-settingUse) [:pencil:](dos-h0035-settingUse/_edit) 設定項目の利用有無
 - [displayUse](dos-h0057-displayUse) [:pencil:](dos-h0035-displayUse/_edit) Display項目の利用有無
 - [transKeyUse](dos-h0024-transKeyUse) [:pencil:](dos-h0024-transKeyUse/_edit) 別キーモードの利用有無
