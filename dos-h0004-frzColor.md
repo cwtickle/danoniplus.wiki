@@ -4,12 +4,14 @@
 ### 使い方
 ```
 |frzColor=#00ffff,#6600ff,#ffff66,#ffff66$#ff00ff,#ff6600,#ffff66,#ffff66|
+|frzColor=#00ffff:#00ff00,#6600ff:#9900ff,#ffff66:#ffff99,#ffff66$#ff00ff,#ff6600,#ffff66,#ffff66|
 ```
 ### 説明
 フリーズアロー色を指定します。指定の仕方は、「#ffffff」もしくは「0xffffff」の形式です。  
 4つ1セット(カンマ区切り)で、フリーズアローの「矢印(通常時)」「帯(通常時)」「矢印(ヒット時)」「帯(ヒット時)」を表します。  
 さらに、"$"を続けて4つずつ記載することで、「setColor」に対応した矢印レーンごとに  
 フリーズアロー色を変えることができます。  
+また、ver12以降[コロン(:)区切りによるグラデーション](dos-c0001-gradation)に対応しています。
 
 ParaFlaではこういう場合、基本的には矢印色変化を行う必要がありましたが、  
 「frzColor」で最初からある程度制御できるようになりました。  
@@ -20,9 +22,11 @@ ParaFlaではこういう場合、基本的には矢印色変化を行う必要�
 - [setShadowColor](dos-h0041-setShadowColor) [:pencil:](dos-h0041-setShadowColor/_edit) 矢印の内側を塗りつぶす設定および色の設定
 - [titlegrd](dos-h0032-titlegrd) [:pencil:](dos-h0032-titlegrd/_edit) タイトルグラデーション
 - [色変化 (acolor_data, color_data)](dos-e0002-colorData)(★) [:pencil:](dos-e0002-colorData/_edit) 
+- [グラデーション仕様](dos-c0001-gradation) [:pencil:](dos-c0001-gradation/_edit)
 
 ### 更新履歴
 
 |Version|変更内容|
 |----|----|
+|[v12.0.0](../releases/tag/v12.0.0)|グラデーション記述に対応|
 |[v1.0.0](../releases/tag/v1.0.1)|初回実装|
