@@ -3,6 +3,16 @@
 - 最新の情報は[Release](../../releases)をご覧ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
+## ⭐️ v12
+- 矢印色、フリーズアロー色のグラデーションを実装
+- 常時グラデーション設定の追加
+- タイトル曲名、背景矢印のグラデーション拡張を実装
+- レベル計算ツール++の移植
+
+### 📔 Documentation
+- 譜面ヘッダー仕様 ( [setColor](dos-h0003-setColor) / [frzColor](dos-h0004-frzColor) / [titlegrd](dos-h0032-titlegrd) )
+- 譜面データによる画面効果 ( [acolor/color_data](dos-e0002-colorData) )
+
 ## ⭐️ v11
 - Displayオプションのデフォルト設定を追加
 - カスタム用のDisplayオプション「Special」を追加
