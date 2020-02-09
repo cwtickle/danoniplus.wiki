@@ -11,7 +11,7 @@
 
 ### 📔 Documentation
 - [グラデーション仕様](dos-c0001-gradation)
-- 譜面ヘッダー仕様 ( [setColor](dos-h0003-setColor) / [frzColor](dos-h0004-frzColor) / [titlegrd / titlearrowgrd](dos-h0032-titlegrd) )
+- 譜面ヘッダー仕様 ( [setColor](dos-h0003-setColor) / [frzColor](dos-h0004-frzColor) / [titlegrd / titlearrowgrd](dos-h0032-titlegrd) / [defaultColorgrd](dos-h0061-defaultColorgrd) )
 - 譜面データによる画面効果 ( [acolor/color_data](dos-e0002-colorData) )
 
 ## ⭐️ v11
