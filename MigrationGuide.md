@@ -2,6 +2,13 @@
 - 最新の情報は[Release](../../releases)をご覧ください。
 - 更新情報の概要については[更新情報(UpdateInfo)](UpdateInfo)もご覧ください。
 
+## ⭐️ v11 -> v12
+### 1. danoni_contents.jsの更新
+- 譜面詳細画面の追加に伴う変更です。  
+
+#### 🛠 修正事項（必須）
+- danoni_contents.js を入れ替えてください。（./js/lib にあります）
+
 ## ⭐️ v10 -> v11
 ### 1. danoni_contents.jsの更新
 - キーコンフィグの見直しを行っています。
