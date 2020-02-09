@@ -1,20 +1,21 @@
 [← 譜面ヘッダー仕様に戻る](dos_header)
 ## titlegrd
-[ver3.x以降]
 
 ### 使い方
-※4, 5番目の指定は ver5.1以降
 ```
 |titlegrd=#ff0000,#ff4500,#ffff00,#008000,#00ffff,#0000ff,#800080|
 |titlegrd=to top right,#DDDD99,#ffff00|
 |titlegrd=45deg,#DDDD99,#ffff00|
 |titlegrd=0xffff99,0xffffff|
 |titlegrd=180deg,#9999ff,#ffffff$180deg,#ffff66,#888888,#ff9999|
+|titlegrd=90deg:#ffff99:#ffffff|
+|titlegrd=#ffff99:#ffffff@radial-gradient|
 ```
 ### 説明
 デフォルトの曲名表示を使用した場合に、  
 タイトル文字のグラデーションを設定できます。カンマ区切りでいくつでも指定可能です。  
 ver5.1以降は、$区切りで2行目のグラデーションを指定できます。  
+ver12以降、[コロン(:)区切りによるグラデーション](dos-c0001-gradation)に対応しています。
 
 指定がない場合は、これまで通りsetColorの1番目・3番目の値が適用されます。  
 1つだけ色指定した場合、2つ目の色として#ffffffが自動補完されます。  
@@ -40,5 +41,6 @@ customTitleUseがfalseに設定されているとき、この値は無視され�
 
 |Version|変更内容|
 |----|----|
+|[v12.0.0](../releases/tag/v12.0.0)|グラデーション記述に対応|
 |[v5.1.0](../releases/tag/v5.1.0)|曲名表示の2行対応。<br>"$"区切りでそれぞれのグラデーションを指定できるように変更|
 |[v3.2.0](../releases/tag/v3.2.0)|初回実装|
