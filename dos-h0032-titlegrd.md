@@ -36,6 +36,7 @@ customTitleUseがfalseに設定されているとき、この値は無視され�
 - [**titlefont**](dos-h0031-titlefont) [:pencil:](dos-h0031-titlefont/_edit) フォント
 - [titlepos](dos-h0033-titlepos) [:pencil:](dos-h0033-titlepos/_edit) X, Y座標位置
 - [**titlelineheight**](dos-h0034-titlelineheight) [:pencil:](dos-h0034-titlelineheight/_edit) 複数行の際の行間
+- [グラデーション仕様](dos-c0001-gradation) [:pencil:](dos-c0001-gradation/_edit)
 
 ### 更新履歴
 
