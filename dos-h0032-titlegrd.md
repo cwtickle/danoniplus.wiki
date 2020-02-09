@@ -1,5 +1,5 @@
 [← 譜面ヘッダー仕様に戻る](dos_header)
-## titlegrd
+## titlegrd / titlearrowgrd
 
 ### 使い方
 ```
@@ -9,11 +9,17 @@
 |titlegrd=0xffff99,0xffffff|
 |titlegrd=180deg,#9999ff,#ffffff$180deg,#ffff66,#888888,#ff9999|
 |titlegrd=90deg:#ffff99:#ffffff|
-|titlegrd=#ffff99:#ffffff@radial-gradient|
+|titlearrowgrd=#ffff99:#ffffff@radial-gradient|
 ```
 ### 説明
+
+|譜面ヘッダー|内容|
+|----|----|
+|titlegrd|曲名文字のグラデーション|
+|titlearrowgrd|背景矢印のグラデーション|
+
 デフォルトの曲名表示を使用した場合に、  
-タイトル文字のグラデーションを設定できます。カンマ区切りでいくつでも指定可能です。  
+タイトル文字(背景矢印)のグラデーションを設定できます。カンマ区切りでいくつでも指定可能です。  
 ver5.1以降は、$区切りで2行目のグラデーションを指定できます。  
 ver12以降、[コロン(:)区切りによるグラデーション](dos-c0001-gradation)に対応しています。
 
