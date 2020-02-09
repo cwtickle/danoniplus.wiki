@@ -1,0 +1,35 @@
+[← 譜面ヘッダー仕様に戻る](dos_header)  
+[← 譜面データによる画面効果に戻る](dos_effect)  
+## グラデーション仕様（共通）
+
+### 使い方
+<pre>
+|setColor=<b>#99ff66:#66ff99</b>,#9999ff,#ffffff,#ff9999,#ffff99|
+|titlegrd=<b>#ffff99:#ff9999@radial-gradient</b>|
+|color_data=
+300,20,<b>45deg:#ffff99:#ffffff:#9999ff</b>
+400,20,<b>#ffff99:#ffffff:#9999ff@radial-gradient</b>
+500,20,<b>#ffff99:#ffffff:#9999ff@conic-gradient</b>
+|
+</pre>
+
+### 記述仕様
+```
+グラデーション記述(コロン区切りで記述)@グラデーションの種類
+```
+- グラデーション種類を省略した場合：linear-gradient が指定されます。
+- linear-gradient でグラデーション方向を省略した場合：to rightが指定されます。
+- 矢印色1種類を指定した場合：グラデーションのない単色になります。
+（実際はlinear-gradientで開始色と終了色が同じ）
+
+### 関連項目
+- [**setColor**](dos-h0003-setColor) (*, ★) [:pencil:](dos-h0003-setColor/_edit) 矢印色
+- [**frzColor**](dos-h0004-frzColor) (*, ★) [:pencil:](dos-h0004-frzColor/_edit) フリーズアロー色
+- [titlegrd](dos-h0032-titlegrd) [:pencil:](dos-h0032-titlegrd/_edit) グラデーション
+- [色変化 (acolor_data, color_data)](dos-e0002-colorData)(★) [:pencil:](dos-e0002-colorData/_edit) 
+
+### 更新履歴
+
+|Version|変更内容|
+|----|----|
+|[v12.0.0](../releases/tag/v12.0.0)|・初期実装|
