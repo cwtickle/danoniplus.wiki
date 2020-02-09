@@ -30,6 +30,10 @@
 |radial-<br>gradient|放射グラデーション(中心から放射)。<br>`(カラーコード1):(カラーコード2)...` のように指定します。|
 |conic-<br>gradient|放射グラデーション(中心点の周りを回りながら色が変化)。<br>`(カラーコード1):(カラーコード2)...` のように指定します。|
 
+### 補足
+- `linear-gradient`及び`repeating-linear-gradient`のグラデーションの方向を変えたい場合は、先頭に「45deg」「to top right」などをつけることで変更することができます。  
+カラーコード指定が原則です。色名指定も可能ですが、意図しない動きになることがありますのでご注意ください。  
+
 ### 関連項目
 - [**setColor**](dos-h0003-setColor) (*, ★) [:pencil:](dos-h0003-setColor/_edit) 矢印色
 - [**frzColor**](dos-h0004-frzColor) (*, ★) [:pencil:](dos-h0004-frzColor/_edit) フリーズアロー色
