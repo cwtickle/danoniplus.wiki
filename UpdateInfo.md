@@ -144,6 +144,9 @@
 - キー毎にタイトルバック、リトライ用ショートカットキーの指定を行えるように変更
 - 通常矢印の内側を塗りつぶす機能を追加
 
+### 💡 Feature Updates
+- [v5.12.0](../releases/tag/v5.12.0) / [v5.11.0](../releases/tag/v5.11.0) / [v5.10.0](../releases/tag/v5.10.0) / [v5.9.0](../releases/tag/v5.9.0) /  [v5.8.0](../releases/tag/v5.8.0) / [v5.7.0](../releases/tag/v5.7.0) / [v5.6.6](../releases/tag/v5.6.6) / [v5.6.0](../releases/tag/v5.6.0) / [v5.4.0](../releases/tag/v5.4.0) / [v5.2.0](../releases/tag/v5.2.0) / [v5.1.0](../releases/tag/v5.1.0) / [v5.0.0](../releases/tag/v5.0.0)
+
 ### 📔 Documentation
 - 譜面ヘッダー仕様 ( [titlegrd](dos-h0032-titlegrd) / [minSpeed](dos-h0015-minSpeed) / [maxSpeed](dos-h0016-maxSpeed) / [frzStartjdgUse](dos-h0037-frzStartjdgUse) / [frzAttempt](dos-h0038-frzAttempt) / [keyRetry](dos-h0039-keyRetry) / [keyTitleBack](dos-h0040-keyTitleBack) )
 - 譜面データによる画面効果 ( [word_data](dos-e0003-wordData) )
