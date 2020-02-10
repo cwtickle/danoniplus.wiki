@@ -10,7 +10,7 @@
 - レベル計算ツール++の移植
 
 ### 💡 Feature Updates
-- [v12.0.0](../releases/tag/v12.0.0)
+- [**v12.0.0**](../releases/tag/v12.0.0)
 
 ### 📔 Documentation
 - [グラデーション仕様](dos-c0001-gradation)
@@ -30,7 +30,7 @@
 - 速度変化の遷移グラフ、譜面密度分布グラフの実装
 
 ### 💡 Feature Updates
-- [v11.4.0](../releases/tag/v11.4.0) / [v11.3.0](../releases/tag/v11.3.0) / [v11.1.2](../releases/tag/v11.1.2) / [v11.0.0](../releases/tag/v11.0.0)
+- [v11.4.0](../releases/tag/v11.4.0) / [**v11.3.0**](../releases/tag/v11.3.0) / [v11.1.2](../releases/tag/v11.1.2) / [**v11.0.0**](../releases/tag/v11.0.0)
 
 ### 📔 Documentation
 - 譜面ヘッダー仕様 ( [displayUse](dos-h0057-displayUse) / [arrowJdgY / frzJdgY](dos-h0058-jdgY) / [bottomWordSet](dos-h0059-bottomWordSet) / [scoreDetailUse](dos-h0060-scoreDetailUse) )
@@ -49,7 +49,7 @@
 （ある程度任意の名前を指定しても、フリーズアローが自動で対応するように変更）
 
 ### 💡 Feature Updates
-- [v10.4.0](../releases/tag/v10.4.0) / [v10.2.4](../releases/tag/v10.2.4) / [v10.2.1](../releases/tag/v10.2.1) / [v10.1.1](../releases/tag/v10.1.1) / [v10.0.0](../releases/tag/v10.0.0)
+- [v10.4.0](../releases/tag/v10.4.0) / [v10.2.4](../releases/tag/v10.2.4) / [**v10.2.1**](../releases/tag/v10.2.1) / [v10.1.1](../releases/tag/v10.1.1) / [**v10.0.0**](../releases/tag/v10.0.0)
 
 ### 📔 Documentation
 - [更新情報 (UpdateInfo-v10)](UpdateInfo-v10)
@@ -65,7 +65,7 @@
 - カスタムゲージ設定の実装
 
 ### 💡 Feature Updates
-- [v9.4.2](../releases/tag/v9.4.2) / [v9.4.0](../releases/tag/v9.4.0) / [v9.3.0](../releases/tag/v9.3.0) / [v9.2.0](../releases/tag/v9.2.0) / [v9.1.0](../releases/tag/v9.1.0) / [v9.0.0](../releases/tag/v9.0.0)
+- [v9.4.2](../releases/tag/v9.4.2) / [**v9.4.0**](../releases/tag/v9.4.0) / [v9.3.0](../releases/tag/v9.3.0) / [v9.2.0](../releases/tag/v9.2.0) / [v9.1.0](../releases/tag/v9.1.0) / [**v9.0.0**](../releases/tag/v9.0.0)
 
 ### 📔 Documentation
 - 譜面ヘッダー仕様 ( [appearanceUse](dos-h0035-settingUse) / [readyDelayFrame](dos-h0052-readyDelayFrame) / [customGauge](dos-h0053-customGauge) / [gaugeX](dos-h0022-gaugeX) )
@@ -84,7 +84,7 @@
 - 譜面をファイル分割した場合に、譜面番号を常時固定するかどうかの設定を追加
 
 ### 💡 Feature Updates
-- [v8.7.0](../releases/tag/v8.7.0) / [v8.6.0](../releases/tag/v8.6.0) / [v8.5.0](../releases/tag/v8.5.0) / [v8.4.0](../releases/tag/v8.4.0) / [v8.3.0](../releases/tag/v8.3.0) / [v8.2.0](../releases/tag/v8.2.0) / [v8.1.0](../releases/tag/v8.1.0) / [v8.0.4](../releases/tag/v8.0.4) / [v8.0.0](../releases/tag/v8.0.0)
+- [v8.7.0](../releases/tag/v8.7.0) / [**v8.5.0**](../releases/tag/v8.5.0) / [v8.4.0](../releases/tag/v8.4.0) / [**v8.3.0**](../releases/tag/v8.3.0) / [v8.2.0](../releases/tag/v8.2.0) / [v8.1.0](../releases/tag/v8.1.0) / [v8.0.4](../releases/tag/v8.0.4) / [**v8.0.0**](../releases/tag/v8.0.0)
 
 ### 📔 Documentation
 - [譜面の作成概要](HowToMake)
@@ -107,7 +107,7 @@
 - 背景・マスクモーション、速度変化、色変化、歌詞表示でコメント文を実装
 
 ### 💡 Feature Updates
-- [v7.9.0](../releases/tag/v7.9.0) / [v7.8.1](../releases/tag/v7.8.1) / [v7.8.0](../releases/tag/v7.8.0) / [v7.7.0](../releases/tag/v7.7.0) /  [v7.6.0](../releases/tag/v7.6.0) / [v7.5.0](../releases/tag/v7.5.0) / [v7.4.0](../releases/tag/v7.4.0) / [v7.3.0](../releases/tag/v7.3.0) / [v7.1.0](../releases/tag/v7.1.0) / [v7.0.0](../releases/tag/v7.0.0)
+- [**v7.9.0**](../releases/tag/v7.9.0) / [v7.8.1](../releases/tag/v7.8.1) / [**v7.8.0**](../releases/tag/v7.8.0) / [**v7.7.0**](../releases/tag/v7.7.0) /  [v7.6.0](../releases/tag/v7.6.0) / [**v7.5.0**](../releases/tag/v7.5.0) / [v7.4.0](../releases/tag/v7.4.0) / [**v7.3.0**](../releases/tag/v7.3.0) / [v7.1.0](../releases/tag/v7.1.0) / [**v7.0.0**](../releases/tag/v7.0.0)
 
 ### 📔 Documentation
 - 譜面データによる画面効果 ( [矢印・フリーズアローモーション](dos-e0005-motionData) / [back_data / mask_data](dos-e0004-animationData) )
@@ -124,7 +124,7 @@
 - 特殊キー(keyExtraList指定キー)に対してリバース、キーコンフィグ保存に対応
 
 ### 💡 Feature Updates
-- [v6.6.0](../releases/tag/v6.6.0) / [v6.5.0](../releases/tag/v6.5.0) / [v6.4.0](../releases/tag/v6.4.0) / [v6.3.0](../releases/tag/v6.3.0) /  [v6.2.0](../releases/tag/v6.2.0) / [v6.1.0](../releases/tag/v6.1.0) / [v6.0.0](../releases/tag/v6.0.0)
+- [v6.6.0](../releases/tag/v6.6.0) / [**v6.5.0**](../releases/tag/v6.5.0) / [v6.4.0](../releases/tag/v6.4.0) / [**v6.3.0**](../releases/tag/v6.3.0) /  [v6.2.0](../releases/tag/v6.2.0) / [v6.1.0](../releases/tag/v6.1.0) / [**v6.0.0**](../releases/tag/v6.0.0)
 
 ### 📔 Documentation
 - 譜面ヘッダー仕様 ( [dummyId](dos-h0042-dummyId) / [maxLifeVal](dos-h0045-maxLifeVal) / [gaugeOriginal / gaugeLight / gaugeNoRecovery](dos-h0022-gaugeX) )
