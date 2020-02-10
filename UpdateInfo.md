@@ -160,6 +160,9 @@
 - 11key譜面を11Lkeyとしてプレイできるモードを追加
 - 曲中リトライ以外のタイミングで曲の再読み込みを行う仕様に変更
 
+### 💡 Feature Updates
+- [v4.10.0](../releases/tag/v4.10.0) / [v4.8.0](../releases/tag/v4.8.0) / [v4.7.0](../releases/tag/v4.7.0) / [v4.6.0](../releases/tag/v4.6.0) /  [v4.4.0](../releases/tag/v4.4.0) / [v4.3.0](../releases/tag/v4.3.0) / [v4.2.0](../releases/tag/v4.2.0) / [v4.1.0](../releases/tag/v4.1.0) / [v4.0.0](../releases/tag/v4.0.0)
+
 ### 📔 Documentation
 - [ローカルストレージ仕様](LocalStorage)
 - 譜面ヘッダー仕様 ( [musicUrl](dos-h0011-musicUrl) / [musicNo](dos-h0012-musicNo) / [transKeyUse](dos-h0024-transKeyUse) )
@@ -173,6 +176,9 @@
 - 譜面ヘッダー「startFrame」について、譜面毎に設定できるように変更
 - キーコンフィグ画面で作品毎の矢印色ではない、  
 共通デフォルト色を指定できるように変更 (ColorTypeの追加)
+
+### 💡 Feature Updates
+- [v3.12.0](../releases/tag/v3.12.0) / [v3.11.0](../releases/tag/v3.11.0) / [v3.10.0](../releases/tag/v3.10.0) / [v3.9.0](../releases/tag/v3.9.0) /  [v3.7.0](../releases/tag/v3.7.0) / [v3.6.0](../releases/tag/v3.6.0) / [v3.5.0](../releases/tag/v3.5.0) / [v3.2.0](../releases/tag/v3.2.0) / [v3.1.0](../releases/tag/v3.1.0) / [v3.0.0](../releases/tag/v3.0.0)
 
 ### 📔 Documentation
 - [ソースの構成](AboutSource)
@@ -189,6 +195,9 @@
 - 譜面ヘッダーにて、譜面別に（製作者側が）タイミング調整できるように変更
 - タイトル文字のフォント設定に対応
 
+### 💡 Feature Updates
+- [v2.9.0](../releases/tag/v2.9.0) / [v2.8.0](../releases/tag/v2.8.0) / [v2.7.0](../releases/tag/v2.7.0) / [v2.6.0](../releases/tag/v2.6.0) /  [v2.5.0](../releases/tag/v2.5.0) / [v2.3.0](../releases/tag/v2.3.0) / [v2.2.0](../releases/tag/v2.2.0) / [v2.1.0](../releases/tag/v2.1.0) / [v2.0.0](../releases/tag/v2.0.0)
+
 ### 📔 Documentation
 - 譜面ヘッダー仕様 ( [adjustment](dos-h0009-adjustment) / [playbackRate](dos-h0010-playbackRate) )
 - [譜面の作成概要](HowToMake)
@@ -204,3 +213,6 @@
 - 外部jsファイルのキャッシュを利用しないように変更
 - タイトル文字以外のフォントを設定できるように変更
 - ステップゾーン間隔を譜面側から設定できるように変更 (blankX)
+
+### 💡 Feature Updates
+- [v1.15.0](../releases/tag/v1.15.0) / [v1.14.0](../releases/tag/v1.14.0) / [v1.13.0](../releases/tag/v1.13.0) / [v1.12.0](../releases/tag/v1.12.0) /  [v1.11.0](../releases/tag/v1.11.0) / [v1.10.0](../releases/tag/v1.10.0) / [v1.9.0](../releases/tag/v1.9.0) / [v1.7.0](../releases/tag/v1.7.0) / [v1.5.0](../releases/tag/v1.5.0) / [v1.3.0](../releases/tag/v1.3.0) / [v1.2.0](../releases/tag/v1.2.0) / [v1.0.0](../releases/tag/v1.0.1)
