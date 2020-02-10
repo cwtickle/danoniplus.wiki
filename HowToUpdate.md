@@ -71,8 +71,8 @@
 <img src="./wiki/danoniRelease6.png" width="600">
 
 - 適用中のバージョンと最新を比較した画面が表示されます。  
-「XX files changed」と書かれた場所をクリックするとファイルの変更状況が見えるので、  
-さらに「XX files changed」のリンクをクリックしてください。  
+「files changed XX」と書かれた場所をクリックするとファイルの変更状況が見えるので、  
+さらに「XX changed files」のリンクをクリックしてください。  
 変更が必要なファイルの一覧が表示されます。
 <img src="./wiki/danoniRelease7.png" width="600">
 
