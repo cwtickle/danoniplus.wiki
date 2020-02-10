@@ -25,6 +25,19 @@
   - danoni_skin_light.css
   - danoni_skin_skyblue.css
 
+### 3. word/back/mask_dataのCross/Split対応（v10.1.1以前からの更新のみ）
+- v10.2.1より、Cross/Split等のスクロール拡張オプションが追加されています。  
+スクロール方向により、演出系に影響がある場合は独自に対応するか、  
+Cross/Split等の実行時は演出OFFにするといった対応が必要です。
+
+#### 🛠 修正事項
+- Cross/Split等のword/back/mask_dataとして、  
+`wordAlt_data`, `backAlt_data`, `maskAlt_data`が使用できます。  
+取り急ぎCross/Split等の実行時は演出OFFにする場合、下記を譜面に追加することで対応可能です。  
+```
+|wordAlt_data=|backAlt_data=|maskAlt_data=|
+```
+
 ## ⭐️ v9 -> v10
 ### 1. スキンファイル追加・画像ファイル名変更
 - [更新情報(UpdateInfo-v10)](UpdateInfo-v10)にも追記していますが、  
