@@ -145,7 +145,7 @@
 - 通常矢印の内側を塗りつぶす機能を追加
 
 ### 💡 Feature Updates
-- [v5.12.0](../releases/tag/v5.12.0) / [v5.11.0](../releases/tag/v5.11.0) / [v5.10.0](../releases/tag/v5.10.0) / [v5.9.0](../releases/tag/v5.9.0) /  [v5.8.0](../releases/tag/v5.8.0) / [v5.7.0](../releases/tag/v5.7.0) / [v5.6.6](../releases/tag/v5.6.6) / [v5.6.0](../releases/tag/v5.6.0) / [v5.4.0](../releases/tag/v5.4.0) / [v5.2.0](../releases/tag/v5.2.0) / [v5.1.0](../releases/tag/v5.1.0) / [v5.0.0](../releases/tag/v5.0.0)
+- [**v5.12.0**](../releases/tag/v5.12.0) / [v5.11.0](../releases/tag/v5.11.0) / [**v5.10.0**](../releases/tag/v5.10.0) / [v5.9.0](../releases/tag/v5.9.0) /  [**v5.8.0**](../releases/tag/v5.8.0) / [v5.7.0](../releases/tag/v5.7.0) / [**v5.6.6**](../releases/tag/v5.6.6) / [v5.6.0](../releases/tag/v5.6.0) / [**v5.4.0**](../releases/tag/v5.4.0) / [v5.2.0](../releases/tag/v5.2.0) / [**v5.1.0**](../releases/tag/v5.1.0) / [v5.0.0](../releases/tag/v5.0.0)
 
 ### 📔 Documentation
 - 譜面ヘッダー仕様 ( [titlegrd](dos-h0032-titlegrd) / [minSpeed](dos-h0015-minSpeed) / [maxSpeed](dos-h0016-maxSpeed) / [frzStartjdgUse](dos-h0037-frzStartjdgUse) / [frzAttempt](dos-h0038-frzAttempt) / [keyRetry](dos-h0039-keyRetry) / [keyTitleBack](dos-h0040-keyTitleBack) )
@@ -161,7 +161,7 @@
 - 曲中リトライ以外のタイミングで曲の再読み込みを行う仕様に変更
 
 ### 💡 Feature Updates
-- [v4.10.0](../releases/tag/v4.10.0) / [v4.8.0](../releases/tag/v4.8.0) / [v4.7.0](../releases/tag/v4.7.0) / [v4.6.0](../releases/tag/v4.6.0) /  [v4.4.0](../releases/tag/v4.4.0) / [v4.3.0](../releases/tag/v4.3.0) / [v4.2.0](../releases/tag/v4.2.0) / [v4.1.0](../releases/tag/v4.1.0) / [v4.0.0](../releases/tag/v4.0.0)
+- [**v4.10.0**](../releases/tag/v4.10.0) / [**v4.8.0**](../releases/tag/v4.8.0) / [v4.7.0](../releases/tag/v4.7.0) / [**v4.6.0**](../releases/tag/v4.6.0) /  [**v4.4.0**](../releases/tag/v4.4.0) / [v4.3.0](../releases/tag/v4.3.0) / [**v4.2.0**](../releases/tag/v4.2.0) / [v4.1.0](../releases/tag/v4.1.0) / [**v4.0.0**](../releases/tag/v4.0.0)
 
 ### 📔 Documentation
 - [ローカルストレージ仕様](LocalStorage)
@@ -178,7 +178,7 @@
 共通デフォルト色を指定できるように変更 (ColorTypeの追加)
 
 ### 💡 Feature Updates
-- [v3.12.0](../releases/tag/v3.12.0) / [v3.11.0](../releases/tag/v3.11.0) / [v3.10.0](../releases/tag/v3.10.0) / [v3.9.0](../releases/tag/v3.9.0) /  [v3.7.0](../releases/tag/v3.7.0) / [v3.6.0](../releases/tag/v3.6.0) / [v3.5.0](../releases/tag/v3.5.0) / [v3.2.0](../releases/tag/v3.2.0) / [v3.1.0](../releases/tag/v3.1.0) / [v3.0.0](../releases/tag/v3.0.0)
+- [v3.12.0](../releases/tag/v3.12.0) / [v3.11.0](../releases/tag/v3.11.0) / [**v3.10.0**](../releases/tag/v3.10.0) / [v3.9.0](../releases/tag/v3.9.0) /  [v3.7.0](../releases/tag/v3.7.0) / [v3.6.0](../releases/tag/v3.6.0) / [**v3.5.0**](../releases/tag/v3.5.0) / [**v3.2.0**](../releases/tag/v3.2.0) / [**v3.1.0**](../releases/tag/v3.1.0) / [**v3.0.0**](../releases/tag/v3.0.0)
 
 ### 📔 Documentation
 - [ソースの構成](AboutSource)
@@ -196,7 +196,7 @@
 - タイトル文字のフォント設定に対応
 
 ### 💡 Feature Updates
-- [v2.9.0](../releases/tag/v2.9.0) / [v2.8.0](../releases/tag/v2.8.0) / [v2.7.0](../releases/tag/v2.7.0) / [v2.6.0](../releases/tag/v2.6.0) /  [v2.5.0](../releases/tag/v2.5.0) / [v2.3.0](../releases/tag/v2.3.0) / [v2.2.0](../releases/tag/v2.2.0) / [v2.1.0](../releases/tag/v2.1.0) / [v2.0.0](../releases/tag/v2.0.0)
+- [v2.9.0](../releases/tag/v2.9.0) / [**v2.8.0**](../releases/tag/v2.8.0) / [v2.7.0](../releases/tag/v2.7.0) / [v2.6.0](../releases/tag/v2.6.0) /  [v2.5.0](../releases/tag/v2.5.0) / [**v2.3.0**](../releases/tag/v2.3.0) / [**v2.2.0**](../releases/tag/v2.2.0) / [**v2.1.0**](../releases/tag/v2.1.0) / [v2.0.0](../releases/tag/v2.0.0)
 
 ### 📔 Documentation
 - 譜面ヘッダー仕様 ( [adjustment](dos-h0009-adjustment) / [playbackRate](dos-h0010-playbackRate) )
@@ -215,4 +215,4 @@
 - ステップゾーン間隔を譜面側から設定できるように変更 (blankX)
 
 ### 💡 Feature Updates
-- [v1.15.0](../releases/tag/v1.15.0) / [v1.14.0](../releases/tag/v1.14.0) / [v1.13.0](../releases/tag/v1.13.0) / [v1.12.0](../releases/tag/v1.12.0) /  [v1.11.0](../releases/tag/v1.11.0) / [v1.10.0](../releases/tag/v1.10.0) / [v1.9.0](../releases/tag/v1.9.0) / [v1.7.0](../releases/tag/v1.7.0) / [v1.5.0](../releases/tag/v1.5.0) / [v1.3.0](../releases/tag/v1.3.0) / [v1.2.0](../releases/tag/v1.2.0) / [v1.0.0](../releases/tag/v1.0.1)
+- [v1.15.0](../releases/tag/v1.15.0) / [v1.14.0](../releases/tag/v1.14.0) / [v1.13.0](../releases/tag/v1.13.0) / [v1.12.0](../releases/tag/v1.12.0) /  [**v1.11.0**](../releases/tag/v1.11.0) / [v1.10.0](../releases/tag/v1.10.0) / [**v1.9.0**](../releases/tag/v1.9.0) / [**v1.7.0**](../releases/tag/v1.7.0) / [**v1.5.0**](../releases/tag/v1.5.0) / [v1.3.0](../releases/tag/v1.3.0) / [v1.2.0](../releases/tag/v1.2.0) / [v1.0.0](../releases/tag/v1.0.1)
