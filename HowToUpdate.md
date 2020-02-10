@@ -7,6 +7,8 @@
 <img src="./wiki/danoniVersion.png" width="400">
 
 ## バージョンアップ方法（Gitを利用しない場合）
+※メジャーバージョンアップを伴う場合、下記の「メジャーバージョンアップを含む更新を行う場合」もご覧ください。
+
 2. [Releases](https://github.com/cwtickle/danoniplus/releases)へアクセスします。 
 
 <img src="./wiki/danoniReleaseA.png" width="600">
@@ -59,16 +61,26 @@
 |:fishing_pole_and_fish:|**Related Releases**|今回の変更の起因となったバージョン及び、同様の変更を行った過去バージョン・リンクを記述します。|
 |:bulb:|**Recent Changes**|直近で更新されたバージョン・リンクを記述します。|
 
-### バージョンアップしてもうまく動作しないとき
-- 上記の「現バージョンと最新バージョンとの差分を確認する方法」に記載の  
-「v6.4.0 -> v6.5.0」もしくは「XX Commits」をクリックすると下記画面になります。  
-このとき、「XX files changed」と書かれた部分に着目してください。  
-<img src="./wiki/danoniRelease4_2.png" width="600">
+### メジャーバージョンアップを含む更新を行う場合
+- v11からv12など、しばらく更新しなかった場合には`danoni_main.js`の他に  
+変更が必要なファイルがある場合があります。  
+事前に、ダンおにのフォルダ一式を別の場所にコピーしておくと良いです。
 
-- 下にスクロールさせると、「XX changed files」というリンクがあるので  
-クリックすると、最新バージョンまでに変更のあったファイルの一覧が表示されます。  
-この一覧より、拡張子が「.js」「.css」に変更があったファイルで、  
+- Release画面より、「compare」ボタンを押して現在適用中のバージョンをクリックしてください。  
+<img src="./wiki/danoniRelease6.png" width="600">
+
+- 適用中のバージョンと最新を比較した画面が表示されます。  
+「XX files changed」と書かれた場所をクリックするとファイルの変更状況が見えるので、  
+さらに「XX files changed」のリンクをクリックしてください。  
+変更が必要なファイルの一覧が表示されます。
+<img src="./wiki/danoniRelease7.png" width="600">
+
+- この一覧より、拡張子が「.js」「.css」に変更があったファイルで、  
 ダウンロードしていないものがあれば最新の「Release」より、  
 「Source code(zip)」一式をダウンロードして表示されたファイルを上書きしてください。  
 (ただし、danoni_custom.jsは中身を確認したうえで上書きが必要か確認してください。)
-<img src="./wiki/danoniRelease5.png" width="600">
+<img src="./wiki/danoniRelease8.png" width="600">
+
+- メジャーバージョンアップの場合、直近のRelease状況（Recent Releases）や  
+[アップグレードガイド](MigrationGuide)を参照して、他に変更が必要な箇所が無いか確認してから  
+更新を行ってください。
