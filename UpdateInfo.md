@@ -84,7 +84,7 @@
 - 譜面をファイル分割した場合に、譜面番号を常時固定するかどうかの設定を追加
 
 ### 💡 Feature Updates
-- [v8.7.0](../releases/tag/v8.7.0) / [v8.6.0](../../releases/tag/v8.6.0) / [v8.5.0](../releases/tag/v8.5.0) / [v8.4.0](../releases/tag/v8.4.0) / [v8.3.0](../releases/tag/v8.3.0) / [v8.2.0](../releases/tag/v8.2.0) / [v8.1.0](../releases/tag/v8.1.0) / [v8.0.4](../releases/tag/v8.0.4) / [v8.0.0](../releases/tag/v8.0.0)
+- [v8.7.0](../releases/tag/v8.7.0) / [v8.6.0](../releases/tag/v8.6.0) / [v8.5.0](../releases/tag/v8.5.0) / [v8.4.0](../releases/tag/v8.4.0) / [v8.3.0](../releases/tag/v8.3.0) / [v8.2.0](../releases/tag/v8.2.0) / [v8.1.0](../releases/tag/v8.1.0) / [v8.0.4](../releases/tag/v8.0.4) / [v8.0.0](../releases/tag/v8.0.0)
 
 ### 📔 Documentation
 - [譜面の作成概要](HowToMake)
