@@ -33,7 +33,8 @@ Cross/Split等の実行時は演出OFFにするといった対応が必要です
 #### 🛠 修正事項
 - Cross/Split等のword/back/mask_dataとして、  
 `wordAlt_data`, `backAlt_data`, `maskAlt_data`が使用できます。  
-取り急ぎCross/Split等の実行時は演出OFFにする場合、下記を譜面に追加することで対応可能です。  
+取り急ぎCross/Split等の実行時は演出OFFにする場合、  
+下記を譜面に追加することで対応可能です。  
 ```
 |wordAlt_data=|backAlt_data=|maskAlt_data=|
 ```
