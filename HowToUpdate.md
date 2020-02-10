@@ -82,6 +82,6 @@
 (ただし、danoni_custom.jsは中身を確認したうえで上書きが必要か確認してください。)
 <img src="./wiki/danoniRelease8.png" width="600">
 
-- メジャーバージョンアップの場合、直近のRelease状況（Recent Releases）や  
+- メジャーバージョンアップの場合、直近のRelease状況（Recent Changes）や  
 [アップグレードガイド](MigrationGuide)を参照して、他に変更が必要な箇所が無いか確認してから  
 更新を行ってください。
