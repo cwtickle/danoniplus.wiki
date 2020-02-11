@@ -39,7 +39,8 @@
 - スキン機能の実装
 - 背景・マスクに対象拡張子のデータがあれば、自動でpreloadする機能を実装
 - danoni_setting.js をグループごとに分けられるように変更
-- js, css, skinフォルダ配下のファイル指定に対してカレントディレクトリ指定に対応
+- js, css, skinフォルダ配下のファイル指定に対してカレントディレクトリ指定に対応  
+(skinType, settingType, musicUrl, customjs でファイルの先頭に(..) を付加することで可能)
 - danoni_custom.js や danoni_setting.js が無くても動作するように変更
 - Canvasタグを使用しなくても動作するように変更
 - MacOS, iOS (Safari)において動作しない問題を修正 (v5, v8, v9にも適用済)
