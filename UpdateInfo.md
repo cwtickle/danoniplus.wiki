@@ -50,7 +50,7 @@
 （ある程度任意の名前を指定しても、フリーズアローが自動で対応するように変更）
 
 ### 💡 Feature Updates
-- [v10.4.0](../releases/tag/v10.4.0) / [v10.2.4](../releases/tag/v10.2.4) / [**v10.2.1**](../releases/tag/v10.2.1) / [v10.1.1](../releases/tag/v10.1.1) / [**v10.0.0**](../releases/tag/v10.0.0)
+- [v10.4.0](../releases/tag/v10.4.0)  / [**v10.2.1**](../releases/tag/v10.2.1) / [v10.1.1](../releases/tag/v10.1.1) / [**v10.0.0**](../releases/tag/v10.0.0)
 
 ### 📔 Documentation
 - [更新情報 (UpdateInfo-v10)](UpdateInfo-v10)
