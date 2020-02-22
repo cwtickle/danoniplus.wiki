@@ -1,0 +1,26 @@
+# カスタムjs(スキンjs)による処理割込み
+Dancing☆Onigiri(CW Edition)ソースでは、  
+カスタムjsファイルやスキンjsファイルによる処理割込みを行うことができます。  
+アクセスできるオブジェクトについては[DOM](DOM)のページもご覧ください。  
+
+## タイトル画面 (titleInit)
+![interrupt1](./wiki/interrupt1.png)
+
+## 設定画面 (optionInit)
+![interrupt2](./wiki/interrupt2.png)
+
+## 設定(Display)画面 (settingsDisplayInit)
+![interrupt3](./wiki/interrupt3.png)
+
+## キーコンフィグ画面 (keyConfigInit)
+![interrupt4](./wiki/interrupt4.png)
+
+## 読込画面 (loadingScoreInit)
+![interrupt5](./wiki/interrupt5.png)
+
+## メイン画面 (mainInit)
+![interrupt6](./wiki/interrupt6.png)
+
+## 結果画面 (resultInit)
+![interrupt7](./wiki/interrupt7.png)
+
