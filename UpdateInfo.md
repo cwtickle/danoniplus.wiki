@@ -13,7 +13,7 @@
 - [**v13.0.0**](../releases/tag/v13.0.0)
 
 ### 📔 Documentation
-- 譜面ヘッダー仕様 ( [setColor](dos-h0003-setColor) / [frzColor](dos-h0004-frzColor) / [setShadowColor](dos-h0041-setShadowColor) / [frzShadowColor](dos-h0062-frzShadowColor)
+- 譜面ヘッダー仕様 ( [setColor](dos-h0003-setColor) / [frzColor](dos-h0004-frzColor) / [setShadowColor](dos-h0041-setShadowColor) / [frzShadowColor](dos-h0062-frzShadowColor) )
 
 ## ⭐️ v12
 - 矢印色、フリーズアロー色の**グラデーション**を実装
