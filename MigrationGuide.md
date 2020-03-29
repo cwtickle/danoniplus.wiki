@@ -11,9 +11,6 @@
 - `g_headerObj.frzColorInit`が未定義となっているため、
 この変数を利用している場合、コードの修正が必要です。
 
-#### 🛠 修正事項（必須）
-- danoni_contents.js を入れ替えてください。（./js/lib にあります）
-
 ## ⭐️ v11 -> v12
 ### 1. danoni_contents.jsの更新
 - 譜面詳細画面の追加に伴う変更です。  
