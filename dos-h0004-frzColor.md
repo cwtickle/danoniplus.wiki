@@ -17,6 +17,18 @@ ParaFlaではこういう場合、基本的には矢印色変化を行う必要�
 
 また、ver12以降[コロン(:)区切りによるグラデーション](dos-c0001-gradation)に対応しています。 
 
+### 補足：省略時の色補完について
+ver13より下記のように色補完を行います。
+- 未指定の場合：  
+`setColor`で指定されている色を「矢印(通常時)」「帯(通常時)」「矢印(ヒット時)」「帯(ヒット時)」に割り当てます。
+- 部分省略した場合：  
+先頭を省略した場合は`setColor`, 後続(ヒット部)を省略した場合は前2つを補完します。
+```
+|setColor=#9999ff|
+|frzColor=,,#ffff33,#ffff99| -> #9999ff,#9999ff,#ffff33,#ffff99
+|frzColor=#66ffff,#8888ff|   -> #66ffff,#8888ff,#66ffff,#8888ff
+```
+
 ### 関連項目
 - [colorCdPaddingUse](dos-h0047-colorCdPaddingUse) [:pencil:](dos-h0047-colorCdPaddingUse/_edit) 初期矢印色/フリーズアロー色のゼロパディング有無設定
 - [**setColor**](dos-h0003-setColor) (*, ★) [:pencil:](dos-h0003-setColor/_edit) 矢印色
@@ -30,5 +42,6 @@ ParaFlaではこういう場合、基本的には矢印色変化を行う必要�
 
 |Version|変更内容|
 |----|----|
+|[v13.0.0](../releases/tag/v13.0.0)|省略時、setColorから色補完する仕様を追加|
 |[v12.0.0](../releases/tag/v12.0.0)|グラデーション記述に対応|
 |[v1.0.0](../releases/tag/v1.0.1)|初回実装|
