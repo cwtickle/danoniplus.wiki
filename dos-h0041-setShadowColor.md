@@ -4,6 +4,7 @@
 ```
 |setShadowColor=#000000|
 |setShadowColor=Default|
+|setShadowColor=#ffcccc:#ffffff@radial-gradient,#ff9999:#ffff99@conic-gradient,#ffffff,#ffff99,#ff9966|
 ```
 ### 説明
 矢印の内側を塗りつぶすかどうかを設定します。  
@@ -13,6 +14,8 @@
 `Default`が指定された場合は、ベースの矢印色と同色にすることができます。  
 (透明度は0.5で自動調整されます)
 
+ver13より、setColorと同じようにグラデーション記述方式に対応しました。
+
 ### 関連項目
 - [**setColor**](dos-h0003-setColor) (*, ★) [:pencil:](dos-h0003-setColor/_edit) 矢印色
 - [**frzColor**](dos-h0004-frzColor) (*, ★) [:pencil:](dos-h0004-frzColor/_edit) フリーズアロー色
@@ -21,4 +24,5 @@
 
 |Version|変更内容|
 |----|----|
+|[v13.0.0](../releases/tag/v13.0.0)|グラデーション記述に対応|
 |[v5.12.0](../releases/tag/v5.12.0)|初回実装|
