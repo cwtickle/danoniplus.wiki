@@ -3,19 +3,35 @@
 - 最新の情報は[Release](../../releases)をご覧ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
+## ⭐️ v13
+- 矢印塗りつぶし部分の初期色に対してグラデーション他に対応
+- フリーズアロー初期色 (frzColor)が未定義の場合、矢印初期色 (setColor) の値から適用する形式に変更
+- フリーズアローの塗りつぶし部分に対する設定を追加
+
+### 💡 Feature Updates
+- [**v13.0.0**](../releases/tag/v13.0.0)
+
+### 📔 Documentation
+- 譜面ヘッダー仕様 ( [setColor](dos-h0003-setColor) / [frzColor](dos-h0004-frzColor) / [setShadowColor](dos-h0041-setShadowColor) / [frzShadowColor](dos-h0062-frzShadowColor)
+
 ## ⭐️ v12
 - 矢印色、フリーズアロー色の**グラデーション**を実装
 - 常時グラデーション設定の追加
 - タイトル曲名、背景矢印のグラデーション拡張を実装
 - **レベル計算**ツール++の移植
+- 矢印描画エリアを縮小する設定を追加
+- 7ikeyのScroll: Asymmetryについて、左矢印のスクロールを反転する仕様に変更
+- ローカルで直接htmlファイルを開いても画像が表示されるように変更
 
 ### 💡 Feature Updates
-- [**v12.0.0**](../releases/tag/v12.0.0)
+- [**v12.3.0**](../releases/tag/v12.3.0) / [v12.2.0](../releases/tag/v12.2.0) / [v12.1.0](../releases/tag/v12.1.0) / [**v12.0.0**](../releases/tag/v12.0.0)
 
 ### 📔 Documentation
 - [グラデーション仕様](dos-c0001-gradation)
 - 譜面ヘッダー仕様 ( [setColor](dos-h0003-setColor) / [frzColor](dos-h0004-frzColor) / [titlegrd / titlearrowgrd](dos-h0032-titlegrd) / [defaultColorgrd](dos-h0061-defaultColorgrd) )
 - 譜面データによる画面効果 ( [acolor/color_data](dos-e0002-colorData) )
+- [キーの仕様について](keys)
+- [ローカルでのプレイ方法](HowToLocalPlay)
 
 ## ⭐️ v11
 - Displayオプションのデフォルト設定を追加
