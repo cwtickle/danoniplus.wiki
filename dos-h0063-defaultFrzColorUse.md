@@ -31,4 +31,4 @@ const g_presetFrzColors = true;
 
 |Version|変更内容|
 |----|----|
-|[v13.1.0](../releases/tag/v13.1.0)|初回実装|
+|[v13.1.1](../releases/tag/v13.1.1)|初回実装|
