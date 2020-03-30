@@ -26,7 +26,7 @@ ver13より下記のように色補完を行います。
 ```
 |setColor=#9999ff|
 |frzColor=,,#ffff33,#ffff99| -> #9999ff,#9999ff,#ffff33,#ffff99
-|frzColor=#66ffff,#8888ff|   -> #66ffff,#8888ff,#66ffff,#8888ff
+|frzColor=#66ffff,#8888ff|   -> #66ffff,#8888ff,#66ffff,#8888ff　※defaultFrzColorUseがfalseの場合
 ```
 
 ### 関連項目
