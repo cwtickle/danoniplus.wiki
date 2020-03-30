@@ -3,13 +3,8 @@
 - 更新情報の概要については[更新情報(UpdateInfo)](UpdateInfo)もご覧ください。
 
 ## ⭐️ v12 -> v13
-### 1. 矢印初期色の指定方法の仕様変更
-- `setShadowColor`, `frzShadowColor`の実装及びグラデーション記述の対応により、
-本体jsのコード記述が変わりました。
-
-#### 🛠 修正事項
-- `g_headerObj.frzColorInit`が未定義となっているため、
-この変数を利用している場合、コードの修正が必要です。
+- 特にありません。
+ReleasesのFiles Changedの項目を参照してください。
 
 ## ⭐️ v11 -> v12
 ### 1. danoni_contents.jsの更新
