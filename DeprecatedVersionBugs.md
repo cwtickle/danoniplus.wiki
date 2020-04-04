@@ -39,6 +39,6 @@
 - MacOS, iOS (Safari)が非対応 ⇒ ( [v10.1.1](../releases/tag/v10.1.1) )
 
 ## v1
-- MacOS, iOS (Safari)が非対応 ⇒ ( [v10.1.1](../releases/tag/v10.1.1) )
+- MacOS, iOS (Safari)が非対応 ⇒ ( [v10.1.1](../releases/tag/v10.1.1) )  
 ※v1ではWeb Audio APIを使用していないため、フェードイン時に譜面がずれることがあります。  
 (Web Audio APIはv2以降の対応)
