@@ -144,8 +144,8 @@ High score is not saved if you start from the middle.)
 |Visible|すべてが見える状態<br>(Everything is visible)|
 |Hidden|初めの50%までは見えるが、その後は見えなくなります。<br>(Visible up to the first 50%, then disappears)|
 |Sudden|初めの40%までは見えないが、その後は見えるようになります。<br>(Not visible until first 40%, then visible)|
-|Hidden+|Hiddenと同じですが、Hiddenの可視範囲をプレイ中に調整できます。<br>(Same as Hidden, but the visibility of "Hidden" can be adjusted during play)|
-|Sudden+|Suddenと同じですが、Suddenの可視範囲をプレイ中に調整できます。<br>(Same as Hidden, but the visibility of "Sudden" can be adjusted during play)|
+|Hidden+|基本的にHiddenと同じですが、Hiddenの可視範囲をプレイ中に調整できます。<br>(Same as "Hidden", but the visibility of "Hidden" can be adjusted during play)|
+|Sudden+|基本的にSuddenと同じですが、Suddenの可視範囲をプレイ中に調整できます。<br>(Same as "Sudden", but the visibility of "Sudden" can be adjusted during play)|
 |Slit|矢印が途中で見えたり、見えなくなったりを繰り返します。<br>(Sequences appear and disappear in the middle)|
 
 
