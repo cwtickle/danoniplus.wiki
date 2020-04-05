@@ -52,8 +52,7 @@
 |Cross|正、逆、正の順に流れるよう設定します。<br>(Generally, set the flow to be default, reverse, and default.)|
 |Split|中央を境界として、スクロール方向を反転します。<br>(Reverses the scroll direction with the center as the boundary.)|
 |Alternate|交互にスクロール方向が反転するよう設定します。<br>(Set the scroll direction to be reversed alternately.)|
-|Twist|Crossの亜種で、もう少し細かくスクロール方向が反転するよう設定します。<br>(
-A variant of "Cross" that sets the scroll direction to be slightly more reversed.)|
+|Twist|Crossの亜種で、もう少し細かくスクロール方向が反転するよう設定します。<br>(A variant of "Cross" that sets the scroll direction to be slightly more reversed.)|
 |Asymmetry|Alternateの亜種で、基本的には交互にスクロール方向が反転するよう設定しますが、左右非対称になるよう設定します。<br>(A variant of "Alternate" that basically sets the scroll direction to be alternately reversed, but sets it to be asymmetrical.)|
 
 ### Shuffle (ミラー、ランダム)
