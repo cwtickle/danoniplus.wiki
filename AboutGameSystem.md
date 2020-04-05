@@ -30,8 +30,8 @@
 |種類|内容|
 |----|----|
 |OFF|変化なし<br>(Same speed from beginning to end)|
-|Boost|初めは初速、ステップゾーンに近づくにつれて速くなる<br>(Initially initial speed, faster as it gets closer to the step zone)|
-|Brake|初めは速く、ステップゾーンに近づくにつれて初速になる<br>(Initially fast, and becomes initial speed as it gets closer to the step zone)|
+|Boost|初めは初速、ステップゾーンに近づくにつれて速くなります。<br>(Initially initial speed, faster as it gets closer to the step zone)|
+|Brake|初めは速く、ステップゾーンに近づくにつれて初速になります。<br>(Initially fast, and becomes initial speed as it gets closer to the step zone)|
 
 ### Reverse (矢印の流れる向き)
 矢印の流れる向きを設定します。  
@@ -64,11 +64,11 @@ If you make it random, it will be treated as another sequences, and the high sco
 |種類|内容|
 |----|----|
 |OFF|変化なし|
-|Mirror|譜面をグループレーンごとに左右反転する。<br>(Flip the sequences horizontally for each group lane.)|
-|Random|譜面をグループレーンごとにランダムに再配置する。<br>(Rearrange the sequences randomly for each group lane.)|
-|Random+|譜面をグループに関係なくレーンごとにランダムに再配置する。<br>(Rearrange the sequences randomly for each lane regardless of the group.)|
-|S-Random|譜面をグループごとに矢印個別にランダムに再配置する。<br>(Arrange the sequences randomly for each group by arrows.)|
-|S-Random+|譜面をグループに関係なく矢印個別にランダムに再配置する。<br>(Arrange the sequences randomly regardless of the groups and arrows individually.)|
+|Mirror|譜面をグループレーンごとに左右反転します。<br>(Flip the sequences horizontally for each group lane.)|
+|Random|譜面をグループレーンごとにランダムに再配置します。<br>(Rearrange the sequences randomly for each group lane.)|
+|Random+|譜面をグループに関係なくレーンごとにランダムに再配置します。<br>(Rearrange the sequences randomly for each lane regardless of the group.)|
+|S-Random|譜面をグループごとに矢印個別にランダムに再配置します。<br>(Arrange the sequences randomly for each group by arrows.)|
+|S-Random+|譜面をグループに関係なく矢印個別にランダムに再配置します。<br>(Arrange the sequences randomly regardless of the groups and arrows individually.)|
 
 ### AutoPlay (オートプレイ)
 オートプレイにするかどうかを設定します。  
@@ -142,12 +142,12 @@ High score is not saved if you start from the middle.)
 |種類|内容|
 |----|----|
 |Visible|すべてが見える状態<br>(Everything is visible)|
-|Hidden|初めの50%までは見えるが、その後は見えなくなる<br>(Visible up to the first 50%, then disappears)|
-|Sudden|初めの40%までは見えないが、その後は見えるようになる<br>(Not visible until first 40%, then visible)|
-|Hidden+|Hiddenと同じだが、Hiddenの可視範囲をプレイ中に調整できる<br>(
+|Hidden|初めの50%までは見えるが、その後は見えなくなります。<br>(Visible up to the first 50%, then disappears)|
+|Sudden|初めの40%までは見えないが、その後は見えるようになります。<br>(Not visible until first 40%, then visible)|
+|Hidden+|Hiddenと同じですが、Hiddenの可視範囲をプレイ中に調整できます。<br>(
 Same as Hidden, but the visibility of "Hidden" can be adjusted during play)|
-|Sudden+|Suddenと同じだが、Suddenの可視範囲をプレイ中に調整できる<br>(Same as Hidden, but the visibility of "Sudden" can be adjusted during play)|
-|Slit|矢印が途中で見えたり、見えなくなったりを繰り返す<br>(Sequences appear and disappear in the middle)|
+|Sudden+|Suddenと同じですが、Suddenの可視範囲をプレイ中に調整できます。<br>(Same as Hidden, but the visibility of "Sudden" can be adjusted during play)|
+|Slit|矢印が途中で見えたり、見えなくなったりを繰り返します。<br>(Sequences appear and disappear in the middle)|
 
 
 ## Keyconfig / キーコンフィグ（矢印に対応するキーの割り当て）
