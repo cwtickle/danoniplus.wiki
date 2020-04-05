@@ -42,6 +42,20 @@
 |OFF|下から上へ流れます。<br>両方にステップゾーンがある場合は一部上から下へも流れます。<br>(Generally, it flows from bottom to top.)|
 |ON|上から下へ流れます。<br>両方にステップゾーンがある場合は、OFFの状態に対してそれぞれ逆になります。<br>(Generally, it flows from  top to bottom.)|
 
+### Scroll (各レーンのスクロール方向の設定)
+各レーンのスクロール方向をパターンに沿って設定します。  
+(Set the scroll direction of each lane according to the pattern.)
+
+|種類|内容|
+|----|----|
+|---|すべてのレーンが同じ方向に流れます。<br>(All lanes flow in the same direction.)|
+|Cross|正、逆、正の順に流れるよう設定します。<br>(Generally, set the flow to be default, reverse, and default.)|
+|Split|中央を境界として、スクロール方向を反転します。<br>(Reverses the scroll direction with the center as the boundary.)|
+|Alternate|交互にスクロール方向が反転するよう設定します。<br>(Set the scroll direction to be reversed alternately.)|
+|Twist|Crossの亜種で、もう少し細かくスクロール方向が反転するよう設定します。<br>(
+A variant of "Cross" that sets the scroll direction to be slightly more reversed.)|
+|Asymmetry|Alternateの亜種で、基本的には交互にスクロール方向が反転するよう設定しますが、左右非対称になるよう設定します。<br>(A variant of "Alternate" that basically sets the scroll direction to be alternately reversed, but sets it to be asymmetrical.)|
+
 ### Shuffle (ミラー、ランダム)
 譜面を左右反転したり、ランダムにします。  
 ランダムにした場合は別譜面扱いとなり、**ハイスコアは保存されません。**  
@@ -121,6 +135,21 @@ High score is not saved if you start from the middle.)
 (Switch between showing and hiding what exists on the play screen.)
 
 ![12game-setting2](./wiki/12game-setting2-1_v10.png)
+
+### Appearance (流れる矢印の見え方)
+流れる矢印の見え方を制御します。  
+(Controls the appearance of flowing sequences.)
+
+|種類|内容|
+|----|----|
+|Visible|すべてが見える状態<br>(Everything is visible)|
+|Hidden|初めの50%までは見えるが、その後は見えなくなる<br>(Visible up to the first 50%, then disappears)|
+|Sudden|初めの40%までは見えないが、その後は見えるようになる<br>(Not visible until first 40%, then visible)|
+|Hidden+|Hiddenと同じだが、Hiddenの可視範囲をプレイ中に調整できる<br>(
+Same as Hidden, but the visibility of "Hidden" can be adjusted during play)|
+|Sudden+|Suddenと同じだが、Suddenの可視範囲をプレイ中に調整できる<br>(Same as Hidden, but the visibility of "Sudden" can be adjusted during play)|
+|Slit|矢印が途中で見えたり、見えなくなったりを繰り返す<br>(Sequences appear and disappear in the middle)|
+
 
 ## Keyconfig / キーコンフィグ（矢印に対応するキーの割り当て）
 - 画面が表示されている間に対応するキーを押すことで、  
