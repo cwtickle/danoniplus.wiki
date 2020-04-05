@@ -4,12 +4,12 @@
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
 ## ⭐️ v13
-- 矢印塗りつぶし部分の初期色に対してグラデーション他に対応
+- **矢印塗りつぶし部分の初期色**に対してグラデーション他に対応
 - フリーズアロー初期色 (frzColor)が未定義の場合、  
 矢印初期色 (setColor) の値から適用する形式に変更
 - フリーズアローの塗りつぶし部分に対する設定を追加
 - 従来のfrzColor補完ができる設定を追加
-- Appearance設定に「Hidden+」「Sudden+」を追加
+- Appearance設定に**「Hidden+」「Sudden+」**を追加
 
 ### 💡 Feature Updates
 - [**v13.2.0**](../releases/tag/v13.2.0) / [v13.1.1](../releases/tag/v13.1.1) / [**v13.0.0**](../releases/tag/v13.0.0)
