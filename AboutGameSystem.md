@@ -137,7 +137,9 @@ High score is not saved if you start from the middle.)
 
 ### Appearance (流れる矢印の見え方)
 流れる矢印の見え方を制御します。  
-(Controls the appearance of flowing sequences.)
+(Controls the appearance of flowing sequences.)  
+「Hidden+」と「Sudden+」についてはプレイ中に「pageUp」「pageDown」を押すことで可視範囲を調整できます。  
+(For "Hidden+" and "Sudden+", you can adjust the viewable range by pressing "pageUp" or "pageDown" during play.)
 
 |種類|内容|
 |----|----|
