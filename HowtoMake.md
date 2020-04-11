@@ -2,7 +2,7 @@
 
 ## 準備するもの
 - ブラウザ ([Chromeブラウザ](https://www.google.co.jp/chrome/)推奨です。）  
-※最初に初期設定が必要です。[こちらをご覧ください。](HowToLocalPlay)
+※必要に応じて、[ローカルでのプレイ方法](HowToLocalPlay)も参考にしてください。
 
 - Dancing☆Onigiri(CW Edition)ソース一式  
 (GitHubの[Releases](https://github.com/cwtickle/danoniplus/releases), もしくは`git clone`にてダウンロード)
