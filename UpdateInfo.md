@@ -13,7 +13,7 @@
 - 既定のキーに対して最低1つの代替キーを設定するよう変更
 
 ### 💡 Feature Updates
-- [**v13.2.0**](../releases/tag/v13.2.0) / [v13.1.1](../releases/tag/v13.1.1) / [**v13.0.0**](../releases/tag/v13.0.0)
+- [v13.3.1](../releases/tag/v13.3.1) / [**v13.2.0**](../releases/tag/v13.2.0) / [v13.1.1](../releases/tag/v13.1.1) / [**v13.0.0**](../releases/tag/v13.0.0)
 
 ### 📔 Documentation
 - 譜面ヘッダー仕様 ( [setColor](dos-h0003-setColor) / [frzColor](dos-h0004-frzColor) / [setShadowColor](dos-h0041-setShadowColor) / [frzShadowColor](dos-h0062-frzShadowColor) / [defaultFrzColorUse](dos-h0063-defaultFrzColorUse) )
