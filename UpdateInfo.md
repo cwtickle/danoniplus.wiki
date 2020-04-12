@@ -10,6 +10,7 @@
 - フリーズアローの塗りつぶし部分に対する設定を追加
 - 従来のfrzColor補完ができる設定を追加
 - Appearance設定に「**Hidden+**」「**Sudden+**」を追加
+- 既定のキーに対して最低1つの代替キーを設定するよう変更
 
 ### 💡 Feature Updates
 - [**v13.2.0**](../releases/tag/v13.2.0) / [v13.1.1](../releases/tag/v13.1.1) / [**v13.0.0**](../releases/tag/v13.0.0)
