@@ -1,11 +1,13 @@
 [← 譜面ヘッダー仕様に戻る](dos_header)
-## displayUse<br>(stepZone, judgement, lifeGauge, musicInfo, speed, color, lyrics, background, arrowEffect, special)
+## displayUse<br>(stepZone, judgment, fastSlow, lifeGauge, score, musicInfo, speed, color, lyrics, background, arrowEffect, special)
 
 ### 使い方
 ```
 |stepZoneUse=false|
-|judgementUse=false|
+|judgmentUse=false|
+|fastSlowUse=false|
 |lifeGaugeUse=false|
+|scoreUse=false|
 |musicInfoUse=false|
 |speedUse=false|
 |colorUse=false|
@@ -17,6 +19,9 @@
 ### 説明
 設定画面のDisplayオプションの項目を作品の都合上使用させない場合に使用します。  
 `false`にすると、OFFにするだけでなくON/OFF設定自体が無効化されます。
+
+互換性保持のため、`|judgementUse=false|`を指定した場合のみ、  
+judgmentUse=false, fastSlowUse=false, scoreUse=falseの3種類を指定した効果と同じになります。
 
 |値|既定|内容|
 |----|----|----|
@@ -34,4 +39,5 @@
 
 |Version|変更内容|
 |----|----|
+|[v13.4.0](../releases/tag/v13.4.0)|Display:Judgmentの種別細分化に伴う項目追加|
 |[v11.0.0](../releases/tag/v11.0.0)|初回実装|
