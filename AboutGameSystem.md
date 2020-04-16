@@ -150,6 +150,9 @@ High score is not saved if you start from the middle.)
 |Sudden+|基本的にSuddenと同じですが、Suddenの可視範囲をプレイ中に調整できます。<br>(Same as "Sudden", but the visibility of "Sudden" can be adjusted during play)|
 |Slit|矢印が途中で見えたり、見えなくなったりを繰り返します。<br>(Sequences appear and disappear in the middle)|
 
+### Opacity (判定キャラクタの透明度)
+判定キャラクタ、コンボ数、Fast/Slow、Hidden+/Sudden+の境界線表示の透明度を設定します。  
+(Set the transparency of the judgment character, the number of combos, Fast and Slow, and the border line display of "Hidden+" and "Sudden+".)
 
 ## Keyconfig / キーコンフィグ（矢印に対応するキーの割り当て）
 - 画面が表示されている間に対応するキーを押すことで、  
