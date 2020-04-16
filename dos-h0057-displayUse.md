@@ -1,5 +1,5 @@
 [← 譜面ヘッダー仕様に戻る](dos_header)
-## displayUse<br>(stepZone, judgment, fastSlow, lifeGauge, score, musicInfo, speed, color, lyrics, background, arrowEffect, special)
+## displayUse<br>(stepZone, judgment, fastSlow, lifeGauge, score, musicInfo, filterLine, speed, color, lyrics, background, arrowEffect, special)
 
 ### 使い方
 ```
@@ -9,6 +9,7 @@
 |lifeGaugeUse=false|
 |scoreUse=false|
 |musicInfoUse=false|
+|filterLineUse=false|
 |speedUse=false|
 |colorUse=false|
 |lyricsUse=false|
@@ -39,5 +40,6 @@ judgmentUse=false, fastSlowUse=false, scoreUse=falseの3種類を指定した効
 
 |Version|変更内容|
 |----|----|
+|[v13.5.0](../releases/tag/v13.5.0)|Display:FilterLine追加に伴う項目追加|
 |[v13.4.0](../releases/tag/v13.4.0)|Display:Judgmentの種別細分化に伴う項目追加|
 |[v11.0.0](../releases/tag/v11.0.0)|初回実装|
