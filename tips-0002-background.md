@@ -4,14 +4,17 @@
 ## 方法
 ### 1. 背景スキンを利用した背景表示方法
 - ここでは、スキン名を「**backgroundTest**」とします。  
-この場合、「skin」フォルダに「danoni_skin_**backgroundTest**.css」というファイルを作る必要があります。  
+この場合、「skin」フォルダに「danoni_skin_**backgroundTest**.css」  
+というファイルを作る必要があります。  
 
-- 手軽に実装するため、今回は「skin」フォルダにある「danoni_skin_background.css」を利用します。  
+- 手軽に実装するため、今回は「skin」フォルダにある  
+「danoni_skin_background.css」を利用します。  
 「danoni_skin_background.css」をコピーして、「danoni_skin_**backgroundTest**.css」を作成してください。
 
 - 「danoni_skin_**backgroundTest**.css」を開いて、background-imageの行のコメントを外します。  
 背景ファイルのあるパスを指定しておきます。  
-下記は、「background」フォルダを新規に作成し、その中に「back123.png」という名前の背景画像を配置する例です。
+下記は、「background」フォルダを新規に作成し、  
+その中に「back123.png」という名前の背景画像を配置する例です。
 ```css
 @charset "UTF-8";
 /* 背景 */
