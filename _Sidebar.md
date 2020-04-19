@@ -25,6 +25,7 @@
 ## Tips
 * [XXXX-tipsテンプレート](tips-XXXX-template) [:pencil:](tips-XXXX-template/_edit)
 * [タイトルや歌詞表示に半角コンマ(,)を使う](tips-0001-comma) [:pencil:](tips-0001-comma/_edit)
+* [背景の表示方法](tips-0002-background) [:pencil:](tips-0002-background/_edit)
 
 ## For Developers
 * [ブランチポリシー](BranchesPolicy) [:pencil:](BranchesPolicy/_edit)
