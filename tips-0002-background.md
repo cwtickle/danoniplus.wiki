@@ -56,3 +56,7 @@ canvas要素を入れないことで、背景用div要素(divBack)が適用さ�
 
 ## ページ作成者
 - ティックル
+
+## 関連項目
+- [譜面の作成概要](HowtoMake)
+- [背景・マスクモーション (back_data, mask_data)](dos-e0004-animationData)
