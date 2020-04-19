@@ -59,5 +59,5 @@ canvas要素を入れないことで、背景用div要素(divBack)が適用さ�
 
 ## 関連項目
 - [譜面の作成概要](HowtoMake)
-- [**skinType**](dos-h0054-skinType) スキン設定
+- [**skinType**](dos-h0054-skinType) [:pencil:](dos-h0054-skinType/_edit) スキン設定
 - [背景・マスクモーション (back_data, mask_data)](dos-e0004-animationData)
