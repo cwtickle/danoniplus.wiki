@@ -9,7 +9,8 @@
 
 - 手軽に実装するため、今回は「skin」フォルダにある  
 「danoni_skin_background.css」を利用します。  
-「danoni_skin_background.css」をコピーして、「danoni_skin_**backgroundTest**.css」を作成してください。
+「danoni_skin_background.css」をコピーして、  
+「danoni_skin_**backgroundTest**.css」を作成してください。
 
 - 「danoni_skin_**backgroundTest**.css」を開いて、background-imageの行のコメントを外します。  
 背景ファイルのあるパスを指定しておきます。  
