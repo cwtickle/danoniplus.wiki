@@ -20,7 +20,7 @@
 @charset "UTF-8";
 /* 背景 */
 #divBack {
-	background: linear-gradient(#000000, #222222);
+	background: linear-gradient(#000000, #222222); /* 背景が使用できない場合の代替 */
 	background-image: url("../background/back123.png");
 }
 ```
