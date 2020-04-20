@@ -1,0 +1,9 @@
+# Tips Index
+- Dancing☆Onigiri (CW Edition) を利用する際のTipsをまとめました。
+
+## Tips
+- [[0001] タイトルや歌詞表示に半角コンマ(,)を使う](tips-0001-comma) [:pencil:](tips-0001-comma/_edit)
+- [[0002] 背景の表示方法](tips-0002-background) [:pencil:](tips-0002-background/_edit)
+- [[0003] 画面の位置調整方法](tips-0003-position-adjustment) [:pencil:](tips-0003-position-adjustment/_edit)
+
+- [[XXXX] tipsテンプレート](tips-XXXX-template) [:pencil:](tips-XXXX-template/_edit)
