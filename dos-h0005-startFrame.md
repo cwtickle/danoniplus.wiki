@@ -13,6 +13,11 @@
 ver3.11.0以降は譜面ごとに設定することも可能で、その場合は"$"で区切って使います。  
 (詳しくはfadeFrame, endFrameの項を参照）
 
+ver13.6.0以降は疑似タイマー表記(`分:秒.差分フレーム数`)に対応しています。
+```
+|startFrame=0:15.20| <- 15秒+20フレームのタイミングで開始
+```
+
 ### 関連項目
 - [**difData**](dos-h0002-difData) (*, ★) [:pencil:](dos-h0002-difData/_edit) 譜面情報 
 - [blankFrame](dos-h0006-blankFrame) [:pencil:](dos-h0006-blankFrame/_edit) 曲開始までの空白フレーム数
@@ -23,5 +28,6 @@ ver3.11.0以降は譜面ごとに設定することも可能で、その場合�
 
 |Version|変更内容|
 |----|----|
+|[v13.6.0](../releases/tag/v13.6.0)|疑似タイマー表記に対応|
 |[v3.11.0](../releases/tag/v3.11.0)|"$"区切りで譜面毎にstartFrameを設定できるように変更|
 |[v1.0.0<br>(v0.42.0)](../releases/tag/v1.0.1)|初回実装|
