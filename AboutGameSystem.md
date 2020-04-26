@@ -130,10 +130,27 @@ High score is not saved if you start from the middle.)
 (Set the in-game volume.)
 
 ## Display Settings / 画面の見え方
-- プレイ画面上に存在するものの表示／非表示を切り替えます。  
+![12game-setting2](./wiki/12game-setting2-1_v10.png)
+
+### Display (オブジェクト等の表示／非表示)
+プレイ画面上に存在するものの表示／非表示を切り替えます。  
 (Switch between showing and hiding what exists on the play screen.)
 
-![12game-setting2](./wiki/12game-setting2-1_v10.png)
+|種類|内容|
+|----|----|
+|StepZone|ステップゾーンの表示<br>(Step zone)|
+|Judgment|判定キャラクタ・コンボの表示<br>(Judgment character and combo)|
+|FastSlow|Fast/Slow表示<br>(Displays the number of difference frames by determining whether the timing of pressing is early or late)|
+|LifeGauge|ライフゲージの表示<br>(Life gauge)|
+|Score|現時点の判定数を表示<br>(Display the current judgment count)|
+|MusicInfo|音楽情報（現状は時間表示のみ）<br>(Music information (currently time display only))|
+|FilterLine|Hidden+, Sudden+使用時のフィルターの境界線表示<br>(Filter border display when using "Hidden+" or "Sudden+")|
+|Speed|途中変速、個別加速の有効化<br>(Enable mid-shift and individual acceleration)|
+|Color|色変化の有効化<br>(Enable color change)|
+|Lyrics|歌詞表示の有効化<br>(Enable lyrics display)|
+|Background|背景・マスクモーションの有効化<br>(Enable background and mask motion)|
+|ArrowEffect|矢印・フリーズアローモーションの有効化<br>(Enable arrow and freeze arrow motion)|
+|Special|作品固有の特殊演出の有効化<br>(Enable special productions specific to the work)|
 
 ### Appearance (流れる矢印の見え方)
 流れる矢印の見え方を制御します。  
