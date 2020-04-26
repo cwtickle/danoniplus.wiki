@@ -54,6 +54,7 @@
 |Alternate|交互にスクロール方向が反転するよう設定します。<br>(Set the scroll direction to be reversed alternately.)|
 |Twist|Crossの亜種で、もう少し細かくスクロール方向が反転するよう設定します。<br>(A variant of "Cross" that sets the scroll direction to be slightly more reversed.)|
 |Asymmetry|Alternateの亜種で、基本的には交互にスクロール方向が反転するよう設定しますが、左右非対称になるよう設定します。<br>(A variant of "Alternate" that basically sets the scroll direction to be alternately reversed, but sets it to be asymmetrical.)|
+|Flat|すべてのレーンが矢印の重なりに関係なく同じ方向に流れます。<br>一部のキーのみ使用できます。<br>(All lanes flow in the same direction regardless of arrow overlap. <br>Only some keys can be used.)|
 
 ### Shuffle (ミラー、ランダム)
 譜面を左右反転したり、ランダムにします。  
