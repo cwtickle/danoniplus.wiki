@@ -19,7 +19,8 @@
 ```
 
 ### 説明
-Displayオプションの設定をONにしたときに、連動してOFFにする他のDisplayオプションを指定します。  
+Displayオプションの設定をONにしたときに、  
+連動して設定をOFFにする他のDisplayオプションを指定します。  
 上記の場合、「Background」をONにすると「Judgment」「FastSlow」がOFFになります。  
 逆にOFFにした場合、上記の例では「Background」「Special」の両方がOFFになれば  
 「Judgment」「FastSlow」がONになります。  
