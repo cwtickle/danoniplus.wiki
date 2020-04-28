@@ -31,7 +31,7 @@ v14より、カンマ区切りで2番目の要素を指定できます。
 |番号|設定例|内容|既定値|
 |----|----|----|----|
 |1|false|設定変更可・不可設定 (true: 設定変更可, false: 設定変更不可)|true|
-|2|OFF|Display設定の初期値|OFF|
+|2|OFF|Display設定の初期値 (ON, OFF)|OFF|
 
 ### 関連項目
 - [**settingUse**](dos-h0035-settingUse) [:pencil:](dos-h0035-settingUse/_edit) 設定項目の利用有無
