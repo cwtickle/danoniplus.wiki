@@ -25,7 +25,8 @@ Displayオプションの設定をONにしたときに、
 逆にOFFにした場合、上記の例では「Background」「Special」の両方がOFFになれば  
 「Judgment」「FastSlow」がONになります。  
 
-下記のようにお互いを打ち消す設定は行えません。
+ボタンの無効化設定は行いません。  
+また、下記のようにお互いを打ち消す設定は行えません。
 ```
 |stepZoneChainOFF=judgment|
 |judgmentChainOFF=stepZone| <- お互いを打ち消す設定は行えない
