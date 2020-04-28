@@ -1,0 +1,40 @@
+[← 譜面ヘッダー仕様に戻る](dos_header)
+## displayChainOFF<br>(stepZone, judgment, fastSlow, lifeGauge, score, musicInfo, filterLine, speed, color, lyrics, background, arrowEffect, special)
+
+### 使い方
+```
+|stepZoneChainOFF=|
+|judgmentChainOFF=|
+|fastSlowChainOFF=|
+|lifeGaugeChainOFF=|
+|scoreChainOFF=|
+|musicInfoChainOFF=|
+|filterLineChainOFF=|
+|speedChainOFF=|
+|colorChainOFF=|
+|lyricsChainOFF=|
+|backgroundChainOFF=judgment,fastSlow|
+|arrowEffectChainOFF=|
+|specialChainOFF=judgment,fastSlow|
+```
+
+### 説明
+Displayオプションの設定をONにしたときに、連動してOFFにする他のDisplayオプションを指定します。  
+上記の場合、「Background」をONにすると「Judgment」「FastSlow」がOFFになります。  
+逆にOFFにした場合、上記の例では「Background」「Special」の両方がOFFになれば  
+「Judgment」「FastSlow」がONになります。  
+
+下記のようにお互いを打ち消す設定は行えません。
+```
+|stepZoneChainOFF=judgment|
+|judgmentChainOFF=stepZone| <- お互いを打ち消す設定は行えない
+```
+
+### 関連項目
+- [displayUse](dos-h0057-displayUse) [:pencil:](dos-h0057-displayUse/_edit) Display項目の利用有無
+
+### 更新履歴
+
+|Version|変更内容|
+|----|----|
+|[v14.0.0](../releases/tag/v14.0.0)|・初回実装|
