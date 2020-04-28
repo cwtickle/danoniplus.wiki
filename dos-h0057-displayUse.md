@@ -6,9 +6,9 @@
 |stepZoneUse=false|
 |judgmentUse=false|
 |fastSlowUse=false|
-|lifeGaugeUse=false|
+|lifeGaugeUse=true,OFF| <- ボタン有効, 初期値OFF
 |scoreUse=false|
-|musicInfoUse=false|
+|musicInfoUse=false,ON| <- ボタン無効, 初期値ON
 |filterLineUse=false|
 |speedUse=false|
 |colorUse=false|
@@ -21,13 +21,17 @@
 設定画面のDisplayオプションの項目を作品の都合上使用させない場合に使用します。  
 `false`にすると、OFFにするだけでなくON/OFF設定自体が無効化されます。
 
-互換性保持のため、`|judgementUse=false|`を指定した場合のみ、  
-judgmentUse=false, fastSlowUse=false, scoreUse=falseの3種類を指定した効果と同じになります。
+v13のみ互換性保持のため、`|judgementUse=false|`を指定した場合のみ、  
+judgmentUse=false, fastSlowUse=false, scoreUse=falseの3種類を指定した効果と同じになります。  
+(v14以降は非対応)
 
-|値|既定|内容|
-|----|----|----|
-|false||設定変更不可、デフォルトOFF|
-|true|*|設定変更可|
+v14より、カンマ区切りで2番目の要素を指定できます。  
+これにより、ON/OFF設定を有効化しつつ、デフォルトをOFFにするといった設定が可能となります。  
+
+|番号|設定例|内容|既定値|
+|----|----|----|----|
+|1|false|設定変更可・不可設定 (true: 設定変更可, false: 設定変更不可)|true|
+|2|OFF|Display設定の初期値|OFF|
 
 ### 関連項目
 - [**settingUse**](dos-h0035-settingUse) [:pencil:](dos-h0035-settingUse/_edit) 設定項目の利用有無
@@ -40,6 +44,7 @@ judgmentUse=false, fastSlowUse=false, scoreUse=falseの3種類を指定した効
 
 |Version|変更内容|
 |----|----|
-|[v13.5.0](../releases/tag/v13.5.0)|Display:FilterLine追加に伴う項目追加|
-|[v13.4.0](../releases/tag/v13.4.0)|Display:Judgmentの種別細分化に伴う項目追加|
-|[v11.0.0](../releases/tag/v11.0.0)|初回実装|
+|[v14.0.0](../releases/tag/v14.0.0)|・displayUseの2要素目（ボタンの初期値設定）を追加|
+|[v13.5.0](../releases/tag/v13.5.0)|・Display:FilterLine追加に伴う項目追加|
+|[v13.4.0](../releases/tag/v13.4.0)|・Display:Judgmentの種別細分化に伴う項目追加|
+|[v11.0.0](../releases/tag/v11.0.0)|・初回実装|
