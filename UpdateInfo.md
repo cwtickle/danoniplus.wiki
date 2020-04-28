@@ -3,6 +3,18 @@
 - 最新の情報は[Release](../../releases)をご覧ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
+## ⭐ v14
+- DisplayオプションのデフォルトOFF設定及び有効/無効化設定の実装
+- DisplayオプションのボタンがONの状態のとき、
+他のボタンを連動してOFFに自動変更する機能を実装
+- オンマウスでオプション設定の説明文を表示するよう変更 
+
+### 💡 Feature Updates
+- [**v14.0.0**](../releases/tag/v14.0.0)
+
+## 📔 Documentation
+- 譜面ヘッダー仕様 ( [displayUse](dos-h0057-displayUse) / [displayChainOFF](dos-h0064-displayChainOFF) )
+
 ## ⭐️ v13
 - **矢印塗りつぶし部分の初期色**に対してグラデーション他に対応
 - フリーズアロー初期色 (frzColor)が未定義の場合、  
