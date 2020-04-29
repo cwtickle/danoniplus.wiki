@@ -19,6 +19,7 @@
 * [本体のバージョンアップ](HowToUpdate) [:pencil:](HowToUpdate/_edit)
 * [アップグレードガイド](MigrationGuide) [:pencil:](MigrationGuide/_edit)
 * [更新情報概要](UpdateInfo) [:pencil:](UpdateInfo/_edit)
+* [サポートを終了したバージョンの不具合情報](DeprecatedVersionBugs) [:pencil:](DeprecatedVersionBugs/_edit)
 
 ## Customize
 * [オブジェクトリファレンス](varReference) [:pencil:](varReference/_edit)
