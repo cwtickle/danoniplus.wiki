@@ -26,10 +26,11 @@ Displayオプションの設定をONにしたときに、
 「Judgment」「FastSlow」がONになります。  
 
 ボタンの無効化設定は行いません。  
-また、下記のようにお互いを打ち消す設定は行えません。
+また、下記のようにお互いを打ち消したり、同一のものを指定する設定は行えません。
 ```
 |stepZoneChainOFF=judgment|
 |judgmentChainOFF=stepZone| <- お互いを打ち消す設定は行えない
+|judgmentChainOFF=judgment| <- 同一値の指定もNG
 ```
 
 ### 関連項目
