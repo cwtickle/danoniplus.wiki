@@ -67,7 +67,7 @@ const g_presetSettingUse = {
 
 |Version|変更内容|
 |----|----|
-|[v14.0.0](../releases/tag/v14.0.0)|・displayUseの2要素目（ボタンの初期値設定）を追加|
+|[v14.0.2](../releases/tag/v14.0.2)|・displayUseの2要素目（ボタンの初期値設定）を追加|
 |[v13.5.0](../releases/tag/v13.5.0)|・Display:FilterLine追加に伴う項目追加|
 |[v13.4.0](../releases/tag/v13.4.0)|・Display:Judgmentの種別細分化に伴う項目追加|
 |[v11.0.0](../releases/tag/v11.0.0)|・初回実装|
