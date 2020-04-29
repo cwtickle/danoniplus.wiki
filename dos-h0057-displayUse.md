@@ -34,7 +34,7 @@ v14より、カンマ区切りで2番目の要素を指定できます。
 |2|OFF|Display設定の初期値 (ON, OFF)|OFF|
 
 ### 補足
-- danoni_setting.jsで作品共通に指定できます。  
+- danoni_setting.jsの`g_presetSettingUse`で作品共通に指定できます。  
 両方指定があった場合、譜面ヘッダー側 (displayUse) が優先されます。  
 
 ```javascript
