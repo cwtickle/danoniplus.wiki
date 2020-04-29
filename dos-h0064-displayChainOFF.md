@@ -30,7 +30,7 @@ Displayオプションの設定をONにしたときに、
 ```
 |stepZoneChainOFF=judgment|
 |judgmentChainOFF=stepZone| <- お互いを打ち消す設定は行えない
-|judgmentChainOFF=judgment| <- 同一値の指定もNG
+|fastSlowChainOFF=fastSlow| <- 同一値の指定もNG
 ```
 
 ### 関連項目
