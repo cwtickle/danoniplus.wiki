@@ -33,6 +33,28 @@ v14より、カンマ区切りで2番目の要素を指定できます。
 |1|false|設定変更可・不可設定 (true: 設定変更可, false: 設定変更不可)|true|
 |2|OFF|Display設定の初期値 (ON, OFF)|OFF|
 
+### 補足
+- danoni_setting.jsで作品共通に指定できます。  
+両方指定があった場合、譜面ヘッダー側 (displayUse) が優先されます。  
+
+```javascript
+const g_presetSettingUse = {
+	stepZone: `true`,
+	judgment: `true`,
+	fastSlow: `true`,
+	lifeGauge: `true,OFF`, // 複数指定の場合はこのようにカンマを入れて繋げる
+	score: `true`,
+	musicInfo: `false,ON`, // 複数指定の場合はこのようにカンマを入れて繋げる
+	filterLine: `true`,
+	speed: `true`,
+	color: `true`,
+	lyrics: `true`,
+	background: `true`,
+	arrowEffect: `true`,
+	special: `true`,
+};
+```
+
 ### 関連項目
 - [**settingUse**](dos-h0035-settingUse) [:pencil:](dos-h0035-settingUse/_edit) 設定項目の利用有無
 - [displayChainOFF](dos-h0064-displayChainOFF) [:pencil:](dos-h0064-displayChainOFF/_edit) Display項目の連動OFF設定
