@@ -24,6 +24,21 @@
 
 ![dos-h0035-01.png](./wiki/dos-h0035-01.png)
 
+### 補足
+- danoni_setting.jsの`g_presetSettingUse`で作品共通に指定できます。  
+両方指定があった場合、譜面ヘッダー側 (settingUse) が優先されます。  
+
+```javascript
+const g_presetSettingUse = {
+	motion: `true`,
+	scroll: `true`,
+	shuffle: `true`,
+	autoPlay: `true`,
+	gauge: `true`,
+	appearance: `true`,
+};
+```
+
 ### 関連項目
 - [displayUse](dos-h0057-displayUse) [:pencil:](dos-h0035-displayUse/_edit) Display項目の利用有無
 - [transKeyUse](dos-h0024-transKeyUse) [:pencil:](dos-h0024-transKeyUse/_edit) 別キーモードの利用有無
