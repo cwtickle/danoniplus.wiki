@@ -3,7 +3,8 @@
 - 更新情報の概要については[更新情報(UpdateInfo)](UpdateInfo)もご覧ください。
 
 ## ⭐️ v13 -> v14
-- ReleasesのFiles Changedの項目を参照してください。
+ReleasesのFiles Changedの項目を参照してください。
+
 ### 1. スキンファイル(css)の更新
 - Opacityオプションの追加、Displayオプションの無効化ボタン背景色追加による変更です。 
 
@@ -11,7 +12,7 @@
 - デフォルトスキンを利用している方は、Files Changedの項目を参考に入れ替えてください。
 - 独自スキンを利用している方は、以下の項目を足してください。
 ```css
-/* opacityオプション用：ver13.5.0以降 */
+/* opacityオプション用：ver13.5.1以降。ver13.4.0以前からの変更のみ追加 */
 .settings_Opacity::first-letter {
 	color:#999999;
 }
@@ -28,7 +29,20 @@
 ```
 
 ## ⭐️ v12 -> v13
-- ReleasesのFiles Changedの項目を参照してください。
+ReleasesのFiles Changedの項目を参照してください。
+
+### 1. スキンファイル(css)の更新
+- Opacityオプションの追加、Displayオプションの無効化ボタン背景色追加による変更です。 
+
+#### 🛠 修正事項（必須）
+- デフォルトスキンを利用している方は、Files Changedの項目を参考に入れ替えてください。
+- 独自スキンを利用している方は、以下の項目を足してください。
+```css
+/* opacityオプション用：ver13.5.1以降 */
+.settings_Opacity::first-letter {
+	color:#999999;
+}
+```
 
 ## ⭐️ v11 -> v12
 ### 1. danoni_contents.jsの更新
