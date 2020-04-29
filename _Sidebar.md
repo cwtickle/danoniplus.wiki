@@ -13,6 +13,9 @@
 * [譜面データによる画面効果](dos_effect) [:pencil:](dos_effect/_edit)
 * [キーの仕様について](keys) [:pencil:](keys/_edit)  
 * [ソースの構成](AboutSource) [:pencil:](AboutSource/_edit)
+* [実行時エラー一覧](ErrorList) [:pencil:](ErrorList/_edit)
+
+## How To Upgrade? / What's New?
 * [本体のバージョンアップ](HowToUpdate) [:pencil:](HowToUpdate/_edit)
 * [アップグレードガイド](MigrationGuide) [:pencil:](MigrationGuide/_edit)
 * [更新情報概要](UpdateInfo) [:pencil:](UpdateInfo/_edit)
