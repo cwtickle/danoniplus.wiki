@@ -34,7 +34,8 @@ Displayオプションの設定をONにしたときに、
 ```
 
 ### 関連項目
-- [displayUse](dos-h0057-displayUse) [:pencil:](dos-h0057-displayUse/_edit) Display項目の利用有無
+- [displayUse](dos-h0057-displayUse) [:pencil:](dos-h0057-displayUse/_edit) Display項目の利用有無, 初期値設定
+   - stepZoneUse, judgmentUse, fastSlowUse, ... etc
 
 ### 更新履歴
 
