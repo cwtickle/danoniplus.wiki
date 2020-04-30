@@ -33,6 +33,10 @@ v14より、カンマ区切りで2番目の要素を指定できます。
 |1|false|設定変更可・不可設定 (true: 設定変更可, false: 設定変更不可)|true|
 |2|OFF|Display設定の初期値 (ON, OFF)|OFF|
 
+### 使用例
+
+![dos-h0057-01.png](./wiki/dos-h0057-01.png)
+
 ### 補足
 - danoni_setting.jsの`g_presetSettingUse`で作品共通に指定できます。  
 両方指定があった場合、譜面ヘッダー側 (displayUse) が優先されます。  
