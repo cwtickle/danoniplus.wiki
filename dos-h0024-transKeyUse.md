@@ -26,7 +26,9 @@
 
 ### 関連項目
 - [**settingUse**](dos-h0035-settingUse) [:pencil:](dos-h0035-settingUse/_edit) 設定項目の利用有無
-- [displayUse](dos-h0057-displayUse) [:pencil:](dos-h0057-displayUse/_edit) Display項目の利用有無
+   - motionUse, scrollUse, shuffleUse, ... etc
+- [displayUse](dos-h0057-displayUse) [:pencil:](dos-h0057-displayUse/_edit) Display項目の利用有無, 初期値設定
+   - stepZoneUse, judgmentUse, fastSlowUse, ... etc
 
 ### 更新履歴
 
