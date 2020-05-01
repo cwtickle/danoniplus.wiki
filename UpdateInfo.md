@@ -8,9 +8,16 @@
 - DisplayオプションのボタンがONの状態のとき、  
 他のボタンを連動してOFFに自動変更する機能を実装
 - オンマウスでオプション設定の説明文を表示するよう変更 
+- 矢印描画について、ステップゾーン位置に応じて描画領域が変わるように変更
+- Display: MusicInfo適用時、楽曲のクレジットを最初の数秒のみ表示する形式に変更
+- グラデーション表記で色名 (blueやredなど) が使えるよう変更
+- 影矢印のデザインを見直し
+- setShadowColor有効時、ステップゾーンとフリーズアローの塗りつぶし色の  
+適用スタイルをcssとして分けるように変更
+- 譜面ヘッダー：playbackRate, maxLifeValに対して入力チェックを強化
 
 ### 💡 Feature Updates
-- [**v14.0.0**](../releases/tag/v14.0.0)
+- [v14.1.0](../releases/tag/v14.1.0) / [**v14.0.2**](../releases/tag/v14.0.2)
 
 ## 📔 Documentation
 - 譜面ヘッダー仕様 ( [displayUse](dos-h0057-displayUse) / [displayChainOFF](dos-h0064-displayChainOFF) )
