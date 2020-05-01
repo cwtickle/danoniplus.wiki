@@ -10,6 +10,7 @@
 300,20,<b>45deg:#ffff99:#ffffff:#9999ff</b>
 400,20,<b>#ffff99:#ffffff:#9999ff@radial-gradient</b>
 500,20,<b>#ffff99:#ffffff:#9999ff@conic-gradient</b>
+600,20,<b>blue:red</b>
 |
 </pre>
 
@@ -33,6 +34,8 @@
 ### 補足
 - `linear-gradient`及び`repeating-linear-gradient`のグラデーションの方向を変えたい場合は、先頭に「45deg」「to top right」などをつけることで変更することができます。  
 - カラーコード指定が原則です。色名指定も可能ですが、意図しない動きになることがありますのでご注意ください。  
+   - ver14.1.0より、色名指定に対応しました。  
+ただし、環境により色味が変わる可能性があるためご注意ください。
 
 ### 関連項目
 - [**setColor**](dos-h0003-setColor) (*, ★) [:pencil:](dos-h0003-setColor/_edit) 矢印色
@@ -44,4 +47,5 @@
 
 |Version|変更内容|
 |----|----|
+|[v14.1.0](../releases/tag/v14.1.0)|・色名指定に対応|
 |[v12.0.0](../releases/tag/v12.0.0)|・初期実装|
