@@ -21,6 +21,7 @@
 
 ## 📔 Documentation
 - 譜面ヘッダー仕様 ( [displayUse](dos-h0057-displayUse) / [displayChainOFF](dos-h0064-displayChainOFF) )
+- [グラデーション仕様](dos-c0001-gradation)
 
 ## ⭐️ v13
 - **矢印塗りつぶし部分の初期色**に対してグラデーション他に対応
