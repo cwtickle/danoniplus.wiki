@@ -17,6 +17,11 @@ ReleasesのFiles Changedの項目を参照してください。
 	color:#999999;
 }
 
+/* ステップゾーン用の影矢印色：ver14.1.0以降 */
+.main_objStepShadow {
+	background-color: #000000;
+}
+
 /* ボタン：ON/OFF 無効化ボタン用 */
 .button_DisabledOFF {
 	color: #999999;
