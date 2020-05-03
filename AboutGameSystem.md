@@ -166,7 +166,8 @@ High score is not saved if you start from the middle.)
 |Sudden|初めの40%までは見えませんが、その後は見えるようになります。<br>(Not visible until first 40%, then visible)|
 |Hidden+|基本的にHiddenと同じですが、Hiddenの可視範囲をプレイ中に調整できます。<br>(Same as "Hidden", but the visibility of "Hidden" can be adjusted during play)|
 |Sudden+|基本的にSuddenと同じですが、Suddenの可視範囲をプレイ中に調整できます。<br>(Same as "Sudden", but the visibility of "Sudden" can be adjusted during play)|
-|Slit|矢印が途中で見えたり、見えなくなったりを繰り返します。<br>(Sequences appear and disappear in the middle)|
+|Hid&Sud+|Hidden+とSudden+を組み合わせて表示します。<br>(
+The combination of "Hidden+" and "Sudden+" is displayed.)|
 
 ### Opacity (判定キャラクタの透明度)
 判定キャラクタ、コンボ数、Fast/Slow、Hidden+/Sudden+の境界線表示の透明度を設定します。  
