@@ -10,14 +10,20 @@
 - オンマウスでオプション設定の説明文を表示するよう変更 
 - 矢印描画について、ステップゾーン位置に応じて描画領域が変わるように変更
 - Display: MusicInfo適用時、楽曲のクレジットを最初の数秒のみ表示する形式に変更
-- グラデーション表記で色名 (blueやredなど) が使えるよう変更
+- グラデーション表記で**色名** (blueやredなど) が使えるよう変更
 - 影矢印のデザインを見直し
 - setShadowColor有効時、ステップゾーンとフリーズアローの塗りつぶし色の  
 適用スタイルをcssとして分けるように変更
 - 譜面ヘッダー：playbackRate, maxLifeValに対して入力チェックを強化
+- APMの計算式をレベル計算ツール++の形式に寄せるよう修正
+- ローカル時に限り、誤差1フレームでもFast/Slowを表示するように変更
+- 結果画面に**Fast/Slowのカウント数を表示**するよう変更
+- ±1フレーム以内で表示するJust表記を廃止
+- Twitter投稿用リザルトの**URL表示に譜面番号を付加**するよう変更
+- 譜面データで**パイプ、アンパサンド等の特殊文字**を利用するための文字列を作成
 
 ### 💡 Feature Updates
-- [v14.1.0](../releases/tag/v14.1.0) / [**v14.0.2**](../releases/tag/v14.0.2)
+- [**v14.3.4**](../releases/tag/v14.3.4) / [v14.2.0](../releases/tag/v14.1.0) / [v14.1.0](../releases/tag/v14.1.0) / [**v14.0.2**](../releases/tag/v14.0.2)
 
 ## 📔 Documentation
 - 譜面ヘッダー仕様 ( [displayUse](dos-h0057-displayUse) / [displayChainOFF](dos-h0064-displayChainOFF) )
