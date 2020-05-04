@@ -14,6 +14,7 @@
 * [キーの仕様について](keys) [:pencil:](keys/_edit)  
 * [ソースの構成](AboutSource) [:pencil:](AboutSource/_edit)
 * [実行時エラー一覧](ErrorList) [:pencil:](ErrorList/_edit)
+* [譜面データ中の特殊文字の取り扱い](SpecialCharacters) [:pencil:](SpecialCharacters/_edit)
 
 ## How To Upgrade? / What's New?
 * [本体のバージョンアップ](HowToUpdate) [:pencil:](HowToUpdate/_edit)
