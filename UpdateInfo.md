@@ -18,9 +18,10 @@
 - 結果画面に**Fast/Slowのカウント数を表示**するよう変更
 - Twitter投稿用リザルトの**URL表示に譜面番号を付加**するよう変更
 - 譜面データで**パイプ、アンパサンド等の特殊文字**を利用するための文字列を作成
+- 譜面数が5を超える場合、自動で譜面セレクターを使用するよう変更
 
 ### 💡 Feature Updates
-- [v14.4.0](../releases/tag/v14.4.0) / [**v14.3.4**](../releases/tag/v14.3.4) / [v14.2.0](../releases/tag/v14.1.0) / [v14.1.0](../releases/tag/v14.1.0) / [**v14.0.2**](../releases/tag/v14.0.2)
+- [v14.5.0](../releases/tag/v14.5.0) / [v14.4.0](../releases/tag/v14.4.0) / [**v14.3.4**](../releases/tag/v14.3.4) / [v14.2.0](../releases/tag/v14.1.0) / [v14.1.0](../releases/tag/v14.1.0) / [**v14.0.2**](../releases/tag/v14.0.2)
 
 ## 📔 Documentation
 - 譜面ヘッダー仕様 ( [displayUse](dos-h0057-displayUse) / [displayChainOFF](dos-h0064-displayChainOFF) )
