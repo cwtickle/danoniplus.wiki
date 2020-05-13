@@ -2,6 +2,22 @@
 - 最新の情報は[Release](../../releases)をご覧ください。
 - 更新情報の概要については[更新情報(UpdateInfo)](UpdateInfo)もご覧ください。
 
+## ⭐ v14 -> v15
+ReleasesのFiles Changedの項目を参照してください。
+
+### 1. 設定画面内の設定別スプライト変数名変更
+- 設定別のスプライト変数名を変更しています。
+なお、ID名は変更していません。
+
+|ID|変数変更前|変数変更後|
+|----|----|----|
+|difficultySprite|difficultySprite|spriteList.difficulty|
+|difficultySprite|difficultySprite|spriteList.difficulty|
+|difficultySprite|difficultySprite|spriteList.difficulty|
+|difficultySprite|difficultySprite|spriteList.difficulty|
+|difficultySprite|difficultySprite|spriteList.difficulty|
+
+
 ## ⭐️ v13 -> v14
 ReleasesのFiles Changedの項目を参照してください。
 
