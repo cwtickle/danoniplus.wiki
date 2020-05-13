@@ -4,7 +4,7 @@
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
 ## ⭐ v15
-- AutoPlay設定に対して一部キーをアシストする設定を追加
+- AutoPlay設定に対して一部キーを**アシスト**する設定を追加
 - 外部リンクに対してオンマウスでURLを表示
 
 ### 💡 Feature Updates
