@@ -109,3 +109,4 @@ keyCtrlの場合、代替キー指定はスラッシュ(/)で区切ります。
 |keyRetryX|keyRetry6=9|
 |keyTitleBackX|keyTitleBack6=46|
 |scrollX|scroll6=Cross::1,1,-1,-1,1,1/Split::1,1,1,-1,-1,-1/Alternate::1,-1,1,-1,1,-1$Cross::1,1,-1,-1,1,1/Split::1,1,1,-1,-1,-1/Alternate::1,-1,1,-1,1,-1|
+|assistX|assist6=Onigiri::0,0,0,0,0,1/AA::0,0,0,1,1,1$...|
