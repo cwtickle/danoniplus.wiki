@@ -28,6 +28,8 @@ pos<b>11</b>_<b>0</b>
 |keyTitleBackX_Y|タイトルバックキー|プレイ中ショートカットで、タイトルバックが行えるキーのキーコードを指定。<br>デフォルトは46(Delete)。|
 |scrollNameX|スクロール拡張名|スクロール拡張で使用する名前。デフォルトは`---`。|
 |scrollDirX_Y|スクロール拡張の方向設定|矢印毎の方向設定。「1」は下から上へ、「-1」は上から下へ流れる。|
+|assistNameX|キーアシスト名|一部のキーのアシストで使用する名前。これにALL(全て)やOFFは含まれない。デフォルトはなし。|
+|assistPosX_Y|アシストするのキーの設定|矢印毎のアシスト設定。「1」はオートプレイ対象、「0」はオートプレイ対象外。|
 
 ## 少しだけ具体例 (11keyの場合)  
 
@@ -94,6 +96,20 @@ pos<b>11</b>_<b>0</b>
 ### colorX, charaX, divX, stepRtnX, keyCtrlX, blankX, shuffleX
 それぞれ、colorX_Y, charaX_Y, divX_Y, stepRtnX_Y, keyCtrlX_Y, blankX_Y, shuffleX_Yに相当します。複数指定の場合は"$"で区切ります。  
 keyCtrlの場合、代替キー指定はスラッシュ(/)で区切ります。    
+
+### scrollX, assistX
+コロンを2つ繋げてコロンの前が名称、後が矢印ごとの設定になるよう記述します。 
+設定を増やす場合はスラッシュ(/)で区切ります。  
+キーパターンが複数ある場合は"$"で区切ります。 
+
+これらのみ、通常キーの変数の定義方法とは異なります。 
+
+|追加キーでの指定名|通常キーでの変数名|
+|----|----|
+|scrollX|scrollNameX<br>scrollDirX_Y|
+|assistX|assistNameX<br>assistPosX_Y|
+
+### 使用例
 
 |要素|指定の仕方|
 |----|----|
