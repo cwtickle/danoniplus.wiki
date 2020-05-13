@@ -9,14 +9,25 @@ ReleasesのFiles Changedの項目を参照してください。
 - 設定別のスプライト変数名を変更しています。
 なお、ID名は変更していません。
 
-|ID|変数変更前|変数変更後|
-|----|----|----|
-|difficultySprite|difficultySprite|spriteList.difficulty|
-|difficultySprite|difficultySprite|spriteList.difficulty|
-|difficultySprite|difficultySprite|spriteList.difficulty|
-|difficultySprite|difficultySprite|spriteList.difficulty|
-|difficultySprite|difficultySprite|spriteList.difficulty|
+|変数変更前|変数変更後|
+|----|----|
+|difficultySprite|spriteList.difficulty|
+|speedSprite|spriteList.speed|
+|motionSprite|spriteList.motion|
+|shuffleSprite|spriteList.shuffle|
+|scrollSprite|spriteList.scroll|
+|reverseSprite|spriteList.reverse|
+|autoPlaySprite|spriteList.autoPlay|
+|gaugeSprite|spriteList.gauge|
+|adjustmentSprite|spriteList.adjustment|
+|fadeinSprite|spriteList.fadein|
+|volumeSprite|spriteList.volume|
+|appearanceSprite|spriteList.appearance|
+|opacitySprite|spriteList.opacity|
 
+#### 🛠 修正事項
+- 設定別スプライト変数名をそのまま使用している場合は、変更が必要です。  
+ID名参照（例：`querySelector('#difficultySprite')`など）の場合は変更不要です。
 
 ## ⭐️ v13 -> v14
 ReleasesのFiles Changedの項目を参照してください。
