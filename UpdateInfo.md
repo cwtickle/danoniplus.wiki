@@ -10,6 +10,9 @@
 ### 💡 Feature Updates
 - [**v15.0.0**](../releases/tag/v15.0.0)
 
+### 📔 Documentation
+- [キーの仕様について](keys)
+
 ## ⭐ v14
 - Displayオプションの**デフォルトON/OFF**設定及び**有効/無効化**設定の実装
 - DisplayオプションのボタンがONの状態のとき、  
