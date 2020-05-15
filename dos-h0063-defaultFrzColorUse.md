@@ -24,6 +24,28 @@
 const g_presetFrzColors = true;
 ```
 
+またv13.3.1以降は、`danoni_setting.js`で定義された`g_presetFrzColors`が`false`、  
+もしくは譜面ヘッダー`|defaultFrzColorUse=false|`のとき、  
+`frzColor`が1要素でも定義されていれば、その`frzColor`の値を使用します。
+
+```
+|setColor=a,b,c,d,e|
+|frzColor=A,B,C,D|
+-> |frzColor=A,B,C,D$A,B,C,D$A,B,C,D$A,B,C,D$A,B,C,D|
+
+|setColor=a,b,c,d,e|
+|frzColor=A,B|
+-> |frzColor=A,B,A,B$A,B,A,B$A,B,A,B$A,B,A,B$A,B,A,B|
+
+|setColor=a,b,c,d,e|
+|frzColor=,,A,B|
+-> |frzColor=a,a,A,B$b,b,A,B$c,c,A,B$d,d,A,B$e,e,A,B|
+
+|setColor=a,b,c,d,e|
+-> |frzColor=a,a,a,a$b,b,b,b$c,c,c,c$d,d,d,d$e,e,e,e|
+```
+
+
 ### 関連項目
 - [**frzColor**](dos-h0004-frzColor) (*, ★) [:pencil:](dos-h0004-frzColor/_edit) フリーズアロー色
 
@@ -31,4 +53,5 @@ const g_presetFrzColors = true;
 
 |Version|変更内容|
 |----|----|
-|[v13.1.1](../releases/tag/v13.1.1)|初回実装|
+|[v13.3.1](../releases/tag/v13.3.1)|・フリーズアロー色(frzColor)の補完ルールを一部変更|
+|[v13.1.1](../releases/tag/v13.1.1)|・初回実装|
