@@ -18,7 +18,9 @@ ParaFlaではこういう場合、基本的には矢印色変化を行う必要�
 また、ver12以降[コロン(:)区切りによるグラデーション](dos-c0001-gradation)に対応しています。 
 
 ### 補足：省略時の色補完について
-ver13より下記のように色補完を行います。
+ver13より、[defaultFrzColorUse](dos-h0063-defaultFrzColorUse) を`false`に設定した場合は下記のように色補完を行います。  
+デフォルトはこれまで通り、既定のフリーズアローセットから補完します。  
+
 - 未指定の場合：  
 `setColor`で指定されている色を「矢印(通常時)」「帯(通常時)」「矢印(ヒット時)」「帯(ヒット時)」に割り当てます。
 - 部分省略した場合：  
@@ -26,7 +28,7 @@ ver13より下記のように色補完を行います。
 ```
 |setColor=#9999ff|
 |frzColor=,,#ffff33,#ffff99| -> #9999ff,#9999ff,#ffff33,#ffff99
-|frzColor=#66ffff,#8888ff|   -> #66ffff,#8888ff,#66ffff,#8888ff　※defaultFrzColorUseがfalseの場合
+|frzColor=#66ffff,#8888ff|   -> #66ffff,#8888ff,#66ffff,#8888ff
 ```
 
 ### 関連項目
