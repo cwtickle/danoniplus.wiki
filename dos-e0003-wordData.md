@@ -71,6 +71,7 @@ Cross, Split 他についてはScrollが`---`以外が指定された場合（�
 
 |Version|変更内容|
 |----|----|
+|[v15.1.0](../releases/tag/v15.1.0)|・フレーム数、深度において数式記法に対応|
 |[v10.2.1](../releases/tag/v10.2.1)|・スクロール拡張設定用歌詞表示(wordAlt_data)の実装|
 |[v9.3.0](../releases/tag/v9.3.0)|・リバース用歌詞表示(wordRev_data)の実装|
 |[v7.9.0](../releases/tag/v7.9.0)|・コメント行を実装|
