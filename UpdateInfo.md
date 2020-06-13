@@ -8,14 +8,19 @@
 - 外部リンクに対してオンマウスでURLを表示
 - 譜面効果データでフレーム・深度等に**数式**が使えるよう変更
 - 主要画像をpng形式から**svg形式**へ変更
+- 作品コメント文をタイトル画面に表示する機能を実装
+- 作品を動的に切り替えられる機能及び関連機能を実装
+- Background:OFF時にjdgYを初期化する設定を追加
 
 ### 💡 Feature Updates
-- [**v15.1.0**](../releases/tag/v15.1.0) / [**v15.0.0**](../releases/tag/v15.0.0)
+- [**v15.2.0**](../releases/tag/v15.2.0) / [**v15.1.0**](../releases/tag/v15.1.0) / [**v15.0.0**](../releases/tag/v15.0.0)
 
 ### 📔 Documentation
 - [キーの仕様について](keys)
 - [譜面データによる画面効果](dos_effect)
 - [ソースの構成](AboutSource)
+- 譜面ヘッダー仕様 ( [jdgPosReset](dos-h0065-jdgPosReset) / [commentVal](dos-h0066-commentVal) / [commentAutoBr](dos-h0067-commentAutoBr) / [commentExternal](dos-h0068-commentExternal) )
+- [譜面データにおける特殊文字の取り扱い](SpecialCharacters)
 
 ## ⭐ v14
 - Displayオプションの**デフォルトON/OFF**設定及び**有効/無効化**設定の実装
