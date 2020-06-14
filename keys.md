@@ -136,3 +136,4 @@ keyCtrlの場合、代替キー指定はスラッシュ(/)で区切ります。
 |[v5.11.0](../releases/tag/v5.11.0)|・タイトルバック、リトライ用ショートカットキー設定(keyRetryX_Y, keyTtitleBackX_Y)を追加|
 |[v4.8.0](../releases/tag/v4.8.0)|・別キーとしてプレイできるモードの設定(transKeyX_Y)を追加|
 |[v3.1.0](../releases/tag/v3.1.0)|・ミラー／ランダムの設定(shuffleX_Y)を追加|
+|[v1.0.0](../releases/tag/v1.0.1)|・初期実装|
