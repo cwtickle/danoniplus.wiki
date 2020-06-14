@@ -125,3 +125,14 @@ keyCtrlの場合、代替キー指定はスラッシュ(/)で区切ります。
 |keyTitleBackX|keyTitleBack6=46|
 |scrollX|scroll6=Cross::1,1,-1,-1,1,1/Split::1,1,1,-1,-1,-1/Alternate::1,-1,1,-1,1,-1$Cross::1,1,-1,-1,1,1/Split::1,1,1,-1,-1,-1/Alternate::1,-1,1,-1,1,-1|
 |assistX|assist6=Onigiri::0,0,0,0,0,1/AA::0,0,0,1,1,1$...|
+
+### 更新履歴
+
+|Version|変更内容|
+|----|----|
+|[v15.0.0](../releases/tag/v15.2.0)|・キーアシスト設定(assistNameX, assistPosX_Y)を追加|
+|[v12.1.0](../releases/tag/v12.1.0)|・矢印描画エリアを縮小する設定(scaleX_Y)を追加|
+|[v10.2.1](../releases/tag/v10.2.1)|・スクロール拡張設定(scrollNameX, scrollDirX_Y)を追加|
+|[v5.11.0](../releases/tag/v5.11.0)|・タイトルバック、リトライ用ショートカットキー設定(keyRetryX_Y, keyTtitleBackX_Y)を追加|
+|[v4.8.0](../releases/tag/v4.8.0)|・別キーとしてプレイできるモードの設定(transKeyX_Y)を追加|
+|[v3.1.0](../releases/tag/v3.1.0)|・ミラー／ランダムの設定(shuffleX_Y)を追加|
