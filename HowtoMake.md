@@ -7,7 +7,7 @@
 - Dancing☆Onigiri(CW Edition)ソース一式  
 (GitHubの[Releases](https://github.com/cwtickle/danoniplus/releases), もしくは`git clone`にてダウンロード)
   - Releasesからダウンロードする場合は、「Source code(zip)」を押すと一式がダウンロードできます。
-- Dancing☆Onigiriエディター　※どちらかをダウンロード
+- Dancing☆Onigiriエディター　※いずれかを利用します。
   - [Cross Walker](http://cw7.sakura.ne.jp/)   
 -> [Tools]   
 　-> Dan★Oniエディター(Ver3.6.0以降)
@@ -16,6 +16,7 @@
 　-> editor200.lzh (5/7/7i/9/11key用) または nkeyeditor.lzh (他キー用)  
     - 「気分転換にRPG」のエディターを利用する場合、  
 [こちら](https://cw7.sakura.ne.jp/gift/editorFuji_templateHTML5.zip)よりテンプレートファイルのダウンロード＆置き換えをお願いします。  
+  - [Dancing☆Onigiri エディター(CW Edition 対応)](https://superkuppabros.github.io/danoni-editor/)
 - テキストエディター (使いやすいものを利用して良い。以下はおススメを記載。)  
   - [サクラエディタ](https://sakura-editor.github.io/) : HTML, CSS編集用  
   - [Visual Studio Code](https://code.visualstudio.com/) : HTML, CSS + JavaScriptも触る人向け  
