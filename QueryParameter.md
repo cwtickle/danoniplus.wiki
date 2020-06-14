@@ -1,4 +1,4 @@
-# 作品URLのクエリパラメーター
+# 作品URLのクエリパラメーター仕様
 - URLの後ろに付与するクエリパラメーターの仕様です。
 `http://localhost/danoniplus/danoni/dTemplate.html?dos=0001_ThrustUp` のように指定します。
 
