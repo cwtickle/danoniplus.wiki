@@ -1,4 +1,6 @@
 # 作品URLのクエリパラメーター
+- URLの後ろに付与するクエリパラメーターの仕様です。
+`http://localhost/danoniplus/danoni/dTemplate.html?dos=0001_ThrustUp` のように指定します。
 
 ## dos
 - 譜面ファイル名を指定します。  
