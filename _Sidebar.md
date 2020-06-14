@@ -11,6 +11,7 @@
 * [譜面ヘッダー仕様](dos_header) [:pencil:](dos_header/_edit)
 * [譜面データ仕様](dos_score) [:pencil:](dos_score/_edit)
 * [譜面データによる画面効果](dos_effect) [:pencil:](dos_effect/_edit)
+* [作品URLのクエリパラメーター](QueryParameter) [:pencil:](QueryParameter/_edit)  
 * [キーの仕様について](keys) [:pencil:](keys/_edit)  
 * [ソースの構成](AboutSource) [:pencil:](AboutSource/_edit)
 * [実行時エラー一覧](ErrorList) [:pencil:](ErrorList/_edit)
