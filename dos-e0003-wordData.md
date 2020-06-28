@@ -64,7 +64,8 @@ Cross, Split 他についてはScrollが`---`以外が指定された場合（�
 |3|Comment|＜コメント入力＞|コメント文を自由に入力できます。|
 
 ### 補足
-- ver15.3.0より、次の条件を全て満たした場合のみ、歌詞表示の上下を反転します。
+- ver15.3.0より、次の条件を全て満たした場合のみ、歌詞表示の上下を反転します。  
+この制御設定は、[譜面ヘッダーやdanoni_setting.js](dos-h0069-wordAutoReverse)にて設定が可能です。
   - 上下スクロールを挟まないキーに限定（5key, 7key, 7ikey, 9A/9Bkeyなど）
   - リバース・スクロール拡張用の歌詞表示（wordRev_data / wordAlt_data）が設定されていない作品
   - SETTINGS 画面で Reverse：ON、Scroll：--- (指定なし) を指定してプレイ開始した場合
@@ -72,6 +73,7 @@ Cross, Split 他についてはScrollが`---`以外が指定された場合（�
 
 ### 関連項目
 - [displayUse](dos-h0057-displayUse) [:pencil:](dos-h0035-displayUse/_edit) Display項目の利用有無
+- [wordAutoReverse](dos-h0069-wordAutoReverse) [:pencil:](dos-h0069-wordAutoReverse/_edit) Reverse時に歌詞表示を条件付きで反転させる設定
 - [背景・マスクモーション (back_data, mask_data)](dos-e0004-animationData) [:pencil:](dos-e0004-animationData/_edit) 
 
 ### 更新履歴
