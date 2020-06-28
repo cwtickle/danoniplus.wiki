@@ -25,6 +25,8 @@ back/mask_dataとの兼ね合いや、word_dataの歌詞以外の使われ方に
 その場合の設定値は、`g_presetWordAutoReverse`です。（適用できる値は同じ）
 
 ### 関連項目
+- [stepYR](dos-h0049-stepYR) [:pencil:](dos-h0049-stepYR/_edit) ステップゾーン(下)のY座標現位置からの差分
+- [bottomWordSet](dos-h0059-bottomWordSet) [:pencil:](dos-h0059-bottomWordSet/_edit) 下側の歌詞表示位置をステップゾーン位置に連動させる設定
 - [歌詞表示 (word_data)](dos-e0003-wordData)(★) [:pencil:](dos-e0003-wordData/_edit) 
 
 ### 更新履歴
