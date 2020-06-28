@@ -14,7 +14,7 @@
 - Reverse時に条件付きで歌詞を上下逆の位置に表示するよう変更
 
 ### 💡 Feature Updates
-- [v15.3.0](../releases/tag/v15.3.0) / [**v15.2.0**](../releases/tag/v15.2.0) / [**v15.1.0**](../releases/tag/v15.1.0) / [**v15.0.0**](../releases/tag/v15.0.0)
+- [v15.4.0](../releases/tag/v15.4.0) / [v15.3.0](../releases/tag/v15.3.0) / [**v15.2.0**](../releases/tag/v15.2.0) / [**v15.1.0**](../releases/tag/v15.1.0) / [**v15.0.0**](../releases/tag/v15.0.0)
 
 ### 📔 Documentation
 - [キーの仕様について](keys)
