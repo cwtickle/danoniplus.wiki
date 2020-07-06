@@ -2,7 +2,7 @@
 
 ## 主要オブジェクト
 - [g_rootObj](obj-v0001-g_rootObj) [:pencil:](obj-v0001-g_rootObj/_edit)
-- ［**g_headerObj**］(obj-v0002-g_headerObj) [:pencil:](obj-v0001-g_headerObj/_edit) 
+- [**g_headerObj**](obj-v0002-g_headerObj) [:pencil:](obj-v0001-g_headerObj/_edit) 
 - **g_keyObj**
 - g_detailObj
 - **g_stateObj**
