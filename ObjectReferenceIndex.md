@@ -1,7 +1,7 @@
 # オブジェクトリファレンス
 
 ## 主要オブジェクト
-- g_rootObj 
+- [g_rootObj](obj-v0001-g_rootObj) 
 - **g_headerObj** 
 - **g_keyObj**
 - g_detailObj
