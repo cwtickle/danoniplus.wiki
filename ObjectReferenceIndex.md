@@ -1,7 +1,7 @@
 # オブジェクトリファレンス
 
 ## 主要オブジェクト
-- [g_rootObj](obj-v0001-g_rootObj) 
+- [g_rootObj](obj-v0001-g_rootObj) [:pencil:](obj-v0001-g_rootObj/_edit)
 - **g_headerObj** 
 - **g_keyObj**
 - g_detailObj
