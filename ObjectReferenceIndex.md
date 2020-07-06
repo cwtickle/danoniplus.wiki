@@ -5,7 +5,8 @@
 - **g_headerObj** 
 - **g_keyObj**
 - g_detailObj
-- g_scoreObj
+- **g_stateObj**
+- **g_scoreObj**
 - g_wordObj
 - g_resultObj
 - g_rankObj
