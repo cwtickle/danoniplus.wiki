@@ -14,6 +14,7 @@
 - g_diffObj
 - g_imgObj 
 - g_cssObj
+- g_workObj
 
 ## 画面定義関数
 - initialControl ()
