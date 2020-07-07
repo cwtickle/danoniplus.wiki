@@ -1,0 +1,89 @@
+# IDリファレンス
+
+## タイトル画面
+- divBack
+- lblArrow
+- backTitleSprite
+  - backTitleSprite**N**
+- lblTitle
+- lblmusicTitle
+- lblWarning
+- btnStart
+- btnReset
+- btnReload
+- lnkMaker
+- lnkArtist
+- lnkVersion
+- lnkComparison
+- lblComment
+- btnComment
+- maskTitleSprite
+  - maskTitleSprite**N**
+
+## 設定画面
+- divBack
+- lblTitle
+- optionsprite
+  - difficultySprite
+    - lblDifficulty
+    - lnkDifficulty
+    - lnkDifficultyR
+    - lnkDifficultyL
+  - speedSprite
+    - lblSpeed
+    - lnkSpeed
+    - lnkSpeedR
+    - lnkSpeedL
+    - lnkSpeedRR
+    - lnkSpeedLL
+  - motionSprite
+    - lblMotion
+    - lnkMotion
+    - lnkMotionR
+    - lnkMotionL
+  - reverseSprite
+    - lblReverse
+    - lnkReverse
+    - lnkReverseR
+    - lnkReverseL
+  - scrollSprite
+    - lblScroll
+    - lnkScroll
+    - lnkScrollR
+    - lnkScrollL
+    - btnReverse
+  - shuffleSprite
+    - lblShuffle
+    - lnkShuffle
+    - lnkShuffleR
+    - lnkShuffleL
+  - autoPlaySprite
+    - lblAutoPlay
+    - lnkAutoPlay
+    - lnkAutoPlayR
+    - lnkAutoPlayL
+  - gaugeSprite
+    - lblGauge
+    - lblGauge2
+    - lnkGauge
+    - lnkGaugeR
+    - lnkGaugeL
+  - adjustmentSprite
+    - lblAdjustment
+    - lnkAdjustment
+    - lnkAdjustmentR
+    - lnkAdjustmentL
+    - lnkAdjustmentRR
+    - lnkAdjustmentLL
+  - fadeinSprite
+    - lblFadein
+    - lnkFadein
+    - lnkFadeinR
+    - lnkFadeinL
+    - lblFadeinBar
+    - fadeinSlider
+  - volumeSprite
+    - lblVolume
+    - lnkVolume
+    - lnkVolumeR
+    - lnkVolumeL
