@@ -5,7 +5,7 @@
 - [**g_headerObj**](obj-v0002-g_headerObj) [:pencil:](obj-v0002-g_headerObj/_edit) 
 - [**g_keyObj**](obj-v0003-g_keyObj) [:pencil:](obj-v0003-g_keyObj/_edit) 
 - [**g_stateObj**](obj-v0004-g_stateObj) [:pencil:](obj-v0004-g_stateObj/_edit) 
-- **g_scoreObj**
+- g_scoreObj
 - g_loadObj
 - g_gaugeOptionObj
 - g_detailObj
