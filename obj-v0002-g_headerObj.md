@@ -9,7 +9,15 @@
 g_headerObj.keyX = value;
 ```
 
+### 生成タイミング
+- タイトル画面呼び出し前 (`headerConvert ()`呼び出し時)
+
+### 補足
+- ほとんどの項目は譜面ヘッダー項目とリンクしている。  
+- 基本的に１度定義されれば変わることはないが、一部例外がある。(下記に示す)
+
 ### プロパティ
+(* :初期定義中に値が決まるプロパティ、@ :設定により置き換わる可能性のあるプロパティ)
 - customFont (string) *
 - musicTitles (array)
 - musicTitlesForView (array)
@@ -24,7 +32,7 @@ g_headerObj.keyX = value;
 - keyTitleBack (number)
 - keyTitleBackDef (number)
 - frzAttempt (number)
-- tuning (string)
+- tuning (string) @
 - creatorUrl (string)
 - tuningInit (string)
 - keyLabels (array)
@@ -42,7 +50,7 @@ g_headerObj.keyX = value;
 - maxLifeVal (float)
 - defaultFrzColorUse (boolean)
 - setColorInit (array)
-- setColor (array)
+- setColor (array) @
 - setColorType1 (array)
 - setColorType2 (array)
 - setColorStr (array)
@@ -52,7 +60,7 @@ g_headerObj.keyX = value;
 - setShadowColorStr (array)
 - setShadowColorOrg (array)
 - frzColorInit (array)
-- frzColor (array2)
+- frzColor (array2) @
 - frzColorType1 (array2)
 - frzColorType2 (array2)
 - frzColorDefault (array2)
@@ -60,7 +68,7 @@ g_headerObj.keyX = value;
 - frzShadowColor (array2)
 - setDummyColor (array)
 - dummyScoreNos (array)
-- blankFrame (number)
+- blankFrame (number) @
 - blankFrameDef (number)
 - startFrame (array)
 - fadeFrame (array2)
