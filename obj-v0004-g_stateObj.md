@@ -54,3 +54,4 @@ g_stateObj.motion = `Brake`;
 - d_special (switch): `ON`
 - appearance (string): `Visible`
 - opacity (number): 100
+- realAdjustment (number) ※初期定義なし
