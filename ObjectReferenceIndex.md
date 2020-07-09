@@ -7,7 +7,7 @@
 - [**g_stateObj**](obj-v0004-g_stateObj) [:pencil:](obj-v0004-g_stateObj/_edit) 
 - [g_scoreObj](obj-v0005-g_scoreObj) [:pencil:](obj-v0005-g_scoreObj/_edit) 
 - [g_loadObj](obj-v0006-g_loadObj) [:pencil:](obj-v0006-g_loadObj/_edit) 
-- g_gaugeOptionObj
+- [g_gaugeOptionObj](obj-v0007-g_gaugeOptionObj) [:pencil:](obj-v0007-g_gaugeOptionObj/_edit) 
 - g_detailObj
 - g_wordObj
 - g_resultObj
