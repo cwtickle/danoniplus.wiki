@@ -9,7 +9,7 @@
 - [g_loadObj](obj-v0006-g_loadObj) [:pencil:](obj-v0006-g_loadObj/_edit) 
 - [g_gaugeOptionObj](obj-v0007-g_gaugeOptionObj) [:pencil:](obj-v0007-g_gaugeOptionObj/_edit) 
 - [g_detailObj](obj-v0008-g_detailObj) [:pencil:](obj-v0008-g_detailObj/_edit) 
-- g_wordObj
+- [g_wordObj](obj-v0009-g_wordObj) [:pencil:](obj-v0009-g_wordObj/_edit) 
 - g_resultObj
 - g_rankObj
 - g_hidSudObj
