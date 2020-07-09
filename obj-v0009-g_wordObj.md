@@ -22,5 +22,5 @@ const g_wordObj = {
 ### プロパティ
 - wordDir (number) 歌詞表示の階層
 - wordDat (string) 歌詞表示データ本体
-- fadeInFlgX (boolean) フェードイン中フラグ (Xは深度)
-- fadeOutFlgX (boolean) フェードアウト中フラグ (Xは深度)
+- fadeInFlg*N* (boolean) フェードイン中フラグ (Nは深度、偶数:上段、奇数:下段)
+- fadeOutFlg*N* (boolean) フェードアウト中フラグ (Nは深度、偶数:上段、奇数:下段)
