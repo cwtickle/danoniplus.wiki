@@ -44,8 +44,8 @@ g_scoreObj.frzData = []
 - backMaxDepth (number)
 
 #### メイン画面
-- frameNum (number)
-- baseFrame (number)
+- **frameNum** (number)
+- **baseFrame** (number)
 - fadeOutFrame (number)
 - fadeOutTerm (number)
 - fullFrame (number)
