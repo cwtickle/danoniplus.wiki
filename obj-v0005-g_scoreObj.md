@@ -14,6 +14,8 @@ g_scoreObj.frzData = []
 - タイトル画面開始時、ロード画面時の一時変数、プレイ開始前、結果画面表示時。
 
 ### プロパティ
+※主に使用する画面として記載していますが、他の画面でも参照している場合があります。
+
 #### タイトル画面
 - titleFrameNum (number)
 - backTitleFrameNum (number)
