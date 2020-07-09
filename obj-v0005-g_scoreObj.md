@@ -15,45 +15,45 @@ g_scoreObj.frzData = []
 
 ### プロパティ
 #### タイトル画面
-- titleFrameNum
-- backTitleFrameNum
-- maskTitleFrameNum
-- backTitleLoopCount
-- maskTitleLoopCount
+- titleFrameNum (number)
+- backTitleFrameNum (number)
+- maskTitleFrameNum (number)
+- backTitleLoopCount (number)
+- maskTitleLoopCount (number)
 
 #### ロード画面
-- arrowData
-- frzData
-- dummyArrowData
-- dummyFrzData
-- speedData
-- boostData
-- colorData
-- acolorData
-- shadowColorData
-- ashadowColorData
-- arrowCssMotionData
-- frzCssMotionData
-- dummyArrowCssMotion
-- dummyFrzCssMotion
-- wordData
-- wordMaxDepth
-- maskData
-- maskMaxDepth
-- backData
-- backMaxDepth
+- arrowData (array2)
+- frzData (array2)
+- dummyArrowData (array2)
+- dummyFrzData (array2)
+- speedData (array)
+- boostData (array)
+- colorData (array)
+- acolorData (array)
+- shadowColorData (array)
+- ashadowColorData (array)
+- arrowCssMotionData (array)
+- frzCssMotionData (array)
+- dummyArrowCssMotion (array)
+- dummyFrzCssMotion (array)
+- wordData (array)
+- wordMaxDepth (number)
+- maskData (array)
+- maskMaxDepth (number)
+- backData (array)
+- backMaxDepth (number)
 
 #### メイン画面
-- frameNum
-- baseFrame
-- fadeOutFrame
-- fadeOutTerm
-- fullFrame
-- nominalFrameNum
+- frameNum (number)
+- baseFrame (number)
+- fadeOutFrame (number)
+- fadeOutTerm (number)
+- fullFrame (number)
+- nominalFrameNum (number)
 
 #### 結果画面
-- resultFrameNum
-- backResultFrameNum
-- maskResultFrameNum
-- backResultLoopCount
-- maskResultLoopCount
+- resultFrameNum (number)
+- backResultFrameNum (number)
+- maskResultFrameNum (number)
+- backResultLoopCount (number)
+- maskResultLoopCount (number)
