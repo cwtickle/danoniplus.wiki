@@ -5,7 +5,7 @@
 ### 概要
 - ゲージ設定の初期値を管理するオブジェクト。   
 譜面ヘッダーで指定するゲージの値に合わせて、`headerConvert ()`にて設定します。  
-なお、ここで設定する値がそのままゲージ設定として適用されるとは限りません。（基準値として使用）  
+なお、ここで設定する値をそのままゲージ設定として適用するわけではありません。（基準値として使用）  
 ```javascript
 g_gaugeOptionObj = {
 	survival: [`Original`, `Light`, `NoRecovery`, `SuddenDeath`, `Practice`],
