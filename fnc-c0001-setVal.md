@@ -8,7 +8,7 @@
 |引数|型|内容|
 |----|----|----|
 |_checkStr|string|型チェック対象の変数|
-|_defaultStr|string|型チェックがNGの場合のデフォルト値|
+|_default|string|型チェックがNGの場合のデフォルト値|
 |_type|string|チェックする型|
 
 #### チェック可能な型
