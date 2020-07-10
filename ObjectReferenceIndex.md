@@ -67,7 +67,7 @@
 ### 共通
 - transCode (_setKey)
 - blockCode (_setKey)
-- **setVal** (_checkStr, _default, _type)
+- [**setVal** (_checkStr, _default, _type)](fnc-c0001-setVal) [:pencil:](fnc-c0001-setVal/_edit)
 - checkArrayVal (_checkArray, _type, _minLength)
 - **$id** (_id)
 - toCapitalize (_str)
