@@ -151,9 +151,11 @@
 - interlockingButton (_headerObj, _name, _current, _next, _buttonFlg)
 
 ### キーコンフィグ画面
-- resetCursorMain (_width, _divideCnt, _keyCtrlPtn)
-- resetCursorReplaced (_width, _divideCnt, _keyCtrlPtn)
-- resetCursorALL (_width, _divideCnt, _keyCtrlPtn)
+- resetCursor (_width, _divideCnt, _keyCtrlPtn, _resetCursorFlg, _resetPos)
+- setKeyConfigCursor (_width, _divideCnt, _keyCtrlPtn, _keyNum)
+- resetCursorMain (_width, _divideCnt, _keyCtrlPtn, _resetCursorFlg)
+- resetCursorReplaced (_width, _divideCnt, _keyCtrlPtn, _resetCursorFlg)
+- resetCursorALL (_width, _divideCnt, _keyCtrlPtn, _resetCursorFlg)
 - removeClassList (_j, _k)
 
 ### ロード画面
