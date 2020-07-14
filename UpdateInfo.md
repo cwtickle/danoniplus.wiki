@@ -23,7 +23,7 @@
 - [譜面データによる画面効果](dos_effect)
 - [ソースの構成](AboutSource)
 - 譜面ヘッダー仕様 ( [jdgPosReset](dos-h0065-jdgPosReset) / [commentVal](dos-h0066-commentVal) / [commentAutoBr](dos-h0067-commentAutoBr) / [commentExternal](dos-h0068-commentExternal) / [wordAutoReverse](dos-h0069-wordAutoReverse) )
-- 譜面データによる画面効果 ( [word_data](dos-e0003-wordData) )
+- 譜面データによる画面効果 ( [speed/boost_data](dos-e0001-speedData) / [acolor/color_data](dos-e0002-colorData) / [word_data](dos-e0003-wordData) / [back/mask_data](dos-e0004-animationData) )
 - [譜面データにおける特殊文字の取り扱い](SpecialCharacters)
 
 ## ⭐ v14
