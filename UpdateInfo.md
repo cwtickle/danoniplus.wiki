@@ -137,7 +137,7 @@
 ## ⭐️ v9
 - **Appearance**オプションの実装
 - Ready表示の**遅延フレーム設定**を追加
-- リバース用のword_dataを実装
+- リバース用の歌詞表示（wordRev_data）を実装 
 - **カスタムゲージ設定**の実装
 
 ### 💡 Feature Updates
