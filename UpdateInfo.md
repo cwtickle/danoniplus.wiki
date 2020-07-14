@@ -297,5 +297,5 @@
 - [ゲーム画面の説明](AboutGameSystem)
 - [譜面の作成概要](HowToMake)
 - [キーの仕様について](keys)
-- 譜面ヘッダー仕様 ( [endFrame](dos-h0007-endFrame) / [musicUrl](dos-h0011-musicUrl) / [customFont](dos-h0020-customFont) / [gaugeX](dos-h0022-gaugeX) )
+- 譜面ヘッダー仕様 ( [endFrame](dos-h0007-endFrame) / [musicUrl](dos-h0011-musicUrl) / [customFont](dos-h0020-customFont) / [gaugeX](dos-h0022-gaugeX) / [finishView](dos-h0023-finishView) )
 - 譜面データによる画面効果 ( [word_data](dos-e0003-wordData) )
