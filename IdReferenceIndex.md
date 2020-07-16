@@ -204,10 +204,10 @@
   - borderBar*N*
   - filterView
   - arrowSprite*N*
-    - *arrowName**N*_*Cnt*
+    - *arrowNameN*_*Cnt*
       - *arrowName*Shadow*N*_*Cnt*
       - *arrowName*Top*N*_*Cnt*
-    - *frzName**N*_*Cnt*
+    - *frzNameN*_*Cnt*
       - *frzName*Bar*N*_*Cnt*
       - *frzName*TopShadow*N*_*Cnt*
       - *frzName*Top*N*_*Cnt*
