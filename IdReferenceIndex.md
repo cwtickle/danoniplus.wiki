@@ -87,3 +87,38 @@
     - lnkVolume
     - lnkVolumeR
     - lnkVolumeL
+  - difList
+    - dif**N**
+  - difCover
+    - difRandom
+    - keyFilter
+  - scoreDetail
+    - detailSpeed
+      - graphSpeed
+        - lblSpeed
+        - dataSpeed
+        - lblBoost
+        - dataBoost
+    - detailDensity
+      - graphDensity
+        - lblAPM
+        - dataAPM
+        - lblTime
+        - dataTime
+        - lblArrow
+        - dataArrow
+        - lblFrz
+        - dataFrz
+    - detailToolDif
+      - graphToolDif
+        - lblToolDif
+        - dataToolDif
+        - lblDouji
+        - lblTate
+        - dataDouji
+        - dataTate
+        - lblArrowInfo
+        - dataArrowInfo
+        - lblArrowInfo2
+        - dataArrowInfo2
+        - lnkDifInfo
