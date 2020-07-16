@@ -122,3 +122,14 @@
         - lblArrowInfo2
         - dataArrowInfo2
         - lnkDifInfo
+- btnBack
+- btnKeyConfig
+- btnPlay
+- btnDisplay
+- btnSave
+
+## Display画面
+
+## メイン画面
+
+## 結果画面
