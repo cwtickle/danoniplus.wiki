@@ -258,16 +258,16 @@
   - lblDisplayData
   - lblDisplay2Data
 - resultWindow
-  - lbl*Judge*
-  - lbl*Judge*S
+  - lbl*Judge* - 判定キャラクタ
+  - lbl*Judge*S - 判定キャラクタに対する判定数
   - lblFast
   - lblSlow
   - lblFastS
   - lblSlowS
   - lblRank
-  - lbl*Judge*L1
-  - lbl*Judge*LS
-  - lbl*Judge*L2
+  - lbl*Judge*L1 - ハイスコア差分（左括弧）
+  - lbl*Judge*LS - ハイスコア差分値
+  - lbl*Judge*L2 - ハイスコア差分（右括弧）
   - lblAutoView
 - lblResultPre
 - lblResultPre2
