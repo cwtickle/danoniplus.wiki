@@ -4,7 +4,7 @@
 - divBack
 - lblArrow
 - backTitleSprite
-  - backTitleSprite**N**
+  - backTitleSprite*N*
 - lblTitle
 - lblmusicTitle
 - lblWarning
@@ -18,7 +18,7 @@
 - lblComment
 - btnComment
 - maskTitleSprite
-  - maskTitleSprite**N**
+  - maskTitleSprite*N*
 
 ## 設定画面
 - divBack
@@ -88,7 +88,7 @@
     - lnkVolumeR
     - lnkVolumeL
   - difList
-    - dif**N**
+    - dif*N*
   - difCover
     - difRandom
     - keyFilter
@@ -129,7 +129,149 @@
 - btnSave
 
 ## Display画面
+- divBack
+- lblTitle
+- optionsprite
+  - appearanceSprite
+    - lblAppearance
+    - lnkAppearance
+    - lnkAppearanceR
+    - lnkAppearanceL
+  - opacitySprite
+    - lblOpacity
+    - lnkOpacity
+    - lnkOpacityR
+    - lnkOpacityL
+  - displaySprite
+    - lnkstepZone
+    - lnkjudgment
+    - lnkfastSlow
+    - lnklifeGauge
+    - lnkscore
+    - lnkmusicInfo
+    - lnkfilterLine
+    - lnkspeed
+    - lnkcolor
+    - lnklyrics
+    - lnkbackground
+    - lnkarrowEffect
+    - lnkspecial
+- sdDesc
+- scMsg
+- btnBack
+- btnKeyConfig
+- btnPlay
+- btnSettings
+
+## キーコンフィグ画面
+- divBack
+- lblTitle
+- kcDesc
+- keyconSprite
+  - arrowShadow*N*
+  - arrow*N*
+  - keycon*N*_*P*
+  - cursor
+- scMsg
+- kcMsg
+- lblKcType
+- lnkKcType
+- lblcolorType
+- lnkcolorType
+- btnBack
+- lblPattern
+- btnPtnChangeR
+- btnPtnChangeL
+- btnReset
+
+## ロード画面
+- divBack
+- lblLoading
+- btnPlay
 
 ## メイン画面
+- divBack
+- backSprite
+  - backSprite*N*
+- mainSprite
+  - stepRoot*N*
+    - stepShadow*N*
+    - step*N*
+    - stepDiv*N*
+    - stepHit*N*
+  - stepBar
+  - filterBar*N*
+  - borderBar*N*
+  - filterView
+  - arrowSprite*N*
+    - *arrowName**N*_*Cnt*
+      - *arrowName*Shadow*N*_*Cnt*
+      - *arrowName*Top*N*_*Cnt*
+    - *frzName**N*_*Cnt*
+      - *frzName*Bar*N*_*Cnt*
+      - *frzName*TopShadow*N*_*Cnt*
+      - *frzName*Top*N*_*Cnt*
+      - *frzName*BtmShadow*N*_*Cnt*
+      - *frzName*Btm*N*_*Cnt*
+  - frzHit*N*
+    - frzHitShadow*N*
+    - frzHitTop*N*
+- infoSprite
+  - lblLife
+  - lifeBackObj
+  - lifeBar
+  - lifeBorderObj
+- judgeSprite
+  - wordSprite
+    - lblword*N*
+  - lblCredit
+  - lblTime1
+  - lblTime2
+  - charaJ
+  - comboJ
+  - diffJ
+  - charaFJ
+  - comboFJ
+  - diffFJ
+  - lbl*Judge*
+  - finishView
+- maskSprite
+  - maskSprite*N*
+- lblFrame
+- lblReady
 
 ## 結果画面
+- divBack
+- backResultSprite
+  - backResultSprite*N*
+- lblTitle
+- playDataWindow
+  - lblMusic
+  - lblMusicData
+  - lblMusicData2
+  - lblDifficulty
+  - lblDifData
+  - lblStyle
+  - lblStyleData
+  - lblDisplay
+  - lblDisplayData
+  - lblDisplay2Data
+- resultWindow
+  - lbl*Judge*
+  - lbl*Judge*S
+  - lblFast
+  - lblSlow
+  - lblFastS
+  - lblSlowS
+  - lblRank
+  - lbl*Judge*L1
+  - lbl*Judge*LS
+  - lbl*Judge*L2
+  - lblAutoView
+- lblResultPre
+- lblResultPre2
+- btnBack
+- btnTweet
+- btnRetry
+- maskResultSprite
+  - maskResultSprite*N*
