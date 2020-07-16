@@ -3,27 +3,27 @@
 ## タイトル画面
 - divBack
 - lblArrow
-- backTitleSprite
+- backTitleSprite - 背景モーション(タイトル)
   - backTitleSprite*N*
 - lblTitle
-- lblmusicTitle
-- lblWarning
-- btnStart
-- btnReset
-- btnReload
-- lnkMaker
-- lnkArtist
-- lnkVersion
-- lnkComparison
-- lblComment
-- btnComment
-- maskTitleSprite
+- lblmusicTitle - 曲名
+- lblWarning - 警告メッセージエリア
+- btnStart - スタートボタン
+- btnReset - ローカルストレージのデータ消去ボタン
+- btnReload - リロードボタン
+- lnkMaker - 制作者リンク
+- lnkArtist - アーティストリンク
+- lnkVersion - バージョン番号
+- lnkComparison - セキュリティポリシー
+- lblComment - コメントエリア
+- btnComment - コメントエリアの表示有無ボタン
+- maskTitleSprite - マスクモーション(タイトル)
   - maskTitleSprite*N*
 
 ## 設定画面
 - divBack
 - lblTitle
-- optionsprite
+- optionsprite - 設定描画エリア
   - difficultySprite
     - lblDifficulty
     - lnkDifficulty
@@ -87,19 +87,19 @@
     - lnkVolume
     - lnkVolumeR
     - lnkVolumeL
-  - difList
+  - difList - 譜面選択用セレクター(右側)
     - dif*N*
-  - difCover
+  - difCover - 譜面選択用セレクター(左側)
     - difRandom
     - keyFilter
-  - scoreDetail
-    - detailSpeed
+  - scoreDetail - 譜面詳細エリア
+    - detailSpeed - 速度変化グラフ描画エリア
       - graphSpeed
         - lblSpeed
         - dataSpeed
         - lblBoost
         - dataBoost
-    - detailDensity
+    - detailDensity - 譜面密度グラフ描画エリア
       - graphDensity
         - lblAPM
         - dataAPM
@@ -109,7 +109,7 @@
         - dataArrow
         - lblFrz
         - dataFrz
-    - detailToolDif
+    - detailToolDif - レベル計算ツール値描画エリア
       - graphToolDif
         - lblToolDif
         - dataToolDif
@@ -131,7 +131,7 @@
 ## Display画面
 - divBack
 - lblTitle
-- optionsprite
+- optionsprite - 設定描画エリア
   - appearanceSprite
     - lblAppearance
     - lnkAppearance
@@ -156,8 +156,8 @@
     - lnkbackground
     - lnkarrowEffect
     - lnkspecial
-- sdDesc
-- scMsg
+- sdDesc - Display画面の説明エリア
+- scMsg - Display画面の注意点表示エリア
 - btnBack
 - btnKeyConfig
 - btnPlay
@@ -166,14 +166,14 @@
 ## キーコンフィグ画面
 - divBack
 - lblTitle
-- kcDesc
+- kcDesc - キーコンフィグ画面の説明エリア
 - keyconSprite
   - arrowShadow*N*
   - arrow*N*
   - keycon*N*_*P*
   - cursor
-- scMsg
-- kcMsg
+- scMsg - ショートカットキーの説明エリア
+- kcMsg - 別キーモードの説明エリア
 - lblKcType
 - lnkKcType
 - lblcolorType
@@ -187,33 +187,34 @@
 ## ロード画面
 - divBack
 - lblLoading
+- lblWarning - 警告メッセージエリア
 - btnPlay
 
 ## メイン画面
 - divBack
-- backSprite
+- backSprite - 背景モーション(メイン)
   - backSprite*N*
 - mainSprite
-  - stepRoot*N*
+  - stepRoot*N* - ステップゾーン
     - stepShadow*N*
     - step*N*
     - stepDiv*N*
     - stepHit*N*
-  - stepBar
-  - filterBar*N*
-  - borderBar*N*
-  - filterView
+  - stepBar - Flat時のステップゾーンの代わり
+  - filterBar*N* - Appearance用の境界線フィルター
+  - borderBar*N* - 矢印描画（最大）境界線フィルター
+  - filterView - Appearance(Hidden+/Sudden+)の表示率
   - arrowSprite*N*
-    - *arrowNameN*_*Cnt*
+    - *arrowNameN*_*Cnt* - 矢印本体
       - *arrowName*Shadow*N*_*Cnt*
       - *arrowName*Top*N*_*Cnt*
-    - *frzNameN*_*Cnt*
+    - *frzNameN*_*Cnt* - フリーズアロー本体
       - *frzName*Bar*N*_*Cnt*
       - *frzName*TopShadow*N*_*Cnt*
       - *frzName*Top*N*_*Cnt*
       - *frzName*BtmShadow*N*_*Cnt*
       - *frzName*Btm*N*_*Cnt*
-  - frzHit*N*
+  - frzHit*N* - フリーズアローヒット部分
     - frzHitShadow*N*
     - frzHitTop*N*
 - infoSprite
@@ -222,7 +223,7 @@
   - lifeBar
   - lifeBorderObj
 - judgeSprite
-  - wordSprite
+  - wordSprite - 歌詞表示エリア
     - lblword*N*
   - lblCredit
   - lblTime1
@@ -235,14 +236,14 @@
   - diffFJ
   - lbl*Judge*
   - finishView
-- maskSprite
+- maskSprite - マスクモーション(メイン)
   - maskSprite*N*
 - lblFrame
 - lblReady
 
 ## 結果画面
 - divBack
-- backResultSprite
+- backResultSprite - 背景モーション(結果)
   - backResultSprite*N*
 - lblTitle
 - playDataWindow
@@ -273,5 +274,5 @@
 - btnBack
 - btnTweet
 - btnRetry
-- maskResultSprite
+- maskResultSprite - マスクモーション(メイン)
   - maskResultSprite*N*
