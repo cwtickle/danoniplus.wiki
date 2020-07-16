@@ -218,22 +218,22 @@
     - frzHitShadow*N*
     - frzHitTop*N*
 - infoSprite
-  - lblLife
-  - lifeBackObj
-  - lifeBar
-  - lifeBorderObj
+  - lblLife - ライフ（数字）
+  - lifeBackObj - ライフ背景オブジェクト
+  - lifeBar - ライフゲージ本体
+  - lifeBorderObj - ライフのノルマライン
 - judgeSprite
   - wordSprite - 歌詞表示エリア
     - lblword*N*
-  - lblCredit
-  - lblTime1
-  - lblTime2
-  - charaJ
-  - comboJ
-  - diffJ
-  - charaFJ
-  - comboFJ
-  - diffFJ
+  - lblCredit - 楽曲クレジット
+  - lblTime1 - 現在の経過時間
+  - lblTime2 - 総時間
+  - charaJ - 判定キャラクタ（矢印）
+  - comboJ - コンボ数（矢印）
+  - diffJ - Fast/Slow表示エリア（矢印）
+  - charaFJ - 判定キャラクタ（フリーズアロー）
+  - comboFJ - コンボ数（フリーズアロー）
+  - diffFJ - Fast/Slow表示エリア（フリーズアロー）※未使用
   - lbl*Judge*
   - finishView
 - maskSprite - マスクモーション(メイン)
