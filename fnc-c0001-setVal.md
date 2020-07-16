@@ -16,6 +16,13 @@
 ### 返却値
 - _checkStrを指定された型に変換した値 (変換できない場合は _defaultStr を返却)
 
+### 使用例
+```javascript
+const checkStr = "abc123";
+const returnStr1 = setVal(checkStr, "a", "string");  // abc123
+const returnStr2 = setVal(checkStr, 0, "number");    // 0
+```
+
 ### 関数詳細
 #### チェック可能な型
 
@@ -27,9 +34,3 @@
 |switch|スイッチ|ON, OFF|
 |calc|数式|数式として解釈した結果を計算|
 |string|文字列||
-
-### 使用例
-```javascript
-const checkStr = "abc123";
-const returnStr1 = setVal(checkStr, "a", "string");  // abc123
-const returnStr2 = setVal(checkStr, 0, "number");    // 0
