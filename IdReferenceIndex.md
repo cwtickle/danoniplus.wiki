@@ -13,8 +13,8 @@
 - btnReload - リロードボタン
 - lnkMaker - 制作者リンク
 - lnkArtist - アーティストリンク
-- lnkVersion - バージョン番号
-- lnkComparison - セキュリティポリシー
+- lnkVersion - バージョン番号、GitHubリンク
+- lnkComparison - セキュリティポリシーリンク
 - lblComment - コメントエリア
 - btnComment - コメントエリアの表示有無ボタン
 - maskTitleSprite - マスクモーション(タイトル)
@@ -36,6 +36,7 @@
     - lnkSpeedL
     - lnkSpeedRR
     - lnkSpeedLL
+    - btnGraph - 譜面詳細子画面の開閉ボタン
   - motionSprite
     - lblMotion
     - lnkMotion
@@ -196,10 +197,10 @@
   - backSprite*N*
 - mainSprite
   - stepRoot*N* - ステップゾーン
-    - stepShadow*N*
-    - step*N*
-    - stepDiv*N*
-    - stepHit*N*
+    - stepShadow*N* - 本体の影部分
+    - step*N* - 本体
+    - stepDiv*N* - 空打ち時のオブジェクト
+    - stepHit*N* - ヒット時のオブジェクト
   - stepBar - Flat時のステップゾーンの代わり
   - filterBar*N* - Appearance用の境界線フィルター
   - borderBar*N* - 矢印描画（最大）境界線フィルター
@@ -234,12 +235,12 @@
   - charaFJ - 判定キャラクタ（フリーズアロー）
   - comboFJ - コンボ数（フリーズアロー）
   - diffFJ - Fast/Slow表示エリア（フリーズアロー）※未使用
-  - lbl*Judge*
-  - finishView
+  - lbl*Judge* - 判定別数
+  - finishView - 終了時演出
 - maskSprite - マスクモーション(メイン)
   - maskSprite*N*
-- lblFrame
-- lblReady
+- lblFrame - 現在のフレーム数
+- lblReady - Ready表示
 
 ## 結果画面
 - divBack
@@ -247,30 +248,30 @@
   - backResultSprite*N*
 - lblTitle
 - playDataWindow
-  - lblMusic
-  - lblMusicData
-  - lblMusicData2
-  - lblDifficulty
-  - lblDifData
-  - lblStyle
-  - lblStyleData
-  - lblDisplay
-  - lblDisplayData
-  - lblDisplay2Data
+  - lblMusic - 曲名(ラベル)
+  - lblMusicData - 曲名(1行目)
+  - lblMusicData2 - 曲名(2行目)
+  - lblDifficulty - 難易度(ラベル)
+  - lblDifData - キー数、難易度名（Shuffle設定）
+  - lblStyle - プレイスタイル（ラベル）
+  - lblStyleData - プレイスタイル（実際の設定）
+  - lblDisplay - Display設定（ラベル）
+  - lblDisplayData - Display設定（1行目）
+  - lblDisplay2Data - Display設定（2行目）
 - resultWindow
   - lbl*Judge* - 判定キャラクタ
   - lbl*Judge*S - 判定キャラクタに対する判定数
-  - lblFast
-  - lblSlow
-  - lblFastS
-  - lblSlowS
-  - lblRank
+  - lblFast - Fast（ラベル）
+  - lblSlow - Slow（ラベル）
+  - lblFastS - Fast値
+  - lblSlowS - Slow値
+  - lblRank - ランク
   - lbl*Judge*L1 - ハイスコア差分（左括弧）
   - lbl*Judge*LS - ハイスコア差分値
   - lbl*Judge*L2 - ハイスコア差分（右括弧）
-  - lblAutoView
-- lblResultPre
-- lblResultPre2
+  - lblAutoView - Autoプレイ時に`(No Record)`を表示
+- lblResultPre - Clear/Failed表示（モーション付き）
+- lblResultPre2 - Clear/Failed表示（固定）
 - btnBack
 - btnTweet
 - btnRetry
