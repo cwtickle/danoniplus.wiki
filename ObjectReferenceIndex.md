@@ -71,7 +71,7 @@
 - checkArrayVal (_checkArray, _type, _minLength)
 - **$id** (_id)
 - toCapitalize (_str)
-- [preloadFile (_as, _href, _type, _crossOrigin)](fnc-c0002-preloadFile) [:pencil:](fnc-c0002-preloadFile/_edit)
+- preloadFile (_as, _href, _type, _crossOrigin)
 - importCssFile (_href)
 - getBasicFont ()
 - getStrLength (_str)
