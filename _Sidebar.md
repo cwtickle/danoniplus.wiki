@@ -13,6 +13,7 @@
 * [譜面データによる画面効果](dos_effect) [:pencil:](dos_effect/_edit)
 * [作品URLのクエリパラメーター仕様](QueryParameter) [:pencil:](QueryParameter/_edit)  
 * [キーの仕様について](keys) [:pencil:](keys/_edit)  
+* [初期設定ファイル仕様](InitialSetting) [:pencil:](InitialSetting/_edit)
 * [ソースの構成](AboutSource) [:pencil:](AboutSource/_edit)
 * [実行時エラー一覧](ErrorList) [:pencil:](ErrorList/_edit)
 * [譜面データ中の特殊文字の取り扱い](SpecialCharacters) [:pencil:](SpecialCharacters/_edit)
