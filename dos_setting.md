@@ -142,7 +142,8 @@ const g_presetOverrideExtension = `svg`;
   - SETTINGS 画面で Reverse：ON、Scroll：--- (指定なし) を指定してプレイ開始した場合
   - 歌詞表示がすべて1段表示の場合
 
-- 設定可能な値は以下の通りです。譜面ヘッダー：[wordAutoReverse](dos-h0069-wordAutoReverse)が指定された場合はそちらが優先されます。
+- 設定可能な値は以下の通りです。  
+譜面ヘッダー：[wordAutoReverse](dos-h0069-wordAutoReverse)が指定された場合はそちらが優先されます。
 
 |値|既定|内容|
 |----|----|----|
