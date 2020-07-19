@@ -30,19 +30,11 @@ const g_presetGauge = {
 };
 ```
 
-### フリーズアローのデフォルト色セットの利用有無 (g_presetFrzColors)
-- フリーズアローの矢印色が未指定の場合、色セットをどこから指定するかを設定します。
-- `true`: デフォルト色セットから使用 / `false`: 矢印色(setColor)に合わせて変更 となっており、  
-未指定の場合は`true`となります。
-- 譜面ヘッダー：[defaultFrzColorUse](dos-h0063-defaultFrzColorUse)にて個別に指定することも可能で、  
-ヘッダーが指定された場合はヘッダーの値が優先されます。
-```javascript
-const g_presetFrzColors = true;
-```
-
 ### デフォルト以外のゲージ値の初期設定 (g_presetGaugeCustom)
 - ゲージ設定の各ゲージ値の初期値を設定別に設定できます。  
 `SuddenDeath`は変更すると1ミスFailedにならなくなるため、変更非推奨です。
+- 譜面ヘッダー：[gaugeX](dos-h0022-gaugeX)が設定されている場合は  
+ヘッダー側の設定が優先されます。
 ```javascript
 const g_presetGaugeCustom = {
 	Easy: {
@@ -76,6 +68,16 @@ const g_presetGaugeCustom = {
 		Init: 50,
 	}
 };
+```
+
+### フリーズアローのデフォルト色セットの利用有無 (g_presetFrzColors)
+- フリーズアローの矢印色が未指定の場合、色セットをどこから指定するかを設定します。
+- `true`: デフォルト色セットから使用 / `false`: 矢印色(setColor)に合わせて変更 となっており、  
+未指定の場合は`true`となります。
+- 譜面ヘッダー：[defaultFrzColorUse](dos-h0063-defaultFrzColorUse)にて個別に指定することも可能で、  
+ヘッダーが指定された場合はヘッダーの値が優先されます。
+```javascript
+const g_presetFrzColors = true;
 ```
 
 ### デフォルトデザインの使用有無設定 (g_presetCustomDesignUse)
@@ -175,7 +177,7 @@ const g_presetWordAutoReverse = `auto`;
 |[v15.1.0](../releases/tag/v15.1.0)|・デフォルト画像の拡張子設定 (g_presetOverrideExtension)を実装|
 |[v14.0.2](../releases/tag/v14.0.2)|・オプション有効化設定 (g_presetSettingUse)のDisplayオプションについて、<br>　デフォルトOFF設定及び有効/無効化設定を実装|
 |[v13.4.0](../releases/tag/v13.4.0)|・オプション有効化設定 (g_presetSettingUse)について<br>　Displayオプションも指定できるように変更|
-|[v10.0.0](../releases/tag/v10.0.0)|・共通設定ファイルの変更、分割設定の実装|
+|[v10.0.0](../releases/tag/v10.0.0)|・共通設定ファイルの変更、分割設定（-> [settingType](dos-h0056-settingType)）の実装|
 |[v9.4.2](../releases/tag/v9.4.2)|・デフォルト以外のゲージ値の初期設定 (g_presetGaugeCustom)の内容更新<br>　(カスタムゲージ実装によるライフ上限値可変に伴い)|
 |[v9.4.0](../releases/tag/v9.4.0)|・デフォルト以外のゲージ値の初期設定 (g_presetGaugeCustom)を実装|
 |[v9.0.0](../releases/tag/v9.0.0)|・オプション有効化設定 (g_presetSettingUse)についてAppearanceの設定有無を追加|
