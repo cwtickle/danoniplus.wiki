@@ -158,3 +158,13 @@ const g_presetOverrideExtension = `svg`;
 ```javascript
 const g_presetWordAutoReverse = `auto`;
 ```
+
+## 更新履歴
+
+|Version|変更内容|
+|----|----|
+|[v15.4.0](../releases/tag/v15.4.0)|・Reverse時の歌詞の自動反転制御設定 (g_presetWordAutoReverse)を実装|
+|[v15.1.0](../releases/tag/v15.1.0)|・デフォルト画像の拡張子設定 (g_presetOverrideExtension)を実装|
+|[v14.0.2](../releases/tag/v14.0.2)|・オプション有効化設定 (g_presetSettingUse)のDisplayオプションについて、<br>デフォルトOFF設定及び有効/無効化設定を実装|
+|[v13.4.0](../releases/tag/v13.4.0)|・オプション有効化設定 (g_presetSettingUse)について<br>Displayオプションも指定できるように変更|
+|[v9.4.2](../releases/tag/v9.4.2)|・デフォルト以外のゲージ値の初期設定 (g_presetGaugeCustom)の内容更新<br>(カスタムゲージ実装に伴い)|
