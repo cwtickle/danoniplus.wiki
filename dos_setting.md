@@ -124,6 +124,14 @@ const g_presetSettingUse = {
 };
 ```
 
+### フリーズアローの始点判定設定 (g_presetFrzStartjdgUse)
+- フリーズアローの始点で通常矢印の判定を行うかを設定します。  
+判定させる場合は `true` を指定します。
+- 譜面ヘッダー：[frzStartjdgUse](dos-h0037-frzStartjdgUse)が指定された場合はそちらが優先されます。
+```javascript
+const g_presetFrzStartjdgUse = `false`;
+```
+
 ### デフォルト画像の拡張子設定 (g_presetOverrideExtension)
 - 矢印、おにぎり等のデフォルト画像（独自で追加している画像は除きます）について、  
 svg画像を使用するか、他の拡張子（png画像など）を使用するかを設定します。  
@@ -167,4 +175,11 @@ const g_presetWordAutoReverse = `auto`;
 |[v15.1.0](../releases/tag/v15.1.0)|・デフォルト画像の拡張子設定 (g_presetOverrideExtension)を実装|
 |[v14.0.2](../releases/tag/v14.0.2)|・オプション有効化設定 (g_presetSettingUse)のDisplayオプションについて、<br>デフォルトOFF設定及び有効/無効化設定を実装|
 |[v13.4.0](../releases/tag/v13.4.0)|・オプション有効化設定 (g_presetSettingUse)について<br>Displayオプションも指定できるように変更|
-|[v9.4.2](../releases/tag/v9.4.2)|・デフォルト以外のゲージ値の初期設定 (g_presetGaugeCustom)の内容更新<br>(カスタムゲージ実装に伴い)|
+|[v9.4.2](../releases/tag/v9.4.2)|・デフォルト以外のゲージ値の初期設定 (g_presetGaugeCustom)の内容更新<br>(カスタムゲージ実装によるライフ上限値可変に伴い)|
+|[v9.4.0](../releases/tag/v9.4.0)|・デフォルト以外のゲージ値の初期設定 (g_presetGaugeCustom)を実装|
+|[v9.0.0](../releases/tag/v9.0.0)|・オプション有効化設定 (g_presetSettingUse)についてAppearanceの設定有無を追加|
+|[v5.7.0](../releases/tag/v5.7.0)|・フリーズアローの始点判定設定 (g_presetFrzStartjdgUse)を実装|
+|[v3.6.0](../releases/tag/v3.6.0)|・デフォルトデザインの使用有無設定 (g_presetCustomDesignUse)を実装|
+|[v3.1.1](../releases/tag/v3.1.1)|・オプション有効化設定 (g_presetSettingUse)についてGaugeの設定有無を追加|
+|[v3.1.0](../releases/tag/v3.1.0)|・オプション有効化設定 (g_presetSettingUse)を実装|
+|[v3.0.0](../releases/tag/v3.0.0)|・初期実装|
