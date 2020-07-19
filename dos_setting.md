@@ -175,6 +175,7 @@ const g_presetWordAutoReverse = `auto`;
 |[v15.1.0](../releases/tag/v15.1.0)|・デフォルト画像の拡張子設定 (g_presetOverrideExtension)を実装|
 |[v14.0.2](../releases/tag/v14.0.2)|・オプション有効化設定 (g_presetSettingUse)のDisplayオプションについて、<br>デフォルトOFF設定及び有効/無効化設定を実装|
 |[v13.4.0](../releases/tag/v13.4.0)|・オプション有効化設定 (g_presetSettingUse)について<br>Displayオプションも指定できるように変更|
+|[v10.0.0](../releases/tag/v10.0.0)|・共通設定ファイルの変更、分割設定の実装|
 |[v9.4.2](../releases/tag/v9.4.2)|・デフォルト以外のゲージ値の初期設定 (g_presetGaugeCustom)の内容更新<br>(カスタムゲージ実装によるライフ上限値可変に伴い)|
 |[v9.4.0](../releases/tag/v9.4.0)|・デフォルト以外のゲージ値の初期設定 (g_presetGaugeCustom)を実装|
 |[v9.0.0](../releases/tag/v9.0.0)|・オプション有効化設定 (g_presetSettingUse)についてAppearanceの設定有無を追加|
