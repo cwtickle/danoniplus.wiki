@@ -77,3 +77,83 @@ const g_presetGaugeCustom = {
 	}
 };
 ```
+
+### デフォルトデザインの使用有無設定 (g_presetCustomDesignUse)
+- タイトルで表示される曲名、背景矢印、背景などを使用するかどうかを指定します。  
+使用せず独自のものを使用する場合は`true`にします。デフォルトはいずれも`false`となっています。
+- 譜面ヘッダー：[customTitleUse](dos-h0025-customTitleUse)などが指定された場合は  
+ヘッダーの値が優先されます。
+```javascript
+const g_presetCustomDesignUse = {
+	title: `false`,           // タイトル曲名
+	titleArrow: `false`,      // タイトルの背景矢印
+	back: `false`,            // メイン画面以外の背景
+	backMain: `false`,        // メイン画面の背景
+	ready: `false`,           // メイン開始時の「Ready」表示
+}
+```
+
+### オプション有効化設定 (g_presetSettingUse)
+- オプションをデフォルト無効化する設定を行います。  
+オプション名を指定し、`false`で無効化します。  
+Displayオプションの場合は、`(無効化の設定),(初期値)`の順に指定します。  
+使い方は譜面ヘッダー：[settingUse](dos-h0035-settingUse)や[displayUse](dos-h0057-displayUse)をご確認ください。
+- 譜面ヘッダー：settingUseやdisplayUseが指定された場合はそちらが優先されます。
+```javascript
+const g_presetSettingUse = {
+	motion: `true`,
+	scroll: `true`,
+	shuffle: `true`,
+	autoPlay: `true`,
+	gauge: `true`,
+	appearance: `true`,
+
+	stepZone: `true`,
+	judgment: `true`,
+	fastSlow: `true`,
+	lifeGauge: `true,OFF`, // 複数指定の場合はこのようにカンマを入れて繋げる
+	score: `true`,
+	musicInfo: `false,ON`, // 複数指定の場合はこのようにカンマを入れて繋げる
+	filterLine: `true`,
+	speed: `true`,
+	color: `true`,
+	lyrics: `true`,
+	background: `true`,
+	arrowEffect: `true`,
+	special: `true`,
+};
+```
+
+### デフォルト画像の拡張子設定 (g_presetOverrideExtension)
+- 矢印、おにぎり等のデフォルト画像（独自で追加している画像は除きます）について、  
+svg画像を使用するか、他の拡張子（png画像など）を使用するかを設定します。  
+- 未指定の場合のデフォルトは`svg`画像です。  
+独自のデフォルト画像を使用している場合で  
+それが`svg`形式以外の場合は下記設定にて拡張子を設定します。
+```javascript
+const g_presetOverrideExtension = `svg`;
+```
+
+### Reverse時の歌詞の自動反転制御設定 (g_presetWordAutoReverse)
+- 通常は以下の条件でReverseが指定された場合、歌詞表示を反転します。  
+この設定をどのように制御するか設定します。
+  - 上下スクロールを挟まないキーに限定（5key, 7key, 7ikey, 9A/9Bkeyなど）
+  - リバース・スクロール拡張用の歌詞表示（wordRev_data / wordAlt_data）が設定されていない作品
+  - SETTINGS 画面で Reverse：ON、Scroll：--- (指定なし) を指定してプレイ開始した場合
+  - 歌詞表示がすべて1段表示の場合
+
+- 設定可能な値は以下の通りです。譜面ヘッダー：[wordAutoReverse](dos-h0069-wordAutoReverse)が指定された場合はそちらが優先されます。
+
+|値|既定|内容|
+|----|----|----|
+|auto|*|Reverse時に歌詞表示を条件付きで反転する|
+|OFF||Reverse時に歌詞表示を反転しない|
+|ON||Reverse時に条件を満たさなくても歌詞を反転する　※|
+
+※スクロール拡張（Cross, Splitなど）を設定している場合や、  
+　wordRev_dataが含まれている場合は反転しません。  
+　11keyなど本来適用しないキーや、歌詞が2段になっているケースが反転可能です。 
+
+```javascript
+const g_presetWordAutoReverse = `auto`;
+```
