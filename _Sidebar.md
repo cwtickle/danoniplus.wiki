@@ -25,9 +25,13 @@
 * [サポートを終了したバージョンの不具合情報](DeprecatedVersionBugs) [:pencil:](DeprecatedVersionBugs/_edit)
 
 ## Customize
-* [オブジェクトリファレンス](varReference) [:pencil:](varReference/_edit)
+* [ID一覧](idReferenceIndex) [:pencil:](idReferenceIndex/_edit)  
+* [オブジェクト一覧](objectReferenceIndex) [:pencil:](objectReferenceIndex/_edit)  
+* [オブジェクト構成・ボタン](DOM) [:pencil:](DOM/_edit)  
+* [カスタムjs(スキンjs)による処理割込み](AboutCustomJs) [:pencil:](AboutCustomJs/_edit)  
+* [ローカルストレージ仕様](LocalStorage) [:pencil:](LocalStorage/_edit)  
 * [主要オブジェクトのプロパティ](objectMainRef) [:pencil:](objectMainRef/_edit)
-* [ver2.1.0への移行について](for_ver2.1.0) [:pencil:](for_ver2.1.0/_edit)
+* [オブジェクトリファレンス](varReference) [:pencil:](varReference/_edit)
 
 ## Tips
 * [XXXX-tipsテンプレート](tips-XXXX-template) [:pencil:](tips-XXXX-template/_edit)
@@ -37,11 +41,3 @@
 
 ## For Developers
 * [ブランチポリシー](BranchesPolicy) [:pencil:](BranchesPolicy/_edit)
-
-## Others
-
-* [ID一覧](idReferenceIndex) [:pencil:](idReferenceIndex/_edit)  
-* [オブジェクト一覧](objectReferenceIndex) [:pencil:](objectReferenceIndex/_edit)  
-* [オブジェクト構成・ボタン](DOM) [:pencil:](DOM/_edit)  
-* [カスタムjs(スキンjs)による処理割込み](AboutCustomJs) [:pencil:](AboutCustomJs/_edit)  
-* [ローカルストレージ仕様](LocalStorage) [:pencil:](LocalStorage/_edit)  
