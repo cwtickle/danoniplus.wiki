@@ -47,7 +47,7 @@
 ### 💡 Feature Updates
 - [v14.5.0](../releases/tag/v14.5.0) / [v14.4.0](../releases/tag/v14.4.0) / [**v14.3.4**](../releases/tag/v14.3.4) / [v14.2.0](../releases/tag/v14.2.0) / [v14.1.0](../releases/tag/v14.1.0) / [**v14.0.2**](../releases/tag/v14.0.2)
 
-## 📔 Documentation
+### 📔 Documentation
 - 譜面ヘッダー仕様 ( [displayUse](dos-h0057-displayUse) / [displayChainOFF](dos-h0064-displayChainOFF) / [difSelectorUse](dos-h0051-difSelectorUse) )
 - [グラデーション仕様](dos-c0001-gradation)
 - [譜面データにおける特殊文字の取り扱い](SpecialCharacters)
