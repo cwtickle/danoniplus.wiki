@@ -20,8 +20,8 @@
 
 ### 📔 Documentation
 - [キーの仕様について](keys)
-- [譜面データによる画面効果](dos_effect)
 - [ソースの構成](AboutSource)
+- [共通設定ファイル仕様](dos_setting)
 - 譜面ヘッダー仕様 ( [jdgPosReset](dos-h0065-jdgPosReset) / [commentVal](dos-h0066-commentVal) / [commentAutoBr](dos-h0067-commentAutoBr) / [commentExternal](dos-h0068-commentExternal) / [wordAutoReverse](dos-h0069-wordAutoReverse) )
 - 譜面データによる画面効果 ( [speed/boost_data](dos-e0001-speedData) / [acolor/color_data](dos-e0002-colorData) / [word_data](dos-e0003-wordData) / [back/mask_data](dos-e0004-animationData) )
 - [譜面データにおける特殊文字の取り扱い](SpecialCharacters)
@@ -48,8 +48,9 @@
 - [v14.5.0](../releases/tag/v14.5.0) / [v14.4.0](../releases/tag/v14.4.0) / [**v14.3.4**](../releases/tag/v14.3.4) / [v14.2.0](../releases/tag/v14.2.0) / [v14.1.0](../releases/tag/v14.1.0) / [**v14.0.2**](../releases/tag/v14.0.2)
 
 ### 📔 Documentation
-- 譜面ヘッダー仕様 ( [displayUse](dos-h0057-displayUse) / [displayChainOFF](dos-h0064-displayChainOFF) / [difSelectorUse](dos-h0051-difSelectorUse) )
+- [共通設定ファイル仕様](dos_setting)
 - [グラデーション仕様](dos-c0001-gradation)
+- 譜面ヘッダー仕様 ( [displayUse](dos-h0057-displayUse) / [displayChainOFF](dos-h0064-displayChainOFF) / [difSelectorUse](dos-h0051-difSelectorUse) )
 - [譜面データにおける特殊文字の取り扱い](SpecialCharacters)
 
 ## ⭐️ v13
@@ -70,8 +71,10 @@
 - [v13.6.0](../releases/tag/v13.6.0) / [v13.5.1](../releases/tag/v13.5.1) / [**v13.4.0**](../releases/tag/v13.4.0) / [v13.3.1](../releases/tag/v13.3.1) / [**v13.2.0**](../releases/tag/v13.2.0) / [v13.1.1](../releases/tag/v13.1.1) / [**v13.0.0**](../releases/tag/v13.0.0)
 
 ### 📔 Documentation
-- 譜面ヘッダー仕様 ( [setColor](dos-h0003-setColor) / [frzColor](dos-h0004-frzColor) / [setShadowColor](dos-h0041-setShadowColor) / [frzShadowColor](dos-h0062-frzShadowColor) / [defaultFrzColorUse](dos-h0063-defaultFrzColorUse) / [displayUse](dos-h0057-displayUse) / [startFrame](dos-h0005-startFrame) / [fadeFrame](dos-h0008-fadeFrame) / [endFrame](dos-h0007-endFrame) )
 - [ゲーム画面の説明](AboutGameSystem)
+- [共通設定ファイル仕様](dos_setting)
+- 譜面ヘッダー仕様 ( [setColor](dos-h0003-setColor) / [frzColor](dos-h0004-frzColor) / [setShadowColor](dos-h0041-setShadowColor) / [frzShadowColor](dos-h0062-frzShadowColor) / [defaultFrzColorUse](dos-h0063-defaultFrzColorUse) / [displayUse](dos-h0057-displayUse) / [startFrame](dos-h0005-startFrame) / [fadeFrame](dos-h0008-fadeFrame) / [endFrame](dos-h0007-endFrame) )
+
 
 ## ⭐️ v12
 - 矢印色、フリーズアロー色の**グラデーション**を実装
@@ -86,10 +89,10 @@
 - [**v12.3.0**](../releases/tag/v12.3.0) / [v12.2.0](../releases/tag/v12.2.0) / [v12.1.0](../releases/tag/v12.1.0) / [**v12.0.0**](../releases/tag/v12.0.0)
 
 ### 📔 Documentation
+- [キーの仕様について](keys)
 - [グラデーション仕様](dos-c0001-gradation)
 - 譜面ヘッダー仕様 ( [setColor](dos-h0003-setColor) / [frzColor](dos-h0004-frzColor) / [titlegrd / titlearrowgrd](dos-h0032-titlegrd) / [defaultColorgrd](dos-h0061-defaultColorgrd) )
 - 譜面データによる画面効果 ( [acolor/color_data](dos-e0002-colorData) )
-- [キーの仕様について](keys)
 - [ローカルでのプレイ方法](HowToLocalPlay)
 
 ## ⭐️ v11
@@ -131,6 +134,7 @@
 - [更新情報 (UpdateInfo-v10)](UpdateInfo-v10)
 - [アップグレードガイド](MigrationGuide)
 - [ソースの構成](AboutSource)
+- [共通設定ファイル仕様](dos_setting)
 - 譜面ヘッダー仕様 ( [musicUrl](dos-h0011-musicUrl) / [customjs](dos-h0019-customjs) / [skinType](dos-h0054-skinType) / [settingType](dos-h0056-settingType) / [autoPreload](dos-h0055-autoPreload) / [scrollUse](dos-h0035-settingUse) )
 - 譜面データによる画面効果 ( [word_data](dos-e0003-wordData) / [back_data / mask_data](dos-e0004-animationData) )
 
@@ -144,6 +148,7 @@
 - [v9.4.2](../releases/tag/v9.4.2) / [**v9.4.0**](../releases/tag/v9.4.0) / [v9.3.0](../releases/tag/v9.3.0) / [v9.2.0](../releases/tag/v9.2.0) / [v9.1.0](../releases/tag/v9.1.0) / [**v9.0.0**](../releases/tag/v9.0.0)
 
 ### 📔 Documentation
+- [共通設定ファイル仕様](dos_setting)
 - 譜面ヘッダー仕様 ( [appearanceUse](dos-h0035-settingUse) / [readyDelayFrame](dos-h0052-readyDelayFrame) / [customGauge](dos-h0053-customGauge) / [gaugeX](dos-h0022-gaugeX) )
 - 譜面データによる画面効果 ( [back_data / mask_data](dos-e0004-animationData) / [word_data](dos-e0003-wordData) )
 
@@ -164,8 +169,8 @@
 
 ### 📔 Documentation
 - [譜面の作成概要](HowToMake)
-- 譜面データによる画面効果 ( [back_data / mask_data](dos-e0004-animationData) / [speed_data/change / boost_data](dos-e0001-speedData) )
 - 譜面ヘッダー仕様 ( [musicTitle](dos-h0001-musicTitle) / [difData](dos-h0002-difData) / [fadeFrame](dos-h0008-fadeFrame) / [stepYR](dos-h0049-stepYR) / [makerView](dos-h0050-makerView) / [difSelectorUse](dos-h0051-difSelectorUse) )
+- 譜面データによる画面効果 ( [back_data / mask_data](dos-e0004-animationData) / [speed_data/change / boost_data](dos-e0001-speedData) )
 - [ローカルストレージ仕様](LocalStorage)
 
 ## ⭐️ v7
@@ -186,8 +191,8 @@
 - [**v7.9.0**](../releases/tag/v7.9.0) / [v7.8.1](../releases/tag/v7.8.1) / [**v7.8.0**](../releases/tag/v7.8.0) / [**v7.7.0**](../releases/tag/v7.7.0) /  [v7.6.0](../releases/tag/v7.6.0) / [**v7.5.0**](../releases/tag/v7.5.0) / [v7.4.0](../releases/tag/v7.4.0) / [**v7.3.0**](../releases/tag/v7.3.0) / [v7.1.0](../releases/tag/v7.1.0) / [**v7.0.0**](../releases/tag/v7.0.0)
 
 ### 📔 Documentation
-- 譜面データによる画面効果 ( [矢印・フリーズアローモーション](dos-e0005-motionData) / [back_data / mask_data](dos-e0004-animationData) )
 - 譜面ヘッダー仕様 ( [colorDataType](dos-h0046-colorDataType) / [colorCdPaddingUse](dos-h0047-colorCdPaddingUse) / [resultMotionSet](dos-h0048-resultMotionSet) )
+- 譜面データによる画面効果 ( [矢印・フリーズアローモーション](dos-e0005-motionData) / [back_data / mask_data](dos-e0004-animationData) )
 
 ## ⭐️ v6
 - **ダミー**矢印・フリーズアロー機能の実装
@@ -224,9 +229,10 @@
 - [**v5.12.0**](../releases/tag/v5.12.0) / [v5.11.0](../releases/tag/v5.11.0) / [**v5.10.0**](../releases/tag/v5.10.0) / [v5.9.0](../releases/tag/v5.9.0) /  [**v5.8.0**](../releases/tag/v5.8.0) / [v5.7.0](../releases/tag/v5.7.0) / [**v5.6.6**](../releases/tag/v5.6.6) / [v5.6.0](../releases/tag/v5.6.0) / [**v5.4.0**](../releases/tag/v5.4.0) / [v5.2.0](../releases/tag/v5.2.0) / [**v5.1.0**](../releases/tag/v5.1.0) / [v5.0.0](../releases/tag/v5.0.0)
 
 ### 📔 Documentation
+- [キーの仕様について](keys)
+- [共通設定ファイル仕様](dos_setting)
 - 譜面ヘッダー仕様 ( [titlegrd](dos-h0032-titlegrd) / [minSpeed](dos-h0015-minSpeed) / [maxSpeed](dos-h0016-maxSpeed) / [frzStartjdgUse](dos-h0037-frzStartjdgUse) / [frzAttempt](dos-h0038-frzAttempt) / [keyRetry](dos-h0039-keyRetry) / [keyTitleBack](dos-h0040-keyTitleBack) )
 - 譜面データによる画面効果 ( [word_data](dos-e0003-wordData) )
-- [キーの仕様について](keys)
 
 ## ⭐️ v4
 - 譜面別の**複数曲読込**に対応
@@ -240,9 +246,9 @@
 - [**v4.10.0**](../releases/tag/v4.10.0) / [**v4.8.0**](../releases/tag/v4.8.0) / [v4.7.0](../releases/tag/v4.7.0) / [**v4.6.0**](../releases/tag/v4.6.0) /  [**v4.4.0**](../releases/tag/v4.4.0) / [v4.3.0](../releases/tag/v4.3.0) / [**v4.2.0**](../releases/tag/v4.2.0) / [v4.1.0](../releases/tag/v4.1.0) / [**v4.0.0**](../releases/tag/v4.0.0)
 
 ### 📔 Documentation
-- [ローカルストレージ仕様](LocalStorage)
 - 譜面ヘッダー仕様 ( [musicUrl](dos-h0011-musicUrl) / [musicNo](dos-h0012-musicNo) / [transKeyUse](dos-h0024-transKeyUse) )
 - 譜面データによる画面効果 ( [mask_data / backtitle_data](dos-e0004-animationData) )
+- [ローカルストレージ仕様](LocalStorage)
 
 ## ⭐️ v3
 - 製作者別設定ファイルを追加
@@ -258,6 +264,7 @@
 
 ### 📔 Documentation
 - [ソースの構成](AboutSource)
+- [共通設定ファイル仕様](dos_setting)
 - 譜面ヘッダー仕様 ( [motionUse / shuffleUse / autoPlayUse / gaugeUse](dos-h0035-settingUse) /   
 [musicTitle](dos-h0001-musicTitle) / [titlesize](dos-h0030-titlesize) /  [titlelineheight](dos-h0034-titlelineheight) / 
 [startFrame](dos-h0005-startFrame) )
@@ -275,8 +282,8 @@
 - [v2.9.0](../releases/tag/v2.9.0) / [**v2.8.0**](../releases/tag/v2.8.0) / [v2.7.0](../releases/tag/v2.7.0) / [v2.6.0](../releases/tag/v2.6.0) /  [v2.5.0](../releases/tag/v2.5.0) / [**v2.3.0**](../releases/tag/v2.3.0) / [**v2.2.0**](../releases/tag/v2.2.0) / [**v2.1.0**](../releases/tag/v2.1.0) / [v2.0.0](../releases/tag/v2.0.0)
 
 ### 📔 Documentation
-- 譜面ヘッダー仕様 ( [adjustment](dos-h0009-adjustment) / [playbackRate](dos-h0010-playbackRate) )
 - [譜面の作成概要](HowToMake)
+- 譜面ヘッダー仕様 ( [adjustment](dos-h0009-adjustment) / [playbackRate](dos-h0010-playbackRate) )
 
 ## ⭐️ v1
 - **Gauge**オプションの実装
