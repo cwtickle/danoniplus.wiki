@@ -14,6 +14,7 @@
 |ローカルプレイ|:heavy_check_mark:|:heavy_check_mark:|
 |使用可能音源|:heavy_check_mark:<br>mp3, wav, ogg|:warning:<br>mp3のみ|
 |画面最小サイズ|500px x 500px<br>(設定にて変更可)|500px x 400px<br>(設定にて変更可)|
+|キーコンフィグ|:heavy_check_mark:|:heavy_check_mark:|
 
 ## 譜面データ
 - 従来のエディターはほぼそのまま使えます。
@@ -109,6 +110,7 @@
 |----|----|----|
 |代替キー|:heavy_check_mark:<br>(設定で拡張可)|:heavy_check_mark:<br>(設定で拡張不可)|
 |キーコンフィグパターン|:heavy_check_mark:<br>(設定で拡張可)|:heavy_check_mark:<br>(設定で拡張不可)|
+|別キーモード|:heavy_check_mark:|:x:|
 
 ## オプション
 
