@@ -16,6 +16,8 @@
 |画面最小サイズ|500px x 500px<br>(設定にて変更可)|500px x 400px<br>(設定にて変更可)|
 
 ## 譜面データ
+- 従来のエディターはほぼそのまま使えます。
+- Flash非使用のエディターとして「[Dancing☆Onigiri エディター(CW Edition 対応)](https://github.com/superkuppabros/danoni-editor)」が開発されています。
 
 |項目|CW Edition<br>(GitHub)|Flash ver 5.34x<br>(おにぎり☆ぼっくす)|
 |----|----|----|
@@ -27,6 +29,7 @@
 ## 譜面ヘッダー
 - CW Editionの場合、下記の他に数多くの設定が可能です。  
 詳細は「[譜面ヘッダー仕様](dos_header)」をご覧ください。
+- 移行ツールとして「[Dancing☆Onigiri Chart Converter](https://github.com/cwtickle/danoniplus-converter)」があります。
 
 |項目|CW Edition<br>(GitHub)|Flash ver 5.34x<br>(おにぎり☆ぼっくす)|
 |----|----|----|
