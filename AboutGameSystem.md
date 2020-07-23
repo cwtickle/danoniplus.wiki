@@ -173,8 +173,7 @@ High score is not saved if you start from the middle.)
 (Set the transparency of the judgment character, the number of combos, Fast and Slow, and the border line display of "Hidden+" and "Sudden+".)
 
 ## Keyconfig / キーコンフィグ（矢印に対応するキーの割り当て）
-- 画面が表示されている間に対応するキーを押すことで、  
-割り当てるキーを変えることができます。  
+- 画面が表示されている間に対応するキーを押すことで、割り当てるキーを変えることができます。  
 変更されたキーは「黄色」で表示されます。  
 - また、設定画面で「Data Save」を「ON」にしていれば、  
 次回以降、設定したキーコンフィグをパターンとして丸ごと保存します。  
@@ -200,13 +199,19 @@ In this case, you can change it by setting "ConfigType" on the top left to "Repl
 矢印色の配色パターンを変更できます。  
 (You can change the color scheme of the arrow color.)
 
-### PtnChange (KeyConfigパターン変更)
+### KeyConfigパターン変更 (<< >> ボタン)
 キーコンフィグの配列パターンを変更します。  
 「前回のキーコンフィグパターン」→「パターン1」(→「パターン2」→・・・)  
 の順に切り替わります。  
 (Change the array pattern of key configuration.
 "Previous key configuration pattern" → "pattern 1" (→ "pattern 2" → ...)
 It changes in order of.)
+
+#### 別キーモード (TransKey Mode)
+キーによっては、形状の似ている別のキーで遊ぶことができます。  
+ただし、正規の譜面では無い遊び方のため、キーコンフィグやハイスコアは保存されません。  
+(Depending on the key, you can play with another key that has a similar shape.  
+However, the key config and high score will not be saved because it is not a regular music.)
 
 ### Reset (KeyConfigのリセット)
 キーコンフィグのキー配列をデフォルトのキーパターンに戻します。  
