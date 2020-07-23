@@ -80,6 +80,21 @@
 |楽曲フェードアウト|:heavy_check_mark:|:x:|
 |曲中ショートカット|:heavy_check_mark:|:heavy_check_mark:|
 
+## プレイ画面
+
+|項目|CW Edition<br>(GitHub)|Flash ver 5.34x<br>(おにぎり☆ぼっくす)|
+|----|----|----|
+|矢印・おにぎりのサイズ|すべて等幅|おにぎりのみ横長|
+|おにぎりのシャウト|:x:|:heavy_check_mark:|
+|現在の判定数表示|:heavy_check_mark:|:heavy_check_mark:|
+|矢印を押したときの<br>判定に応じた色変更|:heavy_check_mark:|:heavy_check_mark:|
+|現在のスコア・ランク表示|:x:|:heavy_check_mark:|
+|クレジット表示|:heavy_check_mark:|:heavy_check_mark:|
+|経過時間・プレイ時間表示|:heavy_check_mark:|:heavy_check_mark:|
+|経過時間表示バー|:x:|:heavy_check_mark:|
+|ライフ数値|:heavy_check_mark:|:x:|
+|Fast/Slowの差分フレーム数|:heavy_check_mark:|:x:|
+
 ## 作成・プレイ可能なキー数
 
 |項目|CW Edition<br>(GitHub)|Flash ver 5.34x<br>(おにぎり☆ぼっくす)|
@@ -133,3 +148,14 @@
 |プレイ・クリア回数|:x:|:heavy_check_mark:|
 |リバース設定(キー毎)|:heavy_check_mark:|:x:|
 |キーコンフィグ(キー毎)|:heavy_check_mark:|:x:|
+
+## 結果画面
+
+|項目|CW Edition<br>(GitHub)|Flash ver 5.34x<br>(おにぎり☆ぼっくす)|
+|----|----|----|
+|結果判定数表示|:heavy_check_mark:|:heavy_check_mark:|
+|オプション利用状況表示|:heavy_check_mark:|:heavy_check_mark:|
+|ハイスコア表示|:heavy_check_mark:|:heavy_check_mark:|
+|ハイスコア差分表示|:heavy_check_mark:|:x:|
+|リザルトコピー|:heavy_check_mark:<br>(Tweet画面)|:heavy_check_mark:<br>(掲示板/Tweet)|
+|リトライ|:heavy_check_mark:|:heavy_check_mark:|
