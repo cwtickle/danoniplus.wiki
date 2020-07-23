@@ -95,6 +95,8 @@
 |経過時間表示バー|:x:|:heavy_check_mark:|
 |ライフ数値|:heavy_check_mark:|:x:|
 |Fast/Slowの差分フレーム数|:heavy_check_mark:|:x:|
+|ストップ時のキー操作|:heavy_check_mark:|:x:|
+|フリーズアローを離したときの<br>猶予フレーム|:heavy_check_mark:|:heavy_check_mark:|
 
 ## 作成・プレイ可能なキー数
 
