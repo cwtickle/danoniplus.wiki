@@ -54,6 +54,8 @@
 |ダミーフリーズアロー|:heavy_check_mark:|:x:|
 
 ## 譜面効果
+- CW Editionの場合、従来のFlash版の仕様に加えて拡張仕様があります。  
+詳細は「[譜面データによる画面効果](dos_effect)」をご覧ください。
 
 |項目|CW Edition<br>(GitHub)|Flash ver 5.34x<br>(おにぎり☆ぼっくす)|
 |----|----|----|
