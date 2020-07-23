@@ -224,6 +224,8 @@ However, the key config and high score will not be saved because it is not a reg
 
 ![31game-main1](./wiki/31game-main1.png)
 
+![howtoplay2](./wiki/howtoplay2.png)
+
 ![32game-main2](./wiki/32game-main2.png)
 
 ## Result / 結果画面
