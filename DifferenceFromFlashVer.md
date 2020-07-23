@@ -8,7 +8,7 @@
 
 |項目|CW Edition<br>(GitHub)|Flash ver 5.34x<br>(おにぎり☆ぼっくす)|
 |----|----|----|
-|動作環境|:heavy_check_mark:<br>Windows, MacOS, <br>Android, iOS<br>(モバイルはキーボードが<br>使用できる場合に限る)|:warning:<br>Windowsのみ|
+|動作環境|:heavy_check_mark:<br>Windows, MacOS, <br>Android, iOS (iPadOS)<br>(モバイルはキーボードが<br>使用できる場合に限る)|:warning:<br>Windowsのみ|
 |動作ブラウザ|:warning:<br>Chrome, MS Edge, Vivaldi<br>(Blink系)|:warning:<br>IE, Chrome, <br>MS Edge, Vivaldi|
 |開発環境|:heavy_check_mark:<br>Windows, MacOS|:warning:<br>Windowsのみ|
 |ローカルプレイ|:heavy_check_mark:|:heavy_check_mark:|
