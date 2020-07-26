@@ -66,6 +66,17 @@
   - gaugeSprite
     - lblGauge
     - lblGauge2
+       - gaugeDivCover
+         - lblGaugeDivTable - ゲージ詳細画面ヘッダー
+           - lblGaugeStart
+           - lblGaugeBorder
+           - lblGaugeRecovery
+           - lblGaugeDamage
+         - dataGaugeDivTable - ゲージ詳細画面数値部分
+           - dataGaugeStart
+           - dataGaugeBorder
+           - dataGaugeRecovery
+           - dataGaugeDamage
     - lnkGauge
     - lnkGaugeR
     - lnkGaugeL
