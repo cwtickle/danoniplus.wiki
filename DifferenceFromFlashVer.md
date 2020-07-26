@@ -12,6 +12,7 @@
 |動作ブラウザ|:warning:<br>Chrome, MS Edge, Vivaldi<br>(Blink系)|:warning:<br>IE, Chrome, <br>MS Edge, Vivaldi|
 |開発環境|:heavy_check_mark:<br>Windows, MacOS|:warning:<br>Windowsのみ|
 |開発言語|JavaScript (ES6), CSS 3|ActionScript 1.0|
+|開発ツール|テキストエディター<br>(Visual Studio Code 他)|ParaFla!|
 |ローカルプレイ|:heavy_check_mark:|:heavy_check_mark:|
 |使用可能音源|:heavy_check_mark:<br>mp3, wav, ogg|:warning:<br>mp3のみ|
 |画面最小サイズ|500px x 500px<br>(設定にて変更可)|500px x 400px<br>(設定にて変更可)|
