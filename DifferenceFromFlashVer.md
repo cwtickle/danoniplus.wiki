@@ -125,14 +125,16 @@
 |項目|CW Edition<br>(GitHub)|Flash ver 5.34x<br>(おにぎり☆ぼっくす)|
 |----|----|----|
 |難易度選択 (Difficulty)|:heavy_check_mark:|:heavy_check_mark:|
+|譜面一覧選択、ランダム選択|:heavy_check_mark:|:x:|
+|キー別譜面フィルター|:heavy_check_mark:|:x:|
 |速度変更 (Speed)|:heavy_check_mark:|:heavy_check_mark:|
 |速度モーション変更 (Motion)|:heavy_check_mark:|:heavy_check_mark:|
 |ステップエリア変更 (StepArea)|:warning:<br>(Flatのみ)|:heavy_check_mark:|
 |リバース (Reverse)|:heavy_check_mark:|:heavy_check_mark:|
 |スクロール拡張 (Scroll)|:heavy_check_mark:|:heavy_check_mark:|
-|画面内の非表示化 (Dark)|:heavy_check_mark:|:heavy_check_mark:|
+|画面内の非表示化 (Dark)|:heavy_check_mark:<br>(複数個別指定可)|:warning:<br>(パターン指定のみ)|
 |矢印の一部非表示化 (Appearance)|:heavy_check_mark:|:heavy_check_mark:|
-|ライフゲージの設定 (Gauge)|:heavy_check_mark:<br>(独自ゲージ設定可)|:heavy_check_mark:<br>(ゲージ設定固定)|
+|ライフゲージの設定 (Gauge)|:heavy_check_mark:<br>(独自ゲージ設定可)|:warning:<br>(ゲージ設定固定)|
 |オートプレイ (AutoMode)|:heavy_check_mark:|:heavy_check_mark:|
 |ミラー、ランダム (Shuffle)|:heavy_check_mark:|:heavy_check_mark:|
 |判定位置の設定 (JudgePos)|:x:|:heavy_check_mark:|
