@@ -77,6 +77,7 @@
 |歌詞表示の<br>フェードイン・アウト|:heavy_check_mark:|:x:|
 |歌詞表示の<br>表示位置変更|:heavy_check_mark:|:x:|
 |歌詞表示の<br>フォント変更|:heavy_check_mark:|:x:|
+|背景、マスク表示|:heavy_check_mark:<br>(譜面データ形式で指定)|:warning:<br>(Parafla!にて独自カスタマイズ)|
 
 ## プレイ中の設定
 
@@ -156,9 +157,10 @@
 |速度変化状況|:heavy_check_mark:<br>(グラフで表示)|:warning:<br>(最大/最小のみ表示)|
 |速度変化数|:heavy_check_mark:|:x:|
 |譜面密度分布|:heavy_check_mark:|:x:|
-|矢印数|:heavy_check_mark:|:x:|
-|フリーズアロー数|:heavy_check_mark:|:x:|
 |APM|:heavy_check_mark:|:x:|
+|プレイ時間|:heavy_check_mark:|:x:|
+|総矢印数|:heavy_check_mark:|:x:|
+|総フリーズアロー数|:heavy_check_mark:|:x:|
 |譜面レベル表示|:heavy_check_mark:|:x:|
 |レーン別矢印数|:heavy_check_mark:|:x:|
 |3つ押し箇所表示|:heavy_check_mark:|:x:|
