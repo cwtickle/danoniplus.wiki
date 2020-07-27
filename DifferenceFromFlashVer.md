@@ -149,6 +149,20 @@
 |フェードイン|:heavy_check_mark:|:heavy_check_mark:|
 |音量調整|:heavy_check_mark:|:heavy_check_mark:|
 
+## 譜面情報表示
+
+|項目|CW Edition<br>(GitHub)|Flash ver 5.34x<br>(おにぎり☆ぼっくす)|
+|----|----|----|
+|速度変化状況|:heavy_check_mark:<br>(グラフで表示)|:warning:<br>(最大/最小のみ表示)|
+|速度変化数|:heavy_check_mark:|:x:|
+|譜面密度分布|:heavy_check_mark:|:x:|
+|矢印数|:heavy_check_mark:|:x:|
+|フリーズアロー数|:heavy_check_mark:|:x:|
+|APM|:heavy_check_mark:|:x:|
+|譜面レベル表示|:heavy_check_mark:|:x:|
+|レーン別矢印数|:heavy_check_mark:|:x:|
+|3つ押し箇所表示|:heavy_check_mark:|:x:|
+
 ## ローカルデータ保存
 
 |項目|CW Edition<br>(GitHub)|Flash ver 5.34x<br>(おにぎり☆ぼっくす)|
