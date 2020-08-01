@@ -1,5 +1,5 @@
 # Flash版との機能差異について
-- Dancing☆Onigiri (CW Edition)では基本的にFlash(ParaFla)版の仕様に準拠していますが、  
+- Dancing☆Onigiri (CW Edition)では基本的にParaFla!版の仕様に準拠していますが、  
 細かい点が従来と異なります。
 
 - :heavy_check_mark: 対応 / :warning: 一部対応 / :x: 未対応 / :heavy_minus_sign: 対象外(仕組み無し)
