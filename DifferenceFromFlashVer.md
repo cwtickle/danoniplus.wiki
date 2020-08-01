@@ -36,19 +36,19 @@
 
 |項目|CW Edition<br>(GitHub)|Flash ver 5.34x<br>(おにぎり☆ぼっくす)|Flash MX ver2<br>(気まぐれな場所)|
 |----|----|----|----|
-|musicTitle (曲名、アーティスト情報)|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|
-|difData (譜面初期設定)|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|
-|difStep (difDataの旧形式。キー数)|:x:<br>(変換ツールあり)|:heavy_check_mark:|:heavy_minus_sign:|
-|difName (difDataの旧形式。譜面名)|:x:<br>(変換ツールあり)|:heavy_check_mark:|:heavy_minus_sign:|
-|speedlock (difDataの旧形式。初期速度)|:x:<br>(変換ツールあり)|:heavy_check_mark:|:heavy_minus_sign:|
-|setColor (矢印色設定)|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|
-|frzColor (フリーズアロー色設定)|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|
-|startFrame (楽曲フェードイン開始フレーム)|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|
-|fadeFrame (楽曲フェードアウト開始フレーム)|:heavy_check_mark:|:x:|:heavy_minus_sign:|
-|endFrame (楽曲終了フレーム)|:heavy_check_mark:|:x:|:heavy_minus_sign:|
-|musicUrl (楽曲ファイルの名前)|:heavy_check_mark:|(ParaFla直指定)|:heavy_minus_sign:|
-|tuning (製作者情報)|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|
-|TwitURL (ツイッター用短縮リンク)|(自動付与)|:heavy_check_mark:|:heavy_minus_sign:|
+|musicTitle<br>(曲名、アーティスト情報)|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|
+|difData<br>(譜面初期設定)|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|
+|difStep<br>(difDataの旧形式。キー数)|:x:<br>(変換ツールあり)|:heavy_check_mark:|:heavy_minus_sign:|
+|difName<br>(difDataの旧形式。譜面名)|:x:<br>(変換ツールあり)|:heavy_check_mark:|:heavy_minus_sign:|
+|speedlock<br>(difDataの旧形式。初期速度)|:x:<br>(変換ツールあり)|:heavy_check_mark:|:heavy_minus_sign:|
+|setColor<br>(矢印色設定)|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|
+|frzColor<br>(フリーズアロー色設定)|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|
+|startFrame<br>(楽曲フェードイン開始フレーム)|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|
+|fadeFrame<br>(楽曲フェードアウト開始フレーム)|:heavy_check_mark:|:x:|:heavy_minus_sign:|
+|endFrame<br>(楽曲終了フレーム)|:heavy_check_mark:|:x:|:heavy_minus_sign:|
+|musicUrl<br>(楽曲ファイルの名前)|:heavy_check_mark:|(ParaFla直指定)|:heavy_minus_sign:|
+|tuning<br>(製作者情報)|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|
+|TwitURL<br>(ツイッター用短縮リンク)|(自動付与)|:heavy_check_mark:|:heavy_minus_sign:|
 
 ## オブジェクトの種類
 
