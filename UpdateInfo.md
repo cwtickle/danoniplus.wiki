@@ -14,9 +14,10 @@
 - Reverse時に条件付きで**歌詞を上下逆**の位置に表示するよう変更
 - 歌詞表示で**フォントサイズが変更**できる構文を追加
 - 7, 11, 11L, 11Wkeyにおいて12keyモードを実装 
+- Winキー+Shiftキーでキーコンが反応しないように処理を見直し
 
 ### 💡 Feature Updates
-- [v15.6.0](../releases/tag/v15.6.0) / [v15.5.0](../releases/tag/v15.5.0) / [v15.4.0](../releases/tag/v15.4.0) / [v15.3.0](../releases/tag/v15.3.0) / [**v15.2.0**](../releases/tag/v15.2.0) / [**v15.1.0**](../releases/tag/v15.1.0) / [**v15.0.0**](../releases/tag/v15.0.0)
+- [v15.7.0](../releases/tag/v15.7.0) / [v15.6.0](../releases/tag/v15.6.0) / [v15.5.0](../releases/tag/v15.5.0) / [v15.4.0](../releases/tag/v15.4.0) / [v15.3.0](../releases/tag/v15.3.0) / [**v15.2.0**](../releases/tag/v15.2.0) / [**v15.1.0**](../releases/tag/v15.1.0) / [**v15.0.0**](../releases/tag/v15.0.0)
 
 ### 📔 Documentation
 - [キーの仕様について](keys)
