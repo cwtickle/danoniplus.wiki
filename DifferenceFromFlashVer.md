@@ -2,7 +2,7 @@
 - Dancing☆Onigiri (CW Edition)では基本的にFlash(ParaFla)版の仕様に準拠していますが、  
 細かい点が従来と異なります。
 
-- :heavy_check_mark: 対応 / :warning: 一部対応 / :x: 未対応 / :heavy_minus_sign: 対象外
+- :heavy_check_mark: 対応 / :warning: 一部対応 / :x: 未対応 / :heavy_minus_sign: 対象外(仕組み無し)
 
 ## 動作環境
 
@@ -36,19 +36,19 @@
 
 |項目|CW Edition<br>(GitHub)|Flash ver 5.34x<br>(おにぎり☆ぼっくす)|Flash MX ver2<br>(気まぐれな場所)|
 |----|----|----|----|
-|musicTitle (曲名、アーティスト情報)|:heavy_check_mark:|:heavy_check_mark:|:x:|
-|difData (譜面初期設定)|:heavy_check_mark:|:heavy_check_mark:|:x:|
-|difStep (difDataの旧形式。キー数)|:x:<br>(変換ツールあり)|:heavy_check_mark:|:x:|
-|difName (difDataの旧形式。譜面名)|:x:<br>(変換ツールあり)|:heavy_check_mark:|:x:|
-|speedlock (difDataの旧形式。初期速度)|:x:<br>(変換ツールあり)|:heavy_check_mark:|:x:|
-|setColor (矢印色設定)|:heavy_check_mark:|:heavy_check_mark:|:x:|
-|frzColor (フリーズアロー色設定)|:heavy_check_mark:|:heavy_check_mark:|:x:|
-|startFrame (楽曲フェードイン開始フレーム)|:heavy_check_mark:|:heavy_check_mark:|:x:|
-|fadeFrame (楽曲フェードアウト開始フレーム)|:heavy_check_mark:|:x:|:x:|
-|endFrame (楽曲終了フレーム)|:heavy_check_mark:|:x:|:x:|
-|musicUrl (楽曲ファイルの名前)|:heavy_check_mark:|(ParaFla直指定)|:x:|
-|tuning (製作者情報)|:heavy_check_mark:|:heavy_check_mark:|:x:|
-|TwitURL (ツイッター用短縮リンク)|(自動付与)|:heavy_check_mark:|:x:|
+|musicTitle (曲名、アーティスト情報)|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|
+|difData (譜面初期設定)|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|
+|difStep (difDataの旧形式。キー数)|:x:<br>(変換ツールあり)|:heavy_check_mark:|:heavy_minus_sign:|
+|difName (difDataの旧形式。譜面名)|:x:<br>(変換ツールあり)|:heavy_check_mark:|:heavy_minus_sign:|
+|speedlock (difDataの旧形式。初期速度)|:x:<br>(変換ツールあり)|:heavy_check_mark:|:heavy_minus_sign:|
+|setColor (矢印色設定)|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|
+|frzColor (フリーズアロー色設定)|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|
+|startFrame (楽曲フェードイン開始フレーム)|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|
+|fadeFrame (楽曲フェードアウト開始フレーム)|:heavy_check_mark:|:x:|:heavy_minus_sign:|
+|endFrame (楽曲終了フレーム)|:heavy_check_mark:|:x:|:heavy_minus_sign:|
+|musicUrl (楽曲ファイルの名前)|:heavy_check_mark:|(ParaFla直指定)|:heavy_minus_sign:|
+|tuning (製作者情報)|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|
+|TwitURL (ツイッター用短縮リンク)|(自動付与)|:heavy_check_mark:|:heavy_minus_sign:|
 
 ## オブジェクトの種類
 
