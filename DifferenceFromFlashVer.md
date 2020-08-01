@@ -183,7 +183,7 @@
 |----|----|----|----|
 |結果判定数表示|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |オプション利用状況表示|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
-|ハイスコア表示|:heavy_check_mark:|:heavy_check_mark:|:x:|
-|ハイスコア差分表示|:heavy_check_mark:|:x:|:x:|
+|ハイスコア表示|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|
+|ハイスコア差分表示|:heavy_check_mark:|:x:|:heavy_minus_sign:|
 |リザルトコピー|:heavy_check_mark:<br>(Tweet画面)|:heavy_check_mark:<br>(掲示板/Tweet)|:x:|
 |リトライ|:heavy_check_mark:|:heavy_check_mark:|:x:|
