@@ -22,7 +22,7 @@
 - 従来のエディターはほぼそのまま使えます。
 - Flash非使用のエディターとして「[Dancing☆Onigiri エディター(CW Edition 対応)](https://github.com/superkuppabros/danoni-editor)」が開発されています。
 
-|項目|CW Edition<br>(GitHub)|Flash ver 5.34x<br>(おにぎり☆ぼっくす)|Flash MX ver2<br>(気まぐれな場所)|
+|項目|CW Edition<br>(GitHub)|ParaFla! ver 5.34x<br>(おにぎり☆ぼっくす)|Flash MX ver2<br>(気まぐれな場所)|
 |----|----|----|----|
 |記載場所|htmlファイル直指定<br>もしくは<br>テキストファイル|テキストファイル|テキストファイル|
 |譜面ファイルの分離|:heavy_check_mark:|:heavy_check_mark:|:x:|
@@ -34,7 +34,7 @@
 詳細は「[譜面ヘッダー仕様](dos_header)」をご覧ください。
 - 移行ツールとして「[Dancing☆Onigiri Chart Converter](https://github.com/cwtickle/danoniplus-converter)」があります。
 
-|項目|CW Edition<br>(GitHub)|Flash ver 5.34x<br>(おにぎり☆ぼっくす)|Flash MX ver2<br>(気まぐれな場所)|
+|項目|CW Edition<br>(GitHub)|ParaFla! ver 5.34x<br>(おにぎり☆ぼっくす)|Flash MX ver2<br>(気まぐれな場所)|
 |----|----|----|----|
 |musicTitle<br>(曲名、アーティスト情報)|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|
 |difData<br>(譜面初期設定)|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|
@@ -52,7 +52,7 @@
 
 ## オブジェクトの種類
 
-|項目|CW Edition<br>(GitHub)|Flash ver 5.34x<br>(おにぎり☆ぼっくす)|Flash MX ver2<br>(気まぐれな場所)|
+|項目|CW Edition<br>(GitHub)|ParaFla! ver 5.34x<br>(おにぎり☆ぼっくす)|Flash MX ver2<br>(気まぐれな場所)|
 |----|----|----|----|
 |単発矢印|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |フリーズアロー|:heavy_check_mark:|:heavy_check_mark:|:x:|
@@ -66,7 +66,7 @@
 「[Dancing☆Onigiri Chart Converter](https://github.com/cwtickle/danoniplus-converter)」のような変換ツールを使ったり、  
 [色変化における仕様変更](dos-e0002-colorData#flash版との差異について)に関する記述を参考にしてください。
 
-|項目|CW Edition<br>(GitHub)|Flash ver 5.34x<br>(おにぎり☆ぼっくす)|Flash MX ver2<br>(気まぐれな場所)|
+|項目|CW Edition<br>(GitHub)|ParaFla! ver 5.34x<br>(おにぎり☆ぼっくす)|Flash MX ver2<br>(気まぐれな場所)|
 |----|----|----|----|
 |速度変化(全体)|:heavy_check_mark:|:heavy_check_mark:|:warning:<br>(専用エディター必須)|
 |速度変化(個別)|:heavy_check_mark:|:heavy_check_mark:|:x:|
@@ -81,7 +81,7 @@
 
 ## プレイ中の設定
 
-|項目|CW Edition<br>(GitHub)|Flash ver 5.34x<br>(おにぎり☆ぼっくす)|Flash MX ver2<br>(気まぐれな場所)|
+|項目|CW Edition<br>(GitHub)|ParaFla! ver 5.34x<br>(おにぎり☆ぼっくす)|Flash MX ver2<br>(気まぐれな場所)|
 |----|----|----|----|
 |楽曲フェードイン|:heavy_check_mark:|:heavy_check_mark:|:x:|
 |楽曲フェードアウト|:heavy_check_mark:|:x:|:x:|
@@ -89,7 +89,7 @@
 
 ## プレイ画面
 
-|項目|CW Edition<br>(GitHub)|Flash ver 5.34x<br>(おにぎり☆ぼっくす)|Flash MX ver2<br>(気まぐれな場所)|
+|項目|CW Edition<br>(GitHub)|ParaFla! ver 5.34x<br>(おにぎり☆ぼっくす)|Flash MX ver2<br>(気まぐれな場所)|
 |----|----|----|----|
 |矢印・おにぎりのサイズ|すべて等幅|おにぎりのみ横長|おにぎりのみ横長|
 |おにぎりのシャウト|:x:|:heavy_check_mark:|:heavy_check_mark:|
@@ -106,7 +106,7 @@
 
 ## 作成・プレイ可能なキー数
 
-|項目|CW Edition<br>(GitHub)|Flash ver 5.34x<br>(おにぎり☆ぼっくす)|Flash MX ver2<br>(気まぐれな場所)|
+|項目|CW Edition<br>(GitHub)|ParaFla! ver 5.34x<br>(おにぎり☆ぼっくす)|Flash MX ver2<br>(気まぐれな場所)|
 |----|----|----|----|
 |5|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |7, 7i, 8, 9A[DP], 9B, <br>11, 11L, 11i, 12, 13[TP],<br>14i, 15A, 15B, 16i, 17|:heavy_check_mark:|:heavy_check_mark:|:x:|
@@ -115,7 +115,7 @@
 
 ## キー数の設定
 
-|項目|CW Edition<br>(GitHub)|Flash ver 5.34x<br>(おにぎり☆ぼっくす)|Flash MX ver2<br>(気まぐれな場所)|
+|項目|CW Edition<br>(GitHub)|ParaFla! ver 5.34x<br>(おにぎり☆ぼっくす)|Flash MX ver2<br>(気まぐれな場所)|
 |----|----|----|----|
 |代替キー|:heavy_check_mark:<br>(設定で拡張可)|:heavy_check_mark:<br>(設定で拡張不可)|:x:|
 |キーコンフィグパターン|:heavy_check_mark:<br>(設定で拡張可)|:heavy_check_mark:<br>(設定で拡張不可)|:x:|
@@ -123,7 +123,7 @@
 
 ## オプション
 
-|項目|CW Edition<br>(GitHub)|Flash ver 5.34x<br>(おにぎり☆ぼっくす)|Flash MX ver2<br>(気まぐれな場所)|
+|項目|CW Edition<br>(GitHub)|ParaFla! ver 5.34x<br>(おにぎり☆ぼっくす)|Flash MX ver2<br>(気まぐれな場所)|
 |----|----|----|----|
 |難易度選択 (Difficulty)|:heavy_check_mark:|:heavy_check_mark:|:x:|
 |譜面一覧選択、ランダム選択|:heavy_check_mark:|:x:|:x:|
@@ -146,7 +146,7 @@
 
 ## オプション（環境設定）
 
-|項目|CW Edition<br>(GitHub)|Flash ver 5.34x<br>(おにぎり☆ぼっくす)|Flash MX ver2<br>(気まぐれな場所)|
+|項目|CW Edition<br>(GitHub)|ParaFla! ver 5.34x<br>(おにぎり☆ぼっくす)|Flash MX ver2<br>(気まぐれな場所)|
 |----|----|----|----|
 |譜面位置調整 (Adjustment)|:heavy_check_mark:|:heavy_check_mark:|:x:|
 |速度変化・色変化OFF|:heavy_check_mark:|:heavy_check_mark:|:x:|
@@ -155,7 +155,7 @@
 
 ## 譜面情報表示
 
-|項目|CW Edition<br>(GitHub)|Flash ver 5.34x<br>(おにぎり☆ぼっくす)|Flash MX ver2<br>(気まぐれな場所)|
+|項目|CW Edition<br>(GitHub)|ParaFla! ver 5.34x<br>(おにぎり☆ぼっくす)|Flash MX ver2<br>(気まぐれな場所)|
 |----|----|----|----|
 |速度変化状況|:heavy_check_mark:<br>(グラフで表示)|:warning:<br>(最大/最小のみ表示)|:x:|
 |速度変化数|:heavy_check_mark:|:x:|:x:|
@@ -170,7 +170,7 @@
 
 ## ローカルデータ保存
 
-|項目|CW Edition<br>(GitHub)|Flash ver 5.34x<br>(おにぎり☆ぼっくす)|Flash MX ver2<br>(気まぐれな場所)|
+|項目|CW Edition<br>(GitHub)|ParaFla! ver 5.34x<br>(おにぎり☆ぼっくす)|Flash MX ver2<br>(気まぐれな場所)|
 |----|----|----|----|
 |ハイスコア|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|
 |プレイ・クリア回数|:x:|:heavy_check_mark:|:heavy_minus_sign:|
@@ -179,7 +179,7 @@
 
 ## 結果画面
 
-|項目|CW Edition<br>(GitHub)|Flash ver 5.34x<br>(おにぎり☆ぼっくす)|Flash MX ver2<br>(気まぐれな場所)|
+|項目|CW Edition<br>(GitHub)|ParaFla! ver 5.34x<br>(おにぎり☆ぼっくす)|Flash MX ver2<br>(気まぐれな場所)|
 |----|----|----|----|
 |結果判定数表示|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |オプション利用状況表示|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
