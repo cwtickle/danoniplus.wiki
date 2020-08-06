@@ -2,6 +2,10 @@
 - 最新の情報は[Release](../../releases)をご覧ください。
 - 更新情報の概要については[更新情報(UpdateInfo)](UpdateInfo)もご覧ください。
 
+## ⭐ v15 -> v16
+ReleasesのFiles Changedの項目を参照してください。  
+※現状、特記事項はありません。
+
 ## ⭐ v14 -> v15
 ReleasesのFiles Changedの項目を参照してください。
 
