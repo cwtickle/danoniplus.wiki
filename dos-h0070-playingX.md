@@ -9,7 +9,7 @@
 プレイ画面のうち、ゲーム表示エリアのX座標を設定します。デフォルトは0pxです。
 
 ### 関連項目
-- [playingWidth](dos-h0071-playingWidth) [:pencil:](dos-h0071-playingWidth/_edit) プレイ画面の横幅
+- [playingWidth](dos-h0071-playingWidth) [:pencil:](dos-h0071-playingWidth/_edit) ゲーム表示エリアの横幅
 
 ### 更新履歴
 
