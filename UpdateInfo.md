@@ -3,6 +3,16 @@
 - 最新の情報は[Release](../../releases)をご覧ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
+## ⭐ v16
+- プレイ画面範囲の横幅・位置調整機能を追加
+- `KeyboardEvent.keyCode`を`KeyboardEvent.code`へ置き換え
+
+### 💡 Feature Updates
+- [v16.0.0](../releases/tag/v16.0.0)
+
+### 📔 Documentation
+- 譜面ヘッダー仕様 ( [playingX](dos-h0070-playingX) / [playingWidth](dos-h0071-playingWidth) )
+
 ## ⭐ v15
 - AutoPlay設定に対して一部キーを**アシスト**する設定を追加
 - 外部リンクに対してオンマウスでURLを表示
