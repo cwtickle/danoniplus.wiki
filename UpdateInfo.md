@@ -124,6 +124,7 @@
 
 ### 📔 Documentation
 - 譜面ヘッダー仕様 ( [displayUse](dos-h0057-displayUse) / [arrowJdgY / frzJdgY](dos-h0058-jdgY) / [bottomWordSet](dos-h0059-bottomWordSet) / [scoreDetailUse](dos-h0060-scoreDetailUse) )
+- [画面の位置調整方法](tips-0003-position-adjustment)
 
 ## ⭐️ v10
 - **スキン**機能の実装
