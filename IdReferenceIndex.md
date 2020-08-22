@@ -284,7 +284,8 @@
 - lblResultPre - Clear/Failed表示（モーション付き）
 - lblResultPre2 - Clear/Failed表示（固定）
 - btnBack
-- btnTweet
-- btnRetry
+- btnCopy - リザルトデータをクリップボードへコピーするボタン
+- btnTweet - Twitterへリザルトデータを転送するボタン
+- btnRetry - リトライボタン
 - maskResultSprite - マスクモーション(メイン)
   - maskResultSprite*N*
