@@ -6,9 +6,12 @@
 ## ⭐ v16
 - プレイ画面範囲の横幅・位置調整機能を追加
 - `KeyboardEvent.keyCode`を`KeyboardEvent.code`へ置き換え
+- リザルトデータのクリップボードコピー機能を実装 
+- CapsLockキーの無効化設定及び無効キーのメッセージを追加
 
 ### 💡 Feature Updates
-- [v16.0.0](../releases/tag/v16.0.0)
+- [v16.1.0](../releases/tag/v16.1.0)
+/ [v16.0.0](../releases/tag/v16.0.0)
 
 ### 📔 Documentation
 - 譜面ヘッダー仕様 ( [playingX](dos-h0070-playingX) / [playingWidth](dos-h0071-playingWidth) )
