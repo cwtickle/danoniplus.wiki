@@ -28,9 +28,11 @@
 
 ### 補足
 - 上記以外のリザルトデータ用変数は共通設定ファイル内(g_presetResultVals)にて定義可能です。
+- フォーマット中で特殊文字を利用する際は、特殊文字のルールに従います。
 
 ### 関連項目
 - [共通設定ファイル仕様](dos_setting) [:pencil:](dos_setting/_edit)
+- [譜面データにおける特殊文字の取り扱い](SpecialCharacters) [:pencil:](SpecialCharacters/_edit)
 
 ### 更新履歴
 
