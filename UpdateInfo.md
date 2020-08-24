@@ -8,13 +8,16 @@
 - `KeyboardEvent.keyCode`を`KeyboardEvent.code`へ置き換え
 - リザルトデータのクリップボードコピー機能を実装 
 - CapsLockキーの無効化設定及び無効キーのメッセージを追加
+- **20個以上のキー**に対する色変化（単発矢印・個別）に対応
+- リザルトデータの**フォーマット機能**を実装
 
 ### 💡 Feature Updates
-- [v16.1.0](../releases/tag/v16.1.0)
-/ [v16.0.0](../releases/tag/v16.0.0)
+- [**v16.2.1**](../releases/tag/v16.2.1) / [v16.1.0](../releases/tag/v16.1.0) / [v16.0.0](../releases/tag/v16.0.0)
 
 ### 📔 Documentation
-- 譜面ヘッダー仕様 ( [playingX](dos-h0070-playingX) / [playingWidth](dos-h0071-playingWidth) )
+- 譜面ヘッダー仕様 ( [playingX](dos-h0070-playingX) / [playingWidth](dos-h0071-playingWidth) / [resultFormat](dos-h0072-resultFormat) )
+- [共通設定ファイル仕様](dos_setting)
+- 譜面データによる画面効果 ( [acolor/color_data](dos-e0002-colorData) )
 
 ## ⭐ v15
 - AutoPlay設定に対して一部キーを**アシスト**する設定を追加
