@@ -170,7 +170,7 @@ const g_presetWordAutoReverse = `auto`;
 ```
 
 ### リザルトデータのフォーマット設定 (g_presetResultFormat)
-- リザルトデータ（Twitter貼り付け用データ）のフォーマット変更を行います。
+- リザルトデータ（Twitter貼り付け用データ）のフォーマット変更を行います。  
 使い方は [resultFormat](dos-h0072-resultFormat) をご覧ください。  
 カスタム変数については、`g_presetResultVals`にて定義可能です。
 
