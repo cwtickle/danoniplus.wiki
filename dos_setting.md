@@ -169,10 +169,31 @@ const g_presetOverrideExtension = `svg`;
 const g_presetWordAutoReverse = `auto`;
 ```
 
+### リザルトデータのフォーマット設定 (g_presetResultFormat)
+- リザルトデータ（Twitter貼り付け用データ）のフォーマット変更を行います。
+使い方は [resultFormat](dos-h0072-resultFormat) をご覧ください。  
+カスタム変数については、`g_presetResultVals`にて定義可能です。
+
+```javascript
+const g_presetResultFormat = `【#danoni[hashTag]】[musicTitle]([keyLabel]) /[maker] /Rank:[rank]/Score:[score]/Playstyle:[playStyle]/[arrowJdg]/[frzJdg]/[maxCombo] [url]`;
+```
+
+### リザルトデータ用のカスタム変数群 (g_presetResultVals)
+- プロパティを定義するとそれに応じた変数に置換されます。
+右側に定義する値は、g_resultObj配下に定義する必要があります。
+
+- 例えば、下記の場合は`[exScore]`と指定すると`g_resultObj.exScores`に置き換えられます。
+```javascript
+const g_presetResultVals = {
+	exScore: `exScores`,
+};
+```
+
 ## 更新履歴
 
 |Version|変更内容|
 |----|----|
+|[v16.2.1](../releases/tag/v16.2.1)|・リザルトデータのフォーマット設定 (g_presetResultFormat, g_presetResultVals)を実装|
 |[v15.4.0](../releases/tag/v15.4.0)|・Reverse時の歌詞の自動反転制御設定 (g_presetWordAutoReverse)を実装|
 |[v15.1.0](../releases/tag/v15.1.0)|・デフォルト画像の拡張子設定 (g_presetOverrideExtension)を実装|
 |[v14.0.2](../releases/tag/v14.0.2)|・オプション有効化設定 (g_presetSettingUse)のDisplayオプションについて、<br>　デフォルトOFF設定及び有効/無効化設定を実装|
