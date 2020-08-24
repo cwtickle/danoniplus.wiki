@@ -6,13 +6,30 @@
 |resultFormat=【#danoni[hashTag]】[musicTitle]([keyLabel]) /[maker] /Rank:[rank]/Score:[score]/Playstyle:[playStyle]/[arrowJdg]/[frzJdg]/[combo] [url]|
 ```
 ### 説明
-プレイ画面のうち、ゲーム表示エリアの横幅を指定します。デフォルトはプレイ画面の横幅サイズです。
+リザルトデータ（Twitter貼り付け用データ）のフォーマット変更を行います。  
+指定しない場合は、従来のリザルトデータが反映されます。
+
+#### リザルトデータ用変数
+
+|フォーマット変数|置き換え先データ|
+|----|----|
+|[hashTag]|ハッシュタグ|
+|[musicTitle]|曲名|
+|[keyLabel]|譜面名ラベル（キー数、譜面名、Shuffle）|
+|[maker]|譜面製作者名|
+|[rank]|ランク|
+|[score]|スコア|
+|[playStyle]|オプション設定|
+|[arrowJdg]|矢印判定数（イイ～ウワァン）|
+|[frzJdg]|フリーズアロー判定数（キター、イクナイ）|
+|[maxCombo]|最大コンボ数、フリーズコンボ数|
+|[url]|scoreId付きURL|
 
 ### 関連項目
-- [playingX](dos-h0070-playingX) [:pencil:](dos-h0070-playingX/_edit) ゲーム表示エリアのX座標
+- [共通設定ファイル仕様](dos_setting) [:pencil:](dos_setting/_edit)
 
 ### 更新履歴
 
 |Version|変更内容|
 |----|----|
-|[v16.0.0](../releases/tag/v16.0.0)|初回実装|
+|[v16.2.0](../releases/tag/v16.0.0)|初回実装|
