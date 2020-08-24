@@ -27,7 +27,7 @@
 |[url]|scoreId付きURL|
 
 ### 補足
-- 上記以外のリザルトデータ用変数は共通設定ファイルにて定義可能です。
+- 上記以外のリザルトデータ用変数は共通設定ファイル(g_presetResultVals)にて定義可能です。
 
 ### 関連項目
 - [共通設定ファイル仕様](dos_setting) [:pencil:](dos_setting/_edit)
