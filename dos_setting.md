@@ -185,7 +185,8 @@ const g_presetResultFormat = `【#danoni[hashTag]】[musicTitle]([keyLabel]) /[m
 `[プロパティ名]`というフォーマットを使用できます。  
 右側に定義する値は、g_resultObj配下にカスタムjsを利用して定義する必要があります。
 
-- 例えば、下記の場合はリザルトフォーマットに`[exScore]`と指定すると実際には`g_resultObj.exScores`に置き換えられます。
+- 例えば、下記の場合はリザルトフォーマットに`[exScore]`と指定すると  
+実際には`g_resultObj.exScores`に置き換えられます。
 ```javascript
 const g_presetResultVals = {
 	exScore: `exScores`,
