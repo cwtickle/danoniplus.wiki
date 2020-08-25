@@ -181,14 +181,19 @@ const g_presetResultFormat = `【#danoni[hashTag]】[musicTitle]([keyLabel]) /[m
 
 ### リザルトデータ用のカスタム変数群 (g_presetResultVals)
 ⇒ 指定があった場合に優先される譜面ヘッダー：なし
-- プロパティを定義するとそれに応じた変数に置換されます。
-右側に定義する値は、g_resultObj配下に定義する必要があります。
+- プロパティ名(左側)を定義すると、リザルトフォーマット上で`[プロパティ名]`というフォーマットを使用できます。  
+右側に定義する値は、g_resultObj配下にカスタムjsを利用して定義する必要があります。
 
-- 例えば、下記の場合は`[exScore]`と指定すると`g_resultObj.exScores`に置き換えられます。
+- 例えば、下記の場合はリザルトフォーマットに`[exScore]`と指定すると実際には`g_resultObj.exScores`に置き換えられます。
 ```javascript
 const g_presetResultVals = {
 	exScore: `exScores`,
 };
+```
+
+- customjs上の定義
+```javascript
+g_resultObj.exScores = 300;  // [exScore]は`300`に置き換えられる
 ```
 
 ## 更新履歴
