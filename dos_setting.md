@@ -4,6 +4,7 @@
 
 ## 設定可能項目
 ### 譜面製作者名 (g_presetTuning)
+⇒ 指定があった場合に優先される譜面ヘッダー：[tuning](dos-h0017-tuning)
 - デフォルトの制作者名に指定する値を設定します。  
 下記の譜面製作者URLと合わせて設定しておくと、譜面ヘッダー：[tuning](dos-h0017-tuning)を省略できます。
 ```javascript
@@ -11,15 +12,15 @@ const g_presetTuning = `name`;
 ```
 
 ### 譜面製作者URL (g_presetTuningUrl)
+⇒ 指定があった場合に優先される譜面ヘッダー：[tuning](dos-h0017-tuning)
 - デフォルトの制作者名URLを設定します。 
 ```javascript
 const g_presetTuningUrl = `https://www.google.co.jp/`;
 ```
 
 ### デフォルトのゲージ設定 (g_presetGauge)
+⇒ 指定があった場合に優先される譜面ヘッダー：[difData](dos-h0002-difData), [gaugeX](dos-h0022-gaugeX)
 - 未指定時のデフォルトのゲージ設定を指定します。  
-譜面ヘッダー：[difData](dos-h0002-difData)や[gaugeX](dos-h0022-gaugeX)が設定されている場合は  
-ヘッダー側の設定が優先されます。
 - 初期状態では未指定で、この場合はソース本体の初期値が適用されます。
 ```javascript
 const g_presetGauge = {
@@ -31,10 +32,9 @@ const g_presetGauge = {
 ```
 
 ### デフォルト以外のゲージ値の初期設定 (g_presetGaugeCustom)
+⇒ 指定があった場合に優先される譜面ヘッダー：[gaugeX](dos-h0022-gaugeX)
 - ゲージ設定の各ゲージ値の初期値を設定別に設定できます。  
 `SuddenDeath`は変更すると1ミスFailedにならなくなるため、変更非推奨です。
-- 譜面ヘッダー：[gaugeX](dos-h0022-gaugeX)が設定されている場合は  
-ヘッダー側の設定が優先されます。
 ```javascript
 const g_presetGaugeCustom = {
 	Easy: {
@@ -71,20 +71,18 @@ const g_presetGaugeCustom = {
 ```
 
 ### フリーズアローのデフォルト色セットの利用有無 (g_presetFrzColors)
+⇒ 指定があった場合に優先される譜面ヘッダー：[defaultFrzColorUse](dos-h0063-defaultFrzColorUse)
 - フリーズアローの矢印色が未指定の場合、色セットをどこから指定するかを設定します。
 - `true`: デフォルト色セットから使用 / `false`: 矢印色(setColor)に合わせて変更 となっており、  
 未指定の場合は`true`となります。
-- 譜面ヘッダー：[defaultFrzColorUse](dos-h0063-defaultFrzColorUse)にて個別に指定することも可能で、  
-ヘッダーが指定された場合はヘッダーの値が優先されます。
 ```javascript
 const g_presetFrzColors = true;
 ```
 
 ### デフォルトデザインの使用有無設定 (g_presetCustomDesignUse)
+⇒ 指定があった場合に優先される譜面ヘッダー：[customTitleUse](dos-h0025-customTitleUse), [customTitleArrowUse](dos-h0026-customTitleUse), [customBackUse](dos-h0027-customBackUse), [customBackMainUse](dos-h0028-customBackMainUse), [customReadyUse](dos-h0029-customReadyUse)
 - タイトルで表示される曲名、背景矢印、背景などを使用するかどうかを指定します。  
 使用せず独自のものを使用する場合は`true`にします。デフォルトはいずれも`false`となっています。
-- 譜面ヘッダー：[customTitleUse](dos-h0025-customTitleUse)などが指定された場合は  
-ヘッダーの値が優先されます。
 ```javascript
 const g_presetCustomDesignUse = {
 	title: `false`,           // タイトル曲名
@@ -96,11 +94,11 @@ const g_presetCustomDesignUse = {
 ```
 
 ### オプション有効化設定 (g_presetSettingUse)
+⇒ 指定があった場合に優先される譜面ヘッダー：[settingUse](dos-h0035-settingUse), [displayUse](dos-h0057-displayUse)
 - オプションをデフォルト無効化する設定を行います。  
 オプション名を指定し、`false`で無効化します。  
 Displayオプションの場合は、`(無効化の設定),(初期値)`の順に指定します。  
 使い方は譜面ヘッダー：[settingUse](dos-h0035-settingUse)や[displayUse](dos-h0057-displayUse)をご確認ください。
-- 譜面ヘッダー：settingUseやdisplayUseが指定された場合はそちらが優先されます。
 ```javascript
 const g_presetSettingUse = {
 	motion: `true`,
@@ -127,14 +125,15 @@ const g_presetSettingUse = {
 ```
 
 ### フリーズアローの始点判定設定 (g_presetFrzStartjdgUse)
+⇒ 指定があった場合に優先される譜面ヘッダー：[frzStartjdgUse](dos-h0037-frzStartjdgUse)
 - フリーズアローの始点で通常矢印の判定を行うかを設定します。  
 判定させる場合は `true` を指定します。
-- 譜面ヘッダー：[frzStartjdgUse](dos-h0037-frzStartjdgUse)が指定された場合はそちらが優先されます。
 ```javascript
 const g_presetFrzStartjdgUse = `false`;
 ```
 
 ### デフォルト画像の拡張子設定 (g_presetOverrideExtension)
+⇒ 指定があった場合に優先される譜面ヘッダー：なし
 - 矢印、おにぎり等のデフォルト画像（独自で追加している画像は除きます）について、  
 svg画像を使用するか、他の拡張子（png画像など）を使用するかを設定します。  
 - 未指定の場合のデフォルトは`svg`画像です。  
@@ -145,6 +144,7 @@ const g_presetOverrideExtension = `svg`;
 ```
 
 ### Reverse時の歌詞の自動反転制御設定 (g_presetWordAutoReverse)
+⇒ 指定があった場合に優先される譜面ヘッダー：[wordAutoReverse](dos-h0069-wordAutoReverse)
 - 通常は以下の条件でReverseが指定された場合、歌詞表示を反転します。  
 この設定をどのように制御するか設定します。
   - 上下スクロールを挟まないキーに限定（5key, 7key, 7ikey, 9A/9Bkeyなど）
@@ -153,7 +153,7 @@ const g_presetOverrideExtension = `svg`;
   - 歌詞表示がすべて1段表示の場合
 
 - 設定可能な値は以下の通りです。  
-譜面ヘッダー：[wordAutoReverse](dos-h0069-wordAutoReverse)が指定された場合はそちらが優先されます。
+（譜面ヘッダー：[wordAutoReverse](dos-h0069-wordAutoReverse)と同じ）
 
 |値|既定|内容|
 |----|----|----|
@@ -170,6 +170,7 @@ const g_presetWordAutoReverse = `auto`;
 ```
 
 ### リザルトデータのフォーマット設定 (g_presetResultFormat)
+⇒ 指定があった場合に優先される譜面ヘッダー：[resultFormat](dos-h0072-resultFormat)
 - リザルトデータ（Twitter貼り付け用データ）のフォーマット変更を行います。  
 使い方は [resultFormat](dos-h0072-resultFormat) をご覧ください。  
 カスタム変数については、`g_presetResultVals`にて定義可能です。
@@ -179,6 +180,7 @@ const g_presetResultFormat = `【#danoni[hashTag]】[musicTitle]([keyLabel]) /[m
 ```
 
 ### リザルトデータ用のカスタム変数群 (g_presetResultVals)
+⇒ 指定があった場合に優先される譜面ヘッダー：なし
 - プロパティを定義するとそれに応じた変数に置換されます。
 右側に定義する値は、g_resultObj配下に定義する必要があります。
 
