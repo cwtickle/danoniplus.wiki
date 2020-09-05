@@ -1,0 +1,19 @@
+[← 譜面ヘッダー仕様に戻る](dos_header)
+## readyAnimationFrame
+### 使い方
+```
+|readyAnimationFrame=150|
+```
+### 説明
+Ready表示のアニメーションフレーム数を指定します。デフォルトは150フレームです。    
+
+### 関連項目
+- [readyDelayFrame](dos-h0052-readyDelayFrame) [:pencil:](dos-h0052-readyDelayFrame/_edit) Ready?が表示されるまでの遅延フレーム数
+- [readyAnimationName](dos-h0074-readyAnimationName) [:pencil:](dos-h0074-readyAnimationName/_edit) Ready?のアニメーション名
+- [readyColor](dos-h0075-readyColor) [:pencil:](dos-h0075-readyColor/_edit) Ready?の先頭色設定
+
+### 更新履歴
+
+|Version|変更内容|
+|----|----|
+|[v16.3.0](../releases/tag/v16.3.0)|初回実装|
