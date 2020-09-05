@@ -10,12 +10,14 @@
 - CapsLockキーの無効化設定及び無効キーのメッセージを追加
 - **20個以上のキー**に対する色変化（単発矢印・個別）に対応
 - リザルトデータの**フォーマット機能**を実装
+- Ready表示の**アニメーション変更、先頭色変更**に対応
+- Ready表示の遅延フレーム設定について、プレイ中のフェードイン有効時は無効にするよう変更
 
 ### 💡 Feature Updates
-- [**v16.2.1**](../releases/tag/v16.2.1) / [v16.1.0](../releases/tag/v16.1.0) / [v16.0.0](../releases/tag/v16.0.0)
+- [**v16.3.0**](../releases/tag/v16.3.0) / [**v16.2.1**](../releases/tag/v16.2.1) / [v16.1.0](../releases/tag/v16.1.0) / [v16.0.0](../releases/tag/v16.0.0)
 
 ### 📔 Documentation
-- 譜面ヘッダー仕様 ( [playingX](dos-h0070-playingX) / [playingWidth](dos-h0071-playingWidth) / [resultFormat](dos-h0072-resultFormat) )
+- 譜面ヘッダー仕様 ( [playingX](dos-h0070-playingX) / [playingWidth](dos-h0071-playingWidth) / [resultFormat](dos-h0072-resultFormat) / [readyAnimationFrame](dos-h0073-readyAnimationFrame) / [readyAnimationName](dos-h0074-readyAnimationName) / [readyColor](dos-h0075-readyColor) )
 - [共通設定ファイル仕様](dos_setting)
 - 譜面データによる画面効果 ( [acolor/color_data](dos-e0002-colorData) )
 
