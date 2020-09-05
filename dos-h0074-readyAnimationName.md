@@ -1,0 +1,20 @@
+[← 譜面ヘッダー仕様に戻る](dos_header)
+## readyAnimationName
+### 使い方
+```
+|readyAnimationName=upToDownFade|
+```
+### 説明
+Ready表示のアニメーション名を指定します。デフォルトは`leftToRightFade`です。  
+※指定した名前のアニメーションを別途CSSで指定しておく必要があります。
+
+### 関連項目
+- [readyDelayFrame](dos-h0052-readyDelayFrame) [:pencil:](dos-h0052-readyDelayFrame/_edit) Ready?が表示されるまでの遅延フレーム数
+- [readyAnimationFrame](dos-h0073-readyAnimationFrame) [:pencil:](dos-h0073-readyAnimationFrame/_edit) Ready?のアニメーションフレーム数
+- [readyColor](dos-h0075-readyColor) [:pencil:](dos-h0075-readyColor/_edit) Ready?の先頭色設定
+
+### 更新履歴
+
+|Version|変更内容|
+|----|----|
+|[v16.3.0](../releases/tag/v16.3.0)|初回実装|
