@@ -1,0 +1,20 @@
+[← 譜面ヘッダー仕様に戻る](dos_header)
+## readyColor
+### 使い方
+```
+|readyColor=#ffffcc|
+```
+### 説明
+Ready表示の先頭文字「R」の色を指定します。デフォルトは1番目の矢印色が指定されます。  
+※この項目はグラデーションに対応していません。
+
+### 関連項目
+- [readyDelayFrame](dos-h0052-readyDelayFrame) [:pencil:](dos-h0052-readyDelayFrame/_edit) Ready?が表示されるまでの遅延フレーム数
+- [readyAnimationFrame](dos-h0073-readyAnimationFrame) [:pencil:](dos-h0073-readyAnimationFrame/_edit) Ready?のアニメーションフレーム数
+- [readyAnimationName](dos-h0074-readyAnimationName) [:pencil:](dos-h0074-readyAnimationName/_edit) Ready?のアニメーション名
+
+### 更新履歴
+
+|Version|変更内容|
+|----|----|
+|[v16.3.0](../releases/tag/v16.3.0)|初回実装|
