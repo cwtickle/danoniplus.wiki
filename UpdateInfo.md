@@ -273,13 +273,13 @@
 - [ローカルストレージ仕様](LocalStorage)
 
 ## ⭐️ v3
-- 製作者別設定ファイルを追加
-- **Shuffle**機能（Mirror, Randomなど）を追加
-- 曲名タイトル（デフォルト）の複数行、モーション、グラデーション対応
-- 速度変化、色変化、歌詞表示の**セット毎改行区切り**に対応
-- 譜面ヘッダー「startFrame」について、譜面毎に設定できるように変更
+- 製作者別設定ファイルを追加 ![v3.0.0](https://img.shields.io/badge/-v3.0.0-blue)
+- **Shuffle**機能（Mirror, Randomなど）を追加 ![v3.1.0](https://img.shields.io/badge/-v3.1.0-blue)
+- 曲名タイトル（デフォルト）の複数行、モーション、グラデーション対応 ![v3.5.0](https://img.shields.io/badge/-v3.5.0-blue)
+- 速度変化、色変化、歌詞表示の**セット毎改行区切り**に対応 ![v3.10.0](https://img.shields.io/badge/-v3.10.0-blue)
+- 譜面ヘッダー「startFrame」について、譜面毎に設定できるように変更 ![v3.11.0](https://img.shields.io/badge/-v3.11.0-blue)
 - キーコンフィグ画面で作品毎の矢印色ではない、  
-共通デフォルト色を指定できるように変更 (ColorTypeの追加)
+共通デフォルト色を指定できるように変更 (ColorTypeの追加) ![v3.12.0](https://img.shields.io/badge/-v3.12.0-blue)
 
 ### 💡 Feature Updates
 - [v3.12.0](../releases/tag/v3.12.0) / [v3.11.0](../releases/tag/v3.11.0) / [**v3.10.0**](../releases/tag/v3.10.0) / [v3.9.0](../releases/tag/v3.9.0) /  [v3.7.0](../releases/tag/v3.7.0) / [v3.6.0](../releases/tag/v3.6.0) / [**v3.5.0**](../releases/tag/v3.5.0) / [**v3.2.0**](../releases/tag/v3.2.0) / [**v3.1.0**](../releases/tag/v3.1.0) / [**v3.0.0**](../releases/tag/v3.0.0)
