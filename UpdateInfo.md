@@ -257,12 +257,12 @@
 - 譜面データによる画面効果 ( [word_data](dos-e0003-wordData) )
 
 ## ⭐️ v4
-- 譜面別の**複数曲読込**に対応
-- **ローカルストレージ**(作品別、キー別)を実装
-- 画面全体に**マスク**を設定するためのデータ(mask_data)を実装
-- タイトル画面に対して背景表示をつける機能 (backtitle_data) を追加
-- 11key譜面を**11Lkeyとして**プレイできるモードを追加
-- 曲中リトライ以外のタイミングで曲の再読み込みを行う仕様に変更
+- 譜面別の**複数曲読込**に対応 ![v4.0.0](https://img.shields.io/badge/-v4.0.0-blue)
+- **ローカルストレージ**(作品別、キー別)を実装 ![v4.6.0](https://img.shields.io/badge/-v4.6.0-blue)
+- 画面全体に**マスク**を設定するためのデータ(mask_data)を実装 ![v4.2.0](https://img.shields.io/badge/-v4.2.0-blue)
+- タイトル画面に対して背景表示をつける機能 (backtitle_data) を追加 ![v4.7.0](https://img.shields.io/badge/-v4.7.0-blue)
+- 11key譜面を**11Lkeyとして**プレイできるモードを追加 ![v4.8.0](https://img.shields.io/badge/-v4.8.0-blue)
+- 曲中リトライ以外のタイミングで曲の再読み込みを行う仕様に変更 ![v4.10.0](https://img.shields.io/badge/-v4.10.0-blue)
 
 ### 💡 Feature Updates
 - [**v4.10.0**](../releases/tag/v4.10.0) / [**v4.8.0**](../releases/tag/v4.8.0) / [v4.7.0](../releases/tag/v4.7.0) / [**v4.6.0**](../releases/tag/v4.6.0) /  [**v4.4.0**](../releases/tag/v4.4.0) / [v4.3.0](../releases/tag/v4.3.0) / [**v4.2.0**](../releases/tag/v4.2.0) / [v4.1.0](../releases/tag/v4.1.0) / [**v4.0.0**](../releases/tag/v4.0.0)
