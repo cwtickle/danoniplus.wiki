@@ -293,12 +293,12 @@
 - 譜面データによる画面効果 ( [acolor/color_data](dos-e0002-colorData) / [word_data](dos-e0003-wordData) )
 
 ## ⭐️ v2
-- 譜面データの**外部ファイル化**に対応
-- ロード画面の実装
-- オンライン時にWebAudioAPIで楽曲を再生するように変更 
-- 譜面ヘッダーで**曲の再生速度を指定**できる機能を追加
-- 譜面ヘッダーにて、譜面別に（製作者側が）**タイミング調整**できるように変更
-- タイトル文字のフォント設定に対応
+- 譜面データの**外部ファイル化**に対応 ![v2.3.0](https://img.shields.io/badge/-v2.3.0-blue)
+- ロード画面の実装 ![v2.6.0](https://img.shields.io/badge/-v2.6.0-blue)
+- オンライン時にWebAudioAPIで楽曲を再生するように変更 ![v2.7.0](https://img.shields.io/badge/-v2.7.0-blue) 
+- 譜面ヘッダーで**曲の再生速度を指定**できる機能を追加 ![v2.8.0](https://img.shields.io/badge/-v2.8.0-blue)
+- 譜面ヘッダーにて、譜面別に（製作者側が）**タイミング調整**できるように変更 ![v2.2.0](https://img.shields.io/badge/-v2.2.0-blue)
+- タイトル文字のフォント設定に対応 ![v2.1.0](https://img.shields.io/badge/-v2.1.0-blue)
 
 ### 💡 Feature Updates
 - [v2.9.0](../releases/tag/v2.9.0) / [**v2.8.0**](../releases/tag/v2.8.0) / [v2.7.0](../releases/tag/v2.7.0) / [v2.6.0](../releases/tag/v2.6.0) /  [v2.5.0](../releases/tag/v2.5.0) / [**v2.3.0**](../releases/tag/v2.3.0) / [**v2.2.0**](../releases/tag/v2.2.0) / [**v2.1.0**](../releases/tag/v2.1.0) / [v2.0.0](../releases/tag/v2.0.0)
@@ -308,16 +308,16 @@
 - 譜面ヘッダー仕様 ( [adjustment](dos-h0009-adjustment) / [playbackRate](dos-h0010-playbackRate) )
 
 ## ⭐️ v1
-- **Gauge**オプションの実装
-- **ノルマ制ゲージ** (Normal, Easy, Hard)の設定を譜面ヘッダーから設定できるように変更
-- 音楽ファイルについて**base64エンコード**に対応
-- 歌詞表示で、左揃え/中央揃え/右揃えの設定を追加
-- 歌詞表示の二重階層化に対応
-- 曲終了フレーム(endFrame)の譜面別指定に対応 
-- 判定処理のカスタム処理を分離
-- 外部jsファイルのキャッシュを利用しないように変更
-- タイトル文字以外のフォントを設定できるように変更
-- ステップゾーン間隔を譜面側から設定できるように変更 (blankX)
+- **Gauge**オプションの実装 ![v1.0.0](https://img.shields.io/badge/-v1.0.0-blue)
+- **ノルマ制ゲージ** (Normal, Easy, Hard)の設定を譜面ヘッダーから設定できるように変更 ![v1.5.0](https://img.shields.io/badge/-v1.5.0-blue)
+- 音楽ファイルについて**base64エンコード**に対応 ![v1.7.0](https://img.shields.io/badge/-v1.7.0-blue)
+- 歌詞表示で、左揃え/中央揃え/右揃えの設定を追加 ![v1.9.0](https://img.shields.io/badge/-v1.9.0-blue)
+- 歌詞表示の二重階層化に対応 ![v1.9.0](https://img.shields.io/badge/-v1.9.0-blue)
+- 曲終了フレーム(endFrame)の譜面別指定に対応 ![v1.10.0](https://img.shields.io/badge/-v1.10.0-blue)
+- 判定処理のカスタム処理を分離 ![v1.11.0](https://img.shields.io/badge/-v1.11.0-blue)
+- 外部jsファイルのキャッシュを利用しないように変更 ![v1.12.0](https://img.shields.io/badge/-v1.12.0-blue)
+- タイトル文字以外のフォントを設定できるように変更 ![v1.12.0](https://img.shields.io/badge/-v1.12.0-blue)
+- ステップゾーン間隔を譜面側から設定できるように変更 (blankX) ![v1.14.0](https://img.shields.io/badge/-v1.14.0-blue)
 
 ### 💡 Feature Updates
 - [v1.15.0](../releases/tag/v1.15.0) / [v1.14.0](../releases/tag/v1.14.0) / [v1.13.0](../releases/tag/v1.13.0) / [v1.12.0](../releases/tag/v1.12.0) /  [**v1.11.0**](../releases/tag/v1.11.0) / [v1.10.0](../releases/tag/v1.10.0) / [**v1.9.0**](../releases/tag/v1.9.0) / [**v1.7.0**](../releases/tag/v1.7.0) / [**v1.5.0**](../releases/tag/v1.5.0) / [v1.3.0](../releases/tag/v1.3.0) / [v1.2.0](../releases/tag/v1.2.0) / [v1.0.0](../releases/tag/v1.0.1)
