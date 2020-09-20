@@ -183,6 +183,8 @@
 - btnSettings
 
 ## キーコンフィグ画面
+<img src="./wiki/id04_keyconfig.png" width="45%">  
+
 - divBack
 - lblTitle
 - kcDesc - キーコンフィグ画面の説明エリア
