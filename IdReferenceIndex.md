@@ -263,6 +263,8 @@
 - lblReady - Ready表示
 
 ## 結果画面
+<img src="./wiki/id07_result.png" width="90%">
+
 - divBack
 - backResultSprite - 背景モーション(結果)
   - backResultSprite*N*
