@@ -1,7 +1,8 @@
 # IDリファレンス
 
 ## タイトル画面
-<img src="./wiki/id01_title.png" width="70%">
+<img src="./wiki/id01_title.png" width="90%">
+
 - divBack
 - lblArrow
 - backTitleSprite - 背景モーション(タイトル)
