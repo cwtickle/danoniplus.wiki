@@ -23,7 +23,8 @@
   - maskTitleSprite*N*
 
 ## 設定画面
-<img src="./wiki/id02_settings01.png" width="90%">
+<img src="./wiki/id02_settings01.png" width="90%">  
+<img src="./wiki/id02_settings02.png" width="90%">
 
 - divBack
 - lblTitle
