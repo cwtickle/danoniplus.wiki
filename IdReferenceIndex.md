@@ -109,35 +109,35 @@
     - difRandom
     - keyFilter
   - scoreDetail - 譜面詳細エリア
+    - lnkScoreDetail
     - detailSpeed - 速度変化グラフ描画エリア
       - graphSpeed
-        - lblSpeed
-        - dataSpeed
-        - lblBoost
-        - dataBoost
+      - lblSpeed
+      - dataSpeed
+      - lblBoost
+      - dataBoost
     - detailDensity - 譜面密度グラフ描画エリア
       - graphDensity
-        - lblAPM
-        - dataAPM
-        - lblTime
-        - dataTime
-        - lblArrow
-        - dataArrow
-        - lblFrz
-        - dataFrz
+      - lblAPM
+      - dataAPM
+      - lblTime
+      - dataTime
+      - lblArrow
+      - dataArrow
+      - lblFrz
+      - dataFrz
     - detailToolDif - レベル計算ツール値描画エリア
-      - graphToolDif
-        - lblToolDif
-        - dataToolDif
-        - lblDouji
-        - lblTate
-        - dataDouji
-        - dataTate
-        - lblArrowInfo
-        - dataArrowInfo
-        - lblArrowInfo2
-        - dataArrowInfo2
-        - lnkDifInfo
+      - lblToolDif
+      - dataToolDif
+      - lblDouji
+      - lblTate
+      - dataDouji
+      - dataTate
+      - lblArrowInfo
+      - dataArrowInfo
+      - lblArrowInfo2
+      - dataArrowInfo2
+      - lnkDifInfo
 - btnBack
 - btnKeyConfig
 - btnPlay
