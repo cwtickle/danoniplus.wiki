@@ -1,7 +1,7 @@
 # IDリファレンス
 
 ## タイトル画面
-<img src="./wiki/id01_title.png" width="90%">
+<img src="./wiki/id01_title.png" width="100%">
 
 - divBack
 - lblArrow
@@ -23,8 +23,8 @@
   - maskTitleSprite*N*
 
 ## 設定画面
-<img src="./wiki/id02_settings01.png" width="90%">  
-<img src="./wiki/id02_settings02.png" width="90%">
+<img src="./wiki/id02_settings01.png" width="100%">  
+<img src="./wiki/id02_settings02.png" width="100%">
 
 - divBack
 - lblTitle
@@ -146,7 +146,7 @@
 - btnSave
 
 ## Display画面
-<img src="./wiki/id03_settings01.png" width="90%">  
+<img src="./wiki/id03_settings01.png" width="100%">  
 
 - divBack
 - lblTitle
@@ -183,7 +183,7 @@
 - btnSettings
 
 ## キーコンフィグ画面
-<img src="./wiki/id04_keyconfig.png" width="45%">  
+<img src="./wiki/id04_keyconfig.png" width="50%">  
 
 - divBack
 - lblTitle
@@ -263,7 +263,7 @@
 - lblReady - Ready表示
 
 ## 結果画面
-<img src="./wiki/id07_result.png" width="90%">
+<img src="./wiki/id07_result.png" width="100%">
 
 - divBack
 - backResultSprite - 背景モーション(結果)
