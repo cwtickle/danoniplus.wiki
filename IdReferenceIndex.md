@@ -146,6 +146,8 @@
 - btnSave
 
 ## Display画面
+<img src="./wiki/id03_settings01.png" width="90%">  
+
 - divBack
 - lblTitle
 - optionsprite - 設定描画エリア
