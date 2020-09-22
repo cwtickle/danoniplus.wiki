@@ -79,6 +79,7 @@ ParaFla版をベースとしているため、ほとんどの項目はそのま�
 - [commentAutoBr](dos-h0067-commentAutoBr) [:pencil:](dos-h0067-commentAutoBr/_edit) コメント表示時に改行タグを自動挿入する設定
 - [commentExternal](dos-h0068-commentExternal) [:pencil:](dos-h0068-commentExternal/_edit) コメントを本体の外部に置く設定
 - [masktitleButton](dos-h0043-masktitleButton) [:pencil:](dos-h0043-masktitleButton/_edit) タイトル画面上のボタン群の有効/無効設定
+- [resultDelayFrame](dos-h0076-resultDelayFrame) [:pencil:](dos-h0076-readyDelayFrame/_edit) CLEARED/FAILEDが表示されるまでの遅延フレーム数
 - [maskresultButton](dos-h0044-maskresultButton) [:pencil:](dos-h0044-maskresultButton/_edit) リザルト画面上のボタン群の有効/無効設定
 - [resultMotionSet](dos-h0048-resultMotionSet) [:pencil:](dos-h0048-resultMotionSet/_edit) リザルトモーションのON/OFF設定
 - [**resultFormat**](dos-h0072-resultFormat) [:pencil:](dos-h0072-resultFormat/_edit) リザルトデータのフォーマット設定
