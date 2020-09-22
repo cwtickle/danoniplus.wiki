@@ -12,9 +12,10 @@
 - リザルトデータの**フォーマット機能**を実装
 - Ready表示の**アニメーション変更、先頭色変更**に対応
 - Ready表示の遅延フレーム設定について、プレイ中のフェードイン有効時は無効にするよう変更
+- 結果画面のCLEARED / FAILED表示に対する遅延フレーム設定を実装
 
 ### 💡 Feature Updates
-- [**v16.3.0**](../releases/tag/v16.3.0) / [**v16.2.1**](../releases/tag/v16.2.1) / [**v16.1.0**](../releases/tag/v16.1.0) / [v16.0.0](../releases/tag/v16.0.0)
+- [v16.4.0](../releases/tag/v16.4.0) / [**v16.3.0**](../releases/tag/v16.3.0) / [**v16.2.1**](../releases/tag/v16.2.1) / [**v16.1.0**](../releases/tag/v16.1.0) / [v16.0.0](../releases/tag/v16.0.0)
 
 ### 📔 Documentation
 - [ID一覧](IdReferenceIndex)
