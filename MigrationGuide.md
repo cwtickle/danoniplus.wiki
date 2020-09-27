@@ -2,6 +2,24 @@
 - 最新の情報は[Release](../../releases)をご覧ください。
 - 更新情報の概要については[更新情報(UpdateInfo)](UpdateInfo)もご覧ください。
 
+## ⭐ v16 -> v17
+ReleasesのFiles Changedの項目を参照してください。  
+※現状、特記事項はありません。
+
+### 1. ラベル・ボタン・色付きオブジェクト作成用関数の変更
+- それぞれ次の関数に移行しています。
+
+|変更前関数|変更後関数|概要|
+|----|----|----|
+|createDivCssLabel|createDivCss2Label|ラベル作成用関数|
+|createCssButton|createCss2Button|ボタン作成用関数|
+|createColorObject|createColorObject2|色付きオブジェクト作成用関数|
+
+#### 🛠 修正事項
+- 変更前関数は残しているのでそのままでも問題はありませんが、  
+今後`danoni_legacy_function.js`へ移動となる可能性があります。  
+customjsで指定している場合はご注意ください。
+
 ## ⭐ v15 -> v16
 ReleasesのFiles Changedの項目を参照してください。  
 ※現状、特記事項はありません。
