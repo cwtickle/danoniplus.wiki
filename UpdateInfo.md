@@ -3,6 +3,12 @@
 - 最新の情報は[Release](../../releases)をご覧ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
+## ⭐ v17
+- ラベル・ボタン・色付きオブジェクト作成用関数を作り直し
+
+### 💡 Feature Updates
+- [v17.0.0](../releases/tag/v17.0.0)
+
 ## ⭐ v16
 - プレイ画面範囲の横幅・位置調整機能を追加
 - `KeyboardEvent.keyCode`を`KeyboardEvent.code`へ置き換え
