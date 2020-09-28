@@ -14,7 +14,7 @@
 - なし
 
 ### 使用例
-- _obj内の要素については未指定の場合、変更しない。
+- btnSaveのidがついたボタンの座標位置、サイズを変更する例
 ```javascript
 changeStyle(`btnSave`, {x: 20, y: 30, w:170, h:45, siz:14, align:C_ALIGN_RIGHT`});
 ```
