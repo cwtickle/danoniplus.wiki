@@ -11,6 +11,7 @@
 - [g_detailObj](obj-v0008-g_detailObj) [:pencil:](obj-v0008-g_detailObj/_edit) 
 - [g_wordObj](obj-v0009-g_wordObj) [:pencil:](obj-v0009-g_wordObj/_edit) 
 - g_resultObj
+- g_resultMsgObj
 - g_rankObj
 - g_hidSudObj
 - g_posObj
@@ -87,7 +88,7 @@
 - **createSprite** (_parentObjName, _newObjName, _x, _y, _width, _height, _options)
 - **deleteChildspriteAll** (_parentObjName)
 - createCssButton (_obj, _func)
-- [**createCss2Button** (_id, _text, _func, {x, y, w, h, siz, align, title, ...rest}, ...classes)](fnc-c0004-createCss2Button) [:pencil:](fnc-c0004-createCss2Button/_edit)
+- [**createCss2Button** (_id, _text, _func, {x, y, w, h, siz, align, title, ...rest}, ..._classes)](fnc-c0004-createCss2Button) [:pencil:](fnc-c0004-createCss2Button/_edit)
 - [**changeStyle** (_id, {x, y, w, h, siz, align, title, ...rest})](fnc-c0005-changeStyle) [:pencil:](fnc-c0005-changeStyle/_edit)
 - getTitleDivLabel (_id, _titlename, _x, _y)
 - **clearWindow** ()
