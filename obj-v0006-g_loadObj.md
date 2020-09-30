@@ -13,3 +13,6 @@ g_loadObj[`score.txt`] = true;
 
 ### 生成タイミング
 - `loadScript ()`呼び出し時（ファイルの読み込み）
+
+### プロパティと生成値
+- main (boolean): true
