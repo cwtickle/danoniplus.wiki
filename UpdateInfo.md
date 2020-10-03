@@ -9,7 +9,7 @@
 - ボタン及びラベルのスタイル一括変更関数を実装
 
 ### 💡 Feature Updates
-- [v17.1.0](../releases/tag/v17.1.0) / [v17.0.1](../releases/tag/v17.0.1)
+- [v17.2.0](../releases/tag/v17.2.0) / [v17.1.0](../releases/tag/v17.1.0) / [v17.0.1](../releases/tag/v17.0.1)
 
 ### 📔 Documentation
 - [オブジェクト一覧](objectReferenceIndex) ( [createDivCss2Label](fnc-c0002-createDivCss2Label) / [createColorObject2](fnc-c0003-createColorObject2) / [createCss2Button](fnc-c0004-createCss2Button) / [changeStyle](fnc-c0005-changeStyle) )
