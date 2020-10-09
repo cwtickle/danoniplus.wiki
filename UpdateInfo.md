@@ -11,7 +11,7 @@
 - strictモードを再有効化
 
 ### 💡 Feature Updates
-- [v17.4.0](../releases/tag/v17.4.0) / [v17.3.0](../releases/tag/v17.3.0) / [v17.2.0](../releases/tag/v17.2.0) / [v17.1.0](../releases/tag/v17.1.0) / [v17.0.1](../releases/tag/v17.0.1)
+- [**v17.4.0**](../releases/tag/v17.4.0) / [v17.3.0](../releases/tag/v17.3.0) / [v17.2.0](../releases/tag/v17.2.0) / [v17.1.0](../releases/tag/v17.1.0) / [v17.0.1](../releases/tag/v17.0.1)
 
 ### 📔 Documentation
 - 譜面ヘッダー仕様 ( [titlesize](dos-h0030-titlesize) / [titlefont](dos-h0031-titlefont)  / [titlepos](dos-h0033-titlepos) )
