@@ -6,7 +6,18 @@
 ReleasesのFiles Changedの項目を参照してください。  
 ※現状、特記事項はありません。
 
-### 1. ラベル・ボタン・色付きオブジェクト作成用関数の変更
+### 1. strictモードの再有効化 (ver17.4.0より)
+- v2～v17.3まで、strictモードが有効になっていませんでした。  
+ver17.4.0より再度有効化しています。  
+カスタムjsにて予約語を利用していたり、変数を初期化していない場合動作しないことがあります。
+
+#### 🛠 修正事項
+- カスタムjsにて変数を初期化していること、予約語を使用していないことを確認してください。  
+以下は予約語のため、変数に使用できません。
+  - implements、interface、let、package、private、protected、public、static、yield
+- 参考：https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Strict_mode
+
+### 2. ラベル・ボタン・色付きオブジェクト作成用関数の変更
 - それぞれ次の関数に移行しています。
 
 |変更前関数|変更後関数|概要|
