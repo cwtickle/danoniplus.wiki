@@ -35,10 +35,8 @@
 * [オブジェクトリファレンス](varReference) [:pencil:](varReference/_edit)
 
 ## Tips
+* [tips一覧](tips-index) [:pencil:](tips-index/_edit)
 * [XXXX-tipsテンプレート](tips-XXXX-template) [:pencil:](tips-XXXX-template/_edit)
-* [タイトルや歌詞表示に半角コンマ(,)を使う](tips-0001-comma) [:pencil:](tips-0001-comma/_edit)
-* [背景の表示方法](tips-0002-background) [:pencil:](tips-0002-background/_edit)
-* [画面の位置調整方法](tips-0003-position-adjustment) [:pencil:](tips-0003-position-adjustment/_edit)
 
 ## For Developers
 * [ブランチポリシー](BranchesPolicy) [:pencil:](BranchesPolicy/_edit)
