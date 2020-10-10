@@ -35,7 +35,7 @@
 * [オブジェクトリファレンス](varReference) [:pencil:](varReference/_edit)
 
 ## Tips
-* [tips一覧](tips-index) [:pencil:](tips-index/_edit)
+* [Tips一覧](tips-index) [:pencil:](tips-index/_edit)
 * [XXXX-tipsテンプレート](tips-XXXX-template) [:pencil:](tips-XXXX-template/_edit)
 
 ## For Developers
