@@ -6,5 +6,6 @@
 - [[0002] 背景の表示方法](tips-0002-background) [:pencil:](tips-0002-background/_edit)
 - [[0003] 画面の位置調整方法](tips-0003-position-adjustment) [:pencil:](tips-0003-position-adjustment/_edit)
 - [[0004] カスタムキーテンプレート](tips-0004-extrakeys) [:pencil:](tips-0004-extrakeys/_edit)
+- [[0005] ボタン処理の拡張・上書き](tips-0005-button-expansion) [:pencil:](tips-0005-button-expansion/_edit)
 
 - [[XXXX] tipsテンプレート](tips-XXXX-template) [:pencil:](tips-XXXX-template/_edit)
