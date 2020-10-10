@@ -21,7 +21,7 @@
 ### 処理を足す
 - `g_btnAddFunc.` の後に処理を追加するボタンのID名を指定します。  
 下記の例では、「Click Here!!」のボタン (btnStart)に処理を追加しています。  
-- ID名については [ID一覧](IdReference)をご覧ください。
+- ID名については [ID一覧](IdReferenceIndex)をご覧ください。
 - 既存ボタンの処理がされた後に、追加処理を行います。
 ```javascript
     g_btnAddFunc.btnStart = _ => {
@@ -47,4 +47,4 @@
 - ティックル
 
 ## 関連項目
-- [ID一覧](IdReference)
+- [ID一覧](IdReferenceIndex)
