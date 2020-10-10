@@ -16,7 +16,7 @@
 |キーコンフィグ画面|customKeyConfigInit<br>customKeyConfigInit2|
 |メイン画面(初期)|customMainInit<br>customMainInit2|
 |メイン画面(フレーム毎)|customMainEnterFrame<br>customMainEnterFrame2|
-|結果画面|customResultInit|customResultInit2|
+|結果画面|customResultInit<br>customResultInit2|
 
 ### 処理を足す
 - `g_btnAddFunc.` の後に処理を追加するボタンのID名を指定します。  
