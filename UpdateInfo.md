@@ -5,13 +5,13 @@
 
 ## ⭐ v17
 - ラベル・ボタン・色付きオブジェクト作成用関数を作り直し
-- ボタンクリック後の処理に対して処理を追加できる機能を実装
+- ボタンクリック、右クリック後の処理に対して処理を追加できる機能を実装
 - ボタン及びラベルのスタイル一括変更関数を実装
 - タイトル文字のフォントと位置について2行目指定ができるように変更
 - strictモードを再有効化
 
 ### 💡 Feature Updates
-- [**v17.4.0**](../releases/tag/v17.4.0) / [v17.3.0](../releases/tag/v17.3.0) / [v17.2.0](../releases/tag/v17.2.0) / [v17.1.0](../releases/tag/v17.1.0) / [v17.0.1](../releases/tag/v17.0.1)
+- [v17.5.0](../releases/tag/v17.5.0) / [**v17.4.0**](../releases/tag/v17.4.0) / [v17.3.0](../releases/tag/v17.3.0) / [v17.2.0](../releases/tag/v17.2.0) / [v17.1.0](../releases/tag/v17.1.0) / [v17.0.1](../releases/tag/v17.0.1)
 
 ### 📔 Documentation
 - 譜面ヘッダー仕様 ( [titlesize](dos-h0030-titlesize) / [titlefont](dos-h0031-titlefont)  / [titlepos](dos-h0033-titlepos) )
