@@ -2,6 +2,26 @@
 - 最新の情報は[Release](../../releases)をご覧ください。
 - 更新情報の概要については[更新情報(UpdateInfo)](UpdateInfo)もご覧ください。
 
+## ⭐ v17 -> v18
+ReleasesのFiles Changedの項目を参照してください。  
+
+### 1. 矢印・フリーズアローの個別属性の変更について
+- 直接使用する機会は無いかもしれませんが、矢印・フリーズアローの個別属性の仕様が変わりました。
+カスタムjsで使用している場合、修正が必要です。
+
+#### 🛠 修正事項
+- [主要オブジェクトのプロパティ](objectMainRef)に記載の変数を使用している場合、修正が必要です。
+
+変更前
+```javascript
+const boostSpd = parseFloat(document.querySelector(`#arrow${_j}_${_k}`).getAttribute(`boostSpd`));
+```
+
+変更後
+```javascript
+const boostSpd = g_attrObj[`arrow${_j}_${_k}`].boostSpd;
+```
+
 ## ⭐ v16 -> v17
 ReleasesのFiles Changedの項目を参照してください。  
 
