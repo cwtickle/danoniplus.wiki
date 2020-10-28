@@ -34,8 +34,6 @@
 ツールにて譜面データやHTMLデータの変換が可能です。  
 詳細は[Chart ConverterのWiki](https://github.com/cwtickle/danoniplus-converter/wiki)をご覧ください。  
 
-変換したデータに対して、
-
 ### 1-B. 譜面のコンバート（従来の方法）
 
 譜面ファイルについて、"&"を "|" で全置換します。  
