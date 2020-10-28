@@ -11,7 +11,7 @@
 
 2. [Releases](https://github.com/cwtickle/danoniplus/releases)へアクセスします。 
 
-<img src="./wiki/danoniReleaseC.png" width="600">
+<img src="./wiki/danoniReleaseC.png" width="80%">
 
 現在のバージョンから最新バージョンの間の赤枠の部分を確認します  
 （別ファイルになっている箇所が、更新箇所です）。   
