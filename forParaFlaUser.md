@@ -71,8 +71,6 @@ blankFrameは、ParaFla!ソースで言うところの開始前の「何もし�
    |tuning=ティックル,http://cw7.sakura.ne.jp/|
 '>
 <div id="canvas-frame" style="width:600px;margin:auto;">
-   <canvas id="layer0" width="600" height="500"></canvas> <!-- v10以降、この行は不要 -->
-   <canvas id="layer1" width="600" height="500"></canvas> <!-- v10以降、この行は不要 -->
 </div>
 ```
 
@@ -115,4 +113,4 @@ ParaFla!ソースで作ったswfでは出てこない、設定可能な譜面ヘ
 |adjustment|現行の譜面に対してどれだけ何フレーム早く/遅くするかを指定。<br>\|adjustment=40\||
 |endFrame|楽曲終了時のフレーム数(分秒指定も可能)。<br>通常は楽曲データから取得するため不要だが、尺余りするときに使う。<br>\|endFrame=6000\| もしくは \|endFrame=1:40\||
 |fadeFrame|フェードアウトするタイミングのフレーム数(分秒指定も可能)。<br>譜面別に指定が可能で、$で区切る。<br>\|fadeFrame=3600$7200\| もしくは \|fadeFrame=1:00$2:00\|
-|titlesize|タイトル画面の曲名の文字サイズを変更。枠から外れる場合に使用。<br>titlesize=40|
+|titlesize|タイトル画面の曲名の文字サイズを変更。枠から外れる場合に使用。<br>\|titlesize=40\||
