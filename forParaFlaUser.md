@@ -50,11 +50,10 @@
 
 次の情報を譜面ファイルに付加します。   
 `
-|musicUrl=nosound.mp3|blankFrame=200|
+|musicUrl=nosound.mp3|adjustment=0|
 `  
-
-blankFrameは、ParaFla!ソースで言うところの開始前の「何もしない」フレームに相当します。  
-デフォルトのままなら200のはず。  
+adjustmentは、現行の譜面に対してどれだけ何フレーム早く/遅くするかを指定するかを設定します。  
+この後で修正します。
 
 この状態で、譜面ファイルの中身を全て選択し、  
 サンプルページのソースにある下記の間に入れます。  
@@ -70,7 +69,7 @@ blankFrameは、ParaFla!ソースで言うところの開始前の「何もし�
    |difData=11W,Normal,3.5,x,10,5$11W,Hard,3.5,70,2,7|
    |setColor=0x9999ff,0xccffff,0xffffff,0xffff99,0xff9966|
    |frzColor=0x00ffff,0x6600ff,0xffff66,0xffff66|
-   |startFrame=0|blankFrame=195|
+   |startFrame=0|adjustment=0|
    |musicUrl=nosound.mp3|
    |left_data=264,857,1704,1873,1916,2043|leftdia_data=603,920,1492,1619,4351|down_data=899,1471,1556,1958,2170|
    |color_data=200,34,0xcc99ff,200,35,0x9966ff|
