@@ -4,7 +4,7 @@
 <img src="./wiki/parafla3.png" width="100%">
 
 ## ソースの構成
-「js」「css」「img」「skin」はこの構成で、階層を変えないでください。  
+「js」「css」「img」「music」「skin」はこの構成で、階層を変えないでください。  
 ![](./wiki/parafla2.png)
 
 |フォルダ名|内容|
