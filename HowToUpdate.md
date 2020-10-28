@@ -82,7 +82,8 @@
 - この一覧より、拡張子が「.js」「.css」に変更があったファイルで、  
 ダウンロードしていないものがあれば最新の「Release」より、  
 「Source code(zip)」一式をダウンロードして表示されたファイルを上書きしてください。  
-(ただし、danoni_custom.jsは中身を確認したうえで上書きが必要か確認してください。)
+(ただし、「danoni_custom.js」「danoni_custom2.js」「danoni_setting.js」は  
+中身を確認したうえで上書きが必要か確認してください。通常は上書き不要です。)
 <img src="./wiki/danoniRelease8.png" width="600">
 
 - メジャーバージョンアップの場合、直近のRelease状況（Recent Changes）や  
