@@ -1,8 +1,7 @@
 # ParaFla!ソース利用者向け 作品移行方法
 ## ソース一式をダウンロード  
-Clone or Download より、一式をダウンロードします。  
-(Gitがわかる人や、今後ソース管理をしたい人はCloneした方がいいかもしれません。)  
-![Download Source](./wiki/parafla1.png)
+[Release](../../releases)ページより、「Source code」を選択してダウンロードします。  
+<img src="./wiki/parafla3.png" width="100%">
 
 ## ソースの構成
 「js」「css」「img」はこの構成で、階層を変えないでください。  
