@@ -7,14 +7,15 @@
 <img src="./wiki/danoniVersion.png" width="400">
 
 ## バージョンアップ方法（Gitを利用しない場合）
-※メジャーバージョンアップを伴う場合、下記の「メジャーバージョンアップを含む更新を行う場合」もご覧ください。
+※メジャーバージョンアップを伴う場合、  
+下記の「メジャーバージョンアップを含む更新を行う場合」もご覧ください。
 
-2. [Releases](https://github.com/cwtickle/danoniplus/releases)へアクセスします。 
+2. [Releases](https://github.com/cwtickle/danoniplus/releases)へアクセスします。   
+File changed項目に、今回更新すべきファイルの一覧が載っています。  
+現在のバージョンより、「最終更新」のバージョンが大きいファイル全てが更新対象です。
 
 <img src="./wiki/danoniReleaseC.png" width="100%">
 
-現在のバージョンから最新バージョンの間の赤枠の部分を確認します  
-（別ファイルになっている箇所が、更新箇所です）。   
 通常は「danoni_main.js」のみをダウンロードすれば問題ありません。  
 上記のように、他のファイルも対象になっている場合は合わせてダウンロードします。  
 
