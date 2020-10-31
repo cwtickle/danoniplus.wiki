@@ -10,6 +10,7 @@
 - [g_gaugeOptionObj](obj-v0007-g_gaugeOptionObj) [:pencil:](obj-v0007-g_gaugeOptionObj/_edit) 
 - [g_detailObj](obj-v0008-g_detailObj) [:pencil:](obj-v0008-g_detailObj/_edit) 
 - [g_wordObj](obj-v0009-g_wordObj) [:pencil:](obj-v0009-g_wordObj/_edit) 
+- g_attrObj
 - g_resultObj
 - g_resultMsgObj
 - g_rankObj
@@ -45,8 +46,8 @@
   - **movArrow** (_j, _k, _name)
   - **makeFrzArrow** (_j, _arrowCnt, _name, _normalColor, _barColor)
   - **movFrzArrow** (_j, _k, _name)
-  - frzMoving (_j, _k, _name, _frzRoot, _cnt)
-  - frzHitMotion (_j, _k, _name, _frzRoot, _cnt)
+  - frzMoving (_j, _k, _name, _frzRoot, _cnt) ※v18以降廃止
+  - frzHitMotion (_j, _k, _name, _frzRoot, _cnt) ※v18以降廃止
 - flowTimeline ()
 - resultInit ()
   - withString (_baseString, _flg, _displayText)
@@ -69,6 +70,7 @@
 - multiAppend (_baseObj, ...rest)
 - setAttrs (_baseObj, { ...rest })
 - getNumAttr (_baseObj, _attrkey)
+- hasVal (_data)
 - transCode (_setKey)
 - blockCode (_setKey)
 - openLink (_url)
@@ -220,6 +222,7 @@
 - **changeHitFrz** (_j, _k, _name)
 - **changeFailedFrz** (_j, _k)
 - **keyIsDown** (_keyCode)
+- checkJudgment (_difCnt)
 - **judgeArrow** (_j)
 - displayDiff (_difFrame, _justFrames)
 - countFastSlow (_difFrame, _justFrames)
