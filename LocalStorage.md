@@ -14,6 +14,15 @@ Dancing☆Onigiri (CW Edition)で使用しているローカルストレージ�
 |reverseX|ON|keyExtraList指定キー(Xkey)におけるReverseの初期値|
 |keyCtrlX|37, 40, (38,0), 39, 83, 68, <br>70, 32, 74, 75, 76|keyExtraList指定キー(Xkey)におけるキーコンフィグの初期値|
 |keyCtrlPtnX|0|keyExtraList指定キー(Xkey)におけるベースとするキーコンフィグパターン|
+|appearance|Visible|Appearanceの初期値|
+|opacity|100|Opacityの初期値|
+|d_stepzone|ON|Display:StepZoneの初期値|
+|d_judgment|ON|Display:Judgmentの初期値|
+|d_fastslow|ON|Display:FastSlowの初期値|
+|d_lifegauge|ON|Display:LifeGaugeの初期値|
+|d_score|ON|Display:Scoreの初期値|
+|d_musicinfo|ON|Display:MusicInfoの初期値|
+|d_filterline|ON|Display:FilterLineの初期値|
 
 ### ハイスコア(highscores)詳細
 
