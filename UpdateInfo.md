@@ -14,6 +14,7 @@
 
 ### 📔 Documentation
 - [主要オブジェクトのプロパティ](objectMainRef)
+- [ローカルストレージ仕様](LocalStorage)
 
 ## ⭐ v17
 - ラベル・ボタン・色付きオブジェクト作成用関数を作り直し
