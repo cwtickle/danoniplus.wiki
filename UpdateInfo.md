@@ -5,9 +5,12 @@
 
 ## ⭐ v18
 - 矢印・フリーズアローの個別属性設定を見直し
+- Display設定周りのローカルストレージ保存に対応
+- Adjustment, Volume, Appearance, Opacityに限り、ローカル保存している設定を選択時に
+アスタリスクを付けるように変更
 
 ### 💡 Feature Updates
-- [v18.0.0](../releases/tag/v18.0.0)
+- [**v18.1.0**](../releases/tag/v18.1.0) / [v18.0.0](../releases/tag/v18.0.0)
 
 ### 📔 Documentation
 - [主要オブジェクトのプロパティ](objectMainRef)
