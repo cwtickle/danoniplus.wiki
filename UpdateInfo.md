@@ -8,11 +8,15 @@
 - Display設定周りのローカルストレージ保存に対応
 - Adjustment, Volume, Appearance, Opacityに限り、ローカル保存している設定を選択時に
 アスタリスクを付けるように変更
+- 23keyを既定キーとして実装
+- 矢印・フリーズアロー色の強制グラデーション指定/解除設定を実装
 
 ### 💡 Feature Updates
-- [**v18.1.0**](../releases/tag/v18.1.0) / [v18.0.0](../releases/tag/v18.0.0)
+- [**v18.2.0**](../releases/tag/v18.2.0) / [**v18.1.0**](../releases/tag/v18.1.0) / [v18.0.0](../releases/tag/v18.0.0)
 
 ### 📔 Documentation
+- 譜面ヘッダー仕様 ( [defaultColorgrd](dos-h0061-defaultColorgrd) )
+- [譜面データ仕様](dos_score)
 - [主要オブジェクトのプロパティ](objectMainRef)
 - [ローカルストレージ仕様](LocalStorage)
 
