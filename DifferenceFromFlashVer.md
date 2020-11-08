@@ -110,7 +110,7 @@
 |----|----|----|----|
 |5|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |7, 7i, 8, 9A[DP], 9B, <br>11, 11L, 11i, 12, 13[TP],<br>14i, 15A, 15B, 16i, 17|:heavy_check_mark:|:heavy_check_mark:|:x:|
-|9i, 11W, 14|:heavy_check_mark:|:x:|:x:|
+|9i, 11W, 14, 23|:heavy_check_mark:|:x:|:x:|
 |上記以外の独自拡張キー|:heavy_check_mark:|:x:|:x:|
 
 ## キー数の設定
