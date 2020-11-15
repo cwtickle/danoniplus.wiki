@@ -10,7 +10,7 @@
 - [g_gaugeOptionObj](obj-v0007-g_gaugeOptionObj) [:pencil:](obj-v0007-g_gaugeOptionObj/_edit) 
 - [g_detailObj](obj-v0008-g_detailObj) [:pencil:](obj-v0008-g_detailObj/_edit) 
 - [g_wordObj](obj-v0009-g_wordObj) [:pencil:](obj-v0009-g_wordObj/_edit) 
-- g_attrObj
+- [g_attrObj](obj-v0010-g_attrObj) [:pencil:](obj-v0010-g_attrObj/_edit)
 - g_resultObj
 - g_resultMsgObj
 - g_rankObj
