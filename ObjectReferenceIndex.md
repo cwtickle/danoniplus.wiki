@@ -13,7 +13,7 @@
 - [**g_attrObj**](obj-v0010-g_attrObj) [:pencil:](obj-v0010-g_attrObj/_edit)
 - [g_resultObj](obj-v0011-g_resultObj) [:pencil:](obj-v0011-g_resultObj/_edit)
 - [g_resultMsgObj](obj-v0012-g_resultMsgObj) [:pencil:](obj-v0012-g_resultMsgObj/_edit)
-- g_rankObj
+- [g_rankObj](obj-v0013-g_rankObj) [:pencil:](obj-v0013-g_rankObj/_edit)
 - g_hidSudObj
 - g_posObj
 - g_diffObj
