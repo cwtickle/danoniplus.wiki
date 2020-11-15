@@ -10,9 +10,9 @@
 - [g_gaugeOptionObj](obj-v0007-g_gaugeOptionObj) [:pencil:](obj-v0007-g_gaugeOptionObj/_edit) 
 - [g_detailObj](obj-v0008-g_detailObj) [:pencil:](obj-v0008-g_detailObj/_edit) 
 - [g_wordObj](obj-v0009-g_wordObj) [:pencil:](obj-v0009-g_wordObj/_edit) 
-- [g_attrObj](obj-v0010-g_attrObj) [:pencil:](obj-v0010-g_attrObj/_edit)
+- [**g_attrObj**](obj-v0010-g_attrObj) [:pencil:](obj-v0010-g_attrObj/_edit)
 - [g_resultObj](obj-v0011-g_resultObj) [:pencil:](obj-v0011-g_resultObj/_edit)
-- g_resultMsgObj
+- [g_resultMsgObj](obj-v0012-g_resultMsgObj) [:pencil:](obj-v0012-g_resultMsgObj/_edit)
 - g_rankObj
 - g_hidSudObj
 - g_posObj
