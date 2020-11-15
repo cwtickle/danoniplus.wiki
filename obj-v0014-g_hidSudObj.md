@@ -3,7 +3,7 @@
 ## g_hidSudObj
 
 ### 概要
-- Appearance設定に関する各種情報を管理するオブジェクト。   
+- Appearanceフィルタに関する各種情報を管理するオブジェクト。   
  
 ```javascript
 const g_hidSudObj = {
