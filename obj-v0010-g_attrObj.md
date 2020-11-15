@@ -4,7 +4,8 @@
 
 ### 概要
 - 矢印・フリーズアロー個別の属性を管理するためのオブジェクト。   
-v17まではオブジェクトの`setAttribute`により管理していましたが、v18以降は`g_attrObj`で管理しています。  
+v17まではオブジェクトの`setAttribute`により管理していましたが、  
+v18以降は`g_attrObj`で管理しています。  
 ```javascript
 const g_attrObj = {};
 const arrowName = `arrow0_20`; // 0番目のレーンの20番目に出現させる矢印
