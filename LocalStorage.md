@@ -16,6 +16,7 @@ Dancing☆Onigiri (CW Edition)で使用しているローカルストレージ�
 |keyCtrlPtnX|0|keyExtraList指定キー(Xkey)におけるベースとするキーコンフィグパターン|
 |appearance|Visible|Appearanceの初期値|
 |opacity|100|Opacityの初期値|
+|colorType|Default|colorTypeの初期値|
 |d_stepzone|ON|Display:StepZoneの初期値|
 |d_judgment|ON|Display:Judgmentの初期値|
 |d_fastslow|ON|Display:FastSlowの初期値|
