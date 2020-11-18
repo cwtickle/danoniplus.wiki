@@ -5,14 +5,15 @@
 
 ## ⭐ v18
 - 矢印・フリーズアローの個別属性設定を見直し
-- Display設定周りのローカルストレージ保存に対応
-- Adjustment, Volume, Appearance, Opacityに限り、ローカル保存している設定を選択時に
+- Display設定, Appearance, Opacity, ColorTypeのローカルストレージ保存に対応
+- Adjustment, Volume, Appearance, Opacity, ColorTypeに限り、ローカル保存している設定を選択時に
 アスタリスクを付けるように変更
 - 23keyを既定キーとして実装
 - 矢印・フリーズアロー色の強制グラデーション指定/解除設定を実装
+- 背景・マスクモーションで使用可能な画像ファイル拡張子にsvg形式を追加
 
 ### 💡 Feature Updates
-- [**v18.2.0**](../releases/tag/v18.2.0) / [**v18.1.0**](../releases/tag/v18.1.0) / [v18.0.0](../releases/tag/v18.0.0)
+- [**v18.3.0**](../releases/tag/v18.3.0) / [**v18.2.0**](../releases/tag/v18.2.0) / [**v18.1.0**](../releases/tag/v18.1.0) / [v18.0.0](../releases/tag/v18.0.0)
 
 ### 📔 Documentation
 - 譜面ヘッダー仕様 ( [defaultColorgrd](dos-h0061-defaultColorgrd) )
