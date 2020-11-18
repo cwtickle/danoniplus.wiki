@@ -6,8 +6,8 @@
 ## ⭐ v18
 - 矢印・フリーズアローの個別属性設定を見直し
 - Display設定, Appearance, Opacity, ColorTypeのローカルストレージ保存に対応
-- Adjustment, Volume, Appearance, Opacity, ColorTypeに限り、ローカル保存している設定を選択時に
-アスタリスクを付けるように変更
+- Adjustment, Volume, Appearance, Opacity, ColorTypeに限り、  
+ローカル保存している設定を選択時にアスタリスクを付けるように変更
 - 23keyを既定キーとして実装
 - 矢印・フリーズアロー色の強制グラデーション指定/解除設定を実装
 - 背景・マスクモーションで使用可能な画像ファイル拡張子にsvg形式を追加
