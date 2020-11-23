@@ -19,6 +19,7 @@
 ### 📔 Documentation
 - 譜面ヘッダー仕様 ( [defaultColorgrd](dos-h0061-defaultColorgrd) )
 - [譜面データ仕様](dos_score)
+- 譜面データによる画面効果 ( [back/mask_data](dos-e0004-animationData) )
 - [主要オブジェクトのプロパティ](objectMainRef)
 - [ローカルストレージ仕様](LocalStorage)
 - [譜面データにおける特殊文字の取り扱い](SpecialCharacters)
