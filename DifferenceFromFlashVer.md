@@ -174,6 +174,10 @@
 |----|----|----|----|
 |ハイスコア|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|
 |プレイ・クリア回数|:x:|:heavy_check_mark:|:heavy_minus_sign:|
+|譜面位置調整 (Adjustment)|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|
+|音量調整|:heavy_check_mark:|:x:|:heavy_minus_sign:|
+|画面内の非表示化 (Dark)|:heavy_check_mark:|:x:|:heavy_minus_sign:|
+|矢印の一部非表示化 (Appearance)|:heavy_check_mark:|:x:|:heavy_minus_sign:|
 |リバース設定(キー毎)|:heavy_check_mark:|:x:|:heavy_minus_sign:|
 |キーコンフィグ(キー毎)|:heavy_check_mark:|:x:|:heavy_minus_sign:|
 
