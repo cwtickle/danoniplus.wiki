@@ -13,7 +13,7 @@
 |----|----|----|
 |ローカル (htmlを直接開く方法)|:x:|:heavy_check_mark:|
 |ローカル (Xamppを使用してサーバーを立てる方法)|:heavy_check_mark:|:heavy_check_mark:|
-|サーバー (Web上にアップロードして公開した状態)|:heavy_check_mark:|:heavy_check_mark:|
+|リモート (Web上にアップロードして公開した状態)|:heavy_check_mark:|:heavy_check_mark:|
 
 ## HTML5のAudio要素を使用した場合の制限
 - HTML5のAudioはWeb Audio APIよりも機能が制限されます。  
