@@ -12,7 +12,7 @@
 |    |mp3, ogg形式|js, txt形式(エンコード有)|
 |----|----|----|
 |ローカル (htmlを直接開く方法)|:x:|:heavy_check_mark:|
-|ローカル (Xamppを使用してサーバーを立てる方法)|:heavy_check_mark:|:heavy_check_mark:|
+|ローカル ([Xamppを使用してサーバーを立てる方法](HowToLocalPlay#a-ローカルサーバーを立てる))|:heavy_check_mark:|:heavy_check_mark:|
 |リモート (Web上にアップロードして公開した状態)|:heavy_check_mark:|:heavy_check_mark:|
 
 ## HTML5のAudio要素を使用した場合の制限
