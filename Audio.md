@@ -19,6 +19,8 @@
 - HTML5のAudioはWeb Audio APIよりも機能が制限されます。  
 現状、以下の事象を確認しています。
 
+- :heavy_check_mark: 問題なし / :warning: 一部問題あり / :x: 機能使用不可
+
 ||Web Audio API|HTML5 Audio|
 |----|----|----|
 |フェードイン|:heavy_check_mark:<br>ズレなし|:warning:<br>音源によりずれることがある|
