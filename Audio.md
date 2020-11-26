@@ -23,6 +23,7 @@
 
 ||Web Audio API|HTML5 Audio|
 |----|----|----|
-|フェードイン|:heavy_check_mark:<br>ズレなし|:warning:<br>音源によりずれることがある|
+|フェードインによる<br>譜面ズレ|:heavy_check_mark:<br>ズレなし|:warning:<br>音源によりずれることがある|
 |音量設定|:heavy_check_mark:<br>問題なし|:heavy_check_mark: (Windows) 問題なし<br>:x: (Mac / iPad) 常時100％|
-|フェードアウト|:heavy_check_mark:<br>問題なし|:heavy_check_mark: (Windows) 問題なし<br>:x: (Mac / iPad) フェードアウトしない|
+|フェードイン音量|:heavy_check_mark:<br>問題なし|:heavy_check_mark: (Windows) 問題なし<br>:x: (Mac / iPad) フェードインしない|
+|フェードアウト音量|:heavy_check_mark:<br>問題なし|:heavy_check_mark: (Windows) 問題なし<br>:x: (Mac / iPad) フェードアウトしない|
