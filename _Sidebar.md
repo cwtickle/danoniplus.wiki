@@ -25,12 +25,13 @@
 * [更新情報概要](UpdateInfo) [:pencil:](UpdateInfo/_edit)
 * [サポートを終了したバージョンの不具合情報](DeprecatedVersionBugs) [:pencil:](DeprecatedVersionBugs/_edit)
 
-## Customize
+## Specification
 * [ID一覧](idReferenceIndex) [:pencil:](idReferenceIndex/_edit)  
 * [オブジェクト一覧](objectReferenceIndex) [:pencil:](objectReferenceIndex/_edit)  
 * [オブジェクト構成・ボタン](DOM) [:pencil:](DOM/_edit)  
 * [カスタムjs(スキンjs)による処理割込み](AboutCustomJs) [:pencil:](AboutCustomJs/_edit)  
 * [ローカルストレージ仕様](LocalStorage) [:pencil:](LocalStorage/_edit)  
+* [オーディオ仕様](Audio) [:pencil:](Audio/_edit)  
 * [主要オブジェクトのプロパティ](objectMainRef) [:pencil:](objectMainRef/_edit)
 * [オブジェクトリファレンス](varReference) [:pencil:](varReference/_edit)
 
