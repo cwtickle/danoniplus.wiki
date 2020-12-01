@@ -86,16 +86,16 @@
 - paddingLeft (_str, _length, _chr)
 - copyTextToClipboard (_textVal)
 - createDiv (_id, _x, _y, _width, _height)
-- createDivCssLabel (_id, _x, _y, _width, _height, _fontsize)
+- createDivCssLabel (_id, _x, _y, _width, _height, _fontsize) ※v19以降 `danoni_legacy_function.js` へ移行
 - [**createDivCss2Label** (_id, {x, y, w, h, siz, align, ...rest}, ..._classes)](fnc-c0002-createDivCss2Label) [:pencil:](fnc-c0002-createDivCss2Label/_edit)
 - createDivCustomLabel (_id, _x, _y, _width, _height, _color, _text, _font)
 - createImg (_id, _imgPath, _x, _y, _width, _height)
-- createColorObject (_id, _color, _x, _y, _width, _height, _rotate, _styleName)
+- createColorObject (_id, _color, _x, _y, _width, _height, _rotate, _styleName) ※v19以降 `danoni_legacy_function.js` へ移行
 - [**createColorObject2** (_id, {x, y, w, h, rotate, styleName, ...rest}, ..._classes)](fnc-c0003-createColorObject2) [:pencil:](fnc-c0003-createColorObject2/_edit)
 - **createSprite** (_parentObjName, _newObjName, _x, _y, _width, _height, _options)
 - createMultipleSprite(_baseName, _num)
 - **deleteChildspriteAll** (_parentObjName)
-- createCssButton (_obj, _func)
+- createCssButton (_obj, _func) ※v19以降 `danoni_legacy_function.js` へ移行
 - [**createCss2Button** (_id, _text, _func, {x, y, w, h, siz, align, title, cxtFunc, ...rest}, ..._classes)](fnc-c0004-createCss2Button) [:pencil:](fnc-c0004-createCss2Button/_edit)
 - [**changeStyle** (_id, {x, y, w, h, siz, align, title, ...rest})](fnc-c0005-changeStyle) [:pencil:](fnc-c0005-changeStyle/_edit)
 - getTitleDivLabel (_id, _titlename, _x, _y)
