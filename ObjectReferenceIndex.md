@@ -164,6 +164,8 @@
 - interlockingButton (_headerObj, _name, _current, _next, _buttonFlg)
 
 ### キーコンフィグ画面
+- setConfigType (_evt, _scrollNum)
+- setColorType (_scrollNum)
 - resetCursor (_width, _divideCnt, _keyCtrlPtn, _resetCursorFlg, _resetPos)
 - setKeyConfigCursor (_width, _divideCnt, _keyCtrlPtn, _keyNum)
 - resetCursorMain (_width, _divideCnt, _keyCtrlPtn, _resetCursorFlg)
@@ -187,7 +189,7 @@
   - makeSpriteWordData (_data, _reverseFlg)
   - makeBackgroundData (_header, _scoreNo)
   - makeBackgroundResultData (_header, _scoreNo, _defaultHeader)
-- escapeHtml (_str)
+- **escapeHtml** (_str, _escapeList)
 - **escapeHtmlForEnabledTag** (_str)
 - **unEscapeHtml** (_str)
 - escapeHtmlForArray (_array)
