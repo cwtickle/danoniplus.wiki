@@ -19,7 +19,7 @@
 ## Specification (for creators)
 * [譜面ヘッダー仕様](dos_header) [:pencil:](dos_header/_edit)
 * [譜面本体仕様](dos_score) [:pencil:](dos_score/_edit)
-* [譜面データによる画面効果](dos_effect) [:pencil:](dos_effect/_edit)
+* [譜面エフェクト仕様](dos_effect) [:pencil:](dos_effect/_edit)
 * [共通設定ファイル仕様](dos_setting) [:pencil:](dos_setting/_edit)
 * [作品URLのクエリパラメーター仕様](QueryParameter) [:pencil:](QueryParameter/_edit)  
 * [譜面データ中の特殊文字の取り扱い](SpecialCharacters) [:pencil:](SpecialCharacters/_edit)
