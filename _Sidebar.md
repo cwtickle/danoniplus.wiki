@@ -40,5 +40,5 @@
 * [Tips一覧](tips-index) [:pencil:](tips-index/_edit)
 * [XXXX-tipsテンプレート](tips-XXXX-template) [:pencil:](tips-XXXX-template/_edit)
 
-## For Developers
+## Repository Local Rules<br>(リポジトリローカルルール・管理者向け)
 * [ブランチポリシー](BranchesPolicy) [:pencil:](BranchesPolicy/_edit)
