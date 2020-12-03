@@ -5,19 +5,9 @@
 * [ローカルでのプレイ方法](HowToLocalPlay) [:pencil:](HowToLocalPlay/_edit)
 
 ## How To Make
-
-* [ParaFla!ユーザ向け移行概要](forParaFlaUser) [:pencil:](forParaFlaUser/_edit)
 * [譜面の作成概要](HowtoMake) [:pencil:](HowtoMake/_edit)
-* [譜面ヘッダー仕様](dos_header) [:pencil:](dos_header/_edit)
-* [譜面データ仕様](dos_score) [:pencil:](dos_score/_edit)
-* [譜面データによる画面効果](dos_effect) [:pencil:](dos_effect/_edit)
-* [共通設定ファイル仕様](dos_setting) [:pencil:](dos_setting/_edit)
-* [作品URLのクエリパラメーター仕様](QueryParameter) [:pencil:](QueryParameter/_edit)  
-* [キーの仕様について](keys) [:pencil:](keys/_edit)  
+* [ParaFla!ユーザ向け移行概要](forParaFlaUser) [:pencil:](forParaFlaUser/_edit)
 * [ソースの構成](AboutSource) [:pencil:](AboutSource/_edit)
-* [実行時エラー一覧](ErrorList) [:pencil:](ErrorList/_edit)
-* [譜面データ中の特殊文字の取り扱い](SpecialCharacters) [:pencil:](SpecialCharacters/_edit)
-* [Flash版との機能差異](DifferenceFromFlashVer) [:pencil:](DifferenceFromFlashVer/_edit)
 
 ## How To Upgrade? / What's New?
 * [本体のバージョンアップ](HowToUpdate) [:pencil:](HowToUpdate/_edit)
@@ -25,7 +15,18 @@
 * [更新情報概要](UpdateInfo) [:pencil:](UpdateInfo/_edit)
 * [サポートを終了したバージョンの不具合情報](DeprecatedVersionBugs) [:pencil:](DeprecatedVersionBugs/_edit)
 
-## Specification
+## Specification (for creators)
+* [譜面ヘッダー仕様](dos_header) [:pencil:](dos_header/_edit)
+* [譜面データ仕様](dos_score) [:pencil:](dos_score/_edit)
+* [譜面データによる画面効果](dos_effect) [:pencil:](dos_effect/_edit)
+* [共通設定ファイル仕様](dos_setting) [:pencil:](dos_setting/_edit)
+* [作品URLのクエリパラメーター仕様](QueryParameter) [:pencil:](QueryParameter/_edit)  
+* [キーの仕様について](keys) [:pencil:](keys/_edit)  
+* [実行時エラー一覧](ErrorList) [:pencil:](ErrorList/_edit)
+* [譜面データ中の特殊文字の取り扱い](SpecialCharacters) [:pencil:](SpecialCharacters/_edit)
+* [Flash版との機能差異](DifferenceFromFlashVer) [:pencil:](DifferenceFromFlashVer/_edit)
+
+## Specification (for developers)
 * [ID一覧](idReferenceIndex) [:pencil:](idReferenceIndex/_edit)  
 * [オブジェクト一覧](objectReferenceIndex) [:pencil:](objectReferenceIndex/_edit)  
 * [オブジェクト構成・ボタン](DOM) [:pencil:](DOM/_edit)  
