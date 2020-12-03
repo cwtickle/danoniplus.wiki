@@ -18,8 +18,8 @@
 
 ### 📔 Documentation
 - 譜面ヘッダー仕様 ( [defaultColorgrd](dos-h0061-defaultColorgrd) )
-- [譜面データ仕様](dos_score)
-- 譜面データによる画面効果 ( [back/mask_data](dos-e0004-animationData) )
+- [譜面本体仕様](dos_score)
+- 譜面エフェクト仕様 ( [back/mask_data](dos-e0004-animationData) )
 - [主要オブジェクトのプロパティ](objectMainRef)
 - [ローカルストレージ仕様](LocalStorage)
 - [譜面データにおける特殊文字の取り扱い](SpecialCharacters)
@@ -56,7 +56,7 @@
 - [ID一覧](IdReferenceIndex)
 - 譜面ヘッダー仕様 ( [playingX](dos-h0070-playingX) / [playingWidth](dos-h0071-playingWidth) / [resultFormat](dos-h0072-resultFormat) / [readyAnimationFrame](dos-h0073-readyAnimationFrame) / [readyAnimationName](dos-h0074-readyAnimationName) / [readyColor](dos-h0075-readyColor) )
 - [共通設定ファイル仕様](dos_setting)
-- 譜面データによる画面効果 ( [acolor/color_data](dos-e0002-colorData) )
+- 譜面エフェクト仕様 ( [acolor/color_data](dos-e0002-colorData) )
 
 ## ⭐ v15
 - AutoPlay設定に対して一部キーを**アシスト**する設定を追加
@@ -80,7 +80,7 @@
 - [ID一覧](idReferenceIndex)
 - [共通設定ファイル仕様](dos_setting)
 - 譜面ヘッダー仕様 ( [jdgPosReset](dos-h0065-jdgPosReset) / [commentVal](dos-h0066-commentVal) / [commentAutoBr](dos-h0067-commentAutoBr) / [commentExternal](dos-h0068-commentExternal) / [wordAutoReverse](dos-h0069-wordAutoReverse) )
-- 譜面データによる画面効果 ( [speed/boost_data](dos-e0001-speedData) / [acolor/color_data](dos-e0002-colorData) / [word_data](dos-e0003-wordData) / [back/mask_data](dos-e0004-animationData) )
+- 譜面エフェクト仕様 ( [speed/boost_data](dos-e0001-speedData) / [acolor/color_data](dos-e0002-colorData) / [word_data](dos-e0003-wordData) / [back/mask_data](dos-e0004-animationData) )
 - [譜面データにおける特殊文字の取り扱い](SpecialCharacters)
 
 ## ⭐ v14
@@ -149,7 +149,7 @@
 - [キーの仕様について](keys)
 - [グラデーション仕様](dos-c0001-gradation)
 - 譜面ヘッダー仕様 ( [setColor](dos-h0003-setColor) / [frzColor](dos-h0004-frzColor) / [titlegrd / titlearrowgrd](dos-h0032-titlegrd) / [defaultColorgrd](dos-h0061-defaultColorgrd) )
-- 譜面データによる画面効果 ( [acolor/color_data](dos-e0002-colorData) )
+- 譜面エフェクト仕様 ( [acolor/color_data](dos-e0002-colorData) )
 - [ローカルでのプレイ方法](HowToLocalPlay)
 
 ## ⭐️ v11
@@ -194,7 +194,7 @@
 - [ソースの構成](AboutSource)
 - [共通設定ファイル仕様](dos_setting)
 - 譜面ヘッダー仕様 ( [musicUrl](dos-h0011-musicUrl) / [customjs](dos-h0019-customjs) / [skinType](dos-h0054-skinType) / [settingType](dos-h0056-settingType) / [autoPreload](dos-h0055-autoPreload) / [scrollUse](dos-h0035-settingUse) )
-- 譜面データによる画面効果 ( [word_data](dos-e0003-wordData) / [back_data / mask_data](dos-e0004-animationData) )
+- 譜面エフェクト仕様 ( [word_data](dos-e0003-wordData) / [back_data / mask_data](dos-e0004-animationData) )
 
 ## ⭐️ v9
 - **Appearance**オプションの実装
@@ -208,7 +208,7 @@
 ### 📔 Documentation
 - [共通設定ファイル仕様](dos_setting)
 - 譜面ヘッダー仕様 ( [appearanceUse](dos-h0035-settingUse) / [readyDelayFrame](dos-h0052-readyDelayFrame) / [customGauge](dos-h0053-customGauge) / [gaugeX](dos-h0022-gaugeX) )
-- 譜面データによる画面効果 ( [back_data / mask_data](dos-e0004-animationData) / [word_data](dos-e0003-wordData) )
+- 譜面エフェクト仕様 ( [back_data / mask_data](dos-e0004-animationData) / [word_data](dos-e0003-wordData) )
 
 ## ⭐️ v8
 - タイトル/リザルトモーションの**音楽同期**に対応
@@ -228,7 +228,7 @@
 ### 📔 Documentation
 - [譜面の作成概要](HowToMake)
 - 譜面ヘッダー仕様 ( [musicTitle](dos-h0001-musicTitle) / [difData](dos-h0002-difData) / [fadeFrame](dos-h0008-fadeFrame) / [stepYR](dos-h0049-stepYR) / [makerView](dos-h0050-makerView) / [difSelectorUse](dos-h0051-difSelectorUse) )
-- 譜面データによる画面効果 ( [back_data / mask_data](dos-e0004-animationData) / [speed_data/change / boost_data](dos-e0001-speedData) )
+- 譜面エフェクト仕様 ( [back_data / mask_data](dos-e0004-animationData) / [speed_data/change / boost_data](dos-e0001-speedData) )
 - [ローカルストレージ仕様](LocalStorage)
 
 ## ⭐️ v7
@@ -250,7 +250,7 @@
 
 ### 📔 Documentation
 - 譜面ヘッダー仕様 ( [colorDataType](dos-h0046-colorDataType) / [colorCdPaddingUse](dos-h0047-colorCdPaddingUse) / [resultMotionSet](dos-h0048-resultMotionSet) )
-- 譜面データによる画面効果 ( [矢印・フリーズアローモーション](dos-e0005-motionData) / [back_data / mask_data](dos-e0004-animationData) )
+- 譜面エフェクト仕様 ( [矢印・フリーズアローモーション](dos-e0005-motionData) / [back_data / mask_data](dos-e0004-animationData) )
 
 ## ⭐️ v6
 - **ダミー**矢印・フリーズアロー機能の実装
@@ -267,7 +267,7 @@
 
 ### 📔 Documentation
 - 譜面ヘッダー仕様 ( [dummyId](dos-h0042-dummyId) / [maxLifeVal](dos-h0045-maxLifeVal) / [gaugeOriginal / gaugeLight / gaugeNoRecovery](dos-h0022-gaugeX) )
-- 譜面データによる画面効果 ( [back_data / mask_data](dos-e0004-animationData) )
+- 譜面エフェクト仕様 ( [back_data / mask_data](dos-e0004-animationData) )
 - [ローカルストレージ仕様](LocalStorage)
 
 ## ⭐️ v5
@@ -290,7 +290,7 @@
 - [キーの仕様について](keys)
 - [共通設定ファイル仕様](dos_setting)
 - 譜面ヘッダー仕様 ( [titlegrd](dos-h0032-titlegrd) / [minSpeed](dos-h0015-minSpeed) / [maxSpeed](dos-h0016-maxSpeed) / [frzStartjdgUse](dos-h0037-frzStartjdgUse) / [frzAttempt](dos-h0038-frzAttempt) / [keyRetry](dos-h0039-keyRetry) / [keyTitleBack](dos-h0040-keyTitleBack) )
-- 譜面データによる画面効果 ( [word_data](dos-e0003-wordData) )
+- 譜面エフェクト仕様 ( [word_data](dos-e0003-wordData) )
 
 ## ⭐️ v4
 - 譜面別の**複数曲読込**に対応 ![v4.0.0](https://img.shields.io/badge/-v4.0.0-blue)
@@ -305,7 +305,7 @@
 
 ### 📔 Documentation
 - 譜面ヘッダー仕様 ( [musicUrl](dos-h0011-musicUrl) / [musicNo](dos-h0012-musicNo) / [transKeyUse](dos-h0024-transKeyUse) )
-- 譜面データによる画面効果 ( [mask_data / backtitle_data](dos-e0004-animationData) )
+- 譜面エフェクト仕様 ( [mask_data / backtitle_data](dos-e0004-animationData) )
 - [ローカルストレージ仕様](LocalStorage)
 
 ## ⭐️ v3
@@ -326,7 +326,7 @@
 - 譜面ヘッダー仕様 ( [motionUse / shuffleUse / autoPlayUse / gaugeUse](dos-h0035-settingUse) /   
 [musicTitle](dos-h0001-musicTitle) / [titlesize](dos-h0030-titlesize) /  [titlelineheight](dos-h0034-titlelineheight) / 
 [startFrame](dos-h0005-startFrame) )
-- 譜面データによる画面効果 ( [acolor/color_data](dos-e0002-colorData) / [word_data](dos-e0003-wordData) )
+- 譜面エフェクト仕様 ( [acolor/color_data](dos-e0002-colorData) / [word_data](dos-e0003-wordData) )
 
 ## ⭐️ v2
 - 譜面データの**外部ファイル化**に対応 ![v2.3.0](https://img.shields.io/badge/-v2.3.0-blue)
@@ -363,4 +363,4 @@
 - [譜面の作成概要](HowToMake)
 - [キーの仕様について](keys)
 - 譜面ヘッダー仕様 ( [endFrame](dos-h0007-endFrame) / [musicUrl](dos-h0011-musicUrl) / [customFont](dos-h0020-customFont) / [gaugeX](dos-h0022-gaugeX) / [finishView](dos-h0023-finishView) )
-- 譜面データによる画面効果 ( [word_data](dos-e0003-wordData) )
+- 譜面エフェクト仕様 ( [word_data](dos-e0003-wordData) )
