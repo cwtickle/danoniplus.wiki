@@ -65,9 +65,9 @@
 |ダミー単発矢印|:heavy_check_mark:|:x:|:x:|
 |ダミーフリーズアロー|:heavy_check_mark:|:x:|:x:|
 
-## 譜面効果
+## 譜面エフェクト
 - CW Editionの場合、従来のFlash版の仕様に加えて拡張仕様があります。  
-詳細は「[譜面データによる画面効果](dos_effect)」をご覧ください。
+詳細は「[譜面エフェクト仕様](dos_effect)」をご覧ください。
 - 色変化で使用する矢印番号は一部非互換です。  
 「[Dancing☆Onigiri Chart Converter](https://github.com/cwtickle/danoniplus-converter)」のような変換ツールを使ったり、  
 [色変化における仕様変更](dos-e0002-colorData#flash版との差異について)に関する記述を参考にしてください。
