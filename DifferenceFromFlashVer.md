@@ -4,6 +4,9 @@
 
 - :heavy_check_mark: 対応 / :warning: 一部対応 / :x: 未対応 / :heavy_minus_sign: 対象外(仕組み無し)
 
+## 環境対応表
+<img src="./wiki/flash-html.png" width="90%" alt="flash-html5">
+
 ## 動作環境
 
 |項目|CW Edition<br>(GitHub)|ParaFla! ver 5.34x<br>(おにぎり☆ぼっくす)|Flash MX ver2<br>(祭'05)|
