@@ -5,7 +5,7 @@
 - :heavy_check_mark: 対応 / :warning: 一部対応 / :x: 未対応 / :heavy_minus_sign: 対象外(仕組み無し)
 
 ## 環境対応表
-<img src="./wiki/flash-html.png" width="90%" alt="flash-html5">
+<img src="./wiki/flash-html5.png" width="90%" alt="flash-html5">
 
 ## 動作環境
 
