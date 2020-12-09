@@ -35,7 +35,7 @@
 |セパレート文字列|&#124;, $, :, ::<br>(&も使用可能だが<br>一部制限あり)|&, $|&|
 |エディター互換|:heavy_check_mark:|:heavy_check_mark:|:warning:<br>(速度変化のみ特殊)|
 
-## 譜面ヘッダー
+## 譜面初期設定（譜面ヘッダー）
 - CW Editionの場合、下記の他に数多くの設定が可能です。  
 詳細は「[譜面ヘッダー仕様](dos_header)」をご覧ください。
 - 移行ツールとして「[Dancing☆Onigiri Chart Converter](https://github.com/cwtickle/danoniplus-converter)」があります。
