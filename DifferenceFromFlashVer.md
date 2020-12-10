@@ -203,4 +203,9 @@
 
 |画面名|CW Edition<br>(GitHub)|ParaFla! ver 5.34x<br>(おにぎり☆ぼっくす)|Flash MX ver2<br>(祭'05)|
 |----|----|----|----|
-|Title|<img src="./wiki/disp/01A_title.png" width="30%">|<img src="./wiki/disp/01B_title.png" width="30%">|<img src="./wiki/disp/01C_title.png" width="30%">|
+|Title|<img src="./wiki/disp/01A_title.png" width="100%">|<img src="./wiki/disp/01B_title.png" width="100%">|<img src="./wiki/disp/01C_title.png" width="100%">|
+|Settings|<img src="./wiki/disp/02A_settings.png" width="100%">|<img src="./wiki/disp/02B_settings.png" width="100%">|<img src="./wiki/disp/02C_settings.png" width="100%">|
+|Extra<br>Settings|<img src="./wiki/disp/03A_settingsplus.png" width="100%">|<img src="./wiki/disp/03B_settingsplus.png" width="100%">||
+|Keyconfig|<img src="./wiki/disp/04A_keyconfig.png" width="100%">|<img src="./wiki/disp/04B_keyconfig.png" width="100%">|<img src="./wiki/disp/04C_keyconfig.png" width="100%">|
+|Main|<img src="./wiki/disp/05A_main.png" width="100%">|<img src="./wiki/disp/05B_main.png" width="100%">|<img src="./wiki/disp/05C_main.png" width="100%">|
+|Result|<img src="./wiki/disp/06A_result.png" width="100%">|<img src="./wiki/disp/06B_result.png" width="100%">|<img src="./wiki/disp/06C_result.png" width="100%">|
