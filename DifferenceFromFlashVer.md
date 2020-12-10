@@ -7,6 +7,7 @@
 ## 環境対応表
 - CW Editionでは、従来FlashやParaFla!で行っている部分をJavaScriptや譜面データで置き換えます。  
 ※完全ではありません。
+- HTML5やJavaScriptにはフレームの概念はありませんが、疑似的に再現しています。
 
 <img src="./wiki/flash-html5.png" width="90%" alt="flash-html5">
 
@@ -35,7 +36,7 @@
 |セパレート文字列|&#124;, $, :, ::<br>(&も使用可能だが<br>一部制限あり)|&, $|&|
 |エディター互換|:heavy_check_mark:|:heavy_check_mark:|:warning:<br>(速度変化のみ特殊)|
 
-## 譜面ヘッダー
+## 譜面初期設定（譜面ヘッダー）
 - CW Editionの場合、下記の他に数多くの設定が可能です。  
 詳細は「[譜面ヘッダー仕様](dos_header)」をご覧ください。
 - 移行ツールとして「[Dancing☆Onigiri Chart Converter](https://github.com/cwtickle/danoniplus-converter)」があります。
@@ -65,9 +66,9 @@
 |ダミー単発矢印|:heavy_check_mark:|:x:|:x:|
 |ダミーフリーズアロー|:heavy_check_mark:|:x:|:x:|
 
-## 譜面効果
+## 譜面エフェクト
 - CW Editionの場合、従来のFlash版の仕様に加えて拡張仕様があります。  
-詳細は「[譜面データによる画面効果](dos_effect)」をご覧ください。
+詳細は「[譜面エフェクト仕様](dos_effect)」をご覧ください。
 - 色変化で使用する矢印番号は一部非互換です。  
 「[Dancing☆Onigiri Chart Converter](https://github.com/cwtickle/danoniplus-converter)」のような変換ツールを使ったり、  
 [色変化における仕様変更](dos-e0002-colorData#flash版との差異について)に関する記述を参考にしてください。
