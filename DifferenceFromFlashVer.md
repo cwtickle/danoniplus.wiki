@@ -198,3 +198,9 @@
 |ハイスコア差分表示|:heavy_check_mark:|:x:|:heavy_minus_sign:|
 |リザルトコピー|:heavy_check_mark:<br>(Tweet画面)|:heavy_check_mark:<br>(掲示板/Tweet)|:x:|
 |リトライ|:heavy_check_mark:|:heavy_check_mark:|:x:|
+
+## 画面の違い
+
+|画面名|CW Edition<br>(GitHub)|ParaFla! ver 5.34x<br>(おにぎり☆ぼっくす)|Flash MX ver2<br>(祭'05)|
+|----|----|----|----|
+|Title|<img src="./wiki/disp/01A_title.png" width="30%">|<img src="./wiki/disp/01B_title.png" width="30%">|<img src="./wiki/disp/01C_title.png" width="30%">|
