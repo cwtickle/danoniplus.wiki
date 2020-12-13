@@ -10,7 +10,9 @@
 ## Settings / 設定画面
 - 譜面(Difficulty)や矢印の流れる速度などを変更できます。  
 (You can change the charts (Difficulty) and the speed of the sequences.
- In DanOni, we call the sequences "arrows".)
+ In DanOni, we call the sequences "arrows".)  
+- PLAYボタンを押すとゲームがスタートします。  
+譜面のタイミングがずれるときは、Adjustmentの設定を上下させてみてください。
 
 ![11game-setting1](./wiki/11game-setting1-1_v10.png)
 
