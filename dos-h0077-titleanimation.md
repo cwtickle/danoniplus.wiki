@@ -1,0 +1,27 @@
+[← 譜面ヘッダー仕様に戻る](dos_header)
+## titleanimation
+### 使い方
+```
+|titleanimation=upToDown,120,0$spinY,120,0|
+```
+### 説明
+タイトル文字のアニメーション方法を設定します。  
+$区切りで2行目の設定を行えます。  
+なお、このタイトル文字のアニメーションは`lblmusicTitle`の子div要素に適用します。  
+このため、`lblmusicTitle`に対して直接CSSアニメーションをつけた場合は、両方の設定が反映されます。  
+ご注意ください。
+
+|番号|設定例|内容|
+|----|----|----|
+|1|upToDown|アニメーション名|
+|2|120|アニメーションフレーム数|
+|3|0|アニメーション開始遅延フレーム数|
+
+### 関連項目
+- [customTitleAnimationUse](dos-h0078-customTitleAnimationUse) [:pencil:](dos-h0078-customTitleAnimationUse/_edit) タイトル文字のアニメーション有無設定
+
+### 更新履歴
+
+|Version|変更内容|
+|----|----|
+|[v18.5.0](../releases/tag/v18.5.0)|初回実装|
