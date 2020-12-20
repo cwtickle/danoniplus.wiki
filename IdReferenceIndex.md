@@ -9,6 +9,8 @@
   - backTitleSprite*N*
 - lblTitle
 - lblmusicTitle - 曲名
+  - lblmusicTitle1 - 曲名(1行目)
+  - lblmusicTitle2 - 曲名(2行目)
 - lblWarning - 警告メッセージエリア
 - btnStart - スタートボタン
 - btnReset - ローカルストレージのデータ消去ボタン
