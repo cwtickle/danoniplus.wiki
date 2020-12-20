@@ -94,6 +94,7 @@ ParaFla版をベースとしているため、ほとんどの項目はそのま�
 ## 🍂 デフォルトデザインの利用有無
 - [**customTitleUse**](dos-h0025-customTitleUse) [:pencil:](dos-h0025-customTitleUse/_edit) タイトルの曲名文字
 - [customTitleArrowUse](dos-h0026-customTitleArrowUse) [:pencil:](dos-h0026-customTitleArrowUse/_edit) タイトルの背景矢印
+- [customTitleAnimationUse](dos-h0078-customTitleAnimationUse) [:pencil:](dos-h0078-customTitleAnimationUse/_edit) タイトルのアニメーション設定
 - [customBackUse](dos-h0027-customBackUse) [:pencil:](dos-h0027-customBackUse/_edit) 背景(プレイ画面以外)
 - [customBackMainUse](dos-h0028-customBackMainUse) [:pencil:](dos-h0028-customBackMainUse/_edit) 背景(プレイ画面)
 - [customReadyUse](dos-h0029-customReadyUse) [:pencil:](dos-h0029-customReadyUse/_edit) プレイ開始時演出
@@ -104,6 +105,7 @@ ParaFla版をベースとしているため、ほとんどの項目はそのま�
 - [titlegrd / titlearrowgrd](dos-h0032-titlegrd) [:pencil:](dos-h0032-titlegrd/_edit) グラデーション
 - [titlepos](dos-h0033-titlepos) [:pencil:](dos-h0033-titlepos/_edit) X, Y座標位置
 - [**titlelineheight**](dos-h0034-titlelineheight) [:pencil:](dos-h0034-titlelineheight/_edit) 複数行の際の行間
+- [titleanimation](dos-h0077-titleanimation) [:pencil:](dos-h0077-titleanimation/_edit) アニメーション設定
 
 ## 📋 クレジット関連
 - [**tuning**](dos-h0017-tuning) (★) [:pencil:](dos-h0017-tuning/_edit) 製作者クレジット
