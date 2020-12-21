@@ -98,8 +98,7 @@ The amount of recovery and damage is fixed regardless of the number of sequences
 |----|----|
 |Original|回復・ダメージ量固定のデフォルトゲージです。<br>(Default)|
 |Light|Originalと同じですが、Originalよりも回復量が大きくなっています。<br>(Same as "Original", but with greater recovery than "Original")|
-|Heavy|Originalよりも回復量が小さく、ダメージが大きい設定です。<br>(
-The amount of recovery is smaller than "Original", and the damage is large.)|
+|Heavy|Originalよりも回復量が小さく、ダメージが大きい設定です。<br>(The amount of recovery is smaller than "Original", and the damage is large.)|
 |NoRecovery|ゲージが最初からMAXの状態で開始しますが、回復しません。<br>(The gauge starts from the beginning in the state of MAX but does not recover.)|
 |SuddenDeath|1ミス(ウワァン/イクナイ)で終了するモードです。<br>(It is a mode to end with 1 mistake.)|
 
