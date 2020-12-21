@@ -12,12 +12,16 @@
 - 矢印・フリーズアロー色の強制グラデーション指定/解除設定を実装
 - 背景・マスクモーションで使用可能な画像ファイル拡張子に**svg形式**を追加
 - 背景・マスクモーションのテキスト部分において**HTMLタグを許容**するよう変更
+- タイトル文字のアニメーションを1・2行目で個別に設定できるよう変更
+- 9A/9Bkeyの別キーモード時の配色を一部変更
+- Firefoxで画像のプリロードを有効にするよう変更
 
 ### 💡 Feature Updates
-- [**v18.4.0**](../releases/tag/v18.4.0) / [**v18.3.0**](../releases/tag/v18.3.0) / [**v18.2.0**](../releases/tag/v18.2.0) / [**v18.1.0**](../releases/tag/v18.1.0) / [v18.0.0](../releases/tag/v18.0.0)
+- [**v18.5.0**](../releases/tag/v18.5.0) / [**v18.4.0**](../releases/tag/v18.4.0) / [**v18.3.0**](../releases/tag/v18.3.0) / [**v18.2.0**](../releases/tag/v18.2.0) / [**v18.1.0**](../releases/tag/v18.1.0) / [v18.0.0](../releases/tag/v18.0.0)
 
 ### 📔 Documentation
-- 譜面ヘッダー仕様 ( [defaultColorgrd](dos-h0061-defaultColorgrd) )
+- [ID一覧](IdReferenceIndex)
+- 譜面ヘッダー仕様 ( [defaultColorgrd](dos-h0061-defaultColorgrd) / [titleanimation](dos-h0077-titleanimation) / [customTitleAnimationUse](dos-h0078-customTitleAnimationUse) )
 - [譜面本体仕様](dos_score)
 - 譜面エフェクト仕様 ( [back/mask_data](dos-e0004-animationData) )
 - [主要オブジェクトのプロパティ](objectMainRef)
