@@ -15,9 +15,10 @@
 - **タイトル文字のアニメーション**を1・2行目で個別に設定できるよう変更
 - 9A/9Bkeyの別キーモード時の配色を一部変更
 - Firefoxで画像のプリロードを有効にするよう変更
+- ライフ制ゲージ設定に「Heavy」を追加
 
 ### 💡 Feature Updates
-- [**v18.5.0**](../releases/tag/v18.5.0) / [**v18.4.0**](../releases/tag/v18.4.0) / [**v18.3.0**](../releases/tag/v18.3.0) / [**v18.2.0**](../releases/tag/v18.2.0) / [**v18.1.0**](../releases/tag/v18.1.0) / [v18.0.0](../releases/tag/v18.0.0)
+- [v18.6.0](../releases/tag/v18.6.0) / [**v18.5.0**](../releases/tag/v18.5.0) / [**v18.4.0**](../releases/tag/v18.4.0) / [**v18.3.0**](../releases/tag/v18.3.0) / [**v18.2.0**](../releases/tag/v18.2.0) / [**v18.1.0**](../releases/tag/v18.1.0) / [v18.0.0](../releases/tag/v18.0.0)
 
 ### 📔 Documentation
 - [ID一覧](IdReferenceIndex)
