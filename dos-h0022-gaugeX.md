@@ -43,7 +43,8 @@ gaugeNormal, gaugeEasy, gaugeHardがそれぞれNormal, Easy, Hardゲージの�
 ### 説明
 ゲージパラメータの設定を記述します。 
  
-gaugeOriginal, gaugeLight, gaugeHeavy, gaugeNoRecoveryがそれぞれOriginal, Light, Heavy, NoRecoveryゲージの設定です。  
+gaugeOriginal, gaugeLight, gaugeHeavy, gaugeNoRecoveryがそれぞれ  
+Original, Light, Heavy, NoRecoveryゲージの設定です。  
 "$"区切りで譜面ごとの設定で、  
 さらにカンマ区切りでノルマ割合、**ライフ増加・減少量(固定)**、初期ライフ割合を指定します。  
 カンマ区切りの内容は次の通りです。  
