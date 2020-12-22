@@ -81,13 +81,14 @@ const g_presetFrzColors = true;
 ```
 
 ### デフォルトデザインの使用有無設定 (g_presetCustomDesignUse)
-⇒ 指定があった場合に優先される譜面ヘッダー：[customTitleUse](dos-h0025-customTitleUse), [customTitleArrowUse](dos-h0026-customTitleUse), [customBackUse](dos-h0027-customBackUse), [customBackMainUse](dos-h0028-customBackMainUse), [customReadyUse](dos-h0029-customReadyUse)
+⇒ 指定があった場合に優先される譜面ヘッダー：[customTitleUse](dos-h0025-customTitleUse), [customTitleArrowUse](dos-h0026-customTitleArrowUse), [customTitleAnimationUse](dos-h0078-customTitleAnimationUse), [customBackUse](dos-h0027-customBackUse), [customBackMainUse](dos-h0028-customBackMainUse), [customReadyUse](dos-h0029-customReadyUse)
 - タイトルで表示される曲名、背景矢印、背景などを使用するかどうかを指定します。  
 使用せず独自のものを使用する場合は`true`にします。デフォルトはいずれも`false`となっています。
 ```javascript
 const g_presetCustomDesignUse = {
 	title: `false`,           // タイトル曲名
 	titleArrow: `false`,      // タイトルの背景矢印
+	titleAnimation: `false`,  // タイトルのアニメーション
 	back: `false`,            // メイン画面以外の背景
 	backMain: `false`,        // メイン画面の背景
 	ready: `false`,           // メイン開始時の「Ready」表示
@@ -203,6 +204,7 @@ g_resultObj.exScores = 300;  // [exScore]は`300`に置き換えられる
 
 |Version|変更内容|
 |----|----|
+|[v18.5.0](../releases/tag/v18.5.0)|・タイトル文字のアニメーション設定 (g_presetCustomDesignUse).titleAnimation)を実装|
 |[v16.2.1](../releases/tag/v16.2.1)|・リザルトデータのフォーマット設定 (g_presetResultFormat, g_presetResultVals)を実装|
 |[v15.4.0](../releases/tag/v15.4.0)|・Reverse時の歌詞の自動反転制御設定 (g_presetWordAutoReverse)を実装|
 |[v15.1.0](../releases/tag/v15.1.0)|・デフォルト画像の拡張子設定 (g_presetOverrideExtension)を実装|
