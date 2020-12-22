@@ -64,6 +64,7 @@ Original, Light, Heavy, NoRecoveryゲージの設定です。
 |----|----|----|----|----|
 |Original|-|6|40|25%|
 |Light|-|12|40|25%|
+|Heavy|-|2|50|50%|
 |NoRecovery|-|0|50|100%|
 
 ### 関連項目
@@ -77,6 +78,7 @@ Original, Light, Heavy, NoRecoveryゲージの設定です。
 
 |Version|変更内容|
 |----|----|
+|[v18.6.0](../releases/tag/v18.6.0)|・gaugeHeavy (ライフ制ゲージ)を実装。|
 |[v9.4.0](../releases/tag/v9.4.0)|・gaugeXXXを実装（XXXは任意のカスタムゲージ名）。|
 |[v6.5.0](../releases/tag/v6.5.0)|・gaugeOriginal / gaugeLight / gaugeNoRecovery (ライフ制ゲージ)を実装。<br>・既定値をゲージ設定ごとに個別設定できるように変更。|
 |[v1.5.0](../releases/tag/v1.5.0)|初回実装|
