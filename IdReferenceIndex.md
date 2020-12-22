@@ -49,12 +49,12 @@
     - lnkMotion
     - lnkMotionR
     - lnkMotionL
-  - reverseSprite
+  - reverseSprite - Reverse設定エリア：拡張スクロール設定(Scroll)が無効時にscrollSpriteの代わりに使用
     - lblReverse
     - lnkReverse
     - lnkReverseR
     - lnkReverseL
-  - scrollSprite
+  - scrollSprite - Scroll設定エリア
     - lblScroll
     - lnkScroll
     - lnkScrollR
