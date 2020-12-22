@@ -21,8 +21,9 @@
 - [v18.6.0](../releases/tag/v18.6.0) / [**v18.5.0**](../releases/tag/v18.5.0) / [**v18.4.0**](../releases/tag/v18.4.0) / [**v18.3.0**](../releases/tag/v18.3.0) / [**v18.2.0**](../releases/tag/v18.2.0) / [**v18.1.0**](../releases/tag/v18.1.0) / [v18.0.0](../releases/tag/v18.0.0)
 
 ### 📔 Documentation
+- [ゲーム画面の説明](AboutGameSystem)
 - [ID一覧](IdReferenceIndex)
-- 譜面ヘッダー仕様 ( [defaultColorgrd](dos-h0061-defaultColorgrd) / [titleanimation](dos-h0077-titleanimation) / [customTitleAnimationUse](dos-h0078-customTitleAnimationUse) )
+- 譜面ヘッダー仕様 ( [gaugeX](dos-h0022-gaugeX) / [defaultColorgrd](dos-h0061-defaultColorgrd) / [titleanimation](dos-h0077-titleanimation) / [customTitleAnimationUse](dos-h0078-customTitleAnimationUse) )
 - [譜面本体仕様](dos_score)
 - 譜面エフェクト仕様 ( [back/mask_data](dos-e0004-animationData) )
 - [主要オブジェクトのプロパティ](objectMainRef)
