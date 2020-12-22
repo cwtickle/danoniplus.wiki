@@ -60,4 +60,4 @@ Dancing☆Onigiri (CW Edition)で使用しているローカルストレージ�
 |[v6.6.0](../releases/tag/v6.6.0)|・特殊キー(keyExtraList指定キー)に対してリバース、キーコンフィグ保存機能を実装|
 |[v4.6.0](../releases/tag/v4.6.0)|・キー毎にリバース、キーコンフィグを自動保存する機能を実装|
 |[v4.3.0](../releases/tag/v4.3.0)|・作品別にハイスコア時のスコア・判定情報を自動保存する機能を実装|
-|[v4.3.0](../releases/tag/v4.3.0)|・作品別にAdjustment, Volumeを自動保存する機能を実装（初回実装）|
+|[v4.1.0](../releases/tag/v4.1.0)|・作品別にAdjustment, Volumeを自動保存する機能を実装（初回実装）|
