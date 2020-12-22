@@ -33,7 +33,7 @@ gaugeNormal, gaugeEasy, gaugeHardがそれぞれNormal, Easy, Hardゲージの�
 1譜面目の設定をgauge***で行っているが2譜面目の設定はない場合、一律以下の設定になります。  
 →ノルマ70%、ライフ増加2、ライフ減少7、初期ライフ25%
 
-## gaugeOriginal / gaugeLight / gaugeNoRecovery<br>(ライフ制ゲージ)
+## gaugeOriginal / gaugeLight / gaugeHeavy / gaugeNoRecovery<br>(ライフ制ゲージ)
 
 ### 使い方
 ```
@@ -43,7 +43,7 @@ gaugeNormal, gaugeEasy, gaugeHardがそれぞれNormal, Easy, Hardゲージの�
 ### 説明
 ゲージパラメータの設定を記述します。 
  
-gaugeOriginal, gaugeLight, gaugeNoRecoveryがそれぞれOriginal, Light, NoRecoveryゲージの設定です。  
+gaugeOriginal, gaugeLight, gaugeHeavy, gaugeNoRecoveryがそれぞれOriginal, Light, Heavy, NoRecoveryゲージの設定です。  
 "$"区切りで譜面ごとの設定で、  
 さらにカンマ区切りでノルマ割合、**ライフ増加・減少量(固定)**、初期ライフ割合を指定します。  
 カンマ区切りの内容は次の通りです。  
