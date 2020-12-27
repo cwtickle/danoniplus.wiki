@@ -17,9 +17,10 @@
 - Firefoxで画像のプリロードを有効にするよう変更
 - ライフ制ゲージ設定に「Heavy」を追加
 - ColorType: 2のおにぎりの初期色を白から薄青に変更
+- Gitter(得点報告用), ゲーム画面説明へのリンクを追加
 
 ### 💡 Feature Updates
-- [v18.7.0](../releases/tag/v18.7.0) / [v18.6.0](../releases/tag/v18.6.0) / [**v18.5.0**](../releases/tag/v18.5.0) / [**v18.4.0**](../releases/tag/v18.4.0) / [**v18.3.0**](../releases/tag/v18.3.0) / [**v18.2.0**](../releases/tag/v18.2.0) / [**v18.1.0**](../releases/tag/v18.1.0) / [v18.0.0](../releases/tag/v18.0.0)
+- [v18.8.0](../releases/tag/v18.8.0) / [v18.7.0](../releases/tag/v18.7.0) / [v18.6.0](../releases/tag/v18.6.0) / [**v18.5.0**](../releases/tag/v18.5.0) / [**v18.4.0**](../releases/tag/v18.4.0) / [**v18.3.0**](../releases/tag/v18.3.0) / [**v18.2.0**](../releases/tag/v18.2.0) / [**v18.1.0**](../releases/tag/v18.1.0) / [v18.0.0](../releases/tag/v18.0.0)
 
 ### 📔 Documentation
 - [ゲーム画面の説明](AboutGameSystem)
