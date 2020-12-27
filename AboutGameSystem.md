@@ -227,6 +227,11 @@ However, the key config and high score will not be saved because it is not a reg
 
 ![31game-main1](./wiki/31game-main1.png)
 
+タイミング良くキーボードを押すと(・∀・)ｲｲ!!や(ﾟ∀ﾟ)ｷﾀｰ!!となり、ライフが上がります。  
+一方、タイミングを外すと(´・ω・\`)ｼｮﾎﾞｰﾝ、(\`Д´)ｳﾜｧﾝ、(・A・)ｲｸﾅｲとなり、ライフが下がります。  
+ゲーム終了までにライフゲージのライフが残っているか、ノルマ以上であればゲームクリアです。  
+(When you press the keyboard with good timing (・∀・)ｲｲ!! (ﾟ∀ﾟ)ｷﾀｰ!! and life will go up. On the other hand, if you remove the timing (´・ω・\`)ｼｮﾎﾞｰﾝ, (`Д´)ｳﾜｧﾝ, (・A・)ｲｸﾅｲ will be, life falls. If the life of the life gauge remains by the end of the game or it is over the quota, the game is cleared.)  
+
 ![howtoplay2](./wiki/howtoplay2.png)
 
 ![32game-main2](./wiki/32game-main2.png)
