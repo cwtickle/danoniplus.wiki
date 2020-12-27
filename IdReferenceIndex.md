@@ -15,6 +15,7 @@
 - btnStart - スタートボタン
 - btnReset - ローカルストレージのデータ消去ボタン
 - btnReload - リロードボタン
+- btnHelp - ゲーム画面説明へのリンクボタン　※ver18.8.0より
 - lnkMaker - 制作者リンク
 - lnkArtist - アーティストリンク
 - lnkVersion - バージョン番号、GitHubリンク
@@ -299,6 +300,7 @@
 - btnBack
 - btnCopy - リザルトデータをクリップボードへコピーするボタン
 - btnTweet - Twitterへリザルトデータを転送するボタン
+- btnGitter - Gitter（得点報告用）へのリンクボタン　※ver18.8.0より
 - btnRetry - リトライボタン
 - maskResultSprite - マスクモーション(メイン)
   - maskResultSprite*N*
