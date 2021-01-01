@@ -106,6 +106,7 @@ ParaFla版をベースとしているため、ほとんどの項目はそのま�
 - [titlepos](dos-h0033-titlepos) [:pencil:](dos-h0033-titlepos/_edit) X, Y座標位置
 - [**titlelineheight**](dos-h0034-titlelineheight) [:pencil:](dos-h0034-titlelineheight/_edit) 複数行の際の行間
 - [titleanimation](dos-h0077-titleanimation) [:pencil:](dos-h0077-titleanimation/_edit) アニメーション設定
+- [titleanimationclass](dos-h0079-titleanimationclass) [:pencil:](dos-h0079-titleanimation/_edit) アニメーションクラス設定
 
 ## 📋 クレジット関連
 - [**tuning**](dos-h0017-tuning) (★) [:pencil:](dos-h0017-tuning/_edit) 製作者クレジット
