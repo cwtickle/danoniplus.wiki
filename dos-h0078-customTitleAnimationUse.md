@@ -6,7 +6,7 @@
 |customTitleAnimationUse=false|
 ```
 ### 説明
-タイトル文字のアニメーション用譜面ヘッダー`titleanimation`を  
+タイトル文字のアニメーション用譜面ヘッダー`titleanimation`, `titleanimationclass`を  
 利用するかどうかを設定します。  
 
 |値|既定|内容|
