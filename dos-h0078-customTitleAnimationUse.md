@@ -16,6 +16,7 @@
 
 ### 関連項目
 - [titleanimation](dos-h0077-titleanimation) [:pencil:](dos-h0077-titleanimation/_edit) タイトル文字のアニメーション設定
+- [titleanimationclass](dos-h0079-titleanimationclass) [:pencil:](dos-h0079-titleanimation/_edit) タイトル文字のアニメーションクラス設定
 
 ### 更新履歴
 
