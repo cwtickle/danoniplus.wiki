@@ -7,6 +7,7 @@
 ### 説明
 タイトル文字のアニメーション等で指定するクラスを指定します。  
 実体はclass属性で指定しているだけのため、複数指定する場合はスペースで区切ってください。  
+$区切りで2行目のクラス名を指定できます。1つ目のみを指定した場合は、1つ目で指定したクラスが2行目にも適用されます。
 
 ### 関連項目
 - [customTitleAnimationUse](dos-h0078-customTitleAnimationUse) [:pencil:](dos-h0078-customTitleAnimationUse/_edit) タイトル文字のアニメーション有無設定
