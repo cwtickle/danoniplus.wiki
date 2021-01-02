@@ -25,7 +25,7 @@
 ### 📔 Documentation
 - [ゲーム画面の説明](AboutGameSystem)
 - [ID一覧](IdReferenceIndex)
-- 譜面ヘッダー仕様 ( [gaugeX](dos-h0022-gaugeX) / [defaultColorgrd](dos-h0061-defaultColorgrd) / [titleanimation](dos-h0077-titleanimation) / [customTitleAnimationUse](dos-h0078-customTitleAnimationUse) )
+- 譜面ヘッダー仕様 ( [gaugeX](dos-h0022-gaugeX) / [defaultColorgrd](dos-h0061-defaultColorgrd) / [titleanimation](dos-h0077-titleanimation) / [customTitleAnimationUse](dos-h0078-customTitleAnimationUse) / [titleanimationclass](dos-h0079-titleanimationclass) )
 - [譜面本体仕様](dos_score)
 - 譜面エフェクト仕様 ( [back/mask_data](dos-e0004-animationData) )
 - [共通設定ファイル仕様](dos_setting)
