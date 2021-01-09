@@ -1,6 +1,11 @@
 # Ruffleの利用方法
 - Flash Playerのエミュレーター、Ruffleの利用方法をまとめます。  
 (最新の使い方は[Using Ruffle](https://github.com/ruffle-rs/ruffle/wiki/Using-Ruffle)も参考にしてください)
+- サーバー側で準備する方法の場合、定期的に更新が必要ですがファイルの置き換えで対処可能です。
+- 現状開発版(Nightly)なので、不具合がある場合があります。実施する場合はご注意ください。
+
+## 利用側で対応する場合
+- [Using Ruffle](https://github.com/ruffle-rs/ruffle/wiki/Using-Ruffle)のBrowser Extensionをご覧ください。  
 
 ## サーバー側で準備する場合 (Self-Hosted)
 - RuffleではWebAssemblyを利用しているため、.wasm のファイルを利用できるようにする設定が必要です。
