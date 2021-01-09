@@ -7,7 +7,7 @@
 ## 利用側で対応する場合
 - [Using Ruffle](https://github.com/ruffle-rs/ruffle/wiki/Using-Ruffle)のBrowser Extensionをご覧ください。  
 
-## サーバー側で準備する場合 (Self-Hosted)
+## サーバー側(作品公開元)で準備する場合 (Self-Hosted)
 - RuffleではWebAssemblyを利用しているため、.wasm のファイルを利用できるようにする設定が必要です。
 - .htaccess が触れるレンタルサーバの場合は、.htaccessに以下を追加すれば可能です。
 ```
