@@ -22,7 +22,8 @@ AddType application/wasm .wasm
 <img src="./wiki/ruffle2.png" width="70%">
 
 - 「ruffle」フォルダをサーバーへアップロードします。場所はどこでも構いません。  
-- Flash作品のHTMLファイルのヘッダーに、以下の記述を追加します。
+- Flash作品のHTMLファイルのヘッダーに、以下の記述を追加します。  
+（ダンおに作品は文字コードをShift-JISにしていることが多いので、charsetも念のため指定しておきます）
 ```html
 <head>
 // 省略
