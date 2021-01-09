@@ -17,8 +17,8 @@ AddType application/wasm .wasm
 - Ruffle (Releases)ページより、`ruffle_nightly_YYYY_MM_DD_selfhosted.zip` をダウンロードします。
 <img src="./wiki/ruffle1.png" width="70%">
 
-- ファイルを解凍して、「ruffle」フォルダを作成し、赤枠の部分をコピーしておきます。  
-（英数字の羅列の部分は、nightlyのバージョンにより異なります）
+- ファイルを解凍して「ruffle」フォルダを作成し、フォルダ内のファイル（赤枠）をコピーしておきます。  
+（英数字の羅列：オレンジ下線の部分は、nightlyのバージョンにより異なります）
 <img src="./wiki/ruffle2.png" width="70%">
 
 - 「ruffle」フォルダをサーバーへアップロードします。場所はどこでも構いません。  
