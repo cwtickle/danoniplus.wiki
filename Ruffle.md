@@ -25,5 +25,5 @@ AddType application/wasm .wasm
 </head>
 ```
 
-- HTMLファイルをサーバーにアップロードして、Ruffleが優先されるか確認します。
-動作サンプル：(サンプルページ)[https://cw7.sakura.ne.jp/danoni/2011/halcyon/]
+- HTMLファイルをサーバーにアップロードして、Ruffleが優先されるか確認します。  
+動作サンプル：[サンプルページ](https://cw7.sakura.ne.jp/danoni/2011/halcyon/)
