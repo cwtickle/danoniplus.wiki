@@ -5,11 +5,15 @@
 - 現状開発版(Nightly)なので、不具合がある場合があります。実施する場合はご注意ください。
 
 ## 利用側(ローカル版)で対応する場合
+### Windows 
 - Ruffle (Releases)ページより、`ruffle_nightly_YYYY_MM_DD_windows.zip` をダウンロードします。  
 (Assetsをクリックするとダウンロードの一覧が展開されます)  
 https://github.com/ruffle-rs/ruffle/releases/
 - フォルダを解凍して、任意の場所に置きます。
 - 実行したいswfファイルを、`ruffle.exe`にドラッグ＆ドロップすると再生されます。
+
+### MacOS, Linux
+- [Using Ruffle](https://github.com/ruffle-rs/ruffle/wiki/Using-Ruffle)のDesktopをご覧ください。 
 
 ## 利用側(ブラウザ拡張)で対応する場合
 - [Using Ruffle](https://github.com/ruffle-rs/ruffle/wiki/Using-Ruffle)のBrowser Extensionをご覧ください。  
