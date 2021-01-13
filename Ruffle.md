@@ -4,7 +4,14 @@
 - サーバー側で準備する方法の場合、定期的に更新が必要ですがファイルの置き換えで対処可能です。
 - 現状開発版(Nightly)なので、不具合がある場合があります。実施する場合はご注意ください。
 
-## 利用側で対応する場合
+## 利用側(ローカル版)で対応する場合
+- Ruffle (Releases)ページより、`ruffle_nightly_YYYY_MM_DD_windows.zip` をダウンロードします。  
+(Assetsをクリックするとダウンロードの一覧が展開されます)  
+https://github.com/ruffle-rs/ruffle/releases/
+- フォルダを解凍して、任意の場所に置きます。
+- 実行したいswfファイルを、`ruffle.exe`にドラッグ＆ドロップすると再生されます。
+
+## 利用側(ブラウザ拡張)で対応する場合
 - [Using Ruffle](https://github.com/ruffle-rs/ruffle/wiki/Using-Ruffle)のBrowser Extensionをご覧ください。  
 
 ## サーバー側(作品公開元)で準備する場合 (Self-Hosted)
