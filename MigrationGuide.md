@@ -62,6 +62,12 @@ const boostSpd = g_attrObj[`arrow${_j}_${_k}`].boostSpd;
 |titleanimation=upToDown,120,0|
 ```
 
+### 3. Gitterボタンの追加 (ver16.1.0より)
+- Gitterへリンクするボタンが追加されました。  
+ID名は「btnGitter」です。  
+
+#### 🛠 修正事項
+- 結果画面デザインを変更している場合は修正が必要となります。
 
 ## ⭐ v16 -> v17
 ReleasesのFiles Changedの項目を参照してください。  
