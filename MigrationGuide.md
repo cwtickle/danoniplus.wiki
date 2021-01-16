@@ -2,6 +2,25 @@
 - 最新の情報は[Release](../../releases)をご覧ください。
 - 更新情報の概要については[更新情報(UpdateInfo)](UpdateInfo)もご覧ください。
 
+## ⭐ v18 -> v19
+ReleasesのFiles Changedの項目を参照してください。 
+
+### 1. danoni_legacy_function.js へ移動した関数について
+- 現行ソースで未使用の以下の関数を「danoni_legacy_function.js」へ移動しました。  
+対象：createDivCssLabel, createCssButton, createColorObject  
+
+#### 🛠 修正事項
+- 今後も利用する場合は、lib/danoni_legacy_function.js をサーバーへアップロードしてください。
+
+### 2. gaugeXの初期値補完について
+- gaugeX (gaugeEasy, gaugeHardなど)について、2譜面目以降の設定を省略した場合、
+1譜面目のgaugeXの設定が引き継がれるようになりました。
+
+#### 🛠 修正事項
+- 基本的に影響は無いはずですが、gaugeXを中途半端に設定していた場合、  
+設定の引継ぎにより設定値が変わる可能性があります。  
+必要に応じて、gaugeXの設定値を見直してください。  
+
 ## ⭐ v17 -> v18
 ReleasesのFiles Changedの項目を参照してください。  
 
@@ -21,6 +40,28 @@ const boostSpd = parseFloat(document.querySelector(`#arrow${_j}_${_k}`).getAttri
 ```javascript
 const boostSpd = g_attrObj[`arrow${_j}_${_k}`].boostSpd;
 ```
+
+### 2. タイトルアニメーションの仕様変更 (ver18.5.0以降)  
+- タイトル文字のアニメーションを譜面ヘッダー：[titleanimation](dos-h0077-titleanimation) にて設定できるようになりました。
+
+#### 🛠 修正事項
+- 今後、`#lblmusicTitle` にてCSSを直接変更した場合、両方の設定が反映されます。ご注意ください。
+- 従来の設定を維持したい場合は、`danoni_main.css`を**変更せず**、
+`danoni_setting.js`にてg_presetCustomDesignUse の titleAnimation を `true`に変更してください。
+
+#### 従来の指定方法
+```css
+#lblmusicTitle {
+    animation-name: upToDown;
+    animation-duration: 2.0s;
+}
+```
+
+#### 今後の指定方法
+```
+|titleanimation=upToDown,120,0|
+```
+
 
 ## ⭐ v16 -> v17
 ReleasesのFiles Changedの項目を参照してください。  
