@@ -13,7 +13,7 @@ ReleasesのFiles Changedの項目を参照してください。
 - 今後も利用する場合は、lib/danoni_legacy_function.js をサーバーへアップロードしてください。
 
 ### 2. gaugeXの初期値補完について
-- gaugeX (gaugeEasy, gaugeHardなど)について、2譜面目以降の設定を省略した場合、
+- gaugeX (gaugeEasy, gaugeHardなど)について、2譜面目以降の設定を省略した場合、  
 1譜面目のgaugeXの設定が引き継がれるようになりました。
 
 #### 🛠 修正事項
