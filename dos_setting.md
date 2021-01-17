@@ -220,6 +220,7 @@ g_resultObj.exScores = 300;  // [exScore]は`300`に置き換えられる
 
 |Version|変更内容|
 |----|----|
+|[v19.1.0](../releases/tag/v19.1.0)|・カスタムゲージリスト (g_presetGaugeList)を実装|
 |[v18.5.0](../releases/tag/v18.5.0)|・タイトル文字のアニメーション設定 (g_presetCustomDesignUse.titleAnimation)を実装|
 |[v16.2.1](../releases/tag/v16.2.1)|・リザルトデータのフォーマット設定 (g_presetResultFormat, g_presetResultVals)を実装|
 |[v15.4.0](../releases/tag/v15.4.0)|・Reverse時の歌詞の自動反転制御設定 (g_presetWordAutoReverse)を実装|
