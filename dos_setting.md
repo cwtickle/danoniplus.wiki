@@ -71,6 +71,22 @@ const g_presetGaugeCustom = {
 };
 ```
 
+### カスタムゲージリスト (g_presetGaugeList)
+⇒ 指定があった場合に優先される譜面ヘッダー：[customGauge](dos-h0053-customGauge)
+- カスタムゲージでデフォルトで使用するリストを指定します。
+この指定がある場合、デフォルトで用意されているゲージ設定のリストは無視されます。
+
+```javascript
+// カスタムゲージ設定(デフォルト)
+// 'ゲージ名': `回復・ダメージ量設定`　の形式で指定します。
+// (F : 矢印数によらず固定, V: 矢印数により変動)
+const g_presetGaugeList = {
+	'Original': `F`,
+	'Normal': `V`,
+	'Hard': `V`,
+};
+```
+
 ### フリーズアローのデフォルト色セットの利用有無 (g_presetFrzColors)
 ⇒ 指定があった場合に優先される譜面ヘッダー：[defaultFrzColorUse](dos-h0063-defaultFrzColorUse)
 - フリーズアローの矢印色が未指定の場合、色セットをどこから指定するかを設定します。
