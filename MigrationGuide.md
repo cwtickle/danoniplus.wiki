@@ -21,13 +21,14 @@ ReleasesのFiles Changedの項目を参照してください。
 設定の引継ぎにより設定値が変わる可能性があります。  
 必要に応じて、gaugeXの設定値を見直してください。  
 
-### 3. 初期画面時のclearWindow関数内包
+### 3. 初期表示時のclearWindow関数内包
 - titleInit / optionInit / settingsDisplayInit / loadMusic / MainInit / resultInit の処理の先頭に  
 clearWindow() 処理を追加しています。
 
 #### 🛠 修正事項
 - 上記関数呼び出し時のclearWindow関数の呼び出しが不要になります。  
-基本的に影響は無いと思いますが、カスタムで処理をさせている場合はご注意ください。
+基本的に影響は無いと思いますが、カスタムで処理をさせている場合はご注意ください。  
+- clearWindow関数を上記関数前に指定している場合、2回呼び出されることになりますが影響はありません。
 
 ## ⭐ v17 -> v18
 ReleasesのFiles Changedの項目を参照してください。  
