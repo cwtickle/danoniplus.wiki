@@ -3,6 +3,15 @@
 - 最新の情報は[Release](../../releases)をご覧ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
+## ⭐ v19
+- ゲージ設定(Gauge)のゲージ種・譜面別の入力補完に対応
+
+### 💡 Feature Updates
+- [v19.0.0](../releases/tag/v19.0.0)
+
+### 📔 Documentation
+- 譜面ヘッダー仕様 ( [gaugeX](dos-h0022-gaugeX) )
+
 ## ⭐ v18
 - 矢印・フリーズアローの個別属性設定を見直し
 - Display設定, Appearance, Opacity, ColorTypeのローカルストレージ保存に対応
