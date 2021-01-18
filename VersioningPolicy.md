@@ -4,6 +4,7 @@
 ## Version Numbering
 - バージョンの付与方法は原則、[Semantic Versioning 2.0.0](https://semver.org/)に準じ、  
 `x.y.z`(例：`18.9.3`)の形式で付与します。  
+- サポートバージョンについては [Security Policy](../security/policy) をご覧ください。
 
 ## Major Version (x)
 - 後方互換性が無い変更、大幅なコード改変を行った場合に番号`x`を上げます。
