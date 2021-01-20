@@ -11,6 +11,7 @@
 400,20,<b>#ffff99:#ffffff:#9999ff@radial-gradient</b>
 500,20,<b>#ffff99:#ffffff:#9999ff@conic-gradient</b>
 600,20,<b>blue:red</b>
+700,20,<b>blue;100:orange;255:red;255</b>
 |
 </pre>
 
@@ -36,6 +37,16 @@
 - カラーコード指定が原則です。色名指定も可能ですが、意図しない動きになることがありますのでご注意ください。  
    - ver14.1.0より、色名指定に対応しました。  
 ただし、環境により色味が変わる可能性があるためご注意ください。
+   - ver19.2.0より、色名に対して透明度を指定できるようになりました。  
+`色名;透明度(0～255)`のように指定してください。
+
+#### 参考：色名とカラーコードの対応表
+https://www.colordic.org/
+https://www.webcreatorbox.com/webinfo/color-name
+
+#### 参考：グラデーション詳細
+https://developer.mozilla.org/ja/docs/Web/CSS/linear-gradient()
+https://developer.mozilla.org/ja/docs/Web/CSS/CSS_Images/Using_CSS_gradients
 
 ### 関連項目
 - [**setColor**](dos-h0003-setColor) (*, ★) [:pencil:](dos-h0003-setColor/_edit) 矢印色
