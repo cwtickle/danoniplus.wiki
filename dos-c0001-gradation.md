@@ -48,6 +48,7 @@ https://www.webcreatorbox.com/webinfo/color-name
 #### 参考：グラデーション詳細
 - カンマになっている部分はコロンに置き換えてください。基本そのまま使用できます。  
 現状、グラデーションの重ね合わせのみ未対応です。  
+
 https://developer.mozilla.org/ja/docs/Web/CSS/linear-gradient()
 https://developer.mozilla.org/ja/docs/Web/CSS/CSS_Images/Using_CSS_gradients
 
