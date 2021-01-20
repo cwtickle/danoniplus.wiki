@@ -34,7 +34,8 @@
 
 ### 補足
 - `linear-gradient`及び`repeating-linear-gradient`のグラデーションの方向を変えたい場合は、先頭に「45deg」「to top right」などをつけることで変更することができます。  
-- カラーコード指定が原則です。色名指定も可能ですが、意図しない動きになることがありますのでご注意ください。  
+- カラーコード指定が原則です。色名指定も可能ですが、  
+意図しない動きになることがありますのでご注意ください。  
    - ver14.1.0より、色名指定に対応しました。  
 ただし、環境により色味が変わる可能性があるためご注意ください。
    - ver19.2.0より、色名に対して透明度を指定できるようになりました。  
@@ -46,7 +47,7 @@ https://www.webcreatorbox.com/webinfo/color-name
 
 #### 参考：グラデーション詳細
 - カンマになっている部分はコロンに置き換えてください。基本そのまま使用できます。  
-現状、グラデーションの重ね合わせのみ未対応です。
+現状、グラデーションの重ね合わせのみ未対応です。  
 https://developer.mozilla.org/ja/docs/Web/CSS/linear-gradient()
 https://developer.mozilla.org/ja/docs/Web/CSS/CSS_Images/Using_CSS_gradients
 
