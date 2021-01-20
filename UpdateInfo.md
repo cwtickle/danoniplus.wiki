@@ -6,13 +6,16 @@
 ## ⭐ v19
 - ゲージ設定(Gauge)のゲージ種・譜面別の入力補完に対応
 - danoni_setting.jsにカスタムゲージリストを追加
+- タイトルの背景矢印の透明度を指定できるように変更
+- グラデーションで色名を指定する場合に、透明度を合わせて指定できるよう変更
 
 ### 💡 Feature Updates
-- [v19.1.0](../releases/tag/v19.1.0) / [v19.0.0](../releases/tag/v19.0.0)
+- [**v19.2.0**](../releases/tag/v19.2.0) / [v19.1.0](../releases/tag/v19.1.0) / [v19.0.0](../releases/tag/v19.0.0)
 
 ### 📔 Documentation
-- 譜面ヘッダー仕様 ( [gaugeX](dos-h0022-gaugeX) )
+- 譜面ヘッダー仕様 ( [gaugeX](dos-h0022-gaugeX) / [titlegrd / titlearrowgrd](../../wiki/dos-h0032-titlegrd) )
 - [共通設定ファイル仕様](dos_setting)
+- [グラデーション仕様](dos-c0001-gradation)
 
 ## ⭐ v18
 - 矢印・フリーズアローの個別属性設定を見直し
