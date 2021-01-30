@@ -19,6 +19,22 @@ const g_presetTuning = `name`;
 const g_presetTuningUrl = `https://www.google.co.jp/`;
 ```
 
+### デフォルトスキン (g_presetSkinType)
+⇒ 指定があった場合に優先される譜面ヘッダー：[skinType](dos-h0054-skinType)
+- デフォルトスキンを**1つ**設定できます。譜面ヘッダーが指定された場合は上書きされます。  
+カレントディレクトリ指定などの方法は譜面ヘッダーと同じです。
+```javascript
+const g_presetSkinType = `light`;
+```
+
+### デフォルトカスタムJs (g_presetCustomJs)
+⇒ 指定があった場合に優先される譜面ヘッダー：[customjs](dos-h0019-customjs)
+- デフォルトのカスタムJsを**1つ**設定できます。譜面ヘッダーが指定された場合は上書きされます。  
+カレントディレクトリ指定などの方法は譜面ヘッダーと同じです。
+```javascript
+const g_presetCustomJs = `mainCustom.js`;
+```
+
 ### デフォルトのゲージ設定 (g_presetGauge)
 ⇒ 指定があった場合に優先される譜面ヘッダー：[difData](dos-h0002-difData), [gaugeX](dos-h0022-gaugeX)
 - 未指定時のデフォルトのゲージ設定を指定します。  
@@ -241,7 +257,7 @@ const g_local_msgObj = {
 
 |Version|変更内容|
 |----|----|
-|[v19.3.0](../releases/tag/v19.3.0)|・ラベルテキスト、オンマウステキスト、確認メッセージ定義設定<br>　 (g_local_lblNameObj, g_local_msgObj)を実装|
+|[v19.3.0](../releases/tag/v19.3.0)|・ラベルテキスト、オンマウステキスト、確認メッセージ定義設定<br>　 (g_local_lblNameObj, g_local_msgObj)を実装<br>・デフォルトスキン／カスタムJs (g_presetSkinType, g_presetCustomJs)を実装|
 |[v19.1.0](../releases/tag/v19.1.0)|・カスタムゲージリスト (g_presetGaugeList)を実装|
 |[v18.5.0](../releases/tag/v18.5.0)|・タイトル文字のアニメーション設定 (g_presetCustomDesignUse.titleAnimation)を実装|
 |[v16.2.1](../releases/tag/v16.2.1)|・リザルトデータのフォーマット設定 (g_presetResultFormat, g_presetResultVals)を実装|
