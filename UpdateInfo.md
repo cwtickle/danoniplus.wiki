@@ -8,12 +8,17 @@
 - danoni_setting.jsにカスタムゲージリストを追加
 - タイトルの背景矢印の透明度を指定できるように変更
 - グラデーションで色名を指定する場合に、透明度を合わせて指定できるよう変更
+- ラベルテキスト及び説明文を danoni_constants.js へ移動・集約
+- musicFolderのカレントディレクトリ指定に対応
+- settingType, skinType, Customjsについてカレント＋サブディレクトリ指定に対応
+- danoni_setting.js 側でデフォルトスキン・デフォルトカスタムJs指定に対応
+- Ready? 文字を直接書き換える設定を追加
 
 ### 💡 Feature Updates
-- [**v19.2.0**](../releases/tag/v19.2.0) / [v19.1.0](../releases/tag/v19.1.0) / [v19.0.0](../releases/tag/v19.0.0)
+- [**v19.3.0**](../releases/tag/v19.3.0) / [**v19.2.0**](../releases/tag/v19.2.0) / [v19.1.0](../releases/tag/v19.1.0) / [v19.0.0](../releases/tag/v19.0.0)
 
 ### 📔 Documentation
-- 譜面ヘッダー仕様 ( [gaugeX](dos-h0022-gaugeX) / [titlegrd / titlearrowgrd](../../wiki/dos-h0032-titlegrd) )
+- 譜面ヘッダー仕様 ( [gaugeX](dos-h0022-gaugeX) / [titlegrd / titlearrowgrd](dos-h0032-titlegrd) / [musicFolder](dos-h0013-musicFolder) / [settingType](dos-h0056-settingType) / [skinType](dos-h0054-skinType) / [customjs](dos-h0019-customjs) / [readyHtml](dos-h0080-readyHtml))
 - [共通設定ファイル仕様](dos_setting)
 - [グラデーション仕様](dos-c0001-gradation)
 
