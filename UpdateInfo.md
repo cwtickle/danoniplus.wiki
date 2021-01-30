@@ -10,7 +10,7 @@
 - グラデーションで色名を指定する場合に、透明度を合わせて指定できるよう変更
 - ラベルテキスト及び説明文を danoni_constants.js へ移動・集約
 - musicFolderのカレントディレクトリ指定に対応
-- settingType, skinType, Customjsについてカレント＋サブディレクトリ指定に対応
+- settingType, skinType, Customjsについて**カレント＋サブディレクトリ指定**に対応
 - Ready? 文字を直接書き換える設定を追加
 
 ### 💡 Feature Updates
