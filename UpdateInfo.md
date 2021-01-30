@@ -4,14 +4,13 @@
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
 ## ⭐ v19
-- ゲージ設定(Gauge)のゲージ種・譜面別の入力補完に対応
-- danoni_setting.jsにカスタムゲージリストを追加
+- ゲージ設定(Gauge)の**ゲージ種・譜面別の入力補完**に対応
+- danoni_setting.jsに**カスタムゲージリスト、デフォルトスキン、デフォルトカスタムJs指定**を追加
 - タイトルの背景矢印の透明度を指定できるように変更
 - グラデーションで色名を指定する場合に、透明度を合わせて指定できるよう変更
 - ラベルテキスト及び説明文を danoni_constants.js へ移動・集約
 - musicFolderのカレントディレクトリ指定に対応
 - settingType, skinType, Customjsについてカレント＋サブディレクトリ指定に対応
-- danoni_setting.js 側でデフォルトスキン・デフォルトカスタムJs指定に対応
 - Ready? 文字を直接書き換える設定を追加
 
 ### 💡 Feature Updates
