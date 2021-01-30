@@ -11,6 +11,32 @@
 未指定の場合、jsフォルダ内の`danoni_setting.js`が適用されます。  
 上記1番目の場合、`danoni_setting_original.js`となり、2番目の場合は作品ページと同じ場所にある`danoni_setting_special.js`が読み込まれます。
 
+### 補足
+- カレントとサブディレクトリの指定により、細かい設定が可能です。
+```
+// 作品フォルダ上のサブフォルダ：「setting」にある danoni_setting.js を参照 
+|settingType=(..)setting/|
+
+// 作品フォルダ上のサブフォルダ：「setting」にある danoni_setting_extra.js を参照 
+|settingType=(..)setting/extra|
+
+// javascriptフォルダにある danoni_setting_extra.js を参照 
+|settingType=extra|
+
+// specialフォルダにある danoni_setting_extra.js を参照 
+|settingType=../special/extra|
+```
+
+- カレント＋サブディレクトリ指定を組み合わせる場合、必ずスラッシュ`/`を入れてください。  
+(入れる入れないで、意味が変わります)
+```
+// 作品フォルダ上のサブフォルダ：「setting」にある danoni_setting.js を参照 
+|settingType=(..)setting/|
+
+// 作品フォルダ上にある danoni_setting_setting.js を参照 
+|settingType=(..)setting|
+```
+
 ### 関連項目
 - [**settingUse**](dos-h0035-settingUse) [:pencil:](dos-h0035-settingUse/_edit) 設定項目の利用有無
 - [displayUse](dos-h0057-displayUse) [:pencil:](dos-h0035-displayUse/_edit) Display項目の利用有無
