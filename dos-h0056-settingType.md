@@ -4,6 +4,7 @@
 ```
 |settingType=original|
 |settingType=(..)special|
+|settingType=(..)setting/extra| -> settingフォルダ内の danoni_setting_extra.js を参照
 ```
 ### 説明
 適用する共通設定名を指定します。  
@@ -19,4 +20,5 @@
 
 |Version|変更内容|
 |----|----|
-|[v10.0.0](../releases/tag/v10.0.0)|初回実装|
+|[v19.3.0](../releases/tag/v19.3.0)|・カレント＋サブディレクトリ指定に対応|
+|[v10.0.0](../releases/tag/v10.0.0)|・初回実装|
