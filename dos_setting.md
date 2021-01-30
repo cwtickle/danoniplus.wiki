@@ -216,10 +216,32 @@ const g_presetResultVals = {
 g_resultObj.exScores = 300;  // [exScore]は`300`に置き換えられる
 ```
 
+### ラベルテキスト設定 (g_local_lblNameObj)
+⇒ 指定があった場合に優先される譜面ヘッダー：なし
+- danoni_constants.jsにある`g_lblNameObj`を上書きする設定を定義できます。  
+上書きするプロパティに対して、適用したい値を指定してください。変更したい分だけ追加が可能です。  
+この設定は、カスタムjsやスキンjsでも利用可能です。
+```javascript
+const g_local_lblNameObj = {
+    settings: `オプション`,
+};
+```
+
+### オンマウステキスト、確認メッセージ定義設定 (g_local_msgObj)
+⇒ 指定があった場合に優先される譜面ヘッダー：なし
+- danoni_constants.jsにある`g_msgObj`を上書きする設定を定義できます。  
+この設定は、カスタムjsやスキンjsでも利用可能です。
+```javascript
+const g_local_msgObj = {
+    reload: `ページを再読込します。`,
+};
+```
+
 ## 更新履歴
 
 |Version|変更内容|
 |----|----|
+|[v19.3.0](../releases/tag/v19.3.0)|・ラベルテキスト、オンマウステキスト、確認メッセージ定義設定<br>　 (g_local_lblNameObj, g_local_msgObj)を実装|
 |[v19.1.0](../releases/tag/v19.1.0)|・カスタムゲージリスト (g_presetGaugeList)を実装|
 |[v18.5.0](../releases/tag/v18.5.0)|・タイトル文字のアニメーション設定 (g_presetCustomDesignUse.titleAnimation)を実装|
 |[v16.2.1](../releases/tag/v16.2.1)|・リザルトデータのフォーマット設定 (g_presetResultFormat, g_presetResultVals)を実装|
