@@ -242,6 +242,128 @@ const g_local_lblNameObj = {
     settings: `オプション`,
 };
 ```
+<details>
+<summary>g_lblNameObj で定義されているプロパティ一覧</summary>
+
+- ここで定義されているプロパティを、`g_local_lblNameObj`で上書きできます。  
+※ver19.3.0時点のものです。
+
+```javascript
+const g_lblNameObj = {
+    dancing: `DANCING`,
+    star: `☆`,
+    onigiri: `ONIGIRI`,
+    settings: `SETTINGS`,
+    display: `DISPLAY`,
+    key: `KEY`,
+    config: `CONFIG`,
+    result: `RESULT`,
+
+    kcDesc: `[BackSpaceキー:スキップ / Deleteキー:(代替キーのみ)キー無効化]`,
+    sdDesc: `[クリックでON/OFFを切替、灰色でOFF]`,
+    kcShortcutDesc: `プレイ中ショートカット：「{0}」タイトルバック / 「{1}」リトライ`,
+    transKeyDesc: `別キーモードではハイスコア、キーコンフィグ等は保存されません`,
+    sdShortcutDesc: `Hid+/Sud+時ショートカット：「pageUp」カバーを上へ / 「pageDown」下へ`,
+
+    maker: `Maker`,
+    artist: `Artist`,
+
+    dataReset: `Data Reset`,
+    dataSave: `Data Save`,
+    clickHere: `Click Here!!`,
+    comment: `Comment`,
+
+    nowLoading: `Now Loading...`,
+    pleaseWait: `Please Wait...`,
+
+    b_back: `Back`,
+    b_keyConfig: `KeyConfig`,
+    b_play: `PLAY!`,
+    b_reset: `Reset`,
+    b_settings: `To Settings`,
+    b_copy: `CopyResult`,
+    b_tweet: `Tweet`,
+    b_gitter: `Gitter`,
+    b_retry: `Retry`,
+
+    Difficulty: `Difficulty`,
+    Speed: `Speed`,
+    Motion: `Motion`,
+    Scroll: `Scroll`,
+    Reverse: `Reverse`,
+    Shuffle: `Shuffle`,
+    AutoPlay: `AutoPlay`,
+    Gauge: `Gauge`,
+    Adjustment: `Adjustment`,
+    Fadein: `Fadein`,
+    Volume: `Volume`,
+
+    g_start: `Start`,
+    g_border: `Border`,
+    g_recovery: `Recovery`,
+    g_damage: `Damage`,
+
+    s_speed: `Speed`,
+    s_boost: `Boost`,
+    s_apm: `APM`,
+    s_time: `Time`,
+    s_arrow: `Arrow`,
+    s_frz: `Frz`,
+
+    s_level: `Level`,
+    s_douji: `同時補正`,
+    s_tate: `縦連補正`,
+    s_cnts: `All Arrows`,
+    s_linecnts: `- 矢印 Arrow:<br><br>- 氷矢 Frz:<br><br>- 3つ押し位置 ({0}):`,
+    s_print: `データ出力`,
+    s_printTitle: `Dancing☆Onigiri レベル計算ツール+++`,
+    s_printHeader: `難易度\t同時\t縦連\t総数\t矢印\t氷矢印\tAPM\t時間`,
+
+    d_StepZone: `StepZone`,
+    d_Judgment: `Judgment`,
+    d_FastSlow: `FastSlow`,
+    d_LifeGauge: `LifeGauge`,
+    d_Score: `Score`,
+    d_MusicInfo: `MusicInfo`,
+    d_FilterLine: `FilterLine`,
+    d_Speed: `Speed`,
+    d_Color: `Color`,
+    d_Lyrics: `Lyrics`,
+    d_Background: `Background`,
+    d_ArrowEffect: `ArrowEffect`,
+    d_Special: `Special`,
+
+    Appearance: `Appearance`,
+    Opacity: `Opacity`,
+
+    ConfigType: `ConfigType`,
+    ColorType: `ColorType`,
+    KeyPattern: `KeyPattern`,
+
+    j_ii: "(・∀・)ｲｲ!!",
+    j_shakin: "(`・ω・)ｼｬｷﾝ",
+    j_matari: "( ´∀`)ﾏﾀｰﾘ",
+    j_shobon: "(´・ω・`)ｼｮﾎﾞｰﾝ",
+    j_uwan: "( `Д´)ｳﾜｧﾝ!!",
+
+    j_kita: "(ﾟ∀ﾟ)ｷﾀ-!!",
+    j_iknai: "(・A・)ｲｸﾅｲ",
+
+    j_maxCombo: `MaxCombo`,
+    j_fmaxCombo: `FreezeCombo`,
+    j_score: `Score`,
+
+    j_fast: `Fast`,
+    j_slow: `Slow`,
+
+    allPerfect: `All Perfect!!`,
+    perfect: `Perfect!!`,
+    fullCombo: `FullCombo!`,
+    cleared: `CLEARED!`,
+    failed: `FAILED...`,
+};
+```
+</details>
 
 ### オンマウステキスト、確認メッセージ定義設定 (g_local_msgObj)
 ⇒ 指定があった場合に優先される譜面ヘッダー：なし
@@ -252,6 +374,62 @@ const g_local_msgObj = {
     reload: `ページを再読込します。`,
 };
 ```
+<details>
+<summary>g_msgObj で定義されているプロパティ一覧</summary>
+
+- ここで定義されているプロパティを、`g_local_msgObj`で上書きできます。  
+※ver19.3.0時点のものです。
+
+```javascript
+const g_msgObj = {
+
+    reload: `ページを再読込します。`,
+    howto: `ゲーム画面の見方や設定の詳細についてのページへ移動します（GitHub Wiki）。`,
+    dataReset: `この作品で保存されているハイスコアや\nAdjustment情報等をリセットします。`,
+    github: `Dancing☆Onigiri (CW Edition)のGitHubページへ移動します。`,
+    security: `Dancing☆Onigiri (CW Edition)のサポート情報ページへ移動します。`,
+
+    dataResetConfirm: `この作品のローカル設定をクリアします。よろしいですか？\n(ハイスコアやAdjustment等のデータがクリアされます)`,
+    keyResetConfirm: `キーを初期配置に戻します。よろしいですか？`,
+
+    difficulty: `譜面を選択します。`,
+    speed: `矢印の流れる速度を設定します。`,
+    motion: `矢印の速度を一定ではなく、\n変動させるモーションをつけるか設定します。`,
+    reverse: `矢印の流れる向きを設定します。`,
+    scroll: `各レーンのスクロール方向をパターンに沿って設定します。`,
+    shuffle: `譜面を左右反転したり、ランダムにします。\nランダムにした場合は別譜面扱いとなり、ハイスコアは保存されません。`,
+    autoPlay: `オートプレイや一部キーを自動で打たせる設定を行います。\nオートプレイ時はハイスコアを保存しません。`,
+    gauge: `クリア条件を設定します。`,
+    adjustment: `タイミングにズレを感じる場合、\n数値を変えることでズレを直すことができます。`,
+    fadein: `譜面を途中から再生します。\n途中から開始した場合はハイスコアを保存しません。`,
+    volume: `ゲーム内の音量を設定します。`,
+
+    graph: `速度変化や譜面密度状況、\n譜面の難易度など譜面の詳細情報を表示します。`,
+    dataSave: `ハイスコア、リバース設定、\nキーコンフィグの保存の有無を設定します。`,
+    toDisplay: `プレイ画面上のオブジェクトの\n表示・非表示（一部透明度）を設定します。`,
+    toSettings: `SETTINGS画面へ戻ります。`,
+
+    d_stepzone: `ステップゾーンの表示`,
+    d_judgment: `判定キャラクタ・コンボの表示`,
+    d_fastslow: `Fast/Slow表示`,
+    d_lifegauge: `ライフゲージの表示`,
+    d_score: `現時点の判定数を表示`,
+    d_musicinfo: `音楽情報（時間表示含む）`,
+    d_filterline: `Hidden+, Sudden+使用時のフィルターの境界線表示`,
+    d_speed: `途中変速、個別加速の有効化設定`,
+    d_color: `色変化の有効化設定`,
+    d_lyrics: `歌詞表示の有効化設定`,
+    d_background: `背景・マスクモーションの有効化設定`,
+    d_arroweffect: `矢印・フリーズアローモーションの有効化設定`,
+    d_special: `作品固有の特殊演出の有効化設定`,
+
+    appearance: `流れる矢印の見え方を制御します。`,
+    opacity: `判定キャラクタ、コンボ数、Fast/Slow、Hidden+/Sudden+の\n境界線表示の透明度を設定します。`,
+
+};
+```
+
+</details>
 
 ## 更新履歴
 
