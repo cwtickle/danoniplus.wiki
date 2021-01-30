@@ -5,6 +5,7 @@
 |skinType=skyblue|
 |skinType=skyblue,background|
 |skinType=skyblue,(..)background|
+|skinType=(..)skin/|
 ```
 ### 説明
 適用するスキン名を指定します。カンマ区切りで、最大2つまで指定が可能です。  
@@ -27,4 +28,5 @@
 
 |Version|変更内容|
 |----|----|
-|[v10.0.0](../releases/tag/v10.0.0)|初回実装|
+|[v19.3.0](../releases/tag/v19.3.0)|・カレント＋サブディレクトリ指定に対応|
+|[v10.0.0](../releases/tag/v10.0.0)|・初回実装|
