@@ -45,12 +45,11 @@
 ## 現バージョンと最新バージョンとの差分を確認する方法
 - GitHub上のReleaseより確認可能です。  
 ソース差分を確認する方向けで、通常意識する必要はありません。  
-自身の現バージョンを確認し、それに対応するReleaseを見ると「XX Commits」というリンクがあります。  
-これをクリックすると、最新バージョンとの差分が確認できます。  
+下記に示すリンクより、前バージョンとの差分や同一バージョンの最新との差分が確認できます。  
 
 - また、変更内容からリンクされている部分には、Pull RequestやIssueへのリンクがあり、
 変更理由や背景を記録しています。  
-<img src="./wiki/danoniReleaseB.png" width="600">
+<img src="./wiki/danoniReleaseE.png" width="600">
 
 ### Release上に表記される記号について
 - Dancing☆Onigiri (CW Edition)では、以下のように区分することで  
