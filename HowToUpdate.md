@@ -49,7 +49,7 @@
 
 - また、変更内容からリンクされている部分には、Pull RequestやIssueへのリンクがあり、
 変更理由や背景を記録しています。  
-<img src="./wiki/danoniReleaseE.png" width="600">
+<img src="./wiki/danoniReleaseE.png" width="90%">
 
 ### Release上に表記される記号について
 - Dancing☆Onigiri (CW Edition)では、以下のように区分することで  
