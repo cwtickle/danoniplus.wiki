@@ -49,15 +49,6 @@ Release上は名前を「danoni_XXXX-template.js」としています。
 
 「danoni_setting.js」の場合、[共通設定ファイル仕様](dos_settting)をご覧ください。
 
-## 現バージョンと最新バージョンとの差分を確認する方法
-- GitHub上のReleaseより確認可能です。  
-ソース差分を確認する方向けで、通常意識する必要はありません。  
-下記に示すリンクより、前バージョンとの差分や  
-同一バージョンの最新との差分が確認できます。  
-
-- また、変更内容からリンクされている部分には、Pull RequestやIssueへのリンクがあり、
-変更理由や背景を記録しています。  
-<img src="./wiki/danoniReleaseE.png" width="90%">
 
 ### Release上に表記される記号について
 - Dancing☆Onigiri (CW Edition)では、以下のように区分することで  
@@ -75,3 +66,13 @@ Release上は名前を「danoni_XXXX-template.js」としています。
 |:four_leaf_clover:|**Remarks**|今回の変更に関する詳細や注意点があれば、記述します。|
 |:fishing_pole_and_fish:|**Related Releases**|今回の変更の起因となったバージョン及び、同様の変更を行った過去バージョン・リンクを記述します。|
 |:bulb:|**Recent Changes**|直近で更新されたバージョン・リンクを記述します。|
+
+## 現バージョンと最新バージョンとの差分を確認する方法
+- GitHub上のReleaseより確認可能です。  
+ソース差分を確認する方向けで、通常意識する必要はありません。  
+下記に示すリンクより、前バージョンとの差分や  
+同一バージョンの最新との差分が確認できます。  
+
+- また、変更内容からリンクされている部分には、Pull RequestやIssueへのリンクがあり、
+変更理由や背景を記録しています。  
+<img src="./wiki/danoniReleaseE.png" width="90%">
