@@ -12,7 +12,7 @@
 1. 最初に、本体のバージョンを確認します。  
 バージョンは、Dan★Oniを起動したタイトル画面で確認できます。  
 （この場合はVer3.9.0 (GitHub上はv3.9.0と表記) となります）
-<img src="./wiki/danoniVersion.png" width="400">
+<img src="./wiki/danoniVersion2.png" width="60%">
 
 ## バージョンアップ方法（Gitを利用しない場合）
 ※メジャーバージョンアップを伴う場合、  
