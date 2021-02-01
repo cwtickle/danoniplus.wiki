@@ -1,6 +1,5 @@
 # ソースの構成
 Dancing☆Onigiri(CW Edition)ソースの各ファイルの詳細説明です。  
-中身の説明は別ページにて。  
 譜面設定については下記をご覧ください。
 - [譜面本体仕様](dos_score) / [譜面ヘッダー仕様](dos_header) / [共通設定ファイル仕様](dos_setting) /   
 [譜面エフェクト仕様](dos_effect) / [グラデーション仕様](dos-c0001-gradation)
