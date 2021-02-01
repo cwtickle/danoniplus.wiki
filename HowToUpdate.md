@@ -75,31 +75,3 @@ Release上は名前を「danoni_XXXX-template.js」としています。
 |:four_leaf_clover:|**Remarks**|今回の変更に関する詳細や注意点があれば、記述します。|
 |:fishing_pole_and_fish:|**Related Releases**|今回の変更の起因となったバージョン及び、同様の変更を行った過去バージョン・リンクを記述します。|
 |:bulb:|**Recent Changes**|直近で更新されたバージョン・リンクを記述します。|
-
-### （参考）メジャーバージョンアップを含む更新を行う場合
-- 最近は「Files changed」項目が掲載されるようになったので、  
-下記と同様のことをReleases画面内で確認可能です。参考として残しておきます。
-- v11からv12など、しばらく更新しなかった場合には`danoni_main.js`の他に  
-変更が必要なファイルがある場合があります。  
-事前に、ダンおにのフォルダ一式を別の場所にコピーしておくと良いです。
-
-- Release画面より、「compare」ボタンを押して  
-現在適用中のバージョンをクリックしてください。  
-<img src="./wiki/danoniRelease6.png" width="600">
-
-- 適用中のバージョンと最新を比較した画面が表示されます。  
-「files changed XX」と書かれた場所をクリックするとファイルの変更状況が見えるので、  
-さらに「XX changed files」のリンクをクリックしてください。  
-変更が必要なファイルの一覧が表示されます。
-<img src="./wiki/danoniRelease7.png" width="600">
-
-- この一覧より、拡張子が「.js」「.css」に変更があったファイルで、  
-ダウンロードしていないものがあれば最新の「Release」より、  
-「Source code(zip)」一式をダウンロードして表示されたファイルを上書きしてください。  
-(ただし、「danoni_custom.js」「danoni_custom2.js」「danoni_setting.js」は  
-中身を確認したうえで上書きが必要か確認してください。通常は上書き不要です。)
-<img src="./wiki/danoniRelease8.png" width="600">
-
-- メジャーバージョンアップの場合、直近のRelease状況（Recent Changes）や  
-[アップグレードガイド](MigrationGuide)を参照して、他に変更が必要な箇所が無いか確認してから  
-更新を行ってください。
