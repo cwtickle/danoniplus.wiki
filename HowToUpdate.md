@@ -50,7 +50,7 @@ Release上は名前を「danoni_XXXX-template.js」としています。
 「danoni_setting.js」の場合、[共通設定ファイル仕様](dos_settting)をご覧ください。
 
 
-### Release上に表記される記号について
+## Release上に表記される記号について
 - Dancing☆Onigiri (CW Edition)では、以下のように区分することで  
 変更内容がわかるように記述しています。  
 - 変更点については、関連するPull Request/Issueの番号をリンクしています。  
