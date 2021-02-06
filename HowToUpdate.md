@@ -73,6 +73,6 @@ Release上は名前を「danoni_XXXX-template.js」としています。
 下記に示すリンクより、前バージョンとの差分や  
 同一バージョンの最新との差分が確認できます。  
 
-- また、変更内容からリンクされている部分には、Pull RequestやIssueへのリンクがあり、
+- また、変更内容からリンクされている部分には、Pull RequestやIssueへのリンクがあり、  
 変更理由や背景を記録しています。  
 <img src="./wiki/danoniReleaseE.png" width="90%">
