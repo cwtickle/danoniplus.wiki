@@ -8,20 +8,20 @@
 - backTitleSprite - 背景モーション(タイトル)
   - backTitleSprite*N*
 - lblTitle
-- lblmusicTitle - 曲名
+- lblmusicTitle [[musicTitle](dos-h0001-musicTitle)] - 曲名
   - lblmusicTitle1 - 曲名(1行目)
   - lblmusicTitle2 - 曲名(2行目)
 - lblWarning - 警告メッセージエリア
-- btnStart - スタートボタン
+- btnStart [[lbl.clickHere](obj-v0015-g_lblNameObj)] - スタートボタン
 - btnReset - ローカルストレージのデータ消去ボタン
 - btnReload - リロードボタン
 - btnHelp - ゲーム画面説明へのリンクボタン　※ver18.8.0より
-- lnkMaker - 制作者リンク
-- lnkArtist - アーティストリンク
-- lnkVersion - バージョン番号、GitHubリンク
+- lnkMaker [[tuning](dos-h0017-tuning)] - 制作者リンク
+- lnkArtist [[musicTitle](dos-h0001-musicTitle)]- アーティストリンク
+- lnkVersion [[releaseDate](dos-h0036-releaseDate)]- バージョン番号、GitHubリンク
 - lnkComparison - セキュリティポリシーリンク
-- lblComment - コメントエリア
-- btnComment - コメントエリアの表示有無ボタン
+- lblComment [[commentVal](dos-h0066-commentVal)] - コメントエリア
+- btnComment [[lbl.comment](obj-v0015-g_lblNameObj)] - コメントエリアの表示有無ボタン
 - maskTitleSprite - マスクモーション(タイトル)
   - maskTitleSprite*N*
 
@@ -33,12 +33,12 @@
 - lblTitle
 - optionsprite - 設定描画エリア
   - difficultySprite
-    - lblDifficulty
+    - lblDifficulty [[lbl.Difficulty](obj-v0015-g_lblNameObj)]
     - lnkDifficulty
     - lnkDifficultyR
     - lnkDifficultyL
   - speedSprite
-    - lblSpeed
+    - lblSpeed [[lbl.Speed](obj-v0015-g_lblNameObj)]
     - lnkSpeed
     - lnkSpeedR
     - lnkSpeedL
@@ -46,40 +46,40 @@
     - lnkSpeedLL
     - btnGraph - 譜面詳細子画面の開閉ボタン
   - motionSprite
-    - lblMotion
+    - lblMotion [[lbl.Motion](obj-v0015-g_lblNameObj)]
     - lnkMotion
     - lnkMotionR
     - lnkMotionL
   - reverseSprite - Reverse設定エリア：拡張スクロール設定(Scroll)が無効時にscrollSpriteの代わりに使用
-    - lblReverse
+    - lblReverse [[lbl.Reverse](obj-v0015-g_lblNameObj)]
     - lnkReverse
     - lnkReverseR
     - lnkReverseL
   - scrollSprite - Scroll設定エリア
-    - lblScroll
+    - lblScroll [[lbl.Scroll](obj-v0015-g_lblNameObj)]
     - lnkScroll
     - lnkScrollR
     - lnkScrollL
     - btnReverse
   - shuffleSprite
-    - lblShuffle
+    - lblShuffle [[lbl.Shuffle](obj-v0015-g_lblNameObj)]
     - lnkShuffle
     - lnkShuffleR
     - lnkShuffleL
   - autoPlaySprite
-    - lblAutoPlay
+    - lblAutoPlay [[lbl.AutoPlay](obj-v0015-g_lblNameObj)]
     - lnkAutoPlay
     - lnkAutoPlayR
     - lnkAutoPlayL
   - gaugeSprite
-    - lblGauge
+    - lblGauge [[lbl.Gauge](obj-v0015-g_lblNameObj)]
     - lblGauge2
        - gaugeDivCover
          - lblGaugeDivTable - ゲージ詳細画面ヘッダー
-           - lblGaugeStart
-           - lblGaugeBorder
-           - lblGaugeRecovery
-           - lblGaugeDamage
+           - lblGaugeStart [[lbl.g_start](obj-v0015-g_lblNameObj)]
+           - lblGaugeBorder [[lbl.g_border](obj-v0015-g_lblNameObj)]
+           - lblGaugeRecovery [[lbl.g_recovery](obj-v0015-g_lblNameObj)]
+           - lblGaugeDamage [[lbl.g_damage](obj-v0015-g_lblNameObj)]
          - dataGaugeDivTable - ゲージ詳細画面数値部分
            - dataGaugeStart
            - dataGaugeBorder
@@ -89,20 +89,20 @@
     - lnkGaugeR
     - lnkGaugeL
   - adjustmentSprite
-    - lblAdjustment
+    - lblAdjustment [[lbl.Adjustment](obj-v0015-g_lblNameObj)]
     - lnkAdjustment
     - lnkAdjustmentR
     - lnkAdjustmentL
     - lnkAdjustmentRR
     - lnkAdjustmentLL
   - fadeinSprite
-    - lblFadein
+    - lblFadein [[lbl.Fadein](obj-v0015-g_lblNameObj)]
     - lnkFadein
     - lnkFadeinR
     - lnkFadeinL
     - lblFadeinBar
     - fadeinSlider
-  - volumeSprite
+  - volumeSprite [[lbl.Volume](obj-v0015-g_lblNameObj)]
     - lblVolume
     - lnkVolume
     - lnkVolumeR
@@ -116,37 +116,37 @@
     - lnkScoreDetail
     - detailSpeed - 速度変化グラフ描画エリア
       - graphSpeed
-      - lblSpeed
+      - lblSpeed [[lbl.s_speed](obj-v0015-g_lblNameObj)]
       - dataSpeed
-      - lblBoost
+      - lblBoost [[lbl.s_boost](obj-v0015-g_lblNameObj)]
       - dataBoost
     - detailDensity - 譜面密度グラフ描画エリア
       - graphDensity
-      - lblAPM
+      - lblAPM [[lbl.s_apm](obj-v0015-g_lblNameObj)]
       - dataAPM
-      - lblTime
+      - lblTime [[lbl.s_time](obj-v0015-g_lblNameObj)]
       - dataTime
-      - lblArrow
+      - lblArrow [[lbl.s_arrow](obj-v0015-g_lblNameObj)]
       - dataArrow
-      - lblFrz
+      - lblFrz [[lbl.s_frz](obj-v0015-g_lblNameObj)]
       - dataFrz
     - detailToolDif - レベル計算ツール値描画エリア
-      - lblToolDif
+      - lblToolDif [[lbl.s_level](obj-v0015-g_lblNameObj)]
       - dataToolDif
-      - lblDouji
-      - lblTate
+      - lblDouji [[lbl.s_douji](obj-v0015-g_lblNameObj)]
+      - lblTate [[lbl.s_tate](obj-v0015-g_lblNameObj)]
       - dataDouji
       - dataTate
-      - lblArrowInfo
+      - lblArrowInfo [[lbl.s_cnts](obj-v0015-g_lblNameObj)]
       - dataArrowInfo
-      - lblArrowInfo2
+      - lblArrowInfo2 [[lbl.s_linecnts](obj-v0015-g_lblNameObj)]
       - dataArrowInfo2
-      - lnkDifInfo
-- btnBack
-- btnKeyConfig
-- btnPlay
+      - lnkDifInfo [[lbl.s_print](obj-v0015-g_lblNameObj)]
+- btnBack [[lbl.b_back](obj-v0015-g_lblNameObj)]
+- btnKeyConfig [[lbl.b_keyConfig](obj-v0015-g_lblNameObj)]
+- btnPlay [[lbl.b_play](obj-v0015-g_lblNameObj)]
 - btnDisplay
-- btnSave
+- btnSave [[lbl.dataSave](obj-v0015-g_lblNameObj)]
 
 ## Display画面
 <img src="./wiki/id03_settings01.png" width="100%">  
