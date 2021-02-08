@@ -15,6 +15,8 @@
 - [g_resultMsgObj](obj-v0012-g_resultMsgObj) [:pencil:](obj-v0012-g_resultMsgObj/_edit)
 - [g_rankObj](obj-v0013-g_rankObj) [:pencil:](obj-v0013-g_rankObj/_edit)
 - [g_hidSudObj](obj-v0014-g_hidSudObj) [:pencil:](obj-v0014-g_hidSudObj/_edit)
+- [g_lblNameObj](obj-v0015-g_lblNameObj) [:pencil:](obj-v0015-g_lblNameObj/_edit)
+- [g_msgObj](obj-v0016-g_msgObj) [:pencil:](obj-v0016-g_msgObj/_edit)
 - g_posObj
 - g_diffObj
 - g_imgObj 
