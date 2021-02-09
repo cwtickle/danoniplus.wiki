@@ -1,3 +1,5 @@
+[← オブジェクトリファレンスに戻る](ObjectReferenceIndex)  
+
 ## g_shortcutObj
 
 ### 概要
