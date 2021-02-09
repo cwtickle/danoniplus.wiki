@@ -2,6 +2,7 @@
 
 ## How To Play<br>(プレイ方法)
 * [ゲーム画面の説明](AboutGameSystem) [:pencil:](AboutGameSystem/_edit)
+* [ゲーム内ショートカット](Shortcut) [:pencil:](Shortcut/_edit)
 * [ローカルでのプレイ方法](HowToLocalPlay) [:pencil:](HowToLocalPlay/_edit)
 * [Flash版との機能差異](DifferenceFromFlashVer) [:pencil:](DifferenceFromFlashVer/_edit)
 
