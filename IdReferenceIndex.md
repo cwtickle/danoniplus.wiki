@@ -13,6 +13,7 @@
   - lblmusicTitle2 - 曲名(2行目)
 - lblWarning - 警告メッセージエリア
 - btnStart [[lbl.clickHere](obj-v0015-g_lblNameObj)] - スタートボタン
+  - scStart
 - btnReset - ローカルストレージのデータ消去ボタン
 - btnReload - リロードボタン
 - btnHelp - ゲーム画面説明へのリンクボタン　※ver18.8.0より
@@ -37,6 +38,7 @@
     - lnkDifficulty
     - lnkDifficultyR
     - lnkDifficultyL
+    - scDifficulty
   - speedSprite
     - lblSpeed [[lbl.Speed](obj-v0015-g_lblNameObj)]
     - lnkSpeed
@@ -44,33 +46,41 @@
     - lnkSpeedL
     - lnkSpeedRR
     - lnkSpeedLL
+    - scSpeed
     - btnGraph - 譜面詳細子画面の開閉ボタン
+      - scGraph
+    - scDifficulty
   - motionSprite
     - lblMotion [[lbl.Motion](obj-v0015-g_lblNameObj)]
     - lnkMotion
     - lnkMotionR
     - lnkMotionL
+    - scMotion
   - reverseSprite - Reverse設定エリア：拡張スクロール設定(Scroll)が無効時にscrollSpriteの代わりに使用
     - lblReverse [[lbl.Reverse](obj-v0015-g_lblNameObj)]
     - lnkReverse
     - lnkReverseR
     - lnkReverseL
+    - scReverse
   - scrollSprite - Scroll設定エリア
     - lblScroll [[lbl.Scroll](obj-v0015-g_lblNameObj)]
     - lnkScroll
     - lnkScrollR
     - lnkScrollL
     - btnReverse
+    - scScroll
   - shuffleSprite
     - lblShuffle [[lbl.Shuffle](obj-v0015-g_lblNameObj)]
     - lnkShuffle
     - lnkShuffleR
     - lnkShuffleL
+    - scShuffle
   - autoPlaySprite
     - lblAutoPlay [[lbl.AutoPlay](obj-v0015-g_lblNameObj)]
     - lnkAutoPlay
     - lnkAutoPlayR
     - lnkAutoPlayL
+    - scAutoPlay
   - gaugeSprite
     - lblGauge [[lbl.Gauge](obj-v0015-g_lblNameObj)]
     - lblGauge2
@@ -88,6 +98,7 @@
     - lnkGauge
     - lnkGaugeR
     - lnkGaugeL
+    - scGauge
   - adjustmentSprite
     - lblAdjustment [[lbl.Adjustment](obj-v0015-g_lblNameObj)]
     - lnkAdjustment
@@ -95,6 +106,7 @@
     - lnkAdjustmentL
     - lnkAdjustmentRR
     - lnkAdjustmentLL
+    - scAdjustment
   - fadeinSprite
     - lblFadein [[lbl.Fadein](obj-v0015-g_lblNameObj)]
     - lnkFadein
@@ -107,6 +119,7 @@
     - lnkVolume
     - lnkVolumeR
     - lnkVolumeL
+    - scVolume
   - difList - 譜面選択用セレクター(右側)
     - dif*N*
   - difCover - 譜面選択用セレクター(左側)
@@ -114,6 +127,7 @@
     - keyFilter
   - scoreDetail - 譜面詳細エリア
     - lnkScoreDetail
+      - scScoreDetail
     - detailSpeed - 速度変化グラフ描画エリア
       - graphSpeed
       - lblSpeed [[lbl.s_speed](obj-v0015-g_lblNameObj)]
@@ -143,10 +157,15 @@
       - dataArrowInfo2
       - lnkDifInfo [[lbl.s_print](obj-v0015-g_lblNameObj)]
 - btnBack [[lbl.b_back](obj-v0015-g_lblNameObj)]
+  - scBack
 - btnKeyConfig [[lbl.b_keyConfig](obj-v0015-g_lblNameObj)]
+  - scKeyConfig
 - btnPlay [[lbl.b_play](obj-v0015-g_lblNameObj)]
+  - scPlay
 - btnDisplay
+  - scDisplay
 - btnSave [[lbl.dataSave](obj-v0015-g_lblNameObj)]
+  - scSave
 
 ## Display画面
 <img src="./wiki/id03_settings01.png" width="100%">  
@@ -159,31 +178,50 @@
     - lnkAppearance
     - lnkAppearanceR
     - lnkAppearanceL
+    - scAppearance
   - opacitySprite
     - lblOpacity
     - lnkOpacity
     - lnkOpacityR
     - lnkOpacityL
+    - scOpacity
   - displaySprite
     - lnkstepZone
+      - scstepZone
     - lnkjudgment
+      - scjudgment
     - lnkfastSlow
+      - scfastSlow
     - lnklifeGauge
+      - sclifeGauge
     - lnkscore
+      - scscore
     - lnkmusicInfo
+      - scmusicInfo
     - lnkfilterLine
+      - scfilterLine
     - lnkspeed
+      - scspeed
     - lnkcolor
+      - sccolor
     - lnklyrics
+      - sclyrics
     - lnkbackground
+      - scbackground
     - lnkarrowEffect
+      - scarrowEffect
     - lnkspecial
+      - scspecial
 - sdDesc - Display画面の説明エリア
 - scMsg - Display画面の注意点表示エリア
 - btnBack
+  - scBack
 - btnKeyConfig
+  - scKeyConfig
 - btnPlay
+  - scPlay
 - btnSettings
+  - scSettings
 
 ## キーコンフィグ画面
 <img src="./wiki/id04_keyconfig.png" width="50%">  
@@ -203,6 +241,7 @@
 - lblcolorType
 - lnkcolorType
 - btnBack
+  - scBack
 - lblPattern
 - btnPtnChangeR
 - btnPtnChangeL
@@ -298,9 +337,14 @@
 - lblResultPre - Clear/Failed表示（モーション付き）
 - lblResultPre2 - Clear/Failed表示（固定）
 - btnBack
+  - scBack
 - btnCopy - リザルトデータをクリップボードへコピーするボタン
+  - scCopy
 - btnTweet - Twitterへリザルトデータを転送するボタン
+  - scTweet
 - btnGitter - Gitter（得点報告用）へのリンクボタン　※ver18.8.0より
+  - scGitter
 - btnRetry - リトライボタン
+  - scRetry
 - maskResultSprite - マスクモーション(メイン)
   - maskResultSprite*N*
