@@ -34,6 +34,7 @@
   - searchPattern (_tempPtn, _sign, _transKeyUse, _keyCheck)
 - settingsDisplayInit ()
 - loadingScoreInit ()
+  - setData (_data, _minLength)
 - mainInit ()
   - mainKeyDownActFunc[_autoAllFlg] (_keyCode)
   - mainKeyUpActFunc[_autoAllFlg] ()
@@ -196,7 +197,6 @@
 - removeClassList (_j, _k)
 
 ### ロード画面
-- setData (_data, _minLength)
 - setScoreIdHeader (_scoreId, _scoreLockFlg)
 - applyShuffle (_keyNum, _shuffleGroup, _style)
 - applyMirror (_keyNum, _shuffleGroup)
