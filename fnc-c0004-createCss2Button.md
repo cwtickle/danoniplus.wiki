@@ -44,3 +44,8 @@ spriteList.scroll.appendChild(
     }, g_cssObj.button_Default, g_cssObj[`button_Rev${g_stateObj.reverse}`])
 );
 ```
+
+### 関連項目
+- [commonKeyDown](fnc-c0007-commonKeyDown)
+- [**g_btnAddFunc** / **g_cxtAddFunc**](obj-v0018-g_btnAddFunc)
+- [**g_btnDeleteFlg** / **g_cxtDeleteFlg**](obj-v0019-g_btnDeleteFlg)
