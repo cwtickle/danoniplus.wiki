@@ -33,7 +33,7 @@
   - getKeyConfigColor (_j, _colorPos)
   - searchPattern (_tempPtn, _sign, _transKeyUse, _keyCheck)
 - settingsDisplayInit ()
-- loadingScoreInit () / loadingScoreInit2 ()
+- loadingScoreInit ()
 - mainInit ()
   - mainKeyDownActFunc[_autoAllFlg] (_keyCode)
   - mainKeyUpActFunc[_autoAllFlg] ()
