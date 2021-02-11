@@ -6,16 +6,15 @@
 - ボタンの処理拡張を管理するオブジェクト。
 - `g_btnAddFunc`はボタン左クリック時、`g_cxtAddFunc`はボタン右クリック時の処理拡張を表す。
 - `g_btnAddFunc.[ボタンid名]` もしくは `g_cxtAddFunc.[ボタンid名]`の形式で指定する。
+- ボタンの既定処理をやめたい場合、これと合わせて[**g_btnDeleteFlg** / **g_cxtDeleteFlg**](obj-v0019-g_btnDeleteFlg)を使用する。
 
 ```javascript
 function customTitleInit() {
-    g_btnDeleteFlg.btnStart = true;  // g_btnDeleteFlg.(ボタンID) = true でボタンIDが行っている処理をやめる
     g_btnAddFunc.btnStart = evt => {
         evt.target.style.background = `#9999ff`; // evt.targetでボタン本体に対する処理を記述できる
         commentInit(); // g_btnAddFunc.(ボタンID) に関数を定義することでその処理を後から挿入
     };
 
-    g_cxtDeleteFlg.btnStart = true;  // g_cxtDeleteFlg.(ボタンID) = true でボタンIDが行っている処理をやめる
     g_cxtAddFunc.btnStart = evt => {
         commentInit(); // g_cxtAddFunc.(ボタンID) に関数を定義することでその処理を後から挿入
     };
@@ -31,3 +30,4 @@ function customTitleInit() {
 ### 関連項目
 - [createCss2Button](fnc-c0004-createCss2Button)
 - [commonKeyDown](fnc-c0007-commonKeyDown)
+- [**g_btnDeleteFlg** / **g_cxtDeleteFlg**](obj-v0019-g_btnDeleteFlg)
