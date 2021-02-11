@@ -112,7 +112,7 @@
 - makeSpriteText (_obj)
 - checkDuplicatedObjects (_obj)
 - makeSpriteData (_data, _calcFrame)
-- getQueryParamVal (_name)
+- **getQueryParamVal** (_name)
 - loadLocalStorage ()
 - getScoreDetailData (_scoreId)
 - storeBaseData (_scoreId, _scoreObj, _keyCtrlPtn)
