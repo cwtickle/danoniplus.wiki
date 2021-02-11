@@ -10,8 +10,14 @@
 ```javascript
 function customTitleInit() {
     g_btnDeleteFlg.btnStart = true;  // g_btnDeleteFlg.(ボタンID) = true でボタンIDが行っている処理をやめる
-    g_btnAddFunc.btnStart = _ => {
+    g_btnAddFunc.btnStart = evt => {
+        evt.target.style.background = `#9999ff`; // evt.targetでボタン本体に対する処理を記述できる
         commentInit(); // g_btnAddFunc.(ボタンID) に関数を定義することでその処理を後から挿入
+    };
+
+    g_cxtDeleteFlg.btnStart = true;  // g_cxtDeleteFlg.(ボタンID) = true でボタンIDが行っている処理をやめる
+    g_cxtAddFunc.btnStart = evt => {
+        commentInit(); // g_cxtAddFunc.(ボタンID) に関数を定義することでその処理を後から挿入
     };
 }
 ```
