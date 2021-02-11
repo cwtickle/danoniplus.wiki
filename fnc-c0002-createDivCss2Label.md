@@ -1,3 +1,5 @@
+[← オブジェクトリファレンスに戻る](ObjectReferenceIndex)  
+
 ## createDivCss2Label
 ### 概要
   - 座標、サイズ、フォントなどを設定したラベル用div要素を作成する。
