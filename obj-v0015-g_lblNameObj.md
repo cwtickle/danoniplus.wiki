@@ -5,7 +5,7 @@
 ### 概要
 - ラベル全般を管理するオブジェクト。
 - `g_local_lblNameObj`は`g_lblNameObj`のローカル版で、  
-`g_local_lblNameObj`側のプロパティが優先される設定になっています。
+`g_local_lblNameObj`側のプロパティが優先される設定になっている。
 
 ### 生成タイミング
 - 初回起動時
