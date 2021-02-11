@@ -5,6 +5,7 @@
 ### 概要
 - ボタンの既定処理を削除するかどうかを管理するオブジェクト。
 - `g_btnDeleteFlg`はボタン左クリック時、`g_cxtDeleteFlg`はボタン右クリック時を指す。  
+- `g_btnDeleteFlg.[ボタンid名]` もしくは `g_cxtDeleteFlg.[ボタンid名]`の形式で指定する。
 それぞれ、値を`true`にすることで既定処理が削除される。未指定時は`false`(既定処理有効)扱い。
 - 通常、[**g_btnAddFunc** / **g_cxtAddFunc**](obj-v0018-g_btnAddFunc)とセットで使用することを想定している。
 
