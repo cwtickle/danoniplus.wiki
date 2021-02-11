@@ -78,7 +78,7 @@
 - setAttrs (_baseObj, { ...rest })
 - getNumAttr (_baseObj, _attrkey)
 - hasVal (_data)
-- **listMatching** (_str, _list, { prefix, suffix })
+- [**listMatching** (_str, _list, { prefix, suffix })](fnc-c0006-listMatching) [:pencil:](fnc-c0006-listMatching/_edit)
 - transCode (_setKey)
 - blockCode (_setKey)
 - **commonKeyDown** (_evt, _displayName, _func)
