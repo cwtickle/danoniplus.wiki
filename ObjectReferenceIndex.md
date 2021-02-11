@@ -169,7 +169,7 @@
     - changeLifeMode (_baseObj)
   - gaugeFormat (_mode, _border, _rcv, _dmg, _init, _lifeValFlg)
   - **setDifficulty** (_initFlg)
-- **createGeneralSetting** (_obj, _settingName, _options)
+- **createGeneralSetting** (_obj, _settingName, { unitName, skipTerm, settingLabel, displayName, scLabel})
 - createLblSetting (_settingName, _adjY, _settingLabel)
 - setSetting (_scrollNum, _settingName, _unitName)
 - makeDisabledLabel (_id, _heightPos, _defaultStr)
