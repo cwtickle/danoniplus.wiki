@@ -1,4 +1,4 @@
-[← 譜面データによる画面効果に戻る](dos_effect)
+[← 譜面エフェクト仕様に戻る](dos_effect)
 ## 色変化 ( acolor_data, color_data )
 ### 使い方
 ```
