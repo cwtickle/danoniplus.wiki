@@ -18,6 +18,7 @@
 - [**g_lblNameObj**](obj-v0015-g_lblNameObj) [:pencil:](obj-v0015-g_lblNameObj/_edit)
 - [**g_msgObj**](obj-v0016-g_msgObj) [:pencil:](obj-v0016-g_msgObj/_edit)
 - [**g_shortcutObj**](obj-v0017-g_shortcutObj) [:pencil:](obj-v0017-g_shortcutObj/_edit)
+- [**g_btnAddFunc** / **g_cxtAddFunc**](obj-v0018-g_btnAddFunc) [:pencil:](obj-v0018-g_btnAddFunc/_edit)
 - g_posObj
 - g_diffObj
 - g_imgObj 
