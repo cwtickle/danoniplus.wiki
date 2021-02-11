@@ -34,3 +34,8 @@ document.onkeydown = evt => commonKeyDown(evt, `keyConfig`, setCode => {
   // ショートカット以外の独自処理
 };
 ```
+
+### 関連項目
+- [createCss2Button](fnc-c0004-createCss2Button)
+- [**g_btnAddFunc** / **g_cxtAddFunc**](obj-v0018-g_btnAddFunc)
+- [**g_btnDeleteFlg** / **g_cxtDeleteFlg**](obj-v0019-g_btnDeleteFlg)
