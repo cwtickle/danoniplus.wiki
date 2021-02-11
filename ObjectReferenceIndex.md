@@ -169,14 +169,14 @@
     - changeLifeMode (_baseObj)
   - gaugeFormat (_mode, _border, _rcv, _dmg, _init, _lifeValFlg)
   - **setDifficulty** (_initFlg)
-- **createGeneralSetting** (_obj, _settingName, { unitName, skipTerm, settingLabel, displayName, scLabel})
+- **createGeneralSetting** (_obj, _settingName, { unitName, skipTerm, settingLabel, displayName, scLabel })
 - createLblSetting (_settingName, _adjY, _settingLabel)
 - setSetting (_scrollNum, _settingName, _unitName)
 - makeDisabledLabel (_id, _heightPos, _defaultStr)
 - **getKeyCtrl** (_localStorage, _extraKeyName)
-- makeSettingLblCssButton (_id, _name, _heightPos, _func)
-- makeDifLblCssButton (_id, _name, _heightPos, _func)
-- makeMiniCssButton (_id, _directionFlg, _heightPos, _func)
+- makeSettingLblCssButton (_id, _name, _heightPos, _func, { x, y, w, h, siz, cxtFunc, ...rest })
+- makeDifLblCssButton (_id, _name, _heightPos, _func, { x, w })
+- makeMiniCssButton (_id, _directionFlg, _heightPos, _func, { dx, dy, dw, dh, dsiz })
 
 ### 設定画面（Display）
 - createSettingsDisplayWindow (_sprite)
