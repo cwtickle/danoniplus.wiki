@@ -175,51 +175,51 @@
 - lblTitle
 - optionsprite - 設定描画エリア
   - appearanceSprite
-    - lblAppearance
+    - lblAppearance [[lbl.Appearance](obj-v0015-g_lblNameObj)]
     - lnkAppearance
     - lnkAppearanceR
     - lnkAppearanceL
     - scAppearance
   - opacitySprite
-    - lblOpacity
+    - lblOpacity [[lbl.Opacity](obj-v0015-g_lblNameObj)]
     - lnkOpacity
     - lnkOpacityR
     - lnkOpacityL
     - scOpacity
   - displaySprite
-    - lnkstepZone
+    - lnkstepZone [[lbl.d_StepZone](obj-v0015-g_lblNameObj)]
       - scstepZone
-    - lnkjudgment
+    - lnkjudgment [[lbl.d_Judgment](obj-v0015-g_lblNameObj)]
       - scjudgment
-    - lnkfastSlow
+    - lnkfastSlow [[lbl.d_FastSlow](obj-v0015-g_lblNameObj)]
       - scfastSlow
-    - lnklifeGauge
+    - lnklifeGauge [[lbl.d_LifeGauge](obj-v0015-g_lblNameObj)]
       - sclifeGauge
-    - lnkscore
+    - lnkscore [[lbl.d_Score](obj-v0015-g_lblNameObj)]
       - scscore
-    - lnkmusicInfo
+    - lnkmusicInfo [[lbl.d_MusicInfo](obj-v0015-g_lblNameObj)]
       - scmusicInfo
-    - lnkfilterLine
+    - lnkfilterLine [[lbl.d_FilterLine](obj-v0015-g_lblNameObj)]
       - scfilterLine
-    - lnkspeed
+    - lnkspeed [[lbl.d_Speed](obj-v0015-g_lblNameObj)]
       - scspeed
-    - lnkcolor
+    - lnkcolor [[lbl.d_Color](obj-v0015-g_lblNameObj)]
       - sccolor
-    - lnklyrics
+    - lnklyrics [[lbl.d_Lyrics](obj-v0015-g_lblNameObj)]
       - sclyrics
-    - lnkbackground
+    - lnkbackground [[lbl.d_Background](obj-v0015-g_lblNameObj)]
       - scbackground
-    - lnkarrowEffect
+    - lnkarrowEffect [[lbl.d_ArrowEffect](obj-v0015-g_lblNameObj)]
       - scarrowEffect
-    - lnkspecial
+    - lnkspecial [[lbl.d_Special](obj-v0015-g_lblNameObj)]
       - scspecial
 - sdDesc - Display画面の説明エリア
 - scMsg - Display画面の注意点表示エリア
-- btnBack
+- btnBack [[lbl.b_back](obj-v0015-g_lblNameObj)]
   - scBack
-- btnKeyConfig
+- btnKeyConfig [[lbl.b_keyConfig](obj-v0015-g_lblNameObj)]
   - scKeyConfig
-- btnPlay
+- btnPlay [[lbl.b_play](obj-v0015-g_lblNameObj)]
   - scPlay
 - btnSettings
   - scSettings
@@ -237,22 +237,22 @@
   - cursor
 - scMsg - ショートカットキーの説明エリア
 - kcMsg - 別キーモードの説明エリア
-- lblKcType
+- lblKcType [[lbl.ConfigType](obj-v0015-g_lblNameObj)]
 - lnkKcType
-- lblcolorType
+- lblcolorType [[lbl.ColorType](obj-v0015-g_lblNameObj)]
 - lnkcolorType
 - btnBack
   - scBack
-- lblPattern
+- lblPattern [[lbl.KeyPattern](obj-v0015-g_lblNameObj)]
 - btnPtnChangeR
 - btnPtnChangeL
-- btnReset
+- btnReset [[lbl.b_reset](obj-v0015-g_lblNameObj)]
 
 ## ロード画面
 - divBack
 - lblLoading
 - lblWarning - 警告メッセージエリア
-- btnPlay
+- btnPlay [[lbl.b_play](obj-v0015-g_lblNameObj)]
 
 ## メイン画面
 - divBack
@@ -337,15 +337,15 @@
   - lblAutoView - Autoプレイ時に`(No Record)`を表示
 - lblResultPre - Clear/Failed表示（モーション付き）
 - lblResultPre2 - Clear/Failed表示（固定）
-- btnBack
+- btnBack [[lbl.b_back](obj-v0015-g_lblNameObj)]
   - scBack
-- btnCopy - リザルトデータをクリップボードへコピーするボタン
+- btnCopy [[lbl.b_copy](obj-v0015-g_lblNameObj)] - リザルトデータをクリップボードへコピーするボタン
   - scCopy
-- btnTweet - Twitterへリザルトデータを転送するボタン
+- btnTweet [[lbl.b_tweet](obj-v0015-g_lblNameObj)] - Twitterへリザルトデータを転送するボタン
   - scTweet
-- btnGitter - Gitter（得点報告用）へのリンクボタン　※ver18.8.0より
+- btnGitter [[lbl.b_gitter](obj-v0015-g_lblNameObj)] - Gitter（得点報告用）へのリンクボタン　※ver18.8.0より
   - scGitter
-- btnRetry - リトライボタン
+- btnRetry [[lbl.b_retry](obj-v0015-g_lblNameObj)] - リトライボタン
   - scRetry
 - maskResultSprite - マスクモーション(メイン)
   - maskResultSprite*N*
