@@ -156,6 +156,7 @@
       - lblArrowInfo2 [[lbl.s_linecnts](obj-v0015-g_lblNameObj)]
       - dataArrowInfo2
       - lnkDifInfo [[lbl.s_print](obj-v0015-g_lblNameObj)]
+        - scDifInfo
 - btnBack [[lbl.b_back](obj-v0015-g_lblNameObj)]
   - scBack
 - btnKeyConfig [[lbl.b_keyConfig](obj-v0015-g_lblNameObj)]
