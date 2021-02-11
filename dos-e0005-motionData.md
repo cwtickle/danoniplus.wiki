@@ -1,4 +1,5 @@
-[← 譜面データによる画面効果に戻る](dos_effect)
+[← 譜面エフェクト仕様に戻る](dos_effect)
+
 ## 矢印・フリーズアローモーション ( arrowMotion_data, frzMotion_data )
 ### 使い方
 ```
