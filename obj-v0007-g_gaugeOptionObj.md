@@ -4,8 +4,8 @@
 
 ### 概要
 - ゲージ設定の初期値を管理するオブジェクト。   
-譜面ヘッダーで指定するゲージの値に合わせて、`headerConvert ()`にて設定します。  
-なお、ここで設定する値をそのままゲージ設定として適用するわけではありません。（基準値として使用）  
+譜面ヘッダーで指定するゲージの値に合わせて、`headerConvert ()`にて設定する。  
+なおここで設定する値は基準値であり、danoni_setting.js や 譜面ヘッダーの値とマージされて決定される。
 ```javascript
 g_gaugeOptionObj = {
 	survival: [`Original`, `Light`, `NoRecovery`, `SuddenDeath`, `Practice`],
