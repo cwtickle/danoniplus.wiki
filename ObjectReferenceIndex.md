@@ -165,7 +165,7 @@
   - setGauge (_scrollNum)
   - gaugeChange (_gaugeNum)
     - setLife (_baseProperty, _setProperty, _magnification)
-    - setLifeCategory = (_baseObj, { _magInit = 1, _magRcv = 1, _magDmg = 1 }
+    - setLifeCategory (_baseObj, { _magInit = 1, _magRcv = 1, _magDmg = 1 }
     - changeLifeMode (_baseObj)
   - gaugeFormat (_mode, _border, _rcv, _dmg, _init, _lifeValFlg)
   - **setDifficulty** (_initFlg)
