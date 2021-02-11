@@ -81,7 +81,7 @@
 - [**listMatching** (_str, _list, { prefix, suffix })](fnc-c0006-listMatching) [:pencil:](fnc-c0006-listMatching/_edit)
 - transCode (_setKey)
 - blockCode (_setKey)
-- **commonKeyDown** (_evt, _displayName, _func)
+- [**commonKeyDown** (_evt, _displayName, _func)](fnc-c0007-commonKeyDown) [:pencil:](fnc-c0007-commonKeyDown/_edit)
 - **commonKeyUp** (_evt)
 - **openLink** (_url)
 - [**setVal** (_checkStr, _default, _type)](fnc-c0001-setVal) [:pencil:](fnc-c0001-setVal/_edit)
