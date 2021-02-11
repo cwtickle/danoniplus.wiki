@@ -114,8 +114,8 @@
     - lnkFadeinL
     - lblFadeinBar
     - fadeinSlider
-  - volumeSprite [[lbl.Volume](obj-v0015-g_lblNameObj)]
-    - lblVolume
+  - volumeSprite
+    - lblVolume [[lbl.Volume](obj-v0015-g_lblNameObj)]
     - lnkVolume
     - lnkVolumeR
     - lnkVolumeL
