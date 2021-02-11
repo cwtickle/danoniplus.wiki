@@ -49,11 +49,9 @@
   - **movArrow** (_j, _k, _name)
   - **makeFrzArrow** (_j, _arrowCnt, _name, _normalColor, _barColor)
   - **movFrzArrow** (_j, _k, _name)
-  - frzMoving (_j, _k, _name, _frzRoot, _cnt) ※v18以降廃止
-  - frzHitMotion (_j, _k, _name, _frzRoot, _cnt) ※v18以降廃止
 - flowTimeline ()
 - resultInit ()
-  - withString (_baseString, _flg, _displayText)
+  - withOptions (_flg, _defaultSet, _displayText)
 - flowResultTimeline ()
 
 ## 画面定義関数（補助）
@@ -97,16 +95,13 @@
 - paddingLeft (_str, _length, _chr)
 - copyTextToClipboard (_textVal)
 - createDiv (_id, _x, _y, _width, _height)
-- createDivCssLabel (_id, _x, _y, _width, _height, _fontsize) ※v17以降非推奨、v19で廃止予定
 - [**createDivCss2Label** (_id, {x, y, w, h, siz, align, ...rest}, ..._classes)](fnc-c0002-createDivCss2Label) [:pencil:](fnc-c0002-createDivCss2Label/_edit)
 - createDivCustomLabel (_id, _x, _y, _width, _height, _color, _text, _font)
 - createImg (_id, _imgPath, _x, _y, _width, _height)
-- createColorObject (_id, _color, _x, _y, _width, _height, _rotate, _styleName) ※v17以降非推奨、v19で廃止予定
 - [**createColorObject2** (_id, {x, y, w, h, rotate, styleName, ...rest}, ..._classes)](fnc-c0003-createColorObject2) [:pencil:](fnc-c0003-createColorObject2/_edit)
 - **createSprite** (_parentObjName, _newObjName, _x, _y, _width, _height, _options)
 - createMultipleSprite(_baseName, _num)
 - **deleteChildspriteAll** (_parentObjName)
-- createCssButton (_obj, _func) ※v17以降非推奨、v19で廃止予定
 - [**createCss2Button** (_id, _text, _func, {x, y, w, h, siz, align, title, cxtFunc, ...rest}, ..._classes)](fnc-c0004-createCss2Button) [:pencil:](fnc-c0004-createCss2Button/_edit)
 - [**changeStyle** (_id, {x, y, w, h, siz, align, title, ...rest})](fnc-c0005-changeStyle) [:pencil:](fnc-c0005-changeStyle/_edit)
 - getTitleDivLabel (_id, _titlename, _x, _y)
@@ -191,6 +186,8 @@
 ### キーコンフィグ画面
 - setConfigType (_evt, _scrollNum)
 - setColorType (_scrollNum)
+- getKeyConfigColor (_j, _colorPos)
+- searchPattern (_tempPtn, _sign, _transKeyUse, _keyCheck)
 - resetCursor (_width, _divideCnt, _keyCtrlPtn, _resetCursorFlg, _resetPos)
 - setKeyConfigCursor (_width, _divideCnt, _keyCtrlPtn, _keyNum)
 - resetCursorMain (_width, _divideCnt, _keyCtrlPtn, _resetCursorFlg)
@@ -199,6 +196,7 @@
 - removeClassList (_j, _k)
 
 ### ロード画面
+- setData (_data, _minLength)
 - setScoreIdHeader (_scoreId, _scoreLockFlg)
 - applyShuffle (_keyNum, _shuffleGroup, _style)
 - applyMirror (_keyNum, _shuffleGroup)
@@ -214,6 +212,7 @@
   - makeSpriteWordData (_data, _reverseFlg)
   - makeBackgroundData (_header, _scoreNo)
   - makeBackgroundResultData (_header, _scoreNo, _defaultHeader)
+- replaceStr (_str, _pairs)
 - **escapeHtml** (_str, _escapeList)
 - **escapeHtmlForEnabledTag** (_str)
 - **unEscapeHtml** (_str)
@@ -227,8 +226,8 @@
 - **setMotionOnFrame** ()
 - **getFirstArrivalFrame** (_startFrame, _speedOnFrame, motionOnFrame)
 - **pushArrows** (_dataObj, _speedOnFrame, _motionOnFrame, _firstArrivalFrame)
-  - **calcArrows** (_j, _data, _header)
-  - **calcFrzArrows** (_j, _data, _header)
+  - **setNotes** (_j, _k, _data, _startPoint, _header, _frzFlg)
+  - **calcNotes** (_j, _data, _header, _frzFlg)
   - **calcColorData** (_header)
   - calcCssMotion (_header)
 - **getArrowStartFrame** (_frame, _speedOnFrame, _motionOnFrame)
