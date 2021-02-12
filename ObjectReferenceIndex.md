@@ -105,7 +105,7 @@
 - **createSprite** (_parentObjName, _newObjName, _x, _y, _width, _height, _options)
 - createMultipleSprite(_baseName, _num)
 - **deleteChildspriteAll** (_parentObjName)
-- [**createCss2Button** (_id, _text, _func, {x, y, w, h, siz, align, title, cxtFunc, ...rest}, ..._classes)](fnc-c0004-createCss2Button) [:pencil:](fnc-c0004-createCss2Button/_edit)
+- [**createCss2Button** (_id, _text, _func, {x, y, w, h, siz, align, title, resetFunc, cxtFunc, ...rest}, ..._classes)](fnc-c0004-createCss2Button) [:pencil:](fnc-c0004-createCss2Button/_edit)
 - [**changeStyle** (_id, {x, y, w, h, siz, align, title, ...rest})](fnc-c0005-changeStyle) [:pencil:](fnc-c0005-changeStyle/_edit)
 - getTitleDivLabel (_id, _titlename, _x, _y)
 - **clearWindow** ()
@@ -149,6 +149,7 @@
   - newKeyPairParam(_key, _name, _pairName, _defaultName, _defaultVal)
 
 ### 設定画面
+- commonSettingBtn (_labelName)
 - **setSpriteList** (_settingList)
 - createOptionWindow (_sprite)
   - resetDifWindow ()
