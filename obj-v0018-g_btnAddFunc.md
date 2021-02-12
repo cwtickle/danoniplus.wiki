@@ -23,6 +23,7 @@ function customTitleInit() {
 ```
 
 ### 引数仕様
+- _func, _resetFuncはv20からの仕様。
 
 |引数|型|必須|指定内容|
 |----|----|----|----|
