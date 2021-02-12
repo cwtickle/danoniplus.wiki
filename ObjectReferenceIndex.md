@@ -12,7 +12,7 @@
 - [g_wordObj](obj-v0009-g_wordObj) [:pencil:](obj-v0009-g_wordObj/_edit) 
 - [**g_attrObj**](obj-v0010-g_attrObj) [:pencil:](obj-v0010-g_attrObj/_edit)
 - [g_resultObj](obj-v0011-g_resultObj) [:pencil:](obj-v0011-g_resultObj/_edit)
-- [g_resultMsgObj](obj-v0012-g_resultMsgObj) [:pencil:](obj-v0012-g_resultMsgObj/_edit) - 廃止予定
+- [g_resultMsgObj](obj-v0012-g_resultMsgObj) [:pencil:](obj-v0012-g_resultMsgObj/_edit) - v19.5.1以降廃止
 - [g_rankObj](obj-v0013-g_rankObj) [:pencil:](obj-v0013-g_rankObj/_edit)
 - [g_hidSudObj](obj-v0014-g_hidSudObj) [:pencil:](obj-v0014-g_hidSudObj/_edit)
 - [**g_lblNameObj**](obj-v0015-g_lblNameObj) [:pencil:](obj-v0015-g_lblNameObj/_edit)
