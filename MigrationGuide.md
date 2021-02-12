@@ -21,7 +21,7 @@ ReleasesのFiles Changedの項目を参照してください。
 |C_JCR_MATARI|g_lblNamesObj.matari|
 |C_JCR_SHOBON|g_lblNamesObj.shobon|
 |C_JCR_UWAN|g_lblNamesObj.uwan|
-|C_JCR_KITA|g_lblNamesObj.KITA|
+|C_JCR_KITA|g_lblNamesObj.kita|
 |C_JCR_IKNAI|g_lblNamesObj.iknai|
 
 #### 判定領域 g_judgObj の位置
