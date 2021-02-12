@@ -3,6 +3,16 @@
 - 最新の情報は[Release](../../releases)をご覧ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
+## ⭐ v20
+- ボタン処理を画面移動系とそれ以外に分離
+- ボタンの割り込み処理を本体処理より前に挿入できるよう変更
+
+### 💡 Feature Updates
+- [**v20.0.0**](../releases/tag/v20.0.0)
+
+### 📔 Documentation
+- [オブジェクト一覧](ObjectReferenceIndex) ( [createCss2Button](fnc-c0004-createCss2Button) / [g_btnAddFunc / g_cxtAddFunc](obj-v0018-g_btnAddFunc) / [g_btnDeleteFlg / g_cxtDeleteFlg](obj-v0019-g_btnDeleteFlg)  )
+
 ## ⭐ v19
 - ゲージ設定(Gauge)の**ゲージ種・譜面別の入力補完**に対応
 - danoni_setting.jsに**カスタムゲージリスト、デフォルトスキン、デフォルトカスタムJs指定**を追加
