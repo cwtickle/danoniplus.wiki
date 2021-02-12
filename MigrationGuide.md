@@ -2,6 +2,108 @@
 - 最新の情報は[Release](../../releases)をご覧ください。
 - 更新情報の概要については[更新情報(UpdateInfo)](UpdateInfo)もご覧ください。
 
+## ⭐ v19 -> v20
+ReleasesのFiles Changedの項目を参照してください。 
+
+### 1. 変数名の変更
+- 現行ソースで未使用、もしくは今後の機能拡張上支障が出る変数群に対して  
+変数名の見直しを行いました。
+
+<details>
+<summary>変更対象の変数一覧（クリックして開閉）</summary>
+
+#### 判定キャラクタ
+
+|旧変数|新変数|
+|----|----|
+|C_JCR_II|g_lblNamesObj.ii|
+|C_JCR_SHAKIN|g_lblNamesObj.shakin|
+|C_JCR_MATARI|g_lblNamesObj.matari|
+|C_JCR_SHOBON|g_lblNamesObj.shobon|
+|C_JCR_UWAN|g_lblNamesObj.uwan|
+|C_JCR_KITA|g_lblNamesObj.KITA|
+|C_JCR_IKNAI|g_lblNamesObj.iknai|
+
+#### 判定領域 g_judgObj の位置
+
+|旧変数|新変数|
+|----|----|
+|C_JDG_II|g_judgPosObj.ii|
+|C_JDG_SHAKIN|g_judgPosObj.shakin|
+|C_JDG_MATARI|g_judgPosObj.matari|
+|C_JDG_SHOBON|g_judgPosObj.shobon|
+|C_JDG_UWAN|g_judgPosObj.uwan|
+|C_JDG_KITA|g_judgPosObj.kita|
+|C_JDG_SFSF|g_judgPosObj.sfsf|
+|C_JDG_IKNAI|g_judgPosObj.iknai|
+
+#### 設定系変数群
+
+|旧変数|新変数|
+|----|----|
+|g_speeds|g_settings.speeds|
+|g_speedNum|g_settings.speedNum|
+|g_motions|g_settings.motions|
+|g_motionNum|g_settings.motionNum|
+|g_scrolls|g_settings.scrolls|
+|g_scrollNum|g_settings.scrollNum|
+|g_reverses|g_settings.reverses|
+|g_reverseNum|g_settings.reverseNum|
+|g_shuffles|g_settings.shuffles|
+|g_shuffleNum|g_settings.shuffleNum|
+|g_autoPlays|g_settings.autoPlays|
+|g_autoPlayNum|g_settings.autoPlayNum|
+|g_gauges|g_settings.gauges|
+|g_gaugeNum|g_settings.gaugeNum|
+|g_adjustments|g_settings.adjustments|
+|g_adjustmentNum|g_settings.adjustmentNum|
+|g_volumes|g_settings.volumes|
+|g_volumeNum|g_settings.volumeNum|
+|g_appearances|g_settings.appearances|
+|g_appearanceNum|g_settings.appearanceNum|
+|g_opacitys|g_settings.opacitys|
+|g_opacityNum|g_settings.opacityNum|
+|g_scoreDetails|g_settings.scoreDetails|
+|g_scoreDetailNum|g_settings.scoreDetailNum|
+
+#### 前/次の設定に進めるボタンの表示位置
+
+|旧変数|新変数|
+|----|----|
+|C_LBL_SETMINIL|g_settingBtnObj.chara.L|
+|C_LBL_SETMINILL|g_settingBtnObj.chara.LL|
+|C_LBL_SETMINIR|g_settingBtnObj.chara.R|
+|C_LBL_SETMINIRR|g_settingBtnObj.chara.RR|
+|C_LBL_SETMINIL_LEFT|g_settingBtnObj.pos.L|
+|C_LBL_SETMINILL_LEFT|g_settingBtnObj.pos.LL|
+|C_LBL_SETMINIR_LEFT|g_settingBtnObj.pos.R|
+|C_LBL_SETMINIRR_LEFT|g_settingBtnObj.pos.RR|
+
+</details>
+
+#### 🛠 修正事項
+- 該当する変数群をカスタムしている場合は、新変数に変更してください。
+
+### 2. danoni_legacy_function.js へ移動した関数について
+- 現行ソースで未使用の以下の関数を「danoni_legacy_function.js」へ移動しました。  
+対象：createLabel  
+
+#### 🛠 修正事項
+- 今後も利用する場合は、lib/danoni_legacy_function.js をサーバーへアップロードしてください。
+
+### 3. g_resultMsgObj の廃止 (ver19.5.1以降)
+- FULL COMBOやPerfectの表示部分のhtml部分を管理する`g_resultMsgObj`が廃止になっています。
+
+#### 🛠 修正事項
+- 利用している場合は、代替関数 `resultViewText` の利用を検討してください。
+
+### 4. Display画面からSettings画面へ戻るボタンの位置変更
+- Settings画面からDisplay画面へ移動するボタンと統一しました。  
+ID名は従来のままのため、個別の設定は可能です。
+
+#### 🛠 修正事項
+- 当該ボタンをカスタムしている場合、念のため見た目に影響が無いか確認してください。
+
 ## ⭐ v18 -> v19
 ReleasesのFiles Changedの項目を参照してください。 
 
