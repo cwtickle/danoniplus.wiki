@@ -11,7 +11,7 @@
 
 ```javascript
 function customTitleInit() {
-    g_btnAddFunc.btnStart = evt => {
+    g_btnAddFunc.btnStart = (evt, func, resetFunc) => {
         evt.target.style.background = `#9999ff`; // evt.targetでボタン本体に対する処理を記述できる
         commentInit(); // g_btnAddFunc.(ボタンID) に関数を定義することでその処理を後から挿入
     };
@@ -21,6 +21,14 @@ function customTitleInit() {
     };
 }
 ```
+
+### 引数仕様
+
+|引数|型|必須|指定内容|
+|----|----|----|----|
+|_evt|object||イベントオブジェクト。<br>`_evt.target`でボタン本体を指定できる。|
+|_func|function||ボタン本体の処理。<br>処理中に`_func(_evt);`と指定することで任意の箇所でボタン本体処理が実行できる。<br>g_btnDeleteFlg / g_cxtDeleteFlg でボタン処理を無効にした上での利用を想定。<br>主にボタン本体の処理より前にカスタム処理を挟みたい場合に利用。|
+|_resetFunc|function||ボタン本体の処理のうち、画面移動を伴う処理。<br>処理中に`_resetFunc(_evt);`と指定することでボタン本体処理が実行できる。<br>g_btnDeleteFlg / g_cxtDeleteFlg でボタン処理を無効にした上での利用を想定。<br>通常は一番最後に指定する。|
 
 ### 生成タイミング
 - 初回起動時
