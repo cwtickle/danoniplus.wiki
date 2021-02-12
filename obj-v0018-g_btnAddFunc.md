@@ -11,8 +11,8 @@
 
 ```javascript
 function customTitleInit() {
-    g_btnAddFunc.btnStart = (evt, func, resetFunc) => {
-        evt.target.style.background = `#9999ff`; // evt.targetでボタン本体に対する処理を記述できる
+    g_btnAddFunc.btnStart = (_evt, _func, _resetFunc) => {
+        _evt.target.style.background = `#9999ff`; // evt.targetでボタン本体に対する処理を記述できる
         commentInit(); // g_btnAddFunc.(ボタンID) に関数を定義することでその処理を後から挿入
     };
 
