@@ -37,7 +37,7 @@
 - 譜面ヘッダー仕様 ( [gaugeX](dos-h0022-gaugeX) / [titlegrd / titlearrowgrd](dos-h0032-titlegrd) / [musicFolder](dos-h0013-musicFolder) / [settingType](dos-h0056-settingType) / [skinType](dos-h0054-skinType) / [customjs](dos-h0019-customjs) / [readyHtml](dos-h0080-readyHtml) )
 - [共通設定ファイル仕様](dos_setting)
 - [グラデーション仕様](dos-c0001-gradation)
-- [オブジェクト一覧](ObjectReferenceIndex) ( [g_lblNameObj](obj-v0015-g_lblNameObj) / [g_msgObj](obj-v0016-g_msgObj) / [g_shortcutObj](obj-v0017-g_shortcutObj) / [commonKeyDown](fnc-v0007-commonKeyDown) ) )
+- [オブジェクト一覧](ObjectReferenceIndex) ( [g_lblNameObj](obj-v0015-g_lblNameObj) / [g_msgObj](obj-v0016-g_msgObj) / [g_shortcutObj](obj-v0017-g_shortcutObj) / [commonKeyDown](fnc-c0007-commonKeyDown) )
 
 ## ⭐ v18
 - 矢印・フリーズアローの個別属性設定を見直し
