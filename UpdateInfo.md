@@ -10,7 +10,7 @@
 - フォントサイズの自動取得方法を変更
 
 ### 💡 Feature Updates
-- [v20.1.0](../releases/tag/v20.1.0) / [**v20.0.0**](../releases/tag/v20.0.0)
+- [v20.1.1](../releases/tag/v20.1.1) / [**v20.0.0**](../releases/tag/v20.0.0)
 
 ### 📔 Documentation
 - [オブジェクト一覧](ObjectReferenceIndex) ( [createCss2Button](fnc-c0004-createCss2Button) / [g_btnAddFunc / g_cxtAddFunc](obj-v0018-g_btnAddFunc) / [g_btnDeleteFlg / g_cxtDeleteFlg](obj-v0019-g_btnDeleteFlg)  )
