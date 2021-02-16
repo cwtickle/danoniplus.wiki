@@ -25,7 +25,7 @@
 |h|number|50|ボタンの高さ|
 |siz|number|28|ボタン文字のフォントサイズ|
 |align|string|center|ボタン文字の位置|
-|title|string|``|オンマウス時の説明表示文|
+|title|string||オンマウス時の説明表示文|
 |groupName|string|g_currentPage|ボタンが所属するグループ。<br>既定はそのボタンが置かれている画面名。<br>ボタンの有効化までにかかる時間で利用。|
 |initDisabledFlg|boolean|true|初期利用不可フラグ。<br>既定は利用不可で、指定時間後に利用可の設定。<br>ただし、`g_btnWaitFrame[グループ名].initial = true`となっている場合のみ、2回目以降は指定時間ゼロで使用できる。<br><br>※g_initialFlgを利用するため、事前に`g_initialFlg = false;`と`g_initialFlg = true;`を設定しておく必要がある。|
 |resetFunc|function||左クリック時に実行する画面移動を伴う関数|
