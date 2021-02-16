@@ -20,6 +20,7 @@
 - [**g_shortcutObj**](obj-v0017-g_shortcutObj) [:pencil:](obj-v0017-g_shortcutObj/_edit)
 - [**g_btnAddFunc** / **g_cxtAddFunc**](obj-v0018-g_btnAddFunc) [:pencil:](obj-v0018-g_btnAddFunc/_edit)
 - [**g_btnDeleteFlg** / **g_cxtDeleteFlg**](obj-v0019-g_btnDeleteFlg) [:pencil:](obj-v0019-g_btnDeleteFlg/_edit)
+- [**g_btnWaitFrame**](obj-v0020-g_btnWaitFrame) [:pencil:](obj-v0020-g_btnWaitFrame/_edit)
 - g_posObj
 - g_diffObj
 - g_imgObj 
