@@ -28,6 +28,8 @@ const g_btnWaitFrame = {
 ```
 
 ### 利用例
+- 以下のような使い方を想定しています。
+
 1. 画面が完全に表示された後にボタンとショートカットキーを同時に有効化
 ```javascript
 g_btnWaitFrame.title.b_frame = 200;
