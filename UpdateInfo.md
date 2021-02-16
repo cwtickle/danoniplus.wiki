@@ -8,12 +8,14 @@
 - ボタンの割り込み処理を本体処理より前に挿入できるよう変更
 - 右クリック操作の無いボタンに対して処理を追加できるように変更
 - フォントサイズの自動取得方法を変更
+- ボタン・ショートカットキー有効化までのフレーム数設定を実装
+- 11ikeyに方向表示が異なるキーパターンを追加
 
 ### 💡 Feature Updates
-- [v20.1.2](../releases/tag/v20.1.2) / [**v20.0.0**](../releases/tag/v20.0.0)
+- [**v20.2.0**](../releases/tag/v20.2.0) / [v20.1.2](../releases/tag/v20.1.2) / [**v20.0.0**](../releases/tag/v20.0.0)
 
 ### 📔 Documentation
-- [オブジェクト一覧](ObjectReferenceIndex) ( [createCss2Button](fnc-c0004-createCss2Button) / [g_btnAddFunc / g_cxtAddFunc](obj-v0018-g_btnAddFunc) / [g_btnDeleteFlg / g_cxtDeleteFlg](obj-v0019-g_btnDeleteFlg)  )
+- [オブジェクト一覧](ObjectReferenceIndex) ( [createCss2Button](fnc-c0004-createCss2Button) / [g_btnAddFunc / g_cxtAddFunc](obj-v0018-g_btnAddFunc) / [g_btnDeleteFlg / g_cxtDeleteFlg](obj-v0019-g_btnDeleteFlg) / [g_btnWaitFrame](obj-v0020-g_btnWaitFrame)  )
 
 ## ⭐ v19
 - ゲージ設定(Gauge)の**ゲージ種・譜面別の入力補完**に対応
