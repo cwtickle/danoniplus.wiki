@@ -47,6 +47,12 @@ const g_shortcutObj = {
         Semicolon: { id: `lnkAdjustmentRR` },
         ShiftLeft_Minus: { id: `lnkAdjustmentL` },
         Minus: { id: `lnkAdjustmentLL` },
+
+        ShiftLeft_NumpadAdd: { id: `lnkAdjustmentR` },
+        NumpadAdd: { id: `lnkAdjustmentRR` },
+        ShiftLeft_NumpadSubtract: { id: `lnkAdjustmentL` },
+        NumpadSubtract: { id: `lnkAdjustmentLL` },
+
         ShiftLeft_KeyV: { id: `lnkVolumeL` },
         KeyV: { id: `lnkVolumeR` },
 
@@ -58,6 +64,7 @@ const g_shortcutObj = {
         Escape: { id: `btnBack` },
         Space: { id: `btnKeyConfig` },
         Enter: { id: `btnPlay` },
+        ShiftLeft_Tab: { id: `btnBack` },
         Tab: { id: `btnDisplay` },
     },
     settingsDisplay: {
@@ -97,6 +104,7 @@ const g_shortcutObj = {
         Escape: { id: `btnBack` },
         Space: { id: `btnKeyConfig` },
         Enter: { id: `btnPlay` },
+        ShiftLeft_Tab: { id: `btnBack` },
         Tab: { id: `btnSettings` },
     },
     keyConfig: {
@@ -104,10 +112,19 @@ const g_shortcutObj = {
     },
     result: {
         Escape: { id: `btnBack` },
-        KeyC: { id: `btnCopy` },
+        ShiftLeft_Tab: { id: `btnBack` },
+        KeyC: { id: `btnCopy`, reset: true },
         KeyT: { id: `btnTweet`, reset: true },
         KeyG: { id: `btnGitter`, reset: true },
         Backspace: { id: `btnRetry` },
     },
 };
 ```
+
+### 更新履歴
+
+|Version|変更内容|
+|----|----|
+|[v20.2.0](../releases/tag/v20.2.0)|・キーコンフィグ画面以外の戻るボタンにShift+Tabを追加で割り当て|
+|[v20.1.2](../releases/tag/v20.1.2)|・Adjustment設定にテンキーの「+」「-」を追加で割り当て|
+|[v19.5.0](../releases/tag/v19.5.0)|・初回実装|
