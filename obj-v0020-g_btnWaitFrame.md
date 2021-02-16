@@ -27,6 +27,33 @@ const g_btnWaitFrame = {
 };
 ```
 
+### 利用例
+1. 画面が完全に表示された後にボタンとショートカットキーを同時に有効化
+```javascript
+g_btnWaitFrame.title.b_frame = 200;
+g_btnWaitFrame.title.s_frame = 200;
+```
+
+2. 設定画面に属するボタンで、通常と時間差をつけて有効化  
+※カスタム側の方の有効化時間を通常より長くする必要があります。
+
+実際には、既存グループ（通常）のボタンと同じタイミングでボタンが作成されますが、  
+カスタムの方が有効化時間が長いため、その分使用できるまでの時間が掛かるようになります。
+```javascript
+// 既存グループ（通常）のボタン・ショートカットキーフレーム数を変更
+g_btnWaitFrame.option = { b_frame: 100, s_frame: 100, initial : true };
+// 新しいグループ名（カスタム）に対してボタン・ショートカットキーフレーム数を長めに指定
+g_btnWaitFrame.optionNext = { b_frame: 200, s_frame: 200, initial : true };
+
+// カスタムボタンの追加
+multiAppend(optionsprite, 
+    createCss2Button(`btnNew`, `NewButton`, _ => { /* ボタン処理 */ }, {
+         /* ボタンの位置に関する設定 */
+         groupName: `optionNext`, // 先ほどつけたグループ名を定義
+    })
+);
+```
+
 ### 更新履歴
 
 |Version|変更内容|
