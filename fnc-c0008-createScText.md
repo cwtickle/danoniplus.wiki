@@ -59,6 +59,11 @@ multiAppend(scoreDetail,
 viewScText();
 ```
 
-
 ### 関連項目
 - [**g_shortcutObj**](obj-v0017-g_shortcutObj)
+
+### 更新履歴
+
+|Version|変更内容|
+|----|----|
+|[v17.5.0](../releases/tag/v17.5.0)|・初回実装|
