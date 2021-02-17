@@ -1,6 +1,6 @@
 [← オブジェクトリファレンスに戻る](ObjectReferenceIndex)  
 
-## listMatching
+# listMatching
 ### 概要
   - 検索文字がリストの中の一部に合致（部分一致）するかどうかを  
 英大文字・英小文字を区別せずにチェックする。
@@ -27,3 +27,9 @@ if (listMatching(str, list, { suffix: `$` }){
   // 対象の拡張子に合致した場合の処理
 }
 ```
+
+### 更新履歴
+
+|Version|変更内容|
+|----|----|
+|[v19.2.0](../releases/tag/v19.2.0)|・初回実装|
