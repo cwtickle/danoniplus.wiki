@@ -18,7 +18,7 @@
 ### オブジェクト引数
 - オブジェクト引数は全て任意です。指定が無い場合はデフォルト値が採用されます。
 - CSS属性名については、div要素で使えるCSS属性が一通り使用できます。  
-下記の例では本来属性値に無い`borderStyle`が指定されていますが、CSS属性には存在するため指定が可能です。  
+下記の例ではリストに無い`borderStyle`が指定されていますが、CSS属性には存在するため指定が可能です。  
 他にも、`opacity`や`pointerEvents`, `display`といった項目が利用できます。
 ```javascript
 spriteList.scroll.appendChild(
