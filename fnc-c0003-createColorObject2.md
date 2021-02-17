@@ -28,7 +28,7 @@
 |`属性名`|string||(CSS属性に対する設定。CSS属性であれば指定可)|
 
 ### 使用例
-_obj内の要素については未指定の場合、デフォルトの値が適用される。
+
 ```javascript
 
 const step = createColorObject2(`step${j}`, {
