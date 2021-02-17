@@ -12,7 +12,7 @@
 |_id|string|*|ボタンのID名|
 |_text|string|*|表示する文字列|
 |_func|function|*|ボタンを押したときの処理|
-|_obj|object||※下記のオブジェクト引数を参照|
+|----|object||※下記のオブジェクト引数を参照|
 |_classes|...any||CSSクラス名　※複数指定可|
 
 ### オブジェクト引数
