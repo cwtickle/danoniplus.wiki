@@ -72,7 +72,7 @@
 - makeInfoWindow (_text, _animationName)
 - setWindowStyle (_lbl, _bkColor, _textColor, _align)
 - musicAfterLoaded ()
-- **createScText** (_obj, _settingLabel, { displayName, dfLabel, targetLabel, x })
+- [**createScText** (_obj, _settingLabel, { displayName, dfLabel, targetLabel, x })](fnc-c0008-createScText) [:pencil:](fnc-c0008-createScText/_edit)
 - createScTextCommon (_displayName)
 - **setShortcutEvent** (_displayName, _func)
 
