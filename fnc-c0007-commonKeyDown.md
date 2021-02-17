@@ -1,6 +1,6 @@
 [← オブジェクトリファレンスに戻る](ObjectReferenceIndex)  
 
-## commonKeyDown
+# commonKeyDown
 ### 概要
   - キーを押したときの動作を定義。
   - [g_shortcutObj](obj-v0017-g_shortcutObj)より対象画面のショートカットリストを取得し、  
@@ -39,3 +39,9 @@ document.onkeydown = evt => commonKeyDown(evt, `keyConfig`, setCode => {
 - [createCss2Button](fnc-c0004-createCss2Button)
 - [**g_btnAddFunc** / **g_cxtAddFunc**](obj-v0018-g_btnAddFunc)
 - [**g_btnDeleteFlg** / **g_cxtDeleteFlg**](obj-v0019-g_btnDeleteFlg)
+
+### 更新履歴
+
+|Version|変更内容|
+|----|----|
+|[v19.5.0](../releases/tag/v19.5.0)|・初回実装|
