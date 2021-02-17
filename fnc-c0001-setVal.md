@@ -1,6 +1,6 @@
 [← オブジェクトリファレンスに戻る](ObjectReferenceIndex)  
 
-## setVal
+# setVal
 
 ### 概要
 - 変数の中身の型をチェックし、指定された型に変換する。
