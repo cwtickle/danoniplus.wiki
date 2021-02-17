@@ -1,6 +1,6 @@
 [← オブジェクトリファレンスに戻る](ObjectReferenceIndex)  
 
-## createDivCss2Label
+# createDivCss2Label
 ### 概要
   - 座標、サイズ、フォントなどを設定したラベル用div要素を作成する。
   - 従来の関数`createDivCssLabel`で使用できる属性値に加え、CSSに対応した属性名に対応する設定が行える。
@@ -11,8 +11,21 @@
 |----|----|----|----|
 |_id|string|*|ラベルのID名|
 |_text|string|*|表示する文字列|
-|_obj|object||`x`:  X座標(0), `y`:  Y座標(0), `w`: 幅(210), `h`: 高さ(23),<br>`siz`: フォントサイズ(17), `align`: 文字位置(中央寄せ), <br>`(属性名)`: (属性に対する設定)|
+|----|object||※下記のオブジェクト引数を参照|
 |_classes|...any||CSSクラス名　※複数指定可|
+
+### オブジェクト引数
+- オブジェクト引数は全て任意。指定が無い場合はデフォルト値が採用される。
+
+|引数|型|デフォルト|用途|
+|----|----|----|----|
+|x|number|0|ラベルのX座標|
+|y|number|0|ラベルのY座標|
+|w|number|210|ラベルの幅|
+|h|number|23|ラベルの高さ|
+|siz|number|17|ラベル文字のフォントサイズ|
+|align|string|center|ラベル文字の位置|
+|`属性名`|string||(CSS属性に対する設定。CSS属性であれば指定可)|
 
 ### 返却値
 - この関数で作成したラベルdiv要素
@@ -33,3 +46,9 @@ lblComment.style.background = `#222222`;
 lblComment.style.color = `#cccccc`;
 lblComment.style.display = C_DIS_NONE;
 ```
+
+### 更新履歴
+
+|Version|変更内容|
+|----|----|
+|[v17.0.0](../releases/tag/v17.0.0)|・初回実装|
