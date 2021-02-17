@@ -3,7 +3,8 @@
 ## g_resultMsgObj
 
 ### 概要
-- フルコンボ演出時の表示を管理するオブジェクト。   
+- フルコンボ演出時の表示を管理するオブジェクト。  
+※ver19.5.2以降廃止
  
 ```javascript
 const g_resultMsgObj = {
