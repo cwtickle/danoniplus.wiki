@@ -15,7 +15,20 @@
 |_obj|object||※下記のオブジェクト引数を参照|
 |_classes|...any||CSSクラス名　※複数指定可|
 
-#### オブジェクト引数
+### オブジェクト引数
+- オブジェクト引数は全て任意です。指定が無い場合はデフォルト値が採用されます。
+- CSS属性名については、div要素で使えるCSS属性が一通り使用できます。  
+下記の例では本来属性値に無い`borderStyle`が指定されていますが、CSS属性には存在するため指定が可能です。  
+他にも、`opacity`や`pointerEvents`, `display`といった項目が利用できます。
+```javascript
+spriteList.scroll.appendChild(
+    createCss2Button(`btnReverse`, `${g_lblNameObj.Reverse}:${g_stateObj.reverse}`, evt => setReverse(evt.target), {
+        x: 160, y: 0, w: 90, h: 21, siz: C_SIZ_DIFSELECTOR,
+        borderStyle: `solid`,
+        cxtFunc: evt => setReverse(evt.target),
+    }, g_cssObj.button_Default, g_cssObj[`button_Rev${g_stateObj.reverse}`])
+);
+```
 
 |引数|型|デフォルト|用途|
 |----|----|----|----|
