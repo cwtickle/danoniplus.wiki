@@ -135,6 +135,7 @@
 - colorToHex (_color)
 - **makeColorGradation** (_colorStr, { _defaultColorgrd, _colorCdPaddingUse, _objType, _shadowFlg })
 - drawTitleResultMotion (_spriteName)
+- **keyIsDown** (_keyCode)
 
 ### タイトル画面
 - **dosConvert** (_dos)
@@ -253,7 +254,6 @@
 - changeCssMotions (_mkCssMotion, _mkCssMotionName, _name)
 - **changeHitFrz** (_j, _k, _name)
 - **changeFailedFrz** (_j, _k)
-- **keyIsDown** (_keyCode)
 - checkJudgment (_difCnt)
 - **judgeArrow** (_j)
 - displayDiff (_difFrame, _justFrames)
