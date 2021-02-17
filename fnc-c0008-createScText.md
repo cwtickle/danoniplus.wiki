@@ -1,6 +1,6 @@
 [← オブジェクトリファレンスに戻る](ObjectReferenceIndex)  
 
-## createScText
+# createScText
 ### 概要
   - ショートカットキーの画面表示を行う関数。
   - [g_shortcutObj](obj-v0017-g_shortcutObj)よりボタンに対応するショートカットキーが存在すれば、  
