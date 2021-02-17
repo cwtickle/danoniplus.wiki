@@ -79,6 +79,7 @@ spriteList.scroll.appendChild(
 - [commonKeyDown](fnc-c0007-commonKeyDown)
 - [**g_btnAddFunc** / **g_cxtAddFunc**](obj-v0018-g_btnAddFunc)
 - [**g_btnDeleteFlg** / **g_cxtDeleteFlg**](obj-v0019-g_btnDeleteFlg)
+- [**g_btnWaitFrame**](obj-v0020-g_btnWaitFrame)
 
 ### 更新履歴
 
