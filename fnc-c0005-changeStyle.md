@@ -1,6 +1,6 @@
 [← オブジェクトリファレンスに戻る](ObjectReferenceIndex)  
 
-## changeStyle
+# changeStyle
 ### 概要
 - ラベル、ボタンに対して座標、サイズ、フォントなどを変更する。  
 ただし、指定が無い項目は変更しない。
@@ -20,3 +20,9 @@
 ```javascript
 changeStyle(`btnSave`, {x: 20, y: 30, w:170, h:45, siz:14, align:C_ALIGN_RIGHT`});
 ```
+
+### 更新履歴
+
+|Version|変更内容|
+|----|----|
+|[v17.1.0](../releases/tag/v17.1.0)|・初回実装|
