@@ -16,10 +16,10 @@
 |_classes|...any||CSSクラス名　※複数指定可|
 
 ### オブジェクト引数
-- オブジェクト引数は全て任意です。指定が無い場合はデフォルト値が採用されます。
-- CSS属性名については、div要素で使えるCSS属性が一通り使用できます。  
-下記の例ではリストに無い`borderStyle`が指定されていますが、CSS属性には存在するため指定が可能です。  
-他にも、`opacity`や`pointerEvents`, `display`といった項目が利用できます。
+- オブジェクト引数は全て任意。指定が無い場合はデフォルト値が採用される。
+- CSS属性名については、div要素で使えるCSS属性が一通り使用できる。  
+下記の例ではリストに無い`borderStyle`が指定されているが、CSS属性には存在するため指定が可能。  
+他にも、`opacity`や`pointerEvents`, `display`といった項目が利用できる。
 ```javascript
 spriteList.scroll.appendChild(
     createCss2Button(`btnReverse`, `${g_lblNameObj.Reverse}:${g_stateObj.reverse}`, evt => setReverse(evt.target), {
