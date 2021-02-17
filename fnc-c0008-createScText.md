@@ -41,8 +41,7 @@ createScText(lnkScoreDetail, `ScoreDetail`, { targetLabel: `lnkScoreDetail`, x: 
 // ショートカット表示作成用関数を定義
 const viewScText = _ => createScText(lnkScoreDetail, `ScoreDetail`, { targetLabel: `lnkScoreDetail`, x: -10 });
 
-// 初回表示
-viewScText();
+// ボタン作成処理
 multiAppend(scoreDetail,
     /* 省略 */
     makeSettingLblCssButton(`lnkScoreDetail`, `${g_stateObj.scoreDetail}`, 0, _ => {
@@ -55,6 +54,9 @@ multiAppend(scoreDetail,
         x: 10, w: 100, borderStyle: `solid`,
     }, g_cssObj.button_RevON),
 );
+
+// ボタン作成後初回表示
+viewScText();
 ```
 
 
