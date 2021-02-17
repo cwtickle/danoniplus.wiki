@@ -1,6 +1,6 @@
 [← オブジェクトリファレンスに戻る](ObjectReferenceIndex)  
 
-## getFontSize
+# getFontSize
 ### 概要
 - 最大フォントサイズ(`_maxFontsize`)からだんだん小さくしていき、  
 指定した横幅(`_maxWidth`)に合ったフォントサイズを取得する関数。
