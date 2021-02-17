@@ -1,6 +1,6 @@
 [← オブジェクトリファレンスに戻る](ObjectReferenceIndex)  
 
-## createCss2Button
+# createCss2Button
 ### 概要
   - 座標、サイズ、フォントなどを設定したボタンを作成する。
   - 従来の関数`createCssButton`で使用できる属性値に加え、CSSに対応した属性名に対応する設定が行える。
