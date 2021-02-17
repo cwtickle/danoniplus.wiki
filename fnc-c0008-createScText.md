@@ -4,14 +4,14 @@
 ### 概要
   - ショートカットキーの画面表示を行う関数。
   - [g_shortcutObj](obj-v0017-g_shortcutObj)よりボタンに対応するショートカットキーが存在すれば、  
-そのキーをボタンの左上に表示する。
+そのキーを指定した親オブジェクト（ボタンも指定可）の左上に表示する。
   - ショートカットキーが存在しない場合は何も表示しない。
 
 ### 引数（括弧内はデフォルト値）
 
 |引数|型|必須|指定内容|
 |----|----|----|----|
-|_obj|object|*|ボタンオブジェクト|
+|_obj|object|*|ショートカット表示を行う対象の親オブジェクト|
 |_settingLabel|string|*|ラベルに指定する任意の名前|
 |----|object||※下記のオブジェクト引数を参照|
 
@@ -33,6 +33,30 @@
 createScText(spriteList.difficulty, `Difficulty`);
 createScText(lnkScoreDetail, `ScoreDetail`, { targetLabel: `lnkScoreDetail`, x: -10 })
 ```
+
+### 補足
+- 親オブジェクトの子要素にテキストを表示するため、  
+親オブジェクトがボタンの場合でそのボタンのテキスト表示が変わってしまうような場合は注意が必要。
+```javascript
+// ショートカット表示作成用関数を定義
+const viewScText = _ => createScText(lnkScoreDetail, `ScoreDetail`, { targetLabel: `lnkScoreDetail`, x: -10 });
+
+// 初回表示
+viewScText();
+multiAppend(scoreDetail,
+    /* 省略 */
+    makeSettingLblCssButton(`lnkScoreDetail`, `${g_stateObj.scoreDetail}`, 0, _ => {
+        /* 省略 */
+        // クリックすると値が書き換わるため、再度ショートカット表示作成用関数を呼び出して追記
+        setSetting(1, `scoreDetail`);
+        viewScText();
+        /* 省略 */
+    }, {
+        x: 10, w: 100, borderStyle: `solid`,
+    }, g_cssObj.button_RevON),
+);
+```
+
 
 ### 関連項目
 - [**g_shortcutObj**](obj-v0017-g_shortcutObj)
