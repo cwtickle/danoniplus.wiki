@@ -22,7 +22,7 @@
 |----|----|----|----|
 |displayName|string|option|画面名|
 |dfLabel|string||ショートカットキー表示に使用する代替文字列。<br>未指定の場合はg_shortcutObjに対応するキー名を表示する。<br>複数キーの組み合わせの場合、対応するキー名が取得できないため、この項目がある。|
-|targetLabel|string|`lnk${_settingLabel}R`|ボタンのID名|
+|targetLabel|string|`lnk${_settingLabel}R`|ショートカットキーを検索するボタンのID名。<br>通常は_objと同じ名前のIDになるが、設定画面の各項目では右回り・左回りで複数のボタンがあるため、この項目がある。|
 |x|number|95|ショートカットキー表示位置のX座標|
 
 ### 返却値
