@@ -98,6 +98,8 @@
 - importCssFile (_href)
 - getBasicFont ()
 - getStrLength (_str)
+- getStrWidth (_str, _fontsize, _font)
+- [**getFontSize** (_str, _maxWidth, _font, _maxFontsize)](fnc-c0009-getFontSize) [:pencil:](fnc-c0009-getFontSize/_edit)
 - paddingLeft (_str, _length, _chr)
 - copyTextToClipboard (_textVal)
 - createDiv (_id, _x, _y, _width, _height)
