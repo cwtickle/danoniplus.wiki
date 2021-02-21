@@ -1,0 +1,46 @@
+[← オブジェクトリファレンスに戻る](ObjectReferenceIndex)  
+
+# makeWarningWindow
+### 概要
+- 画面上部に常時手前表示の警告用メッセージウィンドウを表示する関数。
+- [makeInfoWindow](fnc-c0012-makeInfoWindow)とは常時表示する点と複数追記ができる点が異なる。
+- このメッセージウィンドウは画面切り替えを行った際（clearWindow呼び出し時）にリセットされる。
+
+### 引数（括弧内はデフォルト値）
+
+|引数|型|必須|指定内容|
+|----|----|----|----|
+|_text|string|*|メッセージウィンドウに追記するテキスト|
+
+
+### 返却値
+- なし
+
+### 使用例
+- 下記の場合、該当する場合は`W_0001`, `W_0011`に対応するメッセージを同時に表示
+```javascript
+// 非推奨ブラウザに対して警告文を表示
+// Firefoxはローカル環境時、Ver65以降矢印が表示されなくなるため非推奨表示
+if (g_userAgent.indexOf(`msie`) !== -1 ||
+	g_userAgent.indexOf(`trident`) !== -1 ||
+	g_userAgent.indexOf(`edge`) !== -1 ||
+	(g_userAgent.indexOf(`firefox`) !== -1 && location.href.match(`^file`))) {
+
+	makeWarningWindow(g_msgInfoObj.W_0001);
+}
+
+if (location.href.match(/^file/)) {
+	makeWarningWindow(g_msgInfoObj.W_0011);
+}
+```
+
+### 関連項目
+- [makeInfoWindow](fnc-c0012-makeInfoWindow)
+- setWindowStyle (_lbl, _bkColor, _textColor, _align)
+
+### 更新履歴
+
+|Version|変更内容|
+|----|----|
+|[v16.1.0](../releases/tag/v16.1.0)|・makeInfoWindow関数との共通部をsetWindowStyle関数へ切り出し|
+|[v1.0.0<br>(v0.59.x)](../releases/tag/v1.0.1)|・初回実装|
