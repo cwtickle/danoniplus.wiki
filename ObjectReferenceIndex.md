@@ -115,7 +115,7 @@
 - [**changeStyle** (_id, {x, y, w, h, siz, align, title, ...rest})](fnc-c0005-changeStyle) [:pencil:](fnc-c0005-changeStyle/_edit)
 - getTitleDivLabel (_id, _titlename, _x, _y)
 - **clearWindow** ()
-- **loadScript** (_url, _callback, _requiredFlg, _charset)
+- [**loadScript** (_url, _callback, _requiredFlg, _charset)](fnc-c0010-loadScript) [:pencil:](fnc-c0010-loadScript/_edit)
 - makeSpriteImage (_obj)
 - makeSpriteText (_obj)
 - checkDuplicatedObjects (_obj)
