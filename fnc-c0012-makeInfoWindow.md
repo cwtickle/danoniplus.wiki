@@ -9,7 +9,7 @@
 
 |引数|型|必須|指定内容|
 |----|----|----|----|
-|_text|string|*|メッセージウィンドウに表示する関数|
+|_text|string|*|メッセージウィンドウに表示するテキスト|
 |_animationName|string||CSSアニメーション名|
 
 
@@ -31,7 +31,7 @@ createCss2Button(`btnCopy`, g_lblNameObj.b_copy, _ => {
 ```
 
 ### 関連項目
-- makeWarningWindow (_text)
+- [makeWarningWindow](fnc-c0013-makeWarningWindow)
 - setWindowStyle (_lbl, _bkColor, _textColor, _align)
 
 ### 更新履歴
