@@ -70,7 +70,7 @@
 - initWebAudioAPI (_url)
 - setAudio (_url)
 - makeWarningWindow (_text)
-- makeInfoWindow (_text, _animationName)
+- [makeInfoWindow (_text, _animationName)](fnc-c0012-makeInfoWindow) [:pencil:](fnc-c0012-makeInfoWindow/_edit)
 - setWindowStyle (_lbl, _bkColor, _textColor, _align)
 - musicAfterLoaded ()
 - [**createScText** (_obj, _settingLabel, { displayName, dfLabel, targetLabel, x })](fnc-c0008-createScText) [:pencil:](fnc-c0008-createScText/_edit)
