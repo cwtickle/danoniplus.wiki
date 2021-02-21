@@ -61,7 +61,7 @@
 - flowResultTimeline ()
 
 ## 画面定義関数（補助）
-- **loadDos** (_afterFunc, _scoreId, _cyclicFlg)
+- [**loadDos** (_afterFunc, _scoreId, _cyclicFlg)](fnc-c0011-loadDos) [:pencil:](fnc-c0011-loadDos/_edit)
 - **reloadDos** (_scoreId)
 - initAfterDosLoaded ()
 - loadCustomJs (_afterFunc)
