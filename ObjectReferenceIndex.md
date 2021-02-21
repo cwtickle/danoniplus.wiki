@@ -93,7 +93,7 @@
 - [**setVal** (_checkStr, _default, _type)](fnc-c0001-setVal) [:pencil:](fnc-c0001-setVal/_edit)
 - checkArrayVal (_checkArray, _type, _minLength)
 - [**$id** (_id)](fnc-c0014-id) [:pencil:](fnc-c0014-id/_edit)
-- toCapitalize (_str)
+- [toCapitalize (_str)](fnc-c0015-toCapitalize) [:pencil:](fnc-c0015-toCapitalize/_edit)
 - roundZero (_num, _init = 0)
 - preloadFile (_as, _href, _type, _crossOrigin)
 - importCssFile (_href)
