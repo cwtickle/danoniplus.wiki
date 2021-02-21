@@ -94,7 +94,7 @@
 - checkArrayVal (_checkArray, _type, _minLength)
 - [**$id** (_id)](fnc-c0014-id) [:pencil:](fnc-c0014-id/_edit)
 - [toCapitalize (_str)](fnc-c0015-toCapitalize) [:pencil:](fnc-c0015-toCapitalize/_edit)
-- roundZero (_num, _init = 0)
+- [roundZero (_num, _init = 0)](fnc-c0016-roundZero) [:pencil:](fnc-c0016-roundZero/_edit)
 - preloadFile (_as, _href, _type, _crossOrigin)
 - importCssFile (_href)
 - getBasicFont ()
