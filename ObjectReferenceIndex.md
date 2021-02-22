@@ -138,7 +138,7 @@
 - colorToHex (_color)
 - **makeColorGradation** (_colorStr, { _defaultColorgrd, _colorCdPaddingUse, _objType, _shadowFlg })
 - drawTitleResultMotion (_spriteName)
-- **keyIsDown** (_keyCode)
+- [**keyIsDown** (_keyCode)](fnc-c0023-keyIsDown) [:pencil:](fnc-c0023-keyIsDown/_edit)
 
 ### タイトル画面
 - **dosConvert** (_dos)
