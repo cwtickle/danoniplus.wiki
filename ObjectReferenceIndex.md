@@ -101,7 +101,7 @@
 - getStrLength (_str)
 - getStrWidth (_str, _fontsize, _font)
 - [**getFontSize** (_str, _maxWidth, _font, _maxFontsize)](fnc-c0009-getFontSize) [:pencil:](fnc-c0009-getFontSize/_edit)
-- paddingLeft (_str, _length, _chr)
+- paddingLeft (_str, _length, _chr) -> [String.padStart()](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Global_Objects/String/padStart) に集約、廃止予定
 - copyTextToClipboard (_textVal)
 - createDiv (_id, _x, _y, _width, _height)
 - [**createDivCss2Label** (_id, {x, y, w, h, siz, align, ...rest}, ..._classes)](fnc-c0002-createDivCss2Label) [:pencil:](fnc-c0002-createDivCss2Label/_edit)
