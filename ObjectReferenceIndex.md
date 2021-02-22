@@ -83,7 +83,7 @@
 - **multiAppend** (_baseObj, ...rest)
 - setAttrs (_baseObj, { ...rest })
 - getNumAttr (_baseObj, _attrkey)
-- **hasVal** (_data)
+- [**hasVal** (_data)](fnc-c0017-hasVal) [:pencil:](fnc-c0017-hasVal/_edit)
 - [**listMatching** (_str, _list, { prefix, suffix })](fnc-c0006-listMatching) [:pencil:](fnc-c0006-listMatching/_edit)
 - transCode (_setKey)
 - blockCode (_setKey)
