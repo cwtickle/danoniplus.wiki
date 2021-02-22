@@ -16,6 +16,11 @@
 ### 返却値
 - カラーコード（及び透明度、位置）
 
+### 関連項目
+- colorToHex (_color)
+    - byteToHex (_num) ：透明度(10進)をカラーコード用の16進に変換
+    - colorNameToCode (_color) ：色名をCanvasに描画しその色をカラーコードとして取得
+
 ### 使用例
 ```javascript
 console.log(colorToHex(red));  // #ff0000
