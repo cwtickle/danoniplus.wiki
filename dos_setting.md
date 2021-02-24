@@ -430,7 +430,7 @@ const g_lblRenames = {
 
 |Version|変更内容|
 |----|----|
-|[v20.3.0](../releases/tag/v20.3.0)|・設定名の上書き可否設定 (g_lblRenames)を実装|
+|[v20.3.1](../releases/tag/v20.3.1)|・設定名の上書き可否設定 (g_lblRenames)を実装|
 |[v19.3.0](../releases/tag/v19.3.0)|・ラベルテキスト、オンマウステキスト、確認メッセージ定義設定<br>　 (g_local_lblNameObj, g_local_msgObj)を実装<br>・デフォルトスキン／カスタムJs (g_presetSkinType, g_presetCustomJs)を実装|
 |[v19.1.0](../releases/tag/v19.1.0)|・カスタムゲージリスト (g_presetGaugeList)を実装|
 |[v18.5.0](../releases/tag/v18.5.0)|・タイトル文字のアニメーション設定 (g_presetCustomDesignUse.titleAnimation)を実装|
