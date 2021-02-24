@@ -19,6 +19,9 @@ console.log(transTimerToFrame(`2:01`)); // 7260
 console.log(transTimerToFrame(`0:20.40`)); // 1240
 ```
 
+### 関連項目
+- [transFrameToTimer](fnc-c0030-transFrameToTimer)
+
 ### 更新履歴
 
 |Version|変更内容|
