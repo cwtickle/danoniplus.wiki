@@ -398,7 +398,8 @@ const g_msgObj = {
 - [g_lblNameObj / g_local_lblNameObj](obj-v0015-g_lblNameObj) のうち、  
 プロパティ名が`u_`で始まるプロパティを設定した値で置き換えるかを画面別に設定します。  
 - `u_`で始まらないプロパティは無条件で置き換えます。  
-`u_`で始まるプロパティは画面をまたがって設定する項目のため、画面によってはそのままにしたい場合に使用します。
+`u_`で始まるプロパティは画面をまたがって設定する項目のため、  
+画面によってはそのままにしたい場合に使用します。
 
 ```javascript
 const g_lblRenames = {
@@ -407,6 +408,22 @@ const g_lblRenames = {
 	keyConfig: true,
 	result: true,
 };
+```
+
+#### `u_`で始まるプロパティの例
+- 設定画面の設定名が主に該当します。[g_lblNameObj / g_local_lblNameObj](obj-v0015-g_lblNameObj) もご覧ください。
+
+```javascript
+{
+    'u_Cross': `Cross`,
+    'u_Split': `Split`,
+    'u_Alternate': `Alternate`,
+    'u_Twist': `Twist`,
+    'u_Asymmetry': `Asymmetry`,
+    'u_Flat': `Flat`,
+    'u_R-': `R-`,
+    'u_Reverse': `Reverse`,
+}
 ```
 
 ## 更新履歴
