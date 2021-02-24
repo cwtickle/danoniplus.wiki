@@ -97,7 +97,7 @@
 - [roundZero (_num, _init = 0)](fnc-c0016-roundZero) [:pencil:](fnc-c0016-roundZero/_edit)
 - [preloadFile (_as, _href, _type, _crossOrigin)](fnc-c0019-preloadFile) [:pencil:](fnc-c0019-preloadFile/_edit)
 - [importCssFile (_href)](fnc-c0020-importCssFile) [:pencil:](fnc-c0020-importCssFile/_edit)
-- getBasicFont (_priorityFont)
+- [getBasicFont (_priorityFont)](fnc-c0029-getBasicFont) [:pencil:](fnc-c0029-getBasicFont/_edit)
 - getStrLength (_str) -> 未使用のためv20以降非推奨
 - [**getFontSize** (_str, _maxWidth, _font, _maxFontsize)](fnc-c0009-getFontSize) [:pencil:](fnc-c0009-getFontSize/_edit)
     - getStrWidth (_str, _fontsize, _font)
