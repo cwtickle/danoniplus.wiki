@@ -1,0 +1,26 @@
+[← オブジェクトリファレンスに戻る](ObjectReferenceIndex)  
+
+# transFrameToTimer
+### 概要
+- フレーム数を`分:秒`の形式に変換する関数。
+
+### 引数（括弧内はデフォルト値）
+
+|引数|型|必須|指定内容|
+|----|----|----|----|
+|_frame|number||フレーム数|
+
+### 返却値
+- `分:秒`の書式に変換した文字列
+
+### 使用例
+```javascript
+console.log(transFrameToTimer(300)); // 0:05
+console.log(transFrameToTimer(7260)); // 2:01
+```
+
+### 更新履歴
+
+|Version|変更内容|
+|----|----|
+|[v20.3.1](../releases/tag/v20.3.1)|・初回実装|
