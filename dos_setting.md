@@ -234,7 +234,7 @@ g_resultObj.exScores = 300;  // [exScore]は`300`に置き換えられる
 
 ### ラベルテキスト設定 (g_local_lblNameObj)
 ⇒ 指定があった場合に優先される譜面ヘッダー：なし
-- danoni_constants.jsにある`g_lblNameObj`を上書きする設定を定義できます。  
+- danoni_constants.jsにある [g_lblNameObj](obj-v0015-g_lblNameObj) を上書きする設定を定義できます。  
 上書きするプロパティに対して、適用したい値を指定してください。変更したい分だけ追加が可能です。  
 この設定は、カスタムjsやスキンjsでも利用可能です。
 ```javascript
@@ -246,7 +246,7 @@ const g_local_lblNameObj = {
 <summary>g_lblNameObj で定義されているプロパティ一覧</summary>
 
 - ここで定義されているプロパティを、`g_local_lblNameObj`で上書きできます。  
-※ver19.3.0時点のものです。
+※下記は一例です。詳細は [g_lblNameObj](obj-v0015-g_lblNameObj) をご覧ください。
 
 ```javascript
 const g_lblNameObj = {
@@ -258,23 +258,6 @@ const g_lblNameObj = {
     key: `KEY`,
     config: `CONFIG`,
     result: `RESULT`,
-
-    kcDesc: `[BackSpaceキー:スキップ / Deleteキー:(代替キーのみ)キー無効化]`,
-    sdDesc: `[クリックでON/OFFを切替、灰色でOFF]`,
-    kcShortcutDesc: `プレイ中ショートカット：「{0}」タイトルバック / 「{1}」リトライ`,
-    transKeyDesc: `別キーモードではハイスコア、キーコンフィグ等は保存されません`,
-    sdShortcutDesc: `Hid+/Sud+時ショートカット：「pageUp」カバーを上へ / 「pageDown」下へ`,
-
-    maker: `Maker`,
-    artist: `Artist`,
-
-    dataReset: `Data Reset`,
-    dataSave: `Data Save`,
-    clickHere: `Click Here!!`,
-    comment: `Comment`,
-
-    nowLoading: `Now Loading...`,
-    pleaseWait: `Please Wait...`,
 
     b_back: `Back`,
     b_keyConfig: `KeyConfig`,
@@ -297,27 +280,6 @@ const g_lblNameObj = {
     Adjustment: `Adjustment`,
     Fadein: `Fadein`,
     Volume: `Volume`,
-
-    g_start: `Start`,
-    g_border: `Border`,
-    g_recovery: `Recovery`,
-    g_damage: `Damage`,
-
-    s_speed: `Speed`,
-    s_boost: `Boost`,
-    s_apm: `APM`,
-    s_time: `Time`,
-    s_arrow: `Arrow`,
-    s_frz: `Frz`,
-
-    s_level: `Level`,
-    s_douji: `同時補正`,
-    s_tate: `縦連補正`,
-    s_cnts: `All Arrows`,
-    s_linecnts: `- 矢印 Arrow:<br><br>- 氷矢 Frz:<br><br>- 3つ押し位置 ({0}):`,
-    s_print: `データ出力`,
-    s_printTitle: `Dancing☆Onigiri レベル計算ツール+++`,
-    s_printHeader: `難易度\t同時\t縦連\t総数\t矢印\t氷矢印\tAPM\t時間`,
 
     d_StepZone: `StepZone`,
     d_Judgment: `Judgment`,
@@ -367,7 +329,7 @@ const g_lblNameObj = {
 
 ### オンマウステキスト、確認メッセージ定義設定 (g_local_msgObj)
 ⇒ 指定があった場合に優先される譜面ヘッダー：なし
-- danoni_constants.jsにある`g_msgObj`を上書きする設定を定義できます。  
+- danoni_constants.jsにある [g_msgObj](obj-v0016-g_msgObj) を上書きする設定を定義できます。  
 この設定は、カスタムjsやスキンjsでも利用可能です。
 ```javascript
 const g_local_msgObj = {
@@ -378,7 +340,7 @@ const g_local_msgObj = {
 <summary>g_msgObj で定義されているプロパティ一覧</summary>
 
 - ここで定義されているプロパティを、`g_local_msgObj`で上書きできます。  
-※ver19.3.0時点のものです。
+※下記は一例です。詳細は [g_msgObj](obj-v0016-g_msgObj) をご覧ください。
 
 ```javascript
 const g_msgObj = {
@@ -431,10 +393,27 @@ const g_msgObj = {
 
 </details>
 
+### 設定名の上書き可否設定 (g_lblRenames)
+⇒ 指定があった場合に優先される譜面ヘッダー：なし
+- [g_lblNameObj / g_local_lblNameObj](obj-v0015-g_lblNameObj) のうち、  
+プロパティ名が`u_`で始まるプロパティを設定した値で置き換えるかを画面別に設定します。  
+- `u_`で始まらないプロパティは無条件で置き換えます。  
+`u_`で始まるプロパティは画面をまたがって設定する項目のため、画面によってはそのままにしたい場合に使用します。
+
+```javascript
+const g_lblRenames = {
+	option: true,
+	settingsDisplay: true,
+	keyConfig: true,
+	result: true,
+};
+```
+
 ## 更新履歴
 
 |Version|変更内容|
 |----|----|
+|[v20.3.0](../releases/tag/v20.3.0)|・設定名の上書き可否設定 (g_lblRenames)を実装|
 |[v19.3.0](../releases/tag/v19.3.0)|・ラベルテキスト、オンマウステキスト、確認メッセージ定義設定<br>　 (g_local_lblNameObj, g_local_msgObj)を実装<br>・デフォルトスキン／カスタムJs (g_presetSkinType, g_presetCustomJs)を実装|
 |[v19.1.0](../releases/tag/v19.1.0)|・カスタムゲージリスト (g_presetGaugeList)を実装|
 |[v18.5.0](../releases/tag/v18.5.0)|・タイトル文字のアニメーション設定 (g_presetCustomDesignUse.titleAnimation)を実装|
