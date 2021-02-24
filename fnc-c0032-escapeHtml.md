@@ -28,4 +28,5 @@ console.log(escapeHtmlForEnabledTag(`T*amp*J`)); // T&amp;J
 ```
 
 ### 関連項目
+- [g_escapeStr](obj-v0023-g_escapeStr)
 - [unEscapeHtml](fnc-c0033-unEscapeHtml)
