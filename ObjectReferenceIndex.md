@@ -138,6 +138,7 @@
 - [colorToHex (_color)](fnc-c0027-colorToHex) [:pencil:](fnc-c0027-colorToHex/_edit)
     - colorNameToCode (_color)
     - byteToHex (_num)
+- colorCdPadding (_useFlg, _colorStr)
 - **makeColorGradation** (_colorStr, { _defaultColorgrd, _colorCdPaddingUse, _objType, _shadowFlg })
 - drawTitleResultMotion (_spriteName)
 - [**keyIsDown** (_keyCode)](fnc-c0023-keyIsDown) [:pencil:](fnc-c0023-keyIsDown/_edit)
