@@ -22,4 +22,5 @@ console.log(unEscapeHtml(`T&amp;J`)); // T&J
 ```
 
 ### 関連項目
+- [g_escapeStr](obj-v0023-g_escapeStr)
 - [escapeHtml / escapeHtmlForEnabledTag](fnc-c0032-escapeHtml)
