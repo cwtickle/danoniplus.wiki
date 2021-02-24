@@ -16,8 +16,15 @@
 ### 使用例
 ```javascript
 console.log(transFrameToTimer(300)); // 0:05
+console.log(transFrameToTimer(320)); // 0:05 ※端数切り捨て
 console.log(transFrameToTimer(7260)); // 2:01
 ```
+
+### 補足
+- 端数フレーム数は切り捨てられます。
+
+### 関連項目
+- [transTimerToFrame](fnc-c0031-transTimerToFrame)
 
 ### 更新履歴
 
