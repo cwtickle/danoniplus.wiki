@@ -23,6 +23,7 @@
 - [**g_btnWaitFrame**](obj-v0020-g_btnWaitFrame) [:pencil:](obj-v0020-g_btnWaitFrame/_edit)
 - [g_btnPatterns](obj-v0021-g_btnPatterns) [:pencil:](obj-v0021-g_btnPatterns/_edit)
 - [g_scViewObj](obj-v0022-g_scViewObj) [:pencil:](obj-v0022-g_scViewObj/_edit)
+- [g_escapeStr](obj-v0023-g_escapeStr) [:pencil:](obj-v0023-g_escapeStr/_edit)
 - g_posObj
 - g_diffObj
 - g_imgObj 
