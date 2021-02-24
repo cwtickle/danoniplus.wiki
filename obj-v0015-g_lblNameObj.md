@@ -1,6 +1,6 @@
 [← オブジェクトリファレンスに戻る](ObjectReferenceIndex)  
 
-## g_lblNameObj
+## g_lblNameObj / g_local_lblNameObj
 
 ### 概要
 - ラベル全般を管理するオブジェクト。
