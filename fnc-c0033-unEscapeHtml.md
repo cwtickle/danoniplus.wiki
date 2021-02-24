@@ -22,4 +22,4 @@ console.log(unEscapeHtml(`T&amp;J`)); // T&J
 ```
 
 ### 関連項目
-- [unEscapeHtml](fnc-c0033-unEscapeHtml)
+- [escapeHtml / escapeHtmlForEnabledTag](fnc-c0032-escapeHtml)
