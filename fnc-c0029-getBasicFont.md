@@ -15,11 +15,6 @@
 
 ### 使用例
 ```javascript
-// ランク描画
-resultWindow.appendChild(
-	createDivCss2Label(`lblRank`, rankMark, {
-		x: 340, y: 160, w: 70, h: 20, siz: 50, align: C_ALIGN_CENTER,
-		color: rankColor, fontFamily: getBasicFont(`"Bookman Old Style"`),
-	})
-);
+console.log(getBasicFont(`"Century"`)); // "Century", "Meiryo UI", sans-serif
+console.log(getBasicFont(`"メイリオ", "游ゴシック"`)); // "メイリオ", "游ゴシック", "Meiryo UI", sans-serif
 ```
