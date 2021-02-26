@@ -125,7 +125,7 @@
 - [transFrameToTimer (_frame)](fnc-c0030-transFrameToTimer) [:pencil:](fnc-c0030-transFrameToTimer/_edit)
 - [transTimerToFrame (_str)](fnc-c0031-transTimerToFrame) [:pencil:](fnc-c0031-transTimerToFrame/_edit)
 - **calcLevel** (_scoreObj)
-- **getFilePath** (_fileName, _directory)
+- [**getFilePath** (_fileName, _directory)](fnc-c0037-getFilePath) [:pencil:](fnc-c0037-getFilePath/_edit)
     - **getFolderAndType** (_path, _pos, _directory)
 - [**checkImage** (_str)](fnc-c0026-checkImage) [:pencil:](fnc-c0026-checkImage/_edit)
 - [colorToHex (_color)](fnc-c0027-colorToHex) [:pencil:](fnc-c0027-colorToHex/_edit)
