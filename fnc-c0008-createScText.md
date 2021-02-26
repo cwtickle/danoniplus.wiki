@@ -61,6 +61,7 @@ viewScText();
 
 ### 関連項目
 - [**g_shortcutObj**](obj-v0017-g_shortcutObj)
+- [createScTextCommon](fnc-c0034-createScTextCommon)
 
 ### 更新履歴
 
