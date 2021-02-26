@@ -20,3 +20,9 @@
 console.log(getBasicFont(`"Century"`)); // "Century", "Meiryo UI", sans-serif
 console.log(getBasicFont(`"メイリオ", "游ゴシック"`)); // "メイリオ", "游ゴシック", "Meiryo UI", sans-serif
 ```
+
+### 更新履歴
+
+|Version|変更内容|
+|----|----|
+|[v20.3.1](../releases/tag/v20.3.1)|・引数`_priorityFont`を追加|
