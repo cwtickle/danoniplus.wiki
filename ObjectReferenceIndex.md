@@ -120,7 +120,7 @@
   - resetKeyControl ()
   - [drawDefaultBackImage (_key)](fnc-c0024-drawDefaultBackImage) [:pencil:](fnc-c0024-drawDefaultBackImage/_edit)
 - [**loadScript** (_url, _callback, _requiredFlg, _charset)](fnc-c0010-loadScript) [:pencil:](fnc-c0010-loadScript/_edit)
-- checkDuplicatedObjects (_obj)
+- [checkDuplicatedObjects (_obj)](fnc-c0038-checkDuplicatedObjects) [:pencil:](fnc-c0038-checkDuplicatedObjects/_edit)
 - [**getQueryParamVal** (_name)](fnc-c0025-getQueryParamVal) [:pencil:](fnc-c0025-getQueryParamVal/_edit)
 - [transFrameToTimer (_frame)](fnc-c0030-transFrameToTimer) [:pencil:](fnc-c0030-transFrameToTimer/_edit)
 - [transTimerToFrame (_str)](fnc-c0031-transTimerToFrame) [:pencil:](fnc-c0031-transTimerToFrame/_edit)
