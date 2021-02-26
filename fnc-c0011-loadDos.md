@@ -14,9 +14,12 @@
 |_scoreId|number|*|譜面番号|
 |_cyclicFlg|boolean||再読込フラグ。譜面詳細情報取得用で、reloadDos関数を介して再帰的にloadDosを呼び出すときに使用する。|
 
-
 ### 返却値
 - なし
+
+### 関数の依存関係
+- **loadDos**
+  - reloadDos
 
 ### 使用例
 ```javascript
