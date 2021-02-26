@@ -79,7 +79,8 @@
 - [**setShortcutEvent** (_displayName, _func)](fnc-c0035-setShortcutEvent) [:pencil:](fnc-c0035-setShortcutEvent/_edit)
   - [createScTextCommon (_displayName)](fnc-c0034-createScTextCommon) [:pencil:](fnc-c0034-createScTextCommon/_edit)
     - [**createScText** (_obj, _settingLabel, { displayName, dfLabel, targetLabel, x })](fnc-c0008-createScText) [:pencil:](fnc-c0008-createScText/_edit)
-
+  - [**commonKeyDown** (_evt, _displayName, _func)](fnc-c0007-commonKeyDown) [:pencil:](fnc-c0007-commonKeyDown/_edit)
+  - **commonKeyUp** (_evt)
 
 ## 主要関数
 ### 汎用
@@ -90,8 +91,6 @@
 - [**listMatching** (_str, _list, { prefix, suffix })](fnc-c0006-listMatching) [:pencil:](fnc-c0006-listMatching/_edit)
 - transCode (_setKey)
 - blockCode (_setKey)
-- [**commonKeyDown** (_evt, _displayName, _func)](fnc-c0007-commonKeyDown) [:pencil:](fnc-c0007-commonKeyDown/_edit)
-- **commonKeyUp** (_evt)
 - [**openLink** (_url)](fnc-c0018-openLink) [:pencil:](fnc-c0018-openLink/_edit)
 - [**setVal** (_checkStr, _default, _type)](fnc-c0001-setVal) [:pencil:](fnc-c0001-setVal/_edit)
 - checkArrayVal (_checkArray, _type, _minLength) -> 未使用のためv20以降非推奨
