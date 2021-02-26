@@ -9,16 +9,30 @@
 - 背景を整備する`drawDefaultBackImage()`とセットで使うことが多い。
 
 ### 引数（括弧内はデフォルト値）
-- なし
+
+|引数|型|必須|指定内容|
+|----|----|----|----|
+|_redrawFlg|boolean||背景を再描画を行うかどうかのフラグ (false:しない)|
+|_customDisplayName|string||背景の再描画方法。drawDefaultBackImageで使用。<br>(デフォルト:`(空)`)|
 
 ### 返却値
 - なし
 
+### 関数の依存関係
+- **clearWindow**
+  - resetKeyControl
+  - [drawDefaultBackImage](fnc-c0024-drawDefaultBackImage)
+
 ### 使用例
 ```javascript
 function optionInit() {
-    clearWindow();
-    drawDefaultBackImage(``);
+    clearWindow(true);
     // 省略
 }
 ```
+
+### 更新履歴
+
+|Version|変更内容|
+|----|----|
+|[v20.4.0](../releases/tag/v20.4.0)|・引数に`_redrawFlg`, `_customDisplayName`を追加|
