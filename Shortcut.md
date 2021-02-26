@@ -29,8 +29,8 @@
 |<kbd>Shift</kbd>+<kbd>A</kbd>|AutoPlay (左回り)|
 |<kbd>G</kbd>|Gauge (右回り)|
 |<kbd>Shift</kbd>+<kbd>G</kbd>|Gauge (左回り)|
-|<kbd>+</kbd>|Adjustment (右回り、1刻み)|
-|<kbd>-</kbd>|Adjustment (左回り、1刻み)|
+|<kbd>+</kbd> or <kbd>Num+</kbd>|Adjustment (右回り、1刻み)|
+|<kbd>-</kbd> or <kbd>Num-</kbd>|Adjustment (左回り、1刻み)|
 |<kbd>Shift</kbd>+<kbd>+</kbd>|Adjustment (右回り、5刻み)|
 |<kbd>Shift</kbd>+<kbd>-</kbd>|Adjustment (左回り、5刻み)|
 |<kbd>V</kbd>|Volume (右回り)|
@@ -96,7 +96,7 @@
 
 |対応キー|操作|
 |----|----|
-|<kbd>Escape</kbd>|前の画面へ<br>(もしくは<kbd>Shift</kbd>+<kbd>Tab</kbd>|
+|<kbd>Escape</kbd>|前の画面へ<br>(もしくは<kbd>Shift</kbd>+<kbd>Tab</kbd>)|
 |<kbd>C</kbd>|結果をクリップボードへコピー|
 |<kbd>T</kbd>|結果をTwitterへ投稿|
 |<kbd>G</kbd>|結果をGitterへ投稿（リンクのみ）|
@@ -107,4 +107,5 @@
 |Version|変更内容|
 |----|----|
 |[v20.2.0](../releases/tag/v20.2.0)|・MacOS/iPadに合わせてショートカットキーを一部変更|
+|[v20.1.2](../releases/tag/v20.1.2)|・Adjustmentのショートカットキーにテンキーを割り当て|
 |[v19.5.0](../releases/tag/v19.5.0)|・ショートカットキーを拡充|
