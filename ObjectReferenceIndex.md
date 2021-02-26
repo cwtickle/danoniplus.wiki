@@ -64,6 +64,8 @@
 ## 画面定義関数（補助）
 - [**loadDos** (_afterFunc, _scoreId, _cyclicFlg)](fnc-c0011-loadDos) [:pencil:](fnc-c0011-loadDos/_edit)
 - **reloadDos** (_scoreId)
+- getScoreDetailData (_scoreId)
+- storeBaseData (_scoreId, _scoreObj, _keyCtrlPtn)
 - initAfterDosLoaded ()
 - loadCustomJs (_afterFunc)
 - loadSettingJs ()
@@ -79,8 +81,7 @@
 - **setShortcutEvent** (_displayName, _func)
 
 ## 主要関数
-### 共通
-- **current** ()
+### 汎用
 - **multiAppend** (_baseObj, ...rest)
 - setAttrs (_baseObj, { ...rest })
 - getNumAttr (_baseObj, _attrkey)
@@ -118,32 +119,33 @@
 - resetKeyControl ()
 - [**clearWindow** ()](fnc-c0021-clearWindow) [:pencil:](fnc-c0021-clearWindow/_edit)
 - [**loadScript** (_url, _callback, _requiredFlg, _charset)](fnc-c0010-loadScript) [:pencil:](fnc-c0010-loadScript/_edit)
-- makeSpriteImage (_obj)
-- makeSpriteText (_obj)
 - checkDuplicatedObjects (_obj)
-- makeSpriteData (_data, _calcFrame)
 - [**getQueryParamVal** (_name)](fnc-c0025-getQueryParamVal) [:pencil:](fnc-c0025-getQueryParamVal/_edit)
 - [transFrameToTimer (_frame)](fnc-c0030-transFrameToTimer) [:pencil:](fnc-c0030-transFrameToTimer/_edit)
 - [transTimerToFrame (_str)](fnc-c0031-transTimerToFrame) [:pencil:](fnc-c0031-transTimerToFrame/_edit)
-- loadLocalStorage ()
-- getScoreDetailData (_scoreId)
-- storeBaseData (_scoreId, _scoreObj, _keyCtrlPtn)
 - **calcLevel** (_scoreObj)
 - **getFilePath** (_fileName, _directory)
     - **getFolderAndType** (_path, _pos, _directory)
-- makePlayButton(_func)
 - [drawDefaultBackImage (_key)](fnc-c0024-drawDefaultBackImage) [:pencil:](fnc-c0024-drawDefaultBackImage/_edit)
 - [**checkImage** (_str)](fnc-c0026-checkImage) [:pencil:](fnc-c0026-checkImage/_edit)
-- getSpriteJumpFrame (_frames)
-- drawSpriteData (_frame, _spriteName, _depthName)
-- drawMainSpriteData (_frame, _depthName)
 - [colorToHex (_color)](fnc-c0027-colorToHex) [:pencil:](fnc-c0027-colorToHex/_edit)
     - colorNameToCode (_color)
     - byteToHex (_num)
 - colorCdPadding (_useFlg, _colorStr)
 - **makeColorGradation** (_colorStr, { _defaultColorgrd, _colorCdPaddingUse, _objType, _shadowFlg })
-- drawTitleResultMotion (_spriteName)
 - [**keyIsDown** (_keyCode)](fnc-c0023-keyIsDown) [:pencil:](fnc-c0023-keyIsDown/_edit)
+
+### 共通（汎用的で無いもの）
+- **current** ()
+- makeSpriteData (_data, _calcFrame)
+    - makeSpriteImage (_obj)
+    - makeSpriteText (_obj)
+- loadLocalStorage ()
+- makePlayButton(_func)
+- drawSpriteData (_frame, _spriteName, _depthName)
+- drawMainSpriteData (_frame, _depthName)
+- getSpriteJumpFrame (_frames)
+- drawTitleResultMotion (_spriteName)
 
 ### タイトル画面
 - **dosConvert** (_dos)
