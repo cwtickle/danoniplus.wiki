@@ -74,11 +74,12 @@
 - setAudio (_url)
 - [makeWarningWindow (_text)](fnc-c0013-makeWarningWindow) [:pencil:](fnc-c0013-makeWarningWindow/_edit)
 - [makeInfoWindow (_text, _animationName)](fnc-c0012-makeInfoWindow) [:pencil:](fnc-c0012-makeInfoWindow/_edit)
-- setWindowStyle (_lbl, _bkColor, _textColor, _align)
+  - setWindowStyle (_lbl, _bkColor, _textColor, _align)
 - musicAfterLoaded ()
-- [**createScText** (_obj, _settingLabel, { displayName, dfLabel, targetLabel, x })](fnc-c0008-createScText) [:pencil:](fnc-c0008-createScText/_edit)
-- createScTextCommon (_displayName)
-- **setShortcutEvent** (_displayName, _func)
+- [**setShortcutEvent** (_displayName, _func)](fnc-c0035-setShortcutEvent) [:pencil:](fnc-c0035-setShortcutEvent/_edit)
+  - [createScTextCommon (_displayName)](fnc-c0034-createScTextCommon) [:pencil:](fnc-c0034-createScTextCommon/_edit)
+    - [**createScText** (_obj, _settingLabel, { displayName, dfLabel, targetLabel, x })](fnc-c0008-createScText) [:pencil:](fnc-c0008-createScText/_edit)
+
 
 ## 主要関数
 ### 汎用
