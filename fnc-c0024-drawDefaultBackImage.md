@@ -3,6 +3,7 @@
 # drawDefaultBackImage
 ### 概要
 - 画面の背景部分を再描画する関数。通常、[clearWindow()](fnc-c0021-clearWindow)とセットで使用する。
+※ver20.4.0以降、clearWindow関数で一律行えるようになります。
 - メイン画面と使い分けがあるが、これは背景をカスタムする関数がメイン画面とそれ以外で異なるため。  
 （それぞれ、customBackMainUse, customBackUse）
 
