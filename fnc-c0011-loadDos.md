@@ -19,6 +19,7 @@
 
 ### 関数の依存関係
 - **loadDos**
+  - [loadScript](fnc-c0010-loadScript)
   - reloadDos
 
 ### 使用例
