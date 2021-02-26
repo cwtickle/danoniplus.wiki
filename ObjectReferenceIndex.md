@@ -132,7 +132,7 @@
     - colorNameToCode (_color)
     - byteToHex (_num)
 - colorCdPadding (_useFlg, _colorStr)
-- **makeColorGradation** (_colorStr, { _defaultColorgrd, _colorCdPaddingUse, _objType, _shadowFlg })
+- [**makeColorGradation** (_colorStr, { _defaultColorgrd, _colorCdPaddingUse, _objType, _shadowFlg })](fnc-c0036-makeColorGradation) [:pencil:](fnc-c0036-makeColorGradation/_edit)
 - [**keyIsDown** (_keyCode)](fnc-c0023-keyIsDown) [:pencil:](fnc-c0023-keyIsDown/_edit)
 - replaceStr (_str, _pairs)
 - [**escapeHtml** (_str, _escapeList)](fnc-c0032-escapeHtml) [:pencil:](fnc-c0032-escapeHtml/_edit)
