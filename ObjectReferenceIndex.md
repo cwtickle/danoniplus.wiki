@@ -134,6 +134,11 @@
 - colorCdPadding (_useFlg, _colorStr)
 - **makeColorGradation** (_colorStr, { _defaultColorgrd, _colorCdPaddingUse, _objType, _shadowFlg })
 - [**keyIsDown** (_keyCode)](fnc-c0023-keyIsDown) [:pencil:](fnc-c0023-keyIsDown/_edit)
+- replaceStr (_str, _pairs)
+- [**escapeHtml** (_str, _escapeList)](fnc-c0032-escapeHtml) [:pencil:](fnc-c0032-escapeHtml/_edit)
+- [**escapeHtmlForEnabledTag** (_str)](fnc-c0032-escapeHtml) [:pencil:](fnc-c0032-escapeHtml/_edit)
+- [**unEscapeHtml** (_str)](fnc-c0033-unEscapeHtml) [:pencil:](fnc-c0033-unEscapeHtml/_edit)
+- escapeHtmlForArray (_array)
 
 ### 共通（汎用的で無いもの）
 - **current** ()
@@ -229,11 +234,6 @@
   - makeSpriteWordData (_data, _reverseFlg)
   - makeBackgroundData (_header, _scoreNo)
   - makeBackgroundResultData (_header, _scoreNo, _defaultHeader)
-- replaceStr (_str, _pairs)
-- [**escapeHtml** (_str, _escapeList)](fnc-c0032-escapeHtml) [:pencil:](fnc-c0032-escapeHtml/_edit)
-- [**escapeHtmlForEnabledTag** (_str)](fnc-c0032-escapeHtml) [:pencil:](fnc-c0032-escapeHtml/_edit)
-- [**unEscapeHtml** (_str)](fnc-c0033-unEscapeHtml) [:pencil:](fnc-c0033-unEscapeHtml/_edit)
-- escapeHtmlForArray (_array)
 - calcLifeVals (_allArrows)
 - calcLifeVal (_val, _allArrows)
 - getLastFrame (_dataObj, _keyCtrlPtn)
