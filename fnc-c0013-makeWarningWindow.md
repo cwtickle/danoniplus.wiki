@@ -16,6 +16,10 @@
 ### 返却値
 - なし
 
+### 関数の依存関係
+- makeWarningWindow
+  - setWindowStyle
+
 ### 使用例
 - 下記の場合、該当する場合は`W_0001`, `W_0011`に対応するメッセージを同時に表示
 ```javascript
