@@ -18,6 +18,7 @@
 
 ### 関数の依存関係
 - makeWarningWindow
+  - getTitleDivLabel
   - setWindowStyle
 
 ### 使用例
