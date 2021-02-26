@@ -39,7 +39,7 @@
 |<kbd>Q</kbd>|譜面詳細データ切替 (速度 -> 密度 -> ツール値)|
 |<kbd>P</kbd>|譜面詳細データ出力|
 |<kbd>Z</kbd>|セーブ有無切替|
-|<kbd>Escape</kbd>|前の画面へ|
+|<kbd>Escape</kbd>|前の画面へ<br>(もしくは<kbd>Shift</kbd>+<kbd>Tab</kbd>)|
 |<kbd>Space</kbd>|キーコンフィグ画面へ|
 |<kbd>Enter</kbd>|次の画面へ|
 |<kbd>Tab</kbd>|設定画面（Display）へ|
@@ -67,7 +67,7 @@
 |<kbd>Shift</kbd>+<kbd>A</kbd>|Appearance (左回り)|
 |<kbd>O</kbd>|Opacity (右回り)|
 |<kbd>Shift</kbd>+<kbd>O</kbd>|Opacity (左回り)|
-|<kbd>Escape</kbd>|前の画面へ|
+|<kbd>Escape</kbd>|前の画面へ<br>(もしくは<kbd>Shift</kbd>+<kbd>Tab</kbd>)|
 |<kbd>Space</kbd>|キーコンフィグ画面へ|
 |<kbd>Enter</kbd>|次の画面へ|
 |<kbd>Tab</kbd>|設定画面（Settings）へ|
@@ -79,6 +79,16 @@
 |----|----|
 |<kbd>Escape</kbd>|前の画面へ戻る|
 
+## Main / メイン画面
+- メイン画面におけるショートカットキーは一般的な場合。  
+作品によっては割り当て先が異なる場合がある。  
+キーコンフィグ画面にて確認できる。
+
+|対応キー|操作|
+|----|----|
+|<kbd>Delete</kbd>|タイトルバック<br>(MacOS/iPadでは<kbd>Shift</kbd>+<kbd>Delete</kbd>)|
+|<kbd>Backspace</kbd>|リトライ<br>(MacOS/iPadでは<kbd>Delete</kbd>)|
+
 ## Result / 結果画面
 <img src="https://user-images.githubusercontent.com/44026291/107331203-e49da300-6af5-11eb-8cec-559db176eac8.png" width="70%">
 
@@ -86,14 +96,15 @@
 
 |対応キー|操作|
 |----|----|
-|<kbd>Escape</kbd>|前の画面へ|
+|<kbd>Escape</kbd>|前の画面へ<br>(もしくは<kbd>Shift</kbd>+<kbd>Tab</kbd>|
 |<kbd>C</kbd>|結果をクリップボードへコピー|
 |<kbd>T</kbd>|結果をTwitterへ投稿|
 |<kbd>G</kbd>|結果をGitterへ投稿（リンクのみ）|
-|<kbd>Backspace</kbd>|リトライ|
+|<kbd>Backspace</kbd>|リトライ<br>(MacOS/iPadでは<kbd>Delete</kbd>)|
 
 ### 更新履歴
 
 |Version|変更内容|
 |----|----|
+|[v20.2.0](../releases/tag/v20.2.0)|・MacOS/iPadに合わせてショートカットキーを一部変更|
 |[v19.5.0](../releases/tag/v19.5.0)|・ショートカットキーを拡充|
