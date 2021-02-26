@@ -17,5 +17,7 @@
 ### 使用例
 ```javascript
 spriteData[180] = [[1, 2]];
-[spriteData[180], dataLength] = checkDuplicatedObjects(spriteData[180]); // spriteData[180] = [[1, 2], []]
+[spriteData[180], dataLength] = checkDuplicatedObjects(spriteData[180]); 
+// spriteData[180] = [[1, 2], []]
+// dataLength = 2
 ```
