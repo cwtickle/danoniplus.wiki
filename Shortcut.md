@@ -83,6 +83,7 @@
 
 ## Loading / ロード画面
 - この画面は通常ボタンは無いが、iOSの仕様上一部にボタンがある。
+<img src="https://user-images.githubusercontent.com/44026291/109269159-7247f500-784f-11eb-80ad-fad59c3a1200.png" width="70%">
 
 |対応キー|操作|
 |----|----|
