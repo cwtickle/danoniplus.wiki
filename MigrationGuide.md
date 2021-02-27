@@ -14,28 +14,28 @@ ReleasesのFiles Changedの項目を参照してください。
 
 #### 判定キャラクタ
 
-|旧変数|新変数|
-|----|----|
-|C_JCR_II|g_lblNamesObj.ii|
-|C_JCR_SHAKIN|g_lblNamesObj.shakin|
-|C_JCR_MATARI|g_lblNamesObj.matari|
-|C_JCR_SHOBON|g_lblNamesObj.shobon|
-|C_JCR_UWAN|g_lblNamesObj.uwan|
-|C_JCR_KITA|g_lblNamesObj.kita|
-|C_JCR_IKNAI|g_lblNamesObj.iknai|
+|旧変数|新変数|デフォルト値|
+|----|----|----|
+|C_JCR_II|g_lblNameObj.j_ii|"(・∀・)ｲｲ!!"|
+|C_JCR_SHAKIN|g_lblNameObj.j_shakin|"(`・ω・)ｼｬｷﾝ"|
+|C_JCR_MATARI|g_lblNameObj.j_matari|"( ´∀`)ﾏﾀｰﾘ"|
+|C_JCR_SHOBON|g_lblNameObj.j_shobon|"(´・ω・`)ｼｮﾎﾞｰﾝ"|
+|C_JCR_UWAN|g_lblNameObj.j_uwan|"( `Д´)ｳﾜｧﾝ!!"|
+|C_JCR_KITA|g_lblNameObj.j_kita|"(ﾟ∀ﾟ)ｷﾀ-!!"|
+|C_JCR_IKNAI|g_lblNameObj.j_iknai|"(・A・)ｲｸﾅｲ"|
 
 #### 判定領域 g_judgObj の位置
 
-|旧変数|新変数|
-|----|----|
-|C_JDG_II|g_judgPosObj.ii|
-|C_JDG_SHAKIN|g_judgPosObj.shakin|
-|C_JDG_MATARI|g_judgPosObj.matari|
-|C_JDG_SHOBON|g_judgPosObj.shobon|
-|C_JDG_UWAN|g_judgPosObj.uwan|
-|C_JDG_KITA|g_judgPosObj.kita|
-|C_JDG_SFSF|g_judgPosObj.sfsf|
-|C_JDG_IKNAI|g_judgPosObj.iknai|
+|旧変数|新変数|デフォルト値|
+|----|----|----|
+|C_JDG_II|g_judgPosObj.ii|0|
+|C_JDG_SHAKIN|g_judgPosObj.shakin|1|
+|C_JDG_MATARI|g_judgPosObj.matari|2|
+|C_JDG_SHOBON|g_judgPosObj.shobon|3|
+|C_JDG_UWAN|g_judgPosObj.uwan|4|
+|C_JDG_KITA|g_judgPosObj.kita|0|
+|C_JDG_SFSF|g_judgPosObj.sfsf|1|
+|C_JDG_IKNAI|g_judgPosObj.iknai|2|
 
 #### 設定系変数群
 
