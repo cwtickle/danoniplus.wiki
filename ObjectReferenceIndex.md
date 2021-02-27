@@ -38,14 +38,14 @@
     - initAfterDosLoaded ()
     - loadSettingJs ()
     - loadCustomJs (_afterFunc)
-2. [タイトル表示](dsp-m0002-titleInit)
+2. タイトル表示
     - titleInit ()
     - flowTitleTimeline ()
-3. [設定画面表示](dsp-m0003-optionInit)
+3. 設定画面表示
     - optionInit ()
-4. [設定画面（Display）表示](dsp-m0004-settingsDisplayInit)
+4. 設定画面（Display）表示
     - settingsDisplayInit ()
-5. [キーコンフィグ画面表示](dsp-m0005-keyconfigInit)
+5. キーコンフィグ画面表示
     - keyConfigInit ()
       - getKeyConfigColor (_j, _colorPos)
       - searchPattern (_tempPtn, _sign, _transKeyUse, _keyCheck)
