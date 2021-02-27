@@ -36,6 +36,6 @@
 9. 譜面ヘッダー、特殊キー情報の取り込み処理を行う ( **headerConvert**, **keysConvert** 関数 )
 10. CSSファイル内の背景情報を取得するために再描画を行う ( **initAfterDosLoaded** 関数 )
 11. スキンCSSファイル、プリロード指定したファイルを読み込む ( **initAfterDosLoaded** 関数 )
-12. customJsファイル、譜面情報取得のため譜面全データの読込 ( **loadCustomJs** 関数, [**loadDos**](fnc-c0011-loadDos), **reloadDos** 関数 )
+12. customJsファイル、譜面情報取得のため譜面全データの読込 ( **loadCustomJs**, [**loadDos**](fnc-c0011-loadDos), **reloadDos** 関数 )
 
 以上の処理が完了後、タイトル画面描画を行う ( **titleinit** 関数 )
