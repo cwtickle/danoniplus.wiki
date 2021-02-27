@@ -1,4 +1,5 @@
 # ゲーム画面の説明 (About Game System)
+- [画面内で使用できるショートカット](Shortcut)も合わせてご覧ください。
 
 ## GameTitle / ゲームタイトル
 - Click Here!! を押してゲームをスタートします。  
