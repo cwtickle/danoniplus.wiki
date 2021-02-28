@@ -11,13 +11,15 @@
 - ボタン・ショートカットキー有効化までのフレーム数設定を実装
 - 11ikeyに方向表示が異なるキーパターンを追加
 - 設定名、結果画面用の省略名を置き換える機能を実装
+- タイトル画面、ロード画面(iOSのみ)のショートカットキーを追加
 
 ### 💡 Feature Updates
-- [**v20.3.1**](../releases/tag/v20.3.1) / [**v20.2.0**](../releases/tag/v20.2.0) / [v20.1.2](../releases/tag/v20.1.2) / [**v20.0.0**](../releases/tag/v20.0.0)
+- [v20.4.0](../releases/tag/v20.4.0) / [**v20.3.1**](../releases/tag/v20.3.1) / [**v20.2.0**](../releases/tag/v20.2.0) / [v20.1.2](../releases/tag/v20.1.2) / [**v20.0.0**](../releases/tag/v20.0.0)
 
 ### 📔 Documentation
-- [共通設定ファイル仕様](../../wiki/dos_setting) - 設定名の上書き可否設定 (g_lblRenames)
-- [オブジェクト一覧](ObjectReferenceIndex) ( [createCss2Button](fnc-c0004-createCss2Button) / [g_btnAddFunc / g_cxtAddFunc](obj-v0018-g_btnAddFunc) / [g_btnDeleteFlg / g_cxtDeleteFlg](obj-v0019-g_btnDeleteFlg) / [g_btnWaitFrame](obj-v0020-g_btnWaitFrame) / [g_lblNameObj / g_local_lblNameObj](obj-v0015-g_lblNameObj) / [getBasicFont](fnc-c0029-getBasicFont)  )
+- [ゲーム内で使用できるショートカット](Shortcut)
+- [共通設定ファイル仕様](dos_setting) - 設定名の上書き可否設定 (g_lblRenames)
+- [オブジェクト一覧](ObjectReferenceIndex) ( [createCss2Button](fnc-c0004-createCss2Button) / [g_btnAddFunc / g_cxtAddFunc](obj-v0018-g_btnAddFunc) / [g_btnDeleteFlg / g_cxtDeleteFlg](obj-v0019-g_btnDeleteFlg) / [g_btnWaitFrame](obj-v0020-g_btnWaitFrame) / [g_lblNameObj / g_local_lblNameObj](obj-v0015-g_lblNameObj) / [getBasicFont](fnc-c0029-getBasicFont) / [setShortcutEvent](fnc-c0035-setShortcutEvent) /  [clearWindow](fnc-c0021-clearWindow) )
 
 ## ⭐ v19
 - ゲージ設定(Gauge)の**ゲージ種・譜面別の入力補完**に対応
