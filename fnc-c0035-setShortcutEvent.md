@@ -24,6 +24,7 @@
     - [createScText](fnc-c0008-createScText)
     - [g_btnPatterns](obj-v0021-g_btnPatterns)
   - [commonKeyDown](fnc-c0007-commonKeyDown)
+    - [g_shortcutObj](obj-v0017-g_shortcutObj)
   - commonKeyUp
 
 ### 使用例
