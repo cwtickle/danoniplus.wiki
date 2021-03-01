@@ -22,6 +22,7 @@ const g_btnPatterns = {
     option: { Back: 0, KeyConfig: 0, Play: 0, Display: -5, Save: -10, Graph: -25 },
     settingsDisplay: { Back: 0, KeyConfig: 0, Play: 0, Settings: -5 },
     keyConfig: { Back: -3 },
+    loadingIos: { Play: 0 },
     result: { Back: -5, Copy: -5, Tweet: -5, Gitter: -5, Retry: 0 },
 };
 ```
@@ -33,4 +34,5 @@ const g_btnPatterns = {
 
 |Version|変更内容|
 |----|----|
+|[v20.4.0](../releases/tag/v20.4.0)|・loadingIos項目を追加(iOS系専用開始待ち画面)|
 |[v19.5.0](../releases/tag/v19.5.0)|・初回実装|
