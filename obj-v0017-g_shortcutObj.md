@@ -20,6 +20,9 @@
 const g_shortcutObj = {
     title: {
         Enter: { id: `btnStart` },
+        Slash: { id: `btnHelp`, reset: true },
+        F1: { id: `btnHelp`, reset: true },
+        KeyC: { id: `btnComment` },
     },
     option: {
         ShiftLeft_KeyD: { id: `lnkDifficultyL` },
@@ -110,6 +113,9 @@ const g_shortcutObj = {
     keyConfig: {
         Escape: { id: `btnBack` },
     },
+    loadingIos: {
+        Enter: { id: `btnPlay` },
+    },
     result: {
         Escape: { id: `btnBack` },
         ShiftLeft_Tab: { id: `btnBack` },
@@ -125,6 +131,7 @@ const g_shortcutObj = {
 
 |Version|変更内容|
 |----|----|
+|[v20.4.0](../releases/tag/v20.4.0)|・タイトル画面のヘルプ、コメント画面開閉ボタンに対応するキーを割り当て<br>・loadingIos項目を追加(iOS系専用開始待ち画面)|
 |[v20.2.0](../releases/tag/v20.2.0)|・キーコンフィグ画面以外の戻るボタンにShift+Tabを追加で割り当て|
 |[v20.1.2](../releases/tag/v20.1.2)|・Adjustment設定にテンキーの「+」「-」を追加で割り当て|
 |[v19.5.0](../releases/tag/v19.5.0)|・初回実装|
