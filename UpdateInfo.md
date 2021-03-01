@@ -19,7 +19,7 @@
 ### 📔 Documentation
 - [ゲーム内で使用できるショートカット](Shortcut)
 - [共通設定ファイル仕様](dos_setting) - 設定名の上書き可否設定 (g_lblRenames)
-- [オブジェクト一覧](ObjectReferenceIndex) ( [createCss2Button](fnc-c0004-createCss2Button) / [g_btnAddFunc / g_cxtAddFunc](obj-v0018-g_btnAddFunc) / [g_btnDeleteFlg / g_cxtDeleteFlg](obj-v0019-g_btnDeleteFlg) / [g_btnWaitFrame](obj-v0020-g_btnWaitFrame) / [g_lblNameObj / g_local_lblNameObj](obj-v0015-g_lblNameObj) / [getBasicFont](fnc-c0029-getBasicFont) / [setShortcutEvent](fnc-c0035-setShortcutEvent) /  [clearWindow](fnc-c0021-clearWindow) )
+- [オブジェクト一覧](ObjectReferenceIndex) ( [createCss2Button](fnc-c0004-createCss2Button) / [g_btnAddFunc / g_cxtAddFunc](obj-v0018-g_btnAddFunc) / [g_btnDeleteFlg / g_cxtDeleteFlg](obj-v0019-g_btnDeleteFlg) / [g_shortcutObj](obj-v0017-g_shortcutObj) / [g_btnWaitFrame](obj-v0020-g_btnWaitFrame) / [g_btnPatterns](obj-v0021-g_btnPatterns) / [g_lblNameObj / g_local_lblNameObj](obj-v0015-g_lblNameObj) / [getBasicFont](fnc-c0029-getBasicFont) / [setShortcutEvent](fnc-c0035-setShortcutEvent) /  [clearWindow](fnc-c0021-clearWindow) )
 
 ## ⭐ v19
 - ゲージ設定(Gauge)の**ゲージ種・譜面別の入力補完**に対応
