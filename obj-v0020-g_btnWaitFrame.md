@@ -20,9 +20,10 @@ const g_btnWaitFrame = {
     title: { b_frame: 0, s_frame: 0 },
     option: { b_frame: 0, s_frame: 0, initial: true },
     settingsDisplay: { b_frame: 0, s_frame: 0 },
+    keyConfig: { b_frame: 0, s_frame: 60 },
     loading: { b_frame: 0, s_frame: 0 },
+    loadingIos: { b_frame: 0, s_frame: 0 },
     main: { b_frame: 0, s_frame: 0 },
-    keyConfig: { b_frame: 0, s_frame: 0 },
     result: { b_frame: 0, s_frame: 120 },
 };
 ```
@@ -60,4 +61,5 @@ multiAppend(optionsprite,
 
 |Version|変更内容|
 |----|----|
+|[v20.4.0](../releases/tag/v20.4.0)|・keyConfig.s_frameの初期値変更(0->60)<br>・loadingIos項目を追加(iOS系専用開始待ち画面)|
 |[v20.2.0](../releases/tag/v20.2.0)|・初回実装|
