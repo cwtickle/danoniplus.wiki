@@ -12,10 +12,13 @@
 ### 生成タイミング
 - 初回起動時。
 - ただし、以下のプロパティは動的に生成される。
-  - speeds (速度項目)
-  - scrolls (スクロール項目)
-  - gauges (ゲージ設定項目)
-  - autoPlays (オートプレイ項目)
+
+|プロパティ名|ベースとなる変数など|
+|----|----|
+|speeds (速度)|[maxSpeed](dos-h0016-maxSpeed), [minSpeed](dos-h0015-minSpeed) (譜面ヘッダー)|
+|scrolls (スクロール)|[g_keyObj.scrollNameX, g_keyObj.scrollDirX_Y](keys)|
+|gauges (ゲージ設定)|[customGauge](dos-h0053-customGauge), [gaugeX](dos-h0022-gaugeX) (譜面ヘッダー), <br>[g_gaugeOptionObj](obj-v0007-g_gaugeOptionObj)|
+|autoPlays (オートプレイ)|[g_keyObj.assistNameX, g_keyObj.assistPosX_Y](keys)|
 
 ### プロパティ
 ```javascript
