@@ -4,13 +4,13 @@
 ### 概要
 - [譜面データにおける特殊文字の取り扱い](SpecialCharacters)で定義されている特殊文字を  
 ブラウザで解釈できるエスケープ文字に変換したり、  
-逆にエスケープ文字を元の文字に逆変換する二次元配列を管理するオブジェクトです。
+逆にエスケープ文字を元の文字に逆変換する二次元配列を管理するオブジェクト。
 
 ### 生成タイミング
 - 初回起動時
 
 ### 補足
-- escapeHtml, escapeHtmlForEnabledTag, unEscapeHtml関数で利用します。
+- escapeHtml, escapeHtmlForEnabledTag, unEscapeHtml関数で利用する。
 
 ### プロパティ
 ```javascript
