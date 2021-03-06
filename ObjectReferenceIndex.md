@@ -220,7 +220,7 @@
 - interlockingButton (_headerObj, _name, _current, _next, _buttonFlg)
 
 ### キーコンフィグ画面
-- setConfigType (_evt, _scrollNum)
+- setConfigType (_scrollNum)
 - setColorType (_scrollNum)
 - getKeyConfigColor (_j, _colorPos)
 - searchPattern (_tempPtn, _sign, _transKeyUse, _keyCheck)
