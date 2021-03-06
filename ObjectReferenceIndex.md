@@ -142,6 +142,8 @@
 - [colorToHex (_color)](fnc-c0027-colorToHex) [:pencil:](fnc-c0027-colorToHex/_edit)
     - colorNameToCode (_color)
     - byteToHex (_num)
+- isColorCd (_str)
+- hasAnglePointInfo (_str)
 - colorCdPadding (_useFlg, _colorStr)
 - [**makeColorGradation** (_colorStr, { _defaultColorgrd, _colorCdPaddingUse, _objType, _shadowFlg })](fnc-c0036-makeColorGradation) [:pencil:](fnc-c0036-makeColorGradation/_edit)
 - [**keyIsDown** (_keyCode)](fnc-c0023-keyIsDown) [:pencil:](fnc-c0023-keyIsDown/_edit)
