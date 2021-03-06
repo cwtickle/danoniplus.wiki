@@ -14,7 +14,7 @@
 - タイトル画面、ロード画面(iOSのみ)のショートカットキーを追加
 
 ### 💡 Feature Updates
-- [v20.4.0](../releases/tag/v20.4.0) / [**v20.3.1**](../releases/tag/v20.3.1) / [**v20.2.0**](../releases/tag/v20.2.0) / [v20.1.2](../releases/tag/v20.1.2) / [**v20.0.0**](../releases/tag/v20.0.0)
+- [v20.5.0](../releases/tag/v20.5.0) / [v20.4.0](../releases/tag/v20.4.0) / [**v20.3.1**](../releases/tag/v20.3.1) / [**v20.2.0**](../releases/tag/v20.2.0) / [v20.1.2](../releases/tag/v20.1.2) / [**v20.0.0**](../releases/tag/v20.0.0)
 
 ### 📔 Documentation
 - [ゲーム内で使用できるショートカット](Shortcut)
