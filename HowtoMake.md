@@ -36,7 +36,7 @@
 <html>
   <head>
     <!--// 文字コードの指定(Shift_jis, UTF-8など、htmlの文字コードを指定) //-->
-    <meta http-equiv="Content-Type" content="text/html;charset=shift_jis">
+    <meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
 
     <!--// Javascript, CSSの利用定義 //-->
     <meta http-equiv="Content-Script-Type" content="text/javascript">
@@ -112,7 +112,7 @@ swfファイルはFlash版のみの話なので、上記のhtmlファイルが�
 <html>
   <head>
     <!--// 文字コードの指定(Shift_jis, UTF-8など、htmlの文字コードを指定) //-->
-    <meta http-equiv="Content-Type" content="text/html;charset=shift_jis">
+    <meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
 
     <!--// Javascript, CSSの利用定義 //-->
     <meta http-equiv="Content-Script-Type" content="text/javascript">
