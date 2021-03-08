@@ -12,7 +12,7 @@
   - lblmusicTitle1 - 曲名(1行目)
   - lblmusicTitle2 - 曲名(2行目)
 - lblWarning - 警告メッセージエリア
-- btnStart [[lbl.clickHere](obj-v0015-g_lblNameObj)] - スタートボタン
+- btnStart [[lbl.clickHere](obj-v0015-g_lblNameObj#ページタイトル)] - スタートボタン
   - scStart
 - btnReset - ローカルストレージのデータ消去ボタン
 - btnReload - リロードボタン
