@@ -4,6 +4,7 @@ Dancing☆Onigiri (CW Edition)で使用しているローカルストレージ�
 
 ## 作品別
 - キー：作品URL (http://...)  
+    - クエリの`scoreId`は無視されます。
 - 設定値
 
 |キー|設定値の例|補足|
