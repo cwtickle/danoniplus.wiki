@@ -5,6 +5,7 @@
 ```
 |frzColor=#00ffff,#6600ff,#ffff66,#ffff66$#ff00ff,#ff6600,#ffff66,#ffff66|
 |frzColor=#00ffff:#00ff00,#6600ff:#9900ff,#ffff66:#ffff99,#ffff66$#ff00ff,#ff6600,#ffff66,#ffff66|
+|frzColor2=#00ffff,#6666ff,#ffffcc,#ffffcc$#ff00ff,#ff6600,#ffff66,#ffff66|
 ```
 ### 説明
 フリーズアロー色を指定します。指定の仕方は、「#ffffff」もしくは「0xffffff」の形式です。  
@@ -17,7 +18,7 @@ ParaFlaではこういう場合、基本的には矢印色変化を行う必要�
 
 また、ver12以降[コロン(:)区切りによるグラデーション](dos-c0001-gradation)に対応しています。 
 
-### 補足：省略時の色補完について
+### 補足1：省略時の色補完について
 ver13より、[defaultFrzColorUse](dos-h0063-defaultFrzColorUse) を`false`に設定した場合は下記のように色補完を行います。  
 デフォルトはこれまで通り、既定のフリーズアローセットから補完します。  
 
@@ -30,6 +31,11 @@ ver13より、[defaultFrzColorUse](dos-h0063-defaultFrzColorUse) を`false`に�
 |frzColor=,,#ffff33,#ffff99| -> #9999ff,#9999ff,#ffff33,#ffff99
 |frzColor=#66ffff,#8888ff|   -> #66ffff,#8888ff,#66ffff,#8888ff
 ```
+
+### 補足2：2譜面目以降の個別設定について
+- ver21より2譜面目以降の個別設定が行えるようになりました。  
+frzColor2, frzColor3, ... のように指定します。使い方はfrzColorと同じです。  
+未指定時はこれまで通り、frzColorの値が採用されます。
 
 ### 関連項目
 - [colorCdPaddingUse](dos-h0047-colorCdPaddingUse) [:pencil:](dos-h0047-colorCdPaddingUse/_edit) 初期矢印色/フリーズアロー色のゼロパディング有無設定
@@ -46,6 +52,7 @@ ver13より、[defaultFrzColorUse](dos-h0063-defaultFrzColorUse) を`false`に�
 
 |Version|変更内容|
 |----|----|
-|[v13.0.0](../releases/tag/v13.0.0)|省略時、setColorから色補完する仕様を追加|
-|[v12.0.0](../releases/tag/v12.0.0)|グラデーション記述に対応|
-|[v1.0.0](../releases/tag/v1.0.1)|初回実装|
+|[v21.0.0](../releases/tag/v21.0.0)|・2譜面目以降の個別設定に対応|
+|[v13.0.0](../releases/tag/v13.0.0)|・省略時、setColorから色補完する仕様を追加|
+|[v12.0.0](../releases/tag/v12.0.0)|・グラデーション記述に対応|
+|[v1.0.0](../releases/tag/v1.0.1)|・初回実装|
