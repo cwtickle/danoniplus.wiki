@@ -4,6 +4,7 @@
 ```
 |frzShadowColor=Default$Default$Default$Default$Default|
 |frzShadowColor=#ffcccc:#ffffff@radial-gradient,#9999ff$...|
+|frzShadowColor2=#666666|
 ```
 ### 説明
 フリーズアローの矢印内側の塗りつぶし色に関する設定です。  
@@ -27,4 +28,5 @@
 
 |Version|変更内容|
 |----|----|
-|[v13.0.0](../releases/tag/v13.0.0)|初回実装|
+|[v21.0.0](../releases/tag/v21.0.0)|・2譜面目以降の個別設定に対応|
+|[v13.0.0](../releases/tag/v13.0.0)|・初回実装|
