@@ -3,6 +3,22 @@
 - 最新の情報は[Release](../../releases)をご覧ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
+## ⭐ v21
+- 初期矢印・フリーズアロー色(setColor/frzColor)の**譜面別設定**実装
+- 譜面分割＆譜面番号固定時、個別の譜面ファイル内に  
+setColor/frzColor/setShadowColor/frzShadowColorの記述があれば、その値を採用するよう変更
+- **譜面セレクター表示時**のショートカットキー実装
+- 矢印・フリーズアローモーションの20以上のキー対応
+- キーコンフィグ画面の影矢印部分がColorTypeの変化に対応するよう変更
+
+### 💡 Feature Updates
+- [**v21.0.0**](../releases/tag/v21.0.0)
+
+### 📔 Documentation
+- [ゲーム内で使用できるショートカット](Shortcut)
+- 譜面ヘッダー仕様 ( [setColor](dos-h0003-setColor) / [frzColor](dos-h0004-frzColor) / [setShadowColor](dos-h0041-setShadowColor) / [frzShadowColor](dos-h0062-frzShadowColor) )
+- 譜面エフェクト仕様 ( [矢印・フリーズアローモーション](dos-e0005-motionData) )
+
 ## ⭐ v20
 - ボタン処理を**画面移動系とそれ以外**に分離
 - ボタンの割り込み処理を本体処理より前に挿入できるよう変更
