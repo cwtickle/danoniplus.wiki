@@ -46,6 +46,20 @@
 |<kbd>Enter</kbd>|次の画面へ|
 |<kbd>Tab</kbd>|設定画面（Display）へ|
 
+### 設定 - 譜面セレクター
+<img src="https://user-images.githubusercontent.com/44026291/110326834-887a6000-805c-11eb-807e-96d5e8f4eba7.png" width="70%">
+
+|対応キー|操作|
+|----|----|
+|<kbd>D</kbd>|Difficulty (右回り)|
+|<kbd>Shift</kbd>+<kbd>D</kbd>|Difficulty (左回り)|
+|<kbd>↑</kbd>|前の譜面へ|
+|<kbd>↓</kbd>|次の譜面へ|
+|<kbd>R</kbd>|譜面ランダム選択|
+|<kbd>Enter</kbd>|譜面セレクターを閉じる|
+|<kbd>Escape</kbd>|前の画面へ<br>(もしくは<kbd>Shift</kbd>+<kbd>Tab</kbd>)|
+|<kbd>Space</kbd>|キーコンフィグ画面へ|
+|<kbd>Tab</kbd>|設定画面（Display）へ|
 
 ## Display Settings / 画面の見え方
 <img src="https://user-images.githubusercontent.com/44026291/107326981-b61cc980-6aef-11eb-9371-2e8330523e4e.png" width="70%">
@@ -116,6 +130,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v21.0.0](../releases/tag/v21.0.0)|・譜面セレクターに関するショートカットキー割り当てを追加|
 |[v20.4.0](../releases/tag/v20.4.0)|・タイトル画面、ロード画面のショートカットキー割り当てを追加|
 |[v20.2.0](../releases/tag/v20.2.0)|・MacOS/iPadに合わせてショートカットキーを一部変更|
 |[v20.1.2](../releases/tag/v20.1.2)|・Adjustmentのショートカットキーにテンキーを割り当て|
