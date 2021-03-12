@@ -2,6 +2,30 @@
 - 最新の情報は[Release](../../releases)をご覧ください。
 - 更新情報の概要については[更新情報(UpdateInfo)](UpdateInfo)もご覧ください。
 
+## ⭐ v20 -> v21
+ReleasesのFiles Changedの項目を参照してください。 
+
+### 1. 一部関数の見直し
+- 一部関数について廃止もしくは引数の見直しを行っています。
+
+|関数|変更内容|
+|----|----|
+|resetCursor|引数カット|
+|resetCursorMain|廃止|
+|resetCursorReplaced|廃止|
+|resetCursorALL|廃止|
+|setKeyConfigCursor|引数カット|
+
+#### 🛠 修正事項
+- カスタムJs等で利用している場合は注意してください。
+
+### 2. danoni_legacy_function.js へ移動した関数について
+- 現行ソースで未使用の以下の関数を「danoni_legacy_function.js」へ移動しました。  
+対象：checkArrayVal, getStrLength, paddingLeft, createDivCustomLabel  
+
+#### 🛠 修正事項
+- 今後も利用する場合は、lib/danoni_legacy_function.js をサーバーへアップロードしてください。
+
 ## ⭐ v19 -> v20
 ReleasesのFiles Changedの項目を参照してください。 
 
