@@ -50,6 +50,7 @@
 5. キーコンフィグ画面表示
     - keyConfigInit ()
       - getKeyConfigColor (_j, _colorPos)
+
       - searchPattern (_tempPtn, _sign, _transKeyUse, _keyCheck)
 6. [プレイ開始前設定](dsp-m0006-loadingScoreInit)
     - loadMusic ()
@@ -84,10 +85,11 @@
 ## 画面定義関数（補助）
 - [**loadDos** (_afterFunc, _scoreId, _cyclicFlg)](fnc-c0011-loadDos) [:pencil:](fnc-c0011-loadDos/_edit)
 - **reloadDos** (_scoreId)
+- copySetColor(_baseObj, _scoreId)
 - [makeWarningWindow (_text)](fnc-c0013-makeWarningWindow) [:pencil:](fnc-c0013-makeWarningWindow/_edit)
 - [makeInfoWindow (_text, _animationName)](fnc-c0012-makeInfoWindow) [:pencil:](fnc-c0012-makeInfoWindow/_edit)
   - setWindowStyle (_lbl, _bkColor, _textColor, _align)
-- [**setShortcutEvent** (_displayName, _func)](fnc-c0035-setShortcutEvent) [:pencil:](fnc-c0035-setShortcutEvent/_edit)
+- [**setShortcutEvent** (_displayName, _func, _displayFlg)](fnc-c0035-setShortcutEvent) [:pencil:](fnc-c0035-setShortcutEvent/_edit)
   - [createScTextCommon (_displayName)](fnc-c0034-createScTextCommon) [:pencil:](fnc-c0034-createScTextCommon/_edit)
     - [**createScText** (_obj, _settingLabel, { displayName, dfLabel, targetLabel, x })](fnc-c0008-createScText) [:pencil:](fnc-c0008-createScText/_edit)
   - [**commonKeyDown** (_evt, _displayName, _func)](fnc-c0007-commonKeyDown) [:pencil:](fnc-c0007-commonKeyDown/_edit)
@@ -103,22 +105,19 @@
 - transCode (_setKey)
 - blockCode (_setKey)
 - [**openLink** (_url)](fnc-c0018-openLink) [:pencil:](fnc-c0018-openLink/_edit)
+- **splitLF** (_str)
 - [**setVal** (_checkStr, _default, _type)](fnc-c0001-setVal) [:pencil:](fnc-c0001-setVal/_edit)
-- checkArrayVal (_checkArray, _type, _minLength) -> 未使用のためv20以降非推奨
 - [**$id** (_id)](fnc-c0014-id) [:pencil:](fnc-c0014-id/_edit)
 - [toCapitalize (_str)](fnc-c0015-toCapitalize) [:pencil:](fnc-c0015-toCapitalize/_edit)
 - [roundZero (_num, _init = 0)](fnc-c0016-roundZero) [:pencil:](fnc-c0016-roundZero/_edit)
 - [preloadFile (_as, _href, _type, _crossOrigin)](fnc-c0019-preloadFile) [:pencil:](fnc-c0019-preloadFile/_edit)
 - [importCssFile (_href)](fnc-c0020-importCssFile) [:pencil:](fnc-c0020-importCssFile/_edit)
 - [getBasicFont (_priorityFont)](fnc-c0029-getBasicFont) [:pencil:](fnc-c0029-getBasicFont/_edit)
-- getStrLength (_str) -> 未使用のためv20以降非推奨
 - [**getFontSize** (_str, _maxWidth, _font, _maxFontsize)](fnc-c0009-getFontSize) [:pencil:](fnc-c0009-getFontSize/_edit)
     - getStrWidth (_str, _fontsize, _font)
-- paddingLeft (_str, _length, _chr) -> [String.padStart()](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Global_Objects/String/padStart) に集約、廃止予定
 - [copyTextToClipboard (_textVal)](fnc-c0028-copyTextToClipboard) [:pencil:](fnc-c0028-copyTextToClipboard/_edit)
 - createDiv (_id, _x, _y, _width, _height)
 - [**createDivCss2Label** (_id, {x, y, w, h, siz, align, ...rest}, ..._classes)](fnc-c0002-createDivCss2Label) [:pencil:](fnc-c0002-createDivCss2Label/_edit)
-- createDivCustomLabel (_id, _x, _y, _width, _height, _color, _text, _font) -> 未使用のためv20以降非推奨
 - createImg (_id, _imgPath, _x, _y, _width, _height)
 - [**createColorObject2** (_id, {x, y, w, h, rotate, styleName, ...rest}, ..._classes)](fnc-c0003-createColorObject2) [:pencil:](fnc-c0003-createColorObject2/_edit)
 - **createSprite** (_parentObjName, _newObjName, _x, _y, _width, _height, _options)
@@ -164,13 +163,15 @@
 - drawMainSpriteData (_frame, _depthName)
 - getSpriteJumpFrame (_frames)
 - drawTitleResultMotion (_spriteName)
+- changeSetColor()
 
 ### タイトル画面
 - **dosConvert** (_dos)
 - getMusicNameSimple (_musicName)
 - getMusicNameMultiLine (_musicName)
 - **headerConvert** (_dosObj)
-  - setColorList (_data, _colorInit, _colorInitLength,  
+- resetBaseColorList (_baseObj, _dosObj, { scoreId })
+- setColorList (_data, _colorInit, _colorInitLength,  
 { _defaultColorgrd, _colorCdPaddingUse, _defaultFrzColorUse, _objType, _shadowFlg})
 - getGaugeSetting (_dosObj, _name, _headerObj)
   - setGaugeDetails (gaugeData)
@@ -185,15 +186,18 @@
 - createOptionWindow (_sprite)
   - resetDifWindow ()
   - makeDifList (_difList, _difCover, _targetKey)
-  - nextDifficulty (_scrollNum, _resetFlg)
+  - nextDifficulty (_scrollNum)
+  - makeDifBtn (_scrollNum)
+  - createDifWindow (_key)
   - createScoreDetail (_name, _graphUseFlg)
   - setScoreDetail ()
   - getScoreBaseData(_scoreId)
   - drawSpeedGraph (_scoreId)
   - drawDensityGraph (_scoreId)
-  - makeScoreDatailLabel (_name, _label, _value, _pos, _labelname)
   - drawBaseLine (_context, _resolution)
   - drawLine (_context, _y, _lineType, _fixed)
+  - updateScoreDetailLabel(_name, _label, _value, _pos, _labelname)
+  - makeDifInfoLabels (_scoreId)
   - makeDifInfo (_scoreId)
   - setReverse (_btn)
   - setReverseView (_btn)
@@ -210,7 +214,7 @@
 - makeDisabledLabel (_id, _heightPos, _defaultStr)
 - **getKeyCtrl** (_localStorage, _extraKeyName)
 - makeSettingLblCssButton (_id, _name, _heightPos, _func, { x, y, w, h, siz, cxtFunc, ...rest })
-- makeDifLblCssButton (_id, _name, _heightPos, _func, { x, w })
+- makeDifLblCssButton (_id, _name, _heightPos, _func, { x, w, btnStyle })
 - makeMiniCssButton (_id, _directionFlg, _heightPos, _func, { dx, dy, dw, dh, dsiz })
 
 ### 設定画面（Display）
@@ -220,15 +224,13 @@
 - interlockingButton (_headerObj, _name, _current, _next, _buttonFlg)
 
 ### キーコンフィグ画面
+- getKeyConfigColor (_j, _colorPos)
+- searchNextCursor (_pos)
 - setConfigType (_scrollNum)
 - setColorType (_scrollNum)
-- getKeyConfigColor (_j, _colorPos)
+- setKeyConfigCursor ()
+- resetCursor (_resetPos, _resetCursorFlg)
 - searchPattern (_tempPtn, _sign, _transKeyUse, _keyCheck)
-- resetCursor (_width, _divideCnt, _keyCtrlPtn, _resetCursorFlg, _resetPos)
-- setKeyConfigCursor (_width, _divideCnt, _keyCtrlPtn, _keyNum)
-- resetCursorMain (_width, _divideCnt, _keyCtrlPtn, _resetCursorFlg)
-- resetCursorReplaced (_width, _divideCnt, _keyCtrlPtn, _resetCursorFlg)
-- resetCursorALL (_width, _divideCnt, _keyCtrlPtn, _resetCursorFlg)
 - removeClassList (_j, _k)
 
 ### ロード画面
