@@ -15,6 +15,7 @@
 |----|----|
 |<kbd>D</kbd>|Difficulty (右回り)|
 |<kbd>Shift</kbd>+<kbd>D</kbd>|Difficulty (左回り)|
+|<kbd>L</kbd>|譜面セレクターを表示 ※対応時のみ|
 |<kbd>→</kbd>|Speed (右回り、0.25x刻み)|
 |<kbd>←</kbd>|Speed (左回り、0.25x刻み)|
 |<kbd>Shift</kbd>+<kbd>→</kbd>|Speed (右回り、1x刻み)|
