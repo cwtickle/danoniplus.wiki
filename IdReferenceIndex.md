@@ -120,11 +120,6 @@
     - lnkVolumeR
     - lnkVolumeL
     - scVolume
-  - difList - 譜面選択用セレクター(右側)
-    - dif*N*
-  - difCover - 譜面選択用セレクター(左側)
-    - difRandom
-    - keyFilter
   - scoreDetail - 譜面詳細エリア
     - lnkScoreDetail
       - scScoreDetail
@@ -157,6 +152,14 @@
       - dataArrowInfo2
       - lnkDifInfo [[lbl.s_print](obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
         - scDifInfo
+  - difList - 譜面選択用セレクター(右側)
+    - dif*N*
+  - difCover - 譜面選択用セレクター(左側)
+    - difRandom
+    - keyFilter
+    - keyFilter*N*
+  - btnDifU
+  - btnDifD
 - btnBack [[lbl.b_back](obj-v0015-g_lblNameObj#画面移動系ボタン)]
   - scBack
 - btnKeyConfig [[lbl.b_keyConfig](obj-v0015-g_lblNameObj#画面移動系ボタン)]
