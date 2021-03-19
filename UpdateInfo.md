@@ -10,13 +10,17 @@ setColor/frzColor/setShadowColor/frzShadowColorの記述があれば、その値
 - **譜面セレクター表示時**のショートカットキー実装
 - 矢印・フリーズアローモーションの20以上のキー対応
 - キーコンフィグ画面の影矢印部分がColorTypeの変化に対応するよう変更
+- **譜面毎にカスタムゲージ設定**が行えるように変更 
+- 譜面別のゲージ設定（譜面ヘッダー）について、**譜面毎の分割記法**に対応
+- カスタムゲージについて、ライフ制ゲージ/ノルマ制ゲージ/共通設定ファイルで  
+指定のリストを設定できるよう変更
 
 ### 💡 Feature Updates
-- [**v21.0.0**](../releases/tag/v21.0.0)
+- [**v21.1.0**](../releases/tag/v21.1.0) / [**v21.0.0**](../releases/tag/v21.0.0)
 
 ### 📔 Documentation
 - [ゲーム内で使用できるショートカット](Shortcut)
-- 譜面ヘッダー仕様 ( [setColor](dos-h0003-setColor) / [frzColor](dos-h0004-frzColor) / [setShadowColor](dos-h0041-setShadowColor) / [frzShadowColor](dos-h0062-frzShadowColor) )
+- 譜面ヘッダー仕様 ( [customGauge](dos-h0053-customGauge) / [gaugeX](dos-h0022-gaugeX) / [setColor](dos-h0003-setColor) / [frzColor](dos-h0004-frzColor) / [setShadowColor](dos-h0041-setShadowColor) / [frzShadowColor](dos-h0062-frzShadowColor) )
 - 譜面エフェクト仕様 ( [矢印・フリーズアローモーション](dos-e0005-motionData) )
 
 ## ⭐ v20
