@@ -8,7 +8,7 @@ ParaFla版をベースとしているため、ほとんどの項目はそのま�
 
 ## 🎶 楽曲・譜面情報
 - [**musicTitle**](dos-h0001-musicTitle) (*, ★) [:pencil:](dos-h0001-musicTitle/_edit) 楽曲／楽曲クレジット
-- [**difData**](dos-h0002-difData) (*, ★, ◇) [:pencil:](dos-h0002-difData/_edit) 譜面情報 
+- [**difData**](dos-h0002-difData) (★, ◇) [:pencil:](dos-h0002-difData/_edit) 譜面情報 
 - [**musicUrl**](dos-h0011-musicUrl) (*) [:pencil:](dos-h0011-musicUrl/_edit) 楽曲ファイル名
 - [musicNo](dos-h0012-musicNo) (◇) [:pencil:](dos-h0012-musicNo/_edit) 楽曲ファイルと譜面の対応付け
 - [musicFolder](dos-h0013-musicFolder) [:pencil:](dos-h0013-musicFolder/_edit) 楽曲ファイルの格納先
@@ -43,8 +43,8 @@ ParaFla版をベースとしているため、ほとんどの項目はそのま�
 
 ## ⏯ プレイ時の初期設定
 ### 矢印・フリーズアロー色の設定
-- [**setColor**](dos-h0003-setColor) (*, ★, ◆) [:pencil:](dos-h0003-setColor/_edit) 矢印色
-- [**frzColor**](dos-h0004-frzColor) (*, ★, ◆) [:pencil:](dos-h0004-frzColor/_edit) フリーズアロー色
+- [**setColor**](dos-h0003-setColor) (★, ◆) [:pencil:](dos-h0003-setColor/_edit) 矢印色
+- [**frzColor**](dos-h0004-frzColor) (★, ◆) [:pencil:](dos-h0004-frzColor/_edit) フリーズアロー色
 - [setShadowColor](dos-h0041-setShadowColor) (◆) [:pencil:](dos-h0041-setShadowColor/_edit) 矢印の内側を塗りつぶす設定および色の設定
 - [frzShadowColor](dos-h0062-frzShadowColor) (◆) [:pencil:](dos-h0062-frzShadowColor/_edit) フリーズアローの矢印内側を塗りつぶす設定および色の設定
 - [**defaultColorgrd**](dos-h0061-defaultColorgrd) [:pencil:](dos-h0061-defaultColorgrd/_edit) 自動グラデーション設定
