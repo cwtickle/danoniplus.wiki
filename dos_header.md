@@ -3,23 +3,23 @@ ParaFla版をベースとしているため、ほとんどの項目はそのま�
 また区切り文字として"|"を使用していますが、"&"も一応使えます。  
 注意点は[ParaFlaユーザ向け使い方](https://github.com/cwtickle/danoniplus/wiki/forParaFlaUser)もご覧ください。  
 
-必須項目には(*)、ParaFlaソースとの共用項目には(★)をつけています。  
+(*)必須項目 / (★)ParaFlaソースとの共用項目 / (◇)譜面別設定可 / (◆)譜面別設定＆分割書式可  
 また使用頻度が高かったり、要所で使う可能性のあるものは太字にしています。  
 
 ## 🎶 楽曲・譜面情報
 - [**musicTitle**](dos-h0001-musicTitle) (*, ★) [:pencil:](dos-h0001-musicTitle/_edit) 楽曲／楽曲クレジット
 - [**difData**](dos-h0002-difData) (*, ★) [:pencil:](dos-h0002-difData/_edit) 譜面情報 
 - [**musicUrl**](dos-h0011-musicUrl) (*) [:pencil:](dos-h0011-musicUrl/_edit) 楽曲ファイル名
-- [musicNo](dos-h0012-musicNo) [:pencil:](dos-h0012-musicNo/_edit) 楽曲ファイルと譜面の対応付け
+- [musicNo](dos-h0012-musicNo) (◇) [:pencil:](dos-h0012-musicNo/_edit) 楽曲ファイルと譜面の対応付け
 - [musicFolder](dos-h0013-musicFolder) [:pencil:](dos-h0013-musicFolder/_edit) 楽曲ファイルの格納先
-- [dummyId](dos-h0042-dummyId) [:pencil:](dos-h0042-dummyId/_edit) ダミー譜面の指定
+- [dummyId](dos-h0042-dummyId) (◇) [:pencil:](dos-h0042-dummyId/_edit) ダミー譜面の指定
 
 ## ⏳ プレイ時間制御・譜面位置調整
-- [startFrame](dos-h0005-startFrame) (★) [:pencil:](dos-h0005-startFrame/_edit) プレイ開始フレーム数
+- [startFrame](dos-h0005-startFrame) (★,◇) [:pencil:](dos-h0005-startFrame/_edit) プレイ開始フレーム数
 - [blankFrame](dos-h0006-blankFrame) [:pencil:](dos-h0006-blankFrame/_edit) 曲開始までの空白フレーム数
-- [**endFrame**](dos-h0007-endFrame) [:pencil:](dos-h0007-endFrame/_edit) プレイ終了フレーム数
-- [**fadeFrame**](dos-h0008-fadeFrame) [:pencil:](dos-h0008-fadeFrame/_edit) フェードアウト開始フレーム数
-- [**adjustment**](dos-h0009-adjustment) [:pencil:](dos-h0009-adjustment/_edit) 譜面位置の初期調整
+- [**endFrame**](dos-h0007-endFrame) (◇) [:pencil:](dos-h0007-endFrame/_edit) プレイ終了フレーム数
+- [**fadeFrame**](dos-h0008-fadeFrame) (◇) [:pencil:](dos-h0008-fadeFrame/_edit) フェードアウト開始フレーム数
+- [**adjustment**](dos-h0009-adjustment) (◇) [:pencil:](dos-h0009-adjustment/_edit) 譜面位置の初期調整
 - [**playbackRate**](dos-h0010-playbackRate) [:pencil:](dos-h0010-playbackRate/_edit) 楽曲再生速度（主にテストプレイ用）
 
 ## 🛠 設定時の初期設定
@@ -33,20 +33,20 @@ ParaFla版をベースとしているため、ほとんどの項目はそのま�
    - stepZoneUse, judgmentUse, fastSlowUse, ... etc
 - [displayChainOFF](dos-h0064-displayChainOFF) [:pencil:](dos-h0064-displayChainOFF/_edit) Display項目の連動OFF設定
    - backgroundChainOFF, arrowEffectChainOFF, specialChainOFF, ... etc
-- [transKeyUse](dos-h0024-transKeyUse) [:pencil:](dos-h0024-transKeyUse/_edit) 別キーモードの利用有無
+- [transKeyUse](dos-h0024-transKeyUse) (◇) [:pencil:](dos-h0024-transKeyUse/_edit) 別キーモードの利用有無
 - [**customFont**](dos-h0020-customFont) [:pencil:](dos-h0020-customFont/_edit) 画面全般のフォント
-- [**customGauge**](dos-h0053-customGauge) [:pencil:](dos-h0053-customGauge/_edit) カスタムゲージ設定
-- [**gaugeX**](dos-h0022-gaugeX) [:pencil:](dos-h0022-gaugeX/_edit) ゲージ設定の詳細
+- [**customGauge**](dos-h0053-customGauge) (◆) [:pencil:](dos-h0053-customGauge/_edit) カスタムゲージ設定
+- [**gaugeX**](dos-h0022-gaugeX) (◆) [:pencil:](dos-h0022-gaugeX/_edit) ゲージ設定の詳細
    - gaugeEasy, gaugeHard, gaugeLight, ... etc
 - [colorDataType](dos-h0046-colorDataType) [:pencil:](dos-h0046-colorDataType/_edit) 色変化の過去互換設定
 - [colorCdPaddingUse](dos-h0047-colorCdPaddingUse) [:pencil:](dos-h0047-colorCdPaddingUse/_edit) 初期矢印色/フリーズアロー色のゼロパディング有無設定
 
 ## ⏯ プレイ時の初期設定
 ### 矢印・フリーズアロー色の設定
-- [**setColor**](dos-h0003-setColor) (*, ★) [:pencil:](dos-h0003-setColor/_edit) 矢印色
-- [**frzColor**](dos-h0004-frzColor) (*, ★) [:pencil:](dos-h0004-frzColor/_edit) フリーズアロー色
-- [setShadowColor](dos-h0041-setShadowColor) [:pencil:](dos-h0041-setShadowColor/_edit) 矢印の内側を塗りつぶす設定および色の設定
-- [frzShadowColor](dos-h0062-frzShadowColor) [:pencil:](dos-h0062-frzShadowColor/_edit) フリーズアローの矢印内側を塗りつぶす設定および色の設定
+- [**setColor**](dos-h0003-setColor) (*, ★, ◆) [:pencil:](dos-h0003-setColor/_edit) 矢印色
+- [**frzColor**](dos-h0004-frzColor) (*, ★, ◆) [:pencil:](dos-h0004-frzColor/_edit) フリーズアロー色
+- [setShadowColor](dos-h0041-setShadowColor) (◆) [:pencil:](dos-h0041-setShadowColor/_edit) 矢印の内側を塗りつぶす設定および色の設定
+- [frzShadowColor](dos-h0062-frzShadowColor) (◆) [:pencil:](dos-h0062-frzShadowColor/_edit) フリーズアローの矢印内側を塗りつぶす設定および色の設定
 - [**defaultColorgrd**](dos-h0061-defaultColorgrd) [:pencil:](dos-h0061-defaultColorgrd/_edit) 自動グラデーション設定
 - [defaultFrzColorUse](dos-h0063-defaultFrzColorUse) [:pencil:](dos-h0063-defaultFrzColorUse/_edit) フリーズアロー初期色(frzColor)が未指定時の適用方法
 
