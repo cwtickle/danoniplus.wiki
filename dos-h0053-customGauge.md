@@ -3,6 +3,7 @@
 ### 使い方
 ```
 |customGauge=Original::F,Normal::V,Escape::V|
+|customGauge2=Original::F,Normal::V,Escape::V,SuddenDeath::F|
 
 |gaugeOriginal=x,4,60,25$x,3,20,25|
 |gaugeNormal=50,70,1,25$x,3,25,25|
@@ -44,7 +45,7 @@ const g_presetGaugeCustom = {
 ```
 
 ### 関連項目
-- [**difData**](dos-h0002-difData) (*, ★) [:pencil:](dos-h0002-difData/_edit) 譜面情報 
+- [**difData**](dos-h0002-difData) (★) [:pencil:](dos-h0002-difData/_edit) 譜面情報 
 - [**gaugeX**](dos-h0022-gaugeX) [:pencil:](dos-h0022-gaugeX/_edit) ゲージ設定の詳細
 - [maxLifeVal](dos-h0045-maxLifeVal) [:pencil:](dos-h0045-maxLifeVal/_edit) ライフの上限値
 - [frzStartjdgUse](dos-h0037-frzStartjdgUse) [:pencil:](dos-h0037-frzStartjdgUse/_edit) フリーズアロー開始判定の設定有無
@@ -54,4 +55,5 @@ const g_presetGaugeCustom = {
 
 |Version|変更内容|
 |----|----|
-|[v9.4.0](../releases/tag/v9.4.0)|初回実装|
+|[v21.1.0](../releases/tag/v21.1.0)|・2譜面目以降の個別設定に対応|
+|[v9.4.0](../releases/tag/v9.4.0)|・初回実装|
