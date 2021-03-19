@@ -102,6 +102,7 @@
 - getNumAttr (_baseObj, _attrkey)
 - [**hasVal** (_data)](fnc-c0017-hasVal) [:pencil:](fnc-c0017-hasVal/_edit)
 - [**listMatching** (_str, _list, { prefix, suffix })](fnc-c0006-listMatching) [:pencil:](fnc-c0006-listMatching/_edit)
+- **fuzzyListMatching** (_str, _headerList, _footerList)
 - transCode (_setKey)
 - blockCode (_setKey)
 - [**openLink** (_url)](fnc-c0018-openLink) [:pencil:](fnc-c0018-openLink/_edit)
@@ -173,8 +174,11 @@
 - resetBaseColorList (_baseObj, _dosObj, { scoreId })
 - setColorList (_data, _colorInit, _colorInitLength,  
 { _defaultColorgrd, _colorCdPaddingUse, _defaultFrzColorUse, _objType, _shadowFlg})
-- getGaugeSetting (_dosObj, _name, _headerObj)
-  - setGaugeDetails (gaugeData)
+- addGaugeFulls (_obj)
+- resetCustomGauge (_dosObj, { scoreId }
+- getGaugeSetting (_dosObj, _name, _difLength, { scoreId })
+  - setGaugeDetails (_scoreId, _gaugeDetails)
+  - getGaugeDetailList (_scoreId, _defaultGaugeList)
 - **keysConvert** (_dosObj)
   - existParam (_data, _paramName)
   - newKeySingleParam (_key, _name, _type)
