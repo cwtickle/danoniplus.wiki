@@ -3,7 +3,7 @@ ParaFla版をベースとしているため、ほとんどの項目はそのま�
 また区切り文字として"|"を使用していますが、"&"も一応使えます。  
 注意点は[ParaFlaユーザ向け使い方](https://github.com/cwtickle/danoniplus/wiki/forParaFlaUser)もご覧ください。  
 
-(*)必須項目 / (★)ParaFlaソースとの共用項目 / (◇)譜面別設定可 / (◆)譜面別設定＆分割書式可  
+(*)必須項目 / (★)ParaFlaソースとの共用項目 / (◇)譜面別設定可 / (◆)譜面別分割書式可  
 また使用頻度が高かったり、要所で使う可能性のあるものは太字にしています。  
 
 ## 🎶 楽曲・譜面情報
@@ -36,7 +36,7 @@ ParaFla版をベースとしているため、ほとんどの項目はそのま�
 - [transKeyUse](dos-h0024-transKeyUse) (◇) [:pencil:](dos-h0024-transKeyUse/_edit) 別キーモードの利用有無
 - [**customFont**](dos-h0020-customFont) [:pencil:](dos-h0020-customFont/_edit) 画面全般のフォント
 - [**customGauge**](dos-h0053-customGauge) (◆) [:pencil:](dos-h0053-customGauge/_edit) カスタムゲージ設定
-- [**gaugeX**](dos-h0022-gaugeX) (◆) [:pencil:](dos-h0022-gaugeX/_edit) ゲージ設定の詳細
+- [**gaugeX**](dos-h0022-gaugeX) (◇, ◆) [:pencil:](dos-h0022-gaugeX/_edit) ゲージ設定の詳細
    - gaugeEasy, gaugeHard, gaugeLight, ... etc
 - [colorDataType](dos-h0046-colorDataType) [:pencil:](dos-h0046-colorDataType/_edit) 色変化の過去互換設定
 - [colorCdPaddingUse](dos-h0047-colorCdPaddingUse) [:pencil:](dos-h0047-colorCdPaddingUse/_edit) 初期矢印色/フリーズアロー色のゼロパディング有無設定
