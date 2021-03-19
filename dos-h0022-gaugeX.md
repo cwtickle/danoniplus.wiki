@@ -3,7 +3,11 @@
 
 ### 使い方
 ```
-|gaugeEasy=70,2,5,40$70,5,7,30|
+|gaugeEasy=70,2,5,40$70,5,7,30| // 2譜面分をまとめて記述
+|gaugeHard=x,1,50,100|  // 全譜面共通の設定
+
+|gaugeExHard=x,1,70,100| // 1譜面目
+|gaugeExHard2=x,1,80,100| // 2譜面目
 ```
 ### 説明
 ゲージパラメータの設定を記述します。 
@@ -68,7 +72,7 @@ Original, Light, Heavy, NoRecoveryゲージの設定です。
 |NoRecovery|-|0|50|100%|
 
 ### 関連項目
-- [**difData**](dos-h0002-difData) (*, ★) [:pencil:](dos-h0002-difData/_edit) 譜面情報 
+- [**difData**](dos-h0002-difData) (★) [:pencil:](dos-h0002-difData/_edit) 譜面情報 
 - [customGauge](dos-h0053-customGauge) [:pencil:](dos-h0053-customGauge/_edit) カスタムゲージ設定
 - [maxLifeVal](dos-h0045-maxLifeVal) [:pencil:](dos-h0045-maxLifeVal/_edit) ライフの上限値
 - [frzStartjdgUse](dos-h0037-frzStartjdgUse) [:pencil:](dos-h0037-frzStartjdgUse/_edit) フリーズアロー開始判定の設定有無
@@ -78,6 +82,7 @@ Original, Light, Heavy, NoRecoveryゲージの設定です。
 
 |Version|変更内容|
 |----|----|
+|[v21.1.0](../releases/tag/v21.1.0)|・2譜面目以降の分割書式に対応|
 |[v19.0.0](../releases/tag/v19.0.0)|・2譜面目以降が未指定の場合、1譜面目の設定で補完する設定を追加|
 |[v18.6.0](../releases/tag/v18.6.0)|・gaugeHeavy (ライフ制ゲージ)を実装|
 |[v9.4.0](../releases/tag/v9.4.0)|・gaugeXXXを実装（XXXは任意のカスタムゲージ名）|
