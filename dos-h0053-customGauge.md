@@ -4,6 +4,9 @@
 ```
 |customGauge=Original::F,Normal::V,Escape::V|
 |customGauge2=Original::F,Normal::V,Escape::V,SuddenDeath::F|
+|customGauge3=customDefault| // 共通設定ファイルより g_presetGaugeList に設定されたリストを継承
+|customGauge4=survival|      // ライフ制ゲージの設定を継承
+|customGauge5=border|        // ノルマ制ゲージの設定を継承
 
 |gaugeOriginal=x,4,60,25$x,3,20,25|
 |gaugeNormal=50,70,1,25$x,3,25,25|
@@ -18,6 +21,15 @@
 「V」なら矢印数により変動します。  
 - ライフ制/ノルマ制の区別は各個別のゲージ設定([gaugeX](dos-h0022-gaugeX))にて行います。  
 このため、ノルマ制ながら回復/ダメージ量は固定にするといった設定が可能になります。  
+
+#### 特殊な指定方法
+- 既存のゲージ設定リストを継承する設定が可能です。
+
+|設定名|継承先のリスト|
+|----|----|
+|survival|ライフ制ゲージ<br>[`Original`, `Heavy`, `NoRecovery`, `SuddenDeath`, `Practice`, `Light`]|
+|border|ノルマ制ゲージ<br>[`Normal`, `Hard`, `SuddenDeath`, `Easy`]|
+|customDefault|共通設定ファイルの g_presetGaugeList で定義されたリスト|
 
 ### 補足
 - カスタムゲージを指定した場合は [gaugeX](dos-h0022-gaugeX) の指定 もしくは  
@@ -55,5 +67,5 @@ const g_presetGaugeCustom = {
 
 |Version|変更内容|
 |----|----|
-|[v21.1.0](../releases/tag/v21.1.0)|・2譜面目以降の個別設定に対応|
+|[v21.1.0](../releases/tag/v21.1.0)|・2譜面目以降の個別設定、既存リスト継承設定に対応|
 |[v9.4.0](../releases/tag/v9.4.0)|・初回実装|
