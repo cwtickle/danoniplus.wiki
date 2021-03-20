@@ -31,6 +31,7 @@ const g_shortcutObj = {
         ArrowRight: { id: `lnkSpeedRR` },
         ShiftLeft_ArrowLeft: { id: `lnkSpeedL` },
         ArrowLeft: { id: `lnkSpeedLL` },
+        KeyL: { id: `lnkDifficulty` },
 
         ShiftLeft_KeyM: { id: `lnkMotionL` },
         KeyM: { id: `lnkMotionR` },
@@ -67,6 +68,20 @@ const g_shortcutObj = {
         Escape: { id: `btnBack` },
         Space: { id: `btnKeyConfig` },
         Enter: { id: `btnPlay` },
+        ShiftLeft_Tab: { id: `btnBack` },
+        Tab: { id: `btnDisplay` },
+    },
+    difSelector: {
+        ShiftLeft_KeyD: { id: `lnkDifficultyL` },
+        KeyD: { id: `lnkDifficultyR` },
+        KeyR: { id: `difRandom` },
+        KeyL: { id: `lnkDifficulty` },
+        ArrowDown: { id: `btnDifD` },
+        ArrowUp: { id: `btnDifU` },
+
+        Escape: { id: `btnBack` },
+        Space: { id: `btnKeyConfig` },
+        Enter: { id: `lnkDifficulty` },
         ShiftLeft_Tab: { id: `btnBack` },
         Tab: { id: `btnDisplay` },
     },
@@ -131,6 +146,7 @@ const g_shortcutObj = {
 
 |Version|変更内容|
 |----|----|
+|[v21.0.0](../releases/tag/v21.0.0)|・譜面セレクター（子画面）のショートカットキーを割り当て|
 |[v20.4.0](../releases/tag/v20.4.0)|・タイトル画面のヘルプ、コメント画面開閉ボタンに対応するキーを割り当て<br>・loadingIos項目を追加(iOS系専用開始待ち画面)|
 |[v20.2.0](../releases/tag/v20.2.0)|・キーコンフィグ画面以外の戻るボタンにShift+Tabを追加で割り当て|
 |[v20.1.2](../releases/tag/v20.1.2)|・Adjustment設定にテンキーの「+」「-」を追加で割り当て|
