@@ -50,7 +50,6 @@
 5. キーコンフィグ画面表示
     - keyConfigInit ()
       - getKeyConfigColor (_j, _colorPos)
-
       - searchPattern (_tempPtn, _sign, _transKeyUse, _keyCheck)
 6. [プレイ開始前設定](dsp-m0006-loadingScoreInit)
     - loadMusic ()
