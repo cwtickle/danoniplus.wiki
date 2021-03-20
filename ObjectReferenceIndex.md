@@ -172,10 +172,10 @@
 - getMusicNameMultiLine (_musicName)
 - **headerConvert** (_dosObj)
 - resetBaseColorList (_baseObj, _dosObj, { scoreId })
-- setColorList (_data, _colorInit, _colorInitLength,  
+  - setColorList (_data, _colorInit, _colorInitLength,  
 { _defaultColorgrd, _colorCdPaddingUse, _defaultFrzColorUse, _objType, _shadowFlg})
 - addGaugeFulls (_obj)
-- resetCustomGauge (_dosObj, { scoreId }
+- resetCustomGauge (_dosObj, { scoreId })
 - getGaugeSetting (_dosObj, _name, _difLength, { scoreId })
   - setGaugeDetails (_scoreId, _gaugeDetails)
   - getGaugeDetailList (_scoreId, _defaultGaugeList)
