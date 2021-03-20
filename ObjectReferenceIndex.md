@@ -102,7 +102,7 @@
 - getNumAttr (_baseObj, _attrkey)
 - [**hasVal** (_data)](fnc-c0017-hasVal) [:pencil:](fnc-c0017-hasVal/_edit)
 - [**listMatching** (_str, _list, { prefix, suffix })](fnc-c0006-listMatching) [:pencil:](fnc-c0006-listMatching/_edit)
-- **fuzzyListMatching** (_str, _headerList, _footerList)
+- [**fuzzyListMatching** (_str, _headerList, _footerList)](fnc-c0039-fuzzyListMatching) [:pencil:](fnc-c0039-fuzzyMatching/_edit)
 - transCode (_setKey)
 - blockCode (_setKey)
 - [**openLink** (_url)](fnc-c0018-openLink) [:pencil:](fnc-c0018-openLink/_edit)
