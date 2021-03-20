@@ -28,6 +28,9 @@ if (listMatching(str, list, { suffix: `$` }){
 }
 ```
 
+### 関連項目
+- [fuzzyListMatching](fnc-c0039-fuzzyListMatching)
+
 ### 更新履歴
 
 |Version|変更内容|
