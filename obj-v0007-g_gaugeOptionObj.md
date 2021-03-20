@@ -71,9 +71,18 @@ const g_gaugeOptionObj = {
 - clearSurvival (array)
 - clearBorder (array)
 
+#### デフォルトゲージリスト
+- defaultList (array) ※survival, border
+- defaultPlusList (array) ※survival, border, customDefault
+
+#### ゲージ個別指定する設定値のリスト
+- customFulls (object)
+
 #### 各ゲージ個別設定（headerConvert, loadDos関数で呼び出すgetGaugeSetting関数で作成）
 ※いずれも[gaugeX](dos-h0022-gaugeX)の指定があった場合のみ作成。
+  
 - gaugeNormals
+  - lifeBorders, lifeRecoverys, lifeDamages, lifeInits (array)
 - gaugeEasys
 - gaugeHards
 - gaugeOriginals
