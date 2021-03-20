@@ -90,11 +90,11 @@ const g_gaugeOptionObj = {
 - gaugeHeavys
 - gaugeNoRecoverys
 
-### 補足：dmgSurvival, dmgBorderにおけるライフ最大値について
-- これらは初期起動時に仮指定されますが、  
-ライフ最大値については`headerConvert()`を通過しないとわかりません。
-- 仮指定時の文字として C_LFE_MAXLIFE (=`maxLife`) を割り当て、`headerConvert()`通過時に設定します。  
-このため、それ以後に上書きする場合は直接数字を入れるようにしてください。
+### 補足：dmgSurvival, dmgBorderにおけるライフ最大値仕様について
+- これらは初期起動時に仮指定されるが、  
+ライフ最大値については`headerConvert()`を通過しないとわからない。
+- 仮指定時の文字として C_LFE_MAXLIFE (=`maxLife`) を割り当て、`headerConvert()`通過時に設定。  
+本来は数字が入る箇所のため、カスタムで上書きする場合は直接数字を入れること。
 
 |Version|変更内容|
 |----|----|
