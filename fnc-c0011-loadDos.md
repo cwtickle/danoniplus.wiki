@@ -5,6 +5,7 @@
 - 譜面データ（もしくは譜面ファイル）を読み込み、[g_rootObj](obj-v0001-g_rootObj)を上書きする。
 - g_rootObjを上書きする際、データマージされると問題のある場合（例えば、譜面ファイルが複数あって、譜面番号が同じ場合）は
 一度譜面データをクリアしてから上書き処理を行う。
+- 再帰呼び出し時かつ譜面ファイル分割が有効な場合で、初期色設定もしくはゲージ個別設定が各個別の譜面ファイルに書かれていた場合、初期色設定とゲージ個別設定を再設定する処理を行う。
 
 ### 引数（括弧内はデフォルト値）
 
@@ -21,6 +22,9 @@
 - **loadDos**
   - [loadScript](fnc-c0010-loadScript)
   - reloadDos
+  - resetBaseColorList
+  - resetCustomGauge
+  - getGaugeSetting
 
 ### 使用例
 ```javascript
