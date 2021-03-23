@@ -37,6 +37,7 @@
 このタイミングで g_headerObj 及び g_keysObj が初期化される。
 10. CSSファイル内の背景情報を取得するために再描画を行う ( **initAfterDosLoaded** 関数 )
 11. スキンCSSファイル、プリロード指定したファイルを読み込む ( **initAfterDosLoaded** 関数 )
-12. customJsファイル、譜面情報取得のため譜面全データの読込 ( **loadCustomJs**, [**loadDos**](fnc-c0011-loadDos), **reloadDos** 関数 )
+12. customJsファイル、譜面情報取得のため譜面全データの読込 ( **loadCustomJs**, [**loadDos**](fnc-c0011-loadDos), **reloadDos** 関数 )  
+このタイミングで g_detailObj が初期化される。
 
 以上の処理が完了後、タイトル画面描画を行う ( **titleinit** 関数 )
