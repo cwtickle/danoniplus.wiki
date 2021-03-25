@@ -21,7 +21,7 @@ console.log(transFrameToTimer(7260)); // 2:01
 ```
 
 ### 補足
-- 端数フレーム数は切り捨てられます。
+- 端数フレーム数は切り捨てる。
 
 ### 関連項目
 - [transTimerToFrame](fnc-c0031-transTimerToFrame)
