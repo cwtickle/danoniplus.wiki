@@ -57,7 +57,7 @@
 |speedlock<br>(difDataの旧形式。初期速度)|:x:<br>(変換ツールあり)|:heavy_check_mark:|:heavy_minus_sign:|
 |setColor<br>(矢印色設定)|:heavy_check_mark:<br>(グラデーション指定可)|:heavy_check_mark:<br>(グラデーション指定不可)|:heavy_minus_sign:|
 |frzColor<br>(フリーズアロー色設定)|:heavy_check_mark:<br>(複数パターン可、グラデーション指定可)|:heavy_check_mark:<br>(1種類のみ, グラデーション指定不可)|:heavy_minus_sign:|
-|startFrame<br>(楽曲フェードイン開始フレーム)|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|
+|startFrame<br>(楽曲フェードイン開始フレーム)|:heavy_check_mark:<br>(譜面毎に設定可)|:heavy_check_mark:<br>(全譜面共通)|:heavy_minus_sign:|
 |fadeFrame<br>(楽曲フェードアウト開始フレーム)|:heavy_check_mark:|:x:|:heavy_minus_sign:|
 |endFrame<br>(楽曲終了フレーム)|:heavy_check_mark:|:x:|:heavy_minus_sign:|
 |musicUrl<br>(楽曲ファイルの名前)|:heavy_check_mark:|(ParaFla直指定)|:heavy_minus_sign:|
