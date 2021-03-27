@@ -88,7 +88,7 @@
 - copySetColor(_baseObj, _scoreId)
 - [makeWarningWindow (_text, _resetFlg)](fnc-c0013-makeWarningWindow) [:pencil:](fnc-c0013-makeWarningWindow/_edit)
 - [makeInfoWindow (_text, _animationName)](fnc-c0012-makeInfoWindow) [:pencil:](fnc-c0012-makeInfoWindow/_edit)
-  - setWindowStyle (_lbl, _bkColor, _textColor, _align)
+  - setWindowStyle (_text, _bkColor, _textColor, _align)
 - [**setShortcutEvent** (_displayName, _func, _displayFlg)](fnc-c0035-setShortcutEvent) [:pencil:](fnc-c0035-setShortcutEvent/_edit)
   - [createScTextCommon (_displayName)](fnc-c0034-createScTextCommon) [:pencil:](fnc-c0034-createScTextCommon/_edit)
     - [**createScText** (_obj, _settingLabel, { displayName, dfLabel, targetLabel, x })](fnc-c0008-createScText) [:pencil:](fnc-c0008-createScText/_edit)
