@@ -14,14 +14,15 @@ setColor/frzColor/setShadowColor/frzShadowColorの記述があれば、その値
 - ゲージ個別設定（譜面ヘッダー）について、**譜面毎の分割記法**に対応
 - カスタムゲージリストについて、ライフ制ゲージ/ノルマ制ゲージ/共通設定ファイルで  
 指定のリストを設定できるよう変更
+- 背景状況により明暗用のカラーセットを使用するよう変更
 
 ### 💡 Feature Updates
-- [**v21.1.0**](../releases/tag/v21.1.0) / [**v21.0.0**](../releases/tag/v21.0.0)
+- [**v21.2.0**](../releases/tag/v21.2.0) / [**v21.1.0**](../releases/tag/v21.1.0) / [**v21.0.0**](../releases/tag/v21.0.0)
 
 ### 📔 Documentation
 - [ゲーム内で使用できるショートカット](Shortcut)
-- [オブジェクト一覧](ObjectReferenceIndex) ( [g_shortcutObj](obj-v0017-g_shortcutObj) / [g_gaugeOptionObj](obj-v0007-g_gaugeOptionObj) / [fuzzyListMatching](fnc-c0039-fuzzyListMatching) )
-- 譜面ヘッダー仕様 ( [customGauge](dos-h0053-customGauge) / [gaugeX](dos-h0022-gaugeX) / [setColor](dos-h0003-setColor) / [frzColor](dos-h0004-frzColor) / [setShadowColor](dos-h0041-setShadowColor) / [frzShadowColor](dos-h0062-frzShadowColor) )
+- [オブジェクト一覧](ObjectReferenceIndex) ( [g_shortcutObj](obj-v0017-g_shortcutObj) / [g_gaugeOptionObj](obj-v0007-g_gaugeOptionObj) / [fuzzyListMatching](fnc-c0039-fuzzyListMatching) / [makeWarningWindow](fnc-c0013-makeWarningWindow) / [importCssFile](fnc-c0020-importCssFile) )
+- 譜面ヘッダー仕様 ( [customGauge](dos-h0053-customGauge) / [gaugeX](dos-h0022-gaugeX) / [setColor](dos-h0003-setColor) / [frzColor](dos-h0004-frzColor) / [setShadowColor](dos-h0041-setShadowColor) / [frzShadowColor](dos-h0062-frzShadowColor) / [backBright](dos-h0081-backBright) )
 - 譜面エフェクト仕様 ( [矢印・フリーズアローモーション](dos-e0005-motionData) )
 
 ## ⭐ v20
