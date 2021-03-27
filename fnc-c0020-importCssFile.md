@@ -22,3 +22,8 @@
 const randTime = new Date().getTime();
 importCssFile(`danoni_skin_special.css?${randTime}`);
 ```
+
+|Version|変更内容|
+|----|----|
+|[v21.2.0](../releases/tag/v21.2.0)|・読込完了を待つように変更、引数`_func`を追加|
+|[v10.0.0](../releases/tag/v10.0.0)|・初回実装|
