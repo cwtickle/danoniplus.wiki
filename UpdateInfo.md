@@ -22,7 +22,7 @@ setColor/frzColor/setShadowColor/frzShadowColorの記述があれば、その値
 ### 📔 Documentation
 - [ゲーム内で使用できるショートカット](Shortcut)
 - [オブジェクト一覧](ObjectReferenceIndex) ( [g_shortcutObj](obj-v0017-g_shortcutObj) / [g_gaugeOptionObj](obj-v0007-g_gaugeOptionObj) / [fuzzyListMatching](fnc-c0039-fuzzyListMatching) / [makeWarningWindow](fnc-c0013-makeWarningWindow) / [importCssFile](fnc-c0020-importCssFile) )
-- 譜面ヘッダー仕様 ( [customGauge](dos-h0053-customGauge) / [gaugeX](dos-h0022-gaugeX) / [setColor](dos-h0003-setColor) / [frzColor](dos-h0004-frzColor) / [setShadowColor](dos-h0041-setShadowColor) / [frzShadowColor](dos-h0062-frzShadowColor) / [backBright](dos-h0081-backBright) )
+- 譜面ヘッダー仕様 ( [customGauge](dos-h0053-customGauge) / [gaugeX](dos-h0022-gaugeX) / [setColor](dos-h0003-setColor) / [frzColor](dos-h0004-frzColor) / [setShadowColor](dos-h0041-setShadowColor) / [frzShadowColor](dos-h0062-frzShadowColor) / [backBright](dos-h0081-backBright) / [defaultColorgrd](dos-h0061-defaultColorgrd) )
 - 譜面エフェクト仕様 ( [矢印・フリーズアローモーション](dos-e0005-motionData) )
 
 ## ⭐ v20
