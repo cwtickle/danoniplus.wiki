@@ -23,7 +23,7 @@ ver21.2.0より、自動グラデーションの中継色の既定値が [backBr
 #### 変更イメージ
 ```
 |setColor=#ffff99| // 単独のカラーコード
-|setColor=to right:#ffff99:#ffffff:#ffff99@linear-gradient| // trueにするとこの効果と同じになる
+|setColor=to right:#ffff99:#eeeeee:#ffff99@linear-gradient| // trueにするとこの効果と同じになる
 ```
 
 |値|既定|内容|
