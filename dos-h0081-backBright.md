@@ -15,6 +15,7 @@
 |true||背景を明色扱いにする|
 
 ### 関連項目
+- [**defaultColorgrd**](dos-h0061-defaultColorgrd) [:pencil:](dos-h0061-defaultColorgrd/_edit) 自動グラデーション設定
 - [**skinType**](dos-h0054-skinType) [:pencil:](dos-h0054-skinType/_edit) スキン設定
 
 ### 更新履歴
