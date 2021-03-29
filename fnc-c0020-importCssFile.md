@@ -29,6 +29,11 @@ importCssFile(`${g_headerObj.skinRoot}danoni_skin_${g_headerObj.skinType}.css?${
 });
 ```
 
+### 関連項目
+- [loadScript](fnc-c0010-loadScript)
+
+### 更新履歴
+
 |Version|変更内容|
 |----|----|
 |[v21.2.0](../releases/tag/v21.2.0)|・読込完了を待つように変更、引数`_func`を追加|
