@@ -1,4 +1,4 @@
-# キーの仕様について
+# キー数仕様 / Keys' Specification
 <img src="./wiki/keys1.png" width="400">
 
 Dancing☆Onigiri (CW Edition)における各キーは、キーとパターンの組み合わせから成っています。  
