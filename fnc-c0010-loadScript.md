@@ -31,6 +31,7 @@ loadScript(`${filename}?${randTime}`, _ => {
 
 ### 関連項目
 - [g_loadObj](obj-v0006-g_loadObj)
+- [importCssFile](fnc-c0020-importCssFile)
 
 ### 更新履歴
 
