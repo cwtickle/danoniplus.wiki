@@ -226,6 +226,8 @@
   - scPlay
 - btnSettings
   - scSettings
+- btnSave [[lbl.dataSave](obj-v0015-g_lblNameObj#固定ボタン)]
+  - scSave
 
 ## キーコンフィグ画面
 <img src="./wiki/id04_keyconfig.png" width="50%">  
