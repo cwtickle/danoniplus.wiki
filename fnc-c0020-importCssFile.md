@@ -20,7 +20,13 @@
 ### 使用例
 ```javascript
 const randTime = new Date().getTime();
-importCssFile(`danoni_skin_special.css?${randTime}`);
+importCssFile(`${g_headerObj.skinRoot}danoni_skin_${g_headerObj.skinType}.css?${randTime}`, _ => {
+	if (g_headerObj.skinType2 !== ``) {
+		importCssFile(`${g_headerObj.skinRoot2}danoni_skin_${g_headerObj.skinType2}.css?${randTime}`, _ => initAfterCssLoaded());
+	} else {
+		initAfterCssLoaded();
+	}
+});
 ```
 
 |Version|変更内容|
