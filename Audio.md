@@ -1,4 +1,4 @@
-# Audio仕様
+# オーディオ仕様 / Audio
 - Dancing☆Onigiri (CW Edition)における音源再生は、可能な限りWeb Audio APIを使っています。  
 しかし、Web Audio APIの仕様で利用できないケースがあり、  
 一部でHTML5のAudio要素を使用しています。
