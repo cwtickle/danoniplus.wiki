@@ -1,4 +1,4 @@
-# アップグレードガイド (Migration Guide)
+# アップグレードガイド / Migration Guide
 - 最新の情報は[Release](../../releases)をご覧ください。
 - 更新情報の概要については[更新情報(UpdateInfo)](UpdateInfo)もご覧ください。
 
