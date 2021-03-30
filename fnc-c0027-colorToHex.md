@@ -17,9 +17,9 @@
 - カラーコード（及び透明度、位置）
 
 ### 関連項目
-- colorToHex (_color)
+- **colorToHex (_color)**
     - byteToHex (_num) ：透明度(10進)をカラーコード用の16進に変換
-    - colorNameToCode (_color) ：Canvasに描画した色をカラーコードとして取得
+    - [colorNameToCode (_color)](fnc-c0040-colorNameToCode) ：Canvasに描画した色をカラーコードとして取得
 
 ### 使用例
 ```javascript
