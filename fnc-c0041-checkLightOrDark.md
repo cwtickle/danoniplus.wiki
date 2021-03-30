@@ -20,7 +20,7 @@
 ### 使用例
 ```javascript
 console.log(checkLightOrDark(`#ffcccc`));  // true
-console.log(colorNameToCode(`#333366`));  // false
+console.log(checkLightOrDark(`#333366`));  // false
 ```
 
 ### 更新履歴
