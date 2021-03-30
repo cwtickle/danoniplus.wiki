@@ -97,7 +97,7 @@
 
 ## 主要関数
 ### 汎用
-- **multiAppend** (_baseObj, ...rest)
+- [**multiAppend** (_baseObj, ...rest)](fnc-c0042-multiAppend) [:pencil:](fnc-c0042-multiAppend/_edit)
 - setAttrs (_baseObj, { ...rest })
 - getNumAttr (_baseObj, _attrkey)
 - [**hasVal** (_data)](fnc-c0017-hasVal) [:pencil:](fnc-c0017-hasVal/_edit)
