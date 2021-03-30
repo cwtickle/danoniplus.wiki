@@ -16,6 +16,7 @@
 - なし
 
 ### 使用例
+- 親要素`divRoot`に、子要素`lblC`, `btnTweet`を追加する例
 ```javascript
 multiAppend(divRoot,
 	// 背景の矢印オブジェクトを表示
@@ -24,7 +25,7 @@ multiAppend(divRoot,
 		background: `#ffffff`,
 	}),
 	// Infoボタン描画
-	createCss2Button(`btnTweet`, `Info`, _ => clearTimeout(g_timeoutEvtTitleId), {
+	createCss2Button(`btnInfo`, `Info`, _ => clearTimeout(g_timeoutEvtTitleId), {
 		x: g_sWidth / 4 * 3, y: 340, w: g_sWidth / 4,
 		resetFunc: _ => customCommentInit(),
 	}, g_cssObj.button_Tweet)
