@@ -18,9 +18,10 @@
 - [colorToHex (_color)](fnc-c0027-colorToHex)
     - byteToHex (_num) ：透明度(10進)をカラーコード用の16進に変換
     - **colorNameToCode (_color)** ：Canvasに描画した色をカラーコードとして取得
+- [checkLightOrDark (_colorStr)](fnc-c0041-checkLightOrDark)
 
 ### 使用例
 ```javascript
-console.log(colorNameToCode(red));  // #ff0000
-console.log(colorNameToCode(rgb(0, 255, 0)));  // #00ff00
+console.log(colorNameToCode(`red`));  // #ff0000
+console.log(colorNameToCode(`rgb(0, 255, 0)`));  // #00ff00
 ```
