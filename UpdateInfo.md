@@ -15,13 +15,15 @@ setColor/frzColor/setShadowColor/frzShadowColorの記述があれば、その値
 - カスタムゲージリストについて、ライフ制ゲージ/ノルマ制ゲージ/共通設定ファイルで  
 指定のリストを設定できるよう変更
 - 背景状況により**明暗用のカラーセットを使用**するよう変更
+- 警告メッセージ群の管理方法を見直し
+- 空スプライト作成処理を`createEmptySprite`関数へ移行
 
 ### 💡 Feature Updates
-- [**v21.2.0**](../releases/tag/v21.2.0) / [**v21.1.0**](../releases/tag/v21.1.0) / [**v21.0.0**](../releases/tag/v21.0.0)
+- [v21.3.0](../releases/tag/v21.3.0) / [**v21.2.0**](../releases/tag/v21.2.0) / [**v21.1.0**](../releases/tag/v21.1.0) / [**v21.0.0**](../releases/tag/v21.0.0)
 
 ### 📔 Documentation
 - [ゲーム内で使用できるショートカット](Shortcut)
-- [オブジェクト一覧](ObjectReferenceIndex) ( [g_shortcutObj](obj-v0017-g_shortcutObj) / [g_gaugeOptionObj](obj-v0007-g_gaugeOptionObj) / [fuzzyListMatching](fnc-c0039-fuzzyListMatching) / [makeWarningWindow](fnc-c0013-makeWarningWindow) / [importCssFile](fnc-c0020-importCssFile) )
+- [オブジェクト一覧](ObjectReferenceIndex) ( [g_shortcutObj](obj-v0017-g_shortcutObj) / [g_gaugeOptionObj](obj-v0007-g_gaugeOptionObj) / [fuzzyListMatching](fnc-c0039-fuzzyListMatching) / [makeWarningWindow](fnc-c0013-makeWarningWindow) / [importCssFile](fnc-c0020-importCssFile) / [createEmptySprite](fnc-c0043-createEmptySprite) / [g_errMsgObj](obj-v0026-g_errMsgObj) )
 - 譜面ヘッダー仕様 ( [customGauge](dos-h0053-customGauge) / [gaugeX](dos-h0022-gaugeX) / [setColor](dos-h0003-setColor) / [frzColor](dos-h0004-frzColor) / [setShadowColor](dos-h0041-setShadowColor) / [frzShadowColor](dos-h0062-frzShadowColor) / [backBright](dos-h0081-backBright) / [defaultColorgrd](dos-h0061-defaultColorgrd) )
 - 譜面エフェクト仕様 ( [矢印・フリーズアローモーション](dos-e0005-motionData) )
 
