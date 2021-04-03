@@ -123,6 +123,7 @@
 - createImg (_id, _imgPath, _x, _y, _width, _height)
 - [**createColorObject2** (_id, {x, y, w, h, rotate, styleName, ...rest}, ..._classes)](fnc-c0003-createColorObject2) [:pencil:](fnc-c0003-createColorObject2/_edit)
 - **createSprite** (_parentObjName, _newObjName, _x, _y, _width, _height, _options)
+- [**createEmptySprite** (_parentObj, _newObjId, {x, y, w, h, title, ...rest}, ..._classes)](fnc-c0043-createEmptySprite) [:pencil:](fnc-c0043-createEmptySprite/_edit)
 - createMultipleSprite(_baseName, _num)
 - [**deleteChildspriteAll** (_parentObjName)](fnc-c0022-deleteChildspriteAll) [:pencil:](fnc-c0022-deleteChildspriteAll/_edit)
 - [**createCss2Button** (_id, _text, _func, {x, y, w, h, siz, align, title, groupName, initDisabledFlg, resetFunc, cxtFunc, ...rest}, ..._classes)](fnc-c0004-createCss2Button) [:pencil:](fnc-c0004-createCss2Button/_edit)
