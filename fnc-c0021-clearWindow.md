@@ -36,3 +36,4 @@ function optionInit() {
 |Version|変更内容|
 |----|----|
 |[v20.4.0](../releases/tag/v20.4.0)|・引数に`_redrawFlg`, `_customDisplayName`を追加|
+|[v1.0.0](../releases/tag/v1.0.1)|・初回実装|
