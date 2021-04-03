@@ -37,7 +37,7 @@ createCss2Button(`btnCopy`, g_lblNameObj.b_copy, _ => {
 
 ### 関連項目
 - [makeWarningWindow](fnc-c0013-makeWarningWindow)
-- setWindowStyle (_lbl, _bkColor, _textColor, _align)
+- setWindowStyle
 
 ### 更新履歴
 
