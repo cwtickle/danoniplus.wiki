@@ -56,7 +56,7 @@ if (location.href.match(/^file/)) {
 
 ### 関連項目
 - [makeInfoWindow](fnc-c0012-makeInfoWindow)
-- setWindowStyle (_lbl, _bkColor, _textColor, _align)
+- setWindowStyle
 
 ### 更新履歴
 
