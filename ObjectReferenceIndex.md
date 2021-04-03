@@ -18,6 +18,7 @@
 - [**g_lblNameObj / g_local_lblNameObj**](obj-v0015-g_lblNameObj) [:pencil:](obj-v0015-g_lblNameObj/_edit)
 - [**g_msgObj / g_local_msgObj**](obj-v0016-g_msgObj) [:pencil:](obj-v0016-g_msgObj/_edit)
 - [g_msgInfoObj](obj-v0024-g_msgInfoObj) [:pencil:](obj-v0024-g_msgInfoObj/_edit)
+- [g_errMsgObj](obj-v0026-g_errMsgObj) [:pencil:](obj-v0026-g_errMsgObj/_edit)
 - [**g_btnAddFunc** / **g_cxtAddFunc**](obj-v0018-g_btnAddFunc) [:pencil:](obj-v0018-g_btnAddFunc/_edit)
 - [**g_btnDeleteFlg** / **g_cxtDeleteFlg**](obj-v0019-g_btnDeleteFlg) [:pencil:](obj-v0019-g_btnDeleteFlg/_edit)
 - [**g_shortcutObj**](obj-v0017-g_shortcutObj) [:pencil:](obj-v0017-g_shortcutObj/_edit)
