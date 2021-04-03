@@ -13,7 +13,7 @@
 
 ### 補足
 - ショートカットキーを対応付ける場合は、`g_shortcutObj`で別途定義が必要。
-- ショートカットに対応したキーを表示する関数は`createScTextCommon`で行っている。
+- ショートカットに対応したキーを表示する関数は [createScTextCommon](fnc-c0034-createScTextCommon) で行っている。
 
 ### プロパティ
 ```javascript
@@ -30,6 +30,7 @@ const g_btnPatterns = {
 
 ### 関連項目
 - [**g_shortcutObj**](obj-v0017-g_shortcutObj)
+- [createScTextCommon](fnc-c0034-createScTextCommon)
 
 ### 更新履歴
 
