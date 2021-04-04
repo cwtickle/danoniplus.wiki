@@ -75,10 +75,10 @@ If you make it random, it will be treated as another sequences, and the high sco
 |S-Random+|譜面をグループに関係なく矢印個別にランダムに再配置します。<br>(Arrange the sequences randomly regardless of the groups and arrows individually.)|
 
 ### AutoPlay (オートプレイ)
-オートプレイにするかどうかを設定します。  
-オートプレイ時は**ハイスコアを保存しません。**  
-(Set whether to play auto play.
-High score is not saved during auto play.)
+一部もしくは全てのキーをアシストするかどうかを設定します。  
+完全オートプレイ時は**ハイスコアを保存しません。**  
+(Set whether some or all keys are assisted or not.  
+High score is not saved during full auto play.)
 
 ### Gauge (ライフゲージ設定)
 クリア条件を設定します。  
