@@ -124,7 +124,7 @@
 - [**createDivCss2Label** (_id, {x, y, w, h, siz, align, ...rest}, ..._classes)](fnc-c0002-createDivCss2Label) [:pencil:](fnc-c0002-createDivCss2Label/_edit)
 - createImg (_id, _imgPath, _x, _y, _width, _height)
 - [**createColorObject2** (_id, {x, y, w, h, rotate, styleName, ...rest}, ..._classes)](fnc-c0003-createColorObject2) [:pencil:](fnc-c0003-createColorObject2/_edit)
-- **createSprite** (_parentObjName, _newObjName, _x, _y, _width, _height, _options)
+- **createSprite** (_parentObjName, _newObjName, _x, _y, _width, _height, _options) ※v21以降非推奨
 - [**createEmptySprite** (_parentObj, _newObjId, {x, y, w, h, title, ...rest}, ..._classes)](fnc-c0043-createEmptySprite) [:pencil:](fnc-c0043-createEmptySprite/_edit)
 - createMultipleSprite(_baseName, _num)
 - [**deleteChildspriteAll** (_parentObjName)](fnc-c0022-deleteChildspriteAll) [:pencil:](fnc-c0022-deleteChildspriteAll/_edit)
@@ -242,7 +242,7 @@
 - setKeyConfigCursor ()
 - resetCursor (_resetPos, _resetCursorFlg)
 - searchPattern (_tempPtn, _sign, _transKeyUse, _keyCheck)
-- removeClassList (_j, _k) ※ver21.4.0に廃止予定
+- removeClassList (_j, _k) ※v21.4.0に廃止予定
 
 ### ロード画面
 - setScoreIdHeader (_scoreId, _scoreLockFlg)
