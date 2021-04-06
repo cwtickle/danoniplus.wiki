@@ -105,6 +105,7 @@
 - [**listMatching** (_str, _list, { prefix, suffix })](fnc-c0006-listMatching) [:pencil:](fnc-c0006-listMatching/_edit)
 - [**fuzzyListMatching** (_str, _headerList, _footerList)](fnc-c0039-fuzzyListMatching) [:pencil:](fnc-c0039-fuzzyMatching/_edit)
 - [**checkLightOrDark** (_colorStr)](fnc-c0041-checkLightOrDark) [:pencil:](fnc-c0041-checkLightOrDark/_edit)
+- **copyArray2d** (_array2d)
 - transCode (_setKey)
 - blockCode (_setKey)
 - [**openLink** (_url)](fnc-c0018-openLink) [:pencil:](fnc-c0018-openLink/_edit)
@@ -185,6 +186,7 @@
   - getGaugeDetailList (_scoreId, _defaultGaugeList)
 - **keysConvert** (_dosObj)
   - existParam (_data, _paramName)
+  - newKeyMultiParam (_key, _name, _convFunc, { errCd, baseCopyFlg, loopFunc })
   - newKeySingleParam (_key, _name, _type)
   - newKeyPairParam(_key, _name, _pairName, _defaultName, _defaultVal)
 
@@ -233,13 +235,14 @@
 
 ### キーコンフィグ画面
 - getKeyConfigColor (_j, _colorPos)
+- changeKeyConfigColor (_j, _k, _cssName)
 - searchNextCursor (_pos)
 - setConfigType (_scrollNum)
 - setColorType (_scrollNum)
 - setKeyConfigCursor ()
 - resetCursor (_resetPos, _resetCursorFlg)
 - searchPattern (_tempPtn, _sign, _transKeyUse, _keyCheck)
-- removeClassList (_j, _k)
+- removeClassList (_j, _k) ※ver21.4.0に廃止予定
 
 ### ロード画面
 - setScoreIdHeader (_scoreId, _scoreLockFlg)
