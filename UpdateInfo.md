@@ -17,7 +17,7 @@ setColor/frzColor/setShadowColor/frzShadowColorの記述があれば、その値
 - 背景状況により**明暗用のカラーセットを使用**するよう変更
 - 警告メッセージ群の管理方法を見直し
 - 空スプライト作成処理を`createEmptySprite`関数へ移行
-- キーコンフィグの対応キー箇所をボタンに変更
+- キーコンフィグの対応キー箇所を**ボタンに変更**
 
 ### 💡 Feature Updates
 - [**v21.4.1**](../releases/tag/v21.4.1) / [v21.3.0](../releases/tag/v21.3.0) / [**v21.2.0**](../releases/tag/v21.2.0) / [**v21.1.0**](../releases/tag/v21.1.0) / [**v21.0.0**](../releases/tag/v21.0.0)
