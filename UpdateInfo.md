@@ -20,7 +20,7 @@ setColor/frzColor/setShadowColor/frzShadowColorの記述があれば、その値
 - キーコンフィグの対応キー箇所をボタンに変更
 
 ### 💡 Feature Updates
-- [**v21.4.0**](../releases/tag/v21.4.0) / [v21.3.0](../releases/tag/v21.3.0) / [**v21.2.0**](../releases/tag/v21.2.0) / [**v21.1.0**](../releases/tag/v21.1.0) / [**v21.0.0**](../releases/tag/v21.0.0)
+- [**v21.4.1**](../releases/tag/v21.4.1) / [v21.3.0](../releases/tag/v21.3.0) / [**v21.2.0**](../releases/tag/v21.2.0) / [**v21.1.0**](../releases/tag/v21.1.0) / [**v21.0.0**](../releases/tag/v21.0.0)
 
 ### 📔 Documentation
 - [ゲーム内で使用できるショートカット](Shortcut)
