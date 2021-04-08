@@ -128,6 +128,21 @@ ID名は従来のままのため、個別の設定は可能です。
 #### 🛠 修正事項
 - 当該ボタンをカスタムしている場合、念のため見た目に影響が無いか確認してください。
 
+### 5. ステップゾーン位置を表す旧変数の削除
+- 従来、ステップゾーン位置を表していた `g_stepY`や`g_distY`などについて、
+正式に g_posObj へ移行しました。
+
+|旧変数|新変数|
+|----|----|
+|g_stepY|g_posObj.stepY|
+|g_stepYR|g_posObj.stepYR|
+|g_distY|g_posObj.distY|
+|g_reverseStepY|g_posObj.reverseStepY|
+
+#### 🛠 修正事項
+- v20以降、旧変数は使えなくなります。  
+カスタム側で使用している場合は変数を置き換えてください。
+
 ## ⭐ v18 -> v19
 ReleasesのFiles Changedの項目を参照してください。 
 
