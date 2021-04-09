@@ -89,3 +89,50 @@
 ## v5.6.6 ([2019-05-31](https://github.com/cwtickle/danoniplus/releases/tag/v5.6.6))
 - 🐞 歌詞表示のフェードイン・アウトのモーションが想定より早くなる問題を修正 ( #321 )
 - 🐞 同時押しの数によって矢印タイミングがずれる問題を修正 ( #323 )
+
+## v5.6.1 ([2019-05-27](https://github.com/cwtickle/danoniplus/releases/tag/v5.6.1))
+- 🐞 譜面変更ボタン(setDifficulty)のカスタム関数で条件により通過できない不具合を修正 ( #317 )
+- 🐞 フリーズ開始判定用カスタム処理の見直しのため、一時的にカスタム処理を削除 ( #317 )
+
+## v5.6.0 ([2019-05-26](https://github.com/cwtickle/danoniplus/releases/tag/v5.6.0))
+- ⭐️ 歌詞フェードイン・アウトの時間の可変対応 ( #315 )
+- ⭐️ 歌詞データのフェードイン・アウトのデフォルト時間を30→60Frameに変更 ( #315 )
+- ⭐️ 譜面変更ボタン(setDifficulty)に対してカスタム関数を追加 ( #316 )
+
+## v5.4.0 ([2019-05-26](https://github.com/cwtickle/danoniplus/releases/tag/v5.4.0))
+- ⭐️ 歌詞表示(word_data)の複数階層化に対応 ( #311, Issue #307 )
+
+## v5.3.0 ([2019-05-26](https://github.com/cwtickle/danoniplus/releases/tag/v5.3.0))
+- 🛠️ 曲名タイトルのline-heightの指定値が小さい場合に文字欠けする問題を修正 ( #309 )
+
+## v5.2.2 ([2019-05-26](https://github.com/cwtickle/danoniplus/releases/tag/v5.2.2))
+- 🐞 譜面ヘッダー：titlesizeを64以上に指定すると文字欠けが起こる問題を修正 ( #308 )
+
+## v5.2.1 ([2019-05-21](https://github.com/cwtickle/danoniplus/releases/tag/v5.2.1))
+- 🐞 back_data, mask_dataのフレーム数が小さすぎる場合に画面が止まる問題を修正 ( #305 ) 
+- 🐞 既存キーの譜面から特殊キーへ移るときにリバースの設定がリセットされない問題を修正 ( #305 ) 
+
+## v5.2.0 ([2019-05-20](https://github.com/cwtickle/danoniplus/releases/tag/v5.2.0))
+- ⭐️ 縦方向のスケーリングに対応 ( #301 )  
+- ⭐️ 最低・最高速度を譜面ヘッダーから設定できるように変更 ( #302, issue #300 ) 
+- 🐞 初期倍速が速度配列に存在しない場合に速度がundefinedとなる問題を修正 ( #302 )
+
+## v5.1.1 ([2019-05-19](https://github.com/cwtickle/danoniplus/releases/tag/v5.1.1))
+- 🐞 LocalStorageが設定されていないキーのときにReverseが初期化されない問題を修正 ( #299 ) 
+
+## v5.1.0 ([2019-05-18](https://github.com/cwtickle/danoniplus/releases/tag/v5.1.0))
+- ⭐️ タイトル（デフォルト）の行別グラデーションに対応 ( #297 ) 
+- ⭐️ 譜面ヘッダー「titlegrd」について、他の譜面ヘッダーと同様に「0x」「#」始まり両方のカラーコードに対応 ( #297 ) 
+
+## v5.0.3 ([2019-05-18](https://github.com/cwtickle/danoniplus/releases/tag/v5.0.3))
+- 🐞 LocalStorageのリバース設定が元に戻ってしまう問題を修正 ( #296 )
+
+## v5.0.2 ([2019-05-17](https://github.com/cwtickle/danoniplus/releases/tag/v5.0.2))
+- 🐞 特殊キーが既存キーと同一の場合に、設定画面で止まる問題を修正 ( #295 )  
+
+## v5.0.1 ([2019-05-17](https://github.com/cwtickle/danoniplus/releases/tag/v5.0.1))
+- 🐞 設定画面のゲージ設定において、カーソルを動かすと詳細表示が1つずつずれる問題を修正 ( #294 , Issue #293 ) 
+- 🐞 音量設定のカーソル方向が逆になっていた問題を修正 ( #294 ) 
+
+## v5.0.0 ([2019-05-16](https://github.com/cwtickle/danoniplus/releases/tag/v5.0.0))
+- 🛠️ 設定画面のスクリプトを整理 ( #291 ) 
