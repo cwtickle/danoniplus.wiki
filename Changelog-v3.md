@@ -41,3 +41,53 @@
 - ⭐️ 複数譜面で歌詞表示（wordX_data）が無い場合、自動的に1譜面目のword_dataも見るように変更 ( #240 ) 
 - ⭐️ 速度変化、色変化、歌詞表示のセット毎改行区切りに対応 ( #240 )
 
+## v3.9.0 ([2019-04-14](https://github.com/cwtickle/danoniplus/releases/tag/v3.9.0))
+- ⭐️ パターン付きのキー指定（DP, 9A-2など）を自動修正するように変更 ( #238 ) 
+- ⭐️ CSSモーションパターンを追加し、デフォルトの曲名表示に対してモーションを指定 ( #239 )
+
+## v3.8.0 ([2019-04-13](https://github.com/cwtickle/danoniplus/releases/tag/v3.8.0))
+- 🛠️ タイトル画面のカスタム部分の表示深度が手前になるように変更 ( #237 )
+
+## v3.7.0 ([2019-04-06](https://github.com/cwtickle/danoniplus/releases/tag/v3.7.0))
+- 🛠️ カスタムデザイン（背景）の使用について、メインとそれ以外で設定を分離 ( #234 )
+
+## v3.6.0 ([2019-04-03](https://github.com/cwtickle/danoniplus/releases/tag/v3.6.0))
+- ⭐️ 設定ファイル ( danoni_setting.js )のデフォルト値を指定 ( #232 ) 
+- ⭐️ カスタムデザインの有無を設定ファイルで一律指定できるように変更 ( #232 )
+- 🐞 デフォルトの設定ファイル ( danoni_setting.js )を利用するとノルマ制が既定になってしまう問題を修正
+
+## v3.5.0 ([2019-03-23](https://github.com/cwtickle/danoniplus/releases/tag/v3.5.0))
+- ⭐️ 曲名タイトル（デフォルト）の複数行対応 ( #229 )
+
+## v3.4.0 ([2019-03-22](https://github.com/cwtickle/danoniplus/releases/tag/v3.4.0))
+- 🛠️ 矢印毎にスクロール情報を保持するように変更 ( #228 )
+
+## v3.3.1 ([2019-03-16](https://github.com/cwtickle/danoniplus/releases/tag/v3.3.1))
+- 🐞 12, 14key(Type1)のキーコンフィグ間違いを修正 ( #227 )
+
+## v3.3.0 ([2019-03-15](https://github.com/cwtickle/danoniplus/releases/tag/v3.3.0))
+- 🛠️ 17keyのデフォルト配置を横一列に変更 ( #226 )  
+- 🛠️ Displayオプションのデザイン変更 ( #225 )
+
+## v3.2.0 ([2019-03-12](https://github.com/cwtickle/danoniplus/releases/tag/v3.2.0))
+- ⭐️ タイトル画面の曲名にWebフォントが使用できるように変更 ( #223 ) 
+- ⭐️ 曲名のグラデーション対応 ( #223 )
+
+## v3.1.4 ([2019-03-01](https://github.com/cwtickle/danoniplus/releases/tag/v3.1.4))
+- 🐞 追加キー定義でシャッフルグループが正しく読み込めない問題の修正 ( #222 )
+
+## v3.1.3 ([2019-02-27](https://github.com/cwtickle/danoniplus/releases/tag/v3.1.3))
+- 🐞 不正な歌詞データで画面が止まる不具合を修正 ( #219 )
+
+## v3.1.2 ([2019-02-26](https://github.com/cwtickle/danoniplus/releases/tag/v3.1.2))
+- 🐞 ローディング100%で数秒止まる問題の修正 ( #217 )
+
+## v3.1.1 ([2019-02-26](https://github.com/cwtickle/danoniplus/releases/tag/v3.1.1))
+- 🛠️ Gaugeに対して製作者側で設定可否を指定できるように変更 ( #212 , #216 )
+
+## v3.1.0 ([2019-02-26](https://github.com/cwtickle/danoniplus/releases/tag/v3.1.0))
+- ⭐️ Shuffle機能（Mirror, Randomなど）を追加 ( #209 ) 
+- ⭐️ Motion/Shuffle/AutoPlayに対して製作者側で設定可否を指定できるように変更 ( #212 )
+
+## v3.0.0 ([2019-02-25](https://github.com/cwtickle/danoniplus/releases/tag/v3.0.0))
+- 🛠️ 製作者別設定ファイルを追加 ( #210 )
