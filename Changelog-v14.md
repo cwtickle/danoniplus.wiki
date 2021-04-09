@@ -1,5 +1,5 @@
 # リリースノート / Release Note (v14)
-[**<- v15**](ReleaseNote-v15) | **v14** | [**v13 ->**](ReleaseNote-v13)
+[**<- v15**](Changelog-v15) | **v14** | [**v13 ->**](Changelog-v13)
 
 ## v14.5.20 ([2021-04-07](https:--github.com/cwtickle/danoniplus/releases/tag/v14.5.20))
 - 🐞 空の矢印データを含む譜面にS-Randomをかけるとフルコン演出が早まる問題を修正
