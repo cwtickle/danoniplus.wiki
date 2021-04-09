@@ -1,4 +1,4 @@
-# Release Note - v21
+# Release Note (v21)
  | **v21** | [**v20 ->**](ReleaseNote-v20)
 
 ## v21.4.2 ([2021/04/07](https://github.com/cwtickle/danoniplus/releases/tag/v21.4.2))
