@@ -2,7 +2,7 @@
 [**<- v8**](Changelog-v10) | **v7** | [**v6 ->**](Changelog-v6)
 
 ## [Warning] 更新終了後の不具合情報
-- [更新を終了したバージョンの不具合情報#v9](DeprecatedVersionBugs#v7) を参照
+- [更新を終了したバージョンの不具合情報#v7](DeprecatedVersionBugs#v7) を参照
 
 ## v7.9.13 ([2019-10-14](https://github.com/cwtickle/danoniplus/releases/tag/v7.9.13))
 - 🐞 背景・マスクモーションでオールクリアが使用できない問題を修正 ( [#488](https://github.com/cwtickle/danoniplus/pull/488) )
