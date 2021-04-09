@@ -1,0 +1,79 @@
+# Changelog (v10)
+[**<- v11**](Changelog-v11) | **v10** | [**v9 ->**](Changelog-v9)
+
+## [Warning] 更新終了後の不具合情報
+- [更新を終了したバージョンの不具合情報#v10](DeprecatedVersionBugs#v10) を参照
+
+## v10.5.5 ([2020-01-04](https://github.com/cwtickle/danoniplus/releases/tag/v10.5.5))
+- 🐞 ロード画面でブロックすべきキーコントロールがブロックされない問題を修正 ( [#581](https://github.com/cwtickle/danoniplus/pull/581) )
+- 🐞 譜面名未指定のときにリザルトコピー時のクレジットがundefinedになる問題を修正 ( [#583](https://github.com/cwtickle/danoniplus/pull/583) )
+
+## v10.5.3 ([2019-12-27](https://github.com/cwtickle/danoniplus/releases/tag/v10.5.3))
+- 🐞 ライフが0のとき、ライフ値が反映されない問題を修正 ( [#573](https://github.com/cwtickle/danoniplus/pull/573), [#576](https://github.com/cwtickle/danoniplus/pull/576) )
+
+## v10.5.2 ([2019-12-22](https://github.com/cwtickle/danoniplus/releases/tag/v10.5.2))
+- 🐞 結果画面（曲名）のid重複を修正 ( [#567](https://github.com/cwtickle/danoniplus/pull/567) )
+- 🐞 実装途中の未定義関数により、低速時エラーで止まる問題を修正 ( [#570](https://github.com/cwtickle/danoniplus/pull/570) )
+
+## v10.5.1 ([2019-12-14](https://github.com/cwtickle/danoniplus/releases/tag/v10.5.1))
+- 🛠️ fileでも起動可能なようにcrossorigin属性の付加条件を変更 ( [#564](https://github.com/cwtickle/danoniplus/pull/564) )
+
+## v10.5.0 ([2019-12-13](https://github.com/cwtickle/danoniplus/releases/tag/v10.5.0))
+- 🛠️ ファイル読込関係のコードを整理 ( [#560](https://github.com/cwtickle/danoniplus/pull/560) )
+- 🛠️ Localhostアクセス時にフレーム数を表示するように対応 ( [#561](https://github.com/cwtickle/danoniplus/pull/561) )
+- 🛠️ リザルト画面のカスタム関数の位置見直し ( [#557](https://github.com/cwtickle/danoniplus/pull/557) )
+- 🐞 ラベル重複を修正 ( [#557](https://github.com/cwtickle/danoniplus/pull/557) )
+
+## v10.4.1 ([2019-12-07](https://github.com/cwtickle/danoniplus/releases/tag/v10.4.1))
+- 🛠️ 重複記述部分のコードを整理 ( [#552](https://github.com/cwtickle/danoniplus/pull/552) )
+- 🐞 リザルト用ラベルの指定間違いを修正 ( [#553](https://github.com/cwtickle/danoniplus/pull/553) )
+
+## v10.4.0 ([2019-12-07](https://github.com/cwtickle/danoniplus/releases/tag/v10.4.0))
+- ⭐️ 矢印のヒット部分を押したタイミングに応じて変わるように変更 ( [#547](https://github.com/cwtickle/danoniplus/pull/547) )
+- ⭐️ 矢印名で指定できる種類を拡張
+（ある程度任意の名前を指定しても、フリーズアローが自動で対応するように変更）( [#550](https://github.com/cwtickle/danoniplus/pull/550) )
+- 🛠️ ハイスコア差分、スコア表示のid重複を解消 ( [#545](https://github.com/cwtickle/danoniplus/pull/545), [#546](https://github.com/cwtickle/danoniplus/pull/546) )
+- 🛠️ 重複記述部分のコードを整理 ( [#548](https://github.com/cwtickle/danoniplus/pull/548), [#549](https://github.com/cwtickle/danoniplus/pull/549), [#550](https://github.com/cwtickle/danoniplus/pull/550) )
+
+## v10.3.0 ([2019-12-01](https://github.com/cwtickle/danoniplus/releases/tag/v10.3.0))
+- 🛠️ 重複記述部分のコードを整理 ( [#541](https://github.com/cwtickle/danoniplus/pull/541), [#542](https://github.com/cwtickle/danoniplus/pull/542), [#543](https://github.com/cwtickle/danoniplus/pull/543) )
+
+## v10.2.4 ([2019-11-24](https://github.com/cwtickle/danoniplus/releases/tag/v10.2.4))
+- 🐞 譜面選択リストの長さ間違いを修正 ( [#539](https://github.com/cwtickle/danoniplus/pull/539) )
+
+## v10.2.3 ([2019-11-24](https://github.com/cwtickle/danoniplus/releases/tag/v10.2.3))
+- 🐞 ぃょぅがギコの画像になっている問題を修正 ( [#537](https://github.com/cwtickle/danoniplus/pull/537) )
+
+## v10.2.2 ([2019-11-23](https://github.com/cwtickle/danoniplus/releases/tag/v10.2.2))
+- 🐞 15A, 15Bkey用のスクロール拡張設定誤りを修正 ( [#535](https://github.com/cwtickle/danoniplus/pull/535) )
+
+## v10.2.1 ([2019-11-20](https://github.com/cwtickle/danoniplus/releases/tag/v10.2.1))
+- ⭐️ スクロール拡張（Cross / Split / Flat 他）に対応 ( [#530](https://github.com/cwtickle/danoniplus/pull/530) )
+- ⭐️ スクロール拡張に対応した歌詞表示・背景／マスクモーションを追加 ( [#530](https://github.com/cwtickle/danoniplus/pull/530) )
+- 🛠️ 共通定数・旧バージョン互換関数を別ファイルに分離 ( [#529](https://github.com/cwtickle/danoniplus/pull/529) )
+- 🛠️ Displayオプションで「StepZone」を選択時、任意のキーを押したときに
+ステップゾーンが光る仕様に変更 ( [#530](https://github.com/cwtickle/danoniplus/pull/530) )
+- 🛠️ ステップゾーン関係のオブジェクトをグループ化 ( [#532](https://github.com/cwtickle/danoniplus/pull/532) )
+
+## v10.1.1 ([2019-11-11](https://github.com/cwtickle/danoniplus/releases/tag/v10.1.1))
+- 🐞 MacOS, iOS (Safari)においてWeb Audio APIが動作しない問題を修正 ( [#527](https://github.com/cwtickle/danoniplus/pull/527) )
+
+## v10.1.0 ([2019-11-10](https://github.com/cwtickle/danoniplus/releases/tag/v10.1.0))
+- 🛠️ skinTypeがdefault以外の場合、背景オブジェクトを作成するよう変更 ( [#524](https://github.com/cwtickle/danoniplus/pull/524) )
+- 🐞 iOS利用時にロードで止まる問題を一部修正 ( [#523](https://github.com/cwtickle/danoniplus/pull/523), [#525](https://github.com/cwtickle/danoniplus/pull/525) )
+- 🐞 iOS利用時にAppearanceが動作しない問題を修正 ( [#523](https://github.com/cwtickle/danoniplus/pull/523) )
+
+## v10.0.0 ([2019-11-04](https://github.com/cwtickle/danoniplus/releases/tag/v10.0.0))
+- ⭐️ スキン機能の実装 ( Issue [#185](https://github.com/cwtickle/danoniplus/pull/185), PR [#514](https://github.com/cwtickle/danoniplus/pull/514), [#515](https://github.com/cwtickle/danoniplus/pull/515), [#516](https://github.com/cwtickle/danoniplus/pull/516), [#520](https://github.com/cwtickle/danoniplus/pull/520) )
+- ⭐️ 背景・マスクに対象拡張子のデータがあれば、自動でpreloadする機能を実装 ( PR [#513](https://github.com/cwtickle/danoniplus/pull/513) )
+- ⭐️ 矢印、アスキーアート画像のファイル名を変更し、mask-imageをjs側へ移動 ( Issue [#507](https://github.com/cwtickle/danoniplus/pull/507), PR [#511](https://github.com/cwtickle/danoniplus/pull/511) )
+- ⭐️ danoni_setting.js をグループごとに分けられるように変更 ( PR [#515](https://github.com/cwtickle/danoniplus/pull/515) )
+- ⭐️ js, css, skinフォルダ配下のファイル指定に対してカレントディレクトリ指定に対応
+(skinType, settingType, musicUrl, customjs でファイルの先頭に(..) を付加することで可能) ( PR [#515](https://github.com/cwtickle/danoniplus/pull/515) )
+- ⭐️ 矢印等の回転数を管理するオブジェクトをステップゾーン・ヒットゾーン・矢印の3つに分離 ( Issue [#235](https://github.com/cwtickle/danoniplus/pull/235), PR [#518](https://github.com/cwtickle/danoniplus/pull/518) )
+- 🛠️ danoni_custom.jsやdanoni_setting.jsが無くても動作するように、loadScript関数の仕様を変更 ( PR [#515](https://github.com/cwtickle/danoniplus/pull/515) )
+- 🛠️ Canvasタグを使用しなくても動作するように変更 ( PR [#514](https://github.com/cwtickle/danoniplus/pull/514) )
+- 🛠️ ボタンを作成する処理、矢印生成処理の関数変更 ( Issue [#152](https://github.com/cwtickle/danoniplus/pull/152), PR [#514](https://github.com/cwtickle/danoniplus/pull/514), [#518](https://github.com/cwtickle/danoniplus/pull/518) )
+- 🛠️ 設定画面で、設定項目ごとにdiv要素をまとめるように変更 ( PR [#519](https://github.com/cwtickle/danoniplus/pull/519) )
+- 🛠️ 設定画面の項目を囲うオブジェクト(optionsprite)の位置を中央揃えになるように調整 ( PR [#519](https://github.com/cwtickle/danoniplus/pull/519) )
+- 🛠️ ParaFla版の矢印画像を追加 ( PR [#521](https://github.com/cwtickle/danoniplus/pull/521) )
