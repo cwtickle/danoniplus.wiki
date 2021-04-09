@@ -1,0 +1,82 @@
+# Changelog (v6)
+[**<- v7**](Changelog-v7) | **v6** | [**v5 ->**](Changelog-v5)
+
+## [Warning] 更新終了後の不具合情報
+- [更新を終了したバージョンの不具合情報#v6](DeprecatedVersionBugs#v6) を参照
+
+## v6.6.13 ([2019-10-13](https://github.com/cwtickle/danoniplus/releases/tag/v6.6.13))
+- 🐞 ダミーIDの譜面ヘッダー誤りを修正 ( #483 )
+- 🐞 ダミー矢印/フリーズアロー用カスタム関数が定義できない問題を修正 ( #485 )
+
+## v6.6.11 ([2019-10-12](https://github.com/cwtickle/danoniplus/releases/tag/v6.6.11))
+- 🐞 低速時かつフリーズアロー開始判定時にPF判定が早まる問題を修正 ( #481 )
+
+## v6.6.10 ([2019-10-08](https://github.com/cwtickle/danoniplus/releases/tag/v6.6.10))
+- 🐞 速度変化が同一フレームにあると正常に動作しなくなる不具合を修正 ( #477 )
+
+## v6.6.9 ([2019-10-06](https://github.com/cwtickle/danoniplus/releases/tag/v6.6.9))
+- 🐞 エスケープ文字の適用順序誤りを修正 ( #472, #473 )
+
+## v6.6.8 ([2019-09-30](https://github.com/cwtickle/danoniplus/releases/tag/v6.6.8))
+- 🐞 エラーウィンドウが表示されない問題を修正 ( #459 )
+
+## v6.6.7 ([2019-09-23](https://github.com/cwtickle/danoniplus/releases/tag/v6.6.7))
+- 🐞 ロード画面でEnterを押すと複数回ロードが発生する問題を修正 ( #432 )
+- 🐞 メイン画面で曲中リトライキーを連打した場合に譜面がずれることがある問題を修正 ( #433 )
+
+## v6.6.6 ([2019-09-16](https://github.com/cwtickle/danoniplus/releases/tag/v6.6.6))
+- 🐞 ゲームオーバー時の200ミリ秒遅延により、ハイスコア表示がおかしくなることがある問題を修正 ( #428 )
+
+## v6.6.5 ([2019-09-15](https://github.com/cwtickle/danoniplus/releases/tag/v6.6.5))
+- 🐞 速度変化が補正込みで負のフレームにあるときの不具合を修正 ( #426 )
+
+## v6.6.4 ([2019-08-18](https://github.com/cwtickle/danoniplus/releases/tag/v6.6.4))
+- 🐞 タイトル・リザルトモーションでループカウンターが機能していない問題を修正 ( #393 )
+
+## v6.6.3 ([2019-08-03](https://github.com/cwtickle/danoniplus/releases/tag/v6.6.3))
+- 🛠️ back_data, mask_dataで0フレームが指定された場合、ステップゾーンやライフゲージの表示より早く表示されるように変更 ( #388 )
+- 🐞 back_data, mask_dataで0フレームが指定された場合に動作しないことがある問題を修正 ( #388 )
+
+## v6.6.2 ([2019-07-21](https://github.com/cwtickle/danoniplus/releases/tag/v6.6.2))
+- 🐞 リザルト画面で、フェードアウト中にTitleBack/Retryするとフェードアウト状態が引き継がれてしまう問題を修正 ( #384 )
+
+## v6.6.1 ([2019-07-18](https://github.com/cwtickle/danoniplus/releases/tag/v6.6.1))
+- 🐞 特殊キーを複数譜＆複数キー指定していた場合で、片方のキーのみキーコンフィグ設定を保存していた場合に、もう片方のキーのキーコンフィグが表示できないことがある問題を修正 ( #377 )
+
+## v6.6.0 ([2019-07-08](https://github.com/cwtickle/danoniplus/releases/tag/v6.6.0))
+- ⭐️ 特殊キー(keyExtraList指定キー)に対してリバース、キーコンフィグ保存に対応 ( #365 )
+- 🐞 変更したキーコンフィグ内容が反映されないことがある問題を修正 ( #365 )
+
+## v6.5.1 ([2019-07-06](https://github.com/cwtickle/danoniplus/releases/tag/v6.5.1))
+- 🐞 フェードイン時に個別加速が掛からない問題を修正 ( #363 )
+- 🐞 譜面ヘッダー(frzAttempt)が機能せず、フリーズアローを離したときの許容フレーム数が実質ゼロだった問題を修正 ( #363 )
+
+## v6.5.0 ([2019-06-30](https://github.com/cwtickle/danoniplus/releases/tag/v6.5.0))
+- ⭐️ ライフ上限値の設定を追加 ( #361, Issue #150 )
+- ⭐️ ライフ制ゲージ（Original, Light, NoRecovery）の設定を譜面ヘッダーから設定できるように変更 ( #361 )
+- 🛠️ Gaugeオプションの「No Recovery」を「NoRecovery」に表記変更 ( #361 )
+
+## v6.4.0 ([2019-06-28](https://github.com/cwtickle/danoniplus/releases/tag/v6.4.0))
+- ⭐️ タイトルに対してマスクモーション(masktitle_data)を実装 ( #359 )
+- ⭐️ タイトル・リザルトのマスクモーションについて、既存のボタンを有効にするかどうかの設定を追加 ( #359 )
+
+## v6.3.0 ([2019-06-27](https://github.com/cwtickle/danoniplus/releases/tag/v6.3.0))
+- ⭐️ リバース用背景・マスクモーション(backRev_data, maskRev_data)の実装 ( #357 )
+- ⭐️ リザルトモーション(backresult_data, maskresult_data)の実装 ( #357 )
+
+## v6.2.1 ([2019-06-26](https://github.com/cwtickle/danoniplus/releases/tag/v6.2.1))
+- 🐞 通常キー（キーコンフィグ保存済み）が1譜面目、独自キーが2譜面目の場合に譜面の読み込みやキーコンフィグの設定ができない問題を修正 ( #355 )
+- 🐞 `danoni_setting.js` の `g_presetGaugeCustom` において0が指定できない問題を修正 ( #355 )
+
+## v6.2.0 ([2019-06-23](https://github.com/cwtickle/danoniplus/releases/tag/v6.2.0))
+- ⭐️ 配点と最大スコアを変数化し、danoni_custom/setting.jsから変更できるように対応 ( #350 )
+- 🐞 ダミーフリーズアロー用関数の一部引数間違いを修正 ( #353 )
+
+## v6.1.0 ([2019-06-22](https://github.com/cwtickle/danoniplus/releases/tag/v6.1.0))
+- ⭐️ ダミー矢印・フリーズアローに対してS-Random/S-Random+を実装 ( #348 )
+- ⭐️ ダミーフリーズアローに対してカスタム判定用関数を追加 ( #348 )
+- 🛠️ 自動判定処理周りのコードを整理 ( #348 )
+
+## v6.0.0 ([2019-06-22](https://github.com/cwtickle/danoniplus/releases/tag/v6.0.0))
+- ⭐️ ダミー矢印・フリーズアロー機能の実装 ( #346 )
+- 🛠️ メイン処理を中心にコードを整理・見直し ( #346 )
