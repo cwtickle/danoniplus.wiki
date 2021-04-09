@@ -1,5 +1,5 @@
-# リリースノート / Release Note (v21)
- | **v21** | [**v20 ->**](ReleaseNote-v20)
+# Changelog (v21)
+ | **v21** | [**v20 ->**](Changelog-v20)
 
 ## v21.4.2 ([2021-04-07](https://github.com/cwtickle/danoniplus/releases/tag/v21.4.2))
 - ⭐ キーコンフィグの対応キー箇所をボタンに変更 ( PR [#1040](https://github.com/cwtickle/danoniplus/pull/1040), [#1048](https://github.com/cwtickle/danoniplus/pull/1048) )
