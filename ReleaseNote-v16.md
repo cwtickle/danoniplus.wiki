@@ -1,0 +1,77 @@
+# リリースノート / Release Note (v16)
+[**<- v17**](ReleaseNote-v17) | **v16** | [**v15 ->**](ReleaseNote-v15)
+
+## [Warning] 更新終了後の不具合情報
+- [更新を終了したバージョンの不具合情報#v16](DeprecatedVersionBugs#v16) を参照
+
+## v16.4.10 ([2021/01/05](https://github.com/cwtickle/danoniplus/releases/tag/v16.4.10))
+- 🐞 同一レーン上に通常矢印とフリーズアローが短い間隔で存在するとき、
+通常矢印の判定が優先されてしまう事象を修正 ( PR #929, #930, #932 )
+
+## v16.4.9 ([2020/12/30](https://github.com/cwtickle/danoniplus/releases/tag/v16.4.9))
+- 🐞 一部のキーを押すと全押し状態になる問題を修正 ( PR #924 )
+
+## v16.4.8 ([2020/12/25](https://github.com/cwtickle/danoniplus/releases/tag/v16.4.8))
+- 🐞 カスタムjs, スキンjsを二重読込している問題を修正 ( PR #917 )
+- 🐞 楽曲・画像読込チェックの待ち時間誤りを修正 ( PR #915 )
+
+## v16.4.7 ([2020/12/21](https://github.com/cwtickle/danoniplus/releases/tag/v16.4.7))
+- 🐞 曲終了直後にリトライキーを押すとALL0のリザルトが表示される問題を修正 ( PR #908 )
+
+## v16.4.6 ([2020/11/23](https://github.com/cwtickle/danoniplus/releases/tag/v16.4.6))
+- 🐞 Display:Colorのボタンが無効化されていた場合に
+ColorTypeの挙動により、Display:Colorの切り替えができてしまう問題を修正 ( PR #892 )
+
+## v16.4.5 ([2020/11/02](https://github.com/cwtickle/danoniplus/releases/tag/v16.4.5))
+- 🐞 速度データ(speed_change)が空の場合、データがあると判断されてしまい
+speed_changeが優先されてしまう問題を修正 ( PR #884 )
+
+## v16.4.4 ([2020/10/16](https://github.com/cwtickle/danoniplus/releases/tag/v16.4.4))
+- 🐞 矢印塗りつぶし有、ステップゾーンをOFFにした場合に
+矢印塗りつぶし部分が残る問題を修正 ( PR #866 )
+
+## v16.4.3 ([2020/10/09](https://github.com/cwtickle/danoniplus/releases/tag/v16.4.3))
+- 🛠️ danoni_main.jsに対してstrictモードを解除
+- 🐞 tuningのみ指定があった場合に制作者リンクが出ない問題を修正 ( PR #850 )
+- 🐞 ツール値出力時、時間表示がおかしくなることがある問題を修正 ( PR #858 )
+
+## v16.4.1 ([2020/09/27](https://github.com/cwtickle/danoniplus/releases/tag/v16.4.1))
+- 🐞 user-selectがSafariブラウザのみ動作しない問題を修正 ( PR #832 )
+
+## v16.4.0 ([2020/09/22](https://github.com/cwtickle/danoniplus/releases/tag/v16.4.0))
+- ⭐ 結果画面のCLEARED / FAILED表示に対する遅延フレーム設定を実装 ( Issue #824, PR #828 )
+- 🛠️ 結果画面周りのコード整理 ( PR #825, #829, #830 )
+- 🛠️ 設定画面（フェードイン）のコード整理 ( PR #826 )
+- 🛠️ 非推奨関数を削除 ( PR #827, #829 )
+
+## v16.3.0 ([2020/09/05](https://github.com/cwtickle/danoniplus/releases/tag/v16.3.0))
+- ⭐ Ready表示のアニメーション変更、先頭色変更に対応 ( PR #820 )
+- 🛠️ Ready表示の遅延フレーム設定について、
+プレイ中のフェードイン有効時は無効にするよう変更 ( Issue #819, PR #820 )
+- 🛠️ Ready表示部分をカスタム関数の前に生成するよう変更 ( PR #820 )
+- 🛠️ リザルトデータについてフリーズアローが無い場合、表記を略すように変更 ( Issue #817, PR #818 )
+
+## v16.2.1 ([2020/08/25](https://github.com/cwtickle/danoniplus/releases/tag/v16.2.1))
+- ⭐ 20個以上のキーに対する色変化（単発矢印・個別）に対応 ( Issue #807, PR #812 )
+- ⭐ リザルトデータのフォーマット機能を実装 ( Issue #809, PR #813 )
+- 🐞 リトライ時に稀に早回しになる不具合を修正、キーリピートを無効化 ( PR #810 )
+- 🐞 キー変換処理が抜けていた部分を修正 ( PR #811 )
+
+## v16.1.0 ([2020/08/22](https://github.com/cwtickle/danoniplus/releases/tag/v16.1.0))
+- ⭐ リザルトデータのクリップボードコピー機能を実装 ( Issue #803, PR #804 )
+- 🛠️ CapsLockキーの無効化設定及び無効キーのメッセージを追加 ( Gitter [2020/08/17](https://gitter.im/danonicw/community?at=5f3a8e4a60892e0c69794df8), Issue #805, PR #806 )
+- 🛠️ Applicationキーがキーコンフィグ画面、メイン画面で反応しないよう変更 ( PR #806 )
+
+## v16.0.4 ([2020/08/14](https://github.com/cwtickle/danoniplus/releases/tag/v16.0.4))
+- 🐞 テンキー一式、atmarkキーが反応しない問題を修正 ( PR #799, #801 )
+
+## v16.0.2 ([2020/08/09](https://github.com/cwtickle/danoniplus/releases/tag/v16.0.2))
+- 🐞 セミコロンキーが反応しない問題を修正 ( Issue #796, PR #797 )
+
+## v16.0.1 ([2020/08/07](https://github.com/cwtickle/danoniplus/releases/tag/v16.0.1))
+- 🐞 Shift+Deleteキーの組み合わせが利かない問題を修正 ( Issue #792, PR #793 )
+
+## v16.0.0 ([2020/08/06](https://github.com/cwtickle/danoniplus/releases/tag/v16.0.0))
+- ⭐ プレイ画面範囲の横幅・位置調整機能を追加 ( Issue #789, PR #790 )
+- 🛠️ `KeyboardEvent.keyCode`を`KeyboardEvent.code`へ置き換え ( Issue #737, PR #783 )
+- 🛠️ ライフ初期値を小数第2位まで内部的に持つよう変更 ( Issue #787, PR #788 )
