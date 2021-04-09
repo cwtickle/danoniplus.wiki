@@ -1,4 +1,4 @@
-# リリースノート / Release Note (v14)
+# Changelog (v14)
 [**<- v15**](Changelog-v15) | **v14** | [**v13 ->**](Changelog-v13)
 
 ## v14.5.20 ([2021-04-07](https:--github.com/cwtickle/danoniplus/releases/tag/v14.5.20))
