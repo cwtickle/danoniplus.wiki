@@ -1,5 +1,5 @@
-# リリースノート / Release Note (v16)
-[**<- v17**](ReleaseNote-v17) | **v16** | [**v15 ->**](ReleaseNote-v15)
+# Changelog (v16)
+[**<- v17**](Changelog-v17) | **v16** | [**v15 ->**](Changelog-v15)
 
 ## [Warning] 更新終了後の不具合情報
 - [更新を終了したバージョンの不具合情報#v16](DeprecatedVersionBugs#v16) を参照
