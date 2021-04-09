@@ -1,0 +1,75 @@
+# リリースノート / Release Note (v13)
+[**<- v14**](ReleaseNote-v14) | **v13** | [**v12 ->**](ReleaseNote-v12)
+
+## [Warning] 更新終了後の不具合情報
+- [更新を終了したバージョンの不具合情報#v13](DeprecatedVersionBugs#v13) を参照
+
+## v13.6.8 ([2020-07-02](https://github.com/cwtickle/danoniplus/releases/tag/v13.6.8))
+- 🛠️ バージョン比較用のリンクをSecurity Policyに変更 ( Issue #759, PR #760 )
+
+## v13.6.7 ([2020-06-27](https://github.com/cwtickle/danoniplus/releases/tag/v13.6.7))
+- 🐞 CustomGauge使用時にクリア失敗時のリザルトモーションが使用できない問題を修正 ( Issue #749, PR #751 )
+
+## v13.6.6 ([2020-06-21](https://github.com/cwtickle/danoniplus/releases/tag/v13.6.6))
+- 🛠️ プレイ中に他のキーイベントが呼ばれないようにするよう変更 ( #741 )
+
+## v13.6.5 ([2020-06-18](https://github.com/cwtickle/danoniplus/releases/tag/v13.6.5))
+- 🐞 通常キーであらかじめデフォルトセットされているキーコンフィグパターンと
+異なるキーを割り当てた際、初回保存時のみそのキーがリセットされる問題を修正 ( #738 )
+
+## v13.6.4 ([2020-05-24](https://github.com/cwtickle/danoniplus/releases/tag/v13.6.4))
+- 🐞 特殊キーの後に通常キーの譜面があると譜面選択できない問題を修正 ( #729 )
+
+## v13.6.3 ([2020-05-13](https://github.com/cwtickle/danoniplus/releases/tag/v13.6.3))
+- 🛠️ バージョン比較用リンクを作成 ( #711 )
+
+## v13.6.2 ([2020-05-04](https://github.com/cwtickle/danoniplus/releases/tag/v13.6.2))
+- 🐞 フリーズ始点判定有効時、シャキン以下の判定関数に
+差分フレーム数としてマイナス値が渡せていない問題を修正 ( #684 )
+
+## v13.6.1 ([2020-04-29](https://github.com/cwtickle/danoniplus/releases/tag/v13.6.1))
+- 🐞 キーコンフィグ画面で、割り当てキーがundefinedとなる場合がある問題を修正 ( #668 )
+
+## v13.6.0 ([2020-04-25](https://github.com/cwtickle/danoniplus/releases/tag/v13.6.0))
+- ⭐ 開始/終了フレームなどを指定するstartFrame, fadeFrame, endFrameについて
+疑似タイマー表記に対応 ( #660 )
+
+## v13.5.1 ([2020-04-16](https://github.com/cwtickle/danoniplus/releases/tag/v13.5.1))
+- ⭐ 判定表示、Hidden+/Sudden+の境界線表示の透明度を調整する「Opacity」を実装 ( #656, #658 )
+- ⭐ Hidden+, Sudden+で表示する境界線のDisplay設定(FilterLine)を追加 ( #655 )
+- 🛠️ 厳密等価演算子が使用されていない箇所を修正 ( #654 )
+
+## v13.4.0 ([2020-04-15](https://github.com/cwtickle/danoniplus/releases/tag/v13.4.0))
+- ⭐ Hidden+とSudden+を同時適用する「Hid&Sud+」を実装 ( #649 )
+- ⭐ Display:JudgmentをJudgment(判定キャラクタ)、FastSlow、Score(判定数)に分離 ( #650 )
+- ⭐ Displayオプションのデフォルト無効化設定を追加 ( #650 )
+- 🛠️ Hidden+, Sudden+適用時、適用するフィルターが片方しかない場合
+もう片方のフィルターの境界線を非表示にするよう変更 ( #649 )
+- 🛠️ Hidden+, Sudden+で使用するショートカットキーをDisplay画面に表示するよう変更 ( #649 )
+- 🛠️ Shuffle機能を使用した場合のTweet表示を一部変更 ( #649 )
+
+## v13.3.1 ([2020-04-12](https://github.com/cwtickle/danoniplus/releases/tag/v13.3.1))
+- ⭐ 既定のキーに対して最低1つの代替キーを設定するよう変更 ( #645 )
+- ⭐ フリーズアロー色の補完について、矢印色を優先してセットした場合の適用ルールを一部変更 ( #644 )
+- 🐞 キーコンフィグ画面で代替キーの無効化ができない問題を修正 ( #647 )
+
+## v13.2.1 ([2020-04-11](https://github.com/cwtickle/danoniplus/releases/tag/v13.2.1))
+- 🐞 設定画面（フェードイン表示）、キーコンフィグ画面（カラータイプ）のid重複を修正 ( #642 )
+
+## v13.2.0 ([2020-04-04](https://github.com/cwtickle/danoniplus/releases/tag/v13.2.0))
+- ⭐ Appearance設定に「Hidden+」「Sudden+」を追加 ( #640 )
+
+## v13.1.1 ([2020-03-30](https://github.com/cwtickle/danoniplus/releases/tag/v13.1.1))
+- ⭐ 従来のfrzColor補完ができる設定を追加 ( #636 )
+- 🛠️ フリーズアロー(矢印)塗りつぶし色を6桁カラーコードで指定した場合、
+透明度が100％になるように変更 ( #636 )
+- 🛠️ danoni_setting(-template).js について、最終更新日を追加 ( #637 )
+- 🛠️ 一部変数のconstをletに変更 ( #638 )
+
+## v13.0.0 ([2020-03-29](https://github.com/cwtickle/danoniplus/releases/tag/v13.0.0))
+- ⭐ 矢印塗りつぶし部分の初期色に対してグラデーション他に対応 ( #626 )
+- ⭐ フリーズアロー初期色 (frzColor)が未定義の場合、
+矢印初期色 (setColor) の値から適用する形式に変更 ( #633 )
+- ⭐ フリーズアロー(矢印)の塗りつぶし部分に対する初期色設定を追加 ( #634 )
+- 🛠️ 自動グラデーション設定 (defaultColorgrd) が有効のとき、
+フリーズアロー失敗時の色がグラデーションしないように変更 ( #633 )
