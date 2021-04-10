@@ -42,60 +42,60 @@ speed_changeが優先されてしまう問題を修正 ( PR [#884](https://githu
 - 🐞 CustomGauge使用時にクリア失敗時のリザルトモーションが使用できない問題を修正 ( Issue [#749](https://github.com/cwtickle/danoniplus/pull/749), PR [#751](https://github.com/cwtickle/danoniplus/pull/751) )
 
 ## v9.4.15 ([2020-06-21](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.15))
-- 🛠️ プレイ中に他のキーイベントが呼ばれないようにするよう変更 ( [#741](https://github.com/cwtickle/danoniplus/pull/741) )
+- 🛠️ プレイ中に他のキーイベントが呼ばれないようにするよう変更 ( PR [#741](https://github.com/cwtickle/danoniplus/pull/741) )
 - 🐞 バージョンチェック用リンクにより画面エラーが表示される問題を修正
 - 🐞 MacOS, iOS (Safari)で音楽データがテキストデータの場合にエラーが表示される問題を修正
 
 ## v9.4.14 ([2020-06-18](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.14))
-- 🐞 通常キーであらかじめデフォルトセットされているキーコンフィグパターンと異なるキーを割り当てた際、初回保存時のみそのキーがリセットされる問題を修正 ( [#738](https://github.com/cwtickle/danoniplus/pull/738) )
+- 🐞 通常キーであらかじめデフォルトセットされているキーコンフィグパターンと異なるキーを割り当てた際、初回保存時のみそのキーがリセットされる問題を修正 ( PR [#738](https://github.com/cwtickle/danoniplus/pull/738) )
 
 ## v9.4.13 ([2020-05-24](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.13))
-- 🐞 特殊キーの後に通常キーの譜面があると譜面選択できない問題を修正 ( [#729](https://github.com/cwtickle/danoniplus/pull/729) )
+- 🐞 特殊キーの後に通常キーの譜面があると譜面選択できない問題を修正 ( PR [#729](https://github.com/cwtickle/danoniplus/pull/729) )
 
 ## v9.4.12 ([2020-05-13](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.12))
-- 🛠️ バージョン比較用リンクを作成 ( [#711](https://github.com/cwtickle/danoniplus/pull/711) )
+- 🛠️ バージョン比較用リンクを作成 ( PR [#711](https://github.com/cwtickle/danoniplus/pull/711) )
 
 ## v9.4.11 ([2020-05-04](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.11))
-- 🛠️ 警告メッセージを常に再作成し手前に来るよう変更 ( [#665](https://github.com/cwtickle/danoniplus/pull/665) )
-- 🛠️ 警告メッセージエリアの最大長を設定し、超過した場合はスクロールするよう変更 ( [#670](https://github.com/cwtickle/danoniplus/pull/670) )
-- 🐞 フリーズ始点判定有効時、シャキン以下の判定関数に差分フレーム数としてマイナス値が渡せていない問題を修正 ( [#684](https://github.com/cwtickle/danoniplus/pull/684) )
+- 🛠️ 警告メッセージを常に再作成し手前に来るよう変更 ( PR [#665](https://github.com/cwtickle/danoniplus/pull/665) )
+- 🛠️ 警告メッセージエリアの最大長を設定し、超過した場合はスクロールするよう変更 ( PR [#670](https://github.com/cwtickle/danoniplus/pull/670) )
+- 🐞 フリーズ始点判定有効時、シャキン以下の判定関数に差分フレーム数としてマイナス値が渡せていない問題を修正 ( PR [#684](https://github.com/cwtickle/danoniplus/pull/684) )
 
 ## v9.4.10 ([2020-04-16](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.10))
-- 🛠️ 厳密等価演算子が使用されていない箇所を修正 ( [#654](https://github.com/cwtickle/danoniplus/pull/654) )
+- 🛠️ 厳密等価演算子が使用されていない箇所を修正 ( PR [#654](https://github.com/cwtickle/danoniplus/pull/654) )
 
 ## v9.4.9 ([2020-04-11](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.9))
-- 🐞 設定画面（フェードイン表示）、キーコンフィグ画面（カラータイプ）のid重複を修正 ( [#642](https://github.com/cwtickle/danoniplus/pull/642) )
+- 🐞 設定画面（フェードイン表示）、キーコンフィグ画面（カラータイプ）のid重複を修正 ( PR [#642](https://github.com/cwtickle/danoniplus/pull/642) )
 
 ## v9.4.8 ([2020-01-04](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.8))
-- 🐞 ロード画面でブロックすべきキーコントロールがブロックされない問題を修正 ( [#581](https://github.com/cwtickle/danoniplus/pull/581) )
-- 🐞 譜面名未指定のときにリザルトコピー時のクレジットがundefinedになる問題を修正 ( [#583](https://github.com/cwtickle/danoniplus/pull/583) )
-- 🐞 結果画面（曲名）のid重複を修正 ( [#567](https://github.com/cwtickle/danoniplus/pull/567) )
+- 🐞 ロード画面でブロックすべきキーコントロールがブロックされない問題を修正 ( PR [#581](https://github.com/cwtickle/danoniplus/pull/581) )
+- 🐞 譜面名未指定のときにリザルトコピー時のクレジットがundefinedになる問題を修正 ( PR [#583](https://github.com/cwtickle/danoniplus/pull/583) )
+- 🐞 結果画面（曲名）のid重複を修正 ( PR [#567](https://github.com/cwtickle/danoniplus/pull/567) )
 
 ## v9.4.6 ([2019-12-14](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.6))
-- 🛠️ Localhost時にフレーム数を表示するように変更 ( [#561](https://github.com/cwtickle/danoniplus/pull/561) )
-- 🛠️ ラベルのID重複を解消 ( [#545](https://github.com/cwtickle/danoniplus/pull/545), [#546](https://github.com/cwtickle/danoniplus/pull/546), [#562](https://github.com/cwtickle/danoniplus/pull/562) )
-- 🛠️ fileでも起動可能なようにcrossorigin属性の付加条件を変更 ( [#564](https://github.com/cwtickle/danoniplus/pull/564) )
+- 🛠️ Localhost時にフレーム数を表示するように変更 ( PR [#561](https://github.com/cwtickle/danoniplus/pull/561) )
+- 🛠️ ラベルのID重複を解消 ( PR [#545](https://github.com/cwtickle/danoniplus/pull/545), [#546](https://github.com/cwtickle/danoniplus/pull/546), [#562](https://github.com/cwtickle/danoniplus/pull/562) )
+- 🛠️ fileでも起動可能なようにcrossorigin属性の付加条件を変更 ( PR [#564](https://github.com/cwtickle/danoniplus/pull/564) )
 
 ## v9.4.5 ([2019-11-11](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.5))
-- 🐞 MacOS, iOS (Safari)においてWeb Audio APIが動作しない問題を修正 ( [#523](https://github.com/cwtickle/danoniplus/pull/523), [#525](https://github.com/cwtickle/danoniplus/pull/525), [#527](https://github.com/cwtickle/danoniplus/pull/527) )
-- 🐞 MacOS, iOS (Safari)でAppearanceが動作しない問題を修正 ( [#523](https://github.com/cwtickle/danoniplus/pull/523) )
+- 🐞 MacOS, iOS (Safari)においてWeb Audio APIが動作しない問題を修正 ( PR [#523](https://github.com/cwtickle/danoniplus/pull/523), [#525](https://github.com/cwtickle/danoniplus/pull/525), [#527](https://github.com/cwtickle/danoniplus/pull/527) )
+- 🐞 MacOS, iOS (Safari)でAppearanceが動作しない問題を修正 ( PR [#523](https://github.com/cwtickle/danoniplus/pull/523) )
 
 ## v9.4.3 ([2019-10-25](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.3))
-- 🛠️ 設定画面で表示されるゲージ詳細の表記を見直し ( [#508](https://github.com/cwtickle/danoniplus/pull/508) )
-- 🛠️ カスタムゲージ設定利用時で、デフォルト以外を選択したときに結果画面にその内容が反映されるように変更 ( [#508](https://github.com/cwtickle/danoniplus/pull/508) )
+- 🛠️ 設定画面で表示されるゲージ詳細の表記を見直し ( PR [#508](https://github.com/cwtickle/danoniplus/pull/508) )
+- 🛠️ カスタムゲージ設定利用時で、デフォルト以外を選択したときに結果画面にその内容が反映されるように変更 ( PR [#508](https://github.com/cwtickle/danoniplus/pull/508) )
 
 ## v9.4.2 ([2019-10-21](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.2))
-- 🐞 Ready?の遅延フレーム設定でAdjustmentが反映されていない問題を修正 ( [#504](https://github.com/cwtickle/danoniplus/pull/504) )
-- 🐞 カスタムゲージ利用時、gaugeSuddenDeathが未定義の場合に設定が反映されない問題を修正 ( [#505](https://github.com/cwtickle/danoniplus/pull/505) )
+- 🐞 Ready?の遅延フレーム設定でAdjustmentが反映されていない問題を修正 ( PR [#504](https://github.com/cwtickle/danoniplus/pull/504) )
+- 🐞 カスタムゲージ利用時、gaugeSuddenDeathが未定義の場合に設定が反映されない問題を修正 ( PR [#505](https://github.com/cwtickle/danoniplus/pull/505) )
 
 ## v9.4.1 ([2019-10-21](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.1))
-- 🛠️ 設定画面で表示されるゲージ詳細のライフ初期値を整数で表示するよう変更 ( [#501](https://github.com/cwtickle/danoniplus/pull/501) )
-- 🐞 個別色変化時にフリーズアロー(AA)ヒット時の色が変わらない問題を修正 ( [#500](https://github.com/cwtickle/danoniplus/pull/500) )
+- 🛠️ 設定画面で表示されるゲージ詳細のライフ初期値を整数で表示するよう変更 ( PR [#501](https://github.com/cwtickle/danoniplus/pull/501) )
+- 🐞 個別色変化時にフリーズアロー(AA)ヒット時の色が変わらない問題を修正 ( PR [#500](https://github.com/cwtickle/danoniplus/pull/500) )
 
 ## v9.4.0 ([2019-10-20](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.0))
-- ⭐️ カスタムゲージ設定の実装 ( [#496](https://github.com/cwtickle/danoniplus/pull/496) )
-- 🛠️ ゲージ設定詳細のデザインを変更 ( [#496](https://github.com/cwtickle/danoniplus/pull/496) )
-- 🛠️ ライフ/ノルマ制の区分と回復・ダメージ量の固定/変動区分を分離 ( [#496](https://github.com/cwtickle/danoniplus/pull/496) )
+- ⭐️ カスタムゲージ設定の実装 ( PR [#496](https://github.com/cwtickle/danoniplus/pull/496) )
+- 🛠️ ゲージ設定詳細のデザインを変更 ( PR [#496](https://github.com/cwtickle/danoniplus/pull/496) )
+- 🛠️ ライフ/ノルマ制の区分と回復・ダメージ量の固定/変動区分を分離 ( PR [#496](https://github.com/cwtickle/danoniplus/pull/496) )
 
 ## v9.3.0 ([2019-10-20](https://github.com/cwtickle/danoniplus/releases/tag/v9.3.0))
 - ⭐️ キーコンフィグ画面からDisplay画面にも戻れるように対応 ( PR [#494](https://github.com/cwtickle/danoniplus/pull/494) )
@@ -103,21 +103,21 @@ speed_changeが優先されてしまう問題を修正 ( PR [#884](https://githu
 - ⭐️ リバース用の歌詞表示（wordRev_data）を実装 ( PR [#497](https://github.com/cwtickle/danoniplus/pull/497) )
 
 ## v9.2.0 ([2019-10-19](https://github.com/cwtickle/danoniplus/releases/tag/v9.2.0))
-- ⭐️ フリーズアローヒット部分の描画方法を変更し、Hidden適用時でもヒット部分がわかるように変更 ( [#492](https://github.com/cwtickle/danoniplus/pull/492) )
-- ⭐️ フリーズアローバーの透明度を常時75％に変更 ( [#492](https://github.com/cwtickle/danoniplus/pull/492) )
-- 🛠️ メイン画面のフレームカウント条件を見直し ( [#492](https://github.com/cwtickle/danoniplus/pull/492) )
-- 🛠️ 矢印描画で対応していたIE/Edge互換設定の撤去 ( [#492](https://github.com/cwtickle/danoniplus/pull/492) )
+- ⭐️ フリーズアローヒット部分の描画方法を変更し、Hidden適用時でもヒット部分がわかるように変更 ( PR [#492](https://github.com/cwtickle/danoniplus/pull/492) )
+- ⭐️ フリーズアローバーの透明度を常時75％に変更 ( PR [#492](https://github.com/cwtickle/danoniplus/pull/492) )
+- 🛠️ メイン画面のフレームカウント条件を見直し ( PR [#492](https://github.com/cwtickle/danoniplus/pull/492) )
+- 🛠️ 矢印描画で対応していたIE/Edge互換設定の撤去 ( PR [#492](https://github.com/cwtickle/danoniplus/pull/492) )
 
 ## v9.1.0 ([2019-10-15](https://github.com/cwtickle/danoniplus/releases/tag/v9.1.0))
-- 🛠️ 2譜面目以降で矢印・背景・マスクモーションが未指定の場合、1譜面目のデータを読み込むように変更 ( [#487](https://github.com/cwtickle/danoniplus/pull/487) )
-- 🐞 背景・マスクモーションでオールクリアが使用できない問題を修正 ( [#488](https://github.com/cwtickle/danoniplus/pull/488) )
+- 🛠️ 2譜面目以降で矢印・背景・マスクモーションが未指定の場合、1譜面目のデータを読み込むように変更 ( PR [#487](https://github.com/cwtickle/danoniplus/pull/487) )
+- 🐞 背景・マスクモーションでオールクリアが使用できない問題を修正 ( PR [#488](https://github.com/cwtickle/danoniplus/pull/488) )
 
 ## v9.0.3 ([2019-10-13](https://github.com/cwtickle/danoniplus/releases/tag/v9.0.3))
-- 🐞 ダミーIDの譜面ヘッダー誤りを修正 ( [#483](https://github.com/cwtickle/danoniplus/pull/483) )
-- 🐞 ダミー矢印/フリーズアロー用カスタム関数が定義できない問題を修正 ( [#485](https://github.com/cwtickle/danoniplus/pull/485) )
+- 🐞 ダミーIDの譜面ヘッダー誤りを修正 ( PR [#483](https://github.com/cwtickle/danoniplus/pull/483) )
+- 🐞 ダミー矢印/フリーズアロー用カスタム関数が定義できない問題を修正 ( PR [#485](https://github.com/cwtickle/danoniplus/pull/485) )
 
 ## v9.0.1 ([2019-10-12](https://github.com/cwtickle/danoniplus/releases/tag/v9.0.1))
-- 🐞 低速時かつフリーズアロー開始判定時にPF判定が早まる問題を修正 ( [#481](https://github.com/cwtickle/danoniplus/pull/481) )
+- 🐞 低速時かつフリーズアロー開始判定時にPF判定が早まる問題を修正 ( PR [#481](https://github.com/cwtickle/danoniplus/pull/481) )
 
 ## v9.0.0 ([2019-10-08](https://github.com/cwtickle/danoniplus/releases/tag/v9.0.0))
 - ⭐️ Appearanceオプションの実装 ( Issue [#475](https://github.com/cwtickle/danoniplus/pull/475), PR [#476](https://github.com/cwtickle/danoniplus/pull/476) )
