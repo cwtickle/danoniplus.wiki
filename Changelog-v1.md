@@ -67,7 +67,7 @@
 - 🛠️ Tweetスコアの表示変数変更（ローカル変数→グローバル変数）( PR [#157](https://github.com/cwtickle/danoniplus/pull/157) )
 
 ## v1.12.0 ([2019-01-04](https://github.com/cwtickle/danoniplus/releases/tag/v1.12.0))
-- ⭐️ タイトル文字以外のフォントを設定できるように変更（[#156](https://github.com/cwtickle/danoniplus/pull/156), Issue [#124](https://github.com/cwtickle/danoniplus/pull/124) ) 
+- ⭐️ タイトル文字以外のフォントを設定できるように変更 ( PR [#156](https://github.com/cwtickle/danoniplus/pull/156), Issue [#124](https://github.com/cwtickle/danoniplus/pull/124) ) 
   - 譜面データ内：customFont にて設定（既定：Meiryo UI）
 - ⭐️ 外部jsファイルのキャッシュを利用しないように変更 ( PR [#156](https://github.com/cwtickle/danoniplus/pull/156) )
 
@@ -75,9 +75,9 @@
 - 🐞 Adjustmentがマイナス値のとき、曲終了時間が短くなる問題を修正 ( PR [#155](https://github.com/cwtickle/danoniplus/pull/155) )
 
 ## v1.11.0 ([2019-01-02](https://github.com/cwtickle/danoniplus/releases/tag/v1.11.0))
-- ⭐️ 判定処理のカスタム処理を分離 ( PR [#154](https://github.com/cwtickle/danoniplus/pull/154), Issue [#151](https://github.com/cwtickle/danoniplus/pull/151) への対応) 
-- ⭐️ ライフ表示について、小数点切り捨てで表示するように変更 ( PR [#154](https://github.com/cwtickle/danoniplus/pull/154), Issue [#150](https://github.com/cwtickle/danoniplus/pull/150) - 2 への対応) 
-- ⭐️ ライフのボーダーラインに使用するフォントサイズをjs側で指定 ( PR [#154](https://github.com/cwtickle/danoniplus/pull/154), Issue [#150](https://github.com/cwtickle/danoniplus/pull/150) - 3 への対応)
+- ⭐️ 判定処理のカスタム処理を分離 ( PR [#154](https://github.com/cwtickle/danoniplus/pull/154), Issue [#151](https://github.com/cwtickle/danoniplus/pull/151) ) 
+- ⭐️ ライフ表示について、小数点切り捨てで表示するように変更 ( PR [#154](https://github.com/cwtickle/danoniplus/pull/154), Issue [#150](https://github.com/cwtickle/danoniplus/pull/150) - 2 ) 
+- ⭐️ ライフのボーダーラインに使用するフォントサイズをjs側で指定 ( PR [#154](https://github.com/cwtickle/danoniplus/pull/154), Issue [#150](https://github.com/cwtickle/danoniplus/pull/150) - 3 )
 
 ## v1.10.1 ([2019-01-01](https://github.com/cwtickle/danoniplus/releases/tag/v1.10.1))
 - 🐞 歌詞表示(追加分)についてフェードイン・アウトが利いていない問題を修正 ( PR [#153](https://github.com/cwtickle/danoniplus/pull/153) )
