@@ -43,11 +43,11 @@
 - 🐞 主要画像をpngに設定したときの参照誤りを修正 ( Issue [#746](https://github.com/cwtickle/danoniplus/pull/746), PR [#750](https://github.com/cwtickle/danoniplus/pull/750) )
 
 ## v15.2.2 ([2020-06-21](https:--github.com/cwtickle/danoniplus/releases/tag/v15.2.2))
-- 🛠️ プレイ中に他のキーイベントが呼ばれないようにするよう変更 ( [#741](https://github.com/cwtickle/danoniplus/pull/741) )
+- 🛠️ プレイ中に他のキーイベントが呼ばれないようにするよう変更 ( PR [#741](https://github.com/cwtickle/danoniplus/pull/741) )
 
 ## v15.2.1 ([2020-06-18](https:--github.com/cwtickle/danoniplus/releases/tag/v15.2.1))
 - 🐞 通常キーであらかじめデフォルトセットされているキーコンフィグパターンと
-異なるキーを割り当てた際、初回保存時のみそのキーがリセットされる問題を修正 ( [#738](https://github.com/cwtickle/danoniplus/pull/738) )
+異なるキーを割り当てた際、初回保存時のみそのキーがリセットされる問題を修正 ( PR [#738](https://github.com/cwtickle/danoniplus/pull/738) )
 
 ## v15.2.0 ([2020-06-13](https:--github.com/cwtickle/danoniplus/releases/tag/v15.2.0))
 - ⭐ 作品コメント文をタイトル画面に表示する機能を実装 ( PR [#734](https://github.com/cwtickle/danoniplus/pull/734) )
@@ -57,23 +57,23 @@
 - ⭐ 曲名・アーティスト名表示の動的設定機能を実装 ( PR [#735](https://github.com/cwtickle/danoniplus/pull/735) )
 
 ## v15.1.3 ([2020-05-26](https:--github.com/cwtickle/danoniplus/releases/tag/v15.1.3))
-- 🐞 フリーズアローヒット時の矢印色が変化しない問題を修正 ( [#731](https://github.com/cwtickle/danoniplus/pull/731) )
+- 🐞 フリーズアローヒット時の矢印色が変化しない問題を修正 ( PR [#731](https://github.com/cwtickle/danoniplus/pull/731) )
 
 ## v15.1.2 ([2020-05-24](https:--github.com/cwtickle/danoniplus/releases/tag/v15.1.2))
-- 🐞 特殊キーの後に通常キーの譜面があると譜面選択できない問題を修正 ( [#729](https://github.com/cwtickle/danoniplus/pull/729) )
+- 🐞 特殊キーの後に通常キーの譜面があると譜面選択できない問題を修正 ( PR [#729](https://github.com/cwtickle/danoniplus/pull/729) )
 
 ## v15.1.1 ([2020-05-23](https:--github.com/cwtickle/danoniplus/releases/tag/v15.1.1))
-- 🐞 MaxComboが初期化されない問題を修正 ( [#727](https://github.com/cwtickle/danoniplus/pull/727) )
+- 🐞 MaxComboが初期化されない問題を修正 ( PR [#727](https://github.com/cwtickle/danoniplus/pull/727) )
 
 ## v15.1.0 ([2020-05-21](https:--github.com/cwtickle/danoniplus/releases/tag/v15.1.0))
-- ⭐ 譜面効果データでフレーム・深度等に数式が使えるよう変更 ( [#718](https://github.com/cwtickle/danoniplus/pull/718), [#720](https://github.com/cwtickle/danoniplus/pull/720) )
-- ⭐ setVal関数に数式に変換するオプションを追加 ( [#718](https://github.com/cwtickle/danoniplus/pull/718) )
-- 🛠️ 色変化、ゲージ、メイン部分のコード整理 ( [#715](https://github.com/cwtickle/danoniplus/pull/715) )
-- 🛠️ 主要画像をpng形式からsvg形式へ変更 ( [#723](https://github.com/cwtickle/danoniplus/pull/723) )
-- 🛠️ タイトル文字のサイズを見直し ( [#725](https://github.com/cwtickle/danoniplus/pull/725) )
+- ⭐ 譜面効果データでフレーム・深度等に数式が使えるよう変更 ( PR [#718](https://github.com/cwtickle/danoniplus/pull/718), [#720](https://github.com/cwtickle/danoniplus/pull/720) )
+- ⭐ setVal関数に数式に変換するオプションを追加 ( PR [#718](https://github.com/cwtickle/danoniplus/pull/718) )
+- 🛠️ 色変化、ゲージ、メイン部分のコード整理 ( PR [#715](https://github.com/cwtickle/danoniplus/pull/715) )
+- 🛠️ 主要画像をpng形式からsvg形式へ変更 ( PR [#723](https://github.com/cwtickle/danoniplus/pull/723) )
+- 🛠️ タイトル文字のサイズを見直し ( PR [#725](https://github.com/cwtickle/danoniplus/pull/725) )
 
 ## v15.0.1 ([2020-05-17](https:--github.com/cwtickle/danoniplus/releases/tag/v15.0.1))
-- 🐞 フリーズアロー始点判定有効時の矢印分がライフ増減値に反映されない問題を修正 ( [#716](https://github.com/cwtickle/danoniplus/pull/716) )
+- 🐞 フリーズアロー始点判定有効時の矢印分がライフ増減値に反映されない問題を修正 ( PR [#716](https://github.com/cwtickle/danoniplus/pull/716) )
 
 ## v15.0.0 ([2020-05-13](https:--github.com/cwtickle/danoniplus/releases/tag/v15.0.0))
 - ⭐ AutoPlay設定に対して一部キーをアシストする設定を追加 ( Issue [#662](https://github.com/cwtickle/danoniplus/pull/662), PR [#705](https://github.com/cwtickle/danoniplus/pull/705) )
