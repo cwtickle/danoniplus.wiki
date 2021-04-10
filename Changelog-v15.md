@@ -81,3 +81,5 @@
 - 🛠️ 外部リンクに対してオンマウスでURLを表示 ( PR [#708](https://github.com/cwtickle/danoniplus/pull/708) )
 - 🛠️ ロード画面の譜面読込前にカスタム関数を追加 ( PR [#709](https://github.com/cwtickle/danoniplus/pull/709) )
 - 🛠️ AutoPlay「ON」を「ALL」に名称変更 ( PR [#705](https://github.com/cwtickle/danoniplus/pull/705) )
+
+[**<- v16**](Changelog-v16) | **v15** | [**v14 ->**](Changelog-v14)
