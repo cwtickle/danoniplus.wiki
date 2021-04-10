@@ -87,3 +87,5 @@ speed_changeが優先されてしまう問題を修正 ( PR [#884](https://githu
 ## v18.0.0 ([2020-10-25](https://github.com/cwtickle/danoniplus/releases/tag/v18.0.0))
 - 🛠️ 矢印・フリーズアロー個別属性を見直し ( Issue [#878](https://github.com/cwtickle/danoniplus/pull/878), PR [#879](https://github.com/cwtickle/danoniplus/pull/879) )
 - 🛠️ その他コードの整理 ( PR [#876](https://github.com/cwtickle/danoniplus/pull/876), [#879](https://github.com/cwtickle/danoniplus/pull/879) )
+
+[**<- v19**](Changelog-v19) | **v18** | [**v17 ->**](Changelog-v17)
