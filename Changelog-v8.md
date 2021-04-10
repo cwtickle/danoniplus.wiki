@@ -101,3 +101,5 @@
 - ⭐️ 楽曲のフェードアウト長を指定できるように変更 ( Issue [#413](https://github.com/cwtickle/danoniplus/pull/413), PR [#420](https://github.com/cwtickle/danoniplus/pull/420) )
 - ⭐️ 速度変化表記 (speed_data/change)の統一 ( Issue [#416](https://github.com/cwtickle/danoniplus/pull/416), PR [#421](https://github.com/cwtickle/danoniplus/pull/421) )
 - ⭐️ ステップゾーン(下)位置を変更できる設定を追加 ( PR [#424](https://github.com/cwtickle/danoniplus/pull/424) )
+
+[**<- v9**](Changelog-v9) | **v8** | [**v7 ->**](Changelog-v7)
