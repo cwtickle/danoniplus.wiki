@@ -74,3 +74,5 @@
 - ⭐ フリーズアロー(矢印)の塗りつぶし部分に対する初期色設定を追加 ( PR [#634](https://github.com/cwtickle/danoniplus/pull/634) )
 - 🛠️ 自動グラデーション設定 (defaultColorgrd) が有効のとき、
 フリーズアロー失敗時の色がグラデーションしないように変更 ( PR [#633](https://github.com/cwtickle/danoniplus/pull/633) )
+
+[**<- v14**](Changelog-v14) | **v13** | [**v12 ->**](Changelog-v12)
