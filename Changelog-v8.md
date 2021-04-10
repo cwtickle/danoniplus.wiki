@@ -1,4 +1,6 @@
 # Changelog (v8)
+⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
+
 [**<- v9**](Changelog-v9) | **v8** | [**v7 ->**](Changelog-v7)
 
 ## [Warning] 更新終了後の不具合情報
