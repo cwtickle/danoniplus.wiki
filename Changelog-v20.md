@@ -51,3 +51,5 @@
 - ⭐ 右クリック操作の無いボタンに対して処理を追加できるように変更 ( PR [#970](https://github.com/cwtickle/danoniplus/pull/970) )
 - 🛠️ 古い関数・変数の整理、単独変数のオブジェクト集約 ( PR [#971](https://github.com/cwtickle/danoniplus/pull/971) )
 - 🛠️ 判定周りのコード整理 ( PR [#969](https://github.com/cwtickle/danoniplus/pull/969) )
+
+[**<- v21**](Changelog-v21) | **v20** | [**v19 ->**](Changelog-v19)
