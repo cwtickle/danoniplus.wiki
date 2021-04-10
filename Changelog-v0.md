@@ -1,4 +1,6 @@
 # Changelog (v0)
+⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
+
 [**<- v1**](Changelog-v1) | **v0** |
 
 ## [Warning] 開発版における注意点
