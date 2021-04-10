@@ -66,3 +66,5 @@
 - ⭐️ 7keyの既定のキーコンフィグを追加 ( PR [#555](https://github.com/cwtickle/danoniplus/pull/555) )
 - 🛠️ 別キーモードで、指定の必要が無い項目を削除 ( PR [#555](https://github.com/cwtickle/danoniplus/pull/555) )
 - 🛠️ fileでも起動可能なようにcrossorigin属性の付加条件を変更 ( PR [#564](https://github.com/cwtickle/danoniplus/pull/564) )
+
+[**<- v12**](Changelog-v12) | **v11** | [**v10 ->**](Changelog-v10)
