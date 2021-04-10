@@ -115,3 +115,5 @@ speed_changeが優先されてしまう問題を修正 ( PR [#884](https://githu
 - 🛠️ 警告メッセージを常に再作成し手前に来るよう変更 ( PR [#665](https://github.com/cwtickle/danoniplus/pull/665) )
 - 🛠️ 警告メッセージエリアの最大長を設定し、超過した場合はスクロールするよう変更 ( PR [#670](https://github.com/cwtickle/danoniplus/pull/670) )
 - 🐞 キーコンフィグ画面で、割り当てキーがundefinedとなる場合がある問題を修正 ( PR [#668](https://github.com/cwtickle/danoniplus/pull/668) )
+
+[**<- v15**](Changelog-v15) | **v14** | [**v13 ->**](Changelog-v13)
