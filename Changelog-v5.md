@@ -137,3 +137,5 @@
 
 ## v5.0.0 ([2019-05-16](https://github.com/cwtickle/danoniplus/releases/tag/v5.0.0))
 - 🛠️ 設定画面のスクリプトを整理 ( PR [#291](https://github.com/cwtickle/danoniplus/pull/291) ) 
+
+[**<- v6**](Changelog-v6) | **v5** | [**v4 ->**](Changelog-v4)
