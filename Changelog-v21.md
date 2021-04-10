@@ -25,10 +25,8 @@
 ## v21.1.0 ([2021-03-19](https://github.com/cwtickle/danoniplus/releases/tag/v21.1.0))
 - ⭐ 譜面毎にカスタムゲージリストが作成できるように変更 ( PR [#1024](https://github.com/cwtickle/danoniplus/pull/1024) )
 - ⭐ ゲージ個別設定（譜面ヘッダー）について、譜面毎の分割記法に対応 ( PR [#1024](https://github.com/cwtickle/danoniplus/pull/1024) )
-- ⭐ 譜面分割＆譜面番号可変時、初期矢印・フリーズアロー色（setColor2, frzColor2, ...）を
-譜面番号固定時と同様、個別の譜面ファイルへ記載できるように変更 ( PR [#1024](https://github.com/cwtickle/danoniplus/pull/1024) )
-- ⭐ カスタムゲージリストについて、ライフ制ゲージ/ノルマ制ゲージ/共通設定ファイルで
-指定のリストを設定できるよう変更 ( Issue [#1026](https://github.com/cwtickle/danoniplus/pull/1026), PR [#1027](https://github.com/cwtickle/danoniplus/pull/1027) )
+- ⭐ 譜面分割＆譜面番号可変時、初期矢印・フリーズアロー色（setColor2, frzColor2, ...）を譜面番号固定時と同様、個別の譜面ファイルへ記載できるように変更 ( PR [#1024](https://github.com/cwtickle/danoniplus/pull/1024) )
+- ⭐ カスタムゲージリストについて、ライフ制ゲージ/ノルマ制ゲージ/共通設定ファイルで指定のリストを設定できるよう変更 ( Issue [#1026](https://github.com/cwtickle/danoniplus/pull/1026), PR [#1027](https://github.com/cwtickle/danoniplus/pull/1027) )
 - 🛠️ 文字列関連のコード整理 ( PR [#1024](https://github.com/cwtickle/danoniplus/pull/1024), [#1025](https://github.com/cwtickle/danoniplus/pull/1025) )
 
 ## v21.0.0 ([2021-03-12](https://github.com/cwtickle/danoniplus/releases/tag/v21.0.0))
