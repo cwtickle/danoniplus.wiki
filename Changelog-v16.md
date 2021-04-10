@@ -76,3 +76,5 @@ speed_changeが優先されてしまう問題を修正 ( PR [#884](https://githu
 - ⭐ プレイ画面範囲の横幅・位置調整機能を追加 ( Issue [#789](https://github.com/cwtickle/danoniplus/pull/789), PR [#790](https://github.com/cwtickle/danoniplus/pull/790) )
 - 🛠️ `KeyboardEvent.keyCode`を`KeyboardEvent.code`へ置き換え ( Issue [#737](https://github.com/cwtickle/danoniplus/pull/737), PR [#783](https://github.com/cwtickle/danoniplus/pull/783) )
 - 🛠️ ライフ初期値を小数第2位まで内部的に持つよう変更 ( Issue [#787](https://github.com/cwtickle/danoniplus/pull/787), PR [#788](https://github.com/cwtickle/danoniplus/pull/788) )
+
+[**<- v17**](Changelog-v17) | **v16** | [**v15 ->**](Changelog-v15)
