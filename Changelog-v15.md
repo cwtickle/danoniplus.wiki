@@ -1,4 +1,6 @@
 # Changelog (v15)
+⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
+
 [**<- v16**](Changelog-v16) | **v15** | [**v14 ->**](Changelog-v14)
 
 ## [Warning] 更新終了後の不具合情報
