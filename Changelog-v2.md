@@ -1,4 +1,3 @@
-# Changelog (v2)
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
 
 [**<- v3**](Changelog-v3) | **v2** | [**v1 ->**](Changelog-v1)
