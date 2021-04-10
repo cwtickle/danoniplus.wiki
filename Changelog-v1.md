@@ -2,7 +2,7 @@
 [**<- v2**](Changelog-v2) | **v1** | [**v0 ->**](Changelog-v0)
 
 ## [Warning] 更新終了後の不具合情報
-- [更新を終了したバージョンの不具合情報#v6](DeprecatedVersionBugs#v1) を参照
+- [更新を終了したバージョンの不具合情報#v1](DeprecatedVersionBugs#v1) を参照
 
 ## v1.15.17 ([2019-10-08](https://github.com/cwtickle/danoniplus/releases/tag/v1.15.17))
 - 🐞 速度変化が同一フレームにあると正常に動作しなくなる不具合を修正 ( PR [#477](https://github.com/cwtickle/danoniplus/pull/477) )
