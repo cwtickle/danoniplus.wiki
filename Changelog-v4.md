@@ -1,4 +1,6 @@
 # Changelog (v4)
+⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
+
 [**<- v5**](Changelog-v5) | **v4** | [**v3 ->**](Changelog-v3)
 
 ## [Warning] 更新終了後の不具合情報
