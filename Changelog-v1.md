@@ -75,9 +75,9 @@
 - 🐞 Adjustmentがマイナス値のとき、曲終了時間が短くなる問題を修正 ( PR [#155](https://github.com/cwtickle/danoniplus/pull/155) )
 
 ## v1.11.0 ([2019-01-02](https://github.com/cwtickle/danoniplus/releases/tag/v1.11.0))
-- ⭐️ 判定処理のカスタム処理を分離 ([#154](https://github.com/cwtickle/danoniplus/pull/154), Issue [#151](https://github.com/cwtickle/danoniplus/pull/151) への対応) 
-- ⭐️ ライフ表示について、小数点切り捨てで表示するように変更 ([#154](https://github.com/cwtickle/danoniplus/pull/154), Issue [#150](https://github.com/cwtickle/danoniplus/pull/150) - 2 への対応) 
-- ⭐️ ライフのボーダーラインに使用するフォントサイズをjs側で指定 ([#154](https://github.com/cwtickle/danoniplus/pull/154), Issue [#150](https://github.com/cwtickle/danoniplus/pull/150) - 3 への対応)
+- ⭐️ 判定処理のカスタム処理を分離 ( PR [#154](https://github.com/cwtickle/danoniplus/pull/154), Issue [#151](https://github.com/cwtickle/danoniplus/pull/151) への対応) 
+- ⭐️ ライフ表示について、小数点切り捨てで表示するように変更 ( PR [#154](https://github.com/cwtickle/danoniplus/pull/154), Issue [#150](https://github.com/cwtickle/danoniplus/pull/150) - 2 への対応) 
+- ⭐️ ライフのボーダーラインに使用するフォントサイズをjs側で指定 ( PR [#154](https://github.com/cwtickle/danoniplus/pull/154), Issue [#150](https://github.com/cwtickle/danoniplus/pull/150) - 3 への対応)
 
 ## v1.10.1 ([2019-01-01](https://github.com/cwtickle/danoniplus/releases/tag/v1.10.1))
 - 🐞 歌詞表示(追加分)についてフェードイン・アウトが利いていない問題を修正 ( PR [#153](https://github.com/cwtickle/danoniplus/pull/153) )
