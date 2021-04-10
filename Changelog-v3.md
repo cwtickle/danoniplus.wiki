@@ -92,3 +92,5 @@
 
 ## v3.0.0 ([2019-02-25](https://github.com/cwtickle/danoniplus/releases/tag/v3.0.0))
 - 🛠️ 製作者別設定ファイルを追加 ( PR [#210](https://github.com/cwtickle/danoniplus/pull/210) )
+
+[**<- v4**](Changelog-v4) | **v3** | [**v2 ->**](Changelog-v2)
