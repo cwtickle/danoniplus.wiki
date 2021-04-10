@@ -78,3 +78,5 @@
 - 🛠️ 設定画面で、設定項目ごとにdiv要素をまとめるように変更 ( PR [#519](https://github.com/cwtickle/danoniplus/pull/519) )
 - 🛠️ 設定画面の項目を囲うオブジェクト(optionsprite)の位置を中央揃えになるように調整 ( PR [#519](https://github.com/cwtickle/danoniplus/pull/519) )
 - 🛠️ ParaFla版の矢印画像を追加 ( PR [#521](https://github.com/cwtickle/danoniplus/pull/521) )
+
+[**<- v11**](Changelog-v11) | **v10** | [**v9 ->**](Changelog-v9)
