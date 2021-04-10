@@ -159,3 +159,5 @@
 - ⭐️ 作品別customjsファイルを新設
 
 ※これ以前のバージョンについては[こちら](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)をご覧ください。
+
+[**<- v1**](Changelog-v1) | **v0** |
