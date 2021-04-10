@@ -139,3 +139,5 @@
 ## v4.0.0 ([2019-04-25](https://github.com/cwtickle/danoniplus/releases/tag/v4.0.0))
 - ⭐️ 譜面別の複数曲読込に対応 ( PR [#252](https://github.com/cwtickle/danoniplus/pull/252) )  
 - ⭐️ 譜面別に曲名を複数表示できるように変更 ( PR [#252](https://github.com/cwtickle/danoniplus/pull/252) ) 
+
+[**<- v5**](Changelog-v5) | **v4** | [**v3 ->**](Changelog-v3)
