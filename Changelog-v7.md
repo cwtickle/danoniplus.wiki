@@ -1,5 +1,5 @@
 # Changelog (v7)
-[**<- v8**](Changelog-v10) | **v7** | [**v6 ->**](Changelog-v6)
+[**<- v8**](Changelog-v8) | **v7** | [**v6 ->**](Changelog-v6)
 
 ## [Warning] 更新終了後の不具合情報
 - [更新を終了したバージョンの不具合情報#v7](DeprecatedVersionBugs#v7) を参照
