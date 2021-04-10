@@ -94,3 +94,5 @@
 
 ## v2.0.0 ([2019-01-18](https://github.com/cwtickle/danoniplus/releases/tag/v2.0.0))
 - 🛠️ テンプレート文字列を使用するように変更 ( PR [#162](https://github.com/cwtickle/danoniplus/pull/162), [#163](https://github.com/cwtickle/danoniplus/pull/163) )
+
+[**<- v3**](Changelog-v3) | **v2** | [**v1 ->**](Changelog-v1)
