@@ -26,6 +26,12 @@
 - 🛠️ フォントリスト取得関数にて優先フォントが指定できるよう変更 ( PR [#994](https://github.com/cwtickle/danoniplus/pull/994) )
 - 🐞 タイトル文字、譜面名のフォントサイズに関する不具合の修正 ( PR [#997](https://github.com/cwtickle/danoniplus/pull/997) )
 
+## v20.2.1 ([2021-02-20](https://github.com/cwtickle/danoniplus/releases/tag/v20.2.1))
+- 🛠️ KeyConfig画面のTo Settingsボタンの表示部にg_lblNameObjを適用 ( PR [#986](https://github.com/cwtickle/danoniplus/pull/986) )
+- 🛠️ ショートカット表示部分のフォーマット方法を拡張 ( PR [#987](https://github.com/cwtickle/danoniplus/pull/987) )
+- 🛠️ imgタグ生成時においてcrossOrigin属性を付与するよう変更 ( PR [#988](https://github.com/cwtickle/danoniplus/pull/988) )
+- 🐞 preloadFile関数において画像ファイル以外が指定された場合の問題を修正 ( PR [#989](https://github.com/cwtickle/danoniplus/pull/989) )
+
 ## v20.2.0 ([2021-02-16](https://github.com/cwtickle/danoniplus/releases/tag/v20.2.0))
 - ⭐ ボタン・ショートカットキー有効化までのフレーム数設定を実装 ( PR [#982](https://github.com/cwtickle/danoniplus/pull/982) )
 - ⭐ 11ikeyに方向表示が異なるキーパターンを追加 ( PR [#936](https://github.com/cwtickle/danoniplus/pull/936) )
