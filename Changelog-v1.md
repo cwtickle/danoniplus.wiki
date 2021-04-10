@@ -163,3 +163,5 @@
 - ⭐️ Clear, Failed条件及び結果画面のモーションを追加 ( PR [#109](https://github.com/cwtickle/danoniplus/pull/109) )
 - ⭐️ Gaugeオプションの実装 ( PR [#109](https://github.com/cwtickle/danoniplus/pull/109) )
 - 🐞 IE11でゲーム開始直後に止まる問題を修正 ( PR [#108](https://github.com/cwtickle/danoniplus/pull/108) )
+
+[**<- v2**](Changelog-v2) | **v1** | [**v0 ->**](Changelog-v0)
