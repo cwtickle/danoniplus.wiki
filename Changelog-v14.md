@@ -1,4 +1,6 @@
 # Changelog (v14)
+⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
+
 [**<- v15**](Changelog-v15) | **v14** | [**v13 ->**](Changelog-v13)
 
 ## v14.5.20 ([2021-04-07](https://github.com/cwtickle/danoniplus/releases/tag/v14.5.20))
