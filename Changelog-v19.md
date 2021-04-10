@@ -1,4 +1,6 @@
 # Changelog (v19)
+⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
+
 [**<- v20**](Changelog-v20) | **v19** | [**v18 ->**](Changelog-v18)
 
 ## v19.5.7 ([2021-04-07](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.7))
