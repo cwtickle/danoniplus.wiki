@@ -67,3 +67,5 @@ Defaultに戻すと矢印色が適用できなくなる問題を修正 ( PR [#61
 - 🛠️ レベル値や譜面密度情報をHTML上で利用できるように、事前に読み込む仕様に変更 ( PR [#599](https://github.com/cwtickle/danoniplus/pull/599), [#600](https://github.com/cwtickle/danoniplus/pull/600) )
 - 🛠️ データ読込関数(loadScript)について読込結果を取得できるように変更 ( PR [#600](https://github.com/cwtickle/danoniplus/pull/600) )
 - 🐞 譜面番号固定時、リザルトモーションが反映されないことがある問題を修正 ( PR [#599](https://github.com/cwtickle/danoniplus/pull/599) )
+
+[**<- v13**](Changelog-v13) | **v12** | [**v11 ->**](Changelog-v11)
