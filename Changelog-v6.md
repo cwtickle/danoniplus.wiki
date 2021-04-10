@@ -1,4 +1,3 @@
-# Changelog (v6)
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
 
 [**<- v7**](Changelog-v7) | **v6** | [**v5 ->**](Changelog-v5)
