@@ -123,3 +123,5 @@ speed_changeが優先されてしまう問題を修正 ( PR [#884](https://githu
 ## v9.0.0 ([2019-10-08](https://github.com/cwtickle/danoniplus/releases/tag/v9.0.0))
 - ⭐️ Appearanceオプションの実装 ( Issue [#475](https://github.com/cwtickle/danoniplus/pull/475), PR [#476](https://github.com/cwtickle/danoniplus/pull/476) )
 - ⭐️ Appearance有効/無効設定の追加 ( PR [#476](https://github.com/cwtickle/danoniplus/pull/476) )
+
+[**<- v10**](Changelog-v10) | **v9** | [**v8 ->**](Changelog-v8)
