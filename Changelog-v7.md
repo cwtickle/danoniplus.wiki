@@ -117,3 +117,5 @@
 ## v7.0.0 ([2019-07-08](https://github.com/cwtickle/danoniplus/releases/tag/v7.0.0))
 - ⭐️ 矢印・フリーズアローにCSSモーション機能を実装 ( PR [#367](https://github.com/cwtickle/danoniplus/pull/367) )
 - ⭐️ キーブロック対象にEscapeキーを追加 ( PR [#368](https://github.com/cwtickle/danoniplus/pull/368) )
+
+[**<- v8**](Changelog-v8) | **v7** | [**v6 ->**](Changelog-v6)
