@@ -81,3 +81,5 @@
 ## v6.0.0 ([2019-06-22](https://github.com/cwtickle/danoniplus/releases/tag/v6.0.0))
 - ⭐️ ダミー矢印・フリーズアロー機能の実装 ( PR [#346](https://github.com/cwtickle/danoniplus/pull/346) )
 - 🛠️ メイン処理を中心にコードを整理・見直し ( PR [#346](https://github.com/cwtickle/danoniplus/pull/346) )
+
+[**<- v7**](Changelog-v7) | **v6** | [**v5 ->**](Changelog-v5)
