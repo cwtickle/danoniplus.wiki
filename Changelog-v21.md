@@ -1,4 +1,6 @@
 # Changelog (v21)
+⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
+
  | **v21** | [**v20 ->**](Changelog-v20)
 
 ## v21.4.2 ([2021-04-07](https://github.com/cwtickle/danoniplus/releases/tag/v21.4.2))
