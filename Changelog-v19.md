@@ -1,6 +1,6 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
 
-[**<- v20**](Changelog-v20) | **v19** | [**v18 ->**](Changelog-v18)
+[**<- v21**](Changelog-v21) | [**v20**](Changelog-v20) | **v19** | [**v18**](Changelog-v18) | [**v17**](Changelog-v17) | [**v16**](Changelog-v16) | [**v15 ->**](Changelog-v15)
 
 ## v19.5.7 ([2021-04-07](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.7))
 - 🐞 空の矢印データを含む譜面にS-Randomをかけるとフルコン演出が早まる問題を修正
