@@ -78,3 +78,5 @@ speed_changeが優先されてしまう問題を修正 ( PR [#884](https://githu
 - 🛠️ ラベル・ボタン・色付きオブジェクト作成用関数を作り直し ( Issue [#833](https://github.com/cwtickle/danoniplus/pull/833), PR [#834](https://github.com/cwtickle/danoniplus/pull/834) )
 - 🛠️ コードの整理 ( PR [#835](https://github.com/cwtickle/danoniplus/pull/835), [#837](https://github.com/cwtickle/danoniplus/pull/837) )
 - 🐞 user-selectがSafariブラウザのみ動作しない問題を修正 ( PR [#832](https://github.com/cwtickle/danoniplus/pull/832) )
+
+[**<- v18**](Changelog-v18) | **v17** | [**v16 ->**](Changelog-v16)
