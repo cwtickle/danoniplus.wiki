@@ -6,7 +6,7 @@
 - [更新を終了したバージョンの不具合情報#v2](DeprecatedVersionBugs#v2) を参照
 
 ## v2.9.11 ([2019-05-31](https://github.com/cwtickle/danoniplus/releases/tag/v2.9.11))
-- 🐞 同時押しの数によって矢印タイミングがずれる問題を修正 ( PR [#323](https://github.com/cwtickle/danoniplus/pull/323) )
+- 🐞 判定基準位置が1フレーム手前になっている問題を修正 ( PR [#318](https://github.com/cwtickle/danoniplus/pull/318), [#323](https://github.com/cwtickle/danoniplus/pull/323) ) <- :boom: **initial**
 
 ## v2.9.7 ([2019-05-21](https://github.com/cwtickle/danoniplus/releases/tag/v2.9.7))
 - 🐞 back_dataのフレーム数が小さすぎる場合に画面が止まる問題を修正 ( PR [#305](https://github.com/cwtickle/danoniplus/pull/305) )
