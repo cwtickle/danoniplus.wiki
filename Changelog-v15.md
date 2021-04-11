@@ -62,7 +62,7 @@
 - 🐞 特殊キーの後に通常キーの譜面があると譜面選択できない問題を修正 ( PR [#729](https://github.com/cwtickle/danoniplus/pull/729) ) <- :boom: [**v4.6.2**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v4#v462-2019-05-04)
 
 ## v15.1.1 ([2020-05-23](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.1))
-- 🐞 MaxComboが初期化されない問題を修正 ( PR [#727](https://github.com/cwtickle/danoniplus/pull/727) )
+- 🐞 MaxComboが初期化されない問題を修正 ( PR [#727](https://github.com/cwtickle/danoniplus/pull/727) ) <- :boom: [**v15.1.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v15#v1510-2020-05-21)
 
 ## v15.1.0 ([2020-05-21](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.0))
 - ⭐ 譜面効果データでフレーム・深度等に数式が使えるよう変更 ( PR [#718](https://github.com/cwtickle/danoniplus/pull/718), [#720](https://github.com/cwtickle/danoniplus/pull/720) )
@@ -72,7 +72,7 @@
 - 🛠️ タイトル文字のサイズを見直し ( PR [#725](https://github.com/cwtickle/danoniplus/pull/725) )
 
 ## v15.0.1 ([2020-05-17](https://github.com/cwtickle/danoniplus/releases/tag/v15.0.1))
-- 🐞 フリーズアロー始点判定有効時の矢印分がライフ増減値に反映されない問題を修正 ( PR [#716](https://github.com/cwtickle/danoniplus/pull/716) )
+- 🐞 フリーズアロー始点判定有効時の矢印分がライフ増減値に反映されない問題を修正 ( PR [#716](https://github.com/cwtickle/danoniplus/pull/716) ) <- :boom: [**v15.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v15#v1500-2020-05-13)
 
 ## v15.0.0 ([2020-05-13](https://github.com/cwtickle/danoniplus/releases/tag/v15.0.0))
 - ⭐ AutoPlay設定に対して一部キーをアシストする設定を追加 ( Issue [#662](https://github.com/cwtickle/danoniplus/pull/662), PR [#705](https://github.com/cwtickle/danoniplus/pull/705) )
