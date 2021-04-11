@@ -33,7 +33,7 @@
 
 ## v14.5.11 ([2020-10-09](https://github.com/cwtickle/danoniplus/releases/tag/v14.5.11))
 - 🛠️ danoni_main.jsに対してstrictモードを解除
-- 🐞 tuningのみ指定があった場合に制作者リンクが出ない問題を修正 ( PR [#850](https://github.com/cwtickle/danoniplus/pull/850) )
+- 🐞 tuningのみ指定があった場合に制作者リンクが出ない問題を修正 ( PR [#850](https://github.com/cwtickle/danoniplus/pull/850) ) <- :boom: [**v3.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v3#v300-2019-02-25)
 - 🐞 ツール値出力時、時間表示がおかしくなることがある問題を修正 ( PR [#858](https://github.com/cwtickle/danoniplus/pull/858) ) <- :boom: [**v12.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v12#v1200-2020-02-09) <- [**v2.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v2#v200-2019-01-18)
 
 ## v14.5.9 ([2020-08-24](https://github.com/cwtickle/danoniplus/releases/tag/v14.5.9))
