@@ -27,7 +27,7 @@
 - 🐞 速度変化が同一フレームにあると正常に動作しなくなる不具合を修正 ( PR [#477](https://github.com/cwtickle/danoniplus/pull/477) ) <- :boom: **initial**
 
 ## v8.7.2 ([2019-10-06](https://github.com/cwtickle/danoniplus/releases/tag/v8.7.2))
-- 🐞 エスケープ文字の適用順序誤りを修正 ( PR [#472](https://github.com/cwtickle/danoniplus/pull/472), [#473](https://github.com/cwtickle/danoniplus/pull/473) )
+- 🐞 エスケープ文字の適用順序誤りを修正 ( PR [#472](https://github.com/cwtickle/danoniplus/pull/472), [#473](https://github.com/cwtickle/danoniplus/pull/473) ) <- :boom: [**v0.66.x**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v0#v066x-2018-11-16)
 
 ## v8.7.1 ([2019-10-05](https://github.com/cwtickle/danoniplus/releases/tag/v8.7.1))
 - 🐞 FPSが小数の場合にタイマーが作動しない問題を修正 ( PR [#470](https://github.com/cwtickle/danoniplus/pull/470) )
