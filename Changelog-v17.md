@@ -68,11 +68,11 @@
 ## v17.1.0 ([2020-09-28](https://github.com/cwtickle/danoniplus/releases/tag/v17.1.0))
 - ⭐ ボタンクリック後の処理に対して処理を追加できる機能を実装 ( PR [#841](https://github.com/cwtickle/danoniplus/pull/841) )
 - ⭐ ボタン及びラベルのスタイル一括変更関数を実装 ( PR [#841](https://github.com/cwtickle/danoniplus/pull/841) )
-- 🐞 フェードイン時、フリーズアローの計算処理で止まる問題を修正 ( Gitter [2020-09-27](https://gitter.im/danonicw/community?at=5f7096740b5f3873c9f74f7e), PR [#842](https://github.com/cwtickle/danoniplus/pull/842) )
+- 🐞 フェードイン時、フリーズアローの計算処理で止まる問題を修正 ( Gitter [2020-09-27](https://gitter.im/danonicw/community?at=5f7096740b5f3873c9f74f7e), PR [#842](https://github.com/cwtickle/danoniplus/pull/842) ) <- :boom: [**v17.0.1**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v17#v1701-2020-09-27)
 
 ## v17.0.1 ([2020-09-27](https://github.com/cwtickle/danoniplus/releases/tag/v17.0.1))
 - 🛠️ ラベル・ボタン・色付きオブジェクト作成用関数を作り直し ( Issue [#833](https://github.com/cwtickle/danoniplus/pull/833), PR [#834](https://github.com/cwtickle/danoniplus/pull/834) )
 - 🛠️ コードの整理 ( PR [#835](https://github.com/cwtickle/danoniplus/pull/835), [#837](https://github.com/cwtickle/danoniplus/pull/837) )
-- 🐞 user-selectがSafariブラウザのみ動作しない問題を修正 ( PR [#832](https://github.com/cwtickle/danoniplus/pull/832) )
+- 🐞 user-selectがSafariブラウザのみ動作しない問題を修正 ( PR [#832](https://github.com/cwtickle/danoniplus/pull/832) ) <- :boom: [**v16.4.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v16#v1640-2020-09-22)
 
 [**<- v18**](Changelog-v18) | **v17** | [**v16 ->**](Changelog-v16)
