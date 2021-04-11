@@ -39,7 +39,7 @@
 
 ## v15.3.0 ([2020-06-27](https://github.com/cwtickle/danoniplus/releases/tag/v15.3.0))
 - ⭐ Reverse時に条件付きで歌詞を上下逆の位置に表示するよう変更 ( Issue [#747](https://github.com/cwtickle/danoniplus/pull/747), PR [#752](https://github.com/cwtickle/danoniplus/pull/752) )
-- 🐞 CustomGauge使用時にクリア失敗時のリザルトモーションが使用できない問題を修正 ( Issue [#749](https://github.com/cwtickle/danoniplus/pull/749), PR [#751](https://github.com/cwtickle/danoniplus/pull/751) )
+- 🐞 カスタムゲージ使用時にクリア失敗時のリザルトモーションが使用できない問題を修正 ( Issue [#749](https://github.com/cwtickle/danoniplus/pull/749), PR [#751](https://github.com/cwtickle/danoniplus/pull/751) ) <- :boom: [**v9.4.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v9#v940-2019-10-20)
 - 🐞 主要画像をpngに設定したときの参照誤りを修正 ( Issue [#746](https://github.com/cwtickle/danoniplus/pull/746), PR [#750](https://github.com/cwtickle/danoniplus/pull/750) )
 
 ## v15.2.2 ([2020-06-21](https://github.com/cwtickle/danoniplus/releases/tag/v15.2.2))
