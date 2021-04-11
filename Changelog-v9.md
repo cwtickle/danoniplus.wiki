@@ -64,7 +64,7 @@
 - 🛠️ 厳密等価演算子が使用されていない箇所を修正 ( PR [#654](https://github.com/cwtickle/danoniplus/pull/654) )
 
 ## v9.4.9 ([2020-04-11](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.9))
-- 🐞 設定画面（フェードイン表示）、キーコンフィグ画面（カラータイプ）のid重複を修正 ( PR [#642](https://github.com/cwtickle/danoniplus/pull/642) )
+- 🐞 設定画面（フェードイン表示）、キーコンフィグ画面（カラータイプ）のid重複を修正 ( PR [#642](https://github.com/cwtickle/danoniplus/pull/642) ) <- :boom: [**v3.12.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v3#v3120-2019-04-21), [**v0.76.x**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v0#v076x-2018-11-24)
 
 ## v9.4.8 ([2020-01-04](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.8))
 - 🐞 ロード画面でブロックすべきキーコントロールがブロックされない問題を修正 ( PR [#581](https://github.com/cwtickle/danoniplus/pull/581) )
