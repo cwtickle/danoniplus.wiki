@@ -120,20 +120,20 @@
 - ⭐️ ハイスコア機能の実装 ( PR [#261](https://github.com/cwtickle/danoniplus/pull/261), Issue [#205](https://github.com/cwtickle/danoniplus/pull/205) )
 
 ## v4.2.1 ([2019-04-30](https://github.com/cwtickle/danoniplus/releases/tag/v4.2.1))
-- 🐞 マスク表示(mask_data)で、背景表示(back_data)より深度が大きいものを指定した場合、プレイ時に止まる問題を修正 ( PR [#260](https://github.com/cwtickle/danoniplus/pull/260) )
+- 🐞 マスク表示(mask_data)で、背景表示(back_data)より深度が大きいものを指定した場合、プレイ時に止まる問題を修正 ( PR [#260](https://github.com/cwtickle/danoniplus/pull/260) ) <- :boom: [**v4.2.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v4#v420-2019-04-30)
 
 ## v4.2.0 ([2019-04-30](https://github.com/cwtickle/danoniplus/releases/tag/v4.2.0))
 - ⭐️ 画面全体にマスクを設定するためのデータ(mask_data)を実装 ( PR [#258](https://github.com/cwtickle/danoniplus/pull/258) ) 
 
 ## v4.1.1 ([2019-04-29](https://github.com/cwtickle/danoniplus/releases/tag/v4.1.1))
-- 🐞 Display画面からプレイ開始できない問題を修正 ( PR [#257](https://github.com/cwtickle/danoniplus/pull/257) ) 
+- 🐞 Display画面からプレイ開始できない問題を修正 ( PR [#257](https://github.com/cwtickle/danoniplus/pull/257) ) <- :boom: [**v4.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v4#v400-2019-04-25) 
 
 ## v4.1.0 ([2019-04-29](https://github.com/cwtickle/danoniplus/releases/tag/v4.1.0))
 - ⭐️ ローカルストレージ(作品別)に「Adjustment」「Volume」を追加 ( PR [#255](https://github.com/cwtickle/danoniplus/pull/255), Issue [#205](https://github.com/cwtickle/danoniplus/pull/205) )
 
 ## v4.0.1 ([2019-04-27](https://github.com/cwtickle/danoniplus/releases/tag/v4.0.1))
-- 🐞 back_dataでOpacityが機能していない問題を修正 ( PR [#254](https://github.com/cwtickle/danoniplus/pull/254) ) 
-- 🐞 back_dataでX/Y座標の整数値制限を緩和（小数が使えるように）( PR [#254](https://github.com/cwtickle/danoniplus/pull/254) ) 
+- 🛠️ back_dataでX/Y座標の整数値制限を緩和（小数が使えるように）( PR [#254](https://github.com/cwtickle/danoniplus/pull/254) ) 
+- 🐞 back_dataでOpacityが機能していない問題を修正 ( PR [#254](https://github.com/cwtickle/danoniplus/pull/254) ) <- :boom: [**v0.65.x**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v0#v065x-2018-11-16)
 
 ## v4.0.0 ([2019-04-25](https://github.com/cwtickle/danoniplus/releases/tag/v4.0.0))
 - ⭐️ 譜面別の複数曲読込に対応 ( PR [#252](https://github.com/cwtickle/danoniplus/pull/252) )  
