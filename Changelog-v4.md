@@ -85,16 +85,16 @@
 - ⭐️ 11key譜面を11Lkeyとしてプレイできるモードを追加 ( PR [#282](https://github.com/cwtickle/danoniplus/pull/282) , Issue [#281](https://github.com/cwtickle/danoniplus/pull/281) 関連 )  
 - ⭐️ 別キープレイを許可するかどうかのフラグ（譜面ヘッダー）を追加 ( PR [#282](https://github.com/cwtickle/danoniplus/pull/282) ) 
 - ⭐️ 11key, 11Lkeyのキーコンパターンの見直し（おにぎりが上段（5key側）に来るパターンを削除）( PR [#282](https://github.com/cwtickle/danoniplus/pull/282) )
-- 🐞 独自キー(keyExtraList)を指定した作品で、複数譜面時に譜面選択できない問題を修正
+- 🐞 独自キー(keyExtraList)を指定した作品で、複数譜面時に譜面選択できない問題を修正 <- :boom: [**v4.7.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v4#v470-2019-05-05)
  
 ## v4.7.0 ([2019-05-05](https://github.com/cwtickle/danoniplus/releases/tag/v4.7.0))
 - ⭐️ タイトルモーション(backtitle_data)において、キーワード指定によりループやフレームジャンプが行えるように変更 ( PR [#279](https://github.com/cwtickle/danoniplus/pull/279) ) 
 
 ## v4.6.2 ([2019-05-04](https://github.com/cwtickle/danoniplus/releases/tag/v4.6.2))
-- 🐞 タイトルバック時に速度、ゲージ、リバース設定が初期化されることがある問題を修正 ( PR [#278](https://github.com/cwtickle/danoniplus/pull/278) )
+- 🐞 タイトルバック時に速度、ゲージ、リバース設定が初期化されることがある問題を修正 ( PR [#278](https://github.com/cwtickle/danoniplus/pull/278) ) <- :boom: [**v4.6.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v4#v460-2019-05-03) 
 
 ## v4.6.1 ([2019-05-03](https://github.com/cwtickle/danoniplus/releases/tag/v4.6.1))
-- 🐞 キーコンフィグ(ローカル保存中データ)を使用する際、Shuffle配列がコピーされない可能性がある問題を修正 ( PR [#277](https://github.com/cwtickle/danoniplus/pull/277) )
+- 🐞 キーコンフィグ(ローカル保存中データ)を使用する際、Shuffle配列がコピーされない可能性がある問題を修正 ( PR [#277](https://github.com/cwtickle/danoniplus/pull/277) ) <- :boom: [**v4.6.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v4#v460-2019-05-03) 
 
 ## v4.6.0 ([2019-05-03](https://github.com/cwtickle/danoniplus/releases/tag/v4.6.0))
 - ⭐️ (ドメイン別)キー毎にリバース、キーコンフィグを自動保存する機能を実装 ( PR [#272](https://github.com/cwtickle/danoniplus/pull/272) ) 
