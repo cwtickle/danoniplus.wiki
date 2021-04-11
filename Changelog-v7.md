@@ -6,7 +6,7 @@
 - [更新を終了したバージョンの不具合情報#v7](DeprecatedVersionBugs#v7) を参照
 
 ## v7.9.13 ([2019-10-14](https://github.com/cwtickle/danoniplus/releases/tag/v7.9.13))
-- 🐞 背景・マスクモーションでオールクリアが使用できない問題を修正 ( PR [#488](https://github.com/cwtickle/danoniplus/pull/488) )
+- 🐞 背景・マスクモーションでオールクリアが使用できない問題を修正 ( PR [#488](https://github.com/cwtickle/danoniplus/pull/488) ) <- :boom: [**v7.7.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v7#v770-2019-08-25)
 
 ## v7.9.12 ([2019-10-13](https://github.com/cwtickle/danoniplus/releases/tag/v7.9.12))
 - 🐞 ダミーIDの譜面ヘッダー誤りを修正 ( PR [#483](https://github.com/cwtickle/danoniplus/pull/483) )
