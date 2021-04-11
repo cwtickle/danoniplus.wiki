@@ -69,7 +69,7 @@
 ## v9.4.8 ([2020-01-04](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.8))
 - 🐞 ロード画面でブロックすべきキーコントロールがブロックされない問題を修正 ( PR [#581](https://github.com/cwtickle/danoniplus/pull/581) ) <- :boom: [**v8.0.4**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v8#v804-2019-09-23)
 - 🐞 譜面名未指定のときにリザルトコピー時のクレジットがundefinedになる問題を修正 ( PR [#583](https://github.com/cwtickle/danoniplus/pull/583) ) <- :boom: [**v8.2.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v8#v820-2019-09-24)
-- 🐞 結果画面（曲名）のid重複を修正 ( PR [#567](https://github.com/cwtickle/danoniplus/pull/567) )
+- 🐞 結果画面（曲名）のid重複を修正 ( PR [#567](https://github.com/cwtickle/danoniplus/pull/567) ) <- :boom: [**v3.5.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v3#v350-2019-03-23)
 
 ## v9.4.6 ([2019-12-14](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.6))
 - 🛠️ Localhost時にフレーム数を表示するように変更 ( PR [#561](https://github.com/cwtickle/danoniplus/pull/561) )
