@@ -79,7 +79,7 @@ ColorTypeの挙動により、Display:Colorの切り替えができてしまう�
 - ⭐ Adjustment, Volume, Appearance, Opacityに限り、ローカル保存している設定を選択時に
 アスタリスクを付けるように変更 ( PR [#885](https://github.com/cwtickle/danoniplus/pull/885) )
 - 🐞 速度データ(speed_change)が空の場合、データがあると判断されてしまい
-speed_changeが優先されてしまう問題を修正 ( PR [#884](https://github.com/cwtickle/danoniplus/pull/884) )
+speed_changeが優先されてしまう問題を修正 ( PR [#884](https://github.com/cwtickle/danoniplus/pull/884) ) <- :boom: [**v8.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v8#v800-2019-09-08) 
 
 ## v18.0.1 ([2020-10-31](https://github.com/cwtickle/danoniplus/releases/tag/v18.0.1))
 - 🐞 複数曲搭載時に曲名の2段目がundefinedになる問題を修正 ( PR [#882](https://github.com/cwtickle/danoniplus/pull/882) )
