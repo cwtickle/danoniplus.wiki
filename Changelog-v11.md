@@ -47,7 +47,7 @@
 - ⭐️ 下側の歌詞表示位置をステップゾーン位置に追随させる設定を追加 ( PR [#574](https://github.com/cwtickle/danoniplus/pull/574) )
 - ⭐️ 判定キャラクタ、ReadyのY座標を下側のステップゾーン位置(stepYR)に合わせて
 自動調整するように変更 ( PR [#574](https://github.com/cwtickle/danoniplus/pull/574) )
-- 🐞 ライフが0のとき、ライフ値が反映されない問題を修正 ( PR [#573](https://github.com/cwtickle/danoniplus/pull/573), [#576](https://github.com/cwtickle/danoniplus/pull/576) )
+- 🐞 ライフが0のとき、ライフ値が反映されない問題を修正 ( PR [#573](https://github.com/cwtickle/danoniplus/pull/573), [#576](https://github.com/cwtickle/danoniplus/pull/576) ) <- :boom: [**v10.5.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v10#v1050-2019-12-13)
 
 ## v11.0.2 ([2019-12-22](https://github.com/cwtickle/danoniplus/releases/tag/v11.0.2))
 - 🐞 キーコンフィグがundefinedになる場合がある問題を修正 ( PR [#569](https://github.com/cwtickle/danoniplus/pull/569) )
