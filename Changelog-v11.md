@@ -26,7 +26,7 @@
 
 ## v11.3.1 ([2020-01-30](https://github.com/cwtickle/danoniplus/releases/tag/v11.3.1))
 - 🛠️ startFrameの値に応じて速度変化・譜面密度グラフの位置が変わるように修正 ( PR [#595](https://github.com/cwtickle/danoniplus/pull/595) )
-- 🐞 譜面密度グラフにおいて、最大密度部分に色が付かない問題を修正 ( PR [#595](https://github.com/cwtickle/danoniplus/pull/595) )
+- 🐞 譜面密度グラフにおいて、最大密度部分に色が付かない問題を修正 ( PR [#595](https://github.com/cwtickle/danoniplus/pull/595) ) <- :boom: [**v11.3.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v11#v1130-2020-01-29)
 
 ## v11.3.0 ([2020-01-29](https://github.com/cwtickle/danoniplus/releases/tag/v11.3.0))
 - ⭐️ 速度変化の遷移グラフを表示する機能の実装 ( Issue [#417](https://github.com/cwtickle/danoniplus/pull/417), PR [#589](https://github.com/cwtickle/danoniplus/pull/589), [#590](https://github.com/cwtickle/danoniplus/pull/590), [#591](https://github.com/cwtickle/danoniplus/pull/591) )
@@ -36,12 +36,12 @@
 
 ## v11.2.1 ([2020-01-12](https://github.com/cwtickle/danoniplus/releases/tag/v11.2.1))
 - 🛠️ メイン画面初期化部分のコード見直し ( PR [#586](https://github.com/cwtickle/danoniplus/pull/586) )
-- 🐞 Display: Judgement をOFFにしたときに、判定キャラクタが消えない問題を修正 ( PR [#586](https://github.com/cwtickle/danoniplus/pull/586) )
+- 🐞 Display: Judgement をOFFにしたときに、判定キャラクタが消えない問題を修正 ( PR [#586](https://github.com/cwtickle/danoniplus/pull/586) ) <- :boom: [**v11.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v11#v1100-2019-12-14)
 
 ## v11.2.0 ([2020-01-04](https://github.com/cwtickle/danoniplus/releases/tag/v11.2.0))
 - 🛠️ キーを押す操作の処理の見直し ( PR [#582](https://github.com/cwtickle/danoniplus/pull/582) )
-- 🐞 ロード画面でブロックすべきキーコントロールがブロックされない問題を修正 ( PR [#581](https://github.com/cwtickle/danoniplus/pull/581) )
-- 🐞 譜面名未指定のときにリザルトコピー時のクレジットがundefinedになる問題を修正 ( PR [#583](https://github.com/cwtickle/danoniplus/pull/583) )
+- 🐞 ロード画面でブロックすべきキーコントロールがブロックされない問題を修正 ( PR [#581](https://github.com/cwtickle/danoniplus/pull/581) ) <- :boom: [**v8.0.4**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v8#v804-2019-09-23)
+- 🐞 譜面名未指定のときにリザルトコピー時のクレジットがundefinedになる問題を修正 ( PR [#583](https://github.com/cwtickle/danoniplus/pull/583) ) <- :boom: [**v8.2.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v8#v820-2019-09-24)
 
 ## v11.1.2 ([2019-12-28](https://github.com/cwtickle/danoniplus/releases/tag/v11.1.2))
 - ⭐️ 下側の歌詞表示位置をステップゾーン位置に追随させる設定を追加 ( PR [#574](https://github.com/cwtickle/danoniplus/pull/574) )
