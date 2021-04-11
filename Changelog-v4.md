@@ -64,7 +64,7 @@
 - 🐞 特殊キーが既存キーと同一の場合に、設定画面で止まる問題を修正 ( PR [#295](https://github.com/cwtickle/danoniplus/pull/295) ) <- :boom: [**v4.6.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v4#v460-2019-05-03) 
 
 ## v4.10.1 ([2019-05-16](https://github.com/cwtickle/danoniplus/releases/tag/v4.10.1))
-- 🐞 fadeFrame指定あり・endFrameが無指定のときにendFrameが優先されない場合がある問題を修正 ( PR [#290](https://github.com/cwtickle/danoniplus/pull/290) ) 
+- 🐞 fadeFrame指定あり・endFrameが無指定のときにendFrameが優先されない場合がある問題を修正 ( PR [#290](https://github.com/cwtickle/danoniplus/pull/290) ) <- :boom: [**v4.10.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v4#v4100-2019-05-15) 
 
 ## v4.10.0 ([2019-05-15](https://github.com/cwtickle/danoniplus/releases/tag/v4.10.0))
 - ⭐️ 曲中リトライ以外のタイミングで曲の再読み込みを行う仕様に変更 ( PR [#288](https://github.com/cwtickle/danoniplus/pull/288) )  
