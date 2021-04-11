@@ -23,8 +23,7 @@
 - 🐞 空押し時のヒットモーションが一部動かない問題を修正 ( PR [#932](https://github.com/cwtickle/danoniplus/pull/932) ) <- :boom: [**v18.9.1**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v18#v1891-2021-01-03) 
 
 ## v18.9.1 ([2021-01-03](https://github.com/cwtickle/danoniplus/releases/tag/v18.9.1))
-- 🐞 同一レーン上に通常矢印とフリーズアローが短い間隔で存在するとき、
-通常矢印の判定が優先されてしまう事象を修正 ( PR [#929](https://github.com/cwtickle/danoniplus/pull/929), [#930](https://github.com/cwtickle/danoniplus/pull/930) ) <- :boom: **initial**
+- 🐞 同一レーン上に通常矢印とフリーズアローが短い間隔で存在するとき、通常矢印の判定が優先されてしまう事象を修正 ( PR [#929](https://github.com/cwtickle/danoniplus/pull/929), [#930](https://github.com/cwtickle/danoniplus/pull/930) ) <- :boom: **initial**
 
 ## v18.9.0 ([2021-01-02](https://github.com/cwtickle/danoniplus/releases/tag/v18.9.0))
 - ⭐ タイトルアニメーション設定でアニメーション方法やクラスが指定できるよう変更 ( Gitter [2021-01-01](https://gitter.im/danonicw/community?at=5fef307469ee7f0422d76450), PR [#927](https://github.com/cwtickle/danoniplus/pull/927) )
@@ -66,8 +65,7 @@
 - ⭐ ColorTypeのローカルストレージ保存に対応 ( Gitter [2020-11-16](https://gitter.im/danonicw/community?at=5fb2820cb4283c208a6acbad), PR [#892](https://github.com/cwtickle/danoniplus/pull/892) )
 - 🛠️ 背景・マスクモーションで使用可能な画像ファイル拡張子について
 英大文字の場合でも対象とするよう変更 ( PR [#891](https://github.com/cwtickle/danoniplus/pull/891) )
-- 🐞 Display:Colorのボタンが無効化されていた場合に
-ColorTypeの挙動により、Display:Colorの切り替えができてしまう問題を修正 ( PR [#892](https://github.com/cwtickle/danoniplus/pull/892) ) <- :boom: [**v14.0.2**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v14#v1402-2020-04-29) 
+- 🐞 Display:Colorのボタンが無効化されていた場合にColorTypeの挙動により、Display:Colorの切り替えができてしまう問題を修正 ( PR [#892](https://github.com/cwtickle/danoniplus/pull/892) ) <- :boom: [**v14.0.2**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v14#v1402-2020-04-29) 
 
 ## v18.2.0 ([2020-11-08](https://github.com/cwtickle/danoniplus/releases/tag/v18.2.0))
 - ⭐ 23keyを既定キーとして実装 ( Issue [#887](https://github.com/cwtickle/danoniplus/pull/887), PR [#888](https://github.com/cwtickle/danoniplus/pull/888) )
@@ -78,8 +76,7 @@ ColorTypeの挙動により、Display:Colorの切り替えができてしまう�
 - ⭐ Display設定周りのローカルストレージ保存に対応 ( Issue [#881](https://github.com/cwtickle/danoniplus/pull/881), PR [#885](https://github.com/cwtickle/danoniplus/pull/885) )
 - ⭐ Adjustment, Volume, Appearance, Opacityに限り、ローカル保存している設定を選択時に
 アスタリスクを付けるように変更 ( PR [#885](https://github.com/cwtickle/danoniplus/pull/885) )
-- 🐞 速度データ(speed_change)が空の場合、データがあると判断されてしまい
-speed_changeが優先されてしまう問題を修正 ( PR [#884](https://github.com/cwtickle/danoniplus/pull/884) ) <- :boom: [**v8.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v8#v800-2019-09-08) 
+- 🐞 速度データ(speed_change)が空の場合、データがあると判断されてしまいspeed_changeが優先されてしまう問題を修正 ( PR [#884](https://github.com/cwtickle/danoniplus/pull/884) ) <- :boom: [**v8.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v8#v800-2019-09-08) 
 
 ## v18.0.1 ([2020-10-31](https://github.com/cwtickle/danoniplus/releases/tag/v18.0.1))
 - 🐞 複数曲搭載時に曲名の2段目がundefinedになる問題を修正 ( PR [#882](https://github.com/cwtickle/danoniplus/pull/882) )
