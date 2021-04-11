@@ -87,10 +87,10 @@
 - 🐞 メイン画面で曲中リトライキーを連打した場合に譜面がずれることがある問題を修正 ( PR [#433](https://github.com/cwtickle/danoniplus/pull/433) ) <- :boom: **initial**
 
 ## v8.0.3 ([2019-09-22](https://github.com/cwtickle/danoniplus/releases/tag/v8.0.3))
-- 🐞 fadeFrameが譜面数に到達しない場合にプレイが止まる問題を修正 ( PR [#430](https://github.com/cwtickle/danoniplus/pull/430) )
+- 🐞 fadeFrameが譜面数に到達しない場合にプレイが止まる問題を修正 ( PR [#430](https://github.com/cwtickle/danoniplus/pull/430) ) <- :boom: [**v8.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v8#v800-2019-09-08)
 
 ## v8.0.2 ([2019-09-16](https://github.com/cwtickle/danoniplus/releases/tag/v8.0.2))
-- 🐞 ゲームオーバー時の200ミリ秒遅延により、ハイスコア表示がおかしくなることがある問題を修正 ( PR [#428](https://github.com/cwtickle/danoniplus/pull/428) )
+- 🐞 ゲームオーバー時の200ミリ秒遅延により、ハイスコア表示がおかしくなることがある問題を修正 ( PR [#428](https://github.com/cwtickle/danoniplus/pull/428) ) <- :boom: **initial**
 
 ## v8.0.1 ([2019-09-15](https://github.com/cwtickle/danoniplus/releases/tag/v8.0.1))
 - 🐞 速度変化が補正込みで負のフレームにあるときの不具合を修正 ( PR [#426](https://github.com/cwtickle/danoniplus/pull/426) )
