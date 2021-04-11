@@ -74,7 +74,7 @@
 - 🛠️ キーコンフィグ周りのコードを整理 ( PR [#331](https://github.com/cwtickle/danoniplus/pull/331) )
 
 ## v5.8.1 ([2019-06-08](https://github.com/cwtickle/danoniplus/releases/tag/v5.8.1))
-- 🐞 ステップゾーン位置がずれている問題を修正 ( PR [#330](https://github.com/cwtickle/danoniplus/pull/330) )
+- 🐞 ステップゾーン位置がずれている問題を修正 ( PR [#330](https://github.com/cwtickle/danoniplus/pull/330) ) <- :boom: **initial**
 
 ## v5.8.0 ([2019-06-01](https://github.com/cwtickle/danoniplus/releases/tag/v5.8.0))
 - ⭐️ 譜面データのURIデコードに対応 ( PR [#328](https://github.com/cwtickle/danoniplus/pull/328) )
@@ -88,7 +88,7 @@
 - 🛠️ デフォルト背景画像描画のスクリプトを集約 ( PR [#325](https://github.com/cwtickle/danoniplus/pull/325) )
 
 ## v5.6.6 ([2019-05-31](https://github.com/cwtickle/danoniplus/releases/tag/v5.6.6))
-- 🐞 歌詞表示のフェードイン・アウトのモーションが想定より早くなる問題を修正 ( PR [#321](https://github.com/cwtickle/danoniplus/pull/321) )
+- 🐞 歌詞表示のフェードイン・アウトのモーションが想定より早くなる問題を修正 ( PR [#321](https://github.com/cwtickle/danoniplus/pull/321) ) <- :boom: **initial**
 - 🐞 判定基準位置が1フレーム手前になっている問題を修正 ( PR [#318](https://github.com/cwtickle/danoniplus/pull/318), [#323](https://github.com/cwtickle/danoniplus/pull/323) ) <- :boom: **initial**
 
 ## v5.6.1 ([2019-05-27](https://github.com/cwtickle/danoniplus/releases/tag/v5.6.1))
