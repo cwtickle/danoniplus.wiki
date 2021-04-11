@@ -110,11 +110,11 @@
 - ⭐️ ローカルストレージを削除(初期化)するボタンを追加 ( PR [#268](https://github.com/cwtickle/danoniplus/pull/268) )
 
 ## v4.3.2 ([2019-05-01](https://github.com/cwtickle/danoniplus/releases/tag/v4.3.2))
-- 🐞 スコア算出方法を独自に決めている場合、ハイスコアの差分が正しく反映されない問題を修正 ( PR [#265](https://github.com/cwtickle/danoniplus/pull/265) ) 
-- 🐞 ライフの初期値が設定の方法により異なることがある問題を修正 ( PR [#265](https://github.com/cwtickle/danoniplus/pull/265) )
+- 🐞 スコア算出方法を独自に決めている場合、ハイスコアの差分が正しく反映されない問題を修正 ( PR [#265](https://github.com/cwtickle/danoniplus/pull/265) ) <- :boom: [**v4.3.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v4#v430-2019-04-30)
+- 🐞 ライフの初期値が設定の方法により異なることがある問題を修正 ( PR [#265](https://github.com/cwtickle/danoniplus/pull/265) ) <- :boom: [**v4.3.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v4#v430-2019-04-30)
 
 ## v4.3.1 ([2019-05-01](https://github.com/cwtickle/danoniplus/releases/tag/v4.3.1))
-- 🐞 ハイスコアの初期化忘れを修正 ( PR [#263](https://github.com/cwtickle/danoniplus/pull/263) ) 
+- 🐞 ハイスコアの初期化忘れを修正 ( PR [#263](https://github.com/cwtickle/danoniplus/pull/263) ) <- :boom: [**v4.3.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v4#v430-2019-04-30)
 
 ## v4.3.0 ([2019-04-30](https://github.com/cwtickle/danoniplus/releases/tag/v4.3.0))
 - ⭐️ ハイスコア機能の実装 ( PR [#261](https://github.com/cwtickle/danoniplus/pull/261), Issue [#205](https://github.com/cwtickle/danoniplus/pull/205) )
