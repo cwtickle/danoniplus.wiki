@@ -6,8 +6,7 @@
 - [更新を終了したバージョンの不具合情報#v15](DeprecatedVersionBugs#v15) を参照
 
 ## v15.7.5 ([2020-10-16](https://github.com/cwtickle/danoniplus/releases/tag/v15.7.5))
-- 🐞 矢印塗りつぶし有、ステップゾーンをOFFにした場合に
-矢印塗りつぶし部分が残る問題を修正 ( PR [#866](https://github.com/cwtickle/danoniplus/pull/866) )
+- 🐞 矢印塗りつぶし有、ステップゾーンをOFFにした場合に矢印塗りつぶし部分が残る問題を修正 ( PR [#866](https://github.com/cwtickle/danoniplus/pull/866) ) <- :boom: [**v5.12.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v5#v5120-2019-06-14)
 
 ## v15.7.4 ([2020-10-09](https://github.com/cwtickle/danoniplus/releases/tag/v15.7.4))
 - 🐞 tuningのみ指定があった場合に制作者リンクが出ない問題を修正 ( PR [#850](https://github.com/cwtickle/danoniplus/pull/850) )
