@@ -6,7 +6,7 @@
 - [更新を終了したバージョンの不具合情報#v3](DeprecatedVersionBugs#v3) を参照
 
 ## v3.13.9 ([2019-05-31](https://github.com/cwtickle/danoniplus/releases/tag/v3.13.9))
-- 🐞 同時押しの数によって矢印タイミングがずれる問題を修正 ( PR [#323](https://github.com/cwtickle/danoniplus/pull/323) )
+- 🐞 判定基準位置が1フレーム手前になっている問題を修正 ( PR [#318](https://github.com/cwtickle/danoniplus/pull/318), [#323](https://github.com/cwtickle/danoniplus/pull/323) ) <- :boom: **initial**
 
 ## v3.13.5 ([2019-05-26](https://github.com/cwtickle/danoniplus/releases/tag/v3.13.5))
 - 🐞 譜面ヘッダー：titlesizeを64以上に指定すると文字欠けが起こる問題を修正 ( PR [#308](https://github.com/cwtickle/danoniplus/pull/308) )
