@@ -6,8 +6,8 @@
 - [更新を終了したバージョンの不具合情報#v6](DeprecatedVersionBugs#v6) を参照
 
 ## v6.6.13 ([2019-10-13](https://github.com/cwtickle/danoniplus/releases/tag/v6.6.13))
-- 🐞 ダミーIDの譜面ヘッダー誤りを修正 ( PR [#483](https://github.com/cwtickle/danoniplus/pull/483) )
-- 🐞 ダミー矢印/フリーズアロー用カスタム関数が定義できない問題を修正 ( PR [#485](https://github.com/cwtickle/danoniplus/pull/485) )
+- 🐞 ダミーIDの譜面ヘッダー誤りを修正 ( PR [#483](https://github.com/cwtickle/danoniplus/pull/483) ) <- :boom: [**v6.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v6#v600-2019-06-22)
+- 🐞 ダミー矢印/フリーズアロー用カスタム関数が定義できない問題を修正 ( PR [#485](https://github.com/cwtickle/danoniplus/pull/485) ) <- :boom: [**v6.1.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v6#v610-2019-06-22)
 
 ## v6.6.11 ([2019-10-12](https://github.com/cwtickle/danoniplus/releases/tag/v6.6.11))
 - 🐞 低速時かつフリーズアロー開始判定時にPF判定が早まる問題を修正 ( PR [#481](https://github.com/cwtickle/danoniplus/pull/481) )
