@@ -93,7 +93,6 @@
 
 ## v5.6.1 ([2019-05-27](https://github.com/cwtickle/danoniplus/releases/tag/v5.6.1))
 - 🐞 譜面変更ボタン(setDifficulty)のカスタム関数で条件により通過できない不具合を修正 ( PR [#317](https://github.com/cwtickle/danoniplus/pull/317) )
-- 🐞 フリーズ開始判定用カスタム処理の見直しのため、一時的にカスタム処理を削除 ( PR [#317](https://github.com/cwtickle/danoniplus/pull/317) )
 
 ## v5.6.0 ([2019-05-26](https://github.com/cwtickle/danoniplus/releases/tag/v5.6.0))
 - ⭐️ 歌詞フェードイン・アウトの時間の可変対応 ( PR [#315](https://github.com/cwtickle/danoniplus/pull/315) )
