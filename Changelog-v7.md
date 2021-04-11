@@ -29,7 +29,7 @@
 
 ## v7.9.5 ([2019-09-28](https://github.com/cwtickle/danoniplus/releases/tag/v7.9.5))
 - 🛠️ 画像のプリロードを二重に行わないよう変更 ( PR [#447](https://github.com/cwtickle/danoniplus/pull/447) )
-- 🐞 クエリで譜面番号が指定されていた場合に、キー数が異なることがある問題を修正 ( PR [#447](https://github.com/cwtickle/danoniplus/pull/447) )
+- 🐞 クエリで譜面番号が指定されていた場合に、キー数が異なることがある問題を修正 ( PR [#447](https://github.com/cwtickle/danoniplus/pull/447) ) <- :boom: [**v7.7.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v7#v770-2019-08-25)
 
 ## v7.9.4 ([2019-09-23](https://github.com/cwtickle/danoniplus/releases/tag/v7.9.4))
 - 🐞 ロード画面でEnterを押すと複数回ロードが発生する問題を修正 ( PR [#432](https://github.com/cwtickle/danoniplus/pull/432) )
