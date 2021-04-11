@@ -34,7 +34,7 @@
 - 🐞 変更したキーコンフィグ内容が反映されないことがある問題を修正 ( PR [#365](https://github.com/cwtickle/danoniplus/pull/365) ) <- :boom: [**v4.6.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v4#v460-2019-05-03)
 
 ## v4.10.13 ([2019-07-06](https://github.com/cwtickle/danoniplus/releases/tag/v4.10.13))
-- 🐞 フェードイン時に個別加速が掛からない問題を修正 ( PR [#363](https://github.com/cwtickle/danoniplus/pull/363) )
+- 🐞 フェードイン時に個別加速が掛からない問題を修正 ( PR [#363](https://github.com/cwtickle/danoniplus/pull/363) ) <- :boom: **initial**
 
 ## v4.10.12 ([2019-06-27](https://github.com/cwtickle/danoniplus/releases/tag/v4.10.12))
 - 🐞 [#355](https://github.com/cwtickle/danoniplus/pull/355) にて直す必要のない条件文を再修正
