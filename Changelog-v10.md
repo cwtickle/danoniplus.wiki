@@ -13,7 +13,7 @@
 - 🐞 ライフが0のとき、ライフ値が反映されない問題を修正 ( PR [#573](https://github.com/cwtickle/danoniplus/pull/573), [#576](https://github.com/cwtickle/danoniplus/pull/576) ) <- :boom: [**v10.5.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v10#v1050-2019-12-13)
 
 ## v10.5.2 ([2019-12-22](https://github.com/cwtickle/danoniplus/releases/tag/v10.5.2))
-- 🐞 結果画面（曲名）のid重複を修正 ( PR [#567](https://github.com/cwtickle/danoniplus/pull/567) )
+- 🐞 結果画面（曲名）のid重複を修正 ( PR [#567](https://github.com/cwtickle/danoniplus/pull/567) ) <- :boom: [**v3.5.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v3#v350-2019-03-23)
 - 🐞 実装途中の未定義関数により、低速時エラーで止まる問題を修正 ( PR [#570](https://github.com/cwtickle/danoniplus/pull/570) ) <- :boom: [**v10.3.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v10#v1030-2019-12-01)
 
 ## v10.5.1 ([2019-12-14](https://github.com/cwtickle/danoniplus/releases/tag/v10.5.1))
