@@ -51,14 +51,14 @@
 
 ## v17.4.0 ([2020-10-09](https://github.com/cwtickle/danoniplus/releases/tag/v17.4.0))
 - 🛠️ strictモードを有効化 ( PR [#855](https://github.com/cwtickle/danoniplus/pull/855) )
-- 🐞 strictモード有効化に伴い、初期化されていない変数を見直し ( PR [#856](https://github.com/cwtickle/danoniplus/pull/856) )
+- 🐞 strictモード有効化に伴い、初期化されていない変数を見直し ( PR [#856](https://github.com/cwtickle/danoniplus/pull/856) ) <- :boom: [**v17.4.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v17#v1740-2020-10-09)
 - 🐞 カスタムゲージで一部未指定がある場合にボーダー値が反映されない問題を修正 ( PR [#857](https://github.com/cwtickle/danoniplus/pull/857) ) <- :boom: [**v17.3.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v17#v1730-2020-10-08)
 - 🐞 ツール値出力時、時間表示がおかしくなることがある問題を修正 ( PR [#858](https://github.com/cwtickle/danoniplus/pull/858) ) <- :boom: [**v12.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v12#v1200-2020-02-09) <- [**v2.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v2#v200-2019-01-18)
 
 ## v17.3.0 ([2020-10-08](https://github.com/cwtickle/danoniplus/releases/tag/v17.3.0))
 - ⭐ タイトル文字のフォントと位置について2行目指定ができるように変更 ( PR [#851](https://github.com/cwtickle/danoniplus/pull/851) )
 - 🛠️ レベル計算、階層スプライト、ゲージ設定周りのコード整理 ( PR [#852](https://github.com/cwtickle/danoniplus/pull/852), [#853](https://github.com/cwtickle/danoniplus/pull/853) )
-- 🐞 tuningのみ指定があった場合に制作者リンクが出ない問題を修正 ( PR [#850](https://github.com/cwtickle/danoniplus/pull/850) )
+- 🐞 tuningのみ指定があった場合に制作者リンクが出ない問題を修正 ( PR [#850](https://github.com/cwtickle/danoniplus/pull/850) ) <- :boom: [**v3.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v3#v300-2019-02-25)
 
 ## v17.2.0 ([2020-10-03](https://github.com/cwtickle/danoniplus/releases/tag/v17.2.0))
 - 🛠️ 制作者、アーティスト名リンクが未指定の場合、リンクを実行させないよう修正 ( PR [#846](https://github.com/cwtickle/danoniplus/pull/846) )
