@@ -27,7 +27,7 @@
 
 ## v10.4.1 ([2019-12-07](https://github.com/cwtickle/danoniplus/releases/tag/v10.4.1))
 - 🛠️ 重複記述部分のコードを整理 ( PR [#552](https://github.com/cwtickle/danoniplus/pull/552) )
-- 🐞 リザルト用ラベルの指定間違いを修正 ( PR [#553](https://github.com/cwtickle/danoniplus/pull/553) )
+- 🐞 リザルト用ラベルの指定間違いを修正 ( PR [#553](https://github.com/cwtickle/danoniplus/pull/553) ) <- :boom: [**v10.4.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v10#v1040-2019-12-07)
 
 ## v10.4.0 ([2019-12-07](https://github.com/cwtickle/danoniplus/releases/tag/v10.4.0))
 - ⭐️ 矢印のヒット部分を押したタイミングに応じて変わるように変更 ( PR [#547](https://github.com/cwtickle/danoniplus/pull/547) )
