@@ -38,7 +38,7 @@
 - 🐞 判定基準位置が1フレーム手前になっている問題を修正 ( PR [#318](https://github.com/cwtickle/danoniplus/pull/318), [#323](https://github.com/cwtickle/danoniplus/pull/323) ) <- :boom: **initial**
 
 ## v1.15.4 ([2019-05-11](https://github.com/cwtickle/danoniplus/releases/tag/v1.15.4))
-- 🐞 ライフ回復・ダメージ量計算でフリーズアローのカウントが間違っていたのを修正 ( PR [#284](https://github.com/cwtickle/danoniplus/pull/284) )
+- 🐞 ライフ回復・ダメージ量計算でフリーズアローのカウントが間違っていたのを修正 ( PR [#284](https://github.com/cwtickle/danoniplus/pull/284) ) <- :boom: [**v0.72.x**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v0#v072x-2018-11-20)
 
 ## v1.15.3 ([2019-04-27](https://github.com/cwtickle/danoniplus/releases/tag/v1.15.3))
 - 🐞 back_dataでOpacityが機能していない問題を修正 ( PR [#254](https://github.com/cwtickle/danoniplus/pull/254) ) 
