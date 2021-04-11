@@ -40,14 +40,13 @@
 ## v15.3.0 ([2020-06-27](https://github.com/cwtickle/danoniplus/releases/tag/v15.3.0))
 - ⭐ Reverse時に条件付きで歌詞を上下逆の位置に表示するよう変更 ( Issue [#747](https://github.com/cwtickle/danoniplus/pull/747), PR [#752](https://github.com/cwtickle/danoniplus/pull/752) )
 - 🐞 カスタムゲージ使用時にクリア失敗時のリザルトモーションが使用できない問題を修正 ( Issue [#749](https://github.com/cwtickle/danoniplus/pull/749), PR [#751](https://github.com/cwtickle/danoniplus/pull/751) ) <- :boom: [**v9.4.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v9#v940-2019-10-20)
-- 🐞 主要画像をpngに設定したときの参照誤りを修正 ( Issue [#746](https://github.com/cwtickle/danoniplus/pull/746), PR [#750](https://github.com/cwtickle/danoniplus/pull/750) )
+- 🐞 主要画像をpngに設定したときの参照誤りを修正 ( Issue [#746](https://github.com/cwtickle/danoniplus/pull/746), PR [#750](https://github.com/cwtickle/danoniplus/pull/750) ) <- :boom: [**v15.1.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v15#v1510-2020-05-21)
 
 ## v15.2.2 ([2020-06-21](https://github.com/cwtickle/danoniplus/releases/tag/v15.2.2))
 - 🛠️ プレイ中に他のキーイベントが呼ばれないようにするよう変更 ( PR [#741](https://github.com/cwtickle/danoniplus/pull/741) )
 
 ## v15.2.1 ([2020-06-18](https://github.com/cwtickle/danoniplus/releases/tag/v15.2.1))
-- 🐞 通常キーであらかじめデフォルトセットされているキーコンフィグパターンと
-異なるキーを割り当てた際、初回保存時のみそのキーがリセットされる問題を修正 ( PR [#738](https://github.com/cwtickle/danoniplus/pull/738) )
+- 🐞 通常キーであらかじめデフォルトセットされているキーコンフィグパターンと異なるキーを割り当てた際、初回保存時のみそのキーがリセットされる問題を修正 ( PR [#738](https://github.com/cwtickle/danoniplus/pull/738) ) <- :boom: [**v6.6.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v6#v660-2019-07-08)
 
 ## v15.2.0 ([2020-06-13](https://github.com/cwtickle/danoniplus/releases/tag/v15.2.0))
 - ⭐ 作品コメント文をタイトル画面に表示する機能を実装 ( PR [#734](https://github.com/cwtickle/danoniplus/pull/734) )
