@@ -17,7 +17,7 @@
 - 🛠️ 厳密等価演算子が使用されていない箇所を修正 ( PR [#654](https://github.com/cwtickle/danoniplus/pull/654) )
 
 ## v12.3.3 ([2020-04-12](https://github.com/cwtickle/danoniplus/releases/tag/v12.3.3))
-- 🐞 キーコンフィグ画面で代替キーの無効化ができない問題を修正 ( PR [#647](https://github.com/cwtickle/danoniplus/pull/647) )
+- 🐞 キーコンフィグ画面で代替キーの無効化ができない問題を修正 ( PR [#647](https://github.com/cwtickle/danoniplus/pull/647) ) <- :boom: [**v10.3.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v10#v1030-2019-12-01)
 
 ## v12.3.2 ([2020-04-11](https://github.com/cwtickle/danoniplus/releases/tag/v12.3.2))
 - 🐞 設定画面（フェードイン表示）、キーコンフィグ画面（カラータイプ）のid重複を修正 ( PR [#642](https://github.com/cwtickle/danoniplus/pull/642) )
