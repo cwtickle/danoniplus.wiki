@@ -52,8 +52,8 @@
 ## v16.2.1 ([2020-08-25](https://github.com/cwtickle/danoniplus/releases/tag/v16.2.1))
 - ⭐ 20個以上のキーに対する色変化（単発矢印・個別）に対応 ( Issue [#807](https://github.com/cwtickle/danoniplus/pull/807), PR [#812](https://github.com/cwtickle/danoniplus/pull/812) )
 - ⭐ リザルトデータのフォーマット機能を実装 ( Issue [#809](https://github.com/cwtickle/danoniplus/pull/809), PR [#813](https://github.com/cwtickle/danoniplus/pull/813) )
-- 🐞 リトライ時に稀に早回しになる不具合を修正、キーリピートを無効化 ( PR [#810](https://github.com/cwtickle/danoniplus/pull/810) )
-- 🐞 キー変換処理が抜けていた部分を修正 ( PR [#811](https://github.com/cwtickle/danoniplus/pull/811) )
+- 🐞 リトライ時に稀に早回しになる不具合を修正、キーリピートを無効化 ( PR [#810](https://github.com/cwtickle/danoniplus/pull/810) ) <- :boom: [**v4.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v4#v400-2019-04-25)
+- 🐞 キー変換処理が抜けていた部分を修正 ( PR [#811](https://github.com/cwtickle/danoniplus/pull/811) ) <- :boom: [**v16.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v16#v1600-2020-08-06)
 
 ## v16.1.0 ([2020-08-22](https://github.com/cwtickle/danoniplus/releases/tag/v16.1.0))
 - ⭐ リザルトデータのクリップボードコピー機能を実装 ( Issue [#803](https://github.com/cwtickle/danoniplus/pull/803), PR [#804](https://github.com/cwtickle/danoniplus/pull/804) )
