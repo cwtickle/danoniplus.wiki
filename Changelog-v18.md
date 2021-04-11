@@ -33,7 +33,7 @@
 - 🐞 一部のキーを押すと全押し状態になる問題を修正 ( PR [#924](https://github.com/cwtickle/danoniplus/pull/924) ) <- :boom: [**v16.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v16#v1600-2020-08-06) 
 
 ## v18.8.1 ([2020-12-28](https://github.com/cwtickle/danoniplus/releases/tag/v18.8.1))
-- 🐞 画像拡張子指定時に画像読込チェックに失敗する問題を修正 ( Gitter [2020-12-28](https://gitter.im/danonicw/community?at=5fe8ae4fdbb17f28c5a284ff), PR [#922](https://github.com/cwtickle/danoniplus/pull/922) )
+- 🐞 画像拡張子指定時に画像読込チェックに失敗する問題を修正 ( Gitter [2020-12-28](https://gitter.im/danonicw/community?at=5fe8ae4fdbb17f28c5a284ff), PR [#922](https://github.com/cwtickle/danoniplus/pull/922) ) <- :boom: [**v18.3.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v18#v1830-2020-11-18) 
 
 ## v18.8.0 ([2020-12-27](https://github.com/cwtickle/danoniplus/releases/tag/v18.8.0))
 - ⭐ 結果画面にGitterへのリンクを追加 ( Issue [#919](https://github.com/cwtickle/danoniplus/pull/919), PR [#920](https://github.com/cwtickle/danoniplus/pull/920) )
@@ -41,7 +41,7 @@
 
 ## v18.7.0 ([2020-12-25](https://github.com/cwtickle/danoniplus/releases/tag/v18.7.0))
 - 🛠️ ColorType: 2のおにぎりの初期色を白から薄青に変更 ( PR [#916](https://github.com/cwtickle/danoniplus/pull/916) )
-- 🐞 カスタムjs, スキンjsを二重読込している問題を修正 ( PR [#917](https://github.com/cwtickle/danoniplus/pull/917) )
+- 🐞 カスタムjs, スキンjsを二重読込している問題を修正 ( PR [#917](https://github.com/cwtickle/danoniplus/pull/917) ) <- :boom: [**v7.7.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v7#v770-2019-08-25) 
 - 🐞 楽曲・画像読込チェックの待ち時間誤りを修正 ( PR [#915](https://github.com/cwtickle/danoniplus/pull/915) )
 
 ## v18.6.1 ([2020-12-22](https://github.com/cwtickle/danoniplus/releases/tag/v18.6.1))
