@@ -12,7 +12,7 @@
 ## v19.5.5 ([2021-02-20](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.5))
 - 🛠️ KeyConfig画面のTo Settingsボタンの表示部にg_lblNameObjを適用 ( PR [#986](https://github.com/cwtickle/danoniplus/pull/986) )
 - 🛠️ imgタグ生成時においてcrossOrigin属性を付与するよう変更 ( PR [#988](https://github.com/cwtickle/danoniplus/pull/988) )
-- 🐞 preloadFile関数において画像ファイル以外が指定された場合の問題を修正 ( PR [#989](https://github.com/cwtickle/danoniplus/pull/989) )
+- 🐞 preloadFile関数において画像ファイル以外が指定された場合の問題を修正 ( PR [#989](https://github.com/cwtickle/danoniplus/pull/989) ) <- :boom: [**v18.5.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v18#v1850-2020-12-20) 
 
 ## v19.5.4 ([2021-02-16](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.4))
 - 🛠️ キーコンフィグ画面以外の戻るボタンのショートカットキーにShift+Tabを追加割り当て ( PR [#981](https://github.com/cwtickle/danoniplus/pull/981) )
