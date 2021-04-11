@@ -55,7 +55,7 @@
 ## v3.6.0 ([2019-04-03](https://github.com/cwtickle/danoniplus/releases/tag/v3.6.0))
 - ⭐️ 設定ファイル ( danoni_setting.js )のデフォルト値を指定 ( PR [#232](https://github.com/cwtickle/danoniplus/pull/232) ) 
 - ⭐️ カスタムデザインの有無を設定ファイルで一律指定できるように変更 ( PR [#232](https://github.com/cwtickle/danoniplus/pull/232) )
-- 🐞 デフォルトの設定ファイル ( danoni_setting.js )を利用するとノルマ制が既定になってしまう問題を修正
+- 🐞 総ノート数が0のときスコアがNaNになる不具合の修正 <- :boom: **initial**
 
 ## v3.5.0 ([2019-03-23](https://github.com/cwtickle/danoniplus/releases/tag/v3.5.0))
 - ⭐️ 曲名タイトル（デフォルト）の複数行対応 ( PR [#229](https://github.com/cwtickle/danoniplus/pull/229) )
@@ -64,7 +64,7 @@
 - 🛠️ 矢印毎にスクロール情報を保持するように変更 ( PR [#228](https://github.com/cwtickle/danoniplus/pull/228) )
 
 ## v3.3.1 ([2019-03-16](https://github.com/cwtickle/danoniplus/releases/tag/v3.3.1))
-- 🐞 12, 14key(Type1)のキーコンフィグ間違いを修正 ( PR [#227](https://github.com/cwtickle/danoniplus/pull/227) )
+- 🐞 12, 14key(Type1)のキーコンフィグ間違いを修正 ( PR [#227](https://github.com/cwtickle/danoniplus/pull/227) ) <- :boom: **initial**
 
 ## v3.3.0 ([2019-03-15](https://github.com/cwtickle/danoniplus/releases/tag/v3.3.0))
 - 🛠️ 17keyのデフォルト配置を横一列に変更 ( PR [#226](https://github.com/cwtickle/danoniplus/pull/226) )  
@@ -75,13 +75,13 @@
 - ⭐️ 曲名のグラデーション対応 ( PR [#223](https://github.com/cwtickle/danoniplus/pull/223) )
 
 ## v3.1.4 ([2019-03-01](https://github.com/cwtickle/danoniplus/releases/tag/v3.1.4))
-- 🐞 追加キー定義でシャッフルグループが正しく読み込めない問題の修正 ( PR [#222](https://github.com/cwtickle/danoniplus/pull/222) )
+- 🐞 追加キー定義でシャッフルグループが正しく読み込めない問題の修正 ( PR [#222](https://github.com/cwtickle/danoniplus/pull/222) ) <- :boom: [**v3.1.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v3#v310-2019-02-26)
 
 ## v3.1.3 ([2019-02-27](https://github.com/cwtickle/danoniplus/releases/tag/v3.1.3))
-- 🐞 不正な歌詞データで画面が止まる不具合を修正 ( PR [#219](https://github.com/cwtickle/danoniplus/pull/219) )
+- 🐞 不正な歌詞データで画面が止まる不具合を修正 ( PR [#219](https://github.com/cwtickle/danoniplus/pull/219) ) <- :boom: [**v0.65.x**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v0#v065x-2018-11-16)
 
 ## v3.1.2 ([2019-02-26](https://github.com/cwtickle/danoniplus/releases/tag/v3.1.2))
-- 🐞 ローディング100%で数秒止まる問題の修正 ( PR [#217](https://github.com/cwtickle/danoniplus/pull/217) )
+- 🐞 ローディング100%で数秒止まる問題の修正 ( PR [#217](https://github.com/cwtickle/danoniplus/pull/217) ) <- :boom: [**v2.9.2**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v2#v292-2019-02-25)
 
 ## v3.1.1 ([2019-02-26](https://github.com/cwtickle/danoniplus/releases/tag/v3.1.1))
 - 🛠️ Gaugeに対して製作者側で設定可否を指定できるように変更 ( PR [#212](https://github.com/cwtickle/danoniplus/pull/212) , [#216](https://github.com/cwtickle/danoniplus/pull/216) )
