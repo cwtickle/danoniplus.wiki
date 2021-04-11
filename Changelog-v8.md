@@ -93,7 +93,7 @@
 - 🐞 ゲームオーバー時の200ミリ秒遅延により、ハイスコア表示がおかしくなることがある問題を修正 ( PR [#428](https://github.com/cwtickle/danoniplus/pull/428) ) <- :boom: **initial**
 
 ## v8.0.1 ([2019-09-15](https://github.com/cwtickle/danoniplus/releases/tag/v8.0.1))
-- 🐞 速度変化が補正込みで負のフレームにあるときの不具合を修正 ( PR [#426](https://github.com/cwtickle/danoniplus/pull/426) )
+- 🐞 速度変化が補正込みで負のフレームにあるときの不具合を修正 ( PR [#426](https://github.com/cwtickle/danoniplus/pull/426) ) <- :boom: **initial**
 
 ## v8.0.0 ([2019-09-08](https://github.com/cwtickle/danoniplus/releases/tag/v8.0.0))
 - ⭐️ タイトル／リザルトモーションの音楽同期対応 ( PR [#419](https://github.com/cwtickle/danoniplus/pull/419), [#423](https://github.com/cwtickle/danoniplus/pull/423) )
