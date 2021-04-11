@@ -118,7 +118,7 @@
 - 🐞 初期倍速が速度配列に存在しない場合に速度がundefinedとなる問題を修正 ( PR [#302](https://github.com/cwtickle/danoniplus/pull/302) ) <- :boom: [**v5.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v5#v500-2019-05-16)
 
 ## v5.1.1 ([2019-05-19](https://github.com/cwtickle/danoniplus/releases/tag/v5.1.1))
-- 🐞 LocalStorageが設定されていないキーのときにReverseが初期化されない問題を修正 ( PR [#299](https://github.com/cwtickle/danoniplus/pull/299) ) 
+- 🐞 LocalStorageが設定されていないキーのときにReverseが初期化されない問題を修正 ( PR [#299](https://github.com/cwtickle/danoniplus/pull/299) ) <- :boom: [**v4.6.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v4#v460-2019-05-03)
 
 ## v5.1.0 ([2019-05-18](https://github.com/cwtickle/danoniplus/releases/tag/v5.1.0))
 - ⭐️ タイトル（デフォルト）の行別グラデーションに対応 ( PR [#297](https://github.com/cwtickle/danoniplus/pull/297) ) 
