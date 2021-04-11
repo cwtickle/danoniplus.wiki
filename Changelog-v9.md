@@ -77,8 +77,8 @@
 - 🛠️ fileでも起動可能なようにcrossorigin属性の付加条件を変更 ( PR [#564](https://github.com/cwtickle/danoniplus/pull/564) )
 
 ## v9.4.5 ([2019-11-11](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.5))
-- 🐞 MacOS, iOS (Safari)においてWeb Audio APIが動作しない問題を修正 ( PR [#523](https://github.com/cwtickle/danoniplus/pull/523), [#525](https://github.com/cwtickle/danoniplus/pull/525), [#527](https://github.com/cwtickle/danoniplus/pull/527) )
-- 🐞 MacOS, iOS (Safari)でAppearanceが動作しない問題を修正 ( PR [#523](https://github.com/cwtickle/danoniplus/pull/523) )
+- 🐞 MacOS, iOS (Safari)においてWeb Audio APIが動作しない問題を修正 ( PR [#523](https://github.com/cwtickle/danoniplus/pull/523), [#525](https://github.com/cwtickle/danoniplus/pull/525), [#527](https://github.com/cwtickle/danoniplus/pull/527) ) <- :boom: **initial**
+- 🐞 MacOS, iOS (Safari)でAppearanceが動作しない問題を修正 ( PR [#523](https://github.com/cwtickle/danoniplus/pull/523) ) <- :boom: **initial**
 
 ## v9.4.3 ([2019-10-25](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.3))
 - 🛠️ 設定画面で表示されるゲージ詳細の表記を見直し ( PR [#508](https://github.com/cwtickle/danoniplus/pull/508) )
