@@ -17,14 +17,14 @@
 - 🐞 changeStyle関数のコードミスを修正 ( PR [#958](https://github.com/cwtickle/danoniplus/pull/958) ) <- :boom: [**v17.1.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v17#v1710-2020-09-28)
 
 ## v18.9.3 ([2021-01-07](https://github.com/cwtickle/danoniplus/releases/tag/v18.9.3))
-- 🐞 AppearanceとOpacityのカーソル設定誤りを修正 ( PR [#933](https://github.com/cwtickle/danoniplus/pull/933) )
+- 🐞 AppearanceとOpacityのカーソル設定誤りを修正 ( PR [#933](https://github.com/cwtickle/danoniplus/pull/933) ) <- :boom: [**v18.1.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v18#v1810-2020-11-02) 
 
 ## v18.9.2 ([2021-01-05](https://github.com/cwtickle/danoniplus/releases/tag/v18.9.2))
-- 🐞 空押し時のヒットモーションが一部動かない問題を修正 ( PR [#932](https://github.com/cwtickle/danoniplus/pull/932) )
+- 🐞 空押し時のヒットモーションが一部動かない問題を修正 ( PR [#932](https://github.com/cwtickle/danoniplus/pull/932) ) <- :boom: [**v18.9.1**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v18#v1891-2021-01-03) 
 
 ## v18.9.1 ([2021-01-03](https://github.com/cwtickle/danoniplus/releases/tag/v18.9.1))
 - 🐞 同一レーン上に通常矢印とフリーズアローが短い間隔で存在するとき、
-通常矢印の判定が優先されてしまう事象を修正 ( PR [#929](https://github.com/cwtickle/danoniplus/pull/929), [#930](https://github.com/cwtickle/danoniplus/pull/930) )
+通常矢印の判定が優先されてしまう事象を修正 ( PR [#929](https://github.com/cwtickle/danoniplus/pull/929), [#930](https://github.com/cwtickle/danoniplus/pull/930) ) <- :boom: initial
 
 ## v18.9.0 ([2021-01-02](https://github.com/cwtickle/danoniplus/releases/tag/v18.9.0))
 - ⭐ タイトルアニメーション設定でアニメーション方法やクラスが指定できるよう変更 ( Gitter [2021-01-01](https://gitter.im/danonicw/community?at=5fef307469ee7f0422d76450), PR [#927](https://github.com/cwtickle/danoniplus/pull/927) )
