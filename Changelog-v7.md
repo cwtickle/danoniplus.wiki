@@ -43,7 +43,7 @@
 
 ## v7.9.1 ([2019-09-03](https://github.com/cwtickle/danoniplus/releases/tag/v7.9.1))
 - 🛠️ 速度変化においてコメント文を実装 ( PR [#411](https://github.com/cwtickle/danoniplus/pull/411) )
-- 🐞 色変化・歌詞表示のコメント行にカンマが入ったときの不具合を修正 ( PR [#411](https://github.com/cwtickle/danoniplus/pull/411) )
+- 🐞 色変化・歌詞表示のコメント行にカンマが入ったときの不具合を修正 ( PR [#411](https://github.com/cwtickle/danoniplus/pull/411) ) <- :boom: [**v7.9.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v7#v790-2019-09-02)
 
 ## v7.9.0 ([2019-09-02](https://github.com/cwtickle/danoniplus/releases/tag/v7.9.0))
 - ⭐️ クリア失敗時のリザルトモーションを実装 ( PR [#409](https://github.com/cwtickle/danoniplus/pull/409) )
