@@ -4,7 +4,7 @@
 
 ## v19.5.7 ([2021-04-07](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.7))
 - 🐞 空の矢印データを含む譜面にS-Randomをかけるとフルコン演出が早まる問題を修正
- ( PR [#1044](https://github.com/cwtickle/danoniplus/pull/1044), Gitter [2021-04-06](https://gitter.im/danonicw/community?at=606c808592a3431fd67b1640) )
+ ( PR [#1044](https://github.com/cwtickle/danoniplus/pull/1044), Gitter [2021-04-06](https://gitter.im/danonicw/community?at=606c808592a3431fd67b1640) ) <- :boom: [v3.1.0](https://github.com/cwtickle/danoniplus/wiki/Changelog-v3#v310-2019-02-26)
 
 ## v19.5.6 ([2021-03-06](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.6))
 - 🛠️ Base64エンコードした曲データを直接デコードするよう変更 ( PR [#1009](https://github.com/cwtickle/danoniplus/pull/1009) )
