@@ -19,7 +19,7 @@
 - 🐞 エスケープ文字の適用順序誤りを修正 ( PR [#472](https://github.com/cwtickle/danoniplus/pull/472), [#473](https://github.com/cwtickle/danoniplus/pull/473) ) <- :boom: [**v0.66.x**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v0#v066x-2018-11-16)
 
 ## v6.6.8 ([2019-09-30](https://github.com/cwtickle/danoniplus/releases/tag/v6.6.8))
-- 🐞 エラーウィンドウが表示されない問題を修正 ( PR [#459](https://github.com/cwtickle/danoniplus/pull/459) )
+- 🐞 エラーウィンドウが表示されない問題を修正 ( PR [#459](https://github.com/cwtickle/danoniplus/pull/459) ) <- :boom: [**v2.6.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v2#v260-2019-02-10)
 
 ## v6.6.7 ([2019-09-23](https://github.com/cwtickle/danoniplus/releases/tag/v6.6.7))
 - 🐞 ロード画面でEnterを押すと複数回ロードが発生する問題を修正 ( PR [#432](https://github.com/cwtickle/danoniplus/pull/432) )
