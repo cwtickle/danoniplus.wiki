@@ -30,7 +30,7 @@
 - ⭐ タイトルアニメーション設定でアニメーション方法やクラスが指定できるよう変更 ( Gitter [2021-01-01](https://gitter.im/danonicw/community?at=5fef307469ee7f0422d76450), PR [#927](https://github.com/cwtickle/danoniplus/pull/927) )
 
 ## v18.8.2 ([2020-12-30](https://github.com/cwtickle/danoniplus/releases/tag/v18.8.2))
-- 🐞 一部のキーを押すと全押し状態になる問題を修正 ( PR [#924](https://github.com/cwtickle/danoniplus/pull/924) )
+- 🐞 一部のキーを押すと全押し状態になる問題を修正 ( PR [#924](https://github.com/cwtickle/danoniplus/pull/924) ) <- :boom: [**v16.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v16#v1600-2020-08-06) 
 
 ## v18.8.1 ([2020-12-28](https://github.com/cwtickle/danoniplus/releases/tag/v18.8.1))
 - 🐞 画像拡張子指定時に画像読込チェックに失敗する問題を修正 ( Gitter [2020-12-28](https://gitter.im/danonicw/community?at=5fe8ae4fdbb17f28c5a284ff), PR [#922](https://github.com/cwtickle/danoniplus/pull/922) )
