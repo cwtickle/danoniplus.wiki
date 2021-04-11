@@ -79,7 +79,7 @@
 - 🐞 速度データ(speed_change)が空の場合、データがあると判断されてしまいspeed_changeが優先されてしまう問題を修正 ( PR [#884](https://github.com/cwtickle/danoniplus/pull/884) ) <- :boom: [**v8.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v8#v800-2019-09-08) 
 
 ## v18.0.1 ([2020-10-31](https://github.com/cwtickle/danoniplus/releases/tag/v18.0.1))
-- 🐞 複数曲搭載時に曲名の2段目がundefinedになる問題を修正 ( PR [#882](https://github.com/cwtickle/danoniplus/pull/882) )
+- 🐞 複数曲搭載時に曲名の2段目がundefinedになる問題を修正 ( PR [#882](https://github.com/cwtickle/danoniplus/pull/882) ) <- :boom: [**v17.3.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v17#v1730-2020-10-08)
 
 ## v18.0.0 ([2020-10-25](https://github.com/cwtickle/danoniplus/releases/tag/v18.0.0))
 - 🛠️ 矢印・フリーズアロー個別属性を見直し ( Issue [#878](https://github.com/cwtickle/danoniplus/pull/878), PR [#879](https://github.com/cwtickle/danoniplus/pull/879) )
