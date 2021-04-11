@@ -13,7 +13,7 @@
 - 🐞 楽曲・画像読込チェックの待ち時間誤りを修正 ( PR [#915](https://github.com/cwtickle/danoniplus/pull/915) ) <- :boom: [**v9.4.5**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v9#v945-2019-11-11)
 
 ## v9.4.25 ([2020-12-21](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.25))
-- 🐞 曲終了直後にリトライキーを押すとALL0のリザルトが表示される問題を修正 ( PR [#908](https://github.com/cwtickle/danoniplus/pull/908) )
+- 🐞 曲終了直後にリトライキーを押すとALL0のリザルトが表示される問題を修正 ( PR [#908](https://github.com/cwtickle/danoniplus/pull/908) ) <- :boom: [**v0.67.x**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v0#v067x-2018-11-17) 
 
 ## v9.4.24 ([2020-11-02](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.24))
 - 🐞 速度データ(speed_change)が空の場合、データがあると判断されてしまい
