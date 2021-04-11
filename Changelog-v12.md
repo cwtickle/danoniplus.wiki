@@ -20,7 +20,7 @@
 - 🐞 キーコンフィグ画面で代替キーの無効化ができない問題を修正 ( PR [#647](https://github.com/cwtickle/danoniplus/pull/647) ) <- :boom: [**v10.3.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v10#v1030-2019-12-01)
 
 ## v12.3.2 ([2020-04-11](https://github.com/cwtickle/danoniplus/releases/tag/v12.3.2))
-- 🐞 設定画面（フェードイン表示）、キーコンフィグ画面（カラータイプ）のid重複を修正 ( PR [#642](https://github.com/cwtickle/danoniplus/pull/642) )
+- 🐞 設定画面（フェードイン表示）、キーコンフィグ画面（カラータイプ）のid重複を修正 ( PR [#642](https://github.com/cwtickle/danoniplus/pull/642) ) <- :boom: [**v3.12.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v3#v3120-2019-04-21), [**v0.76.x**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v0#v076x-2018-11-24)
 
 ## v12.3.1 ([2020-03-25](https://github.com/cwtickle/danoniplus/releases/tag/v12.3.1))
 - 🐞 htmlファイルを直接開いた場合、ギコの画像のみ表示されない問題を修正 ( PR [#630](https://github.com/cwtickle/danoniplus/pull/630) )
