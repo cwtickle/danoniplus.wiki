@@ -106,7 +106,7 @@
 - ⭐️ Escキーをキーコンフィグ割り当てキーから除外 ( PR [#375](https://github.com/cwtickle/danoniplus/pull/375) )
 
 ## v7.1.1 ([2019-07-12](https://github.com/cwtickle/danoniplus/releases/tag/v7.1.1))
-- 🐞 矢印・フリーズアローのCSSモーションがデフォルトOFFになっていた問題を修正 ( PR [#374](https://github.com/cwtickle/danoniplus/pull/374) )
+- 🐞 矢印・フリーズアローのCSSモーションがデフォルトOFFになっていた問題を修正 ( PR [#374](https://github.com/cwtickle/danoniplus/pull/374) ) <- :boom: [**v7.1.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v7#v710-2019-07-12)
 
 ## v7.1.0 ([2019-07-12](https://github.com/cwtickle/danoniplus/releases/tag/v7.1.0))
 - ⭐️ フリーズアローヒット時の個別色変化のタイミングを変更 ( PR [#369](https://github.com/cwtickle/danoniplus/pull/369) , Issue [#354](https://github.com/cwtickle/danoniplus/pull/354) )
