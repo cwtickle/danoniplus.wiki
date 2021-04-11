@@ -125,14 +125,15 @@
 - ⭐️ 譜面ヘッダー「titlegrd」について、他の譜面ヘッダーと同様に「0x」「#」始まり両方のカラーコードに対応 ( PR [#297](https://github.com/cwtickle/danoniplus/pull/297) ) 
 
 ## v5.0.3 ([2019-05-18](https://github.com/cwtickle/danoniplus/releases/tag/v5.0.3))
-- 🐞 LocalStorageのリバース設定が元に戻ってしまう問題を修正 ( PR [#296](https://github.com/cwtickle/danoniplus/pull/296) )
+- 🐞 LocalStorageのリバース設定が元に戻ってしまう問題を修正 ( PR [#296](https://github.com/cwtickle/danoniplus/pull/296) ) <- :boom: [**v5.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v5#v500-2019-05-16)
 
 ## v5.0.2 ([2019-05-17](https://github.com/cwtickle/danoniplus/releases/tag/v5.0.2))
-- 🐞 特殊キーが既存キーと同一の場合に、設定画面で止まる問題を修正 ( PR [#295](https://github.com/cwtickle/danoniplus/pull/295) )  
+- 🐞 特殊キーが既存キーと同一の場合に、設定画面で止まる問題を修正 ( PR [#295](https://github.com/cwtickle/danoniplus/pull/295) ) <- :boom: [**v4.6.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v4#v460-2019-05-03) 
 
 ## v5.0.1 ([2019-05-17](https://github.com/cwtickle/danoniplus/releases/tag/v5.0.1))
-- 🐞 設定画面のゲージ設定において、カーソルを動かすと詳細表示が1つずつずれる問題を修正 ( PR [#294](https://github.com/cwtickle/danoniplus/pull/294) , Issue [#293](https://github.com/cwtickle/danoniplus/pull/293) ) 
-- 🐞 音量設定のカーソル方向が逆になっていた問題を修正 ( PR [#294](https://github.com/cwtickle/danoniplus/pull/294) ) 
+- 🛠️ 音量設定の 0.25% を廃止
+- 🐞 設定画面のゲージ設定において、カーソルを動かすと詳細表示が1つずつずれる問題を修正 ( PR [#294](https://github.com/cwtickle/danoniplus/pull/294) , Issue [#293](https://github.com/cwtickle/danoniplus/pull/293) ) <- :boom: [**v5.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v5#v500-2019-05-16) 
+- 🐞 音量設定のカーソル方向が逆になっていた問題を修正 ( PR [#294](https://github.com/cwtickle/danoniplus/pull/294) ) <- :boom: [**v5.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v5#v500-2019-05-16) 
 
 ## v5.0.0 ([2019-05-16](https://github.com/cwtickle/danoniplus/releases/tag/v5.0.0))
 - 🛠️ 設定画面のスクリプトを整理 ( PR [#291](https://github.com/cwtickle/danoniplus/pull/291) ) 
