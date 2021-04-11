@@ -10,14 +10,14 @@
 通常矢印の判定が優先されてしまう事象を修正 ( PR [#929](https://github.com/cwtickle/danoniplus/pull/929), [#930](https://github.com/cwtickle/danoniplus/pull/930), [#932](https://github.com/cwtickle/danoniplus/pull/932) ) <- :boom: **initial**
 
 ## v16.4.9 ([2020-12-30](https://github.com/cwtickle/danoniplus/releases/tag/v16.4.9))
-- 🐞 一部のキーを押すと全押し状態になる問題を修正 ( PR [#924](https://github.com/cwtickle/danoniplus/pull/924) ) <- :boom: [**v16.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v16#v1600-2020-08-06) <- :boom: [**v0.67.x**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v0#v067x-2018-11-17) 
+- 🐞 一部のキーを押すと全押し状態になる問題を修正 ( PR [#924](https://github.com/cwtickle/danoniplus/pull/924) ) <- :boom: [**v16.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v16#v1600-2020-08-06)
 
 ## v16.4.8 ([2020-12-25](https://github.com/cwtickle/danoniplus/releases/tag/v16.4.8))
 - 🐞 カスタムjs, スキンjsを二重読込している問題を修正 ( PR [#917](https://github.com/cwtickle/danoniplus/pull/917) ) <- :boom: [**v7.7.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v7#v770-2019-08-25)
 - 🐞 楽曲・画像読込チェックの待ち時間誤りを修正 ( PR [#915](https://github.com/cwtickle/danoniplus/pull/915) ) <- :boom: [**v10.1.1**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v10#v1011-2019-11-11)
 
 ## v16.4.7 ([2020-12-21](https://github.com/cwtickle/danoniplus/releases/tag/v16.4.7))
-- 🐞 曲終了直後にリトライキーを押すとALL0のリザルトが表示される問題を修正 ( PR [#908](https://github.com/cwtickle/danoniplus/pull/908) )
+- 🐞 曲終了直後にリトライキーを押すとALL0のリザルトが表示される問題を修正 ( PR [#908](https://github.com/cwtickle/danoniplus/pull/908) ) <- :boom: [**v0.67.x**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v0#v067x-2018-11-17)
 
 ## v16.4.6 ([2020-11-23](https://github.com/cwtickle/danoniplus/releases/tag/v16.4.6))
 - 🐞 Display:Colorのボタンが無効化されていた場合に
