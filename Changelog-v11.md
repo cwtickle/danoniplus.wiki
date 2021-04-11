@@ -16,7 +16,7 @@
 - 🐞 設定画面（フェードイン表示）、キーコンフィグ画面（カラータイプ）のid重複を修正 ( PR [#642](https://github.com/cwtickle/danoniplus/pull/642) ) <- :boom: [**v3.12.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v3#v3120-2019-04-21), [**v0.76.x**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v0#v076x-2018-11-24)
 
 ## v11.4.2 ([2020-03-08](https://github.com/cwtickle/danoniplus/releases/tag/v11.4.2))
-- 🐞 ダミー矢印のヒット位置が前の通常矢印のヒット結果に引きずられる問題を修正 ( PR [#623](https://github.com/cwtickle/danoniplus/pull/623) )
+- 🐞 ダミー矢印のヒット位置が前の通常矢印のヒット結果に引きずられる問題を修正 ( PR [#623](https://github.com/cwtickle/danoniplus/pull/623) ) <- :boom: [**v10.4.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v10#v1040-2019-12-07)
 
 ## v11.4.1 ([2020-02-25](https://github.com/cwtickle/danoniplus/releases/tag/v11.4.1))
 - 🐞 スコア上書き時ハイスコア差分が計算されない問題を修正 ( PR [#616](https://github.com/cwtickle/danoniplus/pull/616) )
