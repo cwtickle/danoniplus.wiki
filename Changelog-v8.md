@@ -54,7 +54,7 @@
 ## v8.5.2 ([2019-09-29](https://github.com/cwtickle/danoniplus/releases/tag/v8.5.2))
 - 🛠️ ゲージ設定周りのコード整理 ( PR [#453](https://github.com/cwtickle/danoniplus/pull/453) )
 - 🛠️ サンプルHTMLの見直し（HTML5の記述に対応していないブラウザに警告表示）( PR [#452](https://github.com/cwtickle/danoniplus/pull/452) )
-- 🐞 クエリで譜面番号が指定されていた場合に、初期速度が1譜面目の設定になる問題を修正 ( PR [#453](https://github.com/cwtickle/danoniplus/pull/453) )
+- 🐞 クエリで譜面番号が指定されていた場合に、初期速度が1譜面目の設定になる問題を修正 ( PR [#453](https://github.com/cwtickle/danoniplus/pull/453) ) <- :boom: [**v7.3.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v7#v730-2019-07-20)
 
 ## v8.5.1 ([2019-09-28](https://github.com/cwtickle/danoniplus/releases/tag/v8.5.1))
 - 🛠️ 外部の譜面ファイル内の譜面データを一時クリアする条件を「譜面ファイル分割時」「譜面番号固定時」に限定するよう修正 ( PR [#450](https://github.com/cwtickle/danoniplus/pull/450) )
