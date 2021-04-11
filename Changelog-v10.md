@@ -40,13 +40,13 @@
 - 🛠️ 重複記述部分のコードを整理 ( PR [#541](https://github.com/cwtickle/danoniplus/pull/541), [#542](https://github.com/cwtickle/danoniplus/pull/542), [#543](https://github.com/cwtickle/danoniplus/pull/543) )
 
 ## v10.2.4 ([2019-11-24](https://github.com/cwtickle/danoniplus/releases/tag/v10.2.4))
-- 🐞 譜面選択リストの長さ間違いを修正 ( PR [#539](https://github.com/cwtickle/danoniplus/pull/539) )
+- 🐞 譜面選択リストの長さ間違いを修正 ( PR [#539](https://github.com/cwtickle/danoniplus/pull/539) ) <- :boom: [**v10.2.1**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v10#v1021-2019-11-20)
 
 ## v10.2.3 ([2019-11-24](https://github.com/cwtickle/danoniplus/releases/tag/v10.2.3))
-- 🐞 ぃょぅがギコの画像になっている問題を修正 ( PR [#537](https://github.com/cwtickle/danoniplus/pull/537) )
+- 🐞 ぃょぅがギコの画像になっている問題を修正 ( PR [#537](https://github.com/cwtickle/danoniplus/pull/537) ) <- :boom: [**v10.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v10#v1000-2019-11-04)
 
 ## v10.2.2 ([2019-11-23](https://github.com/cwtickle/danoniplus/releases/tag/v10.2.2))
-- 🐞 15A, 15Bkey用のスクロール拡張設定誤りを修正 ( PR [#535](https://github.com/cwtickle/danoniplus/pull/535) )
+- 🐞 15A, 15Bkey用のスクロール拡張設定誤りを修正 ( PR [#535](https://github.com/cwtickle/danoniplus/pull/535) ) <- :boom: [**v10.2.1**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v10#v1021-2019-11-20)
 
 ## v10.2.1 ([2019-11-20](https://github.com/cwtickle/danoniplus/releases/tag/v10.2.1))
 - ⭐️ スクロール拡張（Cross / Split / Flat 他）に対応 ( PR [#530](https://github.com/cwtickle/danoniplus/pull/530) )
@@ -57,12 +57,12 @@
 - 🛠️ ステップゾーン関係のオブジェクトをグループ化 ( PR [#532](https://github.com/cwtickle/danoniplus/pull/532) )
 
 ## v10.1.1 ([2019-11-11](https://github.com/cwtickle/danoniplus/releases/tag/v10.1.1))
-- 🐞 MacOS, iOS (Safari)においてWeb Audio APIが動作しない問題を修正 ( PR [#527](https://github.com/cwtickle/danoniplus/pull/527) )
+- 🐞 MacOS, iOS (Safari)においてWeb Audio APIが動作しない問題を修正 ( PR [#527](https://github.com/cwtickle/danoniplus/pull/527) ) <- :boom: **initial**
 
 ## v10.1.0 ([2019-11-10](https://github.com/cwtickle/danoniplus/releases/tag/v10.1.0))
 - 🛠️ skinTypeがdefault以外の場合、背景オブジェクトを作成するよう変更 ( PR [#524](https://github.com/cwtickle/danoniplus/pull/524) )
-- 🐞 iOS利用時にロードで止まる問題を一部修正 ( PR [#523](https://github.com/cwtickle/danoniplus/pull/523), [#525](https://github.com/cwtickle/danoniplus/pull/525) )
-- 🐞 iOS利用時にAppearanceが動作しない問題を修正 ( PR [#523](https://github.com/cwtickle/danoniplus/pull/523) )
+- 🐞 iOS利用時にロードで止まる問題を一部修正 ( PR [#523](https://github.com/cwtickle/danoniplus/pull/523), [#525](https://github.com/cwtickle/danoniplus/pull/525) ) <- :boom: **initial**
+- 🐞 iOS利用時にAppearanceが動作しない問題を修正 ( PR [#523](https://github.com/cwtickle/danoniplus/pull/523) ) <- :boom: **initial**
 
 ## v10.0.0 ([2019-11-04](https://github.com/cwtickle/danoniplus/releases/tag/v10.0.0))
 - ⭐️ スキン機能の実装 ( Issue [#185](https://github.com/cwtickle/danoniplus/pull/185), PR [#514](https://github.com/cwtickle/danoniplus/pull/514), [#515](https://github.com/cwtickle/danoniplus/pull/515), [#516](https://github.com/cwtickle/danoniplus/pull/516), [#520](https://github.com/cwtickle/danoniplus/pull/520) )
