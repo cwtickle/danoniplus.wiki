@@ -20,7 +20,7 @@
 
 ## v2.9.4 ([2019-04-21](https://github.com/cwtickle/danoniplus/releases/tag/v2.9.4))
 - 🐞 ローディング100%で数秒止まる問題の修正 ( PR [#217](https://github.com/cwtickle/danoniplus/pull/217) ) 
-- 🐞 画像ファイル読込(preloadImages)時にjsエラーになる問題を修正 ( PR [#244](https://github.com/cwtickle/danoniplus/pull/244) )
+- 🐞 画像ファイル読込(preloadImages)時にjsエラーになる問題を修正 ( PR [#244](https://github.com/cwtickle/danoniplus/pull/244) ) <- :boom: [**v0.67.x**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v0#v067x-2018-11-17)
 
 ## v2.9.3 ([2019-02-25](https://github.com/cwtickle/danoniplus/releases/tag/v2.9.3))
 - 🛠️ 共通系関数のIE特殊対応を削除 ( PR [#213](https://github.com/cwtickle/danoniplus/pull/213) )
