@@ -97,14 +97,13 @@
 - 🐞 キーコンフィグ(ローカル保存中データ)を使用する際、Shuffle配列がコピーされない可能性がある問題を修正 ( PR [#277](https://github.com/cwtickle/danoniplus/pull/277) ) <- :boom: [**v4.6.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v4#v460-2019-05-03) 
 
 ## v4.6.0 ([2019-05-03](https://github.com/cwtickle/danoniplus/releases/tag/v4.6.0))
-- ⭐️ (ドメイン別)キー毎にリバース、キーコンフィグを自動保存する機能を実装 ( PR [#272](https://github.com/cwtickle/danoniplus/pull/272) ) 
+- ⭐️ (ドメイン別)キー毎にリバース、キーコンフィグを自動保存する機能を実装 ( PR [#272](https://github.com/cwtickle/danoniplus/pull/272), [#274](https://github.com/cwtickle/danoniplus/pull/274), [#275](https://github.com/cwtickle/danoniplus/pull/275) ) 
 - ⭐️ キーコンフィグ画面において、変更・自動保存色を設定 ( PR [#272](https://github.com/cwtickle/danoniplus/pull/272) ) 
 - ⭐️ ローカルストレージ保存有無ボタンの追加 ( PR [#274](https://github.com/cwtickle/danoniplus/pull/274) )
-- 🐞 キーコンフィグを変更した場合に、変更後のキーコンフィグが既存キーパターンに継承されてしまう問題を修正 ( PR [#274](https://github.com/cwtickle/danoniplus/pull/274), [#275](https://github.com/cwtickle/danoniplus/pull/275) ) 
 
 ## v4.4.1 ([2019-05-02](https://github.com/cwtickle/danoniplus/releases/tag/v4.4.1))
-- 🐞 Volumeのカーソル位置をLocalStorageから読み込んだ値に合わせるように修正 ( PR [#270](https://github.com/cwtickle/danoniplus/pull/270) ) 
-- 🐞 startFrameがundefined以外でかつ、未指定の場合にエラーとなる問題を修正 ( PR [#271](https://github.com/cwtickle/danoniplus/pull/271) ) 
+- 🐞 Volumeのカーソル位置をLocalStorageから読み込んだ値に合わせるように修正 ( PR [#270](https://github.com/cwtickle/danoniplus/pull/270) ) <- :boom: [**v4.1.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v4#v410-2019-04-29)
+- 🐞 startFrameがundefined以外でかつ、未指定の場合にエラーとなる問題を修正 ( PR [#271](https://github.com/cwtickle/danoniplus/pull/271) ) <- :boom: [**v3.13.1**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v3#v3131-2019-04-21)
 
 ## v4.4.0 ([2019-05-01](https://github.com/cwtickle/danoniplus/releases/tag/v4.4.0))
 - ⭐️ タイトル画面に対して背景表示をつける機能 (backtitle_data) を追加 ( PR [#267](https://github.com/cwtickle/danoniplus/pull/267) ) 
