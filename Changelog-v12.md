@@ -50,12 +50,10 @@
 
 ## v12.0.2 ([2020-02-10](https://github.com/cwtickle/danoniplus/releases/tag/v12.0.2))
 - 🛠️ 譜面明細画面中のレベル表示で、3つ押しが無い場合に「None」を記載するように変更 ( PR [#608](https://github.com/cwtickle/danoniplus/pull/608) )
-- 🐞 setColorの1・3番目に方向(to rightなど)が指定された場合で、titlearrowgrdが未指定の場合
-タイトルの背景矢印が表示されない問題を修正 ( PR [#606](https://github.com/cwtickle/danoniplus/pull/606) )
-- 🐞 譜面明細用データを全て読み込んでからタイトルへ移動するよう変更 ( PR [#607](https://github.com/cwtickle/danoniplus/pull/607) )
-- 🐞 レベル計算中の無効な値を対象にしないよう修正 ( PR [#608](https://github.com/cwtickle/danoniplus/pull/608) )
-- 🐞 矢印グラデーションを利用時、KeyConfig画面でColorTypeを変更して
-Defaultに戻すと矢印色が適用できなくなる問題を修正 ( PR [#610](https://github.com/cwtickle/danoniplus/pull/610) )
+- 🐞 setColorの1・3番目に方向(to rightなど)が指定された場合で、titlearrowgrdが未指定の場合タイトルの背景矢印が表示されない問題を修正 ( PR [#606](https://github.com/cwtickle/danoniplus/pull/606) ) <- :boom: [**v12.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v12#v1200-2020-02-09)
+- 🐞 譜面明細用データを全て読み込んでからタイトルへ移動するよう変更 ( PR [#607](https://github.com/cwtickle/danoniplus/pull/607) ) <- :boom: [**v12.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v12#v1200-2020-02-09)
+- 🐞 レベル計算中の無効な値を対象にしないよう修正 ( PR [#608](https://github.com/cwtickle/danoniplus/pull/608) ) <- :boom: [**v12.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v12#v1200-2020-02-09)
+- 🐞 矢印グラデーションを利用時、KeyConfig画面でColorTypeを変更してDefaultに戻すと矢印色が適用できなくなる問題を修正 ( PR [#610](https://github.com/cwtickle/danoniplus/pull/610) ) <- :boom: [**v12.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v12#v1200-2020-02-09)
 
 ## v12.0.0 ([2020-02-09](https://github.com/cwtickle/danoniplus/releases/tag/v12.0.0))
 - ⭐️ 矢印色、フリーズアロー色のグラデーションを実装 ( PR [#601](https://github.com/cwtickle/danoniplus/pull/601) )
