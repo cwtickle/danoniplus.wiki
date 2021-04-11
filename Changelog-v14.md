@@ -14,7 +14,7 @@
 
 ## v14.5.17 ([2021-01-05](https://github.com/cwtickle/danoniplus/releases/tag/v14.5.17))
 - 🐞 同一レーン上に通常矢印とフリーズアローが短い間隔で存在するとき、
-通常矢印の判定が優先されてしまう事象を修正 ( PR [#929](https://github.com/cwtickle/danoniplus/pull/929), [#930](https://github.com/cwtickle/danoniplus/pull/930), [#932](https://github.com/cwtickle/danoniplus/pull/932) )
+通常矢印の判定が優先されてしまう事象を修正 ( PR [#929](https://github.com/cwtickle/danoniplus/pull/929), [#930](https://github.com/cwtickle/danoniplus/pull/930), [#932](https://github.com/cwtickle/danoniplus/pull/932) ) <- :boom: **initial**
 
 ## v14.5.16 ([2020-12-25](https://github.com/cwtickle/danoniplus/releases/tag/v14.5.16))
 - 🐞 カスタムjs, スキンjsを二重読込している問題を修正 ( PR [#917](https://github.com/cwtickle/danoniplus/pull/917) )
