@@ -42,11 +42,11 @@
 - 🛠️ FPS値の変数化に対応 ( PR [#465](https://github.com/cwtickle/danoniplus/pull/465) )
 
 ## v8.6.2 ([2019-10-01](https://github.com/cwtickle/danoniplus/releases/tag/v8.6.2))
-- 🐞 譜面変更時にゲージ設定が初期値に設定されてしまう問題を修正 ( PR [#462](https://github.com/cwtickle/danoniplus/pull/462) )
+- 🐞 譜面変更時にゲージ設定が初期値に設定されてしまう問題を修正 ( PR [#462](https://github.com/cwtickle/danoniplus/pull/462) ) <- :boom: [**v8.5.2**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v8#v852-2019-09-29)
 
 ## v8.6.1 ([2019-09-30](https://github.com/cwtickle/danoniplus/releases/tag/v8.6.1))
 - 🛠️ ファイル読込に失敗した場合のメッセージを追加 ( Issue [#458](https://github.com/cwtickle/danoniplus/pull/458), PR [#459](https://github.com/cwtickle/danoniplus/pull/459), [#460](https://github.com/cwtickle/danoniplus/pull/460) )
-- 🐞 エラーウィンドウが表示されない問題を修正 ( PR [#459](https://github.com/cwtickle/danoniplus/pull/459) )
+- 🐞 エラーウィンドウが表示されない問題を修正 ( PR [#459](https://github.com/cwtickle/danoniplus/pull/459) ) <- :boom: [**v2.6.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v2#v260-2019-02-10)
 
 ## v8.6.0 ([2019-09-29](https://github.com/cwtickle/danoniplus/releases/tag/v8.6.0))
 - 🛠️ コード整理（本来booleanで定義すべき変数の型変更、定数化）( PR [#455](https://github.com/cwtickle/danoniplus/pull/455) )
