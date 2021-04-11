@@ -53,8 +53,7 @@
 - 🛠️ プレイ中に他のキーイベントが呼ばれないようにするよう変更 ( PR [#741](https://github.com/cwtickle/danoniplus/pull/741) )
 
 ## v14.5.4 ([2020-06-18](https://github.com/cwtickle/danoniplus/releases/tag/v14.5.4))
-- 🐞 通常キーであらかじめデフォルトセットされているキーコンフィグパターンと
-異なるキーを割り当てた際、初回保存時のみそのキーがリセットされる問題を修正 ( PR [#738](https://github.com/cwtickle/danoniplus/pull/738) )
+- 🐞 通常キーであらかじめデフォルトセットされているキーコンフィグパターンと異なるキーを割り当てた際、初回保存時のみそのキーがリセットされる問題を修正 ( PR [#738](https://github.com/cwtickle/danoniplus/pull/738) ) <- :boom: [**v6.6.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v6#v660-2019-07-08)
 
 ## v14.5.3 ([2020-05-24](https://github.com/cwtickle/danoniplus/releases/tag/v14.5.3))
 - 🐞 特殊キーの後に通常キーの譜面があると譜面選択できない問題を修正 ( PR [#729](https://github.com/cwtickle/danoniplus/pull/729) )
