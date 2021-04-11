@@ -22,7 +22,7 @@
 - 🐞 エスケープ文字の適用順序誤りを修正 ( PR [#472](https://github.com/cwtickle/danoniplus/pull/472), [#473](https://github.com/cwtickle/danoniplus/pull/473) ) <- :boom: [**v0.66.x**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v0#v066x-2018-11-16)
 
 ## v7.9.7 ([2019-09-30](https://github.com/cwtickle/danoniplus/releases/tag/v7.9.7))
-- 🐞 エラーウィンドウが表示されない問題を修正 ( PR [#459](https://github.com/cwtickle/danoniplus/pull/459) )
+- 🐞 エラーウィンドウが表示されない問題を修正 ( PR [#459](https://github.com/cwtickle/danoniplus/pull/459) ) <- :boom: [**v2.6.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v2#v260-2019-02-10)
 
 ## v7.9.6 ([2019-09-29](https://github.com/cwtickle/danoniplus/releases/tag/v7.9.6))
 - 🐞 クエリで譜面番号が指定されていた場合に、初期速度が1譜面目の設定になる問題を修正 ( PR [#453](https://github.com/cwtickle/danoniplus/pull/453) )
