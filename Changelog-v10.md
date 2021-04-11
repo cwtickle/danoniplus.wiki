@@ -10,7 +10,7 @@
 - 🐞 譜面名未指定のときにリザルトコピー時のクレジットがundefinedになる問題を修正 ( PR [#583](https://github.com/cwtickle/danoniplus/pull/583) ) <- :boom: [**v8.2.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v8#v820-2019-09-24)
 
 ## v10.5.3 ([2019-12-27](https://github.com/cwtickle/danoniplus/releases/tag/v10.5.3))
-- 🐞 ライフが0のとき、ライフ値が反映されない問題を修正 ( PR [#573](https://github.com/cwtickle/danoniplus/pull/573), [#576](https://github.com/cwtickle/danoniplus/pull/576) )
+- 🐞 ライフが0のとき、ライフ値が反映されない問題を修正 ( PR [#573](https://github.com/cwtickle/danoniplus/pull/573), [#576](https://github.com/cwtickle/danoniplus/pull/576) ) <- :boom: [**v10.5.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v10#v1050-2019-12-13)
 
 ## v10.5.2 ([2019-12-22](https://github.com/cwtickle/danoniplus/releases/tag/v10.5.2))
 - 🐞 結果画面（曲名）のid重複を修正 ( PR [#567](https://github.com/cwtickle/danoniplus/pull/567) )
