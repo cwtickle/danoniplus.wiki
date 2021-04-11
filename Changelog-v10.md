@@ -6,8 +6,8 @@
 - [更新を終了したバージョンの不具合情報#v10](DeprecatedVersionBugs#v10) を参照
 
 ## v10.5.5 ([2020-01-04](https://github.com/cwtickle/danoniplus/releases/tag/v10.5.5))
-- 🐞 ロード画面でブロックすべきキーコントロールがブロックされない問題を修正 ( PR [#581](https://github.com/cwtickle/danoniplus/pull/581) )
-- 🐞 譜面名未指定のときにリザルトコピー時のクレジットがundefinedになる問題を修正 ( PR [#583](https://github.com/cwtickle/danoniplus/pull/583) )
+- 🐞 ロード画面でブロックすべきキーコントロールがブロックされない問題を修正 ( PR [#581](https://github.com/cwtickle/danoniplus/pull/581) ) <- :boom: [**v8.0.4**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v8#v804-2019-09-23)
+- 🐞 譜面名未指定のときにリザルトコピー時のクレジットがundefinedになる問題を修正 ( PR [#583](https://github.com/cwtickle/danoniplus/pull/583) ) <- :boom: [**v8.2.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v8#v820-2019-09-24)
 
 ## v10.5.3 ([2019-12-27](https://github.com/cwtickle/danoniplus/releases/tag/v10.5.3))
 - 🐞 ライフが0のとき、ライフ値が反映されない問題を修正 ( PR [#573](https://github.com/cwtickle/danoniplus/pull/573), [#576](https://github.com/cwtickle/danoniplus/pull/576) )
