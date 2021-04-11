@@ -9,7 +9,7 @@
 - 🐞 判定基準位置が1フレーム手前になっている問題を修正 ( PR [#318](https://github.com/cwtickle/danoniplus/pull/318), [#323](https://github.com/cwtickle/danoniplus/pull/323) ) <- :boom: **initial**
 
 ## v2.9.7 ([2019-05-21](https://github.com/cwtickle/danoniplus/releases/tag/v2.9.7))
-- 🐞 back_dataのフレーム数が小さすぎる場合に画面が止まる問題を修正 ( PR [#305](https://github.com/cwtickle/danoniplus/pull/305) )
+- 🐞 back_dataのフレーム数が小さすぎる場合に画面が止まる問題を修正 ( PR [#305](https://github.com/cwtickle/danoniplus/pull/305) ) <- :boom: [**v2.4.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v2#v240-2019-02-08) 
 
 ## v2.9.6 ([2019-05-11](https://github.com/cwtickle/danoniplus/releases/tag/v2.9.6))
 - 🐞 ライフ回復・ダメージ量計算でフリーズアローのカウントが間違っていたのを修正 ( PR [#284](https://github.com/cwtickle/danoniplus/pull/284) )
