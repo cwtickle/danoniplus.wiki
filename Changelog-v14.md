@@ -87,7 +87,7 @@
 ## v14.2.0 ([2020-05-03](https://github.com/cwtickle/danoniplus/releases/tag/v14.2.0))
 - 🛠️ APMの計算式をレベル計算ツール++の形式に寄せるよう修正 ( PR [#682](https://github.com/cwtickle/danoniplus/pull/682) )
 - 🛠️ Appearanceの「Slit」を削除 ( PR [#681](https://github.com/cwtickle/danoniplus/pull/681) )
-- 🐞 高速(5x以上)で矢印を見逃したとき、画面上に矢印が残ることがある事象を修正 ( PR [#681](https://github.com/cwtickle/danoniplus/pull/681) )
+- 🐞 高速(5x以上)で矢印を見逃したとき、画面上に矢印が残ることがある事象を修正 ( PR [#681](https://github.com/cwtickle/danoniplus/pull/681) ) <- :boom: [**v14.1.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v14#v1410-2020-05-01)
 
 ## v14.1.0 ([2020-05-01](https://github.com/cwtickle/danoniplus/releases/tag/v14.1.0))
 - ⭐ 矢印描画について、ステップゾーン位置に応じて描画領域が変わるように変更  ( PR [#673](https://github.com/cwtickle/danoniplus/pull/673) )
@@ -107,6 +107,6 @@
 - ⭐ オンマウスでオプション設定の説明文を表示するよう変更 ( PR [#663](https://github.com/cwtickle/danoniplus/pull/663) )
 - 🛠️ 警告メッセージを常に再作成し手前に来るよう変更 ( PR [#665](https://github.com/cwtickle/danoniplus/pull/665) )
 - 🛠️ 警告メッセージエリアの最大長を設定し、超過した場合はスクロールするよう変更 ( PR [#670](https://github.com/cwtickle/danoniplus/pull/670) )
-- 🐞 キーコンフィグ画面で、割り当てキーがundefinedとなる場合がある問題を修正 ( PR [#668](https://github.com/cwtickle/danoniplus/pull/668) )
+- 🐞 キーコンフィグ画面で、割り当てキーがundefinedとなる場合がある問題を修正 ( PR [#668](https://github.com/cwtickle/danoniplus/pull/668) ) <- :boom: [**v13.3.1**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v13#v1331-2020-04-12)
 
 [**<- v15**](Changelog-v15) | **v14** | [**v13 ->**](Changelog-v13)
