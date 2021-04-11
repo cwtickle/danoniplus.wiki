@@ -22,7 +22,7 @@
 - 🐞 back_dataでOpacityが機能していない問題を修正 ( PR [#254](https://github.com/cwtickle/danoniplus/pull/254) ) <- :boom: [**v0.65.x**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v0#v065x-2018-11-16)
 
 ## v3.13.1 ([2019-04-21](https://github.com/cwtickle/danoniplus/releases/tag/v3.13.1))
-- 🐞 startFrameが指定されないときにプレイ画面で止まる問題を修正 ( PR [#250](https://github.com/cwtickle/danoniplus/pull/250) )
+- 🐞 startFrameが指定されないときにプレイ画面で止まる問題を修正 ( PR [#250](https://github.com/cwtickle/danoniplus/pull/250) ) <- :boom: [**v3.11.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v3#v3110-2019-04-17)
 
 ## v3.13.0 ([2019-04-21](https://github.com/cwtickle/danoniplus/releases/tag/v3.13.0))
 - 🛠️ ColorTypeがDefault以外の場合、Display:ColorをOFFにするよう修正 ( PR [#247](https://github.com/cwtickle/danoniplus/pull/247) )
@@ -32,7 +32,7 @@
 共通デフォルト色を指定できるように変更 (ColorTypeの追加) ( PR [#245](https://github.com/cwtickle/danoniplus/pull/245) )
 
 ## v3.11.1 ([2019-04-17](https://github.com/cwtickle/danoniplus/releases/tag/v3.11.1))
-- 🐞 画像ファイル読込(preloadImages)時にjsエラーになる問題を修正 ( PR [#244](https://github.com/cwtickle/danoniplus/pull/244) )
+- 🐞 画像ファイル読込(preloadImages)時にjsエラーになる問題を修正 ( PR [#244](https://github.com/cwtickle/danoniplus/pull/244) ) <- :boom: [**v0.67.x**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v0#v067x-2018-11-17)
 
 ## v3.11.0 ([2019-04-17](https://github.com/cwtickle/danoniplus/releases/tag/v3.11.0))
 - ⭐️ 全ての矢印を判定させていれば、フェードイン位置によらずクリアと見做すように変更 ( PR [#242](https://github.com/cwtickle/danoniplus/pull/242) ) 
