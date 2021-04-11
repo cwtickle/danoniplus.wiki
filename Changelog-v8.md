@@ -30,7 +30,7 @@
 - 🐞 エスケープ文字の適用順序誤りを修正 ( PR [#472](https://github.com/cwtickle/danoniplus/pull/472), [#473](https://github.com/cwtickle/danoniplus/pull/473) ) <- :boom: [**v0.66.x**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v0#v066x-2018-11-16)
 
 ## v8.7.1 ([2019-10-05](https://github.com/cwtickle/danoniplus/releases/tag/v8.7.1))
-- 🐞 FPSが小数の場合にタイマーが作動しない問題を修正 ( PR [#470](https://github.com/cwtickle/danoniplus/pull/470) )
+- 🐞 FPSが小数の場合にタイマーが作動しない問題を修正 ( PR [#470](https://github.com/cwtickle/danoniplus/pull/470) ) <- :boom: [**v8.6.3**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v8#v863-2019-10-02)
 
 ## v8.7.0 ([2019-10-03](https://github.com/cwtickle/danoniplus/releases/tag/v8.7.0))
 - ⭐️ ローカルストレージ（作品別）のキーからscoreIdを除去 ( PR [#467](https://github.com/cwtickle/danoniplus/pull/467) )
