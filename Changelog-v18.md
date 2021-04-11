@@ -42,7 +42,7 @@
 ## v18.7.0 ([2020-12-25](https://github.com/cwtickle/danoniplus/releases/tag/v18.7.0))
 - 🛠️ ColorType: 2のおにぎりの初期色を白から薄青に変更 ( PR [#916](https://github.com/cwtickle/danoniplus/pull/916) )
 - 🐞 カスタムjs, スキンjsを二重読込している問題を修正 ( PR [#917](https://github.com/cwtickle/danoniplus/pull/917) ) <- :boom: [**v7.7.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v7#v770-2019-08-25) 
-- 🐞 楽曲・画像読込チェックの待ち時間誤りを修正 ( PR [#915](https://github.com/cwtickle/danoniplus/pull/915) )
+- 🐞 楽曲・画像読込チェックの待ち時間誤りを修正 ( PR [#915](https://github.com/cwtickle/danoniplus/pull/915) ) <- :boom: [**v10.1.1**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v10#v1011-2019-11-11) 
 
 ## v18.6.1 ([2020-12-22](https://github.com/cwtickle/danoniplus/releases/tag/v18.6.1))
 - 🐞 追加した画像ファイルがある場合、Firefoxでプレイできない問題を修正 ( PR [#913](https://github.com/cwtickle/danoniplus/pull/913) )
