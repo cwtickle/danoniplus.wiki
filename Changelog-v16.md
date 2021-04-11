@@ -20,12 +20,10 @@
 - 🐞 曲終了直後にリトライキーを押すとALL0のリザルトが表示される問題を修正 ( PR [#908](https://github.com/cwtickle/danoniplus/pull/908) ) <- :boom: [**v0.67.x**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v0#v067x-2018-11-17)
 
 ## v16.4.6 ([2020-11-23](https://github.com/cwtickle/danoniplus/releases/tag/v16.4.6))
-- 🐞 Display:Colorのボタンが無効化されていた場合に
-ColorTypeの挙動により、Display:Colorの切り替えができてしまう問題を修正 ( PR [#892](https://github.com/cwtickle/danoniplus/pull/892) ) <- :boom: [**v14.0.2**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v14#v1402-2020-04-29) 
+- 🐞 Display:Colorのボタンが無効化されていた場合にColorTypeの挙動により、Display:Colorの切り替えができてしまう問題を修正 ( PR [#892](https://github.com/cwtickle/danoniplus/pull/892) ) <- :boom: [**v14.0.2**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v14#v1402-2020-04-29) 
 
 ## v16.4.5 ([2020-11-02](https://github.com/cwtickle/danoniplus/releases/tag/v16.4.5))
-- 🐞 速度データ(speed_change)が空の場合、データがあると判断されてしまい
-speed_changeが優先されてしまう問題を修正 ( PR [#884](https://github.com/cwtickle/danoniplus/pull/884) ) <- :boom: [**v8.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v8#v800-2019-09-08) 
+- 🐞 速度データ(speed_change)が空の場合、データがあると判断されてしまいspeed_changeが優先されてしまう問題を修正 ( PR [#884](https://github.com/cwtickle/danoniplus/pull/884) ) <- :boom: [**v8.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v8#v800-2019-09-08) 
 
 ## v16.4.4 ([2020-10-16](https://github.com/cwtickle/danoniplus/releases/tag/v16.4.4))
 - 🐞 矢印塗りつぶし有、ステップゾーンをOFFにした場合に
