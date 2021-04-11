@@ -34,7 +34,7 @@
 - 🐞 ツール値出力時、時間表示がおかしくなることがある問題を修正 ( PR [#858](https://github.com/cwtickle/danoniplus/pull/858) ) <- :boom: [**v12.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v12#v1200-2020-02-09) <- [**v2.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v2#v200-2019-01-18)
 
 ## v16.4.1 ([2020-09-27](https://github.com/cwtickle/danoniplus/releases/tag/v16.4.1))
-- 🐞 user-selectがSafariブラウザのみ動作しない問題を修正 ( PR [#832](https://github.com/cwtickle/danoniplus/pull/832) )
+- 🐞 user-selectがSafariブラウザのみ動作しない問題を修正 ( PR [#832](https://github.com/cwtickle/danoniplus/pull/832) ) <- :boom: [**v16.4.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v16#v1640-2020-09-22)
 
 ## v16.4.0 ([2020-09-22](https://github.com/cwtickle/danoniplus/releases/tag/v16.4.0))
 - ⭐ 結果画面のCLEARED / FAILED表示に対する遅延フレーム設定を実装 ( Issue [#824](https://github.com/cwtickle/danoniplus/pull/824), PR [#828](https://github.com/cwtickle/danoniplus/pull/828) )
