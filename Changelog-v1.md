@@ -45,11 +45,11 @@
 - 🐞 back_dataでOpacityが機能していない問題を修正 ( PR [#254](https://github.com/cwtickle/danoniplus/pull/254) ) <- :boom: [**v0.65.x**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v0#v065x-2018-11-16)
 
 ## v1.15.2 ([2019-02-12](https://github.com/cwtickle/danoniplus/releases/tag/v1.15.2))
-- 🐞 フェードイン時間がblankFrameより小さい時にタイミングがずれる問題を修正 ( PR [#192](https://github.com/cwtickle/danoniplus/pull/192) ) 
+- 🐞 フェードイン時間がblankFrameより小さい時にタイミングがずれる問題を修正 ( PR [#192](https://github.com/cwtickle/danoniplus/pull/192) ) <- :boom: [**v0.63.x**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v0#v063x-2018-11-13)
 
 ## v1.15.1 ([2019-01-24](https://github.com/cwtickle/danoniplus/releases/tag/v1.15.1))
-- 🐞 フェードアウト中にリザルト画面へ移行させた場合の音量不具合を修正 ( PR [#167](https://github.com/cwtickle/danoniplus/pull/167) )
-- 🐞 初期ライフ量が常に整数値になるように修正 ( PR [#167](https://github.com/cwtickle/danoniplus/pull/167) )
+- 🐞 フェードアウト中にリザルト画面へ移行させた場合の音量不具合を修正 ( PR [#167](https://github.com/cwtickle/danoniplus/pull/167) ) <- :boom: **initial**
+- 🐞 初期ライフ量が常に整数値になるように修正 ( PR [#167](https://github.com/cwtickle/danoniplus/pull/167) ) <- :boom: **initial**
 
 ## v1.15.0 ([2019-01-14](https://github.com/cwtickle/danoniplus/releases/tag/v1.15.0))
 - ⭐️ フルコンボ演出の表示切替を譜面側から行えるように変更 (finishView=none) ( PR [#161](https://github.com/cwtickle/danoniplus/pull/161) )
@@ -73,7 +73,7 @@
 - ⭐️ 外部jsファイルのキャッシュを利用しないように変更 ( PR [#156](https://github.com/cwtickle/danoniplus/pull/156) )
 
 ## v1.11.1 ([2019-01-03](https://github.com/cwtickle/danoniplus/releases/tag/v1.11.1))
-- 🐞 Adjustmentがマイナス値のとき、曲終了時間が短くなる問題を修正 ( PR [#155](https://github.com/cwtickle/danoniplus/pull/155) )
+- 🐞 Adjustmentがマイナス値のとき、曲終了時間が短くなる問題を修正 ( PR [#155](https://github.com/cwtickle/danoniplus/pull/155) ) <- :boom: **initial**
 
 ## v1.11.0 ([2019-01-02](https://github.com/cwtickle/danoniplus/releases/tag/v1.11.0))
 - ⭐️ 判定処理のカスタム処理を分離 ( PR [#154](https://github.com/cwtickle/danoniplus/pull/154), Issue [#151](https://github.com/cwtickle/danoniplus/pull/151) ) 
@@ -81,7 +81,7 @@
 - ⭐️ ライフのボーダーラインに使用するフォントサイズをjs側で指定 ( PR [#154](https://github.com/cwtickle/danoniplus/pull/154), Issue [#150](https://github.com/cwtickle/danoniplus/pull/150) - 3 )
 
 ## v1.10.1 ([2019-01-01](https://github.com/cwtickle/danoniplus/releases/tag/v1.10.1))
-- 🐞 歌詞表示(追加分)についてフェードイン・アウトが利いていない問題を修正 ( PR [#153](https://github.com/cwtickle/danoniplus/pull/153) )
+- 🐞 歌詞表示(追加分)についてフェードイン・アウトが利いていない問題を修正 ( PR [#153](https://github.com/cwtickle/danoniplus/pull/153) ) <- :boom: **initial**
 
 ## v1.10.0 ([2018-12-30](https://github.com/cwtickle/danoniplus/releases/tag/v1.10.0))
 - ⭐️ 曲終了フレーム(endFrame)について、譜面別に指定できるように変更 ( PR [#149](https://github.com/cwtickle/danoniplus/pull/149) )
@@ -106,7 +106,7 @@
 - ⭐️ ゲージ設定「Light」の既定を見直し（ダメージ半減 → 回復量2倍）( PR [#138](https://github.com/cwtickle/danoniplus/pull/138) )
 
 ## v1.5.1 ([2018-12-23](https://github.com/cwtickle/danoniplus/releases/tag/v1.5.1))
-- 🐞 SuddenDeathで1ミスFailedにならない場合がある問題を修正 ( PR [#132](https://github.com/cwtickle/danoniplus/pull/132) )
+- 🐞 SuddenDeathで1ミスFailedにならない場合がある問題を修正 ( PR [#132](https://github.com/cwtickle/danoniplus/pull/132) ) <- :boom: [**v1.5.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v1#v150-2018-12-23)
 
 ## v1.5.0 ([2018-12-23](https://github.com/cwtickle/danoniplus/releases/tag/v1.5.0))
 - ⭐️ 設定のGaugeに「Easy」「Hard」（ノルマ制の場合）、「Light」（ライフ制の場合）を追加 ( PR [#130](https://github.com/cwtickle/danoniplus/pull/130) ) 
@@ -134,34 +134,34 @@
 
 ## v1.1.4 ([2018-12-03](https://github.com/cwtickle/danoniplus/releases/tag/v1.1.4))
 - 🛠️ 曲時間表示の位置を修正 (10分以上の表示に対応) ( PR [#118](https://github.com/cwtickle/danoniplus/pull/118) )
-- 🐞 独自キーの変数posXが数値ではなく文字列として取り込まれていた不具合を修正 ( PR [#119](https://github.com/cwtickle/danoniplus/pull/119) )
+- 🐞 独自キーの変数posXが数値ではなく文字列として取り込まれていた不具合を修正 ( PR [#119](https://github.com/cwtickle/danoniplus/pull/119) ) <- :boom: **initial**
 
 ## v1.1.3 ([2018-12-02](https://github.com/cwtickle/danoniplus/releases/tag/v1.1.3))
 - 🛠️ Firefoxアクセス時の非推奨マークを削除 ( PR [#117](https://github.com/cwtickle/danoniplus/pull/117) )
-- 🐞 Firefoxで楽曲が遅れて再生されることがある問題を修正 ( PR [#117](https://github.com/cwtickle/danoniplus/pull/117) )
+- 🐞 Firefoxで楽曲が遅れて再生されることがある問題を修正 ( PR [#117](https://github.com/cwtickle/danoniplus/pull/117) ) <- :boom: **initial**
 
 ## v1.1.2 ([2018-12-02](https://github.com/cwtickle/danoniplus/releases/tag/v1.1.2))
-- 🐞 個別加速(boost_data)のみ、譜面やSpeed:OFFしてもデータリセットされない問題を修正 ( PR [#116](https://github.com/cwtickle/danoniplus/pull/116) )
+- 🐞 個別加速(boost_data)のみ、譜面やSpeed:OFFしてもデータリセットされない問題を修正 ( PR [#116](https://github.com/cwtickle/danoniplus/pull/116) ) <- :boom: **initial**
 
 ## v1.1.1 ([2018-12-02](https://github.com/cwtickle/danoniplus/releases/tag/v1.1.1))
-- 🐞 フリーズアローヒット時に後続矢印位置が補正されない問題を修正 ( PR [#115](https://github.com/cwtickle/danoniplus/pull/115) )
+- 🐞 フリーズアローヒット時に後続矢印位置が補正されない問題を修正 ( PR [#115](https://github.com/cwtickle/danoniplus/pull/115) ) <- :boom: [**v1.0.2**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v1#v102-2018-11-27)
 
 ## v1.1.0 ([2018-12-01](https://github.com/cwtickle/danoniplus/releases/tag/v1.1.0))
 - ⭐️ Edge V18以降で初期矢印色及び色変化に対応 ( PR [#114](https://github.com/cwtickle/danoniplus/pull/114) )
-- 🐞 曲時間直指定時、終了時間指定がおかしくなることがある不具合を修正 ( PR [#114](https://github.com/cwtickle/danoniplus/pull/114) )
+- 🐞 曲時間直指定時、終了時間指定がおかしくなることがある不具合を修正 ( PR [#114](https://github.com/cwtickle/danoniplus/pull/114) ) <- :boom: **initial**
 
 ## v1.0.2 ([2018-11-27](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.2))
 - 🛠️ フリーズアローのヒット開始位置をステップゾーン上になるように位置調整 ( PR [#112](https://github.com/cwtickle/danoniplus/pull/112) )
 - 🛠️ ゲージ設定で、ノルマ必須の場合のBorder表記を%表記に変更 ( PR [#112](https://github.com/cwtickle/danoniplus/pull/112) )
-- 🐞 譜面変更ボタンを変更した場合に、ゲージ設定がリセットされないことがある問題を修正 ( PR [#112](https://github.com/cwtickle/danoniplus/pull/112) )
+- 🐞 譜面変更ボタンを変更した場合に、ゲージ設定がリセットされないことがある問題を修正 ( PR [#112](https://github.com/cwtickle/danoniplus/pull/112) ) <- :boom: **initial**
 
 ## v1.0.1 ([2018-11-25](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1))
 - 🛠️ ローカル時のみフレーム数を表示する仕様に変更 ( PR [#111](https://github.com/cwtickle/danoniplus/pull/111) )
-- 🐞 デフォルトのゲージ設定がBorderlessになっていない問題を修正 ( PR [#111](https://github.com/cwtickle/danoniplus/pull/111) )
+- 🐞 デフォルトのゲージ設定がBorderlessになっていない問題を修正 ( PR [#111](https://github.com/cwtickle/danoniplus/pull/111) ) <- :boom: **initial**
 
 ## v1.0.0 ([2018-11-25](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1))
 - ⭐️ Clear, Failed条件及び結果画面のモーションを追加 ( PR [#109](https://github.com/cwtickle/danoniplus/pull/109) )
 - ⭐️ Gaugeオプションの実装 ( PR [#109](https://github.com/cwtickle/danoniplus/pull/109) )
-- 🐞 IE11でゲーム開始直後に止まる問題を修正 ( PR [#108](https://github.com/cwtickle/danoniplus/pull/108) )
+- 🐞 IE11でゲーム開始直後に止まる問題を修正 ( PR [#108](https://github.com/cwtickle/danoniplus/pull/108) ) <- :boom: **initial**
 
 [**<- v2**](Changelog-v2) | **v1** | [**v0 ->**](Changelog-v0)
