@@ -16,14 +16,13 @@
 - 🐞 曲終了直後にリトライキーを押すとALL0のリザルトが表示される問題を修正 ( PR [#908](https://github.com/cwtickle/danoniplus/pull/908) ) <- :boom: [**v0.67.x**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v0#v067x-2018-11-17) 
 
 ## v9.4.24 ([2020-11-02](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.24))
-- 🐞 速度データ(speed_change)が空の場合、データがあると判断されてしまい
-speed_changeが優先されてしまう問題を修正 ( PR [#884](https://github.com/cwtickle/danoniplus/pull/884) )
+- 🐞 速度データ(speed_change)が空の場合、データがあると判断されてしまいspeed_changeが優先されてしまう問題を修正 ( PR [#884](https://github.com/cwtickle/danoniplus/pull/884) ) <- :boom: [**v8.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v8#v800-2019-09-08) 
 
 ## v9.4.23 ([2020-10-17](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.23))
 - 🛠️ ローカルで直接ファイルを開いた場合のみ、内蔵のsvgデータを使うよう変更
 
 ## v9.4.22 ([2020-10-16](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.22))
-- 🐞 矢印塗りつぶし有、ステップゾーンをOFFにした場合に矢印塗りつぶし部分が残る問題を修正 ( PR [#866](https://github.com/cwtickle/danoniplus/pull/866) )
+- 🐞 矢印塗りつぶし有、ステップゾーンをOFFにした場合に矢印塗りつぶし部分が残る問題を修正 ( PR [#866](https://github.com/cwtickle/danoniplus/pull/866) ) <- :boom: [**v5.12.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v5#v5120-2019-06-14)
 
 ## v9.4.21 ([2020-10-09](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.21))
 - 🛠️ danoni_main.jsに対してstrictモードを解除
