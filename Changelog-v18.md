@@ -45,12 +45,12 @@
 - 🐞 楽曲・画像読込チェックの待ち時間誤りを修正 ( PR [#915](https://github.com/cwtickle/danoniplus/pull/915) ) <- :boom: [**v10.1.1**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v10#v1011-2019-11-11) 
 
 ## v18.6.1 ([2020-12-22](https://github.com/cwtickle/danoniplus/releases/tag/v18.6.1))
-- 🐞 追加した画像ファイルがある場合、Firefoxでプレイできない問題を修正 ( PR [#913](https://github.com/cwtickle/danoniplus/pull/913) )
+- 🐞 追加した画像ファイルがある場合、Firefoxでプレイできない問題を修正 ( PR [#913](https://github.com/cwtickle/danoniplus/pull/913) ) <- :boom: [**v18.5.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v18#v1850-2020-12-20) 
 
 ## v18.6.0 ([2020-12-21](https://github.com/cwtickle/danoniplus/releases/tag/v18.6.0))
 - ⭐ ライフ制ゲージ設定に「Heavy」を追加 ( Issue [#909](https://github.com/cwtickle/danoniplus/pull/909), PR [#910](https://github.com/cwtickle/danoniplus/pull/910) )
 - 🛠️ ゲージ設定順をゲージの緩い順になるよう変更 ( Issue [#909](https://github.com/cwtickle/danoniplus/pull/909), PR [#910](https://github.com/cwtickle/danoniplus/pull/910) )
-- 🐞 曲終了直後にリトライキーを押すとALL0のリザルトが表示される問題を修正 ( PR [#908](https://github.com/cwtickle/danoniplus/pull/908) )
+- 🐞 曲終了直後にリトライキーを押すとALL0のリザルトが表示される問題を修正 ( PR [#908](https://github.com/cwtickle/danoniplus/pull/908) ) <- :boom: [**v0.67.x**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v0#v067x-2018-11-17) 
 
 ## v18.5.0 ([2020-12-20](https://github.com/cwtickle/danoniplus/releases/tag/v18.5.0))
 - ⭐ タイトル文字のアニメーションを1・2行目で個別に設定できるよう変更 ( Issue [#901](https://github.com/cwtickle/danoniplus/pull/901), PR [#904](https://github.com/cwtickle/danoniplus/pull/904) )
