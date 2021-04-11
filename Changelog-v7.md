@@ -99,7 +99,7 @@
   - 現在選択しているキーコンフィグパターンと、別キーモード状態を表示するように変更
 - ⭐️ デフォルトで選択状態にする譜面をURLで指定できる機能を実装 ( PR [#378](https://github.com/cwtickle/danoniplus/pull/378) )
 - ⭐️ 色変化の過去バージョン互換対応 ( PR [#379](https://github.com/cwtickle/danoniplus/pull/379) )
-- 🐞 特殊キーを複数譜＆複数キー指定していた場合で、片方のキーのみキーコンフィグ設定を保存していた場合に、もう片方のキーのキーコンフィグが表示できないことがある問題を修正 ( PR [#377](https://github.com/cwtickle/danoniplus/pull/377) )
+- 🐞 特殊キーを複数譜＆複数キー指定していた場合で、片方のキーのみキーコンフィグ設定を保存していた場合に、もう片方のキーのキーコンフィグが表示できないことがある問題を修正 ( PR [#377](https://github.com/cwtickle/danoniplus/pull/377) ) <- :boom: [**v6.6.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v6#v660-2019-07-08)
 
 ## v7.2.0 ([2019-07-15](https://github.com/cwtickle/danoniplus/releases/tag/v7.2.0))
 - ⭐️ 画面遷移用ボタンにアニメーションを導入 ( PR [#375](https://github.com/cwtickle/danoniplus/pull/375) )
