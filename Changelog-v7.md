@@ -87,7 +87,7 @@
 - ⭐️ 初期矢印色・初期フリーズアロー色について、カラーコードの左パディング機能を実装 ( PR [#383](https://github.com/cwtickle/danoniplus/pull/383) )
 - ⭐️ F5キーのキーブロックを解除 ( PR [#383](https://github.com/cwtickle/danoniplus/pull/383) )
 - ⭐️ リザルト画面へ移行後に楽曲フェードアウトできるように変更 ( PR [#384](https://github.com/cwtickle/danoniplus/pull/384) )
-- 🐞 リザルト画面で、フェードアウト中にTitleBack/Retryするとフェードアウト状態が引き継がれてしまう問題を修正 ( PR [#384](https://github.com/cwtickle/danoniplus/pull/384) )
+- 🐞 リザルト画面で、フェードアウト中にTitleBack/Retryするとフェードアウト状態が引き継がれてしまう問題を修正 ( PR [#384](https://github.com/cwtickle/danoniplus/pull/384) ) <- :boom: [**v0.68.x**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v0#v068x-2018-11-17)
 
 ## v7.3.1 ([2019-07-21](https://github.com/cwtickle/danoniplus/releases/tag/v7.3.1))
 - 🐞 Display画面へ遷移したときにボタンアニメーションが解除されない問題を修正 ( PR [#381](https://github.com/cwtickle/danoniplus/pull/381) )
