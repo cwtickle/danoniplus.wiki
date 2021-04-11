@@ -85,12 +85,12 @@
 - 🛠️ カスタムゲージ設定利用時で、デフォルト以外を選択したときに結果画面にその内容が反映されるように変更 ( PR [#508](https://github.com/cwtickle/danoniplus/pull/508) )
 
 ## v9.4.2 ([2019-10-21](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.2))
-- 🐞 Ready?の遅延フレーム設定でAdjustmentが反映されていない問題を修正 ( PR [#504](https://github.com/cwtickle/danoniplus/pull/504) )
-- 🐞 カスタムゲージ利用時、gaugeSuddenDeathが未定義の場合に設定が反映されない問題を修正 ( PR [#505](https://github.com/cwtickle/danoniplus/pull/505) )
+- 🐞 Ready?の遅延フレーム設定でAdjustmentが反映されていない問題を修正 ( PR [#504](https://github.com/cwtickle/danoniplus/pull/504) ) <- :boom: [**v9.3.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v9#v930-2019-10-20)
+- 🐞 カスタムゲージ利用時、gaugeSuddenDeathが未定義の場合に設定が反映されない問題を修正 ( PR [#505](https://github.com/cwtickle/danoniplus/pull/505) ) <- :boom: [**v9.4.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v9#v940-2019-10-20)
 
 ## v9.4.1 ([2019-10-21](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.1))
 - 🛠️ 設定画面で表示されるゲージ詳細のライフ初期値を整数で表示するよう変更 ( PR [#501](https://github.com/cwtickle/danoniplus/pull/501) )
-- 🐞 個別色変化時にフリーズアロー(AA)ヒット時の色が変わらない問題を修正 ( PR [#500](https://github.com/cwtickle/danoniplus/pull/500) )
+- 🐞 個別色変化時にフリーズアロー(AA)ヒット時の色が変わらない問題を修正 ( PR [#500](https://github.com/cwtickle/danoniplus/pull/500) ) <- :boom: [**v9.2.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v9#v920-2019-10-19)
 
 ## v9.4.0 ([2019-10-20](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.0))
 - ⭐️ カスタムゲージ設定の実装 ( PR [#496](https://github.com/cwtickle/danoniplus/pull/496) )
@@ -110,7 +110,7 @@
 
 ## v9.1.0 ([2019-10-15](https://github.com/cwtickle/danoniplus/releases/tag/v9.1.0))
 - 🛠️ 2譜面目以降で矢印・背景・マスクモーションが未指定の場合、1譜面目のデータを読み込むように変更 ( PR [#487](https://github.com/cwtickle/danoniplus/pull/487) )
-- 🐞 背景・マスクモーションでオールクリアが使用できない問題を修正 ( PR [#488](https://github.com/cwtickle/danoniplus/pull/488) )
+- 🐞 背景・マスクモーションでオールクリアが使用できない問題を修正 ( PR [#488](https://github.com/cwtickle/danoniplus/pull/488) ) <- :boom: [**v7.7.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v7#v770-2019-08-25)
 
 ## v9.0.3 ([2019-10-13](https://github.com/cwtickle/danoniplus/releases/tag/v9.0.3))
 - 🐞 ダミーIDの譜面ヘッダー誤りを修正 ( PR [#483](https://github.com/cwtickle/danoniplus/pull/483) )
