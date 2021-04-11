@@ -32,10 +32,10 @@
 
 ## v1.15.9 ([2019-06-18](https://github.com/cwtickle/danoniplus/releases/tag/v1.15.9))
 - 🛠️ フリーズアローの枠外判定の修正・見直し（条件により止まってしまう問題の修正）( PR [#341](https://github.com/cwtickle/danoniplus/pull/341) )
-- 🐞 フリーズアローのみの譜面が再生できない問題を修正 ( PR [#343](https://github.com/cwtickle/danoniplus/pull/343) )
+- 🐞 フリーズアローのみの譜面が再生できない問題を修正 ( PR [#343](https://github.com/cwtickle/danoniplus/pull/343) ) <- :boom: **initial**
 
 ## v1.15.8 ([2019-05-31](https://github.com/cwtickle/danoniplus/releases/tag/v1.15.8))
-- 🐞 同時押しの数によって矢印タイミングがずれる問題を修正 ( PR [#323](https://github.com/cwtickle/danoniplus/pull/323) )
+- 🐞 判定基準位置が1フレーム手前になっている問題を修正 ( PR [#318](https://github.com/cwtickle/danoniplus/pull/318), [#323](https://github.com/cwtickle/danoniplus/pull/323) ) <- :boom: **initial**
 
 ## v1.15.4 ([2019-05-11](https://github.com/cwtickle/danoniplus/releases/tag/v1.15.4))
 - 🐞 ライフ回復・ダメージ量計算でフリーズアローのカウントが間違っていたのを修正 ( PR [#284](https://github.com/cwtickle/danoniplus/pull/284) )
