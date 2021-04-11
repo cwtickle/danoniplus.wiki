@@ -4,7 +4,7 @@
 
 ## v20.5.3 ([2021-04-07](https://github.com/cwtickle/danoniplus/releases/tag/v20.5.3))
 - 🐞 空の矢印データを含む譜面にS-Randomをかけるとフルコン演出が早まる問題を修正
- ( PR [#1044](https://github.com/cwtickle/danoniplus/pull/1044), Gitter [2021-04-06](https://gitter.im/danonicw/community?at=606c808592a3431fd67b1640) )
+ ( PR [#1044](https://github.com/cwtickle/danoniplus/pull/1044), Gitter [2021-04-06](https://gitter.im/danonicw/community?at=606c808592a3431fd67b1640) ) <- :boom: [v3.1.0](https://github.com/cwtickle/danoniplus/wiki/Changelog-v3#v310-2019-02-26)
 
 ## v20.5.2 ([2021-03-09](https://github.com/cwtickle/danoniplus/releases/tag/v20.5.2))
 - 🐞 グラデーション文字列にdeg/radなどが入っているときに文字が表示されない問題を修正 ( PR [#1014](https://github.com/cwtickle/danoniplus/pull/1014) )
