@@ -67,7 +67,7 @@
 - 🛠️ 背景・マスクモーションで使用可能な画像ファイル拡張子について
 英大文字の場合でも対象とするよう変更 ( PR [#891](https://github.com/cwtickle/danoniplus/pull/891) )
 - 🐞 Display:Colorのボタンが無効化されていた場合に
-ColorTypeの挙動により、Display:Colorの切り替えができてしまう問題を修正 ( PR [#892](https://github.com/cwtickle/danoniplus/pull/892) )
+ColorTypeの挙動により、Display:Colorの切り替えができてしまう問題を修正 ( PR [#892](https://github.com/cwtickle/danoniplus/pull/892) ) <- :boom: [**v14.0.2**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v14#v1402-2020-04-29) 
 
 ## v18.2.0 ([2020-11-08](https://github.com/cwtickle/danoniplus/releases/tag/v18.2.0))
 - ⭐ 23keyを既定キーとして実装 ( Issue [#887](https://github.com/cwtickle/danoniplus/pull/887), PR [#888](https://github.com/cwtickle/danoniplus/pull/888) )
