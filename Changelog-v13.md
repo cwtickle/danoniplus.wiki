@@ -24,8 +24,7 @@
 - 🛠️ バージョン比較用リンクを作成 ( PR [#711](https://github.com/cwtickle/danoniplus/pull/711) )
 
 ## v13.6.2 ([2020-05-04](https://github.com/cwtickle/danoniplus/releases/tag/v13.6.2))
-- 🐞 フリーズ始点判定有効時、シャキン以下の判定関数に
-差分フレーム数としてマイナス値が渡せていない問題を修正 ( PR [#684](https://github.com/cwtickle/danoniplus/pull/684) )
+- 🐞 フリーズ始点判定有効時、シャキン以下の判定関数に差分フレーム数としてマイナス値が渡せていない問題を修正 ( PR [#684](https://github.com/cwtickle/danoniplus/pull/684) ) <- :boom: [**v5.7.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v5#v570-2019-06-01)
 
 ## v13.6.1 ([2020-04-29](https://github.com/cwtickle/danoniplus/releases/tag/v13.6.1))
 - 🐞 キーコンフィグ画面で、割り当てキーがundefinedとなる場合がある問題を修正 ( PR [#668](https://github.com/cwtickle/danoniplus/pull/668) )
