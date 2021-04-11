@@ -43,8 +43,8 @@
 
 ## v9.4.15 ([2020-06-21](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.15))
 - 🛠️ プレイ中に他のキーイベントが呼ばれないようにするよう変更 ( PR [#741](https://github.com/cwtickle/danoniplus/pull/741) )
-- 🐞 バージョンチェック用リンクにより画面エラーが表示される問題を修正
-- 🐞 MacOS, iOS (Safari)で音楽データがテキストデータの場合にエラーが表示される問題を修正
+- 🐞 バージョンチェック用リンクにより画面エラーが表示される問題を修正 <- :boom: [**v9.4.12**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v9#v9412-2020-05-13)
+- 🐞 MacOS, iOS (Safari)で音楽データがテキストデータの場合にエラーが表示される問題を修正 <- :boom: [**v9.4.5**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v9#v945-2019-11-11)
 
 ## v9.4.14 ([2020-06-18](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.14))
 - 🐞 通常キーであらかじめデフォルトセットされているキーコンフィグパターンと異なるキーを割り当てた際、初回保存時のみそのキーがリセットされる問題を修正 ( PR [#738](https://github.com/cwtickle/danoniplus/pull/738) ) <- :boom: [**v6.6.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v6#v660-2019-07-08)
