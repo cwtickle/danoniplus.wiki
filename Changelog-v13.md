@@ -53,7 +53,7 @@
 - 🐞 キーコンフィグ画面で代替キーの無効化ができない問題を修正 ( PR [#647](https://github.com/cwtickle/danoniplus/pull/647) ) <- :boom: [**v10.3.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v10#v1030-2019-12-01)
 
 ## v13.2.1 ([2020-04-11](https://github.com/cwtickle/danoniplus/releases/tag/v13.2.1))
-- 🐞 設定画面（フェードイン表示）、キーコンフィグ画面（カラータイプ）のid重複を修正 ( PR [#642](https://github.com/cwtickle/danoniplus/pull/642) )
+- 🐞 設定画面（フェードイン表示）、キーコンフィグ画面（カラータイプ）のid重複を修正 ( PR [#642](https://github.com/cwtickle/danoniplus/pull/642) ) <- :boom: [**v3.12.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v3#v3120-2019-04-21), [**v0.76.x**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v0#v076x-2018-11-24)
 
 ## v13.2.0 ([2020-04-04](https://github.com/cwtickle/danoniplus/releases/tag/v13.2.0))
 - ⭐ Appearance設定に「Hidden+」「Sudden+」を追加 ( PR [#640](https://github.com/cwtickle/danoniplus/pull/640) )
