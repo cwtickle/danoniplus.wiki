@@ -89,7 +89,7 @@
 
 ## v5.6.6 ([2019-05-31](https://github.com/cwtickle/danoniplus/releases/tag/v5.6.6))
 - 🐞 歌詞表示のフェードイン・アウトのモーションが想定より早くなる問題を修正 ( PR [#321](https://github.com/cwtickle/danoniplus/pull/321) )
-- 🐞 同時押しの数によって矢印タイミングがずれる問題を修正 ( PR [#323](https://github.com/cwtickle/danoniplus/pull/323) )
+- 🐞 判定基準位置が1フレーム手前になっている問題を修正 ( PR [#318](https://github.com/cwtickle/danoniplus/pull/318), [#323](https://github.com/cwtickle/danoniplus/pull/323) ) <- :boom: **initial**
 
 ## v5.6.1 ([2019-05-27](https://github.com/cwtickle/danoniplus/releases/tag/v5.6.1))
 - 🐞 譜面変更ボタン(setDifficulty)のカスタム関数で条件により通過できない不具合を修正 ( PR [#317](https://github.com/cwtickle/danoniplus/pull/317) )
