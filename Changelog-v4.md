@@ -72,14 +72,14 @@
 - 🛠️ ローディングバーについて、Canvas描画からdiv要素へ変更 ( PR [#288](https://github.com/cwtickle/danoniplus/pull/288) )
 
 ## v4.9.1 ([2019-05-12](https://github.com/cwtickle/danoniplus/releases/tag/v4.9.1))
-- 🐞 Display画面からEnterキーで開始すると画面が止まる問題を修正 ( PR [#287](https://github.com/cwtickle/danoniplus/pull/287) ) 
+- 🐞 Display画面からEnterキーで開始すると画面が止まる問題を修正 ( PR [#287](https://github.com/cwtickle/danoniplus/pull/287) ) <- :boom: [**v4.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v4#v400-2019-04-25)
 
 ## v4.9.0 ([2019-05-11](https://github.com/cwtickle/danoniplus/releases/tag/v4.9.0))
 - 🛠️ タイトル画面において、Maker, Artistが空のときに空ウィンドウを表示しないように修正 ( PR [#285](https://github.com/cwtickle/danoniplus/pull/285) ) 
 - 🛠️ キーコンフィグ画面において、別キーモード時にデータ保存しない旨のメッセージを追加  ( PR [#285](https://github.com/cwtickle/danoniplus/pull/285) ) 
 
 ## v4.8.1 ([2019-05-11](https://github.com/cwtickle/danoniplus/releases/tag/v4.8.1))
-- 🐞 ライフ回復・ダメージ量計算でフリーズアローのカウントが間違っていたのを修正 ( PR [#284](https://github.com/cwtickle/danoniplus/pull/284) )
+- 🐞 ライフ回復・ダメージ量計算でフリーズアローのカウントが間違っていたのを修正 ( PR [#284](https://github.com/cwtickle/danoniplus/pull/284) ) <- :boom: [**v0.72.x**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v0#v072x-2018-11-20)
 
 ## v4.8.0 ([2019-05-10](https://github.com/cwtickle/danoniplus/releases/tag/v4.8.0))
 - ⭐️ 11key譜面を11Lkeyとしてプレイできるモードを追加 ( PR [#282](https://github.com/cwtickle/danoniplus/pull/282) , Issue [#281](https://github.com/cwtickle/danoniplus/pull/281) 関連 )  
