@@ -26,8 +26,7 @@
 - 🐞 速度データ(speed_change)が空の場合、データがあると判断されてしまいspeed_changeが優先されてしまう問題を修正 ( PR [#884](https://github.com/cwtickle/danoniplus/pull/884) ) <- :boom: [**v8.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v8#v800-2019-09-08) 
 
 ## v16.4.4 ([2020-10-16](https://github.com/cwtickle/danoniplus/releases/tag/v16.4.4))
-- 🐞 矢印塗りつぶし有、ステップゾーンをOFFにした場合に
-矢印塗りつぶし部分が残る問題を修正 ( PR [#866](https://github.com/cwtickle/danoniplus/pull/866) )
+- 🐞 矢印塗りつぶし有、ステップゾーンをOFFにした場合に矢印塗りつぶし部分が残る問題を修正 ( PR [#866](https://github.com/cwtickle/danoniplus/pull/866) ) <- :boom: [**v5.12.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v5#v5120-2019-06-14)
 
 ## v16.4.3 ([2020-10-09](https://github.com/cwtickle/danoniplus/releases/tag/v16.4.3))
 - 🛠️ danoni_main.jsに対してstrictモードを解除
