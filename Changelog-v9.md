@@ -30,7 +30,7 @@
 
 ## v9.4.19 ([2020-08-24](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.19))
 - 🐞 リトライ時に稀に早回しになる不具合を修正、キーリピートを無効化 ( PR [#810](https://github.com/cwtickle/danoniplus/pull/810) ) <- :boom: [**v4.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v4#v400-2019-04-25)
-- 🐞 キー変換処理が抜けていた部分を修正 ( PR [#811](https://github.com/cwtickle/danoniplus/pull/811) )
+- 🐞 キー変換処理が抜けていた部分を修正 ( PR [#811](https://github.com/cwtickle/danoniplus/pull/811) ) <- :boom: [**v11.2.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v11#v1120-2020-01-04)
 
 ## v9.4.18 ([2020-08-22](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.18))
 - 🛠️ Applicationキーがキーコンフィグ画面、メイン画面で反応しないよう変更 ( PR [#806](https://github.com/cwtickle/danoniplus/pull/806) )
