@@ -50,7 +50,7 @@
 - ⭐️ 背景・マスクモーション、色変化、歌詞表示でコメント文を実装 ( PR [#408](https://github.com/cwtickle/danoniplus/pull/408) )
 
 ## v7.8.2 ([2019-09-01](https://github.com/cwtickle/danoniplus/releases/tag/v7.8.2))
-- 🐞 キーコンフィグの別パターンが選択できない問題を修正 ( PR [#406](https://github.com/cwtickle/danoniplus/pull/406) )
+- 🐞 キーコンフィグの別パターンが選択できない問題を修正 ( PR [#406](https://github.com/cwtickle/danoniplus/pull/406) ) <- :boom: [**v7.7.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v7#v770-2019-08-25)
 
 ## v7.8.1 ([2019-08-31](https://github.com/cwtickle/danoniplus/releases/tag/v7.8.1))
 - 🛠️ 設定画面のAdjustmentによらず、見た目の曲時間を表示するように変更 ( PR [#404](https://github.com/cwtickle/danoniplus/pull/404) )
@@ -64,7 +64,7 @@
 - 🛠️ 結果画面のDisplay表示処理の見直し ( PR [#402](https://github.com/cwtickle/danoniplus/pull/402) )
 
 ## v7.7.1 ([2019-08-25](https://github.com/cwtickle/danoniplus/releases/tag/v7.7.1))
-- 🐞 複数譜面時に2譜面目以降（初期選択譜面以外）が読み込めない問題を修正 ( PR [#400](https://github.com/cwtickle/danoniplus/pull/400) )
+- 🐞 複数譜面時に2譜面目以降（初期選択譜面以外）が読み込めない問題を修正 ( PR [#400](https://github.com/cwtickle/danoniplus/pull/400) ) <- :boom: [**v7.7.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v7#v770-2019-08-25)
 
 ## v7.7.0 ([2019-08-25](https://github.com/cwtickle/danoniplus/releases/tag/v7.7.0))
 - ⭐️ 譜面読込画面に入ったときに譜面データを再読込できるように変更 ( PR [#397](https://github.com/cwtickle/danoniplus/pull/397) )
