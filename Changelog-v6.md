@@ -49,8 +49,8 @@
 - 🐞 変更したキーコンフィグ内容が反映されないことがある問題を修正 ( PR [#365](https://github.com/cwtickle/danoniplus/pull/365) ) <- :boom: [**v4.6.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v4#v460-2019-05-03)
 
 ## v6.5.1 ([2019-07-06](https://github.com/cwtickle/danoniplus/releases/tag/v6.5.1))
-- 🐞 フェードイン時に個別加速が掛からない問題を修正 ( PR [#363](https://github.com/cwtickle/danoniplus/pull/363) )
-- 🐞 譜面ヘッダー(frzAttempt)が機能せず、フリーズアローを離したときの許容フレーム数が実質ゼロだった問題を修正 ( PR [#363](https://github.com/cwtickle/danoniplus/pull/363) )
+- 🐞 フェードイン時に個別加速が掛からない問題を修正 ( PR [#363](https://github.com/cwtickle/danoniplus/pull/363) ) <- :boom: **initial**
+- 🐞 譜面ヘッダー(frzAttempt)が機能せず、フリーズアローを離したときの許容フレーム数が実質ゼロだった問題を修正 ( PR [#363](https://github.com/cwtickle/danoniplus/pull/363) ) <- :boom: [**v6.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v6#v600-2019-06-22)
 
 ## v6.5.0 ([2019-06-30](https://github.com/cwtickle/danoniplus/releases/tag/v6.5.0))
 - ⭐️ ライフ上限値の設定を追加 ( PR [#361](https://github.com/cwtickle/danoniplus/pull/361), Issue [#150](https://github.com/cwtickle/danoniplus/pull/150) )
