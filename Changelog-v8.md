@@ -64,7 +64,7 @@
 - ⭐️ 譜面をファイル分割した場合に、譜面番号を常時固定するかどうかの設定を追加 ( PR [#447](https://github.com/cwtickle/danoniplus/pull/447) )
 - 🛠️ 譜面読込時に前回読込を行ったデータをクリアするよう変更 ( PR [#447](https://github.com/cwtickle/danoniplus/pull/447) )
 - 🛠️ 画像のプリロードを二重に行わないよう変更 ( PR [#447](https://github.com/cwtickle/danoniplus/pull/447) )
-- 🐞 クエリで譜面番号が指定されていた場合に、キー数が異なることがある問題を修正 ( PR [#447](https://github.com/cwtickle/danoniplus/pull/447) )
+- 🐞 クエリで譜面番号が指定されていた場合に、キー数が異なることがある問題を修正 ( PR [#447](https://github.com/cwtickle/danoniplus/pull/447) ) <- :boom: [**v7.7.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v7#v770-2019-08-25)
 
 ## v8.4.0 ([2019-09-26](https://github.com/cwtickle/danoniplus/releases/tag/v8.4.0))
 - ⭐️ 譜面変更用のセレクターについて、キー別フィルターを追加 ( PR [#444](https://github.com/cwtickle/danoniplus/pull/444) )
