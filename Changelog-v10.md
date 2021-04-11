@@ -23,7 +23,7 @@
 - 🛠️ ファイル読込関係のコードを整理 ( PR [#560](https://github.com/cwtickle/danoniplus/pull/560) )
 - 🛠️ Localhostアクセス時にフレーム数を表示するように対応 ( PR [#561](https://github.com/cwtickle/danoniplus/pull/561) )
 - 🛠️ リザルト画面のカスタム関数の位置見直し ( PR [#557](https://github.com/cwtickle/danoniplus/pull/557) )
-- 🐞 ラベル重複を修正 ( PR [#557](https://github.com/cwtickle/danoniplus/pull/557) )
+- 🐞 ラベル重複を修正 ( PR [#557](https://github.com/cwtickle/danoniplus/pull/557) ) <- :boom: [**v7.5.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v7#v750-2019-07-29)
 
 ## v10.4.1 ([2019-12-07](https://github.com/cwtickle/danoniplus/releases/tag/v10.4.1))
 - 🛠️ 重複記述部分のコードを整理 ( PR [#552](https://github.com/cwtickle/danoniplus/pull/552) )
