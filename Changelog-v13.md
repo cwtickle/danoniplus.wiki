@@ -9,7 +9,7 @@
 - 🛠️ バージョン比較用のリンクをSecurity Policyに変更 ( Issue [#759](https://github.com/cwtickle/danoniplus/pull/759), PR [#760](https://github.com/cwtickle/danoniplus/pull/760) )
 
 ## v13.6.7 ([2020-06-27](https://github.com/cwtickle/danoniplus/releases/tag/v13.6.7))
-- 🐞 CustomGauge使用時にクリア失敗時のリザルトモーションが使用できない問題を修正 ( Issue [#749](https://github.com/cwtickle/danoniplus/pull/749), PR [#751](https://github.com/cwtickle/danoniplus/pull/751) )
+- 🐞 カスタムゲージ使用時にクリア失敗時のリザルトモーションが使用できない問題を修正 ( Issue [#749](https://github.com/cwtickle/danoniplus/pull/749), PR [#751](https://github.com/cwtickle/danoniplus/pull/751) ) <- :boom: [**v9.4.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v9#v940-2019-10-20)
 
 ## v13.6.6 ([2020-06-21](https://github.com/cwtickle/danoniplus/releases/tag/v13.6.6))
 - 🛠️ プレイ中に他のキーイベントが呼ばれないようにするよう変更 ( PR [#741](https://github.com/cwtickle/danoniplus/pull/741) )
