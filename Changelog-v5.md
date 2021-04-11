@@ -14,7 +14,7 @@
 - 🐞 MacOS, iOS (Safari)においてWeb Audio APIが動作しない問題を修正 ( PR [#523](https://github.com/cwtickle/danoniplus/pull/523), [#525](https://github.com/cwtickle/danoniplus/pull/525), [#527](https://github.com/cwtickle/danoniplus/pull/527) ) <- :boom: **initial**
 
 ## v5.12.14 ([2019-10-12](https://github.com/cwtickle/danoniplus/releases/tag/v5.12.14))
-- 🐞 低速時かつフリーズアロー開始判定時にPF判定が早まる問題を修正 ( PR [#481](https://github.com/cwtickle/danoniplus/pull/481) )
+- 🐞 低速時かつフリーズアロー開始判定時にPF判定が早まる問題を修正 ( PR [#481](https://github.com/cwtickle/danoniplus/pull/481) ) <- :boom: [**v5.7.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v5#v570-2019-06-01)
 
 ## v5.12.13 ([2019-10-08](https://github.com/cwtickle/danoniplus/releases/tag/v5.12.13))
 - 🐞 速度変化が同一フレームにあると正常に動作しなくなる不具合を修正 ( PR [#477](https://github.com/cwtickle/danoniplus/pull/477) )
