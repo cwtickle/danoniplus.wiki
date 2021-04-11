@@ -29,10 +29,10 @@
 - 🐞 速度データ(speed_change)が空の場合、データがあると判断されてしまいspeed_changeが優先されてしまう問題を修正 ( PR [#884](https://github.com/cwtickle/danoniplus/pull/884) ) <- :boom: [**v8.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v8#v800-2019-09-08) 
 
 ## v17.5.2 ([2020-10-31](https://github.com/cwtickle/danoniplus/releases/tag/v17.5.2))
-- 🐞 複数曲搭載時に曲名の2段目がundefinedになる問題を修正 ( PR [#882](https://github.com/cwtickle/danoniplus/pull/882) )
+- 🐞 複数曲搭載時に曲名の2段目がundefinedになる問題を修正 ( PR [#882](https://github.com/cwtickle/danoniplus/pull/882) ) <- :boom: [**v17.3.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v17#v1730-2020-10-08)
 
 ## v17.5.1 ([2020-10-24](https://github.com/cwtickle/danoniplus/releases/tag/v17.5.1))
-- 🐞 カンマのエスケープ文字の変換間違いを修正 ( Gitter [2020-10-21](https://gitter.im/danonicw/community?at=5f903fc0631a250ab2823b73), PR [#877](https://github.com/cwtickle/danoniplus/pull/877) )
+- 🐞 カンマのエスケープ文字の変換間違いを修正 ( Gitter [2020-10-21](https://gitter.im/danonicw/community?at=5f903fc0631a250ab2823b73), PR [#877](https://github.com/cwtickle/danoniplus/pull/877) ) <- :boom: [**v17.4.2**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v17#v1742-2020-10-11)
 
 ## v17.5.0 ([2020-10-17](https://github.com/cwtickle/danoniplus/releases/tag/v17.5.0))
 - ⭐ ボタン作成処理に右クリック処理、イベント引数を追加 ( PR [#871](https://github.com/cwtickle/danoniplus/pull/871) )
@@ -40,8 +40,7 @@
 - 🛠️ 長い名前の関数を全体的に見直し、その他コード整理 ( PR [#872](https://github.com/cwtickle/danoniplus/pull/872), [#873](https://github.com/cwtickle/danoniplus/pull/873) )
 
 ## v17.4.3 ([2020-10-12](https://github.com/cwtickle/danoniplus/releases/tag/v17.4.3))
-- 🐞 矢印塗りつぶし有、ステップゾーンをOFFにした場合に
-矢印塗りつぶし部分が残る問題を修正 ( PR [#866](https://github.com/cwtickle/danoniplus/pull/866), [#868](https://github.com/cwtickle/danoniplus/pull/868) )
+- 🐞 矢印塗りつぶし有、ステップゾーンをOFFにした場合に矢印塗りつぶし部分が残る問題を修正 ( PR [#866](https://github.com/cwtickle/danoniplus/pull/866), [#868](https://github.com/cwtickle/danoniplus/pull/868) ) <- :boom: [**v5.12.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v5#v5120-2019-06-14)
 - 🐞 DataSaveをOFFにしたとき、Reverseのstyleが反映されない問題を修正 ( PR [#867](https://github.com/cwtickle/danoniplus/pull/867) )
 
 ## v17.4.2 ([2020-10-11](https://github.com/cwtickle/danoniplus/releases/tag/v17.4.2))
