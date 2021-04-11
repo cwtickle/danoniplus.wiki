@@ -39,7 +39,7 @@
 - 🐞 back_data, mask_dataで0フレームが指定された場合に動作しないことがある問題を修正 ( PR [#388](https://github.com/cwtickle/danoniplus/pull/388) ) <- :boom: [**v4.2.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v4#v420-2019-04-30), [**v0.65.x**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v0#v065x-2018-11-16)
 
 ## v6.6.2 ([2019-07-21](https://github.com/cwtickle/danoniplus/releases/tag/v6.6.2))
-- 🐞 リザルト画面で、フェードアウト中にTitleBack/Retryするとフェードアウト状態が引き継がれてしまう問題を修正 ( PR [#384](https://github.com/cwtickle/danoniplus/pull/384) )
+- 🐞 リザルト画面で、フェードアウト中にTitleBack/Retryするとフェードアウト状態が引き継がれてしまう問題を修正 ( PR [#384](https://github.com/cwtickle/danoniplus/pull/384) ) <- :boom: [**v0.68.x**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v0#v068x-2018-11-17)
 
 ## v6.6.1 ([2019-07-18](https://github.com/cwtickle/danoniplus/releases/tag/v6.6.1))
 - 🐞 特殊キーを複数譜＆複数キー指定していた場合で、片方のキーのみキーコンフィグ設定を保存していた場合に、もう片方のキーのキーコンフィグが表示できないことがある問題を修正 ( PR [#377](https://github.com/cwtickle/danoniplus/pull/377) )
