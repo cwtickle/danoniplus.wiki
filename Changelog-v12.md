@@ -23,7 +23,7 @@
 - 🐞 設定画面（フェードイン表示）、キーコンフィグ画面（カラータイプ）のid重複を修正 ( PR [#642](https://github.com/cwtickle/danoniplus/pull/642) ) <- :boom: [**v3.12.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v3#v3120-2019-04-21), [**v0.76.x**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v0#v076x-2018-11-24)
 
 ## v12.3.1 ([2020-03-25](https://github.com/cwtickle/danoniplus/releases/tag/v12.3.1))
-- 🐞 htmlファイルを直接開いた場合、ギコの画像のみ表示されない問題を修正 ( PR [#630](https://github.com/cwtickle/danoniplus/pull/630) )
+- 🐞 htmlファイルを直接開いた場合、ギコの画像のみ表示されない問題を修正 ( PR [#630](https://github.com/cwtickle/danoniplus/pull/630) ) <- :boom: [**v12.3.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v12#v1230-2020-03-22)
 
 ## v12.3.0 ([2020-03-22](https://github.com/cwtickle/danoniplus/releases/tag/v12.3.0))
 - ⭐️ ローカルで直接htmlファイルを開いても画像が表示されるように変更 ( PR [#627](https://github.com/cwtickle/danoniplus/pull/627), [#628](https://github.com/cwtickle/danoniplus/pull/628) )
@@ -31,7 +31,7 @@
 - 🛠️ 読込部分のコード整理 ( PR [#587](https://github.com/cwtickle/danoniplus/pull/587) )
 
 ## v12.2.1 ([2020-03-08](https://github.com/cwtickle/danoniplus/releases/tag/v12.2.1))
-- 🐞 ダミー矢印のヒット位置が前の通常矢印のヒット結果に引きずられる問題を修正 ( PR [#623](https://github.com/cwtickle/danoniplus/pull/623) )
+- 🐞 ダミー矢印のヒット位置が前の通常矢印のヒット結果に引きずられる問題を修正 ( PR [#623](https://github.com/cwtickle/danoniplus/pull/623) ) <- :boom: [**v10.4.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v10#v1040-2019-12-07)
 
 ## v12.2.0 ([2020-03-06](https://github.com/cwtickle/danoniplus/releases/tag/v12.2.0))
 - ⭐️ 7ikeyのScroll: Asymmetryについて、左矢印のスクロールを反転する仕様に変更 ( PR [#621](https://github.com/cwtickle/danoniplus/pull/621) )
