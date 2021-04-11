@@ -13,8 +13,8 @@
 - 🐞 preloadFile関数において画像ファイル以外が指定された場合の問題を修正 ( PR [#989](https://github.com/cwtickle/danoniplus/pull/989) ) <- :boom: [**v18.5.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v18#v1850-2020-12-20) 
 
 ## v18.9.4 ([2021-02-12](https://github.com/cwtickle/danoniplus/releases/tag/v18.9.4))
-- 🐞 createCss2Button関数にて右クリック拡張ができない場合がある問題を修正 ( PR [#970](https://github.com/cwtickle/danoniplus/pull/970) )
-- 🐞 changeStyle関数のコードミスを修正 ( PR [#958](https://github.com/cwtickle/danoniplus/pull/958) )
+- 🐞 createCss2Button関数にて右クリック拡張ができない場合がある問題を修正 ( PR [#970](https://github.com/cwtickle/danoniplus/pull/970) ) <- :boom: [**v17.5.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v17#v1750-2020-10-17)
+- 🐞 changeStyle関数のコードミスを修正 ( PR [#958](https://github.com/cwtickle/danoniplus/pull/958) ) <- :boom: [**v17.1.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v17#v1710-2020-09-28)
 
 ## v18.9.3 ([2021-01-07](https://github.com/cwtickle/danoniplus/releases/tag/v18.9.3))
 - 🐞 AppearanceとOpacityのカーソル設定誤りを修正 ( PR [#933](https://github.com/cwtickle/danoniplus/pull/933) )
