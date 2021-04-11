@@ -6,13 +6,13 @@
 - [更新を終了したバージョンの不具合情報#v4](DeprecatedVersionBugs#v4) を参照
 
 ## v4.10.22 ([2019-10-08](https://github.com/cwtickle/danoniplus/releases/tag/v4.10.22))
-- 🐞 速度変化が同一フレームにあると正常に動作しなくなる不具合を修正 ( PR [#477](https://github.com/cwtickle/danoniplus/pull/477) )
+- 🐞 速度変化が同一フレームにあると正常に動作しなくなる不具合を修正 ( PR [#477](https://github.com/cwtickle/danoniplus/pull/477) ) <- :boom: **initial**
 
 ## v4.10.21 ([2019-10-06](https://github.com/cwtickle/danoniplus/releases/tag/v4.10.21))
-- 🐞 エスケープ文字の適用順序誤りを修正 ( PR [#472](https://github.com/cwtickle/danoniplus/pull/472), [#473](https://github.com/cwtickle/danoniplus/pull/473) )
+- 🐞 エスケープ文字の適用順序誤りを修正 ( PR [#472](https://github.com/cwtickle/danoniplus/pull/472), [#473](https://github.com/cwtickle/danoniplus/pull/473) ) <- :boom: [**v0.66.x**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v0#v066x-2018-11-16)
 
 ## v4.10.20 ([2019-09-30](https://github.com/cwtickle/danoniplus/releases/tag/v4.10.20))
-- 🐞 エラーウィンドウが表示されない問題を修正 ( PR [#459](https://github.com/cwtickle/danoniplus/pull/459) )
+- 🐞 エラーウィンドウが表示されない問題を修正 ( PR [#459](https://github.com/cwtickle/danoniplus/pull/459) ) <- :boom: [**v2.6.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v2#v260-2019-02-10)
 
 ## v4.10.19 ([2019-09-23](https://github.com/cwtickle/danoniplus/releases/tag/v4.10.19))
 - 🐞 ロード画面でEnterを押すと複数回ロードが発生する問題を修正 ( PR [#432](https://github.com/cwtickle/danoniplus/pull/432) )
