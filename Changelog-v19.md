@@ -27,7 +27,7 @@
 ## v19.5.2 ([2021-02-12](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.2))
 - 🛠️ ショートカット表示部分などで使用している共通文字を定数化・変数化 ( PR [#968](https://github.com/cwtickle/danoniplus/pull/968) )
 - 🛠️ ResultViewで利用している g_resultMsgObj を廃止し、resultViewText関数へ置き換え ( PR [#968](https://github.com/cwtickle/danoniplus/pull/968) )
-- 🐞 createCss2Button関数にて右クリック拡張ができない場合がある問題を修正 ( PR [#970](https://github.com/cwtickle/danoniplus/pull/970) )
+- 🐞 createCss2Button関数にて右クリック拡張ができない場合がある問題を修正 ( PR [#970](https://github.com/cwtickle/danoniplus/pull/970) ) <- :boom: [**v17.5.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v17#v1750-2020-10-17)
 
 ## v19.5.0 ([2021-02-09](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.0))
 - ⭐ 画面別ショートカットキーを実装 ( PR [#964](https://github.com/cwtickle/danoniplus/pull/964) )
