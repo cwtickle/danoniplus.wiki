@@ -41,13 +41,13 @@
 
 ## v17.4.3 ([2020-10-12](https://github.com/cwtickle/danoniplus/releases/tag/v17.4.3))
 - 🐞 矢印塗りつぶし有、ステップゾーンをOFFにした場合に矢印塗りつぶし部分が残る問題を修正 ( PR [#866](https://github.com/cwtickle/danoniplus/pull/866), [#868](https://github.com/cwtickle/danoniplus/pull/868) ) <- :boom: [**v5.12.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v5#v5120-2019-06-14)
-- 🐞 DataSaveをOFFにしたとき、Reverseのstyleが反映されない問題を修正 ( PR [#867](https://github.com/cwtickle/danoniplus/pull/867) )
+- 🐞 DataSaveをOFFにしたとき、Reverseのstyleが反映されない問題を修正 ( PR [#867](https://github.com/cwtickle/danoniplus/pull/867) ) <- :boom: [**v17.0.1**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v17#v1701-2020-09-27)
 
 ## v17.4.2 ([2020-10-11](https://github.com/cwtickle/danoniplus/releases/tag/v17.4.2))
 - 🛠️ コードの見直し ( PR [#861](https://github.com/cwtickle/danoniplus/pull/861) )
-- 🐞 結果画面のショボーンのラベルID誤りを修正 ( PR [#860](https://github.com/cwtickle/danoniplus/pull/860) )
-- 🐞 最後の矢印を取り忘れてクリアするとundefinedになる問題を修正 ( PR [#862](https://github.com/cwtickle/danoniplus/pull/862) )
-- 🐞 strictモード有効化に伴い、初期化されていない変数を修正 ( PR [#864](https://github.com/cwtickle/danoniplus/pull/864) )
+- 🐞 結果画面のショボーンのラベルID誤りを修正 ( PR [#860](https://github.com/cwtickle/danoniplus/pull/860) ) <- :boom: [**v17.2.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v17#v1720-2020-10-03)
+- 🐞 最後の矢印を取り忘れてクリアするとundefinedになる問題を修正 ( PR [#862](https://github.com/cwtickle/danoniplus/pull/862) ) <- :boom: [**v17.0.1**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v17#v1701-2020-09-27)
+- 🐞 strictモード有効化に伴い、初期化されていない変数を修正 ( PR [#864](https://github.com/cwtickle/danoniplus/pull/864) ) <- :boom: [**v17.4.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v17#v1740-2020-10-09)
 
 ## v17.4.0 ([2020-10-09](https://github.com/cwtickle/danoniplus/releases/tag/v17.4.0))
 - 🛠️ strictモードを有効化 ( PR [#855](https://github.com/cwtickle/danoniplus/pull/855) )
