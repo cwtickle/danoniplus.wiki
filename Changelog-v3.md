@@ -12,7 +12,7 @@
 - 🐞 譜面ヘッダー：titlesizeを64以上に指定すると文字欠けが起こる問題を修正 ( PR [#308](https://github.com/cwtickle/danoniplus/pull/308) ) <- :boom: [**v3.5.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v3#v350-2019-03-23)
 
 ## v3.13.4 ([2019-05-21](https://github.com/cwtickle/danoniplus/releases/tag/v3.13.4))
-- 🐞 back_dataのフレーム数が小さすぎる場合に画面が止まる問題を修正 ( PR [#305](https://github.com/cwtickle/danoniplus/pull/305) )
+- 🐞 back_dataのフレーム数が小さすぎる場合に画面が止まる問題を修正 ( PR [#305](https://github.com/cwtickle/danoniplus/pull/305) ) <- :boom: [**v2.4.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v2#v240-2019-02-08) 
 
 ## v3.13.3 ([2019-05-11](https://github.com/cwtickle/danoniplus/releases/tag/v3.13.3))
 - 🐞 ライフ回復・ダメージ量計算でフリーズアローのカウントが間違っていたのを修正 ( PR [#284](https://github.com/cwtickle/danoniplus/pull/284) )
