@@ -117,7 +117,7 @@
 - 🐞 ダミー矢印/フリーズアロー用カスタム関数が定義できない問題を修正 ( PR [#485](https://github.com/cwtickle/danoniplus/pull/485) ) <- :boom: [**v6.1.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v6#v610-2019-06-22)
 
 ## v9.0.1 ([2019-10-12](https://github.com/cwtickle/danoniplus/releases/tag/v9.0.1))
-- 🐞 低速時かつフリーズアロー開始判定時にPF判定が早まる問題を修正 ( PR [#481](https://github.com/cwtickle/danoniplus/pull/481) )
+- 🐞 低速時かつフリーズアロー開始判定時にPF判定が早まる問題を修正 ( PR [#481](https://github.com/cwtickle/danoniplus/pull/481) ) <- :boom: [**v5.7.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v5#v570-2019-06-01)
 
 ## v9.0.0 ([2019-10-08](https://github.com/cwtickle/danoniplus/releases/tag/v9.0.0))
 - ⭐️ Appearanceオプションの実装 ( Issue [#475](https://github.com/cwtickle/danoniplus/pull/475), PR [#476](https://github.com/cwtickle/danoniplus/pull/476) )
