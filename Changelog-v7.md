@@ -78,7 +78,7 @@
 
 ## v7.5.1 ([2019-08-03](https://github.com/cwtickle/danoniplus/releases/tag/v7.5.1))
 - 🛠️ back_data, mask_dataで0フレームが指定された場合、ステップゾーンやライフゲージの表示より早く表示されるように変更 ( PR [#388](https://github.com/cwtickle/danoniplus/pull/388) )
-- 🐞 back_data, mask_dataで0フレームが指定された場合に動作しないことがある問題を修正 ( PR [#388](https://github.com/cwtickle/danoniplus/pull/388) )
+- 🐞 back_data, mask_dataで0フレームが指定された場合に動作しないことがある問題を修正 ( PR [#388](https://github.com/cwtickle/danoniplus/pull/388) ) <- :boom: [**v4.2.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v4#v420-2019-04-30), [**v0.65.x**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v0#v065x-2018-11-16)
 
 ## v7.5.0 ([2019-07-29](https://github.com/cwtickle/danoniplus/releases/tag/v7.5.0))
 - ⭐️ 譜面ヘッダー：preloadImages（事前読み込み画像）の複数まとめ記述の実装 ( PR [#386](https://github.com/cwtickle/danoniplus/pull/386) )
