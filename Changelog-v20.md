@@ -7,7 +7,7 @@
  ( PR [#1044](https://github.com/cwtickle/danoniplus/pull/1044), Gitter [2021-04-06](https://gitter.im/danonicw/community?at=606c808592a3431fd67b1640) ) <- :boom: [**v3.1.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v3#v310-2019-02-26)
 
 ## v20.5.2 ([2021-03-09](https://github.com/cwtickle/danoniplus/releases/tag/v20.5.2))
-- 🐞 グラデーション文字列にdeg/radなどが入っているときに文字が表示されない問題を修正 ( PR [#1014](https://github.com/cwtickle/danoniplus/pull/1014) )
+- 🐞 グラデーション文字列にdeg/radなどが入っているときに文字が表示されない問題を修正 ( PR [#1014](https://github.com/cwtickle/danoniplus/pull/1014) ) <- :boom: [**v20.5.1**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v20#v2051-2021-03-06)
 
 ## v20.5.1 ([2021-03-06](https://github.com/cwtickle/danoniplus/releases/tag/v20.5.1))
 - 🛠️ Base64エンコードした曲データを直接デコードするよう変更 ( PR [#1009](https://github.com/cwtickle/danoniplus/pull/1009) )
@@ -24,13 +24,13 @@
 - 🛠️ 譜面選択リストにあるキー別フィルターボタンのID重複を解消 ( PR [#994](https://github.com/cwtickle/danoniplus/pull/994) )
 - 🛠️ MacOSのキー表示関係、ランク表示部分、その他コード重複部分を見直し ( PR [#994](https://github.com/cwtickle/danoniplus/pull/994), [#996](https://github.com/cwtickle/danoniplus/pull/996), [#998](https://github.com/cwtickle/danoniplus/pull/998), [#1000](https://github.com/cwtickle/danoniplus/pull/1000) )
 - 🛠️ フォントリスト取得関数にて優先フォントが指定できるよう変更 ( PR [#994](https://github.com/cwtickle/danoniplus/pull/994) )
-- 🐞 タイトル文字、譜面名のフォントサイズに関する不具合の修正 ( PR [#997](https://github.com/cwtickle/danoniplus/pull/997) )
+- 🐞 タイトル文字、譜面名のフォントサイズに関する不具合の修正 ( PR [#997](https://github.com/cwtickle/danoniplus/pull/997) ) <- :boom: [**v20.1.2**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v20#v2012-2021-02-14) 
 
 ## v20.2.1 ([2021-02-20](https://github.com/cwtickle/danoniplus/releases/tag/v20.2.1))
 - 🛠️ KeyConfig画面のTo Settingsボタンの表示部にg_lblNameObjを適用 ( PR [#986](https://github.com/cwtickle/danoniplus/pull/986) )
 - 🛠️ ショートカット表示部分のフォーマット方法を拡張 ( PR [#987](https://github.com/cwtickle/danoniplus/pull/987) )
 - 🛠️ imgタグ生成時においてcrossOrigin属性を付与するよう変更 ( PR [#988](https://github.com/cwtickle/danoniplus/pull/988) )
-- 🐞 preloadFile関数において画像ファイル以外が指定された場合の問題を修正 ( PR [#989](https://github.com/cwtickle/danoniplus/pull/989) )
+- 🐞 preloadFile関数において画像ファイル以外が指定された場合の問題を修正 ( PR [#989](https://github.com/cwtickle/danoniplus/pull/989) ) <- :boom: [**v18.5.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v18#v1850-2020-12-20) 
 
 ## v20.2.0 ([2021-02-16](https://github.com/cwtickle/danoniplus/releases/tag/v20.2.0))
 - ⭐ ボタン・ショートカットキー有効化までのフレーム数設定を実装 ( PR [#982](https://github.com/cwtickle/danoniplus/pull/982) )
