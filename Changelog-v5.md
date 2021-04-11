@@ -52,11 +52,11 @@
 - 🐞 `danoni_setting.js` の `g_presetGaugeCustom` において0が指定できない問題を修正 ( PR [#355](https://github.com/cwtickle/danoniplus/pull/355) ) <- :boom: [**v4.6.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v4#v460-2019-05-03)
 
 ## v5.12.2 ([2019-06-18](https://github.com/cwtickle/danoniplus/releases/tag/v5.12.2))
-- 🐞 フリーズアローのみの譜面が再生できない問題を修正 ( PR [#343](https://github.com/cwtickle/danoniplus/pull/343) )
+- 🐞 フリーズアローのみの譜面が再生できない問題を修正 ( PR [#343](https://github.com/cwtickle/danoniplus/pull/343) ) <- :boom: **initial**
 
 ## v5.12.1 ([2019-06-17](https://github.com/cwtickle/danoniplus/releases/tag/v5.12.1))
 - 🛠️ フリーズアローの枠外判定の修正・見直し（条件により止まってしまう問題の修正）( PR [#341](https://github.com/cwtickle/danoniplus/pull/341) )
-- 🐞 矢印の内側を塗りつぶす機能 ( PR [#340](https://github.com/cwtickle/danoniplus/pull/340) ) で、全体色変化時に矢印内側を含む全体が塗りつぶされる問題を修正 ( PR [#341](https://github.com/cwtickle/danoniplus/pull/341) )
+- 🐞 矢印の内側を塗りつぶす機能 ( PR [#340](https://github.com/cwtickle/danoniplus/pull/340) ) で、全体色変化時に矢印内側を含む全体が塗りつぶされる問題を修正 ( PR [#341](https://github.com/cwtickle/danoniplus/pull/341) ) <- :boom: [**v5.12.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v5#v5120-2019-06-14)
 
 ## v5.12.0 ([2019-06-14](https://github.com/cwtickle/danoniplus/releases/tag/v5.12.0))
 - ⭐️ 通常矢印の内側を塗りつぶす機能を追加 ( PR [#339](https://github.com/cwtickle/danoniplus/pull/339), [#340](https://github.com/cwtickle/danoniplus/pull/340) )
