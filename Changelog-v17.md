@@ -10,8 +10,7 @@
 - 🐞 changeStyle関数のコードミスを修正 ( PR [#958](https://github.com/cwtickle/danoniplus/pull/958) ) <- :boom: [**v17.1.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v17#v1710-2020-09-28)
 
 ## v17.5.8 ([2021-01-05](https://github.com/cwtickle/danoniplus/releases/tag/v17.5.8))
-- 🐞 同一レーン上に通常矢印とフリーズアローが短い間隔で存在するとき、
-通常矢印の判定が優先されてしまう事象を修正 ( PR [#929](https://github.com/cwtickle/danoniplus/pull/929), [#930](https://github.com/cwtickle/danoniplus/pull/930), [#932](https://github.com/cwtickle/danoniplus/pull/932) ) <- :boom: **initial**
+- 🐞 同一レーン上に通常矢印とフリーズアローが短い間隔で存在するとき、通常矢印の判定が優先されてしまう事象を修正 ( PR [#929](https://github.com/cwtickle/danoniplus/pull/929), [#930](https://github.com/cwtickle/danoniplus/pull/930), [#932](https://github.com/cwtickle/danoniplus/pull/932) ) <- :boom: **initial**
 
 ## v17.5.7 ([2020-12-30](https://github.com/cwtickle/danoniplus/releases/tag/v17.5.7))
 - 🐞 一部のキーを押すと全押し状態になる問題を修正 ( PR [#924](https://github.com/cwtickle/danoniplus/pull/924) ) <- :boom: [**v16.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v16#v1600-2020-08-06) 
@@ -24,12 +23,10 @@
 - 🐞 曲終了直後にリトライキーを押すとALL0のリザルトが表示される問題を修正 ( PR [#908](https://github.com/cwtickle/danoniplus/pull/908) ) <- :boom: [**v0.67.x**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v0#v067x-2018-11-17) 
 
 ## v17.5.4 ([2020-11-23](https://github.com/cwtickle/danoniplus/releases/tag/v17.5.4))
-- 🐞 Display:Colorのボタンが無効化されていた場合に
-ColorTypeの挙動により、Display:Colorの切り替えができてしまう問題を修正 ( PR [#892](https://github.com/cwtickle/danoniplus/pull/892) ) <- :boom: [**v14.0.2**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v14#v1402-2020-04-29) 
+- 🐞 Display:Colorのボタンが無効化されていた場合にColorTypeの挙動により、Display:Colorの切り替えができてしまう問題を修正 ( PR [#892](https://github.com/cwtickle/danoniplus/pull/892) ) <- :boom: [**v14.0.2**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v14#v1402-2020-04-29) 
 
 ## v17.5.3 ([2020-11-02](https://github.com/cwtickle/danoniplus/releases/tag/v17.5.3))
-- 🐞 速度データ(speed_change)が空の場合、データがあると判断されてしまい
-speed_changeが優先されてしまう問題を修正 ( PR [#884](https://github.com/cwtickle/danoniplus/pull/884) ) <- :boom: [**v8.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v8#v800-2019-09-08) 
+- 🐞 速度データ(speed_change)が空の場合、データがあると判断されてしまいspeed_changeが優先されてしまう問題を修正 ( PR [#884](https://github.com/cwtickle/danoniplus/pull/884) ) <- :boom: [**v8.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v8#v800-2019-09-08) 
 
 ## v17.5.2 ([2020-10-31](https://github.com/cwtickle/danoniplus/releases/tag/v17.5.2))
 - 🐞 複数曲搭載時に曲名の2段目がundefinedになる問題を修正 ( PR [#882](https://github.com/cwtickle/danoniplus/pull/882) )
