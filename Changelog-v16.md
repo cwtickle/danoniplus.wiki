@@ -25,7 +25,7 @@ ColorTypeの挙動により、Display:Colorの切り替えができてしまう�
 
 ## v16.4.5 ([2020-11-02](https://github.com/cwtickle/danoniplus/releases/tag/v16.4.5))
 - 🐞 速度データ(speed_change)が空の場合、データがあると判断されてしまい
-speed_changeが優先されてしまう問題を修正 ( PR [#884](https://github.com/cwtickle/danoniplus/pull/884) )
+speed_changeが優先されてしまう問題を修正 ( PR [#884](https://github.com/cwtickle/danoniplus/pull/884) ) <- :boom: [**v8.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v8#v800-2019-09-08) 
 
 ## v16.4.4 ([2020-10-16](https://github.com/cwtickle/danoniplus/releases/tag/v16.4.4))
 - 🐞 矢印塗りつぶし有、ステップゾーンをOFFにした場合に
