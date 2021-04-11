@@ -50,7 +50,7 @@
 - 🐞 通常キーであらかじめデフォルトセットされているキーコンフィグパターンと異なるキーを割り当てた際、初回保存時のみそのキーがリセットされる問題を修正 ( PR [#738](https://github.com/cwtickle/danoniplus/pull/738) ) <- :boom: [**v6.6.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v6#v660-2019-07-08)
 
 ## v9.4.13 ([2020-05-24](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.13))
-- 🐞 特殊キーの後に通常キーの譜面があると譜面選択できない問題を修正 ( PR [#729](https://github.com/cwtickle/danoniplus/pull/729) )
+- 🐞 特殊キーの後に通常キーの譜面があると譜面選択できない問題を修正 ( PR [#729](https://github.com/cwtickle/danoniplus/pull/729) ) <- :boom: [**v4.6.2**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v4#v462-2019-05-04)
 
 ## v9.4.12 ([2020-05-13](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.12))
 - 🛠️ バージョン比較用リンクを作成 ( PR [#711](https://github.com/cwtickle/danoniplus/pull/711) )
