@@ -115,7 +115,7 @@
 ## v5.2.0 ([2019-05-20](https://github.com/cwtickle/danoniplus/releases/tag/v5.2.0))
 - ⭐️ 縦方向のスケーリングに対応 ( PR [#301](https://github.com/cwtickle/danoniplus/pull/301) )  
 - ⭐️ 最低・最高速度を譜面ヘッダーから設定できるように変更 ( PR [#302](https://github.com/cwtickle/danoniplus/pull/302), issue [#300](https://github.com/cwtickle/danoniplus/pull/300) ) 
-- 🐞 初期倍速が速度配列に存在しない場合に速度がundefinedとなる問題を修正 ( PR [#302](https://github.com/cwtickle/danoniplus/pull/302) )
+- 🐞 初期倍速が速度配列に存在しない場合に速度がundefinedとなる問題を修正 ( PR [#302](https://github.com/cwtickle/danoniplus/pull/302) ) <- :boom: [**v5.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v5#v500-2019-05-16)
 
 ## v5.1.1 ([2019-05-19](https://github.com/cwtickle/danoniplus/releases/tag/v5.1.1))
 - 🐞 LocalStorageが設定されていないキーのときにReverseが初期化されない問題を修正 ( PR [#299](https://github.com/cwtickle/danoniplus/pull/299) ) 
