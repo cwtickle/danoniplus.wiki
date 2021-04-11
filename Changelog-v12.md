@@ -40,11 +40,10 @@
 - 🛠️ 本体cssファイルに更新日表記を追加 ( PR [#622](https://github.com/cwtickle/danoniplus/pull/622) )
 
 ## v12.1.2 ([2020-02-28](https://github.com/cwtickle/danoniplus/releases/tag/v12.1.2))
-- 🐞 タイトルのグラデーション(titlegrd)が1行分だけ指定されているとき、
-曲名の2行目が表示されない問題を修正 ( PR [#618](https://github.com/cwtickle/danoniplus/pull/618) )
+- 🐞 タイトルのグラデーション(titlegrd)が1行分だけ指定されているとき、曲名の2行目が表示されない問題を修正 ( PR [#618](https://github.com/cwtickle/danoniplus/pull/618) ) <- :boom: [**v12.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v12#v1200-2020-02-09)
 
 ## v12.1.1 ([2020-02-25](https://github.com/cwtickle/danoniplus/releases/tag/v12.1.1))
-- 🐞 スコア上書き時ハイスコア差分が計算されない問題を修正 ( PR [#616](https://github.com/cwtickle/danoniplus/pull/616) )
+- 🐞 スコア上書き時ハイスコア差分が計算されない問題を修正 ( PR [#616](https://github.com/cwtickle/danoniplus/pull/616) ) <- :boom: [**v10.5.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v10#v1050-2019-12-13)
 
 ## v12.1.0 ([2020-02-24](https://github.com/cwtickle/danoniplus/releases/tag/v12.1.0))
 - ⭐️ 矢印描画エリアを縮小する設定を追加 ( PR [#614](https://github.com/cwtickle/danoniplus/pull/614) )
