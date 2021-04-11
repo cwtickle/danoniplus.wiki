@@ -32,7 +32,7 @@
 - 🐞 速度変化が補正込みで負のフレームにあるときの不具合を修正 ( PR [#426](https://github.com/cwtickle/danoniplus/pull/426) ) <- :boom: **initial**
 
 ## v6.6.4 ([2019-08-18](https://github.com/cwtickle/danoniplus/releases/tag/v6.6.4))
-- 🐞 タイトル・リザルトモーションでループカウンターが機能していない問題を修正 ( PR [#393](https://github.com/cwtickle/danoniplus/pull/393) )
+- 🐞 タイトル・リザルトモーションでループカウンターが機能していない問題を修正 ( PR [#393](https://github.com/cwtickle/danoniplus/pull/393) ) <- :boom: [**v6.3.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v6#v630-2019-06-27)
 
 ## v6.6.3 ([2019-08-03](https://github.com/cwtickle/danoniplus/releases/tag/v6.6.3))
 - 🛠️ back_data, mask_dataで0フレームが指定された場合、ステップゾーンやライフゲージの表示より早く表示されるように変更 ( PR [#388](https://github.com/cwtickle/danoniplus/pull/388) )
