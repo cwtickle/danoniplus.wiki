@@ -25,7 +25,7 @@
 
 ## v17.5.4 ([2020-11-23](https://github.com/cwtickle/danoniplus/releases/tag/v17.5.4))
 - 🐞 Display:Colorのボタンが無効化されていた場合に
-ColorTypeの挙動により、Display:Colorの切り替えができてしまう問題を修正 ( PR [#892](https://github.com/cwtickle/danoniplus/pull/892) )
+ColorTypeの挙動により、Display:Colorの切り替えができてしまう問題を修正 ( PR [#892](https://github.com/cwtickle/danoniplus/pull/892) ) <- :boom: [**v14.0.2**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v14#v1402-2020-04-29) 
 
 ## v17.5.3 ([2020-11-02](https://github.com/cwtickle/danoniplus/releases/tag/v17.5.3))
 - 🐞 速度データ(speed_change)が空の場合、データがあると判断されてしまい
