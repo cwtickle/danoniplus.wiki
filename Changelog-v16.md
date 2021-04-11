@@ -61,13 +61,13 @@
 - 🛠️ Applicationキーがキーコンフィグ画面、メイン画面で反応しないよう変更 ( PR [#806](https://github.com/cwtickle/danoniplus/pull/806) )
 
 ## v16.0.4 ([2020-08-14](https://github.com/cwtickle/danoniplus/releases/tag/v16.0.4))
-- 🐞 テンキー一式、atmarkキーが反応しない問題を修正 ( PR [#799](https://github.com/cwtickle/danoniplus/pull/799), [#801](https://github.com/cwtickle/danoniplus/pull/801) ) <- :boom: [*v16.0.0*](https://github.com/cwtickle/danoniplus/wiki/Changelog-v16#v1600-2020-08-06)
+- 🐞 テンキー一式、atmarkキーが反応しない問題を修正 ( PR [#799](https://github.com/cwtickle/danoniplus/pull/799), [#801](https://github.com/cwtickle/danoniplus/pull/801) ) <- :boom: [**v16.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v16#v1600-2020-08-06)
 
 ## v16.0.2 ([2020-08-09](https://github.com/cwtickle/danoniplus/releases/tag/v16.0.2))
-- 🐞 セミコロンキーが反応しない問題を修正 ( Issue [#796](https://github.com/cwtickle/danoniplus/pull/796), PR [#797](https://github.com/cwtickle/danoniplus/pull/797) ) <- :boom: [*v16.0.0*](https://github.com/cwtickle/danoniplus/wiki/Changelog-v16#v1600-2020-08-06)
+- 🐞 セミコロンキーが反応しない問題を修正 ( Issue [#796](https://github.com/cwtickle/danoniplus/pull/796), PR [#797](https://github.com/cwtickle/danoniplus/pull/797) ) <- :boom: [**v16.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v16#v1600-2020-08-06)
 
 ## v16.0.1 ([2020-08-07](https://github.com/cwtickle/danoniplus/releases/tag/v16.0.1))
-- 🐞 Shift+Deleteキーの組み合わせが利かない問題を修正 ( Issue [#792](https://github.com/cwtickle/danoniplus/pull/792), PR [#793](https://github.com/cwtickle/danoniplus/pull/793) ) <- :boom: [*v16.0.0*](https://github.com/cwtickle/danoniplus/wiki/Changelog-v16#v1600-2020-08-06)
+- 🐞 Shift+Deleteキーの組み合わせが利かない問題を修正 ( Issue [#792](https://github.com/cwtickle/danoniplus/pull/792), PR [#793](https://github.com/cwtickle/danoniplus/pull/793) ) <- :boom: [**v16.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v16#v1600-2020-08-06)
 
 ## v16.0.0 ([2020-08-06](https://github.com/cwtickle/danoniplus/releases/tag/v16.0.0))
 - ⭐ プレイ画面範囲の横幅・位置調整機能を追加 ( Issue [#789](https://github.com/cwtickle/danoniplus/pull/789), PR [#790](https://github.com/cwtickle/danoniplus/pull/790) )
