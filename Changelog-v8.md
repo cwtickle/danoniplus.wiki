@@ -24,7 +24,7 @@
 - 🐞 低速時かつフリーズアロー開始判定時にPF判定が早まる問題を修正 ( PR [#481](https://github.com/cwtickle/danoniplus/pull/481) ) <- :boom: [**v5.7.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v5#v570-2019-06-01)
 
 ## v8.7.3 ([2019-10-08](https://github.com/cwtickle/danoniplus/releases/tag/v8.7.3))
-- 🐞 速度変化が同一フレームにあると正常に動作しなくなる不具合を修正 ( PR [#477](https://github.com/cwtickle/danoniplus/pull/477) )
+- 🐞 速度変化が同一フレームにあると正常に動作しなくなる不具合を修正 ( PR [#477](https://github.com/cwtickle/danoniplus/pull/477) ) <- :boom: **initial**
 
 ## v8.7.2 ([2019-10-06](https://github.com/cwtickle/danoniplus/releases/tag/v8.7.2))
 - 🐞 エスケープ文字の適用順序誤りを修正 ( PR [#472](https://github.com/cwtickle/danoniplus/pull/472), [#473](https://github.com/cwtickle/danoniplus/pull/473) )
