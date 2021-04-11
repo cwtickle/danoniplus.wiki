@@ -92,7 +92,7 @@
 - 🐞 判定基準位置が1フレーム手前になっている問題を修正 ( PR [#318](https://github.com/cwtickle/danoniplus/pull/318), [#323](https://github.com/cwtickle/danoniplus/pull/323) ) <- :boom: **initial**
 
 ## v5.6.1 ([2019-05-27](https://github.com/cwtickle/danoniplus/releases/tag/v5.6.1))
-- 🐞 譜面変更ボタン(setDifficulty)のカスタム関数で条件により通過できない不具合を修正 ( PR [#317](https://github.com/cwtickle/danoniplus/pull/317) )
+- 🐞 譜面変更ボタン(setDifficulty)のカスタム関数で条件により通過できない不具合を修正 ( PR [#317](https://github.com/cwtickle/danoniplus/pull/317) ) <- :boom: [**v5.6.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v5#v560-2019-05-26)
 
 ## v5.6.0 ([2019-05-26](https://github.com/cwtickle/danoniplus/releases/tag/v5.6.0))
 - ⭐️ 歌詞フェードイン・アウトの時間の可変対応 ( PR [#315](https://github.com/cwtickle/danoniplus/pull/315) )
