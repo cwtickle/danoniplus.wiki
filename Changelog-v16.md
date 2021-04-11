@@ -10,7 +10,7 @@
 通常矢印の判定が優先されてしまう事象を修正 ( PR [#929](https://github.com/cwtickle/danoniplus/pull/929), [#930](https://github.com/cwtickle/danoniplus/pull/930), [#932](https://github.com/cwtickle/danoniplus/pull/932) ) <- :boom: **initial**
 
 ## v16.4.9 ([2020-12-30](https://github.com/cwtickle/danoniplus/releases/tag/v16.4.9))
-- 🐞 一部のキーを押すと全押し状態になる問題を修正 ( PR [#924](https://github.com/cwtickle/danoniplus/pull/924) )
+- 🐞 一部のキーを押すと全押し状態になる問題を修正 ( PR [#924](https://github.com/cwtickle/danoniplus/pull/924) ) <- :boom: [**v16.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v16#v1600-2020-08-06) 
 
 ## v16.4.8 ([2020-12-25](https://github.com/cwtickle/danoniplus/releases/tag/v16.4.8))
 - 🐞 カスタムjs, スキンjsを二重読込している問題を修正 ( PR [#917](https://github.com/cwtickle/danoniplus/pull/917) )
