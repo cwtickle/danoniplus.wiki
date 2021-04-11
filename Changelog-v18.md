@@ -24,7 +24,7 @@
 
 ## v18.9.1 ([2021-01-03](https://github.com/cwtickle/danoniplus/releases/tag/v18.9.1))
 - 🐞 同一レーン上に通常矢印とフリーズアローが短い間隔で存在するとき、
-通常矢印の判定が優先されてしまう事象を修正 ( PR [#929](https://github.com/cwtickle/danoniplus/pull/929), [#930](https://github.com/cwtickle/danoniplus/pull/930) ) <- :boom: initial
+通常矢印の判定が優先されてしまう事象を修正 ( PR [#929](https://github.com/cwtickle/danoniplus/pull/929), [#930](https://github.com/cwtickle/danoniplus/pull/930) ) <- :boom: **initial**
 
 ## v18.9.0 ([2021-01-02](https://github.com/cwtickle/danoniplus/releases/tag/v18.9.0))
 - ⭐ タイトルアニメーション設定でアニメーション方法やクラスが指定できるよう変更 ( Gitter [2021-01-01](https://gitter.im/danonicw/community?at=5fef307469ee7f0422d76450), PR [#927](https://github.com/cwtickle/danoniplus/pull/927) )
