@@ -48,7 +48,7 @@
 - 🐞 フリーズアローのみの譜面が再生できない問題を修正 ( PR [#343](https://github.com/cwtickle/danoniplus/pull/343) ) <- :boom: **initial**
 
 ## v4.10.9 ([2019-05-31](https://github.com/cwtickle/danoniplus/releases/tag/v4.10.9))
-- 🐞 同時押しの数によって矢印タイミングがずれる問題を修正 ( PR [#323](https://github.com/cwtickle/danoniplus/pull/323) ) <- :boom: **initial**
+- 🐞 判定基準位置が1フレーム手前になっている問題を修正 ( PR [#318](https://github.com/cwtickle/danoniplus/pull/318), [#323](https://github.com/cwtickle/danoniplus/pull/323) ) <- :boom: **initial**
 
 ## v4.10.5 ([2019-05-26](https://github.com/cwtickle/danoniplus/releases/tag/v4.10.5))
 - 🐞 譜面ヘッダー：titlesizeを64以上に指定すると文字欠けが起こる問題を修正 ( PR [#308](https://github.com/cwtickle/danoniplus/pull/308) )
