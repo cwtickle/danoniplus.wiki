@@ -56,10 +56,10 @@
 - ⭐ 曲名・アーティスト名表示の動的設定機能を実装 ( PR [#735](https://github.com/cwtickle/danoniplus/pull/735) )
 
 ## v15.1.3 ([2020-05-26](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.3))
-- 🐞 フリーズアローヒット時の矢印色が変化しない問題を修正 ( PR [#731](https://github.com/cwtickle/danoniplus/pull/731) )
+- 🐞 フリーズアローヒット時の矢印色が変化しない問題を修正 ( PR [#731](https://github.com/cwtickle/danoniplus/pull/731) ) <- :boom: [**v15.1.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v15#v1510-2020-05-21)
 
 ## v15.1.2 ([2020-05-24](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.2))
-- 🐞 特殊キーの後に通常キーの譜面があると譜面選択できない問題を修正 ( PR [#729](https://github.com/cwtickle/danoniplus/pull/729) )
+- 🐞 特殊キーの後に通常キーの譜面があると譜面選択できない問題を修正 ( PR [#729](https://github.com/cwtickle/danoniplus/pull/729) ) <- :boom: [**v4.6.2**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v4#v462-2019-05-04)
 
 ## v15.1.1 ([2020-05-23](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.1))
 - 🐞 MaxComboが初期化されない問題を修正 ( PR [#727](https://github.com/cwtickle/danoniplus/pull/727) )
