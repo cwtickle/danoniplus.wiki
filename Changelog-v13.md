@@ -27,7 +27,7 @@
 - 🐞 フリーズ始点判定有効時、シャキン以下の判定関数に差分フレーム数としてマイナス値が渡せていない問題を修正 ( PR [#684](https://github.com/cwtickle/danoniplus/pull/684) ) <- :boom: [**v5.7.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v5#v570-2019-06-01)
 
 ## v13.6.1 ([2020-04-29](https://github.com/cwtickle/danoniplus/releases/tag/v13.6.1))
-- 🐞 キーコンフィグ画面で、割り当てキーがundefinedとなる場合がある問題を修正 ( PR [#668](https://github.com/cwtickle/danoniplus/pull/668) )
+- 🐞 キーコンフィグ画面で、割り当てキーがundefinedとなる場合がある問題を修正 ( PR [#668](https://github.com/cwtickle/danoniplus/pull/668) ) <- :boom: [**v13.3.1**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v13#v1331-2020-04-12)
 
 ## v13.6.0 ([2020-04-25](https://github.com/cwtickle/danoniplus/releases/tag/v13.6.0))
 - ⭐ 開始/終了フレームなどを指定するstartFrame, fadeFrame, endFrameについて
@@ -50,7 +50,7 @@
 ## v13.3.1 ([2020-04-12](https://github.com/cwtickle/danoniplus/releases/tag/v13.3.1))
 - ⭐ 既定のキーに対して最低1つの代替キーを設定するよう変更 ( PR [#645](https://github.com/cwtickle/danoniplus/pull/645) )
 - ⭐ フリーズアロー色の補完について、矢印色を優先してセットした場合の適用ルールを一部変更 ( PR [#644](https://github.com/cwtickle/danoniplus/pull/644) )
-- 🐞 キーコンフィグ画面で代替キーの無効化ができない問題を修正 ( PR [#647](https://github.com/cwtickle/danoniplus/pull/647) )
+- 🐞 キーコンフィグ画面で代替キーの無効化ができない問題を修正 ( PR [#647](https://github.com/cwtickle/danoniplus/pull/647) ) <- :boom: [**v10.3.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v10#v1030-2019-12-01)
 
 ## v13.2.1 ([2020-04-11](https://github.com/cwtickle/danoniplus/releases/tag/v13.2.1))
 - 🐞 設定画面（フェードイン表示）、キーコンフィグ画面（カラータイプ）のid重複を修正 ( PR [#642](https://github.com/cwtickle/danoniplus/pull/642) )
