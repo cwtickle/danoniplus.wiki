@@ -18,7 +18,7 @@
 
 ## v17.5.6 ([2020-12-25](https://github.com/cwtickle/danoniplus/releases/tag/v17.5.6))
 - 🐞 カスタムjs, スキンjsを二重読込している問題を修正 ( PR [#917](https://github.com/cwtickle/danoniplus/pull/917) ) <- :boom: [**v7.7.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v7#v770-2019-08-25)
-- 🐞 楽曲・画像読込チェックの待ち時間誤りを修正 ( PR [#915](https://github.com/cwtickle/danoniplus/pull/915) )
+- 🐞 楽曲・画像読込チェックの待ち時間誤りを修正 ( PR [#915](https://github.com/cwtickle/danoniplus/pull/915) ) <- :boom: [**v10.1.1**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v10#v1011-2019-11-11)
 
 ## v17.5.5 ([2020-12-21](https://github.com/cwtickle/danoniplus/releases/tag/v17.5.5))
 - 🐞 曲終了直後にリトライキーを押すとALL0のリザルトが表示される問題を修正 ( PR [#908](https://github.com/cwtickle/danoniplus/pull/908) )
