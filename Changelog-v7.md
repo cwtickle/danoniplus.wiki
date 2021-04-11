@@ -90,7 +90,7 @@
 - 🐞 リザルト画面で、フェードアウト中にTitleBack/Retryするとフェードアウト状態が引き継がれてしまう問題を修正 ( PR [#384](https://github.com/cwtickle/danoniplus/pull/384) ) <- :boom: [**v0.68.x**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v0#v068x-2018-11-17)
 
 ## v7.3.1 ([2019-07-21](https://github.com/cwtickle/danoniplus/releases/tag/v7.3.1))
-- 🐞 Display画面へ遷移したときにボタンアニメーションが解除されない問題を修正 ( PR [#381](https://github.com/cwtickle/danoniplus/pull/381) )
+- 🐞 Display画面へ遷移したときにボタンアニメーションが解除されない問題を修正 ( PR [#381](https://github.com/cwtickle/danoniplus/pull/381) ) <- :boom: [**v7.3.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v7#v730-2019-07-20)
 
 ## v7.3.0 ([2019-07-20](https://github.com/cwtickle/danoniplus/releases/tag/v7.3.0))
 - ⭐️ キーコンフィグ画面のボタン配置を見直し ( PR [#377](https://github.com/cwtickle/danoniplus/pull/377) )
