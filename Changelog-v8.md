@@ -83,8 +83,8 @@
 - 🛠️ タイトル画面の「Dancing☆Onigiri」の文字をbacktitle_dataの前面に来るように変更 ( PR [#435](https://github.com/cwtickle/danoniplus/pull/435) )
 
 ## v8.0.4 ([2019-09-23](https://github.com/cwtickle/danoniplus/releases/tag/v8.0.4))
-- 🐞 ロード画面でEnterを押すと複数回ロードが発生する問題を修正 ( PR [#432](https://github.com/cwtickle/danoniplus/pull/432) )
-- 🐞 メイン画面で曲中リトライキーを連打した場合に譜面がずれることがある問題を修正 ( PR [#433](https://github.com/cwtickle/danoniplus/pull/433) )
+- 🐞 ロード画面でEnterを押すと複数回ロードが発生する問題を修正 ( PR [#432](https://github.com/cwtickle/danoniplus/pull/432) ) <- :boom: [**v4.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v4#v400-2019-04-25)
+- 🐞 メイン画面で曲中リトライキーを連打した場合に譜面がずれることがある問題を修正 ( PR [#433](https://github.com/cwtickle/danoniplus/pull/433) ) <- :boom: **initial**
 
 ## v8.0.3 ([2019-09-22](https://github.com/cwtickle/danoniplus/releases/tag/v8.0.3))
 - 🐞 fadeFrameが譜面数に到達しない場合にプレイが止まる問題を修正 ( PR [#430](https://github.com/cwtickle/danoniplus/pull/430) )
