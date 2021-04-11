@@ -38,8 +38,8 @@
 - 🛠️ キーコンフィグ画面以外の戻るボタンのショートカットキーにShift+Tabを追加割り当て ( PR [#981](https://github.com/cwtickle/danoniplus/pull/981) )
 - 🛠️ MacOS/iPadOSにおいてメイン画面、キーコンフィグ画面の割り当てキーを一部変更 ( PR [#981](https://github.com/cwtickle/danoniplus/pull/981) )
 - 🐞 MacOS/iPadOSにおいて結果画面のCopyResultのショートカットキーを押した後、
-他のキーを押すとCopyResultが動いてしまう問題を修正 ( PR [#981](https://github.com/cwtickle/danoniplus/pull/981) )
-- 🐞 対象が無いときにショートカットキーを使うとエラーになることがある問題を修正 ( PR [#983](https://github.com/cwtickle/danoniplus/pull/983) )
+他のキーを押すとCopyResultが動いてしまう問題を修正 ( PR [#981](https://github.com/cwtickle/danoniplus/pull/981) ) <- :boom: [**v19.5.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v19#v1950-2021-02-09) 
+- 🐞 対象が無いときにショートカットキーを使うとエラーになることがある問題を修正 ( PR [#983](https://github.com/cwtickle/danoniplus/pull/983) ) <- :boom: [**v19.5.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v19#v1950-2021-02-09)
 
 ## v20.1.2 ([2021-02-14](https://github.com/cwtickle/danoniplus/releases/tag/v20.1.2))
 - ⭐ タイトル文字、譜面名のフォントサイズの自動設定方法を改善 ( PR [#975](https://github.com/cwtickle/danoniplus/pull/975) )
