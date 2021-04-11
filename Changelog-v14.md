@@ -63,18 +63,17 @@
 
 ## v14.5.1 ([2020-05-09](https://github.com/cwtickle/danoniplus/releases/tag/v14.5.1))
 - 🛠️ 譜面データ用の特殊文字対象にバッククォート、シングルクォートを追加 ( PR [#706](https://github.com/cwtickle/danoniplus/pull/706) )
-- 🐞 歌詞表示の一部で置き換え文字の処理が利いていない問題を修正 ( PR [#706](https://github.com/cwtickle/danoniplus/pull/706) )
+- 🐞 歌詞表示の一部で置き換え文字の処理が利いていない問題を修正 ( PR [#706](https://github.com/cwtickle/danoniplus/pull/706) ) <- :boom: [**v14.4.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v14#v1440-2020-05-05)
 
 ## v14.5.0 ([2020-05-07](https://github.com/cwtickle/danoniplus/releases/tag/v14.5.0))
 - ⭐ 譜面数が5を超える場合、自動で譜面セレクターを使用するよう変更 ( PR [#703](https://github.com/cwtickle/danoniplus/pull/703) )
 - 🛠️ グラフON/OFFボタン、Data Saveボタン等の説明文を追加 ( PR [#701](https://github.com/cwtickle/danoniplus/pull/701) )
 - 🛠️ Twitter投稿リザルトで曲名・制作者名の後に半角空白を追加 ( PR [#702](https://github.com/cwtickle/danoniplus/pull/702) )
-- 🐞 danoni_setting.jsでDisplay設定を明示的に有効にした場合、
-ボタンの初期値がOFFになってしまう問題を修正 ( PR [#700](https://github.com/cwtickle/danoniplus/pull/700) )
+- 🐞 danoni_setting.jsでDisplay設定を明示的に有効にした場合、ボタンの初期値がOFFになってしまう問題を修正 ( PR [#700](https://github.com/cwtickle/danoniplus/pull/700) ) <- :boom: [**v14.0.2**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v14#v1402-2020-04-29)
 
 ## v14.4.0 ([2020-05-05](https://github.com/cwtickle/danoniplus/releases/tag/v14.4.0))
 - ⭐ 譜面データでカンマ、ドル等の特殊文字を利用するための文字列を作成 ( Issue [#697](https://github.com/cwtickle/danoniplus/pull/697), PR [#696](https://github.com/cwtickle/danoniplus/pull/696) )
-- 🐞 結果画面のTweetで<, >の文字が置換されて表示されてしまう問題を修正 ( PR [#696](https://github.com/cwtickle/danoniplus/pull/696) )
+- 🐞 結果画面のTweetで<, >の文字が置換されて表示されてしまう問題を修正 ( PR [#696](https://github.com/cwtickle/danoniplus/pull/696) ) <- :boom:   **initial**
 
 ## v14.3.4 ([2020-05-04](https://github.com/cwtickle/danoniplus/releases/tag/v14.3.4))
 - ⭐ ローカル時に限り、誤差1フレームでもFast/Slowを表示するように変更 ( PR [#685](https://github.com/cwtickle/danoniplus/pull/685) )
@@ -83,8 +82,7 @@
 - ⭐ Twitter投稿用リザルトのURL表示に譜面番号を付加するよう変更 ( PR [#686](https://github.com/cwtickle/danoniplus/pull/686) )
 - ⭐ 譜面データでパイプ、アンパサンド等の特殊文字を利用するための文字列を作成 ( PR [#688](https://github.com/cwtickle/danoniplus/pull/688) )
 - 🛠️ フリーズアローヒット時のコード整理 ( PR [#684](https://github.com/cwtickle/danoniplus/pull/684) )
-- 🐞 フリーズ始点判定有効時、シャキン以下の判定関数に
-差分フレーム数としてマイナス値が渡せていない問題を修正 ( PR [#684](https://github.com/cwtickle/danoniplus/pull/684) )
+- 🐞 フリーズ始点判定有効時、シャキン以下の判定関数に差分フレーム数としてマイナス値が渡せていない問題を修正 ( PR [#684](https://github.com/cwtickle/danoniplus/pull/684) ) <- :boom: [**v5.7.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v5#v570-2019-06-01)
 
 ## v14.2.0 ([2020-05-03](https://github.com/cwtickle/danoniplus/releases/tag/v14.2.0))
 - 🛠️ APMの計算式をレベル計算ツール++の形式に寄せるよう修正 ( PR [#682](https://github.com/cwtickle/danoniplus/pull/682) )
