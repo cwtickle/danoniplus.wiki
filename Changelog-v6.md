@@ -66,8 +66,8 @@
 - ⭐️ リザルトモーション(backresult_data, maskresult_data)の実装 ( PR [#357](https://github.com/cwtickle/danoniplus/pull/357) )
 
 ## v6.2.1 ([2019-06-26](https://github.com/cwtickle/danoniplus/releases/tag/v6.2.1))
-- 🐞 通常キー（キーコンフィグ保存済み）が1譜面目、独自キーが2譜面目の場合に譜面の読み込みやキーコンフィグの設定ができない問題を修正 ( PR [#355](https://github.com/cwtickle/danoniplus/pull/355) )
-- 🐞 `danoni_setting.js` の `g_presetGaugeCustom` において0が指定できない問題を修正 ( PR [#355](https://github.com/cwtickle/danoniplus/pull/355) )
+- 🐞 通常キー（キーコンフィグ保存済み）が1譜面目、独自キーが2譜面目の場合に譜面の読み込みやキーコンフィグの設定ができない問題を修正 ( PR [#355](https://github.com/cwtickle/danoniplus/pull/355) ) <- :boom: [**v4.6.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v4#v460-2019-05-03)
+- 🐞 `danoni_setting.js` の `g_presetGaugeCustom` において0が指定できない問題を修正 ( PR [#355](https://github.com/cwtickle/danoniplus/pull/355) ) <- :boom: [**v4.6.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v4#v460-2019-05-03)
 
 ## v6.2.0 ([2019-06-23](https://github.com/cwtickle/danoniplus/releases/tag/v6.2.0))
 - ⭐️ 配点と最大スコアを変数化し、danoni_custom/setting.jsから変更できるように対応 ( PR [#350](https://github.com/cwtickle/danoniplus/pull/350) )
