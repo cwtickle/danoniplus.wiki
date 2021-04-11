@@ -9,7 +9,7 @@
 - 🛠️ 厳密等価演算子が使用されていない箇所を修正 ( PR [#654](https://github.com/cwtickle/danoniplus/pull/654) )
 
 ## v11.4.4 ([2020-04-12](https://github.com/cwtickle/danoniplus/releases/tag/v11.4.4))
-- 🐞 キーコンフィグ画面で代替キーの無効化ができない問題を修正 ( PR [#647](https://github.com/cwtickle/danoniplus/pull/647) )
+- 🐞 キーコンフィグ画面で代替キーの無効化ができない問題を修正 ( PR [#647](https://github.com/cwtickle/danoniplus/pull/647) ) <- :boom: [**v10.3.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v10#v1030-2019-12-01)
 
 ## v11.4.3 ([2020-04-11](https://github.com/cwtickle/danoniplus/releases/tag/v11.4.3))
 - 🛠️ ローカルで直接htmlファイルを開いても画像が表示されるように変更 ( PR [#627](https://github.com/cwtickle/danoniplus/pull/627), [#628](https://github.com/cwtickle/danoniplus/pull/628) )
