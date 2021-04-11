@@ -71,7 +71,7 @@
 
 ## v6.2.0 ([2019-06-23](https://github.com/cwtickle/danoniplus/releases/tag/v6.2.0))
 - ⭐️ 配点と最大スコアを変数化し、danoni_custom/setting.jsから変更できるように対応 ( PR [#350](https://github.com/cwtickle/danoniplus/pull/350) )
-- 🐞 ダミーフリーズアロー用関数の一部引数間違いを修正 ( PR [#353](https://github.com/cwtickle/danoniplus/pull/353) )
+- 🐞 ダミーフリーズアロー用関数の一部引数間違いを修正 ( PR [#353](https://github.com/cwtickle/danoniplus/pull/353) ) <- :boom: [**v6.1.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v6#v610-2019-06-22)
 
 ## v6.1.0 ([2019-06-22](https://github.com/cwtickle/danoniplus/releases/tag/v6.1.0))
 - ⭐️ ダミー矢印・フリーズアローに対してS-Random/S-Random+を実装 ( PR [#348](https://github.com/cwtickle/danoniplus/pull/348) )
