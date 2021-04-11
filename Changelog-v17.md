@@ -53,7 +53,7 @@
 - 🛠️ strictモードを有効化 ( PR [#855](https://github.com/cwtickle/danoniplus/pull/855) )
 - 🐞 strictモード有効化に伴い、初期化されていない変数を見直し ( PR [#856](https://github.com/cwtickle/danoniplus/pull/856) )
 - 🐞 カスタムゲージで一部未指定がある場合にボーダー値が反映されない問題を修正 ( PR [#857](https://github.com/cwtickle/danoniplus/pull/857) ) <- :boom: [**v17.3.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v17#v1730-2020-10-08)
-- 🐞 ツール値出力時、時間表示がおかしくなることがある問題を修正 ( PR [#858](https://github.com/cwtickle/danoniplus/pull/858) ) <- :boom: [**v12.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v12#v1200-2020-02-09), [**v2.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v2#v200-2019-01-18)
+- 🐞 ツール値出力時、時間表示がおかしくなることがある問題を修正 ( PR [#858](https://github.com/cwtickle/danoniplus/pull/858) ) <- :boom: [**v12.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v12#v1200-2020-02-09) <- [**v2.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v2#v200-2019-01-18)
 
 ## v17.3.0 ([2020-10-08](https://github.com/cwtickle/danoniplus/releases/tag/v17.3.0))
 - ⭐ タイトル文字のフォントと位置について2行目指定ができるように変更 ( PR [#851](https://github.com/cwtickle/danoniplus/pull/851) )
