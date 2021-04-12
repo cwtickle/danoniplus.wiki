@@ -80,6 +80,8 @@
 - 🐞 MacOS, iOS (Safari)においてWeb Audio APIが動作しない問題を修正 ( PR [#523](https://github.com/cwtickle/danoniplus/pull/523), [#525](https://github.com/cwtickle/danoniplus/pull/525), [#527](https://github.com/cwtickle/danoniplus/pull/527) ) <- :boom: **initial**
 - 🐞 MacOS, iOS (Safari)でAppearanceが動作しない問題を修正 ( PR [#523](https://github.com/cwtickle/danoniplus/pull/523) ) <- :boom: **initial**
 
+----
+
 ## v9.4.3 ([2019-10-25](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.3))
 - 🛠️ 設定画面で表示されるゲージ詳細の表記を見直し ( PR [#508](https://github.com/cwtickle/danoniplus/pull/508) )
 - 🛠️ カスタムゲージ設定利用時で、デフォルト以外を選択したときに結果画面にその内容が反映されるように変更 ( PR [#508](https://github.com/cwtickle/danoniplus/pull/508) )
