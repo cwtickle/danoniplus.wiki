@@ -347,7 +347,7 @@ setColor/frzColor/setShadowColor/frzShadowColorの記述があれば、その値
 - 譜面エフェクト仕様 ( [back_data / mask_data](dos-e0004-animationData) )
 - [ローカルストレージ仕様](LocalStorage)
 
-## ⭐️ v5 ([Changelog](Changelog-v5))
+## ⭐ v5 ([Changelog](Changelog-v5))
 - タイトル（デフォルト）の**行別グラデーション**に対応
 - 縦方向のスケーリングに対応
 - 最低・最高速度、譜面変更ボタン(setDifficulty)に対してカスタム関数を追加
@@ -369,7 +369,7 @@ setColor/frzColor/setShadowColor/frzShadowColorの記述があれば、その値
 - 譜面ヘッダー仕様 ( [titlegrd](dos-h0032-titlegrd) / [minSpeed](dos-h0015-minSpeed) / [maxSpeed](dos-h0016-maxSpeed) / [frzStartjdgUse](dos-h0037-frzStartjdgUse) / [frzAttempt](dos-h0038-frzAttempt) / [keyRetry](dos-h0039-keyRetry) / [keyTitleBack](dos-h0040-keyTitleBack) )
 - 譜面エフェクト仕様 ( [word_data](dos-e0003-wordData) )
 
-## ⭐️ v4 ([Changelog](Changelog-v4))
+## ⭐ v4 ([Changelog](Changelog-v4))
 - 譜面別の**複数曲読込**に対応 ![v4.0.0](https://img.shields.io/badge/-v4.0.0-blue)
 - **ローカルストレージ**(作品別、キー別)を実装 ![v4.6.0](https://img.shields.io/badge/-v4.6.0-blue)
 - 画面全体に**マスク**を設定するためのデータ(mask_data)を実装 ![v4.2.0](https://img.shields.io/badge/-v4.2.0-blue)
@@ -385,7 +385,7 @@ setColor/frzColor/setShadowColor/frzShadowColorの記述があれば、その値
 - 譜面エフェクト仕様 ( [mask_data / backtitle_data](dos-e0004-animationData) )
 - [ローカルストレージ仕様](LocalStorage)
 
-## ⭐️ v3 ([Changelog](Changelog-v3))
+## ⭐ v3 ([Changelog](Changelog-v3))
 - 製作者別設定ファイルを追加 ![v3.0.0](https://img.shields.io/badge/-v3.0.0-blue)
 - **Shuffle**機能（Mirror, Randomなど）を追加 ![v3.1.0](https://img.shields.io/badge/-v3.1.0-blue)
 - 曲名タイトル（デフォルト）の複数行、モーション、グラデーション対応 ![v3.5.0](https://img.shields.io/badge/-v3.5.0-blue)
@@ -405,7 +405,7 @@ setColor/frzColor/setShadowColor/frzShadowColorの記述があれば、その値
 [startFrame](dos-h0005-startFrame) )
 - 譜面エフェクト仕様 ( [acolor/color_data](dos-e0002-colorData) / [word_data](dos-e0003-wordData) )
 
-## ⭐️ v2 ([Changelog](Changelog-v2))
+## ⭐ v2 ([Changelog](Changelog-v2))
 - 譜面データの**外部ファイル化**に対応 ![v2.3.0](https://img.shields.io/badge/-v2.3.0-blue)
 - ロード画面の実装 ![v2.6.0](https://img.shields.io/badge/-v2.6.0-blue)
 - オンライン時にWebAudioAPIで楽曲を再生するように変更 ![v2.7.0](https://img.shields.io/badge/-v2.7.0-blue) 
@@ -420,7 +420,7 @@ setColor/frzColor/setShadowColor/frzShadowColorの記述があれば、その値
 - [譜面の作成概要](HowToMake)
 - 譜面ヘッダー仕様 ( [adjustment](dos-h0009-adjustment) / [playbackRate](dos-h0010-playbackRate) )
 
-## ⭐️ v1 ([Changelog](Changelog-v1))
+## ⭐ v1 ([Changelog](Changelog-v1))
 - **Gauge**オプションの実装 ![v1.0.0](https://img.shields.io/badge/-v1.0.0-blue)
 - **ノルマ制ゲージ** (Normal, Easy, Hard)の設定を譜面ヘッダーから設定できるように変更 ![v1.5.0](https://img.shields.io/badge/-v1.5.0-blue)
 - 音楽ファイルについて**base64エンコード**に対応 ![v1.7.0](https://img.shields.io/badge/-v1.7.0-blue)
