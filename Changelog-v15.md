@@ -19,6 +19,8 @@
 ## v15.7.1 ([2020-08-22](https://github.com/cwtickle/danoniplus/releases/tag/v15.7.1))
 - 🛠️ Applicationキーがキーコンフィグ画面、メイン画面で反応しないよう変更 ( PR [#806](https://github.com/cwtickle/danoniplus/pull/806) )
 
+----
+
 ## v15.7.0 ([2020-08-01](https://github.com/cwtickle/danoniplus/releases/tag/v15.7.0))
 - 🛠️ Winキー+Shiftキーでキーコンが反応しないように処理を見直し ( Issue [#776](https://github.com/cwtickle/danoniplus/pull/776), PR [#777](https://github.com/cwtickle/danoniplus/pull/777) )
 - 🛠️ ゲージ詳細表示部分にIDを割り当て ( Issue [#778](https://github.com/cwtickle/danoniplus/pull/778), PR [#780](https://github.com/cwtickle/danoniplus/pull/780) )
