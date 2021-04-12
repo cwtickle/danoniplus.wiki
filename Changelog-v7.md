@@ -41,6 +41,8 @@
 ## v7.9.2 ([2019-09-15](https://github.com/cwtickle/danoniplus/releases/tag/v7.9.2))
 - 🐞 速度変化が補正込みで負のフレームにあるときの不具合を修正 ( PR [#426](https://github.com/cwtickle/danoniplus/pull/426) ) <- :boom: **initial**
 
+----
+
 ## v7.9.1 ([2019-09-03](https://github.com/cwtickle/danoniplus/releases/tag/v7.9.1))
 - 🛠️ 速度変化においてコメント文を実装 ( PR [#411](https://github.com/cwtickle/danoniplus/pull/411) )
 - 🐞 色変化・歌詞表示のコメント行にカンマが入ったときの不具合を修正 ( PR [#411](https://github.com/cwtickle/danoniplus/pull/411) ) <- :boom: [**v7.9.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v7#v790-2019-09-02)
