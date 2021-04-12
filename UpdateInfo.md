@@ -187,7 +187,7 @@ setColor/frzColor/setShadowColor/frzShadowColorの記述があれば、その値
 - 譜面ヘッダー仕様 ( [displayUse](dos-h0057-displayUse) / [displayChainOFF](dos-h0064-displayChainOFF) / [difSelectorUse](dos-h0051-difSelectorUse) )
 - [譜面データにおける特殊文字の取り扱い](SpecialCharacters)
 
-## ⭐️ v13 ([Changelog](Changelog-v13))
+## ⭐ v13 ([Changelog](Changelog-v13))
 - **矢印塗りつぶし部分の初期色**に対してグラデーション他に対応
 - フリーズアロー初期色 (frzColor)が未定義の場合、  
 矢印初期色 (setColor) の値から適用する形式に変更
@@ -210,7 +210,7 @@ setColor/frzColor/setShadowColor/frzShadowColorの記述があれば、その値
 - 譜面ヘッダー仕様 ( [setColor](dos-h0003-setColor) / [frzColor](dos-h0004-frzColor) / [setShadowColor](dos-h0041-setShadowColor) / [frzShadowColor](dos-h0062-frzShadowColor) / [defaultFrzColorUse](dos-h0063-defaultFrzColorUse) / [displayUse](dos-h0057-displayUse) / [startFrame](dos-h0005-startFrame) / [fadeFrame](dos-h0008-fadeFrame) / [endFrame](dos-h0007-endFrame) )
 
 
-## ⭐️ v12 ([Changelog](Changelog-v12))
+## ⭐ v12 ([Changelog](Changelog-v12))
 - 矢印色、フリーズアロー色の**グラデーション**を実装
 - 常時グラデーション設定の追加
 - タイトル曲名、背景矢印のグラデーション拡張を実装
@@ -229,7 +229,7 @@ setColor/frzColor/setShadowColor/frzShadowColorの記述があれば、その値
 - 譜面エフェクト仕様 ( [acolor/color_data](dos-e0002-colorData) )
 - [ローカルでのプレイ方法](HowToLocalPlay)
 
-## ⭐️ v11 ([Changelog](Changelog-v11))
+## ⭐ v11 ([Changelog](Changelog-v11))
 - Displayオプションのデフォルト設定を追加
 - カスタム用のDisplayオプション「Special」を追加
 - 判定キャラクタの下に**Fast/Slow/Just**表記を追加
@@ -248,7 +248,7 @@ setColor/frzColor/setShadowColor/frzShadowColorの記述があれば、その値
 - 譜面ヘッダー仕様 ( [displayUse](dos-h0057-displayUse) / [arrowJdgY / frzJdgY](dos-h0058-jdgY) / [bottomWordSet](dos-h0059-bottomWordSet) / [scoreDetailUse](dos-h0060-scoreDetailUse) )
 - [画面の位置調整方法](tips-0003-position-adjustment)
 
-## ⭐️ v10 ([Changelog](Changelog-v10))
+## ⭐ v10 ([Changelog](Changelog-v10))
 - **スキン**機能の実装
 - 背景・マスクに対象拡張子のデータがあれば、**自動でpreload**する機能を実装
 - danoni_setting.js を**グループごとに分けられる**ように変更
@@ -273,7 +273,7 @@ setColor/frzColor/setShadowColor/frzShadowColorの記述があれば、その値
 - 譜面ヘッダー仕様 ( [musicUrl](dos-h0011-musicUrl) / [customjs](dos-h0019-customjs) / [skinType](dos-h0054-skinType) / [settingType](dos-h0056-settingType) / [autoPreload](dos-h0055-autoPreload) / [scrollUse](dos-h0035-settingUse) )
 - 譜面エフェクト仕様 ( [word_data](dos-e0003-wordData) / [back_data / mask_data](dos-e0004-animationData) )
 
-## ⭐️ v9 ([Changelog](Changelog-v9))
+## ⭐ v9 ([Changelog](Changelog-v9))
 - **Appearance**オプションの実装
 - Ready表示の**遅延フレーム設定**を追加
 - リバース用の歌詞表示（wordRev_data）を実装 
@@ -287,7 +287,7 @@ setColor/frzColor/setShadowColor/frzShadowColorの記述があれば、その値
 - 譜面ヘッダー仕様 ( [appearanceUse](dos-h0035-settingUse) / [readyDelayFrame](dos-h0052-readyDelayFrame) / [customGauge](dos-h0053-customGauge) / [gaugeX](dos-h0022-gaugeX) )
 - 譜面エフェクト仕様 ( [back_data / mask_data](dos-e0004-animationData) / [word_data](dos-e0003-wordData) )
 
-## ⭐️ v8 ([Changelog](Changelog-v8))
+## ⭐ v8 ([Changelog](Changelog-v8))
 - タイトル/リザルトモーションの**音楽同期**に対応
 - リザルトモーションを譜面別に作成できるように変更
 - **楽曲のフェードアウト長**を指定できるように変更
@@ -308,7 +308,7 @@ setColor/frzColor/setShadowColor/frzShadowColorの記述があれば、その値
 - 譜面エフェクト仕様 ( [back_data / mask_data](dos-e0004-animationData) / [speed_data/change / boost_data](dos-e0001-speedData) )
 - [ローカルストレージ仕様](LocalStorage)
 
-## ⭐️ v7 ([Changelog](Changelog-v7))
+## ⭐ v7 ([Changelog](Changelog-v7))
 - 矢印・フリーズアローに**CSSモーション**機能を実装
 - フリーズアローヒット時の個別色変化のタイミングを変更
 - デフォルトで選択状態にする譜面をURLで指定できる機能を実装
@@ -329,7 +329,7 @@ setColor/frzColor/setShadowColor/frzShadowColorの記述があれば、その値
 - 譜面ヘッダー仕様 ( [colorDataType](dos-h0046-colorDataType) / [colorCdPaddingUse](dos-h0047-colorCdPaddingUse) / [resultMotionSet](dos-h0048-resultMotionSet) )
 - 譜面エフェクト仕様 ( [矢印・フリーズアローモーション](dos-e0005-motionData) / [back_data / mask_data](dos-e0004-animationData) )
 
-## ⭐️ v6 ([Changelog](Changelog-v6))
+## ⭐ v6 ([Changelog](Changelog-v6))
 - **ダミー**矢印・フリーズアロー機能の実装
 - 配点と最大スコアを変数化し、danoni_custom/setting.jsから変更できるように対応
 - リバース用背景・マスクモーション(backRev_data, maskRev_data)の実装
