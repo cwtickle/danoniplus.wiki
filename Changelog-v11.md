@@ -21,6 +21,8 @@
 ## v11.4.1 ([2020-02-25](https://github.com/cwtickle/danoniplus/releases/tag/v11.4.1))
 - 🐞 スコア上書き時ハイスコア差分が計算されない問題を修正 ( PR [#616](https://github.com/cwtickle/danoniplus/pull/616) ) <- :boom: [**v10.5.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v10#v1050-2019-12-13)
 
+----
+
 ## v11.4.0 ([2020-02-05](https://github.com/cwtickle/danoniplus/releases/tag/v11.4.0))
 - ⭐️ 譜面明細画面に速度変化数・プレイ時間などの補足情報を追加 ( Issue [#417](https://github.com/cwtickle/danoniplus/pull/417), PR [#598](https://github.com/cwtickle/danoniplus/pull/598) )
 
