@@ -58,6 +58,8 @@
 ## v14.5.3 ([2020-05-24](https://github.com/cwtickle/danoniplus/releases/tag/v14.5.3))
 - 🐞 特殊キーの後に通常キーの譜面があると譜面選択できない問題を修正 ( PR [#729](https://github.com/cwtickle/danoniplus/pull/729) ) <- :boom: [**v4.6.2**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v4#v462-2019-05-04)
 
+----
+
 ## v14.5.2 ([2020-05-13](https://github.com/cwtickle/danoniplus/releases/tag/v14.5.2))
 - 🛠️ バージョン比較用リンクを作成 ( PR [#711](https://github.com/cwtickle/danoniplus/pull/711) )
 
