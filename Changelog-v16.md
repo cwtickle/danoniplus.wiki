@@ -36,6 +36,8 @@
 ## v16.4.1 ([2020-09-27](https://github.com/cwtickle/danoniplus/releases/tag/v16.4.1))
 - 🐞 user-selectがSafariブラウザのみ動作しない問題を修正 ( PR [#832](https://github.com/cwtickle/danoniplus/pull/832) ) <- :boom: [**v16.4.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v16#v1640-2020-09-22)
 
+----
+
 ## v16.4.0 ([2020-09-22](https://github.com/cwtickle/danoniplus/releases/tag/v16.4.0))
 - ⭐ 結果画面のCLEARED / FAILED表示に対する遅延フレーム設定を実装 ( Issue [#824](https://github.com/cwtickle/danoniplus/pull/824), PR [#828](https://github.com/cwtickle/danoniplus/pull/828) )
 - 🛠️ 結果画面周りのコード整理 ( PR [#825](https://github.com/cwtickle/danoniplus/pull/825), [#829](https://github.com/cwtickle/danoniplus/pull/829), [#830](https://github.com/cwtickle/danoniplus/pull/830) )
