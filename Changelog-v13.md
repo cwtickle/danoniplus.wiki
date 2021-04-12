@@ -29,6 +29,8 @@
 ## v13.6.1 ([2020-04-29](https://github.com/cwtickle/danoniplus/releases/tag/v13.6.1))
 - 🐞 キーコンフィグ画面で、割り当てキーがundefinedとなる場合がある問題を修正 ( PR [#668](https://github.com/cwtickle/danoniplus/pull/668) ) <- :boom: [**v13.3.1**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v13#v1331-2020-04-12)
 
+----
+
 ## v13.6.0 ([2020-04-25](https://github.com/cwtickle/danoniplus/releases/tag/v13.6.0))
 - ⭐ 開始/終了フレームなどを指定するstartFrame, fadeFrame, endFrameについて
 疑似タイマー表記に対応 ( PR [#660](https://github.com/cwtickle/danoniplus/pull/660) )
