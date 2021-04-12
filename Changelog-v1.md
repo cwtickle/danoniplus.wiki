@@ -51,6 +51,8 @@
 - 🐞 フェードアウト中にリザルト画面へ移行させた場合の音量不具合を修正 ( PR [#167](https://github.com/cwtickle/danoniplus/pull/167) ) <- :boom: **initial**
 - 🐞 初期ライフ量が常に整数値になるように修正 ( PR [#167](https://github.com/cwtickle/danoniplus/pull/167) ) <- :boom: **initial**
 
+----
+
 ## v1.15.0 ([2019-01-14](https://github.com/cwtickle/danoniplus/releases/tag/v1.15.0))
 - ⭐️ フルコンボ演出の表示切替を譜面側から行えるように変更 (finishView=none) ( PR [#161](https://github.com/cwtickle/danoniplus/pull/161) )
 
