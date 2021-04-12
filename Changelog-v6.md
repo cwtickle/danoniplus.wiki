@@ -44,6 +44,8 @@
 ## v6.6.1 ([2019-07-18](https://github.com/cwtickle/danoniplus/releases/tag/v6.6.1))
 - 🐞 特殊キーを複数譜＆複数キー指定していた場合で、片方のキーのみキーコンフィグ設定を保存していた場合に、もう片方のキーのキーコンフィグが表示できないことがある問題を修正 ( PR [#377](https://github.com/cwtickle/danoniplus/pull/377) ) <- :boom: [**v6.6.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v6#v660-2019-07-08)
 
+----
+
 ## v6.6.0 ([2019-07-08](https://github.com/cwtickle/danoniplus/releases/tag/v6.6.0))
 - ⭐️ 特殊キー(keyExtraList指定キー)に対してリバース、キーコンフィグ保存に対応 ( PR [#365](https://github.com/cwtickle/danoniplus/pull/365) )
 - 🐞 変更したキーコンフィグ内容が反映されないことがある問題を修正 ( PR [#365](https://github.com/cwtickle/danoniplus/pull/365) ) <- :boom: [**v4.6.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v4#v460-2019-05-03)
