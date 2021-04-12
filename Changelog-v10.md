@@ -19,6 +19,8 @@
 ## v10.5.1 ([2019-12-14](https://github.com/cwtickle/danoniplus/releases/tag/v10.5.1))
 - 🛠️ fileでも起動可能なようにcrossorigin属性の付加条件を変更 ( PR [#564](https://github.com/cwtickle/danoniplus/pull/564) )
 
+----
+
 ## v10.5.0 ([2019-12-13](https://github.com/cwtickle/danoniplus/releases/tag/v10.5.0))
 - 🛠️ ファイル読込関係のコードを整理 ( PR [#560](https://github.com/cwtickle/danoniplus/pull/560) )
 - 🛠️ Localhostアクセス時にフレーム数を表示するように対応 ( PR [#561](https://github.com/cwtickle/danoniplus/pull/561) )
