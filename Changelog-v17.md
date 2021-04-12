@@ -31,6 +31,8 @@
 ## v17.5.2 ([2020-10-31](https://github.com/cwtickle/danoniplus/releases/tag/v17.5.2))
 - 🐞 複数曲搭載時に曲名の2段目がundefinedになる問題を修正 ( PR [#882](https://github.com/cwtickle/danoniplus/pull/882) ) <- :boom: [**v17.3.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v17#v1730-2020-10-08)
 
+----
+
 ## v17.5.1 ([2020-10-24](https://github.com/cwtickle/danoniplus/releases/tag/v17.5.1))
 - 🐞 カンマのエスケープ文字の変換間違いを修正 ( Gitter [2020-10-21](https://gitter.im/danonicw/community?at=5f903fc0631a250ab2823b73), PR [#877](https://github.com/cwtickle/danoniplus/pull/877) ) <- :boom: [**v17.4.2**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v17#v1742-2020-10-11)
 
