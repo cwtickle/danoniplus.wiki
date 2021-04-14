@@ -9,7 +9,7 @@
 - 🐞 速度変化が同一フレームにあると正常に動作しなくなる不具合を修正 ( PR [#477](https://github.com/cwtickle/danoniplus/pull/477) ) <- :boom: **initial**
 
 ## v1.15.16 ([2019-10-06](https://github.com/cwtickle/danoniplus/releases/tag/v1.15.16))
-- 🐞 エスケープ文字の適用順序誤りを修正 ( PR [#472](https://github.com/cwtickle/danoniplus/pull/472), [#473](https://github.com/cwtickle/danoniplus/pull/473) ) <- :boom: [**v0.66.x**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v0#v066x-2018-11-16)
+- 🐞 エスケープ文字の適用順序誤りを修正 ( PR [#472](https://github.com/cwtickle/danoniplus/pull/472), [#473](https://github.com/cwtickle/danoniplus/pull/473) ) <- :boom: [**v0.66.x**](Changelog-v0#v066x-2018-11-16)
 
 ## v1.15.15 ([2019-09-23](https://github.com/cwtickle/danoniplus/releases/tag/v1.15.15))
 - 🐞 ロード画面でEnterを押すと複数回ロードが発生する問題を修正 ( PR [#432](https://github.com/cwtickle/danoniplus/pull/432) ) <- :boom: **initial**
@@ -22,10 +22,10 @@
 - 🐞 速度変化が補正込みで負のフレームにあるときの不具合を修正 ( PR [#426](https://github.com/cwtickle/danoniplus/pull/426) ) <- :boom: **initial**
 
 ## v1.15.12 ([2019-08-03](https://github.com/cwtickle/danoniplus/releases/tag/v1.15.12))
-- 🐞 back_dataで0フレームが指定された場合に動作しないことがある問題を修正 ( PR [#388](https://github.com/cwtickle/danoniplus/pull/388) ) <- :boom: [**v0.65.x**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v0#v065x-2018-11-16)
+- 🐞 back_dataで0フレームが指定された場合に動作しないことがある問題を修正 ( PR [#388](https://github.com/cwtickle/danoniplus/pull/388) ) <- :boom: [**v0.65.x**](Changelog-v0#v065x-2018-11-16)
 
 ## v1.15.11 ([2019-07-21](https://github.com/cwtickle/danoniplus/releases/tag/v1.15.11))
-- 🐞 リザルト画面で、フェードアウト中にTitleBack/Retryするとフェードアウト状態が引き継がれてしまう問題を修正 ( PR [#384](https://github.com/cwtickle/danoniplus/pull/384) ) <- :boom: [**v0.68.x**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v0#v068x-2018-11-17)
+- 🐞 リザルト画面で、フェードアウト中にTitleBack/Retryするとフェードアウト状態が引き継がれてしまう問題を修正 ( PR [#384](https://github.com/cwtickle/danoniplus/pull/384) ) <- :boom: [**v0.68.x**](Changelog-v0#v068x-2018-11-17)
 
 ## v1.15.10 ([2019-07-06](https://github.com/cwtickle/danoniplus/releases/tag/v1.15.10))
 - 🐞 フェードイン時に個別加速が掛からない問題を修正 ( PR [#363](https://github.com/cwtickle/danoniplus/pull/363) ) <- :boom: **initial**
@@ -38,14 +38,14 @@
 - 🐞 判定基準位置が1フレーム手前になっている問題を修正 ( PR [#318](https://github.com/cwtickle/danoniplus/pull/318), [#323](https://github.com/cwtickle/danoniplus/pull/323) ) <- :boom: **initial**
 
 ## v1.15.4 ([2019-05-11](https://github.com/cwtickle/danoniplus/releases/tag/v1.15.4))
-- 🐞 ライフ回復・ダメージ量計算でフリーズアローのカウントが間違っていたのを修正 ( PR [#284](https://github.com/cwtickle/danoniplus/pull/284) ) <- :boom: [**v0.72.x**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v0#v072x-2018-11-20)
+- 🐞 ライフ回復・ダメージ量計算でフリーズアローのカウントが間違っていたのを修正 ( PR [#284](https://github.com/cwtickle/danoniplus/pull/284) ) <- :boom: [**v0.72.x**](Changelog-v0#v072x-2018-11-20)
 
 ## v1.15.3 ([2019-04-27](https://github.com/cwtickle/danoniplus/releases/tag/v1.15.3))
 - 🛠️ back_dataでX/Y座標の整数値制限を緩和（小数が使えるように）( PR [#254](https://github.com/cwtickle/danoniplus/pull/254) ) 
-- 🐞 back_dataでOpacityが機能していない問題を修正 ( PR [#254](https://github.com/cwtickle/danoniplus/pull/254) ) <- :boom: [**v0.65.x**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v0#v065x-2018-11-16)
+- 🐞 back_dataでOpacityが機能していない問題を修正 ( PR [#254](https://github.com/cwtickle/danoniplus/pull/254) ) <- :boom: [**v0.65.x**](Changelog-v0#v065x-2018-11-16)
 
 ## v1.15.2 ([2019-02-12](https://github.com/cwtickle/danoniplus/releases/tag/v1.15.2))
-- 🐞 フェードイン時間がblankFrameより小さい時にタイミングがずれる問題を修正 ( PR [#192](https://github.com/cwtickle/danoniplus/pull/192) ) <- :boom: [**v0.63.x**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v0#v063x-2018-11-13)
+- 🐞 フェードイン時間がblankFrameより小さい時にタイミングがずれる問題を修正 ( PR [#192](https://github.com/cwtickle/danoniplus/pull/192) ) <- :boom: [**v0.63.x**](Changelog-v0#v063x-2018-11-13)
 
 ## v1.15.1 ([2019-01-24](https://github.com/cwtickle/danoniplus/releases/tag/v1.15.1))
 - 🐞 フェードアウト中にリザルト画面へ移行させた場合の音量不具合を修正 ( PR [#167](https://github.com/cwtickle/danoniplus/pull/167) ) <- :boom: **initial**
@@ -108,7 +108,7 @@
 - ⭐️ ゲージ設定「Light」の既定を見直し（ダメージ半減 → 回復量2倍）( PR [#138](https://github.com/cwtickle/danoniplus/pull/138) )
 
 ## v1.5.1 ([2018-12-23](https://github.com/cwtickle/danoniplus/releases/tag/v1.5.1))
-- 🐞 SuddenDeathで1ミスFailedにならない場合がある問題を修正 ( PR [#132](https://github.com/cwtickle/danoniplus/pull/132) ) <- :boom: [**v1.5.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v1#v150-2018-12-23)
+- 🐞 SuddenDeathで1ミスFailedにならない場合がある問題を修正 ( PR [#132](https://github.com/cwtickle/danoniplus/pull/132) ) <- :boom: [**v1.5.0**](Changelog-v1#v150-2018-12-23)
 
 ## v1.5.0 ([2018-12-23](https://github.com/cwtickle/danoniplus/releases/tag/v1.5.0))
 - ⭐️ 設定のGaugeに「Easy」「Hard」（ノルマ制の場合）、「Light」（ライフ制の場合）を追加 ( PR [#130](https://github.com/cwtickle/danoniplus/pull/130) ) 
@@ -146,7 +146,7 @@
 - 🐞 個別加速(boost_data)のみ、譜面やSpeed:OFFしてもデータリセットされない問題を修正 ( PR [#116](https://github.com/cwtickle/danoniplus/pull/116) ) <- :boom: **initial**
 
 ## v1.1.1 ([2018-12-02](https://github.com/cwtickle/danoniplus/releases/tag/v1.1.1))
-- 🐞 フリーズアローヒット時に後続矢印位置が補正されない問題を修正 ( PR [#115](https://github.com/cwtickle/danoniplus/pull/115) ) <- :boom: [**v1.0.2**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v1#v102-2018-11-27)
+- 🐞 フリーズアローヒット時に後続矢印位置が補正されない問題を修正 ( PR [#115](https://github.com/cwtickle/danoniplus/pull/115) ) <- :boom: [**v1.0.2**](Changelog-v1#v102-2018-11-27)
 
 ## v1.1.0 ([2018-12-01](https://github.com/cwtickle/danoniplus/releases/tag/v1.1.0))
 - ⭐️ Edge V18以降で初期矢印色及び色変化に対応 ( PR [#114](https://github.com/cwtickle/danoniplus/pull/114) )
