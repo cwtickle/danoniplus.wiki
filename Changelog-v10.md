@@ -6,15 +6,15 @@
 - [更新を終了したバージョンの不具合情報#v10](DeprecatedVersionBugs#v10) を参照
 
 ## v10.5.5 ([2020-01-04](https://github.com/cwtickle/danoniplus/releases/tag/v10.5.5))
-- 🐞 ロード画面でブロックすべきキーコントロールがブロックされない問題を修正 ( PR [#581](https://github.com/cwtickle/danoniplus/pull/581) ) <- :boom: [**v8.0.4**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v8#v804-2019-09-23)
-- 🐞 譜面名未指定のときにリザルトコピー時のクレジットがundefinedになる問題を修正 ( PR [#583](https://github.com/cwtickle/danoniplus/pull/583) ) <- :boom: [**v8.2.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v8#v820-2019-09-24)
+- 🐞 ロード画面でブロックすべきキーコントロールがブロックされない問題を修正 ( PR [#581](https://github.com/cwtickle/danoniplus/pull/581) ) <- :boom: [**v8.0.4**](Changelog-v8#v804-2019-09-23)
+- 🐞 譜面名未指定のときにリザルトコピー時のクレジットがundefinedになる問題を修正 ( PR [#583](https://github.com/cwtickle/danoniplus/pull/583) ) <- :boom: [**v8.2.0**](Changelog-v8#v820-2019-09-24)
 
 ## v10.5.3 ([2019-12-27](https://github.com/cwtickle/danoniplus/releases/tag/v10.5.3))
-- 🐞 ライフが0のとき、ライフ値が反映されない問題を修正 ( PR [#573](https://github.com/cwtickle/danoniplus/pull/573), [#576](https://github.com/cwtickle/danoniplus/pull/576) ) <- :boom: [**v10.5.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v10#v1050-2019-12-13)
+- 🐞 ライフが0のとき、ライフ値が反映されない問題を修正 ( PR [#573](https://github.com/cwtickle/danoniplus/pull/573), [#576](https://github.com/cwtickle/danoniplus/pull/576) ) <- :boom: [**v10.5.0**](Changelog-v10#v1050-2019-12-13)
 
 ## v10.5.2 ([2019-12-22](https://github.com/cwtickle/danoniplus/releases/tag/v10.5.2))
-- 🐞 結果画面（曲名）のid重複を修正 ( PR [#567](https://github.com/cwtickle/danoniplus/pull/567) ) <- :boom: [**v3.5.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v3#v350-2019-03-23)
-- 🐞 実装途中の未定義関数により、低速時エラーで止まる問題を修正 ( PR [#570](https://github.com/cwtickle/danoniplus/pull/570) ) <- :boom: [**v10.3.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v10#v1030-2019-12-01)
+- 🐞 結果画面（曲名）のid重複を修正 ( PR [#567](https://github.com/cwtickle/danoniplus/pull/567) ) <- :boom: [**v3.5.0**](Changelog-v3#v350-2019-03-23)
+- 🐞 実装途中の未定義関数により、低速時エラーで止まる問題を修正 ( PR [#570](https://github.com/cwtickle/danoniplus/pull/570) ) <- :boom: [**v10.3.0**](Changelog-v10#v1030-2019-12-01)
 
 ## v10.5.1 ([2019-12-14](https://github.com/cwtickle/danoniplus/releases/tag/v10.5.1))
 - 🛠️ fileでも起動可能なようにcrossorigin属性の付加条件を変更 ( PR [#564](https://github.com/cwtickle/danoniplus/pull/564) )
@@ -25,11 +25,11 @@
 - 🛠️ ファイル読込関係のコードを整理 ( PR [#560](https://github.com/cwtickle/danoniplus/pull/560) )
 - 🛠️ Localhostアクセス時にフレーム数を表示するように対応 ( PR [#561](https://github.com/cwtickle/danoniplus/pull/561) )
 - 🛠️ リザルト画面のカスタム関数の位置見直し ( PR [#557](https://github.com/cwtickle/danoniplus/pull/557) )
-- 🐞 ラベル重複を修正 ( PR [#557](https://github.com/cwtickle/danoniplus/pull/557) ) <- :boom: [**v7.5.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v7#v750-2019-07-29)
+- 🐞 ラベル重複を修正 ( PR [#557](https://github.com/cwtickle/danoniplus/pull/557) ) <- :boom: [**v7.5.0**](Changelog-v7#v750-2019-07-29)
 
 ## v10.4.1 ([2019-12-07](https://github.com/cwtickle/danoniplus/releases/tag/v10.4.1))
 - 🛠️ 重複記述部分のコードを整理 ( PR [#552](https://github.com/cwtickle/danoniplus/pull/552) )
-- 🐞 リザルト用ラベルの指定間違いを修正 ( PR [#553](https://github.com/cwtickle/danoniplus/pull/553) ) <- :boom: [**v10.4.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v10#v1040-2019-12-07)
+- 🐞 リザルト用ラベルの指定間違いを修正 ( PR [#553](https://github.com/cwtickle/danoniplus/pull/553) ) <- :boom: [**v10.4.0**](Changelog-v10#v1040-2019-12-07)
 
 ## v10.4.0 ([2019-12-07](https://github.com/cwtickle/danoniplus/releases/tag/v10.4.0))
 - ⭐️ 矢印のヒット部分を押したタイミングに応じて変わるように変更 ( PR [#547](https://github.com/cwtickle/danoniplus/pull/547) )
@@ -42,13 +42,13 @@
 - 🛠️ 重複記述部分のコードを整理 ( PR [#541](https://github.com/cwtickle/danoniplus/pull/541), [#542](https://github.com/cwtickle/danoniplus/pull/542), [#543](https://github.com/cwtickle/danoniplus/pull/543) )
 
 ## v10.2.4 ([2019-11-24](https://github.com/cwtickle/danoniplus/releases/tag/v10.2.4))
-- 🐞 譜面選択リストの長さ間違いを修正 ( PR [#539](https://github.com/cwtickle/danoniplus/pull/539) ) <- :boom: [**v10.2.1**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v10#v1021-2019-11-20)
+- 🐞 譜面選択リストの長さ間違いを修正 ( PR [#539](https://github.com/cwtickle/danoniplus/pull/539) ) <- :boom: [**v10.2.1**](Changelog-v10#v1021-2019-11-20)
 
 ## v10.2.3 ([2019-11-24](https://github.com/cwtickle/danoniplus/releases/tag/v10.2.3))
-- 🐞 ぃょぅがギコの画像になっている問題を修正 ( PR [#537](https://github.com/cwtickle/danoniplus/pull/537) ) <- :boom: [**v10.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v10#v1000-2019-11-04)
+- 🐞 ぃょぅがギコの画像になっている問題を修正 ( PR [#537](https://github.com/cwtickle/danoniplus/pull/537) ) <- :boom: [**v10.0.0**](Changelog-v10#v1000-2019-11-04)
 
 ## v10.2.2 ([2019-11-23](https://github.com/cwtickle/danoniplus/releases/tag/v10.2.2))
-- 🐞 15A, 15Bkey用のスクロール拡張設定誤りを修正 ( PR [#535](https://github.com/cwtickle/danoniplus/pull/535) ) <- :boom: [**v10.2.1**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v10#v1021-2019-11-20)
+- 🐞 15A, 15Bkey用のスクロール拡張設定誤りを修正 ( PR [#535](https://github.com/cwtickle/danoniplus/pull/535) ) <- :boom: [**v10.2.1**](Changelog-v10#v1021-2019-11-20)
 
 ## v10.2.1 ([2019-11-20](https://github.com/cwtickle/danoniplus/releases/tag/v10.2.1))
 - ⭐️ スクロール拡張（Cross / Split / Flat 他）に対応 ( PR [#530](https://github.com/cwtickle/danoniplus/pull/530) )
