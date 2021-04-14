@@ -14,14 +14,14 @@
 - 🐞 MacOS, iOS (Safari)においてWeb Audio APIが動作しない問題を修正 ( PR [#523](https://github.com/cwtickle/danoniplus/pull/523), [#525](https://github.com/cwtickle/danoniplus/pull/525), [#527](https://github.com/cwtickle/danoniplus/pull/527) ) <- :boom: **initial**
 
 ## v8.7.7 ([2019-10-14](https://github.com/cwtickle/danoniplus/releases/tag/v8.7.7))
-- 🐞 背景・マスクモーションでオールクリアが使用できない問題を修正 ( PR [#488](https://github.com/cwtickle/danoniplus/pull/488) ) <- :boom: [**v7.7.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v7#v770-2019-08-25)
+- 🐞 背景・マスクモーションでオールクリアが使用できない問題を修正 ( PR [#488](https://github.com/cwtickle/danoniplus/pull/488) ) <- :boom: [**v7.7.0**](Changelog-v7#v770-2019-08-25)
 
 ## v8.7.6 ([2019-10-13](https://github.com/cwtickle/danoniplus/releases/tag/v8.7.6))
-- 🐞 ダミーIDの譜面ヘッダー誤りを修正 ( PR [#483](https://github.com/cwtickle/danoniplus/pull/483) ) <- :boom: [**v6.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v6#v600-2019-06-22)
-- 🐞 ダミー矢印/フリーズアロー用カスタム関数が定義できない問題を修正 ( PR [#485](https://github.com/cwtickle/danoniplus/pull/485) ) <- :boom: [**v6.1.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v6#v610-2019-06-22)
+- 🐞 ダミーIDの譜面ヘッダー誤りを修正 ( PR [#483](https://github.com/cwtickle/danoniplus/pull/483) ) <- :boom: [**v6.0.0**](Changelog-v6#v600-2019-06-22)
+- 🐞 ダミー矢印/フリーズアロー用カスタム関数が定義できない問題を修正 ( PR [#485](https://github.com/cwtickle/danoniplus/pull/485) ) <- :boom: [**v6.1.0**](Changelog-v6#v610-2019-06-22)
 
 ## v8.7.4 ([2019-10-12](https://github.com/cwtickle/danoniplus/releases/tag/v8.7.4))
-- 🐞 低速時かつフリーズアロー開始判定時にPF判定が早まる問題を修正 ( PR [#481](https://github.com/cwtickle/danoniplus/pull/481) ) <- :boom: [**v5.7.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v5#v570-2019-06-01)
+- 🐞 低速時かつフリーズアロー開始判定時にPF判定が早まる問題を修正 ( PR [#481](https://github.com/cwtickle/danoniplus/pull/481) ) <- :boom: [**v5.7.0**](Changelog-v5#v570-2019-06-01)
 
 ----
 
@@ -29,10 +29,10 @@
 - 🐞 速度変化が同一フレームにあると正常に動作しなくなる不具合を修正 ( PR [#477](https://github.com/cwtickle/danoniplus/pull/477) ) <- :boom: **initial**
 
 ## v8.7.2 ([2019-10-06](https://github.com/cwtickle/danoniplus/releases/tag/v8.7.2))
-- 🐞 エスケープ文字の適用順序誤りを修正 ( PR [#472](https://github.com/cwtickle/danoniplus/pull/472), [#473](https://github.com/cwtickle/danoniplus/pull/473) ) <- :boom: [**v0.66.x**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v0#v066x-2018-11-16)
+- 🐞 エスケープ文字の適用順序誤りを修正 ( PR [#472](https://github.com/cwtickle/danoniplus/pull/472), [#473](https://github.com/cwtickle/danoniplus/pull/473) ) <- :boom: [**v0.66.x**](Changelog-v0#v066x-2018-11-16)
 
 ## v8.7.1 ([2019-10-05](https://github.com/cwtickle/danoniplus/releases/tag/v8.7.1))
-- 🐞 FPSが小数の場合にタイマーが作動しない問題を修正 ( PR [#470](https://github.com/cwtickle/danoniplus/pull/470) ) <- :boom: [**v8.6.3**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v8#v863-2019-10-02)
+- 🐞 FPSが小数の場合にタイマーが作動しない問題を修正 ( PR [#470](https://github.com/cwtickle/danoniplus/pull/470) ) <- :boom: [**v8.6.3**](Changelog-v8#v863-2019-10-02)
 
 ## v8.7.0 ([2019-10-03](https://github.com/cwtickle/danoniplus/releases/tag/v8.7.0))
 - ⭐️ ローカルストレージ（作品別）のキーからscoreIdを除去 ( PR [#467](https://github.com/cwtickle/danoniplus/pull/467) )
@@ -44,11 +44,11 @@
 - 🛠️ FPS値の変数化に対応 ( PR [#465](https://github.com/cwtickle/danoniplus/pull/465) )
 
 ## v8.6.2 ([2019-10-01](https://github.com/cwtickle/danoniplus/releases/tag/v8.6.2))
-- 🐞 譜面変更時にゲージ設定が初期値に設定されてしまう問題を修正 ( PR [#462](https://github.com/cwtickle/danoniplus/pull/462) ) <- :boom: [**v8.5.2**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v8#v852-2019-09-29)
+- 🐞 譜面変更時にゲージ設定が初期値に設定されてしまう問題を修正 ( PR [#462](https://github.com/cwtickle/danoniplus/pull/462) ) <- :boom: [**v8.5.2**](Changelog-v8#v852-2019-09-29)
 
 ## v8.6.1 ([2019-09-30](https://github.com/cwtickle/danoniplus/releases/tag/v8.6.1))
 - 🛠️ ファイル読込に失敗した場合のメッセージを追加 ( Issue [#458](https://github.com/cwtickle/danoniplus/pull/458), PR [#459](https://github.com/cwtickle/danoniplus/pull/459), [#460](https://github.com/cwtickle/danoniplus/pull/460) )
-- 🐞 エラーウィンドウが表示されない問題を修正 ( PR [#459](https://github.com/cwtickle/danoniplus/pull/459) ) <- :boom: [**v2.6.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v2#v260-2019-02-10)
+- 🐞 エラーウィンドウが表示されない問題を修正 ( PR [#459](https://github.com/cwtickle/danoniplus/pull/459) ) <- :boom: [**v2.6.0**](Changelog-v2#v260-2019-02-10)
 
 ## v8.6.0 ([2019-09-29](https://github.com/cwtickle/danoniplus/releases/tag/v8.6.0))
 - 🛠️ コード整理（本来booleanで定義すべき変数の型変更、定数化）( PR [#455](https://github.com/cwtickle/danoniplus/pull/455) )
@@ -56,7 +56,7 @@
 ## v8.5.2 ([2019-09-29](https://github.com/cwtickle/danoniplus/releases/tag/v8.5.2))
 - 🛠️ ゲージ設定周りのコード整理 ( PR [#453](https://github.com/cwtickle/danoniplus/pull/453) )
 - 🛠️ サンプルHTMLの見直し（HTML5の記述に対応していないブラウザに警告表示）( PR [#452](https://github.com/cwtickle/danoniplus/pull/452) )
-- 🐞 クエリで譜面番号が指定されていた場合に、初期速度が1譜面目の設定になる問題を修正 ( PR [#453](https://github.com/cwtickle/danoniplus/pull/453) ) <- :boom: [**v7.3.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v7#v730-2019-07-20)
+- 🐞 クエリで譜面番号が指定されていた場合に、初期速度が1譜面目の設定になる問題を修正 ( PR [#453](https://github.com/cwtickle/danoniplus/pull/453) ) <- :boom: [**v7.3.0**](Changelog-v7#v730-2019-07-20)
 
 ## v8.5.1 ([2019-09-28](https://github.com/cwtickle/danoniplus/releases/tag/v8.5.1))
 - 🛠️ 外部の譜面ファイル内の譜面データを一時クリアする条件を「譜面ファイル分割時」「譜面番号固定時」に限定するよう修正 ( PR [#450](https://github.com/cwtickle/danoniplus/pull/450) )
@@ -66,7 +66,7 @@
 - ⭐️ 譜面をファイル分割した場合に、譜面番号を常時固定するかどうかの設定を追加 ( PR [#447](https://github.com/cwtickle/danoniplus/pull/447) )
 - 🛠️ 譜面読込時に前回読込を行ったデータをクリアするよう変更 ( PR [#447](https://github.com/cwtickle/danoniplus/pull/447) )
 - 🛠️ 画像のプリロードを二重に行わないよう変更 ( PR [#447](https://github.com/cwtickle/danoniplus/pull/447) )
-- 🐞 クエリで譜面番号が指定されていた場合に、キー数が異なることがある問題を修正 ( PR [#447](https://github.com/cwtickle/danoniplus/pull/447) ) <- :boom: [**v7.7.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v7#v770-2019-08-25)
+- 🐞 クエリで譜面番号が指定されていた場合に、キー数が異なることがある問題を修正 ( PR [#447](https://github.com/cwtickle/danoniplus/pull/447) ) <- :boom: [**v7.7.0**](Changelog-v7#v770-2019-08-25)
 
 ## v8.4.0 ([2019-09-26](https://github.com/cwtickle/danoniplus/releases/tag/v8.4.0))
 - ⭐️ 譜面変更用のセレクターについて、キー別フィルターを追加 ( PR [#444](https://github.com/cwtickle/danoniplus/pull/444) )
@@ -89,7 +89,7 @@
 - 🐞 メイン画面で曲中リトライキーを連打した場合に譜面がずれることがある問題を修正 ( PR [#433](https://github.com/cwtickle/danoniplus/pull/433) ) <- :boom: **initial**
 
 ## v8.0.3 ([2019-09-22](https://github.com/cwtickle/danoniplus/releases/tag/v8.0.3))
-- 🐞 fadeFrameが譜面数に到達しない場合にプレイが止まる問題を修正 ( PR [#430](https://github.com/cwtickle/danoniplus/pull/430) ) <- :boom: [**v8.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v8#v800-2019-09-08)
+- 🐞 fadeFrameが譜面数に到達しない場合にプレイが止まる問題を修正 ( PR [#430](https://github.com/cwtickle/danoniplus/pull/430) ) <- :boom: [**v8.0.0**](Changelog-v8#v800-2019-09-08)
 
 ## v8.0.2 ([2019-09-16](https://github.com/cwtickle/danoniplus/releases/tag/v8.0.2))
 - 🐞 ゲームオーバー時の200ミリ秒遅延により、ハイスコア表示がおかしくなることがある問題を修正 ( PR [#428](https://github.com/cwtickle/danoniplus/pull/428) ) <- :boom: **initial**
