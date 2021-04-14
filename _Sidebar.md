@@ -30,8 +30,8 @@
 * [実行時エラー一覧](ErrorList) [:pencil:](ErrorList/_edit)
 
 ## Specification (for developers)<br>(仕様・開発者向け)
-* [ID一覧](idReferenceIndex) [:pencil:](idReferenceIndex/_edit)  
-* [オブジェクト一覧](objectReferenceIndex) [:pencil:](objectReferenceIndex/_edit)  
+* [ID一覧](IdReferenceIndex) [:pencil:](IdReferenceIndex/_edit)  
+* [オブジェクト一覧](ObjectReferenceIndex) [:pencil:](ObjectReferenceIndex/_edit)  
 * [オブジェクト構成・ボタン](DOM) [:pencil:](DOM/_edit)  
 * [カスタムjs(スキンjs)による処理割込み](AboutCustomJs) [:pencil:](AboutCustomJs/_edit)  
 * [ローカルストレージ仕様](LocalStorage) [:pencil:](LocalStorage/_edit)  
