@@ -9,22 +9,22 @@
 - 🐞 判定基準位置が1フレーム手前になっている問題を修正 ( PR [#318](https://github.com/cwtickle/danoniplus/pull/318), [#323](https://github.com/cwtickle/danoniplus/pull/323) ) <- :boom: **initial**
 
 ## v3.13.5 ([2019-05-26](https://github.com/cwtickle/danoniplus/releases/tag/v3.13.5))
-- 🐞 譜面ヘッダー：titlesizeを64以上に指定すると文字欠けが起こる問題を修正 ( PR [#308](https://github.com/cwtickle/danoniplus/pull/308) ) <- :boom: [**v3.5.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v3#v350-2019-03-23)
+- 🐞 譜面ヘッダー：titlesizeを64以上に指定すると文字欠けが起こる問題を修正 ( PR [#308](https://github.com/cwtickle/danoniplus/pull/308) ) <- :boom: [**v3.5.0**](Changelog-v3#v350-2019-03-23)
 
 ## v3.13.4 ([2019-05-21](https://github.com/cwtickle/danoniplus/releases/tag/v3.13.4))
-- 🐞 back_dataのフレーム数が小さすぎる場合に画面が止まる問題を修正 ( PR [#305](https://github.com/cwtickle/danoniplus/pull/305) ) <- :boom: [**v2.4.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v2#v240-2019-02-08) 
+- 🐞 back_dataのフレーム数が小さすぎる場合に画面が止まる問題を修正 ( PR [#305](https://github.com/cwtickle/danoniplus/pull/305) ) <- :boom: [**v2.4.0**](Changelog-v2#v240-2019-02-08) 
 
 ## v3.13.3 ([2019-05-11](https://github.com/cwtickle/danoniplus/releases/tag/v3.13.3))
-- 🐞 ライフ回復・ダメージ量計算でフリーズアローのカウントが間違っていたのを修正 ( PR [#284](https://github.com/cwtickle/danoniplus/pull/284) ) <- :boom: [**v0.72.x**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v0#v072x-2018-11-20)
+- 🐞 ライフ回復・ダメージ量計算でフリーズアローのカウントが間違っていたのを修正 ( PR [#284](https://github.com/cwtickle/danoniplus/pull/284) ) <- :boom: [**v0.72.x**](Changelog-v0#v072x-2018-11-20)
 
 ## v3.13.2 ([2019-04-27](https://github.com/cwtickle/danoniplus/releases/tag/v3.13.2))
 - 🛠️ back_dataでX/Y座標の整数値制限を緩和（小数が使えるように）( PR [#254](https://github.com/cwtickle/danoniplus/pull/254) ) 
-- 🐞 back_dataでOpacityが機能していない問題を修正 ( PR [#254](https://github.com/cwtickle/danoniplus/pull/254) ) <- :boom: [**v0.65.x**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v0#v065x-2018-11-16)
+- 🐞 back_dataでOpacityが機能していない問題を修正 ( PR [#254](https://github.com/cwtickle/danoniplus/pull/254) ) <- :boom: [**v0.65.x**](Changelog-v0#v065x-2018-11-16)
 
 ----
 
 ## v3.13.1 ([2019-04-21](https://github.com/cwtickle/danoniplus/releases/tag/v3.13.1))
-- 🐞 startFrameが指定されないときにプレイ画面で止まる問題を修正 ( PR [#250](https://github.com/cwtickle/danoniplus/pull/250) ) <- :boom: [**v3.11.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v3#v3110-2019-04-17)
+- 🐞 startFrameが指定されないときにプレイ画面で止まる問題を修正 ( PR [#250](https://github.com/cwtickle/danoniplus/pull/250) ) <- :boom: [**v3.11.0**](Changelog-v3#v3110-2019-04-17)
 
 ## v3.13.0 ([2019-04-21](https://github.com/cwtickle/danoniplus/releases/tag/v3.13.0))
 - 🛠️ ColorTypeがDefault以外の場合、Display:ColorをOFFにするよう修正 ( PR [#247](https://github.com/cwtickle/danoniplus/pull/247) )
@@ -34,7 +34,7 @@
 共通デフォルト色を指定できるように変更 (ColorTypeの追加) ( PR [#245](https://github.com/cwtickle/danoniplus/pull/245) )
 
 ## v3.11.1 ([2019-04-17](https://github.com/cwtickle/danoniplus/releases/tag/v3.11.1))
-- 🐞 画像ファイル読込(preloadImages)時にjsエラーになる問題を修正 ( PR [#244](https://github.com/cwtickle/danoniplus/pull/244) ) <- :boom: [**v0.67.x**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v0#v067x-2018-11-17)
+- 🐞 画像ファイル読込(preloadImages)時にjsエラーになる問題を修正 ( PR [#244](https://github.com/cwtickle/danoniplus/pull/244) ) <- :boom: [**v0.67.x**](Changelog-v0#v067x-2018-11-17)
 
 ## v3.11.0 ([2019-04-17](https://github.com/cwtickle/danoniplus/releases/tag/v3.11.0))
 - ⭐️ 全ての矢印を判定させていれば、フェードイン位置によらずクリアと見做すように変更 ( PR [#242](https://github.com/cwtickle/danoniplus/pull/242) ) 
@@ -77,13 +77,13 @@
 - ⭐️ 曲名のグラデーション対応 ( PR [#223](https://github.com/cwtickle/danoniplus/pull/223) )
 
 ## v3.1.4 ([2019-03-01](https://github.com/cwtickle/danoniplus/releases/tag/v3.1.4))
-- 🐞 追加キー定義でシャッフルグループが正しく読み込めない問題の修正 ( PR [#222](https://github.com/cwtickle/danoniplus/pull/222) ) <- :boom: [**v3.1.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v3#v310-2019-02-26)
+- 🐞 追加キー定義でシャッフルグループが正しく読み込めない問題の修正 ( PR [#222](https://github.com/cwtickle/danoniplus/pull/222) ) <- :boom: [**v3.1.0**](Changelog-v3#v310-2019-02-26)
 
 ## v3.1.3 ([2019-02-27](https://github.com/cwtickle/danoniplus/releases/tag/v3.1.3))
-- 🐞 不正な歌詞データで画面が止まる不具合を修正 ( PR [#219](https://github.com/cwtickle/danoniplus/pull/219) ) <- :boom: [**v0.65.x**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v0#v065x-2018-11-16)
+- 🐞 不正な歌詞データで画面が止まる不具合を修正 ( PR [#219](https://github.com/cwtickle/danoniplus/pull/219) ) <- :boom: [**v0.65.x**](Changelog-v0#v065x-2018-11-16)
 
 ## v3.1.2 ([2019-02-26](https://github.com/cwtickle/danoniplus/releases/tag/v3.1.2))
-- 🐞 ローディング100%で数秒止まる問題の修正 ( PR [#217](https://github.com/cwtickle/danoniplus/pull/217) ) <- :boom: [**v2.9.2**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v2#v292-2019-02-25)
+- 🐞 ローディング100%で数秒止まる問題の修正 ( PR [#217](https://github.com/cwtickle/danoniplus/pull/217) ) <- :boom: [**v2.9.2**](Changelog-v2#v292-2019-02-25)
 
 ## v3.1.1 ([2019-02-26](https://github.com/cwtickle/danoniplus/releases/tag/v3.1.1))
 - 🛠️ Gaugeに対して製作者側で設定可否を指定できるように変更 ( PR [#212](https://github.com/cwtickle/danoniplus/pull/212) , [#216](https://github.com/cwtickle/danoniplus/pull/216) )
