@@ -14,16 +14,16 @@
 - 🐞 MacOS, iOS (Safari)においてWeb Audio APIが動作しない問題を修正 ( PR [#523](https://github.com/cwtickle/danoniplus/pull/523), [#525](https://github.com/cwtickle/danoniplus/pull/525), [#527](https://github.com/cwtickle/danoniplus/pull/527) ) <- :boom: **initial**
 
 ## v5.12.14 ([2019-10-12](https://github.com/cwtickle/danoniplus/releases/tag/v5.12.14))
-- 🐞 低速時かつフリーズアロー開始判定時にPF判定が早まる問題を修正 ( PR [#481](https://github.com/cwtickle/danoniplus/pull/481) ) <- :boom: [**v5.7.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v5#v570-2019-06-01)
+- 🐞 低速時かつフリーズアロー開始判定時にPF判定が早まる問題を修正 ( PR [#481](https://github.com/cwtickle/danoniplus/pull/481) ) <- :boom: [**v5.7.0**](Changelog-v5#v570-2019-06-01)
 
 ## v5.12.13 ([2019-10-08](https://github.com/cwtickle/danoniplus/releases/tag/v5.12.13))
 - 🐞 速度変化が同一フレームにあると正常に動作しなくなる不具合を修正 ( PR [#477](https://github.com/cwtickle/danoniplus/pull/477) ) <- :boom: **initial**
 
 ## v5.12.12 ([2019-10-06](https://github.com/cwtickle/danoniplus/releases/tag/v5.12.12))
-- 🐞 エスケープ文字の適用順序誤りを修正 ( PR [#472](https://github.com/cwtickle/danoniplus/pull/472), [#473](https://github.com/cwtickle/danoniplus/pull/473) ) <- :boom: [**v0.66.x**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v0#v066x-2018-11-16)
+- 🐞 エスケープ文字の適用順序誤りを修正 ( PR [#472](https://github.com/cwtickle/danoniplus/pull/472), [#473](https://github.com/cwtickle/danoniplus/pull/473) ) <- :boom: [**v0.66.x**](Changelog-v0#v066x-2018-11-16)
 
 ## v5.12.11 ([2019-09-30](https://github.com/cwtickle/danoniplus/releases/tag/v5.12.11))
-- 🐞 エラーウィンドウが表示されない問題を修正 ( PR [#459](https://github.com/cwtickle/danoniplus/pull/459) ) <- :boom: [**v2.6.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v2#v260-2019-02-10)
+- 🐞 エラーウィンドウが表示されない問題を修正 ( PR [#459](https://github.com/cwtickle/danoniplus/pull/459) ) <- :boom: [**v2.6.0**](Changelog-v2#v260-2019-02-10)
 
 ## v5.12.10 ([2019-09-23](https://github.com/cwtickle/danoniplus/releases/tag/v5.12.10))
 - 🐞 ロード画面でEnterを押すと複数回ロードが発生する問題を修正 ( PR [#432](https://github.com/cwtickle/danoniplus/pull/432) ) <- :boom: **initial**
@@ -36,20 +36,20 @@
 - 🐞 速度変化が補正込みで負のフレームにあるときの不具合を修正 ( PR [#426](https://github.com/cwtickle/danoniplus/pull/426) ) <- :boom: **initial**
 
 ## v5.12.7 ([2019-08-03](https://github.com/cwtickle/danoniplus/releases/tag/v5.12.7))
-- 🐞 back_data, mask_dataで0フレームが指定された場合に動作しないことがある問題を修正 ( PR [#388](https://github.com/cwtickle/danoniplus/pull/388) ) <- :boom: [**v4.2.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v4#v420-2019-04-30), [**v0.65.x**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v0#v065x-2018-11-16)
+- 🐞 back_data, mask_dataで0フレームが指定された場合に動作しないことがある問題を修正 ( PR [#388](https://github.com/cwtickle/danoniplus/pull/388) ) <- :boom: [**v4.2.0**](Changelog-v4#v420-2019-04-30), [**v0.65.x**](Changelog-v0#v065x-2018-11-16)
 
 ## v5.12.6 ([2019-07-21](https://github.com/cwtickle/danoniplus/releases/tag/v5.12.6))
-- 🐞 リザルト画面で、フェードアウト中にTitleBack/Retryするとフェードアウト状態が引き継がれてしまう問題を修正 ( PR [#384](https://github.com/cwtickle/danoniplus/pull/384) ) <- :boom: [**v0.68.x**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v0#v068x-2018-11-17)
+- 🐞 リザルト画面で、フェードアウト中にTitleBack/Retryするとフェードアウト状態が引き継がれてしまう問題を修正 ( PR [#384](https://github.com/cwtickle/danoniplus/pull/384) ) <- :boom: [**v0.68.x**](Changelog-v0#v068x-2018-11-17)
 
 ## v5.12.5 ([2019-07-08](https://github.com/cwtickle/danoniplus/releases/tag/v5.12.5))
-- 🐞 変更したキーコンフィグ内容が反映されないことがある問題を修正 ( PR [#365](https://github.com/cwtickle/danoniplus/pull/365) ) <- :boom: [**v4.6.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v4#v460-2019-05-03)
+- 🐞 変更したキーコンフィグ内容が反映されないことがある問題を修正 ( PR [#365](https://github.com/cwtickle/danoniplus/pull/365) ) <- :boom: [**v4.6.0**](Changelog-v4#v460-2019-05-03)
 
 ## v5.12.4 ([2019-07-06](https://github.com/cwtickle/danoniplus/releases/tag/v5.12.4))
 - 🐞 フェードイン時に個別加速が掛からない問題を修正 ( PR [#363](https://github.com/cwtickle/danoniplus/pull/363) ) <- :boom: **initial**
 
 ## v5.12.3 ([2019-06-26](https://github.com/cwtickle/danoniplus/releases/tag/v5.12.3))
-- 🐞 通常キー（キーコンフィグ保存済み）が1譜面目、独自キーが2譜面目の場合に譜面の読み込みやキーコンフィグの設定ができない問題を修正 ( PR [#355](https://github.com/cwtickle/danoniplus/pull/355) ) <- :boom: [**v4.6.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v4#v460-2019-05-03)
-- 🐞 `danoni_setting.js` の `g_presetGaugeCustom` において0が指定できない問題を修正 ( PR [#355](https://github.com/cwtickle/danoniplus/pull/355) ) <- :boom: [**v4.6.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v4#v460-2019-05-03)
+- 🐞 通常キー（キーコンフィグ保存済み）が1譜面目、独自キーが2譜面目の場合に譜面の読み込みやキーコンフィグの設定ができない問題を修正 ( PR [#355](https://github.com/cwtickle/danoniplus/pull/355) ) <- :boom: [**v4.6.0**](Changelog-v4#v460-2019-05-03)
+- 🐞 `danoni_setting.js` の `g_presetGaugeCustom` において0が指定できない問題を修正 ( PR [#355](https://github.com/cwtickle/danoniplus/pull/355) ) <- :boom: [**v4.6.0**](Changelog-v4#v460-2019-05-03)
 
 ----
 
@@ -58,7 +58,7 @@
 
 ## v5.12.1 ([2019-06-17](https://github.com/cwtickle/danoniplus/releases/tag/v5.12.1))
 - 🛠️ フリーズアローの枠外判定の修正・見直し（条件により止まってしまう問題の修正）( PR [#341](https://github.com/cwtickle/danoniplus/pull/341) )
-- 🐞 矢印の内側を塗りつぶす機能 ( PR [#340](https://github.com/cwtickle/danoniplus/pull/340) ) で、全体色変化時に矢印内側を含む全体が塗りつぶされる問題を修正 ( PR [#341](https://github.com/cwtickle/danoniplus/pull/341) ) <- :boom: [**v5.12.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v5#v5120-2019-06-14)
+- 🐞 矢印の内側を塗りつぶす機能 ( PR [#340](https://github.com/cwtickle/danoniplus/pull/340) ) で、全体色変化時に矢印内側を含む全体が塗りつぶされる問題を修正 ( PR [#341](https://github.com/cwtickle/danoniplus/pull/341) ) <- :boom: [**v5.12.0**](Changelog-v5#v5120-2019-06-14)
 
 ## v5.12.0 ([2019-06-14](https://github.com/cwtickle/danoniplus/releases/tag/v5.12.0))
 - ⭐️ 通常矢印の内側を塗りつぶす機能を追加 ( PR [#339](https://github.com/cwtickle/danoniplus/pull/339), [#340](https://github.com/cwtickle/danoniplus/pull/340) )
@@ -94,7 +94,7 @@
 - 🐞 判定基準位置が1フレーム手前になっている問題を修正 ( PR [#318](https://github.com/cwtickle/danoniplus/pull/318), [#323](https://github.com/cwtickle/danoniplus/pull/323) ) <- :boom: **initial**
 
 ## v5.6.1 ([2019-05-27](https://github.com/cwtickle/danoniplus/releases/tag/v5.6.1))
-- 🐞 譜面変更ボタン(setDifficulty)のカスタム関数で条件により通過できない不具合を修正 ( PR [#317](https://github.com/cwtickle/danoniplus/pull/317) ) <- :boom: [**v5.6.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v5#v560-2019-05-26)
+- 🐞 譜面変更ボタン(setDifficulty)のカスタム関数で条件により通過できない不具合を修正 ( PR [#317](https://github.com/cwtickle/danoniplus/pull/317) ) <- :boom: [**v5.6.0**](Changelog-v5#v560-2019-05-26)
 
 ## v5.6.0 ([2019-05-26](https://github.com/cwtickle/danoniplus/releases/tag/v5.6.0))
 - ⭐️ 歌詞フェードイン・アウトの時間の可変対応 ( PR [#315](https://github.com/cwtickle/danoniplus/pull/315) )
@@ -108,34 +108,34 @@
 - 🛠️ 曲名タイトルのline-heightの指定値が小さい場合に文字欠けする問題を修正 ( PR [#309](https://github.com/cwtickle/danoniplus/pull/309) )
 
 ## v5.2.2 ([2019-05-26](https://github.com/cwtickle/danoniplus/releases/tag/v5.2.2))
-- 🐞 譜面ヘッダー：titlesizeを64以上に指定すると文字欠けが起こる問題を修正 ( PR [#308](https://github.com/cwtickle/danoniplus/pull/308) ) <- :boom: [**v3.5.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v3#v350-2019-03-23)
+- 🐞 譜面ヘッダー：titlesizeを64以上に指定すると文字欠けが起こる問題を修正 ( PR [#308](https://github.com/cwtickle/danoniplus/pull/308) ) <- :boom: [**v3.5.0**](Changelog-v3#v350-2019-03-23)
 
 ## v5.2.1 ([2019-05-21](https://github.com/cwtickle/danoniplus/releases/tag/v5.2.1))
-- 🐞 back_data, mask_dataのフレーム数が小さすぎる場合に画面が止まる問題を修正 ( PR [#305](https://github.com/cwtickle/danoniplus/pull/305) ) <- :boom: [**v2.4.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v2#v240-2019-02-08) 
-- 🐞 既存キーの譜面から特殊キーへ移るときにリバースの設定がリセットされない問題を修正 ( PR [#305](https://github.com/cwtickle/danoniplus/pull/305) ) <- :boom: [**v4.6.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v4#v460-2019-05-03)
+- 🐞 back_data, mask_dataのフレーム数が小さすぎる場合に画面が止まる問題を修正 ( PR [#305](https://github.com/cwtickle/danoniplus/pull/305) ) <- :boom: [**v2.4.0**](Changelog-v2#v240-2019-02-08) 
+- 🐞 既存キーの譜面から特殊キーへ移るときにリバースの設定がリセットされない問題を修正 ( PR [#305](https://github.com/cwtickle/danoniplus/pull/305) ) <- :boom: [**v4.6.0**](Changelog-v4#v460-2019-05-03)
 
 ## v5.2.0 ([2019-05-20](https://github.com/cwtickle/danoniplus/releases/tag/v5.2.0))
 - ⭐️ 縦方向のスケーリングに対応 ( PR [#301](https://github.com/cwtickle/danoniplus/pull/301) )  
 - ⭐️ 最低・最高速度を譜面ヘッダーから設定できるように変更 ( PR [#302](https://github.com/cwtickle/danoniplus/pull/302), issue [#300](https://github.com/cwtickle/danoniplus/pull/300) ) 
-- 🐞 初期倍速が速度配列に存在しない場合に速度がundefinedとなる問題を修正 ( PR [#302](https://github.com/cwtickle/danoniplus/pull/302) ) <- :boom: [**v5.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v5#v500-2019-05-16)
+- 🐞 初期倍速が速度配列に存在しない場合に速度がundefinedとなる問題を修正 ( PR [#302](https://github.com/cwtickle/danoniplus/pull/302) ) <- :boom: [**v5.0.0**](Changelog-v5#v500-2019-05-16)
 
 ## v5.1.1 ([2019-05-19](https://github.com/cwtickle/danoniplus/releases/tag/v5.1.1))
-- 🐞 LocalStorageが設定されていないキーのときにReverseが初期化されない問題を修正 ( PR [#299](https://github.com/cwtickle/danoniplus/pull/299) ) <- :boom: [**v4.6.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v4#v460-2019-05-03)
+- 🐞 LocalStorageが設定されていないキーのときにReverseが初期化されない問題を修正 ( PR [#299](https://github.com/cwtickle/danoniplus/pull/299) ) <- :boom: [**v4.6.0**](Changelog-v4#v460-2019-05-03)
 
 ## v5.1.0 ([2019-05-18](https://github.com/cwtickle/danoniplus/releases/tag/v5.1.0))
 - ⭐️ タイトル（デフォルト）の行別グラデーションに対応 ( PR [#297](https://github.com/cwtickle/danoniplus/pull/297) ) 
 - ⭐️ 譜面ヘッダー「titlegrd」について、他の譜面ヘッダーと同様に「0x」「#」始まり両方のカラーコードに対応 ( PR [#297](https://github.com/cwtickle/danoniplus/pull/297) ) 
 
 ## v5.0.3 ([2019-05-18](https://github.com/cwtickle/danoniplus/releases/tag/v5.0.3))
-- 🐞 LocalStorageのリバース設定が元に戻ってしまう問題を修正 ( PR [#296](https://github.com/cwtickle/danoniplus/pull/296) ) <- :boom: [**v5.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v5#v500-2019-05-16)
+- 🐞 LocalStorageのリバース設定が元に戻ってしまう問題を修正 ( PR [#296](https://github.com/cwtickle/danoniplus/pull/296) ) <- :boom: [**v5.0.0**](Changelog-v5#v500-2019-05-16)
 
 ## v5.0.2 ([2019-05-17](https://github.com/cwtickle/danoniplus/releases/tag/v5.0.2))
-- 🐞 特殊キーが既存キーと同一の場合に、設定画面で止まる問題を修正 ( PR [#295](https://github.com/cwtickle/danoniplus/pull/295) ) <- :boom: [**v4.6.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v4#v460-2019-05-03) 
+- 🐞 特殊キーが既存キーと同一の場合に、設定画面で止まる問題を修正 ( PR [#295](https://github.com/cwtickle/danoniplus/pull/295) ) <- :boom: [**v4.6.0**](Changelog-v4#v460-2019-05-03) 
 
 ## v5.0.1 ([2019-05-17](https://github.com/cwtickle/danoniplus/releases/tag/v5.0.1))
 - 🛠️ 音量設定の 0.25% を廃止
-- 🐞 設定画面のゲージ設定において、カーソルを動かすと詳細表示が1つずつずれる問題を修正 ( PR [#294](https://github.com/cwtickle/danoniplus/pull/294) , Issue [#293](https://github.com/cwtickle/danoniplus/pull/293) ) <- :boom: [**v5.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v5#v500-2019-05-16) 
-- 🐞 音量設定のカーソル方向が逆になっていた問題を修正 ( PR [#294](https://github.com/cwtickle/danoniplus/pull/294) ) <- :boom: [**v5.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v5#v500-2019-05-16) 
+- 🐞 設定画面のゲージ設定において、カーソルを動かすと詳細表示が1つずつずれる問題を修正 ( PR [#294](https://github.com/cwtickle/danoniplus/pull/294) , Issue [#293](https://github.com/cwtickle/danoniplus/pull/293) ) <- :boom: [**v5.0.0**](Changelog-v5#v500-2019-05-16) 
+- 🐞 音量設定のカーソル方向が逆になっていた問題を修正 ( PR [#294](https://github.com/cwtickle/danoniplus/pull/294) ) <- :boom: [**v5.0.0**](Changelog-v5#v500-2019-05-16) 
 
 ## v5.0.0 ([2019-05-16](https://github.com/cwtickle/danoniplus/releases/tag/v5.0.0))
 - 🛠️ 設定画面のスクリプトを整理 ( PR [#291](https://github.com/cwtickle/danoniplus/pull/291) ) 
