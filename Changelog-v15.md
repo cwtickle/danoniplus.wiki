@@ -6,15 +6,15 @@
 - [更新を終了したバージョンの不具合情報#v15](DeprecatedVersionBugs#v15) を参照
 
 ## v15.7.5 ([2020-10-16](https://github.com/cwtickle/danoniplus/releases/tag/v15.7.5))
-- 🐞 矢印塗りつぶし有、ステップゾーンをOFFにした場合に矢印塗りつぶし部分が残る問題を修正 ( PR [#866](https://github.com/cwtickle/danoniplus/pull/866) ) <- :boom: [**v5.12.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v5#v5120-2019-06-14)
+- 🐞 矢印塗りつぶし有、ステップゾーンをOFFにした場合に矢印塗りつぶし部分が残る問題を修正 ( PR [#866](https://github.com/cwtickle/danoniplus/pull/866) ) <- :boom: [**v5.12.0**](Changelog-v5#v5120-2019-06-14)
 
 ## v15.7.4 ([2020-10-09](https://github.com/cwtickle/danoniplus/releases/tag/v15.7.4))
-- 🐞 tuningのみ指定があった場合に制作者リンクが出ない問題を修正 ( PR [#850](https://github.com/cwtickle/danoniplus/pull/850) ) <- :boom: [**v3.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v3#v300-2019-02-25)
-- 🐞 ツール値出力時、時間表示がおかしくなることがある問題を修正 ( PR [#858](https://github.com/cwtickle/danoniplus/pull/858) ) <- :boom: [**v12.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v12#v1200-2020-02-09) <- [**v2.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v2#v200-2019-01-18)
+- 🐞 tuningのみ指定があった場合に制作者リンクが出ない問題を修正 ( PR [#850](https://github.com/cwtickle/danoniplus/pull/850) ) <- :boom: [**v3.0.0**](Changelog-v3#v300-2019-02-25)
+- 🐞 ツール値出力時、時間表示がおかしくなることがある問題を修正 ( PR [#858](https://github.com/cwtickle/danoniplus/pull/858) ) <- :boom: [**v12.0.0**](Changelog-v12#v1200-2020-02-09) <- [**v2.0.0**](Changelog-v2#v200-2019-01-18)
 
 ## v15.7.2 ([2020-08-24](https://github.com/cwtickle/danoniplus/releases/tag/v15.7.2))
-- 🐞 リトライ時に稀に早回しになる不具合を修正、キーリピートを無効化 ( PR [#810](https://github.com/cwtickle/danoniplus/pull/810) ) <- :boom: [**v4.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v4#v400-2019-04-25)
-- 🐞 キー変換処理が抜けていた部分を修正 ( PR [#811](https://github.com/cwtickle/danoniplus/pull/811) ) <- :boom: [**v11.2.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v11#v1120-2020-01-04)
+- 🐞 リトライ時に稀に早回しになる不具合を修正、キーリピートを無効化 ( PR [#810](https://github.com/cwtickle/danoniplus/pull/810) ) <- :boom: [**v4.0.0**](Changelog-v4#v400-2019-04-25)
+- 🐞 キー変換処理が抜けていた部分を修正 ( PR [#811](https://github.com/cwtickle/danoniplus/pull/811) ) <- :boom: [**v11.2.0**](Changelog-v11#v1120-2020-01-04)
 
 ## v15.7.1 ([2020-08-22](https://github.com/cwtickle/danoniplus/releases/tag/v15.7.1))
 - 🛠️ Applicationキーがキーコンフィグ画面、メイン画面で反応しないよう変更 ( PR [#806](https://github.com/cwtickle/danoniplus/pull/806) )
@@ -41,14 +41,14 @@
 
 ## v15.3.0 ([2020-06-27](https://github.com/cwtickle/danoniplus/releases/tag/v15.3.0))
 - ⭐ Reverse時に条件付きで歌詞を上下逆の位置に表示するよう変更 ( Issue [#747](https://github.com/cwtickle/danoniplus/pull/747), PR [#752](https://github.com/cwtickle/danoniplus/pull/752) )
-- 🐞 カスタムゲージ使用時にクリア失敗時のリザルトモーションが使用できない問題を修正 ( Issue [#749](https://github.com/cwtickle/danoniplus/pull/749), PR [#751](https://github.com/cwtickle/danoniplus/pull/751) ) <- :boom: [**v9.4.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v9#v940-2019-10-20)
-- 🐞 主要画像をpngに設定したときの参照誤りを修正 ( Issue [#746](https://github.com/cwtickle/danoniplus/pull/746), PR [#750](https://github.com/cwtickle/danoniplus/pull/750) ) <- :boom: [**v15.1.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v15#v1510-2020-05-21)
+- 🐞 カスタムゲージ使用時にクリア失敗時のリザルトモーションが使用できない問題を修正 ( Issue [#749](https://github.com/cwtickle/danoniplus/pull/749), PR [#751](https://github.com/cwtickle/danoniplus/pull/751) ) <- :boom: [**v9.4.0**](Changelog-v9#v940-2019-10-20)
+- 🐞 主要画像をpngに設定したときの参照誤りを修正 ( Issue [#746](https://github.com/cwtickle/danoniplus/pull/746), PR [#750](https://github.com/cwtickle/danoniplus/pull/750) ) <- :boom: [**v15.1.0**](Changelog-v15#v1510-2020-05-21)
 
 ## v15.2.2 ([2020-06-21](https://github.com/cwtickle/danoniplus/releases/tag/v15.2.2))
 - 🛠️ プレイ中に他のキーイベントが呼ばれないようにするよう変更 ( PR [#741](https://github.com/cwtickle/danoniplus/pull/741) )
 
 ## v15.2.1 ([2020-06-18](https://github.com/cwtickle/danoniplus/releases/tag/v15.2.1))
-- 🐞 通常キーであらかじめデフォルトセットされているキーコンフィグパターンと異なるキーを割り当てた際、初回保存時のみそのキーがリセットされる問題を修正 ( PR [#738](https://github.com/cwtickle/danoniplus/pull/738) ) <- :boom: [**v6.6.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v6#v660-2019-07-08)
+- 🐞 通常キーであらかじめデフォルトセットされているキーコンフィグパターンと異なるキーを割り当てた際、初回保存時のみそのキーがリセットされる問題を修正 ( PR [#738](https://github.com/cwtickle/danoniplus/pull/738) ) <- :boom: [**v6.6.0**](Changelog-v6#v660-2019-07-08)
 
 ## v15.2.0 ([2020-06-13](https://github.com/cwtickle/danoniplus/releases/tag/v15.2.0))
 - ⭐ 作品コメント文をタイトル画面に表示する機能を実装 ( PR [#734](https://github.com/cwtickle/danoniplus/pull/734) )
@@ -58,13 +58,13 @@
 - ⭐ 曲名・アーティスト名表示の動的設定機能を実装 ( PR [#735](https://github.com/cwtickle/danoniplus/pull/735) )
 
 ## v15.1.3 ([2020-05-26](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.3))
-- 🐞 フリーズアローヒット時の矢印色が変化しない問題を修正 ( PR [#731](https://github.com/cwtickle/danoniplus/pull/731) ) <- :boom: [**v15.1.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v15#v1510-2020-05-21)
+- 🐞 フリーズアローヒット時の矢印色が変化しない問題を修正 ( PR [#731](https://github.com/cwtickle/danoniplus/pull/731) ) <- :boom: [**v15.1.0**](Changelog-v15#v1510-2020-05-21)
 
 ## v15.1.2 ([2020-05-24](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.2))
-- 🐞 特殊キーの後に通常キーの譜面があると譜面選択できない問題を修正 ( PR [#729](https://github.com/cwtickle/danoniplus/pull/729) ) <- :boom: [**v4.6.2**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v4#v462-2019-05-04)
+- 🐞 特殊キーの後に通常キーの譜面があると譜面選択できない問題を修正 ( PR [#729](https://github.com/cwtickle/danoniplus/pull/729) ) <- :boom: [**v4.6.2**](Changelog-v4#v462-2019-05-04)
 
 ## v15.1.1 ([2020-05-23](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.1))
-- 🐞 MaxComboが初期化されない問題を修正 ( PR [#727](https://github.com/cwtickle/danoniplus/pull/727) ) <- :boom: [**v15.1.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v15#v1510-2020-05-21)
+- 🐞 MaxComboが初期化されない問題を修正 ( PR [#727](https://github.com/cwtickle/danoniplus/pull/727) ) <- :boom: [**v15.1.0**](Changelog-v15#v1510-2020-05-21)
 
 ## v15.1.0 ([2020-05-21](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.0))
 - ⭐ 譜面効果データでフレーム・深度等に数式が使えるよう変更 ( PR [#718](https://github.com/cwtickle/danoniplus/pull/718), [#720](https://github.com/cwtickle/danoniplus/pull/720) )
@@ -74,7 +74,7 @@
 - 🛠️ タイトル文字のサイズを見直し ( PR [#725](https://github.com/cwtickle/danoniplus/pull/725) )
 
 ## v15.0.1 ([2020-05-17](https://github.com/cwtickle/danoniplus/releases/tag/v15.0.1))
-- 🐞 フリーズアロー始点判定有効時の矢印分がライフ増減値に反映されない問題を修正 ( PR [#716](https://github.com/cwtickle/danoniplus/pull/716) ) <- :boom: [**v15.0.0**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v15#v1500-2020-05-13)
+- 🐞 フリーズアロー始点判定有効時の矢印分がライフ増減値に反映されない問題を修正 ( PR [#716](https://github.com/cwtickle/danoniplus/pull/716) ) <- :boom: [**v15.0.0**](Changelog-v15#v1500-2020-05-13)
 
 ## v15.0.0 ([2020-05-13](https://github.com/cwtickle/danoniplus/releases/tag/v15.0.0))
 - ⭐ AutoPlay設定に対して一部キーをアシストする設定を追加 ( Issue [#662](https://github.com/cwtickle/danoniplus/pull/662), PR [#705](https://github.com/cwtickle/danoniplus/pull/705) )
