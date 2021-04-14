@@ -19,4 +19,4 @@ Ready表示を遅延させるフレーム数を指定します。デフォルト
 
 |Version|変更内容|
 |----|----|
-|[v9.3.0](../releases/tag/v9.3.0)|初回実装|
+|[v9.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v9.3.0)|初回実装|

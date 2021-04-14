@@ -53,5 +53,5 @@ const g_presetFrzColors = true;
 
 |Version|変更内容|
 |----|----|
-|[v13.3.1](../releases/tag/v13.3.1)|・フリーズアロー色(frzColor)の補完ルールを一部変更|
-|[v13.1.1](../releases/tag/v13.1.1)|・初回実装|
+|[v13.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v13.3.1)|・フリーズアロー色(frzColor)の補完ルールを一部変更|
+|[v13.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v13.1.1)|・初回実装|

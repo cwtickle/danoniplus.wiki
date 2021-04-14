@@ -36,7 +36,7 @@ const g_btnPatterns = {
 
 |Version|変更内容|
 |----|----|
-|[v21.2.0](../releases/tag/v21.2.0)|・Display画面にSave切替ボタンを追加|
-|[v21.0.0](../releases/tag/v21.0.0)|・譜面セレクター表示時のプロパティを追加|
-|[v20.4.0](../releases/tag/v20.4.0)|・loadingIos項目を追加(iOS系専用開始待ち画面)|
-|[v19.5.0](../releases/tag/v19.5.0)|・初回実装|
+|[v21.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.2.0)|・Display画面にSave切替ボタンを追加|
+|[v21.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.0.0)|・譜面セレクター表示時のプロパティを追加|
+|[v20.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v20.4.0)|・loadingIos項目を追加(iOS系専用開始待ち画面)|
+|[v19.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.0)|・初回実装|

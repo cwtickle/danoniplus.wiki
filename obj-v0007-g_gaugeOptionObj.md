@@ -98,5 +98,5 @@ const g_gaugeOptionObj = {
 
 |Version|変更内容|
 |----|----|
-|[v21.1.0](../releases/tag/v21.1.0)|・譜面毎のカスタムゲージリストに合わせてプロパティ追加|
-|[v1.0.0](../releases/tag/v1.0.1)|・初回実装|
+|[v21.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.1.0)|・譜面毎のカスタムゲージリストに合わせてプロパティ追加|
+|[v1.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|・初回実装|

@@ -67,5 +67,5 @@ const g_presetGaugeCustom = {
 
 |Version|変更内容|
 |----|----|
-|[v21.1.0](../releases/tag/v21.1.0)|・2譜面目以降の個別設定、既存リスト継承設定に対応|
-|[v9.4.0](../releases/tag/v9.4.0)|・初回実装|
+|[v21.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.1.0)|・2譜面目以降の個別設定、既存リスト継承設定に対応|
+|[v9.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.0)|・初回実装|

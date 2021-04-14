@@ -40,4 +40,4 @@ if (g_headerObj.creatorUrl === location.href) {
 
 |Version|変更内容|
 |----|----|
-|[v1.0.0<br>(v0.40.0)](../releases/tag/v1.0.1)|初回実装|
+|[v1.0.0<br>(v0.40.0)](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|初回実装|

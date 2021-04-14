@@ -21,6 +21,6 @@
 
 |Version|変更内容|
 |----|----|
-|[v19.3.0](../releases/tag/v19.3.0)|・カレント＋サブディレクトリ指定に対応|
-|[v10.0.0](../releases/tag/v10.0.0)|・`(..)`を先頭に指定することで作品ページと同じフォルダを参照するように変更|
-|[v1.0.0<br>(v0.40.0)](../releases/tag/v1.0.1)|・初回実装|
+|[v19.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.3.0)|・カレント＋サブディレクトリ指定に対応|
+|[v10.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v10.0.0)|・`(..)`を先頭に指定することで作品ページと同じフォルダを参照するように変更|
+|[v1.0.0<br>(v0.40.0)](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|・初回実装|

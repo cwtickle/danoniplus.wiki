@@ -17,4 +17,4 @@
 
 |Version|変更内容|
 |----|----|
-|[v1.12.0](../releases/tag/v1.12.0)|初回実装|
+|[v1.12.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.12.0)|初回実装|

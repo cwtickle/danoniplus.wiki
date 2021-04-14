@@ -39,5 +39,5 @@
 
 |Version|変更内容|
 |----|----|
-|[v15.2.0](../releases/tag/v15.2.0)|・dos, dosDivide, dosLockを追加|
-|[v7.3.0](../releases/tag/v7.3.0)|・初回実装 (scoreNo)|
+|[v15.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.2.0)|・dos, dosDivide, dosLockを追加|
+|[v7.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.3.0)|・初回実装 (scoreNo)|

@@ -23,4 +23,4 @@
 
 |Version|変更内容|
 |----|----|
-|[v7.8.0](../releases/tag/v7.8.0)|初回実装|
+|[v7.8.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.8.0)|初回実装|

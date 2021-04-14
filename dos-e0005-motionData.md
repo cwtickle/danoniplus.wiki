@@ -66,5 +66,5 @@ ver21以降は20個以上のキーに対応しました。
 
 |Version|変更内容|
 |----|----|
-|[v21.0.0](../releases/tag/v21.0.0)|・20個以上のキーに対応|
-|[v7.0.0](../releases/tag/v7.0.0)|・初回実装|
+|[v21.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.0.0)|・20個以上のキーに対応|
+|[v7.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.0.0)|・初回実装|

@@ -26,4 +26,4 @@ console.log(transTimerToFrame(`0:20.40`)); // 1240
 
 |Version|変更内容|
 |----|----|
-|[v20.3.1](../releases/tag/v20.3.1)|・const関数として再定義|
+|[v20.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v20.3.1)|・const関数として再定義|

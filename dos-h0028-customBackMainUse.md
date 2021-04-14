@@ -25,5 +25,5 @@ v10以降はskin側で設定できるため、Canvas未使用時は無効とな�
 
 |Version|変更内容|
 |----|----|
-|[v3.6.0](../releases/tag/v3.6.0)|デフォルト値変更 (true -> false)|
-|[v2.1.0](../releases/tag/v2.1.0)|初回実装|
+|[v3.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.6.0)|デフォルト値変更 (true -> false)|
+|[v2.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v2.1.0)|初回実装|

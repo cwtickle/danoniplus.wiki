@@ -82,9 +82,9 @@ Original, Light, Heavy, NoRecoveryゲージの設定です。
 
 |Version|変更内容|
 |----|----|
-|[v21.1.0](../releases/tag/v21.1.0)|・2譜面目以降の分割書式に対応|
-|[v19.0.0](../releases/tag/v19.0.0)|・2譜面目以降が未指定の場合、1譜面目の設定で補完する設定を追加|
-|[v18.6.0](../releases/tag/v18.6.0)|・gaugeHeavy (ライフ制ゲージ)を実装|
-|[v9.4.0](../releases/tag/v9.4.0)|・gaugeXXXを実装（XXXは任意のカスタムゲージ名）|
-|[v6.5.0](../releases/tag/v6.5.0)|・gaugeOriginal / gaugeLight / gaugeNoRecovery (ライフ制ゲージ)を実装。<br>・既定値をゲージ設定ごとに個別設定できるように変更|
-|[v1.5.0](../releases/tag/v1.5.0)|初回実装|
+|[v21.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.1.0)|・2譜面目以降の分割書式に対応|
+|[v19.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.0.0)|・2譜面目以降が未指定の場合、1譜面目の設定で補完する設定を追加|
+|[v18.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.6.0)|・gaugeHeavy (ライフ制ゲージ)を実装|
+|[v9.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.0)|・gaugeXXXを実装（XXXは任意のカスタムゲージ名）|
+|[v6.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v6.5.0)|・gaugeOriginal / gaugeLight / gaugeNoRecovery (ライフ制ゲージ)を実装。<br>・既定値をゲージ設定ごとに個別設定できるように変更|
+|[v1.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.5.0)|初回実装|

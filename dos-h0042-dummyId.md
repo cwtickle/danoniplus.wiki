@@ -21,4 +21,4 @@
 
 |Version|変更内容|
 |----|----|
-|[v6.0.0](../releases/tag/v6.0.0)|初回実装|
+|[v6.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v6.0.0)|初回実装|

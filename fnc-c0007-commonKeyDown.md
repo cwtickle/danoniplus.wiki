@@ -44,4 +44,4 @@ document.onkeydown = evt => commonKeyDown(evt, `keyConfig`, setCode => {
 
 |Version|変更内容|
 |----|----|
-|[v19.5.0](../releases/tag/v19.5.0)|・初回実装|
+|[v19.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.0)|・初回実装|

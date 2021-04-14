@@ -18,4 +18,4 @@ Ready表示のアニメーション名を指定します。デフォルトは`le
 
 |Version|変更内容|
 |----|----|
-|[v16.3.0](../releases/tag/v16.3.0)|初回実装|
+|[v16.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v16.3.0)|初回実装|

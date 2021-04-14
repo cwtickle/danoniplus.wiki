@@ -53,4 +53,4 @@ lblComment.style.display = C_DIS_NONE;
 
 |Version|変更内容|
 |----|----|
-|[v17.0.0](../releases/tag/v17.0.0)|・初回実装|
+|[v17.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v17.0.0)|・初回実装|

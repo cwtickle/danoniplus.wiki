@@ -28,6 +28,6 @@ ver13.6.0以降は疑似タイマー表記(`分:秒.差分フレーム数`)に�
 
 |Version|変更内容|
 |----|----|
-|[v13.6.0](../releases/tag/v13.6.0)|疑似タイマー表記に対応|
-|[v3.11.0](../releases/tag/v3.11.0)|"$"区切りで譜面毎にstartFrameを設定できるように変更|
-|[v1.0.0<br>(v0.42.0)](../releases/tag/v1.0.1)|初回実装|
+|[v13.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v13.6.0)|疑似タイマー表記に対応|
+|[v3.11.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.11.0)|"$"区切りで譜面毎にstartFrameを設定できるように変更|
+|[v1.0.0<br>(v0.42.0)](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|初回実装|

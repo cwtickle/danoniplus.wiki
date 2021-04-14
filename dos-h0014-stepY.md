@@ -22,4 +22,4 @@ Reverseの場合は下からstepYを差し引いた位置に配置します。
 
 |Version|変更内容|
 |----|----|
-|[v1.0.0](../releases/tag/v1.0.1)|初回実装|
+|[v1.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|初回実装|

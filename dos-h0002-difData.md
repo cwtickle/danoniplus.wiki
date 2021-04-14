@@ -45,5 +45,5 @@
 
 |Version|変更内容|
 |----|----|
-|[v8.2.0](../releases/tag/v8.2.0)|譜面別の制作者表示に対応|
-|[v1.0.0](../releases/tag/v1.0.1)|初回実装|
+|[v8.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v8.2.0)|譜面別の制作者表示に対応|
+|[v1.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|初回実装|

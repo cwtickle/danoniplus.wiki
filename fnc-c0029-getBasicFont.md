@@ -25,4 +25,4 @@ console.log(getBasicFont(`"メイリオ", "游ゴシック"`)); // "メイリオ
 
 |Version|変更内容|
 |----|----|
-|[v20.3.1](../releases/tag/v20.3.1)|・引数`_priorityFont`を追加|
+|[v20.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v20.3.1)|・引数`_priorityFont`を追加|

@@ -36,5 +36,5 @@ importCssFile(`${g_headerObj.skinRoot}danoni_skin_${g_headerObj.skinType}.css?${
 
 |Version|変更内容|
 |----|----|
-|[v21.2.0](../releases/tag/v21.2.0)|・読込完了を待つように変更、引数`_func`を追加|
-|[v10.0.0](../releases/tag/v10.0.0)|・初回実装|
+|[v21.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.2.0)|・読込完了を待つように変更、引数`_func`を追加|
+|[v10.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v10.0.0)|・初回実装|

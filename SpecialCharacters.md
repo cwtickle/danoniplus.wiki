@@ -41,7 +41,7 @@ true/falseを前提とした譜面ヘッダー　他
 
 |Version|変更内容|
 |----|----|
-|[v18.4.0](../releases/tag/v18.4.0)|タグ括弧文字を対象に追加|
-|[v14.5.1](../releases/tag/v14.5.1)|バッククォート(\`), シングルクォート(')文字を対象に追加|
-|[v14.4.0](../releases/tag/v14.4.0)|カンマ(\,), ドル($)文字を対象に追加|
-|[v14.3.4](../releases/tag/v14.3.4)|初回実装|
+|[v18.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.4.0)|タグ括弧文字を対象に追加|
+|[v14.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v14.5.1)|バッククォート(\`), シングルクォート(')文字を対象に追加|
+|[v14.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v14.4.0)|カンマ(\,), ドル($)文字を対象に追加|
+|[v14.3.4](https://github.com/cwtickle/danoniplus/releases/tag/v14.3.4)|初回実装|

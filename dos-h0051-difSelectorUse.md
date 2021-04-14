@@ -33,5 +33,5 @@
 
 |Version|変更内容|
 |----|----|
-|[v14.5.0](../releases/tag/v14.5.0)|・譜面数が5を超える場合、既定値を`true`に変更|
-|[v8.3.0](../releases/tag/v8.3.0)|・初回実装|
+|[v14.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v14.5.0)|・譜面数が5を超える場合、既定値を`true`に変更|
+|[v8.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v8.3.0)|・初回実装|

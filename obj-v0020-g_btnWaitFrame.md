@@ -61,5 +61,5 @@ multiAppend(optionsprite,
 
 |Version|変更内容|
 |----|----|
-|[v20.4.0](../releases/tag/v20.4.0)|・keyConfig.s_frameの初期値変更(0->30)<br>・loadingIos項目を追加(iOS系専用開始待ち画面)|
-|[v20.2.0](../releases/tag/v20.2.0)|・初回実装|
+|[v20.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v20.4.0)|・keyConfig.s_frameの初期値変更(0->30)<br>・loadingIos項目を追加(iOS系専用開始待ち画面)|
+|[v20.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v20.2.0)|・初回実装|

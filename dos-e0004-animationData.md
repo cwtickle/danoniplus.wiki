@@ -144,16 +144,16 @@ back_data, mask_dataはメイン画面用のため、譜面別にデータを持
 
 |Version|変更内容|
 |----|----|
-|[v18.4.0](../releases/tag/v18.4.0)|・&lt;span&gt;タグ版のDisplayにおいてHTMLタグが使えるように変更|
-|[v15.1.0](../releases/tag/v15.1.0)|・フレーム数、深度において数式記法に対応|
-|[v10.2.1](../releases/tag/v10.2.1)|・スクロール拡張設定用背景・マスクモーション<br>(backAlt_data, maskAlt_data)の実装|
-|[v9.1.0](../releases/tag/v9.1.0)|・背景／マスクモーションの適用順序設定を追加<br>（リザルトモーションと同様の設定）|
-|[v8.0.0](../releases/tag/v8.0.0)|・リザルトモーションの譜面別設定を実装|
-|[v7.9.0](../releases/tag/v7.9.0)|・クリア失敗時のリザルトモーション実装<br>・コメント行を実装|
-|[v7.7.0](../releases/tag/v7.7.0)|・表示の消去において深度「ALL」（全消去）を実装|
-|[v7.6.0](../releases/tag/v7.6.0)|・タイトル／リザルトモーションのループ・フレームジャンプを拡張|
-|[v6.3.0](../releases/tag/v6.3.0)|・タイトルモーション(masktitle_data), <br>　リザルトモーション(backresult_data, maskresult_data)を実装<br>・リバース用背景・マスクモーション(backRev_data, maskRev_data)の実装|
-|[v4.7.0](../releases/tag/v4.7.0)|・タイトルモーション(backtitle_data)に対して<br>　ループ・フレームジャンプを実装|
-|[v4.4.0](../releases/tag/v4.4.0)|・タイトルモーション(backtitle_data)を実装|
-|[v4.2.0](../releases/tag/v4.2.0)|・マスク表示(mask_data)を実装|
-|[v1.0.0<br>(v0.67.0)](../releases/tag/v1.0.1)|・背景表示(back_data) 初回実装|
+|[v18.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.4.0)|・&lt;span&gt;タグ版のDisplayにおいてHTMLタグが使えるように変更|
+|[v15.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.0)|・フレーム数、深度において数式記法に対応|
+|[v10.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v10.2.1)|・スクロール拡張設定用背景・マスクモーション<br>(backAlt_data, maskAlt_data)の実装|
+|[v9.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v9.1.0)|・背景／マスクモーションの適用順序設定を追加<br>（リザルトモーションと同様の設定）|
+|[v8.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v8.0.0)|・リザルトモーションの譜面別設定を実装|
+|[v7.9.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.9.0)|・クリア失敗時のリザルトモーション実装<br>・コメント行を実装|
+|[v7.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.7.0)|・表示の消去において深度「ALL」（全消去）を実装|
+|[v7.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.6.0)|・タイトル／リザルトモーションのループ・フレームジャンプを拡張|
+|[v6.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v6.3.0)|・タイトルモーション(masktitle_data), <br>　リザルトモーション(backresult_data, maskresult_data)を実装<br>・リバース用背景・マスクモーション(backRev_data, maskRev_data)の実装|
+|[v4.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v4.7.0)|・タイトルモーション(backtitle_data)に対して<br>　ループ・フレームジャンプを実装|
+|[v4.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v4.4.0)|・タイトルモーション(backtitle_data)を実装|
+|[v4.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v4.2.0)|・マスク表示(mask_data)を実装|
+|[v1.0.0<br>(v0.67.0)](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|・背景表示(back_data) 初回実装|

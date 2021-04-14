@@ -51,7 +51,7 @@ customTitleUseがfalseに設定されているとき、この値は無視され�
 
 |Version|変更内容|
 |----|----|
-|[v19.2.0](../releases/tag/v19.2.0)|・titlearrowgrdについてRGBAのカラーコードに対応|
-|[v12.0.0](../releases/tag/v12.0.0)|・グラデーション記述に対応|
-|[v5.1.0](../releases/tag/v5.1.0)|・曲名表示の2行対応。<br>　"$"区切りでそれぞれのグラデーションを指定できるように変更|
-|[v3.2.0](../releases/tag/v3.2.0)|・初回実装|
+|[v19.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.2.0)|・titlearrowgrdについてRGBAのカラーコードに対応|
+|[v12.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v12.0.0)|・グラデーション記述に対応|
+|[v5.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v5.1.0)|・曲名表示の2行対応。<br>　"$"区切りでそれぞれのグラデーションを指定できるように変更|
+|[v3.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.2.0)|・初回実装|

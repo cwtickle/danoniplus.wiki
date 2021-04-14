@@ -25,4 +25,4 @@ changeStyle(`btnSave`, {x: 20, y: 30, w:170, h:45, siz:14, align:C_ALIGN_RIGHT`}
 
 |Version|変更内容|
 |----|----|
-|[v17.1.0](../releases/tag/v17.1.0)|・初回実装|
+|[v17.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v17.1.0)|・初回実装|

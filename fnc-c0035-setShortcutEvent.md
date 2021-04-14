@@ -42,5 +42,5 @@ setShortcutEvent(`title`);
 
 |Version|変更内容|
 |----|----|
-|[v20.4.0](../releases/tag/v20.4.0)|・`createScTextCommon`関数を包含するよう変更|
-|[v19.5.0](../releases/tag/v19.5.0)|・初回実装|
+|[v20.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v20.4.0)|・`createScTextCommon`関数を包含するよう変更|
+|[v19.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.0)|・初回実装|

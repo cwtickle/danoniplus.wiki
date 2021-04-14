@@ -18,4 +18,4 @@
 
 |Version|変更内容|
 |----|----|
-|[v5.10.0](../releases/tag/v5.10.0)|初回実装|
+|[v5.10.0](https://github.com/cwtickle/danoniplus/releases/tag/v5.10.0)|初回実装|

@@ -37,6 +37,6 @@ loadScript(`${filename}?${randTime}`, _ => {
 
 |Version|変更内容|
 |----|----|
-|[v12.0.0](../releases/tag/v12.0.0)|・読込状態（g_loadObj）のフラグを追加|
-|[v10.0.0](../releases/tag/v10.0.0)|・読込失敗時の継続処理を追加|
-|[v1.0.0<br>(v0.40.x)](../releases/tag/v1.0.1)|・初回実装|
+|[v12.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v12.0.0)|・読込状態（g_loadObj）のフラグを追加|
+|[v10.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v10.0.0)|・読込失敗時の継続処理を追加|
+|[v1.0.0<br>(v0.40.x)](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|・初回実装|

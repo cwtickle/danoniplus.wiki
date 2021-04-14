@@ -30,4 +30,4 @@ const siz = getFontSize(name, width, `'メイリオ', 'Verdana'`, maxFontsize);
 
 |Version|変更内容|
 |----|----|
-|[v20.1.2](../releases/tag/v20.1.2)|・初回実装|
+|[v20.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v20.1.2)|・初回実装|

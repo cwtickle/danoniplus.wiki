@@ -16,5 +16,5 @@
 
 |Version|変更内容|
 |----|----|
-|[v19.3.0](../releases/tag/v19.3.0)|・カレントディレクトリ指定に対応|
-|[v1.0.0](../releases/tag/v1.0.1)|・初回実装|
+|[v19.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.3.0)|・カレントディレクトリ指定に対応|
+|[v1.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|・初回実装|

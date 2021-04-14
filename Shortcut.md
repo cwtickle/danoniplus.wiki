@@ -131,8 +131,8 @@
 
 |Version|変更内容|
 |----|----|
-|[v21.0.0](../releases/tag/v21.0.0)|・譜面セレクターに関するショートカットキー割り当てを追加|
-|[v20.4.0](../releases/tag/v20.4.0)|・タイトル画面、ロード画面のショートカットキー割り当てを追加|
-|[v20.2.0](../releases/tag/v20.2.0)|・MacOS/iPadに合わせてショートカットキーを一部変更|
-|[v20.1.2](../releases/tag/v20.1.2)|・Adjustmentのショートカットキーにテンキーを割り当て|
-|[v19.5.0](../releases/tag/v19.5.0)|・ショートカットキーを拡充|
+|[v21.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.0.0)|・譜面セレクターに関するショートカットキー割り当てを追加|
+|[v20.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v20.4.0)|・タイトル画面、ロード画面のショートカットキー割り当てを追加|
+|[v20.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v20.2.0)|・MacOS/iPadに合わせてショートカットキーを一部変更|
+|[v20.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v20.1.2)|・Adjustmentのショートカットキーにテンキーを割り当て|
+|[v19.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.0)|・ショートカットキーを拡充|

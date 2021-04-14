@@ -41,4 +41,4 @@ const difCover = createEmptySprite(optionsprite, `difCover`, {
 
 |Version|変更内容|
 |----|----|
-|[v21.3.0](../releases/tag/v21.3.0)|・初回実装|
+|[v21.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.3.0)|・初回実装|

@@ -20,7 +20,7 @@ setColor/frzColor/setShadowColor/frzShadowColorの記述があれば、その値
 - キーコンフィグの対応キー箇所を**ボタンに変更**
 
 ### 💡 Feature Updates
-- [**v21.4.2**](../releases/tag/v21.4.2) / [v21.3.0](../releases/tag/v21.3.0) / [**v21.2.0**](../releases/tag/v21.2.0) / [**v21.1.0**](../releases/tag/v21.1.0) / [**v21.0.0**](../releases/tag/v21.0.0)
+- [**v21.4.2**](https://github.com/cwtickle/danoniplus/releases/tag/v21.4.2) / [v21.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.3.0) / [**v21.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v21.2.0) / [**v21.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v21.1.0) / [**v21.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v21.0.0)
 
 ### 📔 Documentation
 - [ゲーム内で使用できるショートカット](Shortcut)
@@ -39,7 +39,7 @@ setColor/frzColor/setShadowColor/frzShadowColorの記述があれば、その値
 - タイトル画面、ロード画面(iOSのみ)のショートカットキーを追加
 
 ### 💡 Feature Updates
-- [v20.5.1](../releases/tag/v20.5.1) / [v20.4.0](../releases/tag/v20.4.0) / [**v20.3.1**](../releases/tag/v20.3.1) / [**v20.2.0**](../releases/tag/v20.2.0) / [v20.1.2](../releases/tag/v20.1.2) / [**v20.0.0**](../releases/tag/v20.0.0)
+- [v20.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v20.5.1) / [v20.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v20.4.0) / [**v20.3.1**](https://github.com/cwtickle/danoniplus/releases/tag/v20.3.1) / [**v20.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v20.2.0) / [v20.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v20.1.2) / [**v20.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v20.0.0)
 
 ### 📔 Documentation
 - [ゲーム内で使用できるショートカット](Shortcut)
@@ -61,7 +61,7 @@ setColor/frzColor/setShadowColor/frzShadowColorの記述があれば、その値
 - Ready? の文字幅を画面幅に合わせるよう変更
 
 ### 💡 Feature Updates
-- [**v19.5.0**](../releases/tag/v19.5.0) / [**v19.4.1**](../releases/tag/v19.4.1) / [**v19.3.0**](../releases/tag/v19.3.0) / [**v19.2.0**](../releases/tag/v19.2.0) / [v19.1.0](../releases/tag/v19.1.0) / [v19.0.0](../releases/tag/v19.0.0)
+- [**v19.5.0**](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.0) / [**v19.4.1**](https://github.com/cwtickle/danoniplus/releases/tag/v19.4.1) / [**v19.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v19.3.0) / [**v19.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v19.2.0) / [v19.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.1.0) / [v19.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.0.0)
 
 ### 📔 Documentation
 - [ID一覧](idReferenceIndex)
@@ -88,7 +88,7 @@ setColor/frzColor/setShadowColor/frzShadowColorの記述があれば、その値
 - Gitter(得点報告用), ゲーム画面説明へのリンクを追加
 
 ### 💡 Feature Updates
-- [**v18.9.0**](../releases/tag/v18.9.0) / [v18.8.0](../releases/tag/v18.8.0) / [v18.7.0](../releases/tag/v18.7.0) / [v18.6.0](../releases/tag/v18.6.0) / [**v18.5.0**](../releases/tag/v18.5.0) / [**v18.4.0**](../releases/tag/v18.4.0) / [**v18.3.0**](../releases/tag/v18.3.0) / [**v18.2.0**](../releases/tag/v18.2.0) / [**v18.1.0**](../releases/tag/v18.1.0) / [v18.0.0](../releases/tag/v18.0.0)
+- [**v18.9.0**](https://github.com/cwtickle/danoniplus/releases/tag/v18.9.0) / [v18.8.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.8.0) / [v18.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.7.0) / [v18.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.6.0) / [**v18.5.0**](https://github.com/cwtickle/danoniplus/releases/tag/v18.5.0) / [**v18.4.0**](https://github.com/cwtickle/danoniplus/releases/tag/v18.4.0) / [**v18.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v18.3.0) / [**v18.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v18.2.0) / [**v18.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v18.1.0) / [v18.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.0.0)
 
 ### 📔 Documentation
 - [ゲーム画面の説明](AboutGameSystem)
@@ -109,7 +109,7 @@ setColor/frzColor/setShadowColor/frzShadowColorの記述があれば、その値
 - strictモードを再有効化
 
 ### 💡 Feature Updates
-- [v17.5.0](../releases/tag/v17.5.0) / [**v17.4.0**](../releases/tag/v17.4.0) / [v17.3.0](../releases/tag/v17.3.0) / [v17.2.0](../releases/tag/v17.2.0) / [v17.1.0](../releases/tag/v17.1.0) / [v17.0.1](../releases/tag/v17.0.1)
+- [v17.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v17.5.0) / [**v17.4.0**](https://github.com/cwtickle/danoniplus/releases/tag/v17.4.0) / [v17.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v17.3.0) / [v17.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v17.2.0) / [v17.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v17.1.0) / [v17.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v17.0.1)
 
 ### 📔 Documentation
 - 譜面ヘッダー仕様 ( [titlesize](dos-h0030-titlesize) / [titlefont](dos-h0031-titlefont)  / [titlepos](dos-h0033-titlepos) )
@@ -127,7 +127,7 @@ setColor/frzColor/setShadowColor/frzShadowColorの記述があれば、その値
 - 結果画面のCLEARED / FAILED表示に対する遅延フレーム設定を実装
 
 ### 💡 Feature Updates
-- [v16.4.0](../releases/tag/v16.4.0) / [**v16.3.0**](../releases/tag/v16.3.0) / [**v16.2.1**](../releases/tag/v16.2.1) / [**v16.1.0**](../releases/tag/v16.1.0) / [v16.0.0](../releases/tag/v16.0.0)
+- [v16.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v16.4.0) / [**v16.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v16.3.0) / [**v16.2.1**](https://github.com/cwtickle/danoniplus/releases/tag/v16.2.1) / [**v16.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v16.1.0) / [v16.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v16.0.0)
 
 ### 📔 Documentation
 - [ID一覧](IdReferenceIndex)
@@ -149,7 +149,7 @@ setColor/frzColor/setShadowColor/frzShadowColorの記述があれば、その値
 - Winキー+Shiftキーでキーコンが反応しないように処理を見直し
 
 ### 💡 Feature Updates
-- [v15.7.0](../releases/tag/v15.7.0) / [v15.6.0](../releases/tag/v15.6.0) / [v15.5.0](../releases/tag/v15.5.0) / [v15.4.0](../releases/tag/v15.4.0) / [v15.3.0](../releases/tag/v15.3.0) / [**v15.2.0**](../releases/tag/v15.2.0) / [**v15.1.0**](../releases/tag/v15.1.0) / [**v15.0.0**](../releases/tag/v15.0.0)
+- [v15.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.7.0) / [v15.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.6.0) / [v15.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.5.0) / [v15.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.4.0) / [v15.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.3.0) / [**v15.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v15.2.0) / [**v15.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.0) / [**v15.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v15.0.0)
 
 ### 📔 Documentation
 - [キーの仕様について](keys)
@@ -179,7 +179,7 @@ setColor/frzColor/setShadowColor/frzShadowColorの記述があれば、その値
 - バージョン比較用リンクを作成
 
 ### 💡 Feature Updates
-- [v14.5.0](../releases/tag/v14.5.0) / [v14.4.0](../releases/tag/v14.4.0) / [**v14.3.4**](../releases/tag/v14.3.4) / [v14.2.0](../releases/tag/v14.2.0) / [v14.1.0](../releases/tag/v14.1.0) / [**v14.0.2**](../releases/tag/v14.0.2)
+- [v14.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v14.5.0) / [v14.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v14.4.0) / [**v14.3.4**](https://github.com/cwtickle/danoniplus/releases/tag/v14.3.4) / [v14.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v14.2.0) / [v14.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v14.1.0) / [**v14.0.2**](https://github.com/cwtickle/danoniplus/releases/tag/v14.0.2)
 
 ### 📔 Documentation
 - [共通設定ファイル仕様](dos_setting)
@@ -202,7 +202,7 @@ setColor/frzColor/setShadowColor/frzShadowColorの記述があれば、その値
 疑似タイマー表記に対応
 
 ### 💡 Feature Updates
-- [v13.6.0](../releases/tag/v13.6.0) / [v13.5.1](../releases/tag/v13.5.1) / [**v13.4.0**](../releases/tag/v13.4.0) / [v13.3.1](../releases/tag/v13.3.1) / [**v13.2.0**](../releases/tag/v13.2.0) / [v13.1.1](../releases/tag/v13.1.1) / [**v13.0.0**](../releases/tag/v13.0.0)
+- [v13.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v13.6.0) / [v13.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v13.5.1) / [**v13.4.0**](https://github.com/cwtickle/danoniplus/releases/tag/v13.4.0) / [v13.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v13.3.1) / [**v13.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v13.2.0) / [v13.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v13.1.1) / [**v13.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v13.0.0)
 
 ### 📔 Documentation
 - [ゲーム画面の説明](AboutGameSystem)
@@ -220,7 +220,7 @@ setColor/frzColor/setShadowColor/frzShadowColorの記述があれば、その値
 - ローカルで直接htmlファイルを開いても画像が表示されるように変更
 
 ### 💡 Feature Updates
-- [**v12.3.0**](../releases/tag/v12.3.0) / [v12.2.0](../releases/tag/v12.2.0) / [v12.1.0](../releases/tag/v12.1.0) / [**v12.0.0**](../releases/tag/v12.0.0)
+- [**v12.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v12.3.0) / [v12.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v12.2.0) / [v12.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v12.1.0) / [**v12.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v12.0.0)
 
 ### 📔 Documentation
 - [キーの仕様について](keys)
@@ -242,7 +242,7 @@ setColor/frzColor/setShadowColor/frzShadowColorの記述があれば、その値
 - **速度変化の遷移グラフ、譜面密度分布グラフ**の実装
 
 ### 💡 Feature Updates
-- [v11.4.0](../releases/tag/v11.4.0) / [**v11.3.0**](../releases/tag/v11.3.0) / [v11.1.2](../releases/tag/v11.1.2) / [**v11.0.0**](../releases/tag/v11.0.0)
+- [v11.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v11.4.0) / [**v11.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v11.3.0) / [v11.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v11.1.2) / [**v11.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v11.0.0)
 
 ### 📔 Documentation
 - 譜面ヘッダー仕様 ( [displayUse](dos-h0057-displayUse) / [arrowJdgY / frzJdgY](dos-h0058-jdgY) / [bottomWordSet](dos-h0059-bottomWordSet) / [scoreDetailUse](dos-h0060-scoreDetailUse) )
@@ -263,7 +263,7 @@ setColor/frzColor/setShadowColor/frzShadowColorの記述があれば、その値
 （ある程度任意の名前を指定しても、フリーズアローが自動で対応するように変更）
 
 ### 💡 Feature Updates
-- [v10.4.0](../releases/tag/v10.4.0)  / [**v10.2.1**](../releases/tag/v10.2.1) / [v10.1.1](../releases/tag/v10.1.1) / [**v10.0.0**](../releases/tag/v10.0.0)
+- [v10.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v10.4.0)  / [**v10.2.1**](https://github.com/cwtickle/danoniplus/releases/tag/v10.2.1) / [v10.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v10.1.1) / [**v10.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v10.0.0)
 
 ### 📔 Documentation
 - [更新情報 (UpdateInfo-v10)](UpdateInfo-v10)
@@ -280,7 +280,7 @@ setColor/frzColor/setShadowColor/frzShadowColorの記述があれば、その値
 - **カスタムゲージ設定**の実装
 
 ### 💡 Feature Updates
-- [v9.4.2](../releases/tag/v9.4.2) / [**v9.4.0**](../releases/tag/v9.4.0) / [v9.3.0](../releases/tag/v9.3.0) / [v9.2.0](../releases/tag/v9.2.0) / [v9.1.0](../releases/tag/v9.1.0) / [**v9.0.0**](../releases/tag/v9.0.0)
+- [v9.4.2](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.2) / [**v9.4.0**](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.0) / [v9.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v9.3.0) / [v9.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v9.2.0) / [v9.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v9.1.0) / [**v9.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v9.0.0)
 
 ### 📔 Documentation
 - [共通設定ファイル仕様](dos_setting)
@@ -300,7 +300,7 @@ setColor/frzColor/setShadowColor/frzShadowColorの記述があれば、その値
 - 譜面をファイル分割した場合に、譜面番号を常時固定するかどうかの設定を追加
 
 ### 💡 Feature Updates
-- [v8.7.0](../releases/tag/v8.7.0) / [**v8.5.0**](../releases/tag/v8.5.0) / [v8.4.0](../releases/tag/v8.4.0) / [**v8.3.0**](../releases/tag/v8.3.0) / [v8.2.0](../releases/tag/v8.2.0) / [v8.1.0](../releases/tag/v8.1.0) / [v8.0.4](../releases/tag/v8.0.4) / [**v8.0.0**](../releases/tag/v8.0.0)
+- [v8.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v8.7.0) / [**v8.5.0**](https://github.com/cwtickle/danoniplus/releases/tag/v8.5.0) / [v8.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v8.4.0) / [**v8.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v8.3.0) / [v8.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v8.2.0) / [v8.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v8.1.0) / [v8.0.4](https://github.com/cwtickle/danoniplus/releases/tag/v8.0.4) / [**v8.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v8.0.0)
 
 ### 📔 Documentation
 - [譜面の作成概要](HowToMake)
@@ -323,7 +323,7 @@ setColor/frzColor/setShadowColor/frzShadowColorの記述があれば、その値
 - 背景・マスクモーション、速度変化、色変化、歌詞表示で**コメント文**を実装
 
 ### 💡 Feature Updates
-- [**v7.9.0**](../releases/tag/v7.9.0) / [v7.8.1](../releases/tag/v7.8.1) / [**v7.8.0**](../releases/tag/v7.8.0) / [**v7.7.0**](../releases/tag/v7.7.0) /  [v7.6.0](../releases/tag/v7.6.0) / [**v7.5.0**](../releases/tag/v7.5.0) / [v7.4.0](../releases/tag/v7.4.0) / [**v7.3.0**](../releases/tag/v7.3.0) / [v7.1.0](../releases/tag/v7.1.0) / [**v7.0.0**](../releases/tag/v7.0.0)
+- [**v7.9.0**](https://github.com/cwtickle/danoniplus/releases/tag/v7.9.0) / [v7.8.1](https://github.com/cwtickle/danoniplus/releases/tag/v7.8.1) / [**v7.8.0**](https://github.com/cwtickle/danoniplus/releases/tag/v7.8.0) / [**v7.7.0**](https://github.com/cwtickle/danoniplus/releases/tag/v7.7.0) /  [v7.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.6.0) / [**v7.5.0**](https://github.com/cwtickle/danoniplus/releases/tag/v7.5.0) / [v7.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.4.0) / [**v7.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v7.3.0) / [v7.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.1.0) / [**v7.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v7.0.0)
 
 ### 📔 Documentation
 - 譜面ヘッダー仕様 ( [colorDataType](dos-h0046-colorDataType) / [colorCdPaddingUse](dos-h0047-colorCdPaddingUse) / [resultMotionSet](dos-h0048-resultMotionSet) )
@@ -340,7 +340,7 @@ setColor/frzColor/setShadowColor/frzShadowColorの記述があれば、その値
 - 特殊キー(keyExtraList指定キー)に対してリバース、キーコンフィグ保存に対応
 
 ### 💡 Feature Updates
-- [v6.6.0](../releases/tag/v6.6.0) / [**v6.5.0**](../releases/tag/v6.5.0) / [v6.4.0](../releases/tag/v6.4.0) / [**v6.3.0**](../releases/tag/v6.3.0) /  [v6.2.0](../releases/tag/v6.2.0) / [v6.1.0](../releases/tag/v6.1.0) / [**v6.0.0**](../releases/tag/v6.0.0)
+- [v6.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v6.6.0) / [**v6.5.0**](https://github.com/cwtickle/danoniplus/releases/tag/v6.5.0) / [v6.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v6.4.0) / [**v6.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v6.3.0) /  [v6.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v6.2.0) / [v6.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v6.1.0) / [**v6.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v6.0.0)
 
 ### 📔 Documentation
 - 譜面ヘッダー仕様 ( [dummyId](dos-h0042-dummyId) / [maxLifeVal](dos-h0045-maxLifeVal) / [gaugeOriginal / gaugeLight / gaugeNoRecovery](dos-h0022-gaugeX) )
@@ -361,7 +361,7 @@ setColor/frzColor/setShadowColor/frzShadowColorの記述があれば、その値
 - 通常矢印の**内側を塗りつぶす**機能を追加
 
 ### 💡 Feature Updates
-- [**v5.12.0**](../releases/tag/v5.12.0) / [v5.11.0](../releases/tag/v5.11.0) / [**v5.10.0**](../releases/tag/v5.10.0) / [v5.9.0](../releases/tag/v5.9.0) /  [**v5.8.0**](../releases/tag/v5.8.0) / [v5.7.0](../releases/tag/v5.7.0) / [**v5.6.6**](../releases/tag/v5.6.6) / [v5.6.0](../releases/tag/v5.6.0) / [**v5.4.0**](../releases/tag/v5.4.0) / [v5.2.0](../releases/tag/v5.2.0) / [**v5.1.0**](../releases/tag/v5.1.0) / [v5.0.0](../releases/tag/v5.0.0)
+- [**v5.12.0**](https://github.com/cwtickle/danoniplus/releases/tag/v5.12.0) / [v5.11.0](https://github.com/cwtickle/danoniplus/releases/tag/v5.11.0) / [**v5.10.0**](https://github.com/cwtickle/danoniplus/releases/tag/v5.10.0) / [v5.9.0](https://github.com/cwtickle/danoniplus/releases/tag/v5.9.0) /  [**v5.8.0**](https://github.com/cwtickle/danoniplus/releases/tag/v5.8.0) / [v5.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v5.7.0) / [**v5.6.6**](https://github.com/cwtickle/danoniplus/releases/tag/v5.6.6) / [v5.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v5.6.0) / [**v5.4.0**](https://github.com/cwtickle/danoniplus/releases/tag/v5.4.0) / [v5.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v5.2.0) / [**v5.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v5.1.0) / [v5.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v5.0.0)
 
 ### 📔 Documentation
 - [キーの仕様について](keys)
@@ -378,7 +378,7 @@ setColor/frzColor/setShadowColor/frzShadowColorの記述があれば、その値
 - 曲中リトライ以外のタイミングで曲の再読み込みを行う仕様に変更 ![v4.10.0](https://img.shields.io/badge/-v4.10.0-blue)
 
 ### 💡 Feature Updates
-- [**v4.10.0**](../releases/tag/v4.10.0) / [**v4.8.0**](../releases/tag/v4.8.0) / [v4.7.0](../releases/tag/v4.7.0) / [**v4.6.0**](../releases/tag/v4.6.0) /  [**v4.4.0**](../releases/tag/v4.4.0) / [v4.3.0](../releases/tag/v4.3.0) / [**v4.2.0**](../releases/tag/v4.2.0) / [v4.1.0](../releases/tag/v4.1.0) / [**v4.0.0**](../releases/tag/v4.0.0)
+- [**v4.10.0**](https://github.com/cwtickle/danoniplus/releases/tag/v4.10.0) / [**v4.8.0**](https://github.com/cwtickle/danoniplus/releases/tag/v4.8.0) / [v4.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v4.7.0) / [**v4.6.0**](https://github.com/cwtickle/danoniplus/releases/tag/v4.6.0) /  [**v4.4.0**](https://github.com/cwtickle/danoniplus/releases/tag/v4.4.0) / [v4.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v4.3.0) / [**v4.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v4.2.0) / [v4.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v4.1.0) / [**v4.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v4.0.0)
 
 ### 📔 Documentation
 - 譜面ヘッダー仕様 ( [musicUrl](dos-h0011-musicUrl) / [musicNo](dos-h0012-musicNo) / [transKeyUse](dos-h0024-transKeyUse) )
@@ -395,7 +395,7 @@ setColor/frzColor/setShadowColor/frzShadowColorの記述があれば、その値
 共通デフォルト色を指定できるように変更 (ColorTypeの追加) ![v3.12.0](https://img.shields.io/badge/-v3.12.0-blue)
 
 ### 💡 Feature Updates
-- [v3.12.0](../releases/tag/v3.12.0) / [v3.11.0](../releases/tag/v3.11.0) / [**v3.10.0**](../releases/tag/v3.10.0) / [v3.9.0](../releases/tag/v3.9.0) /  [v3.7.0](../releases/tag/v3.7.0) / [v3.6.0](../releases/tag/v3.6.0) / [**v3.5.0**](../releases/tag/v3.5.0) / [**v3.2.0**](../releases/tag/v3.2.0) / [**v3.1.0**](../releases/tag/v3.1.0) / [**v3.0.0**](../releases/tag/v3.0.0)
+- [v3.12.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.12.0) / [v3.11.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.11.0) / [**v3.10.0**](https://github.com/cwtickle/danoniplus/releases/tag/v3.10.0) / [v3.9.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.9.0) /  [v3.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.7.0) / [v3.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.6.0) / [**v3.5.0**](https://github.com/cwtickle/danoniplus/releases/tag/v3.5.0) / [**v3.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v3.2.0) / [**v3.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v3.1.0) / [**v3.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v3.0.0)
 
 ### 📔 Documentation
 - [ソースの構成](AboutSource)
@@ -414,7 +414,7 @@ setColor/frzColor/setShadowColor/frzShadowColorの記述があれば、その値
 - タイトル文字のフォント設定に対応 ![v2.1.0](https://img.shields.io/badge/-v2.1.0-blue)
 
 ### 💡 Feature Updates
-- [v2.9.0](../releases/tag/v2.9.0) / [**v2.8.0**](../releases/tag/v2.8.0) / [v2.7.0](../releases/tag/v2.7.0) / [v2.6.0](../releases/tag/v2.6.0) /  [v2.5.0](../releases/tag/v2.5.0) / [**v2.3.0**](../releases/tag/v2.3.0) / [**v2.2.0**](../releases/tag/v2.2.0) / [**v2.1.0**](../releases/tag/v2.1.0) / [v2.0.0](../releases/tag/v2.0.0)
+- [v2.9.0](https://github.com/cwtickle/danoniplus/releases/tag/v2.9.0) / [**v2.8.0**](https://github.com/cwtickle/danoniplus/releases/tag/v2.8.0) / [v2.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v2.7.0) / [v2.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v2.6.0) /  [v2.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v2.5.0) / [**v2.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v2.3.0) / [**v2.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v2.2.0) / [**v2.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v2.1.0) / [v2.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v2.0.0)
 
 ### 📔 Documentation
 - [譜面の作成概要](HowToMake)
@@ -433,7 +433,7 @@ setColor/frzColor/setShadowColor/frzShadowColorの記述があれば、その値
 - ステップゾーン間隔を譜面側から設定できるように変更 (blankX) ![v1.14.0](https://img.shields.io/badge/-v1.14.0-blue)
 
 ### 💡 Feature Updates
-- [v1.15.0](../releases/tag/v1.15.0) / [v1.14.0](../releases/tag/v1.14.0) / [v1.13.0](../releases/tag/v1.13.0) / [v1.12.0](../releases/tag/v1.12.0) /  [**v1.11.0**](../releases/tag/v1.11.0) / [v1.10.0](../releases/tag/v1.10.0) / [**v1.9.0**](../releases/tag/v1.9.0) / [**v1.7.0**](../releases/tag/v1.7.0) / [**v1.5.0**](../releases/tag/v1.5.0) / [v1.3.0](../releases/tag/v1.3.0) / [v1.2.0](../releases/tag/v1.2.0) / [v1.0.0](../releases/tag/v1.0.1)
+- [v1.15.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.15.0) / [v1.14.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.14.0) / [v1.13.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.13.0) / [v1.12.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.12.0) /  [**v1.11.0**](https://github.com/cwtickle/danoniplus/releases/tag/v1.11.0) / [v1.10.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.10.0) / [**v1.9.0**](https://github.com/cwtickle/danoniplus/releases/tag/v1.9.0) / [**v1.7.0**](https://github.com/cwtickle/danoniplus/releases/tag/v1.7.0) / [**v1.5.0**](https://github.com/cwtickle/danoniplus/releases/tag/v1.5.0) / [v1.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.3.0) / [v1.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.2.0) / [v1.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)
 
 ### 📔 Documentation
 - [ゲーム画面の説明](AboutGameSystem)

@@ -1,6 +1,6 @@
 # ParaFla!ソース利用者向け 作品移行方法
 ## ソース一式をダウンロード  
-[Release](../releases/latest)ページより、「Source code」を選択してダウンロードします。  
+[Release](https://github.com/cwtickle/danoniplus/releases/latest)ページより、「Source code」を選択してダウンロードします。  
 <img src="./wiki/parafla3.png" width="100%">
 
 ## ソースの構成

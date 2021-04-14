@@ -41,7 +41,7 @@
 ```
 
 ## 動作確認バージョン
-- [v17.1.0](../releases/tag/v17.1.0)以降で利用可能です。
+- [v17.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v17.1.0)以降で利用可能です。
 
 ## ページ作成者
 - ティックル

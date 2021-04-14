@@ -34,4 +34,4 @@ const g_scViewObj = {
 
 |Version|変更内容|
 |----|----|
-|[v20.2.1](../releases/tag/v20.2.1)|・初回実装|
+|[v20.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v20.2.1)|・初回実装|

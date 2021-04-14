@@ -36,9 +36,9 @@ loadDos(_ => loadSettingJs(), 0);
 
 |Version|変更内容|
 |----|----|
-|[v21.1.0](../releases/tag/v21.1.0)|・譜面分割時に個別のカスタムゲージリストを取得する処理を追加|
-|[v21.0.0](../releases/tag/v21.0.0)|・譜面分割時に個別のカラーリストを取得する処理を追加|
-|[v12.0.0](../releases/tag/v12.0.0)|・譜面番号、再読込フラグを追加|
-|[v11.3.0](../releases/tag/v11.3.0)|・引数を見直し、後続処理を指定できるよう変更|
-|[v8.5.0](../releases/tag/v8.5.0)|・譜面をファイル分割した場合に、譜面番号を常時固定するかどうかの設定を追加|
-|[v7.7.0](../releases/tag/v7.7.0)|・初回実装|
+|[v21.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.1.0)|・譜面分割時に個別のカスタムゲージリストを取得する処理を追加|
+|[v21.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.0.0)|・譜面分割時に個別のカラーリストを取得する処理を追加|
+|[v12.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v12.0.0)|・譜面番号、再読込フラグを追加|
+|[v11.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v11.3.0)|・引数を見直し、後続処理を指定できるよう変更|
+|[v8.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v8.5.0)|・譜面をファイル分割した場合に、譜面番号を常時固定するかどうかの設定を追加|
+|[v7.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.7.0)|・初回実装|

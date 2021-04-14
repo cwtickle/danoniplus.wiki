@@ -43,4 +43,4 @@ createCss2Button(`btnCopy`, g_lblNameObj.b_copy, _ => {
 
 |Version|変更内容|
 |----|----|
-|[v16.1.0](../releases/tag/v16.1.0)|・初回実装|
+|[v16.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v16.1.0)|・初回実装|

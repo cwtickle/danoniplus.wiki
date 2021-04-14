@@ -50,6 +50,6 @@ const g_presetSettingUse = {
 
 |Version|変更内容|
 |----|----|
-|[v10.2.1](../releases/tag/v10.2.1)|スクロール拡張実装に伴い、Scrollの利用有無設定を追加|
-|[v9.0.0](../releases/tag/v9.0.0)|Appearance実装に伴い、Appearanceの利用有無設定を追加|
-|[v3.1.0](../releases/tag/v3.1.0)|初回実装|
+|[v10.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v10.2.1)|スクロール拡張実装に伴い、Scrollの利用有無設定を追加|
+|[v9.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v9.0.0)|Appearance実装に伴い、Appearanceの利用有無設定を追加|
+|[v3.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.1.0)|初回実装|

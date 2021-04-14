@@ -32,4 +32,4 @@ fuzzyListMatching(`difData`, [`gauge`], [`_data`, `_change`]) // false
 
 |Version|変更内容|
 |----|----|
-|[v21.1.0](../releases/tag/v21.1.0)|・初回実装|
+|[v21.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.1.0)|・初回実装|

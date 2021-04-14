@@ -283,5 +283,5 @@
 
 |Version|変更内容|
 |----|----|
-|[v20.3.1](../releases/tag/v20.3.1)|・各種設定項目、結果画面（ラベル、略名表示）を追加|
-|[v19.3.0](../releases/tag/v19.3.0)|・初回実装|
+|[v20.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v20.3.1)|・各種設定項目、結果画面（ラベル、略名表示）を追加|
+|[v19.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.3.0)|・初回実装|

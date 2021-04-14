@@ -113,10 +113,10 @@
 
 |Version|変更内容|
 |----|----|
-|[v16.2.1](../releases/tag/v16.2.1)|・矢印番号1000以上を定義（20個以上のキー数への対応）|
-|[v15.1.0](../releases/tag/v15.1.0)|・フレーム数、矢印番号において数式記法に対応|
-|[v12.0.0](../releases/tag/v12.0.0)|・グラデーション記述に対応|
-|[v7.9.0](../releases/tag/v7.9.0)|・コメント行を実装|
-|[v7.1.0](../releases/tag/v7.1.0)|・フリーズアローヒット時の個別色変化のタイミングを変更|
-|[v3.10.0](../releases/tag/v3.10.0)|・セット毎改行区切りに対応、改行区切り時は行末のカンマを任意に変更|
-|[v1.0.0<br>(v0.46.0)](../releases/tag/v1.0.1)|初回実装|
+|[v16.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v16.2.1)|・矢印番号1000以上を定義（20個以上のキー数への対応）|
+|[v15.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.0)|・フレーム数、矢印番号において数式記法に対応|
+|[v12.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v12.0.0)|・グラデーション記述に対応|
+|[v7.9.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.9.0)|・コメント行を実装|
+|[v7.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.1.0)|・フリーズアローヒット時の個別色変化のタイミングを変更|
+|[v3.10.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.10.0)|・セット毎改行区切りに対応、改行区切り時は行末のカンマを任意に変更|
+|[v1.0.0<br>(v0.46.0)](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|初回実装|

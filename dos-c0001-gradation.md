@@ -62,6 +62,6 @@ https://developer.mozilla.org/ja/docs/Web/CSS/CSS_Images/Using_CSS_gradients
 
 |Version|変更内容|
 |----|----|
-|[v19.2.0](../releases/tag/v19.2.0)|・色名指定時、透明度を指定できるように変更|
-|[v14.1.0](../releases/tag/v14.1.0)|・色名指定に対応|
-|[v12.0.0](../releases/tag/v12.0.0)|・初期実装|
+|[v19.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.2.0)|・色名指定時、透明度を指定できるように変更|
+|[v14.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v14.1.0)|・色名指定に対応|
+|[v12.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v12.0.0)|・初期実装|

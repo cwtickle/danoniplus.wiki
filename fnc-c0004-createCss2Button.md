@@ -87,7 +87,7 @@ spriteList.scroll.appendChild(
 
 |Version|変更内容|
 |----|----|
-|[v20.2.0](../releases/tag/v20.2.0)|・オブジェクト引数`groupName`, `initDisabledFlg`を実装|
-|[v20.0.0](../releases/tag/v20.0.0)|・オブジェクト引数`resetFunc`を実装|
-|[v17.5.0](../releases/tag/v17.5.0)|・オブジェクト引数`cxtFunc`を実装|
-|[v17.0.0](../releases/tag/v17.0.0)|・初回実装|
+|[v20.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v20.2.0)|・オブジェクト引数`groupName`, `initDisabledFlg`を実装|
+|[v20.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v20.0.0)|・オブジェクト引数`resetFunc`を実装|
+|[v17.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v17.5.0)|・オブジェクト引数`cxtFunc`を実装|
+|[v17.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v17.0.0)|・初回実装|

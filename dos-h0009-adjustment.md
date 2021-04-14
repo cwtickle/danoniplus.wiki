@@ -24,4 +24,4 @@ $区切りで譜面単位に設定でき、単一指定で全譜面に対して�
 
 |Version|変更内容|
 |----|----|
-|[v2.2.0](../releases/tag/v2.2.0)|初回実装|
+|[v2.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v2.2.0)|初回実装|

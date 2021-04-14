@@ -52,8 +52,8 @@ frzColor2, frzColor3, ... のように指定します。使い方はfrzColorと�
 
 |Version|変更内容|
 |----|----|
-|[v21.1.0](../releases/tag/v21.1.0)|・2譜面目以降の個別設定に対応（譜面分割＆譜面番号可変時）|
-|[v21.0.0](../releases/tag/v21.0.0)|・2譜面目以降の個別設定に対応|
-|[v13.0.0](../releases/tag/v13.0.0)|・省略時、setColorから色補完する仕様を追加|
-|[v12.0.0](../releases/tag/v12.0.0)|・グラデーション記述に対応|
-|[v1.0.0](../releases/tag/v1.0.1)|・初回実装|
+|[v21.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.1.0)|・2譜面目以降の個別設定に対応（譜面分割＆譜面番号可変時）|
+|[v21.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.0.0)|・2譜面目以降の個別設定に対応|
+|[v13.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v13.0.0)|・省略時、setColorから色補完する仕様を追加|
+|[v12.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v12.0.0)|・グラデーション記述に対応|
+|[v1.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|・初回実装|

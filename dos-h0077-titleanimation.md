@@ -27,5 +27,5 @@
 
 |Version|変更内容|
 |----|----|
-|[v18.9.0](../releases/tag/v18.9.0)|・4番目の要素（アニメーション方法）を追加|
-|[v18.5.0](../releases/tag/v18.5.0)|・初回実装|
+|[v18.9.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.9.0)|・4番目の要素（アニメーション方法）を追加|
+|[v18.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.5.0)|・初回実装|
