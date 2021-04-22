@@ -4,7 +4,7 @@
 
 |対応キー|操作|
 |----|----|
-|<kbd>C</kbd>|コメントウィンドウの開閉<br>(<kbd>Ctrl</kbd>+<kbd>C</kbd>)時は無効|
+|<kbd>C</kbd>|コメントウィンドウの開閉<br>(<kbd>Ctrl</kbd>+<kbd>C</kbd>)時は無効)|
 |<kbd>/ ?</kbd> or <kbd>F1</kbd>|ゲーム画面の説明（外部リンク）|
 |<kbd>Enter</kbd>|次の画面へ|
 
@@ -123,7 +123,7 @@
 |対応キー|操作|
 |----|----|
 |<kbd>Escape</kbd>|前の画面へ<br>(もしくは<kbd>Shift</kbd>+<kbd>Tab</kbd>)|
-|<kbd>C</kbd>|結果をクリップボードへコピー<br>(<kbd>Ctrl</kbd>+<kbd>C</kbd>)時は無効|
+|<kbd>C</kbd>|結果をクリップボードへコピー<br>(<kbd>Ctrl</kbd>+<kbd>C</kbd>)時は無効)|
 |<kbd>T</kbd>|結果をTwitterへ投稿|
 |<kbd>G</kbd>|結果をGitterへ投稿（リンクのみ）|
 |<kbd>Backspace</kbd>|リトライ<br>(MacOS/iPadでは<kbd>Delete</kbd>)|
