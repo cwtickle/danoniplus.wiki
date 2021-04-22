@@ -149,7 +149,7 @@ const g_shortcutObj = {
 
 |Version|変更内容|
 |----|----|
-|[v21.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.5.0)|・譜面明細表示の逆回しに対するショートカットキーを割り当て|
+|[v21.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.5.0)|・譜面明細表示の逆回しに対するショートカットキーを割り当て<br>・タイトル画面、結果画面において「Ctrl+C」(コピー)が機能するように空のショートカットキーを割り当て|
 |[v21.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.0.0)|・譜面セレクター（子画面）のショートカットキーを割り当て|
 |[v20.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v20.4.0)|・タイトル画面のヘルプ、コメント画面開閉ボタンに対応するキーを割り当て<br>・loadingIos項目を追加(iOS系専用開始待ち画面)|
 |[v20.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v20.2.0)|・キーコンフィグ画面以外の戻るボタンにShift+Tabを追加で割り当て|
