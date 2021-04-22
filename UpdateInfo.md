@@ -20,7 +20,7 @@ setColor/frzColor/setShadowColor/frzShadowColorの記述があれば、その値
 - キーコンフィグの対応キー箇所を**ボタンに変更**
 
 ### 💡 Feature Updates
-- [**v21.4.2**](https://github.com/cwtickle/danoniplus/releases/tag/v21.4.2) / [v21.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.3.0) / [**v21.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v21.2.0) / [**v21.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v21.1.0) / [**v21.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v21.0.0)
+- [v21.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.5.0) / [**v21.4.2**](https://github.com/cwtickle/danoniplus/releases/tag/v21.4.2) / [v21.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.3.0) / [**v21.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v21.2.0) / [**v21.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v21.1.0) / [**v21.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v21.0.0)
 
 ### 📔 Documentation
 - [ゲーム内で使用できるショートカット](Shortcut)
