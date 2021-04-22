@@ -18,6 +18,7 @@ setColor/frzColor/setShadowColor/frzShadowColorの記述があれば、その値
 - 警告メッセージ群の管理方法を見直し
 - 空スプライト作成処理を`createEmptySprite`関数へ移行
 - キーコンフィグの対応キー箇所を**ボタンに変更**
+- 譜面明細表示の逆回し、Save切替/Display切替ボタンの右クリック対応
 
 ### 💡 Feature Updates
 - [v21.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.5.0) / [**v21.4.2**](https://github.com/cwtickle/danoniplus/releases/tag/v21.4.2) / [v21.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.3.0) / [**v21.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v21.2.0) / [**v21.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v21.1.0) / [**v21.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v21.0.0)
