@@ -121,7 +121,8 @@
     - lnkVolumeL
     - scVolume
   - scoreDetail - 譜面詳細エリア
-    - lnkScoreDetail
+    - lnkScoreDetailB - 譜面明細切替ボタン(逆回し) ※ショートカット専用、通常非表示化
+    - lnkScoreDetail - 譜面明細切替ボタン
       - scScoreDetail
     - detailSpeed - 速度変化グラフ描画エリア
       - graphSpeed
