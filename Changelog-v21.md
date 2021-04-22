@@ -2,6 +2,11 @@
 
  | **v21** | [**v20 ->**](Changelog-v20)
 
+## v21.5.0 ([2021-04-22](https://github.com/cwtickle/danoniplus/releases/tag/v21.5.0))
+- ⭐ 譜面明細表示の逆回し、Save切替/Display切替ボタンの右クリック対応 ( PR [#1052](https://github.com/cwtickle/danoniplus/pull/1052), [#1056](https://github.com/cwtickle/danoniplus/pull/1056) )
+- 🛠️ タイトル・結果画面で「Ctrl+C」が使用できるよう改善 ( PR [#1053](https://github.com/cwtickle/danoniplus/pull/1053) )
+- 🛠️ 共通系処理のコード見直し ( PR [#1054](https://github.com/cwtickle/danoniplus/pull/1054), [#1055](https://github.com/cwtickle/danoniplus/pull/1055) )
+
 ## v21.4.2 ([2021-04-07](https://github.com/cwtickle/danoniplus/releases/tag/v21.4.2))
 - ⭐ キーコンフィグの対応キー箇所をボタンに変更 ( PR [#1040](https://github.com/cwtickle/danoniplus/pull/1040), [#1048](https://github.com/cwtickle/danoniplus/pull/1048) )
 - 🛠️ キー数、共通処理系のコード整理 ( PR [#1041](https://github.com/cwtickle/danoniplus/pull/1041), [#1042](https://github.com/cwtickle/danoniplus/pull/1042), [#1043](https://github.com/cwtickle/danoniplus/pull/1043), [#1045](https://github.com/cwtickle/danoniplus/pull/1045), [#1046](https://github.com/cwtickle/danoniplus/pull/1046), [#1050](https://github.com/cwtickle/danoniplus/pull/1050) )
