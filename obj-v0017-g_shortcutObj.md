@@ -22,6 +22,7 @@ const g_shortcutObj = {
         Enter: { id: `btnStart` },
         Slash: { id: `btnHelp`, reset: true },
         F1: { id: `btnHelp`, reset: true },
+        ShiftLeft_KeyC: { id: `` },
         KeyC: { id: `btnComment` },
     },
     option: {
@@ -61,6 +62,7 @@ const g_shortcutObj = {
         KeyV: { id: `lnkVolumeR` },
 
         KeyI: { id: `btnGraph` },
+        ShiftLeft_KeyQ: { id: `lnkScoreDetailB` },
         KeyQ: { id: `lnkScoreDetail` },
         KeyP: { id: `lnkDifInfo` },
         KeyZ: { id: `btnSave` },
@@ -134,6 +136,7 @@ const g_shortcutObj = {
     result: {
         Escape: { id: `btnBack` },
         ShiftLeft_Tab: { id: `btnBack` },
+        ShiftLeft_KeyC: { id: `` },
         KeyC: { id: `btnCopy`, reset: true },
         KeyT: { id: `btnTweet`, reset: true },
         KeyG: { id: `btnGitter`, reset: true },
@@ -146,6 +149,7 @@ const g_shortcutObj = {
 
 |Version|変更内容|
 |----|----|
+|[v21.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.5.0)|・譜面明細表示の逆回しに対するショートカットキーを割り当て|
 |[v21.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.0.0)|・譜面セレクター（子画面）のショートカットキーを割り当て|
 |[v20.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v20.4.0)|・タイトル画面のヘルプ、コメント画面開閉ボタンに対応するキーを割り当て<br>・loadingIos項目を追加(iOS系専用開始待ち画面)|
 |[v20.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v20.2.0)|・キーコンフィグ画面以外の戻るボタンにShift+Tabを追加で割り当て|
