@@ -2,6 +2,28 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases)をご覧ください。
 - 更新情報の概要については[更新情報(UpdateInfo)](UpdateInfo)もご覧ください。
 
+## ⭐ v21 -> v22
+ReleasesのFiles Changedの項目を参照してください。 
+
+### 1. キーコンフィグ画面の一部デザイン変更
+- シャッフルグループ変更機能実装、初期矢印色一時変更機能実装に伴い、ボタンが追加されています。
+
+|ID名|変更内容|
+|----|----|
+|lblshuffleGroup|ShuffleGroupラベル|
+|lnkShuffleGroup|ShuffleGroupボタン|
+|sArrow*N*|シャッフルグループ番号表示ラベル ※*N*は番号が入ります|
+
+#### 🛠 修正事項
+- 全体的なデザイン変更が入る場合、上記ID名の座標を修正してください。
+
+### 2. danoni_legacy_function.js へ移動した関数について
+- 現行ソースで未使用の以下の関数を「danoni_legacy_function.js」へ移動しました。  
+対象：createSprite 
+
+#### 🛠 修正事項
+- 今後も利用する場合は、lib/danoni_legacy_function.js をサーバーへアップロードしてください。
+
 ## ⭐ v20 -> v21
 ReleasesのFiles Changedの項目を参照してください。 
 
