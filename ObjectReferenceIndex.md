@@ -125,7 +125,6 @@
 - [**createDivCss2Label** (_id, {x, y, w, h, siz, align, ...rest}, ..._classes)](fnc-c0002-createDivCss2Label) [:pencil:](fnc-c0002-createDivCss2Label/_edit)
 - createImg (_id, _imgPath, _x, _y, _width, _height)
 - [**createColorObject2** (_id, {x, y, w, h, rotate, styleName, ...rest}, ..._classes)](fnc-c0003-createColorObject2) [:pencil:](fnc-c0003-createColorObject2/_edit)
-- **createSprite** (_parentObjName, _newObjName, _x, _y, _width, _height, _options) ※v21以降非推奨
 - [**createEmptySprite** (_parentObj, _newObjId, {x, y, w, h, title, ...rest}, ..._classes)](fnc-c0043-createEmptySprite) [:pencil:](fnc-c0043-createEmptySprite/_edit)
 - createMultipleSprite(_baseName, _num)
 - [**deleteChildspriteAll** (_parentObjName)](fnc-c0022-deleteChildspriteAll) [:pencil:](fnc-c0022-deleteChildspriteAll/_edit)
@@ -194,6 +193,7 @@
 ### 設定画面
 - commonSettingBtn (_labelName)
 - **setSpriteList** (_settingList)
+- createOptionSprite (_sprite)
 - createOptionWindow (_sprite)
   - resetDifWindow ()
   - makeDifList (_difList, _difCover, _targetKey)
@@ -237,6 +237,7 @@
 ### キーコンフィグ画面
 - getKeyConfigColor (_j, _colorPos)
 - changeKeyConfigColor (_j, _k, _cssName)
+- changeTmpColor (_scrollNum)
 - makeKCButtonHeader (_id, _name, {x, y, w, h, siz, align, ...rest}, ..._classes)
 - makeKCButton (_id, _text, _func, {x, y, w, h, siz, borderStyle, cxtFunc, ...rest}, _mainClass, ..._classes)
 - viewShuffleGroup (_num)
