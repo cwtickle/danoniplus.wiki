@@ -248,7 +248,7 @@
 - lnkKcType
 - lblcolorType [[lbl.ColorType](obj-v0015-g_lblNameObj#キーコンフィグ画面)]
 - lnkColorType
-- lblshuffleGroup [[lbl.ColorType](obj-v0015-g_lblNameObj#キーコンフィグ画面)]
+- lblshuffleGroup [[lbl.ShuffleGroup](obj-v0015-g_lblNameObj#キーコンフィグ画面)]
 - lnkShuffleGroup
 - btnBack
   - scBack
