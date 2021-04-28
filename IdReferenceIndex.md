@@ -231,7 +231,7 @@
   - scSave
 
 ## キーコンフィグ画面
-<img src="./wiki/id04_keyconfig.png" width="50%">  
+<img src="./wiki/id04_keyconfig.png" width="60%">  
 
 - divBack
 - lblTitle
@@ -239,6 +239,7 @@
 - keyconSprite
   - arrowShadow*N*
   - arrow*N*
+  - sArrow*N*
   - keycon*N*_*P*
   - cursor
 - scMsg - ショートカットキーの説明エリア
@@ -246,7 +247,9 @@
 - lblKcType [[lbl.ConfigType](obj-v0015-g_lblNameObj#キーコンフィグ画面)]
 - lnkKcType
 - lblcolorType [[lbl.ColorType](obj-v0015-g_lblNameObj#キーコンフィグ画面)]
-- lnkcolorType
+- lnkColorType
+- lblshuffleGroup [[lbl.ColorType](obj-v0015-g_lblNameObj#キーコンフィグ画面)]
+- lnkShuffleGroup
 - btnBack
   - scBack
 - lblPattern [[lbl.KeyPattern](obj-v0015-g_lblNameObj#キーコンフィグ画面)]
