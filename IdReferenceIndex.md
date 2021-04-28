@@ -237,6 +237,7 @@
 - lblTitle
 - kcDesc - キーコンフィグ画面の説明エリア
 - keyconSprite
+  - color*N*
   - arrowShadow*N*
   - arrow*N*
   - sArrow*N*
