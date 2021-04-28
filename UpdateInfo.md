@@ -3,6 +3,17 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
+## ⭐ v22 ([Changelog](Changelog-v22))
+- 通常キーにおいてシャッフルグループの複数指定に対応
+- 一時的に初期矢印色の割当先を変更できる機能を実装
+
+### 💡 Feature Updates
+- [**v22.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v22.0.0)
+
+### 📔 Documentation
+- [ID一覧](IdReferenceIndex)
+- [オブジェクト一覧](ObjectReferenceIndex) ( [g_lblNameObj / g_local_lblNameObj](https://github.com/cwtickle/danoniplus/wiki/obj-v0015-g_lblNameObj) / [g_msgObj / g_lbl_msgObj](https://github.com/cwtickle/danoniplus/wiki/obj-v0016-g_msgObj) )
+
 ## ⭐ v21 ([Changelog](Changelog-v21))
 - 初期矢印・フリーズアロー色(setColor/frzColor)の**譜面別設定**実装
 - 譜面分割＆譜面番号固定時、個別の譜面ファイル内に  
