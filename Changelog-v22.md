@@ -5,6 +5,8 @@
 ## v22.0.0 ([2021-04-28](https://github.com/cwtickle/danoniplus/releases/tag/v22.0.0))
 - ⭐ 通常キーにおいてシャッフルグループの複数指定に対応 ( PR [#1059](https://github.com/cwtickle/danoniplus/pull/1059) )
 - ⭐ 一時的に初期矢印色の割当先を変更できる機能を実装 ( PR [#1060](https://github.com/cwtickle/danoniplus/pull/1060) )
+- ⭐ キーコンフィグ画面内の設定ボタンに対し、オンマウスで説明が出るよう変更 ( PR [#1059](https://github.com/cwtickle/danoniplus/pull/1059) )
+- 🛠️ キーコンフィグ画面でシャッフル有効時、シャッフルグループを表示するように変更 ( PR [#1059](https://github.com/cwtickle/danoniplus/pull/1059) )
 - 🛠️ 共通系処理のコード見直し ( PR [#1061](https://github.com/cwtickle/danoniplus/pull/1061) )
 - 🛠️ 非推奨関数をlegacy_functionへ移動 ( PR [#1062](https://github.com/cwtickle/danoniplus/pull/1062) )
 
