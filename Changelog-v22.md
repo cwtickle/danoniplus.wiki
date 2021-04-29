@@ -8,6 +8,6 @@
 - ⭐ キーコンフィグ画面内の設定ボタンに対し、オンマウスで説明が出るよう変更 ( PR [#1059](https://github.com/cwtickle/danoniplus/pull/1059) )
 - 🛠️ キーコンフィグ画面でシャッフル有効時、シャッフルグループを表示するように変更 ( PR [#1059](https://github.com/cwtickle/danoniplus/pull/1059) )
 - 🛠️ 共通系処理のコード見直し ( PR [#1061](https://github.com/cwtickle/danoniplus/pull/1061) )
-- 🛠️ 非推奨関数をlegacy_functionへ移動 ( PR [#1062](https://github.com/cwtickle/danoniplus/pull/1062) )
+- 🛠️ 非推奨関数を danoni_legacy_function.js へ移動 ( PR [#1062](https://github.com/cwtickle/danoniplus/pull/1062) )
 
  | **v22** | [**v21 ->**](Changelog-v21)
