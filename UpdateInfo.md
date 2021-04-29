@@ -6,6 +6,7 @@
 ## ⭐ v22 ([Changelog](Changelog-v22))
 - 通常キーにおいて**シャッフルグループの複数指定**に対応
 - 一時的に**初期矢印色の割当先を変更**できる機能を実装
+- キーコンフィグ画面内の設定ボタンに対し、オンマウスで説明が出るよう変更
 
 ### 💡 Feature Updates
 - [**v22.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v22.0.0)
