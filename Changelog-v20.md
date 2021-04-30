@@ -49,9 +49,13 @@
 他のキーを押すとCopyResultが動いてしまう問題を修正 ( PR [#981](https://github.com/cwtickle/danoniplus/pull/981) ) <- :boom: [**v19.5.0**](Changelog-v19#v1950-2021-02-09) 
 - 🐞 対象が無いときにショートカットキーを使うとエラーになることがある問題を修正 ( PR [#983](https://github.com/cwtickle/danoniplus/pull/983) ) <- :boom: [**v19.5.0**](Changelog-v19#v1950-2021-02-09)
 
+<img src="./wiki/changelog/v20_0005.png" alt="v20_0005" width="75%">
+
 ## v20.1.2 ([2021-02-14](https://github.com/cwtickle/danoniplus/releases/tag/v20.1.2))
 - ⭐ タイトル文字、譜面名のフォントサイズの自動設定方法を改善 ( PR [#975](https://github.com/cwtickle/danoniplus/pull/975) )
 - 🛠️ Adjustment設定のショートカットにテンキーの「+」「-」を追加で割り当て ( PR [#973](https://github.com/cwtickle/danoniplus/pull/973) )
+
+<img src="./wiki/changelog/v20_0006.png" alt="v20_0006" width="75%">
 
 ## v20.0.0 ([2021-02-12](https://github.com/cwtickle/danoniplus/releases/tag/v20.0.0))
 - ⭐ ボタン処理を画面移動系とそれ以外に分離 ( PR [#970](https://github.com/cwtickle/danoniplus/pull/970) )
