@@ -12,6 +12,6 @@
 
 <img src="./wiki/changelog/v21_0001.png" alt="v21_0001" width="50%"><img src="./wiki/changelog/v21_0002.png" alt="v21_0002" width="40%">
 
-<img src="./wiki/changelog/v21_0003.png" alt="v21_0003" width="45%"><img src="./wiki/changelog/v21_0004.png" alt="v21_0004" width="45%">
+<img src="./wiki/changelog/v21_0003.png" alt="v21_0003" width="40%"><img src="./wiki/changelog/v21_0004.png" alt="v21_0004" width="50%">
 
  | **v22** | [**v21 ->**](Changelog-v21)
