@@ -10,4 +10,8 @@
 - 🛠️ 共通系処理のコード見直し ( PR [#1061](https://github.com/cwtickle/danoniplus/pull/1061) )
 - 🛠️ 非推奨関数を danoni_legacy_function.js へ移動 ( PR [#1062](https://github.com/cwtickle/danoniplus/pull/1062) )
 
+<img src="./changelog/v21_0001.png" alt="v21_0001" width="50%"><img src="./changelog/v21_0002.png" alt="v21_0002" width="40%">
+
+<img src="./changelog/v21_0003.png" alt="v21_0003" width="45%"><img src="./changelog/v21_0004.png" alt="v21_0004" width="45%">
+
  | **v22** | [**v21 ->**](Changelog-v21)
