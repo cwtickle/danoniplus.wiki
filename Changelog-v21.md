@@ -7,12 +7,16 @@
 - 🛠️ タイトル画面、結果画面で「Ctrl+C」(コピー)が機能するよう改善 ( PR [#1053](https://github.com/cwtickle/danoniplus/pull/1053) )
 - 🛠️ 共通系処理のコード見直し ( PR [#1054](https://github.com/cwtickle/danoniplus/pull/1054), [#1055](https://github.com/cwtickle/danoniplus/pull/1055) )
 
+<img src="./wiki/changelog/v21_0001.png" alt="v21_0001" width="70%">
+
 ## v21.4.2 ([2021-04-07](https://github.com/cwtickle/danoniplus/releases/tag/v21.4.2))
 - ⭐ キーコンフィグの対応キー箇所をボタンに変更 ( PR [#1040](https://github.com/cwtickle/danoniplus/pull/1040), [#1048](https://github.com/cwtickle/danoniplus/pull/1048) )
 - 🛠️ キー数、共通処理系のコード整理 ( PR [#1041](https://github.com/cwtickle/danoniplus/pull/1041), [#1042](https://github.com/cwtickle/danoniplus/pull/1042), [#1043](https://github.com/cwtickle/danoniplus/pull/1043), [#1045](https://github.com/cwtickle/danoniplus/pull/1045), [#1046](https://github.com/cwtickle/danoniplus/pull/1046), [#1050](https://github.com/cwtickle/danoniplus/pull/1050) )
 - 🛠️ 警告ウィンドウ内の上下レイアウト崩れを改善 ( Issue [#823](https://github.com/cwtickle/danoniplus/pull/823), PR [#1046](https://github.com/cwtickle/danoniplus/pull/1046) )
 - 🐞 空の矢印データを含む譜面にS-Randomをかけるとフルコン演出が早まる問題を修正
  ( PR [#1044](https://github.com/cwtickle/danoniplus/pull/1044), Gitter [2021-04-06](https://gitter.im/danonicw/community?at=606c808592a3431fd67b1640) ) <- :boom: [**v3.1.0**](Changelog-v3#v310-2019-02-26)
+
+<img src="./wiki/changelog/v21_0002.png" alt="v21_0002" width="60%">
 
 ## v21.3.0 ([2021-04-03](https://github.com/cwtickle/danoniplus/releases/tag/v21.3.0))
 - 🛠️ 同じ警告メッセージが二重に表示される可能性がある問題を改善 ( PR [#1037](https://github.com/cwtickle/danoniplus/pull/1037)  )
@@ -26,6 +30,8 @@
 - 🛠️ danoni3.html のカスタムjsサンプルを更新 ( PR [#1034](https://github.com/cwtickle/danoniplus/pull/1034) )
 - 🛠️ メッセージ表示周りのコード整理 ( PR [#1033](https://github.com/cwtickle/danoniplus/pull/1033) )
 - 🛠️ CSSファイルの動的読み込みについて読込完了待ちをするよう変更 ( PR [#1033](https://github.com/cwtickle/danoniplus/pull/1033) )
+
+<img src="./wiki/changelog/v21_0003.png" alt="v21_0003" width="80%">
 
 ## v21.1.0 ([2021-03-19](https://github.com/cwtickle/danoniplus/releases/tag/v21.1.0))
 - ⭐ 譜面毎にカスタムゲージリストが作成できるように変更 ( PR [#1024](https://github.com/cwtickle/danoniplus/pull/1024) )
