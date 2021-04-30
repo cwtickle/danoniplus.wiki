@@ -6,25 +6,25 @@
 - v0は開発版のため、機能未実装や仕掛中がある場合があります。
 
 ## v0.77.x (2018-11-24)
-- ⭐️ リザルト画面に曲名・譜面名・設定したオプション表示を追加 ( #105 )
-- 🛠️ 事前読込対象にライフボーダー用画像を追加 ( #106 )
-- 🐞 結果画面表示のColor:OFFの表示不具合を修正 ( #107 )
+- ⭐️ リザルト画面に曲名・譜面名・設定したオプション表示を追加 ( [#105](https://github.com/cwtickle/danoniplus/pull/105) )
+- 🛠️ 事前読込対象にライフボーダー用画像を追加 ( [#106](https://github.com/cwtickle/danoniplus/pull/106) )
+- 🐞 結果画面表示のColor:OFFの表示不具合を修正 ( [#107](https://github.com/cwtickle/danoniplus/pull/107) )
 
 ## v0.76.x (2018-11-24)
-- ⭐️ Fadeinオプションにスライドバーを追加 ( #99 )
-- ⭐️ ライフゲージバーのデザイン追加、位置調整 ( #100, #102 )
-- 🐞 ライフゲージ非表示時の記述ミスを修正 ( #101 )
+- ⭐️ Fadeinオプションにスライドバーを追加 ( [#99](https://github.com/cwtickle/danoniplus/pull/99) )
+- ⭐️ ライフゲージバーのデザイン追加、位置調整 ( [#100](https://github.com/cwtickle/danoniplus/pull/100), [#102](https://github.com/cwtickle/danoniplus/pull/102) )
+- 🐞 ライフゲージ非表示時の記述ミスを修正 ( [#101](https://github.com/cwtickle/danoniplus/pull/101) )
 
 ## v0.75.x (2018-11-24)
 - ⭐️ ライフゲージバー初期実装
 
 ## v0.74.x (2018-11-23)
-- ⭐️ Displayオプションを実装
+- ⭐️ Displayオプションを実装 ( [#91](https://github.com/cwtickle/danoniplus/pull/91) )
 - 🛠️ 画面レイアウトの修正
 
 ## v0.73.x (2018-11-20)
-- 🛠️ varではなくconst/letで変数宣言するように変更 ( #85 )
-- 🛠️ 現在時刻の取得方法変更(performance.now()を利用) ( #87 )
+- 🛠️ varではなくconst/letで変数宣言するように変更 ( [#85](https://github.com/cwtickle/danoniplus/pull/85) )
+- 🛠️ 現在時刻の取得方法変更(performance.now()を利用) ( [#87](https://github.com/cwtickle/danoniplus/pull/87) )
 - 🛠️ 楽曲時間長を秒切り上げに変更
 
 ## v0.72.x (2018-11-20)
