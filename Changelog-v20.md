@@ -20,12 +20,19 @@
 - 🛠️ clearWindow関数にキーを押した状態の初期化処理、背景再描画処理を統合 ( PR [#1002](https://github.com/cwtickle/danoniplus/pull/1002), [#1003](https://github.com/cwtickle/danoniplus/pull/1003) ) 
 - 🛠️ setShortcutEvent関数にcreateScTextCommon関数を包含するよう変更 ( PR [#1002](https://github.com/cwtickle/danoniplus/pull/1002) )
 
+<img src="./wiki/changelog/v20_0001.png" alt="v20_0001" width="45%">
+<img src="./wiki/changelog/v20_0002.png" alt="v20_0002" width="45%">
+
 ## v20.3.1 ([2021-02-24](https://github.com/cwtickle/danoniplus/releases/tag/v20.3.1))
 - ⭐ 設定名、結果画面用の省略名を置き換える機能を実装 ( PR [#995](https://github.com/cwtickle/danoniplus/pull/995) )
 - 🛠️ 譜面選択リストにあるキー別フィルターボタンのID重複を解消 ( PR [#994](https://github.com/cwtickle/danoniplus/pull/994) )
 - 🛠️ MacOSのキー表示関係、ランク表示部分、その他コード重複部分を見直し ( PR [#994](https://github.com/cwtickle/danoniplus/pull/994), [#996](https://github.com/cwtickle/danoniplus/pull/996), [#998](https://github.com/cwtickle/danoniplus/pull/998), [#1000](https://github.com/cwtickle/danoniplus/pull/1000) )
 - 🛠️ フォントリスト取得関数にて優先フォントが指定できるよう変更 ( PR [#994](https://github.com/cwtickle/danoniplus/pull/994) )
 - 🐞 タイトル文字、譜面名のフォントサイズに関する不具合の修正 ( PR [#997](https://github.com/cwtickle/danoniplus/pull/997) ) <- :boom: [**v20.1.2**](Changelog-v20#v2012-2021-02-14) 
+
+<img src="./wiki/changelog/v20_0003.png" alt="v20_0003" width="75%">
+
+<img src="./wiki/changelog/v20_0004.png" alt="v20_0004" width="75%">
 
 ## v20.2.1 ([2021-02-20](https://github.com/cwtickle/danoniplus/releases/tag/v20.2.1))
 - 🛠️ KeyConfig画面のTo Settingsボタンの表示部にg_lblNameObjを適用 ( PR [#986](https://github.com/cwtickle/danoniplus/pull/986) )
