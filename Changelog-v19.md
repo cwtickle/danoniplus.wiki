@@ -62,6 +62,8 @@
 - ⭐ グラデーションの角度単位にrad, grad, turnが使えるよう変更 ( PR [#943](https://github.com/cwtickle/danoniplus/pull/943) )
 - 🛠️ リストのいずれかに部分一致検索（大小文字問わず）する処理を統一 ( PR [#943](https://github.com/cwtickle/danoniplus/pull/943) )
 
+<img src="./wiki/changelog/v19_0005.png" alt="v19_0005" width="60%">
+
 ## v19.1.0 ([2021-01-18](https://github.com/cwtickle/danoniplus/releases/tag/v19.1.0))
 - ⭐ danoni_setting.jsにカスタムゲージリストを追加 ( PR [#940](https://github.com/cwtickle/danoniplus/pull/940) )
 
