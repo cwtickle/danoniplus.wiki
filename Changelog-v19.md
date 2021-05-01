@@ -42,6 +42,10 @@
 - ⭐ 8keyにおいてEnterおにぎりを左側にするモードと12keyモードを実装 ( PR [#957](https://github.com/cwtickle/danoniplus/pull/957) )
 - 🐞 changeStyle関数のコードミスを修正 ( PR [#958](https://github.com/cwtickle/danoniplus/pull/958) ) <- :boom: [**v17.1.0**](Changelog-v17#v1710-2020-09-28)
 
+<img src="./wiki/changelog/v19_0002.png" alt="v19_0002" width="80%">
+
+<img src="./wiki/changelog/v19_0003.png" alt="v19_0003" width="80%">
+
 ## v19.3.0 ([2021-01-30](https://github.com/cwtickle/danoniplus/releases/tag/v19.3.0))
 - ⭐ ラベルテキスト及び説明文を danoni_constants.js へ移動・集約 ( PR [#946](https://github.com/cwtickle/danoniplus/pull/946) )
 - ⭐ musicFolderのカレントディレクトリ指定に対応 ( Issue [#935](https://github.com/cwtickle/danoniplus/pull/935), PR [#948](https://github.com/cwtickle/danoniplus/pull/948) )
@@ -49,6 +53,8 @@
 - ⭐ danoni_setting.js 側でデフォルトスキン・デフォルトカスタムJs指定に対応 ( PR [#950](https://github.com/cwtickle/danoniplus/pull/950) )
 - ⭐ Ready? 文字を直接書き換える設定を追加 ( PR [#946](https://github.com/cwtickle/danoniplus/pull/946) )
 - 🛠️ 各譜面の譜面情報を出力する「データ出力」を押したとき、メッセージが出るように変更 ( PR [#946](https://github.com/cwtickle/danoniplus/pull/946) )
+
+<img src="./wiki/changelog/v19_0004.png" alt="v19_0004" width="75%">
 
 ## v19.2.0 ([2021-01-20](https://github.com/cwtickle/danoniplus/releases/tag/v19.2.0))
 - ⭐ タイトルの背景矢印の透明度を指定できるように変更 ( Gitter [2021-01-18](https://gitter.im/danonicw/community?at=60058b1d5562a61e9ab284a6), PR [#942](https://github.com/cwtickle/danoniplus/pull/942) )
