@@ -41,6 +41,13 @@
 - 🛠️ 複数子要素を親要素へ追加する処理を集約 ( PR [#871](https://github.com/cwtickle/danoniplus/pull/871) )
 - 🛠️ 長い名前の関数を全体的に見直し、その他コード整理 ( PR [#872](https://github.com/cwtickle/danoniplus/pull/872), [#873](https://github.com/cwtickle/danoniplus/pull/873) )
 
+```javascript
+g_cxtDeleteFlg.btnStart = true;  // g_cxtDeleteFlg.(ボタンID) = true でボタンIDの右クリック処理をやめる
+g_cxtAddFunc.btnStart = _ => {
+    commentInit(); // g_cxtAddFunc.(ボタンID) に関数を定義することでその処理を後から挿入
+};
+```
+
 ## v17.4.3 ([2020-10-12](https://github.com/cwtickle/danoniplus/releases/tag/v17.4.3))
 - 🐞 矢印塗りつぶし有、ステップゾーンをOFFにした場合に矢印塗りつぶし部分が残る問題を修正 ( PR [#866](https://github.com/cwtickle/danoniplus/pull/866), [#868](https://github.com/cwtickle/danoniplus/pull/868) ) <- :boom: [**v5.12.0**](Changelog-v5#v5120-2019-06-14)
 - 🐞 DataSaveをOFFにしたとき、Reverseのstyleが反映されない問題を修正 ( PR [#867](https://github.com/cwtickle/danoniplus/pull/867) ) <- :boom: [**v17.0.1**](Changelog-v17#v1701-2020-09-27)
@@ -71,6 +78,13 @@
 - ⭐ ボタンクリック後の処理に対して処理を追加できる機能を実装 ( PR [#841](https://github.com/cwtickle/danoniplus/pull/841) )
 - ⭐ ボタン及びラベルのスタイル一括変更関数を実装 ( PR [#841](https://github.com/cwtickle/danoniplus/pull/841) )
 - 🐞 フェードイン時、フリーズアローの計算処理で止まる問題を修正 ( Gitter [2020-09-27](https://gitter.im/danonicw/community?at=5f7096740b5f3873c9f74f7e), PR [#842](https://github.com/cwtickle/danoniplus/pull/842) ) <- :boom: [**v17.0.1**](Changelog-v17#v1701-2020-09-27)
+
+```javascript
+g_btnDeleteFlg.btnStart = true;  // g_btnDeleteFlg.(ボタンID) = true でボタンIDが行っている処理をやめる
+g_btnAddFunc.btnStart = _ => {
+    commentInit(); // g_btnAddFunc.(ボタンID) に関数を定義することでその処理を後から挿入
+};
+```
 
 ## v17.0.1 ([2020-09-27](https://github.com/cwtickle/danoniplus/releases/tag/v17.0.1))
 - 🛠️ ラベル・ボタン・色付きオブジェクト作成用関数を作り直し ( Issue [#833](https://github.com/cwtickle/danoniplus/pull/833), PR [#834](https://github.com/cwtickle/danoniplus/pull/834) )
