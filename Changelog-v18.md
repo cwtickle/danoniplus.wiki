@@ -61,6 +61,10 @@
 - ⭐ 9A/9Bkeyの別キーモード時の配色を一部変更 ( PR [#905](https://github.com/cwtickle/danoniplus/pull/905) )
 - ⭐ Firefoxで画像のプリロードを有効にするよう変更 ( Issue [#899](https://github.com/cwtickle/danoniplus/pull/899), PR [#906](https://github.com/cwtickle/danoniplus/pull/906) )
 
+<img src="./wiki/changelog/v18_0003.png" alt="v18_0003" width="70%">
+
+<img src="./wiki/changelog/v18_0004.png" alt="v18_0004" width="70%">
+
 ## v18.4.0 ([2020-11-23](https://github.com/cwtickle/danoniplus/releases/tag/v18.4.0))
 - ⭐ 背景・マスクモーションのテキスト部分においてHTMLタグを許容するよう変更 ( Gitter [2020-11-21](https://gitter.im/danonicw/community?at=5fb8d6170451324f15281a98), PR [#895](https://github.com/cwtickle/danoniplus/pull/895) )
 - 🛠️ タグ用括弧のエスケープ文字を追加 ( PR [#896](https://github.com/cwtickle/danoniplus/pull/896) )
@@ -76,6 +80,8 @@
 - ⭐ 23keyを既定キーとして実装 ( Issue [#887](https://github.com/cwtickle/danoniplus/pull/887), PR [#888](https://github.com/cwtickle/danoniplus/pull/888) )
 - ⭐ 矢印・フリーズアロー色の強制グラデーション指定/解除設定を実装 ( Gitter [2020-11-08](https://gitter.im/danonicw/community?at=5fa7a00406fa0513dd9d1316), PR [#890](https://github.com/cwtickle/danoniplus/pull/890) )
 - 🛠️ ConfigType/ColorTypeについて右クリックによる逆回し設定に対応 ( PR [#890](https://github.com/cwtickle/danoniplus/pull/890) )
+
+<img src="./wiki/changelog/v18_0005.png" alt="v18_0005" width="70%">
 
 ## v18.1.0 ([2020-11-02](https://github.com/cwtickle/danoniplus/releases/tag/v18.1.0))
 - ⭐ Display設定周りのローカルストレージ保存に対応 ( Issue [#881](https://github.com/cwtickle/danoniplus/pull/881), PR [#885](https://github.com/cwtickle/danoniplus/pull/885) )
