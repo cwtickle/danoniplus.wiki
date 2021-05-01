@@ -67,6 +67,17 @@
 ## v19.1.0 ([2021-01-18](https://github.com/cwtickle/danoniplus/releases/tag/v19.1.0))
 - ⭐ danoni_setting.jsにカスタムゲージリストを追加 ( PR [#940](https://github.com/cwtickle/danoniplus/pull/940) )
 
+```javascript
+// カスタムゲージ設定(デフォルト)
+// 'ゲージ名': `回復・ダメージ量設定`　の形式で指定します。
+// (F : 矢印数によらず固定, V: 矢印数により変動)
+const g_presetGaugeList = {
+	'Original': `F`,
+	'Normal': `V`,
+	'Hard': `V`,
+};
+```
+
 ## v19.0.0 ([2021-01-17](https://github.com/cwtickle/danoniplus/releases/tag/v19.0.0))
 - ⭐ ゲージ設定(Gauge)のゲージ種・譜面別の入力補完に対応 ( PR [#937](https://github.com/cwtickle/danoniplus/pull/937) )
 - 🛠️ コード整理、非推奨関数を danoni_legacy_function.js へ移動 ( PR [#926](https://github.com/cwtickle/danoniplus/pull/926), [#934](https://github.com/cwtickle/danoniplus/pull/934), [#938](https://github.com/cwtickle/danoniplus/pull/938) )
