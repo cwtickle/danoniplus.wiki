@@ -31,7 +31,7 @@
 - 🛠️ メッセージ表示周りのコード整理 ( PR [#1033](https://github.com/cwtickle/danoniplus/pull/1033) )
 - 🛠️ CSSファイルの動的読み込みについて読込完了待ちをするよう変更 ( PR [#1033](https://github.com/cwtickle/danoniplus/pull/1033) )
 
-<img src="./wiki/changelog/v21_0003.png" alt="v21_0003" width="80%">
+<img src="./wiki/changelog/v21_0003.png" alt="v21_0003" width="90%">
 
 ## v21.1.0 ([2021-03-19](https://github.com/cwtickle/danoniplus/releases/tag/v21.1.0))
 - ⭐ 譜面毎にカスタムゲージリストが作成できるように変更 ( PR [#1024](https://github.com/cwtickle/danoniplus/pull/1024) )
