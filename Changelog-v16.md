@@ -62,6 +62,10 @@
 - 🛠️ CapsLockキーの無効化設定及び無効キーのメッセージを追加 ( Gitter [2020-08-17](https://gitter.im/danonicw/community?at=5f3a8e4a60892e0c69794df8), Issue [#805](https://github.com/cwtickle/danoniplus/pull/805), PR [#806](https://github.com/cwtickle/danoniplus/pull/806) )
 - 🛠️ Applicationキーがキーコンフィグ画面、メイン画面で反応しないよう変更 ( PR [#806](https://github.com/cwtickle/danoniplus/pull/806) )
 
+<img src="./wiki/changelog/v18_0001.png" alt="v18_0001" width="50%">
+
+<img src="./wiki/changelog/v18_0002.png" alt="v18_0002" width="50%">
+
 ## v16.0.4 ([2020-08-14](https://github.com/cwtickle/danoniplus/releases/tag/v16.0.4))
 - 🐞 テンキー一式、atmarkキーが反応しない問題を修正 ( PR [#799](https://github.com/cwtickle/danoniplus/pull/799), [#801](https://github.com/cwtickle/danoniplus/pull/801) ) <- :boom: [**v16.0.0**](Changelog-v16#v1600-2020-08-06)
 
