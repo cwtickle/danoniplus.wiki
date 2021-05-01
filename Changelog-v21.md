@@ -52,6 +52,6 @@ setColor/frzColor/setShadowColor/frzShadowColorの記述があれば、その値
 - 🛠️ キーコンフィグ画面の影矢印部分がColorTypeの変化に対応するよう変更 ( PR [#1013](https://github.com/cwtickle/danoniplus/pull/1013) )
 - 🛠️ キーコンフィグ画面、レベル計算ツール周りのコード整理 ( PR [#1016](https://github.com/cwtickle/danoniplus/pull/1016), [#1018](https://github.com/cwtickle/danoniplus/pull/1018), [#1021](https://github.com/cwtickle/danoniplus/pull/1021) )
 
-<img src="./wiki/changelog/v21_0005.png" alt="v21_0005" width="80%">
+<img src="./wiki/changelog/v21_0004.png" alt="v21_0004" width="80%">
 
 [**<- v22**](Changelog-v22) | **v21** | [**v20 ->**](Changelog-v20)
