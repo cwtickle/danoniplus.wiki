@@ -71,4 +71,11 @@
 - ⭐ ゲージ設定(Gauge)のゲージ種・譜面別の入力補完に対応 ( PR [#937](https://github.com/cwtickle/danoniplus/pull/937) )
 - 🛠️ コード整理、非推奨関数を danoni_legacy_function.js へ移動 ( PR [#926](https://github.com/cwtickle/danoniplus/pull/926), [#934](https://github.com/cwtickle/danoniplus/pull/934), [#938](https://github.com/cwtickle/danoniplus/pull/938) )
 
+```
+|gaugeHeavy=x,1,20,100|
+-> |gaugeHeavy=x,1,20,100$x,1,20,100$...$x,1,20,100|
+|gaugeEasy=70,2,5,40$80,2,7,40|
+-> |gaugeEasy=70,2,5,40$80,2,7,40$70,2,5,40$...$70,2,5,40|
+```
+
 [**<- v20**](Changelog-v20) | **v19** | [**v18** ->](Changelog-v18)
