@@ -7,13 +7,17 @@
 - 通常キーにおいて**シャッフルグループの複数指定**に対応
 - 一時的に**初期矢印色の割当先を変更**できる機能を実装
 - キーコンフィグ画面内の設定ボタンに対し、オンマウスで説明が出るよう変更
+- Shuffle設定において非対称ミラー (Asym-Mirror) の実装
+- Shuffle設定でシャッフルグループ内の入れ替えのみ可能な設定を追加 
 
 ### 💡 Feature Updates
-- [**v22.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v22.0.0)
+- [**v22.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v22.1.0) / [**v22.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v22.0.0)
 
 ### 📔 Documentation
+- [ゲーム画面の説明](https://github.com/cwtickle/danoniplus/wiki/AboutGameSystem)
 - [ID一覧](IdReferenceIndex)
 - [オブジェクト一覧](ObjectReferenceIndex) ( [g_lblNameObj / g_local_lblNameObj](https://github.com/cwtickle/danoniplus/wiki/obj-v0015-g_lblNameObj) / [g_msgObj / g_lbl_msgObj](https://github.com/cwtickle/danoniplus/wiki/obj-v0016-g_msgObj) )
+- 譜面ヘッダー仕様 ( [settingUse](https://github.com/cwtickle/danoniplus/wiki/dos-h0035-settingUse) )
 
 ## ⭐ v21 ([Changelog](Changelog-v21))
 - 初期矢印・フリーズアロー色(setColor/frzColor)の**譜面別設定**実装
