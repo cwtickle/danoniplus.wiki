@@ -11,8 +11,10 @@
 |appearanceUse=false|
 ```
 ### 説明
-設定画面の項目「Motion」「Scroll」「Shuffle」「AutoPlay」「Gauge」「Appearance」を作品の都合上使用させない場合に使用します。  
-「ScrollUse」については、falseにした場合でもReverseは設定可能です。  
+- 設定画面の項目「Motion」「Scroll」「Shuffle」「AutoPlay」「Gauge」「Appearance」を作品の都合上使用させない場合に使用します。  
+「scrollUse」については、falseにした場合でもReverseは設定可能です。  
+- 「shuffleUse」限定で、`|shuffleUse=group|`と指定することで「Random+」「S-Random+」を除外した設定に変更することができます。  
+この設定は譜面ヘッダー限定の設定で、danoni_setting.jsでは使用できません。
 
 |値|既定|内容|
 |----|----|----|
@@ -50,6 +52,7 @@ const g_presetSettingUse = {
 
 |Version|変更内容|
 |----|----|
-|[v10.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v10.2.1)|スクロール拡張実装に伴い、Scrollの利用有無設定を追加|
-|[v9.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v9.0.0)|Appearance実装に伴い、Appearanceの利用有無設定を追加|
-|[v3.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.1.0)|初回実装|
+|[v22.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v22.1.0)|・Shuffle設定について、部分適用するオプションを追加|
+|[v10.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v10.2.1)|・スクロール拡張実装に伴い、Scrollの利用有無設定を追加|
+|[v9.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v9.0.0)|・Appearance実装に伴い、Appearanceの利用有無設定を追加|
+|[v3.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.1.0)|・初回実装|
