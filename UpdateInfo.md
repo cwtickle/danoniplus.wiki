@@ -14,10 +14,10 @@
 - [**v22.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v22.1.0) / [**v22.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v22.0.0)
 
 ### 📔 Documentation
-- [ゲーム画面の説明](https://github.com/cwtickle/danoniplus/wiki/AboutGameSystem)
+- [ゲーム画面の説明](AboutGameSystem)
 - [ID一覧](IdReferenceIndex)
-- [オブジェクト一覧](ObjectReferenceIndex) ( [g_lblNameObj / g_local_lblNameObj](https://github.com/cwtickle/danoniplus/wiki/obj-v0015-g_lblNameObj) / [g_msgObj / g_lbl_msgObj](https://github.com/cwtickle/danoniplus/wiki/obj-v0016-g_msgObj) )
-- 譜面ヘッダー仕様 ( [settingUse](https://github.com/cwtickle/danoniplus/wiki/dos-h0035-settingUse) )
+- [オブジェクト一覧](ObjectReferenceIndex) ( [g_lblNameObj / g_local_lblNameObj](obj-v0015-g_lblNameObj) / [g_msgObj / g_lbl_msgObj](obj-v0016-g_msgObj) )
+- 譜面ヘッダー仕様 ( [settingUse](dos-h0035-settingUse) )
 
 ## ⭐ v21 ([Changelog](Changelog-v21))
 - 初期矢印・フリーズアロー色(setColor/frzColor)の**譜面別設定**実装
