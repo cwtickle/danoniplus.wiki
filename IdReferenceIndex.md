@@ -249,8 +249,12 @@
 - lnkKcType
 - lblcolorType [[lbl.ColorType](obj-v0015-g_lblNameObj#キーコンフィグ画面)]
 - lnkColorType
+- lnkColorTypeL
+- lnkColorTypeR
 - lblshuffleGroup [[lbl.ShuffleGroup](obj-v0015-g_lblNameObj#キーコンフィグ画面)]
 - lnkShuffleGroup
+- lnkShuffleGroupL
+- lnkShuffleGroupR
 - btnBack
   - scBack
 - lblPattern [[lbl.KeyPattern](obj-v0015-g_lblNameObj#キーコンフィグ画面)]
