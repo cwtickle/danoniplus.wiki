@@ -6,8 +6,7 @@
 - ⭐ ColorTypeに「Type3」「Type4」を追加 ( PR [#1071](https://github.com/cwtickle/danoniplus/pull/1071) )
 - ⭐ Asym-Mirrorが適用できるように14keyのシャッフルグループを追加 ( PR [#1069](https://github.com/cwtickle/danoniplus/pull/1069) )
 - 🛠️ 一時矢印色変更時に影矢印も色変更するよう見直し ( PR [#1070](https://github.com/cwtickle/danoniplus/pull/1070) )
-- 🛠️ ColorTypeの「Type1」「Type2」について影矢印が指定されていた場合、  
-黒（白）の塗りつぶしを指定するように変更 ( PR [#1071](https://github.com/cwtickle/danoniplus/pull/1071) )
+- 🛠️ ColorTypeの「Type1」「Type2」について影矢印が指定されていた場合、黒（白）の塗りつぶしを指定するように変更 ( PR [#1071](https://github.com/cwtickle/danoniplus/pull/1071) )
 - 🛠️ ColorType, ShuffleGroupに対して順方向、逆方向のボタンを追加 ( PR [#1071](https://github.com/cwtickle/danoniplus/pull/1071) )
 - 🛠️ 明背景用のColorTypeについてフリーズアローヒット時の色味を調整 ( PR [#1071](https://github.com/cwtickle/danoniplus/pull/1071) )
 - 🛠️ オンマウス時のメッセージを更新 ( PR [#1072](https://github.com/cwtickle/danoniplus/pull/1072) )
