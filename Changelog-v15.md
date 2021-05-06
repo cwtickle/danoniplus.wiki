@@ -31,6 +31,8 @@
 - ⭐ 7, 11, 11L, 11Wkeyにおいて12keyモードを実装 ( Issue [#769](https://github.com/cwtickle/danoniplus/pull/769), PR [#770](https://github.com/cwtickle/danoniplus/pull/770) )
 - 🛠️ キーコンフィグのConfigTypeの挙動を改善 ( Issue [#767](https://github.com/cwtickle/danoniplus/pull/767), PR [#771](https://github.com/cwtickle/danoniplus/pull/771) )
 
+<img src="./wiki/changelog/v15_0001.png" alt="v15_0001" width="60%">
+
 ## v15.5.0 ([2020-07-02](https://github.com/cwtickle/danoniplus/releases/tag/v15.5.0))
 - ⭐ 歌詞表示でフォントサイズが変更できる構文を追加 ( PR [#757](https://github.com/cwtickle/danoniplus/pull/757) )
 - 🛠️ バージョン比較用のリンクをSecurity Policyに変更 ( Issue [#759](https://github.com/cwtickle/danoniplus/pull/759), PR [#760](https://github.com/cwtickle/danoniplus/pull/760) )
@@ -81,5 +83,7 @@
 - 🛠️ 外部リンクに対してオンマウスでURLを表示 ( PR [#708](https://github.com/cwtickle/danoniplus/pull/708) )
 - 🛠️ ロード画面の譜面読込前にカスタム関数を追加 ( PR [#709](https://github.com/cwtickle/danoniplus/pull/709) )
 - 🛠️ AutoPlay「ON」を「ALL」に名称変更 ( PR [#705](https://github.com/cwtickle/danoniplus/pull/705) )
+
+<img src="./wiki/changelog/v15_0002.png" alt="v15_0002" width="70%">
 
 [**<- v16**](Changelog-v16) | **v15** | [**v14 ->**](Changelog-v14)
