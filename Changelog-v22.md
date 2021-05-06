@@ -11,6 +11,8 @@
 - 🛠️ 明背景用のColorTypeについてフリーズアローヒット時の色味を調整 ( PR [#1071](https://github.com/cwtickle/danoniplus/pull/1071) )
 - 🛠️ オンマウス時のメッセージを更新 ( PR [#1072](https://github.com/cwtickle/danoniplus/pull/1072) )
 
+<img src="./wiki/changelog/v22_0005.png" alt="v22_0005" width="75%">
+
 ## v22.1.0 ([2021-05-03](https://github.com/cwtickle/danoniplus/releases/tag/v22.1.0))
 - ⭐ Shuffle設定において非対称ミラー (Asym-Mirror) を実装 ( PR [#1067](https://github.com/cwtickle/danoniplus/pull/1067) )
 - ⭐ Shuffle設定でシャッフルグループ内の入れ替えのみ可能な設定を追加 ( Issue [#1065](https://github.com/cwtickle/danoniplus/pull/1065), PR [#1066](https://github.com/cwtickle/danoniplus/pull/1066) )
