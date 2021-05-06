@@ -46,6 +46,8 @@
 - 🐞 カスタムゲージ使用時にクリア失敗時のリザルトモーションが使用できない問題を修正 ( Issue [#749](https://github.com/cwtickle/danoniplus/pull/749), PR [#751](https://github.com/cwtickle/danoniplus/pull/751) ) <- :boom: [**v9.4.0**](Changelog-v9#v940-2019-10-20)
 - 🐞 主要画像をpngに設定したときの参照誤りを修正 ( Issue [#746](https://github.com/cwtickle/danoniplus/pull/746), PR [#750](https://github.com/cwtickle/danoniplus/pull/750) ) <- :boom: [**v15.1.0**](Changelog-v15#v1510-2020-05-21)
 
+<img src="./wiki/changelog/v15_0004.png" alt="v15_0004" width="60%">
+
 ## v15.2.2 ([2020-06-21](https://github.com/cwtickle/danoniplus/releases/tag/v15.2.2))
 - 🛠️ プレイ中に他のキーイベントが呼ばれないようにするよう変更 ( PR [#741](https://github.com/cwtickle/danoniplus/pull/741) )
 
@@ -58,6 +60,8 @@
 - ⭐ Background:OFF時にjdgYを初期化する設定を追加 ( Issue [#714](https://github.com/cwtickle/danoniplus/pull/714), PR [#733](https://github.com/cwtickle/danoniplus/pull/733) )
 - ⭐ 譜面分割、譜面番号固定をタグ指定だけでなくクエリでも指定できるように変更 ( PR [#735](https://github.com/cwtickle/danoniplus/pull/735) )
 - ⭐ 曲名・アーティスト名表示の動的設定機能を実装 ( PR [#735](https://github.com/cwtickle/danoniplus/pull/735) )
+
+<img src="./wiki/changelog/v15_0003.png" alt="v15_0003" width="60%">
 
 ## v15.1.3 ([2020-05-26](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.3))
 - 🐞 フリーズアローヒット時の矢印色が変化しない問題を修正 ( PR [#731](https://github.com/cwtickle/danoniplus/pull/731) ) <- :boom: [**v15.1.0**](Changelog-v15#v1510-2020-05-21)
