@@ -237,7 +237,7 @@
 ### キーコンフィグ画面
 - getKeyConfigColor (_j, _colorPos)
 - changeKeyConfigColor (_j, _k, _cssName)
-- changeTmpColor (_scrollNum)
+- changeTmpColor (_j, _scrollNum)
 - makeKCButtonHeader (_id, _name, {x, y, w, h, siz, align, ...rest}, ..._classes)
 - makeKCButton (_id, _text, _func, {x, y, w, h, siz, borderStyle, cxtFunc, ...rest}, _mainClass, ..._classes)
 - viewShuffleGroup (_num)
