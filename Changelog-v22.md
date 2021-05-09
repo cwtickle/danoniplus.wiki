@@ -11,16 +11,12 @@
 - 🛠️ 明背景用のColorTypeについてフリーズアローヒット時の色味を調整 ( PR [#1071](https://github.com/cwtickle/danoniplus/pull/1071) )
 - 🛠️ オンマウス時のメッセージを更新 ( PR [#1072](https://github.com/cwtickle/danoniplus/pull/1072) )
 
-[📝 **ソースコード差分 / Source code diff** ](https://github.com/cwtickle/danoniplus/compare/v22.1.0...v22.2.0#files_bucket)
-
 <img src="./wiki/changelog/v22_0005.png" alt="v22_0005" width="75%">
 
 ## v22.1.0 ([2021-05-03](https://github.com/cwtickle/danoniplus/releases/tag/v22.1.0))
 - ⭐ Shuffle設定において非対称ミラー (Asym-Mirror) を実装 ( PR [#1067](https://github.com/cwtickle/danoniplus/pull/1067) )
 - ⭐ Shuffle設定でシャッフルグループ内の入れ替えのみ可能な設定を追加 ( Issue [#1065](https://github.com/cwtickle/danoniplus/pull/1065), PR [#1066](https://github.com/cwtickle/danoniplus/pull/1066) )
 - 🛠️ シャッフルグループが複数の場合、「Random+」「S-Random+」の表記を統一 ( PR [#1064](https://github.com/cwtickle/danoniplus/pull/1064) )
-
-[📝 **ソースコード差分 / Source code diff** ](https://github.com/cwtickle/danoniplus/compare/v22.0.0...v22.1.0#files_bucket)
 
 ## v22.0.0 ([2021-04-28](https://github.com/cwtickle/danoniplus/releases/tag/v22.0.0))
 - ⭐ 通常キーにおいてシャッフルグループの複数指定に対応 ( PR [#1059](https://github.com/cwtickle/danoniplus/pull/1059) )
@@ -29,8 +25,6 @@
 - 🛠️ キーコンフィグ画面でシャッフル有効時、シャッフルグループを表示するように変更 ( PR [#1059](https://github.com/cwtickle/danoniplus/pull/1059) )
 - 🛠️ 共通系処理のコード見直し ( PR [#1061](https://github.com/cwtickle/danoniplus/pull/1061) )
 - 🛠️ 非推奨関数を danoni_legacy_function.js へ移動 ( PR [#1062](https://github.com/cwtickle/danoniplus/pull/1062) )
-
-[📝 **ソースコード差分 / Source code diff** ](https://github.com/cwtickle/danoniplus/compare/v21.5.0...v22.0.0#files_bucket)
 
 <img src="./wiki/changelog/v22_0001.png" alt="v22_0001" width="55%"><img src="./wiki/changelog/v22_0002.png" alt="v22_0002" width="45%">
 
