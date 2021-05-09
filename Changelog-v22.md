@@ -3,6 +3,8 @@
  | **v22** | [**v21 ->**](Changelog-v21)
 
 ## v22.2.0 ([2021-05-05](https://github.com/cwtickle/danoniplus/releases/tag/v22.2.0))
+[📝 **v22.1.0 -> v22.2.0** ](https://github.com/cwtickle/danoniplus/compare/v22.1.0...v22.2.0#files_bucket)
+
 - ⭐ ColorTypeに「Type3」「Type4」を追加 ( PR [#1071](https://github.com/cwtickle/danoniplus/pull/1071) )
 - ⭐ Asym-Mirrorが適用できるように14keyのシャッフルグループを追加 ( PR [#1069](https://github.com/cwtickle/danoniplus/pull/1069) )
 - 🛠️ 一時矢印色変更時に影矢印も色変更するよう見直し ( PR [#1070](https://github.com/cwtickle/danoniplus/pull/1070) )
@@ -14,6 +16,8 @@
 <img src="./wiki/changelog/v22_0005.png" alt="v22_0005" width="75%">
 
 ## v22.1.0 ([2021-05-03](https://github.com/cwtickle/danoniplus/releases/tag/v22.1.0))
+[📝 **v22.0.0 -> v22.1.0** ](https://github.com/cwtickle/danoniplus/compare/v22.0.0...v22.1.0#files_bucket)
+
 - ⭐ Shuffle設定において非対称ミラー (Asym-Mirror) を実装 ( PR [#1067](https://github.com/cwtickle/danoniplus/pull/1067) )
 - ⭐ Shuffle設定でシャッフルグループ内の入れ替えのみ可能な設定を追加 ( Issue [#1065](https://github.com/cwtickle/danoniplus/pull/1065), PR [#1066](https://github.com/cwtickle/danoniplus/pull/1066) )
 - 🛠️ シャッフルグループが複数の場合、「Random+」「S-Random+」の表記を統一 ( PR [#1064](https://github.com/cwtickle/danoniplus/pull/1064) )
