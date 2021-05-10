@@ -27,3 +27,10 @@
 |音量設定|:heavy_check_mark:<br>問題なし|:heavy_check_mark: (Windows) 問題なし<br>:x: (Mac / iPad) 常時100％|
 |フェードイン音量|:heavy_check_mark:<br>問題なし|:heavy_check_mark: (Windows) 問題なし<br>:x: (Mac / iPad) フェードインしない|
 |フェードアウト音量|:heavy_check_mark:<br>問題なし|:heavy_check_mark: (Windows) 問題なし<br>:x: (Mac / iPad) フェードアウトしない|
+
+## iOSにおける開始方法の違い
+- iOSの場合、ユーザ操作無しに楽曲を自動再生することができません。  
+このため、iOSに限り開始直前に開始確認ボタンを追加しています。
+
+
+
