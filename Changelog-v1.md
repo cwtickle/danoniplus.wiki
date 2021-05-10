@@ -8,48 +8,90 @@
 ## v1.15.17 ([2019-10-08](https://github.com/cwtickle/danoniplus/releases/tag/v1.15.17))
 - 🐞 速度変化が同一フレームにあると正常に動作しなくなる不具合を修正 ( PR [#477](https://github.com/cwtickle/danoniplus/pull/477) ) <- :boom: **initial**
 
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v1.15.17)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v1.15.16...v1.15.17#files_bucket)
+
 ## v1.15.16 ([2019-10-06](https://github.com/cwtickle/danoniplus/releases/tag/v1.15.16))
 - 🐞 エスケープ文字の適用順序誤りを修正 ( PR [#472](https://github.com/cwtickle/danoniplus/pull/472), [#473](https://github.com/cwtickle/danoniplus/pull/473) ) <- :boom: [**v0.66.x**](Changelog-v0#v066x-2018-11-16)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v1.15.16)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v1.15.15...v1.15.16#files_bucket)
 
 ## v1.15.15 ([2019-09-23](https://github.com/cwtickle/danoniplus/releases/tag/v1.15.15))
 - 🐞 ロード画面でEnterを押すと複数回ロードが発生する問題を修正 ( PR [#432](https://github.com/cwtickle/danoniplus/pull/432) ) <- :boom: **initial**
 - 🐞 メイン画面で曲中リトライキーを連打した場合に譜面がずれることがある問題を修正 ( PR [#433](https://github.com/cwtickle/danoniplus/pull/433) ) <- :boom: **initial**
 
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v1.15.15)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v1.15.14...v1.15.15#files_bucket)
+
 ## v1.15.14 ([2019-09-16](https://github.com/cwtickle/danoniplus/releases/tag/v1.15.14))
 - 🐞 ゲームオーバー時の200ミリ秒遅延により、ハイスコア表示がおかしくなることがある問題を修正 ( PR [#428](https://github.com/cwtickle/danoniplus/pull/428) ) <- :boom: **initial**
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v1.15.14)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v1.15.13...v1.15.14#files_bucket)
 
 ## v1.15.13 ([2019-09-15](https://github.com/cwtickle/danoniplus/releases/tag/v1.15.13))
 - 🐞 速度変化が補正込みで負のフレームにあるときの不具合を修正 ( PR [#426](https://github.com/cwtickle/danoniplus/pull/426) ) <- :boom: **initial**
 
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v1.15.13)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v1.15.12...v1.15.13#files_bucket)
+
 ## v1.15.12 ([2019-08-03](https://github.com/cwtickle/danoniplus/releases/tag/v1.15.12))
 - 🐞 back_dataで0フレームが指定された場合に動作しないことがある問題を修正 ( PR [#388](https://github.com/cwtickle/danoniplus/pull/388) ) <- :boom: [**v0.65.x**](Changelog-v0#v065x-2018-11-16)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v1.15.12)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v1.15.11...v1.15.12#files_bucket)
 
 ## v1.15.11 ([2019-07-21](https://github.com/cwtickle/danoniplus/releases/tag/v1.15.11))
 - 🐞 リザルト画面で、フェードアウト中にTitleBack/Retryするとフェードアウト状態が引き継がれてしまう問題を修正 ( PR [#384](https://github.com/cwtickle/danoniplus/pull/384) ) <- :boom: [**v0.68.x**](Changelog-v0#v068x-2018-11-17)
 
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v1.15.11)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v1.15.10...v1.15.11#files_bucket)
+
 ## v1.15.10 ([2019-07-06](https://github.com/cwtickle/danoniplus/releases/tag/v1.15.10))
 - 🐞 フェードイン時に個別加速が掛からない問題を修正 ( PR [#363](https://github.com/cwtickle/danoniplus/pull/363) ) <- :boom: **initial**
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v1.15.10)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v1.15.9...v1.15.10#files_bucket)
 
 ## v1.15.9 ([2019-06-18](https://github.com/cwtickle/danoniplus/releases/tag/v1.15.9))
 - 🛠️ フリーズアローの枠外判定の修正・見直し（条件により止まってしまう問題の修正）( PR [#341](https://github.com/cwtickle/danoniplus/pull/341) )
 - 🐞 フリーズアローのみの譜面が再生できない問題を修正 ( PR [#343](https://github.com/cwtickle/danoniplus/pull/343) ) <- :boom: **initial**
 
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v1.15.9)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v1.15.8...v1.15.9#files_bucket)
+
 ## v1.15.8 ([2019-05-31](https://github.com/cwtickle/danoniplus/releases/tag/v1.15.8))
 - 🐞 判定基準位置が1フレーム手前になっている問題を修正 ( PR [#318](https://github.com/cwtickle/danoniplus/pull/318), [#323](https://github.com/cwtickle/danoniplus/pull/323) ) <- :boom: **initial**
 
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v1.15.8)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v1.15.4...v1.15.8#files_bucket)
+
 ## v1.15.4 ([2019-05-11](https://github.com/cwtickle/danoniplus/releases/tag/v1.15.4))
 - 🐞 ライフ回復・ダメージ量計算でフリーズアローのカウントが間違っていたのを修正 ( PR [#284](https://github.com/cwtickle/danoniplus/pull/284) ) <- :boom: [**v0.72.x**](Changelog-v0#v072x-2018-11-20)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v1.15.4)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v1.15.3...v1.15.4#files_bucket)
 
 ## v1.15.3 ([2019-04-27](https://github.com/cwtickle/danoniplus/releases/tag/v1.15.3))
 - 🛠️ back_dataでX/Y座標の整数値制限を緩和（小数が使えるように）( PR [#254](https://github.com/cwtickle/danoniplus/pull/254) ) 
 - 🐞 back_dataでOpacityが機能していない問題を修正 ( PR [#254](https://github.com/cwtickle/danoniplus/pull/254) ) <- :boom: [**v0.65.x**](Changelog-v0#v065x-2018-11-16)
 
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v1.15.3)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v1.15.2...v1.15.3#files_bucket)
+
 ## v1.15.2 ([2019-02-12](https://github.com/cwtickle/danoniplus/releases/tag/v1.15.2))
 - 🐞 フェードイン時間がblankFrameより小さい時にタイミングがずれる問題を修正 ( PR [#192](https://github.com/cwtickle/danoniplus/pull/192) ) <- :boom: [**v0.63.x**](Changelog-v0#v063x-2018-11-13)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v1.15.2)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v1.15.1...v1.15.2#files_bucket)
 
 ## v1.15.1 ([2019-01-24](https://github.com/cwtickle/danoniplus/releases/tag/v1.15.1))
 - 🐞 フェードアウト中にリザルト画面へ移行させた場合の音量不具合を修正 ( PR [#167](https://github.com/cwtickle/danoniplus/pull/167) ) <- :boom: **initial**
 - 🐞 初期ライフ量が常に整数値になるように修正 ( PR [#167](https://github.com/cwtickle/danoniplus/pull/167) ) <- :boom: **initial**
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v1.15.1)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v1.15.0...v1.15.1#files_bucket)
 
 ----
 
