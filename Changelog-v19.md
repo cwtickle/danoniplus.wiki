@@ -6,13 +6,22 @@
 - 🐞 空の矢印データを含む譜面にS-Randomをかけるとフルコン演出が早まる問題を修正
  ( PR [#1044](https://github.com/cwtickle/danoniplus/pull/1044), Gitter [2021-04-06](https://gitter.im/danonicw/community?at=606c808592a3431fd67b1640) ) <- :boom: [**v3.1.0**](Changelog-v3#v310-2019-02-26)
 
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v19.5.7)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.5.6...v19.5.7#files_bucket)
+
 ## v19.5.6 ([2021-03-06](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.6))
 - 🛠️ Base64エンコードした曲データを直接デコードするよう変更 ( PR [#1009](https://github.com/cwtickle/danoniplus/pull/1009) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v19.5.6)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.5.5...v19.5.6#files_bucket)
 
 ## v19.5.5 ([2021-02-20](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.5))
 - 🛠️ KeyConfig画面のTo Settingsボタンの表示部にg_lblNameObjを適用 ( PR [#986](https://github.com/cwtickle/danoniplus/pull/986) )
 - 🛠️ imgタグ生成時においてcrossOrigin属性を付与するよう変更 ( PR [#988](https://github.com/cwtickle/danoniplus/pull/988) )
 - 🐞 preloadFile関数において画像ファイル以外が指定された場合の問題を修正 ( PR [#989](https://github.com/cwtickle/danoniplus/pull/989) ) <- :boom: [**v18.5.0**](Changelog-v18#v1850-2020-12-20) 
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v19.5.5)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.5.4...v19.5.5#files_bucket)
 
 ## v19.5.4 ([2021-02-16](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.4))
 - 🛠️ キーコンフィグ画面以外の戻るボタンのショートカットキーにShift+Tabを追加割り当て ( PR [#981](https://github.com/cwtickle/danoniplus/pull/981) )
@@ -21,8 +30,14 @@
 他のキーを押すとCopyResultが動いてしまう問題を修正 ( PR [#981](https://github.com/cwtickle/danoniplus/pull/981) ) <- :boom: [**v19.5.0**](Changelog-v19#v1950-2021-02-09)
 - 🐞 対象が無いときにショートカットキーを使うとエラーになることがある問題を修正 ( PR [#983](https://github.com/cwtickle/danoniplus/pull/983) ) <- :boom: [**v19.5.0**](Changelog-v19#v1950-2021-02-09)
 
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v19.5.4)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.5.3...v19.5.4#files_bucket)
+
 ## v19.5.3 ([2021-02-13](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.3))
 - 🛠️ Adjustment設定のショートカットにテンキーの「+」「-」を追加で割り当て ( PR [#973](https://github.com/cwtickle/danoniplus/pull/973) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v19.5.3)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.5.2...v19.5.3#files_bucket)
 ----
 
 ## v19.5.2 ([2021-02-12](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.2))
@@ -30,10 +45,16 @@
 - 🛠️ ResultViewで利用している g_resultMsgObj を廃止し、resultViewText関数へ置き換え ( PR [#968](https://github.com/cwtickle/danoniplus/pull/968) )
 - 🐞 createCss2Button関数にて右クリック拡張ができない場合がある問題を修正 ( PR [#970](https://github.com/cwtickle/danoniplus/pull/970) ) <- :boom: [**v17.5.0**](Changelog-v17#v1750-2020-10-17)
 
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v19.5.2)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.5.0...v19.5.2#files_bucket)
+
 ## v19.5.0 ([2021-02-09](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.0))
 - ⭐ 画面別ショートカットキーを実装 ( PR [#964](https://github.com/cwtickle/danoniplus/pull/964) )
 - 🛠️ Ready? の文字幅を画面幅に合わせるよう変更 ( PR [#966](https://github.com/cwtickle/danoniplus/pull/966) ) 
 - 🐞 譜面明細画面でデータ出力ボタンを押した後、譜面選択できない問題を修正 ( PR [#965](https://github.com/cwtickle/danoniplus/pull/965) ) <- :boom: [**v19.3.0**](Changelog-v19#v1930-2021-01-30)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v19.5.0)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.4.1...v19.5.0#files_bucket)
 
 <img src="./wiki/changelog/v19_0001.png" alt="v19_0001" width="90%">
 
@@ -41,6 +62,9 @@
 - ⭐ 作品htmlの配置場所の変更に対応 ( PR [#955](https://github.com/cwtickle/danoniplus/pull/955), [#959](https://github.com/cwtickle/danoniplus/pull/959) )
 - ⭐ 8keyにおいてEnterおにぎりを左側にするモードと12keyモードを実装 ( PR [#957](https://github.com/cwtickle/danoniplus/pull/957) )
 - 🐞 changeStyle関数のコードミスを修正 ( PR [#958](https://github.com/cwtickle/danoniplus/pull/958) ) <- :boom: [**v17.1.0**](Changelog-v17#v1710-2020-09-28)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v19.4.1)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.3.0...v19.4.1#files_bucket)
 
 <img src="./wiki/changelog/v19_0002.png" alt="v19_0002" width="80%">
 
@@ -54,6 +78,9 @@
 - ⭐ Ready? 文字を直接書き換える設定を追加 ( PR [#946](https://github.com/cwtickle/danoniplus/pull/946) )
 - 🛠️ 各譜面の譜面情報を出力する「データ出力」を押したとき、メッセージが出るように変更 ( PR [#946](https://github.com/cwtickle/danoniplus/pull/946) )
 
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v19.3.0)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.2.0...v19.3.0#files_bucket)
+
 <img src="./wiki/changelog/v19_0004.png" alt="v19_0004" width="75%">
 
 ## v19.2.0 ([2021-01-20](https://github.com/cwtickle/danoniplus/releases/tag/v19.2.0))
@@ -62,10 +89,16 @@
 - ⭐ グラデーションの角度単位にrad, grad, turnが使えるよう変更 ( PR [#943](https://github.com/cwtickle/danoniplus/pull/943) )
 - 🛠️ リストのいずれかに部分一致検索（大小文字問わず）する処理を統一 ( PR [#943](https://github.com/cwtickle/danoniplus/pull/943) )
 
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v19.2.0)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.1.0...v19.2.0#files_bucket)
+
 <img src="./wiki/changelog/v19_0005.png" alt="v19_0005" width="60%">
 
 ## v19.1.0 ([2021-01-18](https://github.com/cwtickle/danoniplus/releases/tag/v19.1.0))
 - ⭐ danoni_setting.jsにカスタムゲージリストを追加 ( PR [#940](https://github.com/cwtickle/danoniplus/pull/940) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v19.1.0)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.0.0...v19.1.0#files_bucket)
 
 ```javascript
 // カスタムゲージ設定(デフォルト)
@@ -81,6 +114,9 @@ const g_presetGaugeList = {
 ## v19.0.0 ([2021-01-17](https://github.com/cwtickle/danoniplus/releases/tag/v19.0.0))
 - ⭐ ゲージ設定(Gauge)のゲージ種・譜面別の入力補完に対応 ( PR [#937](https://github.com/cwtickle/danoniplus/pull/937) )
 - 🛠️ コード整理、非推奨関数を danoni_legacy_function.js へ移動 ( PR [#926](https://github.com/cwtickle/danoniplus/pull/926), [#934](https://github.com/cwtickle/danoniplus/pull/934), [#938](https://github.com/cwtickle/danoniplus/pull/938) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v19.0.0)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v18.9.3...v19.0.0#files_bucket)
 
 ```
 |gaugeHeavy=x,1,20,100|
