@@ -13,7 +13,7 @@
 - 一時的にシャッフルグループ番号を変更できる機能を実装
 
 ### 💡 Feature Updates
-- [**v22.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v22.3.0) / [**v22.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v22.2.0) / [**v22.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v22.1.0) / [**v22.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v22.0.0)
+- [**v22.3.1**](https://github.com/cwtickle/danoniplus/releases/tag/v22.3.1) / [**v22.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v22.2.0) / [**v22.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v22.1.0) / [**v22.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v22.0.0)
 
 ### 📔 Documentation
 - [ゲーム画面の説明](AboutGameSystem)
