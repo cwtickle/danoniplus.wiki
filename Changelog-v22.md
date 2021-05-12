@@ -7,8 +7,8 @@
 - ⭐ 9A/11ikeyのシャッフルグループを追加 ( PR [#1074](https://github.com/cwtickle/danoniplus/pull/1074) )
 - 🛠️ キーコンフィグ設定、カーソル処理に関するコード見直し ( PR [#1076](https://github.com/cwtickle/danoniplus/pull/1076), [#1077](https://github.com/cwtickle/danoniplus/pull/1077) )
 
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v22.3.0)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v22.2.0...v22.3.0#files_bucket)
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v22.3.1)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v22.2.0...v22.3.1#files_bucket)
 
 ## v22.2.0 ([2021-05-05](https://github.com/cwtickle/danoniplus/releases/tag/v22.2.0))
 - ⭐ ColorTypeに「Type3」「Type4」を追加 ( PR [#1071](https://github.com/cwtickle/danoniplus/pull/1071) )
