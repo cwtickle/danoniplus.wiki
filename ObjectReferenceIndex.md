@@ -80,6 +80,7 @@
     - flowTimeline ()
 8. 結果画面表示
     - resultInit ()
+      - getShuffleName ()
       - withOptions (_flg, _defaultSet, _displayText)
     - flowResultTimeline ()
 
@@ -107,6 +108,7 @@
 - [**checkLightOrDark** (_colorStr)](fnc-c0041-checkLightOrDark) [:pencil:](fnc-c0041-checkLightOrDark/_edit)
 - **copyArray2d** (_array2d)
 - **sumData** (_array)
+- **nextPos** (_basePos, _num, _length)
 - transCode (_setKey)
 - blockCode (_setKey)
 - [**openLink** (_url)](fnc-c0018-openLink) [:pencil:](fnc-c0018-openLink/_edit)
@@ -168,6 +170,9 @@
 - drawMainSpriteData (_frame, _depthName)
 - getSpriteJumpFrame (_frames)
 - drawTitleResultMotion (_spriteName)
+- getShadowColor (_colorPos, _arrowColor)
+- getKeyInfo ()
+- updateKeyInfo (_header, _keyCtrlPtn)
 - changeSetColor()
 
 ### タイトル画面
@@ -238,8 +243,10 @@
 - getKeyConfigColor (_j, _colorPos)
 - changeKeyConfigColor (_j, _k, _cssName)
 - changeTmpColor (_j, _scrollNum)
+- changeTmpShuffleNum (_j, _scrollNum)
 - makeKCButtonHeader (_id, _name, {x, y, w, h, siz, align, ...rest}, ..._classes)
 - makeKCButton (_id, _text, _func, {x, y, w, h, siz, borderStyle, cxtFunc, ...rest}, _mainClass, ..._classes)
+- makeMiniKCButton (_id, _directionFlg, _func, { x, y, w, h, siz })
 - viewShuffleGroup (_num)
 - setShuffleGroup (_scrollNum)
 - searchNextCursor (_pos)
