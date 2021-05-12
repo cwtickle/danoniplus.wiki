@@ -3,7 +3,7 @@
  | **v22** | [**v21 ->**](Changelog-v21)
 
 ## v22.3.1 ([2021-05-12](https://github.com/cwtickle/danoniplus/releases/tag/v22.3.1))
-- ⭐ 一時的にシャッフルグループ番号を変更できる機能を実装 ( PR [#1075](https://github.com/cwtickle/danoniplus/pull/1075) )
+- ⭐ 一時的にシャッフルグループ番号を変更できる機能を実装 ( PR [#1075](https://github.com/cwtickle/danoniplus/pull/1075), [#1079](https://github.com/cwtickle/danoniplus/pull/1079) )
 - ⭐ 9A/11ikeyのシャッフルグループを追加 ( PR [#1074](https://github.com/cwtickle/danoniplus/pull/1074) )
 - 🛠️ キーコンフィグ設定、カーソル処理に関するコード見直し ( PR [#1076](https://github.com/cwtickle/danoniplus/pull/1076), [#1077](https://github.com/cwtickle/danoniplus/pull/1077) )
 
