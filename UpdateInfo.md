@@ -10,10 +10,10 @@
 - Shuffle設定において**非対称ミラー** (Asym-Mirror) を実装
 - Shuffle設定でシャッフルグループ内の入れ替えのみ可能な設定を追加 
 - ColorTypeに「Type3」「Type4」を追加
-- Asym-Mirrorが適用できるように14keyのシャッフルグループを追加
+- 一時的にシャッフルグループ番号を変更できる機能を実装
 
 ### 💡 Feature Updates
-- [**v22.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v22.2.0) / [**v22.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v22.1.0) / [**v22.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v22.0.0)
+- [**v22.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v22.3.0) / [**v22.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v22.2.0) / [**v22.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v22.1.0) / [**v22.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v22.0.0)
 
 ### 📔 Documentation
 - [ゲーム画面の説明](AboutGameSystem)
