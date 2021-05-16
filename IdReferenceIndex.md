@@ -235,7 +235,8 @@
 
 - divBack
 - lblTitle
-- kcDesc - キーコンフィグ画面の説明エリア
+- kcDesc - キーコンフィグ画面上部の説明エリア
+- kcShuffleDesc - キーコンフィグ画面左下の説明エリア
 - keyconSprite
   - color*N*
   - arrowShadow*N*
@@ -251,6 +252,10 @@
 - lnkColorType
 - lnkColorTypeL
 - lnkColorTypeR
+- lblcolorGroup [[lbl.ColorGroup](obj-v0015-g_lblNameObj#キーコンフィグ画面)]
+- lnkColorGroup
+- lnkColorGroupL
+- lnkColorGroupR
 - lblshuffleGroup [[lbl.ShuffleGroup](obj-v0015-g_lblNameObj#キーコンフィグ画面)]
 - lnkShuffleGroup
 - lnkShuffleGroupL
