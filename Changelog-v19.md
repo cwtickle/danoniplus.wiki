@@ -2,6 +2,12 @@
 
 [**<- v20**](Changelog-v20) | **v19** | [**v18** ->](Changelog-v18)
 
+## v19.5.8 ([2021-05-16](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.8))
+- 🐞 17key(パターン2)のシャッフルグループ間違いを修正 ( PR [#1084](https://github.com/cwtickle/danoniplus/pull/1084) ) <- :boom: [**v3.1.0**](Changelog-v3#v310-2019-02-26)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v19.5.8)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.5.7...v19.5.8#files_bucket)
+
 ## v19.5.7 ([2021-04-07](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.7))
 - 🐞 空の矢印データを含む譜面にS-Randomをかけるとフルコン演出が早まる問題を修正
  ( PR [#1044](https://github.com/cwtickle/danoniplus/pull/1044), Gitter [2021-04-06](https://gitter.im/danonicw/community?at=606c808592a3431fd67b1640) ) <- :boom: [**v3.1.0**](Changelog-v3#v310-2019-02-26)
