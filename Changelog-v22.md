@@ -2,7 +2,7 @@
 
  | **v22** | [**v21 ->**](Changelog-v21)
 
-## v22.4.0 ([2021-05-16](https://github.com/cwtickle/danoniplus/releases/tag/v22.4.0))
+## v22.4.1 ([2021-05-16](https://github.com/cwtickle/danoniplus/releases/tag/v22.4.1))
 - ⭐ 色グループのまとめ変更機能の実装（通常キーのみ） ( PR [#1084](https://github.com/cwtickle/danoniplus/pull/1084) )
 - ⭐ 17keyのシャッフルグループを追加 ( PR [#1084](https://github.com/cwtickle/danoniplus/pull/1084) )
 - 🛠️ シャッフルグループ番号、初期色の一時変更に関するメッセージ記述を画面左下に追加 ( PR [#1084](https://github.com/cwtickle/danoniplus/pull/1084) )
