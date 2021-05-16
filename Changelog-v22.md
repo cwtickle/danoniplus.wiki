@@ -2,6 +2,17 @@
 
  | **v22** | [**v21 ->**](Changelog-v21)
 
+## v22.4.0 ([2021-05-16](https://github.com/cwtickle/danoniplus/releases/tag/v22.4.0))
+- ⭐ 色グループのまとめ変更機能の実装（通常キーのみ） ( PR [#1084](https://github.com/cwtickle/danoniplus/pull/1084) )
+- ⭐ 17keyのシャッフルグループを追加 ( PR [#1084](https://github.com/cwtickle/danoniplus/pull/1084) )
+- 🛠️ シャッフルグループ番号、初期色の一時変更に関するメッセージ記述を画面左下に追加 ( PR [#1084](https://github.com/cwtickle/danoniplus/pull/1084) )
+- 🐞 17key(パターン2)のシャッフルグループが間違っていたのを修正 ( PR [#1084](https://github.com/cwtickle/danoniplus/pull/1084) ) <- :boom: [**v3.1.0**](Changelog-v3#v310-2019-02-26)
+- 🐞 シャッフルグループを変更後、途中終了して再開するとシャッフルグループが初期化されることがある問題を修正 ( PR [#1084](https://github.com/cwtickle/danoniplus/pull/1084) ) <- :boom: [**v22.0.0**](Changelog-v22#v2200-2021-04-28)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v22.4.0)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v22.3.2...v22.4.0#files_bucket)
+
+
 ## v22.3.2 ([2021-05-13](https://github.com/cwtickle/danoniplus/releases/tag/v22.3.2))
 - ⭐ 一時的にシャッフルグループ番号を変更できる機能を実装 ( PR [#1075](https://github.com/cwtickle/danoniplus/pull/1075), [#1079](https://github.com/cwtickle/danoniplus/pull/1079), [#1081](https://github.com/cwtickle/danoniplus/pull/1081) )
 - ⭐ 9A/11ikeyのシャッフルグループを追加 ( PR [#1074](https://github.com/cwtickle/danoniplus/pull/1074) )
