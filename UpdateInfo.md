@@ -4,16 +4,15 @@
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
 ## ⭐ v22 ([Changelog](Changelog-v22))
-- 通常キーにおいて**シャッフルグループの複数指定**に対応
-- 一時的に**初期矢印色の割当先を変更**できる機能を実装
+- 通常キーにおいて**シャッフルグループ、色グループの複数指定**に対応
+- 一時的に**初期矢印色、シャッフルグループ番号の割当先を変更**できる機能を実装
 - キーコンフィグ画面内の設定ボタンに対し、オンマウスで説明が出るよう変更
 - Shuffle設定において**非対称ミラー** (Asym-Mirror) を実装
 - Shuffle設定でシャッフルグループ内の入れ替えのみ可能な設定を追加 
 - ColorTypeに「Type3」「Type4」を追加
-- 一時的にシャッフルグループ番号を変更できる機能を実装
 
 ### 💡 Feature Updates
-- [**v22.3.2**](https://github.com/cwtickle/danoniplus/releases/tag/v22.3.2) / [**v22.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v22.2.0) / [**v22.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v22.1.0) / [**v22.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v22.0.0)
+- [**v22.4.0**](https://github.com/cwtickle/danoniplus/releases/tag/v22.4.0) / [**v22.3.2**](https://github.com/cwtickle/danoniplus/releases/tag/v22.3.2) / [**v22.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v22.2.0) / [**v22.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v22.1.0) / [**v22.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v22.0.0)
 
 ### 📔 Documentation
 - [ゲーム画面の説明](AboutGameSystem)
