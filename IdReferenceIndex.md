@@ -231,7 +231,7 @@
   - scSave
 
 ## キーコンフィグ画面
-<img src="./wiki/id04_keyconfig.png" width="60%">  
+<img src="./wiki/id04_keyconfig.png" width="70%">  
 
 - divBack
 - lblTitle
