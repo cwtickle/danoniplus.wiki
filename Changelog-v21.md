@@ -2,6 +2,14 @@
 
 [**<- v22**](Changelog-v22) | **v21** | [**v20 ->**](Changelog-v20)
 
+## v21.5.1 ([2021-05-16](https://github.com/cwtickle/danoniplus/releases/tag/v21.5.1))
+- 🐞 17key(パターン2)のシャッフルグループ間違いを修正 ( PR [#1084](https://github.com/cwtickle/danoniplus/pull/1084) ) <- :boom: [**v3.1.0**](Changelog-v3#v310-2019-02-26)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v21.5.1)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v21.5.0...v21.5.1#files_bucket)
+
+----
+
 ## v21.5.0 ([2021-04-22](https://github.com/cwtickle/danoniplus/releases/tag/v21.5.0))
 - ⭐ 譜面明細表示の逆回し、Save切替/Display切替ボタンの右クリック対応 ( PR [#1052](https://github.com/cwtickle/danoniplus/pull/1052), [#1056](https://github.com/cwtickle/danoniplus/pull/1056) )
 - 🛠️ タイトル画面、結果画面で「Ctrl+C」(コピー)が機能するよう改善 ( PR [#1053](https://github.com/cwtickle/danoniplus/pull/1053) )
