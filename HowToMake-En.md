@@ -94,7 +94,7 @@ The SWF file is only for the Flash version.
 
 6. Replace the created chart data with the following part in the html file created in 2.  
 ```
-|left_data=300|down_data=|up_data=|right_data=|space_data=200|
+|left_data=200|down_data=|up_data=|right_data=|space_data=300|
 ```
 
 7. Save the HTML file and check if the music and charts play.  
