@@ -119,7 +119,7 @@ swfファイルはFlash版のみの話なので、上記のhtmlファイルが�
     <meta http-equiv="Content-Style-Type" content="text/css">
 
     <!--// Dan☆Oniで使用するJavascript, CSSファイル。このページ用の別CSSファイル等も指定できる。下記は必須。 //-->
-    <script src="../js/danoni_main.js" charset="UTF-8"></script>
+    <script src="../js/danoni_main.js"></script>
     <link rel="stylesheet" type="text/css" href="../css/danoni_main.css">
 
   </head>
