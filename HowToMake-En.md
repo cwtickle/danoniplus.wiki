@@ -6,6 +6,7 @@
 ([Releases](https://github.com/cwtickle/danoniplus/releases) in Github, or download from `git clone`)
   - When downloading from "Releases", press "Source code (zip)" to download a complete set.
 - DancingOnigiri Editor　* Download either
+  - [DancingOnigiri Editor](https://superkuppabros.github.io/danoni-editor/#/)
   - [Cross Walker](http://cw7.sakura.ne.jp/) (tickle's Editor)  
 -> [Tools]   
 　-> Dancing Onigiri Editor (Ver3.6.0 or later)
@@ -30,7 +31,7 @@ See [Charts Header Specification](dos_header-En) for details.
 <html>
   <head>
     <!--// Character code specification (specify html character code such as Shift_jis, UTF-8) //-->
-    <meta http-equiv="Content-Type" content="text/html;charset=shift_jis">
+    <meta charset="utf-8">
 
     <!--// Usage definition of Javascript and CSS //-->
     <meta http-equiv="Content-Script-Type" content="text/javascript">
@@ -38,7 +39,7 @@ See [Charts Header Specification](dos_header-En) for details.
 
     <!--// Javascript and CSS files used by DanOni. 
            You can also specify another CSS file for this page. The following are required. //-->
-    <script src="../js/danoni_main.js" charset="UTF-8"></script>
+    <script src="../js/danoni_main.js"></script>
     <link rel="stylesheet" type="text/css" href="../css/danoni_main.css">
 
   </head>
@@ -69,8 +70,8 @@ See [Charts Header Specification](dos_header-En) for details.
     <!--// Dancing☆Onigiri(CW Edition) itself. 
            The width value can be changed. 500px or more recommended. //-->
     <div id="canvas-frame" style="width:500px;margin:auto;">
-      <canvas id="layer0" width="500" height="500"></canvas>
-      <canvas id="layer1" width="500" height="500"></canvas>
+      <p>Preparing the game ...</p>
+      <p>If this message persists, please use a browser that supports HTML5, such as Google Chrome or Firefox.</p>
     </div>
   </body>
 </html>
@@ -84,7 +85,9 @@ with the name of the saved music file.
 Also, go to [Click Here!]-> [Play] and check that the specified music file is loaded.  
 
 5. Open the "Dancing Onigiri Editor".
-   - Please refer to the help in the editor for how to make. [Example (Japanese)](http://cw7.sakura.ne.jp/gift/editor/editorhelp.html)  
+   - Please refer to the help in the editor for how to make. 
+[Example1 (Japanese)](https://github.com/superkuppabros/danoni-editor/wiki)
+[Example2 (Japanese)](http://cw7.sakura.ne.jp/gift/editor/editorhelp.html)  
    - If you have made a Flash version, the procedure is exactly the same.  
    - "dos.txt" in the procedure corresponds to the above-mentioned chart data itself.  
 The SWF file is only for the Flash version.  
@@ -106,7 +109,7 @@ A combination with the above method is also possible.
 <html>
   <head>
     <!--// Character code specification (specify html character code such as Shift_jis, UTF-8) //-->
-    <meta http-equiv="Content-Type" content="text/html;charset=shift_jis">
+    <meta charset="utf-8">
 
     <!--// Usage definition of Javascript and CSS //-->
     <meta http-equiv="Content-Script-Type" content="text/javascript">
@@ -114,7 +117,7 @@ A combination with the above method is also possible.
 
     <!--// Javascript and CSS files used by DanOni. 
            You can also specify another CSS file for this page. The following are required. //-->
-    <script src="../js/danoni_main.js" charset="UTF-8"></script>
+    <script src="../js/danoni_main.js"></script>
     <link rel="stylesheet" type="text/css" href="../css/danoni_main.css">
 
   </head>
@@ -126,8 +129,8 @@ A combination with the above method is also possible.
     <input type="hidden" name="externalDosCharset" id="externalDosCharset" value="Shift_JIS">
     <!--// Dancing☆Onigiri(CW Edition) itself. The width value can be changed. 500px or more recommended. //-->
     <div id="canvas-frame" style="width:500px;margin:auto;">
-      <canvas id="layer0" width="500" height="500"></canvas>
-      <canvas id="layer1" width="500" height="500"></canvas>
+      <p>Preparing the game ...</p>
+      <p>If this message persists, please use a browser that supports HTML5, such as Google Chrome or Firefox.</p>
     </div>
   </body>
 </html>
@@ -175,4 +178,39 @@ function externalDosInit() {
 |
 `;
 }//
+```
+
+## Reference: Other settings
+### URI decoding setting in charts
+- For example, "%26" is converted to "&". The default is no URI decoding.  
+To enable it, you need to write the following on the HTML side.
+```HTML
+<input type="hidden" name="enableDecodeURI" id="enableDecodeURI" value="true">
+```
+
+### Setting of "&" delimiter in charts
+- By removing the "&" delimiter, you can use "&" in song titles and URLs.  
+The default allows both "&" and "|" delimiters.  
+To remove the "&" delimiter, write the following on the HTML side.  
+```HTML
+<input type="hidden" name="enableAmpersandSplit" id="enableAmpersandSplit" value="false">
+```
+### File division setting for each chart
+- Used in combination with `externalDos`. The default is the non-split (false) setting.  
+When divided, in the example below, the first chart is "chart.txt", the second chart is "chart2.txt", the third chart is "chart3.txt", and so on.
+```html
+<!--// ExternalDos definition //-->
+<input type="hidden" name="externalDos" id="externalDos" value="chart.txt">
+
+<!--// 譜面分割フラグ（valueを"true"にすると譜面毎にファイル分割） //-->
+<input type="hidden" name="externalDosDivide" id="externalDosDivide" value="true">
+```
+
+- Normally, the chart number is "2" for the second chart and "3" for the third chart.  
+I think there are cases where you don't want to change the chart number even if you divide the file.  
+In that case, it is possible by adding the following settings.
+(without numbers such as `left_data`,` down_data` is always read.)
+```html
+<!--// chart number fixed flag (If value is set to "true", the chart number is the same as the first chart number even if the chart number changes) //-->
+<input type="hidden" name="externalDosLock" id="externalDosLock" value="true">
 ```
