@@ -2,7 +2,7 @@
 # How to make chart overview
 
 ## Preparation
-- DancingOnigiri(CW Edition) Source  
+- DancingOnigiri "CW Edition" Source  
 ([Releases](https://github.com/cwtickle/danoniplus/releases) in Github, or download from `git clone`)
   - When downloading from "Releases", press "Source code (zip)" to download a complete set.
 - DancingOnigiri Editor　* Download either
