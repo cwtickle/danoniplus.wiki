@@ -36,14 +36,14 @@
 <html>
   <head>
     <!--// 文字コードの指定(Shift_jis, UTF-8など、htmlの文字コードを指定) //-->
-    <meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
+    <meta charset="utf-8">
 
     <!--// Javascript, CSSの利用定義 //-->
     <meta http-equiv="Content-Script-Type" content="text/javascript">
     <meta http-equiv="Content-Style-Type" content="text/css">
 
     <!--// Dan☆Oniで使用するJavascript, CSSファイル。このページ用の別CSSファイル等も指定できる。下記は必須。 //-->
-    <script src="../js/danoni_main.js" charset="UTF-8"></script>
+    <script src="../js/danoni_main.js"></script>
     <link rel="stylesheet" type="text/css" href="../css/danoni_main.css">
 
   </head>
@@ -97,7 +97,7 @@ swfファイルはFlash版のみの話なので、上記のhtmlファイルが�
 
 6. 作成した譜面データを、2. で作成したhtmlファイル内の下記の部分と置き換えます。  
 ```
-|left_data=300|down_data=|up_data=|right_data=|space_data=200|
+|left_data=200|down_data=|up_data=|right_data=|space_data=300|
 ```
 
 7. htmlファイルを保存して、楽曲・譜面が流れるか確認してください。  
@@ -112,7 +112,7 @@ swfファイルはFlash版のみの話なので、上記のhtmlファイルが�
 <html>
   <head>
     <!--// 文字コードの指定(Shift_jis, UTF-8など、htmlの文字コードを指定) //-->
-    <meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
+    <meta charset="utf-8">
 
     <!--// Javascript, CSSの利用定義 //-->
     <meta http-equiv="Content-Script-Type" content="text/javascript">
