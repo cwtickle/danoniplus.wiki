@@ -5,7 +5,7 @@
 - DancingOnigiri(CW Edition) Source  
 ([Releases](https://github.com/cwtickle/danoniplus/releases) in Github, or download from `git clone`)
   - When downloading from "Releases", press "Source code (zip)" to download a complete set.
-- DancingOnigiri Editor　* Download either
+- DancingOnigiri Editor (for "CW Edition")　* Download either
   - [DancingOnigiri Editor](https://superkuppabros.github.io/danoni-editor/#/)
   - [Cross Walker](http://cw7.sakura.ne.jp/) (tickle's Editor)  
 -> [Tools]   
