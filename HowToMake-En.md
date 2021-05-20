@@ -202,7 +202,7 @@ When divided, in the example below, the first chart is "chart.txt", the second c
 <!--// ExternalDos definition //-->
 <input type="hidden" name="externalDos" id="externalDos" value="chart.txt">
 
-<!--// 譜面分割フラグ（valueを"true"にすると譜面毎にファイル分割） //-->
+<!--// chart file division flag (If value is set to "true", the file is divided for each chart) //-->
 <input type="hidden" name="externalDosDivide" id="externalDosDivide" value="true">
 ```
 
