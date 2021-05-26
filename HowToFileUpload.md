@@ -43,5 +43,22 @@ Amazon AWSを利用したサーバーのため動作は安定しています。
 ### 1. WinSCPの設定（初回のみ）
 <img src="./wiki/upload2.png" width="70%">
 
+### 2. WinSCPからサーバーへログイン
+<img src="./wiki/upload3.png" width="70%">
 
-### 2. ファイル
+### 3. ファイルアップロード
+- 左側がパソコン、右側がサーバー側を表します。  
+基本的には左側にあるファイル・フォルダーを、  
+右側へドラッグ＆ドロップ（マウスで選択したまま移動し、移動先で離す）すればWebへ反映されます。
+
+<img src="./wiki/upload4.png" width="90%">
+
+- Dancing☆Onigiri (CW Edition) の場合、  
+フォルダー階層が下記のようにパソコン上と同じ状態になっている必要があります。
+
+<img src="./wiki/upload5.png" width="80%">
+
+### 4. サーバー上に作品が反映されたことを確認
+- 最後にサイトにアクセスして、作品が表示できるかを確認します。
+
+<img src="./wiki/upload6.png" width="80%">
