@@ -41,3 +41,7 @@ Amazon AWSを利用したサーバーのため動作は安定しています。
 
 ## 公開手順
 ### 1. WinSCPの設定（初回のみ）
+<img src="./wiki/upload2.png" width="70%">
+
+
+### 2. ファイル
