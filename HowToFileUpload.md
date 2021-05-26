@@ -36,6 +36,8 @@ Amazon AWSを利用したサーバーのため動作は安定しています。
 - [WinSCP](https://forest.watch.impress.co.jp/library/software/winscp/) ※窓の杜へリンク
 
 ### ダンおにフォルダ一式
-- [danoniplus]フォルダ配下のものが対象です。
+- [danoniplus]フォルダ配下のものが対象です。  
+初回以外は、公開用ページファイル(htmlファイル)と楽曲ファイル(mp3, wav, oggファイル)があれば問題ありません。
 
 ## 公開手順
+### 1. WinSCPの設定（初回のみ）
