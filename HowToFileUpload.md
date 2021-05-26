@@ -1,5 +1,6 @@
 # ファイル公開方法
-- Dancing☆Onigiri (CW Edition) で制作したダンおに作品はネットワークに繋がなくても遊ぶことが可能です。  
+- Dancing☆Onigiri (CW Edition) で制作したダンおに作品は  
+ネットワークに繋がなくても遊ぶことが可能です。  
 ただし、他の人に遊んでもらう場合はファイルをWebに公開する必要があります。
 
 <img src="./wiki/upload1.png" width="25%">
