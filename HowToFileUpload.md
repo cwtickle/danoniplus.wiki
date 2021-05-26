@@ -34,9 +34,9 @@ Amazon AWSを利用したサーバーのため動作は安定しています。
 ※**3か月ごとに延長申請**が必要です。延長しない場合、サイトが一時停止されます（再開は可能）。  
 
 #### レンタルサーバの申し込み方法など
-- 以下の外部リンクを参照ください。
-https://enisys-llc.com/engsprt/tips/star-server-free/ (StarServer Free)
-https://pckatada.jp/xfree-html%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9/ (XFREE)
+- 以下の外部リンクを参照ください。  
+  - [https://enisys-llc.com/engsprt/tips/star-server-free/](無料で使える！Star Server Free の魅力と使い方（登録編）)
+  - [https://pckatada.jp/xfree-html%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9/](XFREE（エックスフリー）HTML無料レンタルサーバーの使い方)
 
 ### ファイル転送ソフト
 - 利用頻度がありそうなものを掲載しています。これもいずれかがあれば大丈夫です。
