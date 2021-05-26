@@ -33,7 +33,9 @@ Amazon AWSを利用したサーバーのため動作は安定しています。
 ※**3か月ごとに延長申請**が必要です。延長しない場合、サイトが一時停止されるため注意が必要です。  
 
 ### ファイル転送ソフト
-- [WinSCP](https://forest.watch.impress.co.jp/library/software/winscp/) ※窓の杜へリンク
+- 利用頻度がありそうなものを掲載しています。これもいずれかがあれば大丈夫です。
+1. [WinSCP](https://forest.watch.impress.co.jp/library/software/winscp/) ※窓の杜へリンク
+2. [FFFTP](https://forest.watch.impress.co.jp/library/software/ffftp/) ※窓の杜へリンク
 
 ### ダンおにフォルダ一式
 - [danoniplus]フォルダ配下のものが対象です。  
