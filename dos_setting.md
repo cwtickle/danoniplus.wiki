@@ -166,6 +166,16 @@ const g_presetSettingUse = {
 const g_presetFrzStartjdgUse = `false`;
 ```
 
+### デフォルト画像セットの設定 (g_presetImageSet)
+⇒ 指定があった場合に優先される譜面ヘッダー：[imgType](dos-h0082-imgType)
+- デフォルトで指定する矢印・フリーズアロー等の基本画像を変更できます。  
+[img]フォルダ内にサブフォルダを作成し、そこに画像一式を格納してから使用します。  
+`サブフォルダ名,拡張子`の順に指定します。
+```javascript
+const const g_presetImageSet = `classic,png`;  // 「classic」フォルダに基本画像一式があり、拡張子「png」のものを使用
+```
+
+
 ### デフォルト画像の拡張子設定 (g_presetOverrideExtension)
 ⇒ 指定があった場合に優先される譜面ヘッダー：なし
 - 矢印、おにぎり等のデフォルト画像（独自で追加している画像は除きます）について、  
@@ -175,6 +185,19 @@ svg画像を使用するか、他の拡張子（png画像など）を使用す�
 それが`svg`形式以外の場合は下記設定にて拡張子を設定します。
 ```javascript
 const g_presetOverrideExtension = `svg`;
+```
+
+### 追加指定する画像のリスト (g_presetCustomImageList)
+⇒ 指定があった場合に優先される譜面ヘッダー：なし
+- ここで設定した画像をimgフォルダに指定した名前で格納しておくことで、  
+stepRtnX_Yで設定する名前に使用することができる（＝キャラクタとして利用可能）。  
+現状、回転には未対応。
+
+なお、`ball`と指定した場合、下記の画像を準備する必要があります。  
+- ball.svg, ballShadow.svg, ballStepHit.svg (g_presetOverrideExtension を pngにすれば、pngに変更可)
+
+```javascript
+const g_presetCustomImageList = [`ball`, `square`];
 ```
 
 ### Reverse時の歌詞の自動反転制御設定 (g_presetWordAutoReverse)
@@ -431,6 +454,7 @@ const g_lblRenames = {
 
 |Version|変更内容|
 |----|----|
+|[v22.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v22.5.0)|・デフォルト画像セットの設定 (g_presetImageSet)、<br>　追加指定する画像のリスト (g_presetCustomImageList)を実装|
 |[v20.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v20.3.1)|・設定名の上書き可否設定 (g_lblRenames)を実装|
 |[v19.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.3.0)|・ラベルテキスト、オンマウステキスト、確認メッセージ定義設定<br>　 (g_local_lblNameObj, g_local_msgObj)を実装<br>・デフォルトスキン／カスタムJs (g_presetSkinType, g_presetCustomJs)を実装|
 |[v19.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.1.0)|・カスタムゲージリスト (g_presetGaugeList)を実装|
