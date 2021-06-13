@@ -2,8 +2,8 @@
 
  | **v22** | [**v21 ->**](Changelog-v21)
 
-## v22.5.0 ([2021-06-13](https://github.com/cwtickle/danoniplus/releases/tag/v22.5.0))
-- ⭐ サーバ上のデフォルト画像セットの切り替え、設定戻しに対応 ( PR [#1090](https://github.com/cwtickle/danoniplus/pull/1090) )
+## v22.5.1 ([2021-06-13](https://github.com/cwtickle/danoniplus/releases/tag/v22.5.1))
+- ⭐ サーバ上のデフォルト画像セットの切り替え、設定戻しに対応 ( PR [#1090](https://github.com/cwtickle/danoniplus/pull/1090), [#1092](https://github.com/cwtickle/danoniplus/pull/1092) )
 - ⭐ キャラクタ画像の追加に部分的に対応 ( PR [#1090](https://github.com/cwtickle/danoniplus/pull/1090) )
 - 🛠️ メイン画面以外でキーリピート禁止を緩和 ( PR [#1088](https://github.com/cwtickle/danoniplus/pull/1088) )
 - 🛠️ 譜面詳細開閉ボタンについて、右クリックでも動作するように変更 ( PR [#1089](https://github.com/cwtickle/danoniplus/pull/1089) )
