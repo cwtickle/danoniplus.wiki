@@ -22,4 +22,4 @@
 
 |Version|変更内容|
 |----|----|
-|[v22.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v22.5.0)|初回実装|
+|[v22.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v22.5.1)|初回実装|
