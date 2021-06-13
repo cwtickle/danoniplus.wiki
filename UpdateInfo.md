@@ -10,15 +10,18 @@
 - Shuffle設定において**非対称ミラー** (Asym-Mirror) を実装
 - Shuffle設定でシャッフルグループ内の入れ替えのみ可能な設定を追加 
 - ColorTypeに「Type3」「Type4」を追加
+- サーバ上のデフォルト画像セットの切り替え、設定戻しに対応 
+- キャラクタ画像の追加に部分的に対応
 
 ### 💡 Feature Updates
-- [**v22.4.1**](https://github.com/cwtickle/danoniplus/releases/tag/v22.4.1) / [**v22.3.2**](https://github.com/cwtickle/danoniplus/releases/tag/v22.3.2) / [**v22.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v22.2.0) / [**v22.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v22.1.0) / [**v22.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v22.0.0)
+- [**v22.5.0**](https://github.com/cwtickle/danoniplus/releases/tag/v22.5.0) / [**v22.4.1**](https://github.com/cwtickle/danoniplus/releases/tag/v22.4.1) / [**v22.3.2**](https://github.com/cwtickle/danoniplus/releases/tag/v22.3.2) / [**v22.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v22.2.0) / [**v22.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v22.1.0) / [**v22.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v22.0.0)
 
 ### 📔 Documentation
 - [ゲーム画面の説明](AboutGameSystem)
 - [ID一覧](IdReferenceIndex)
 - [オブジェクト一覧](ObjectReferenceIndex) ( [g_lblNameObj / g_local_lblNameObj](obj-v0015-g_lblNameObj) / [g_msgObj / g_lbl_msgObj](obj-v0016-g_msgObj) )
-- 譜面ヘッダー仕様 ( [settingUse](dos-h0035-settingUse) )
+- [共通設定ファイル仕様](dos_setting)
+- 譜面ヘッダー仕様 ( [settingUse](dos-h0035-settingUse) / [imgType](dos-h0082-imgType))
 
 ## ⭐ v21 ([Changelog](Changelog-v21))
 - 初期矢印・フリーズアロー色(setColor/frzColor)の**譜面別設定**実装
