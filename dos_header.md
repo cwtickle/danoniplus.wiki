@@ -91,6 +91,7 @@ ParaFla版をベースとしているため、ほとんどの項目はそのま�
 - [**autoPreload**](dos-h0055-autoPreload) [:pencil:](dos-h0055-autoPreload/_edit) 画像ファイルの自動読み込み設定
 - [**skinType**](dos-h0054-skinType) [:pencil:](dos-h0054-skinType/_edit) スキン設定
 - [settingType](dos-h0056-settingType) [:pencil:](dos-h0056-settingType/_edit) 共通設定名
+- [imgType](dos-h0082-imgType) [:pencil:](dos-h0082-imgType/_edit) 矢印・フリーズアロー等の基本画像セット名
 - [backBright](dos-h0081-backBright) [:pencil:](dos-h0081-backBright/_edit) 背景の明暗状態
 
 ## 🍂 デフォルトデザインの利用有無
