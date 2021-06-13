@@ -9,8 +9,8 @@
 - 🛠️ 譜面詳細開閉ボタンについて、右クリックでも動作するように変更 ( PR [#1089](https://github.com/cwtickle/danoniplus/pull/1089) )
 - 🛠️ 画像フォルダの整理、svgファイル出力元ファイルを付属 ( PR [#1090](https://github.com/cwtickle/danoniplus/pull/1090) )
 
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v22.5.0)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v22.4.1...v22.5.0#files_bucket)
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v22.5.1)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v22.4.1...v22.5.1#files_bucket)
 
 ## v22.4.1 ([2021-05-16](https://github.com/cwtickle/danoniplus/releases/tag/v22.4.1))
 - ⭐ 色グループのまとめ変更機能の実装（通常キーのみ） ( PR [#1084](https://github.com/cwtickle/danoniplus/pull/1084) )
