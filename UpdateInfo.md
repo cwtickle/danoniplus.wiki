@@ -22,6 +22,7 @@
 - [オブジェクト一覧](ObjectReferenceIndex) ( [g_lblNameObj / g_local_lblNameObj](obj-v0015-g_lblNameObj) / [g_msgObj / g_lbl_msgObj](obj-v0016-g_msgObj) )
 - [共通設定ファイル仕様](dos_setting)
 - 譜面ヘッダー仕様 ( [settingUse](dos-h0035-settingUse) / [imgType](dos-h0082-imgType))
+- [色付きオブジェクト仕様](AboutColorObject)
 
 ## ⭐ v21 ([Changelog](Changelog-v21))
 - 初期矢印・フリーズアロー色(setColor/frzColor)の**譜面別設定**実装
