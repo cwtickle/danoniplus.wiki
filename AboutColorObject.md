@@ -62,6 +62,8 @@ const g_presetCustomImageList = [`ball`];
 `danoni_localbinary.js`内の「loadBinary()」関数の追記が必要です。
 
 #### svgファイルの挿入例（上記で`ball`を追加した場合）
+- 作成したsvgファイルを右クリック→テキストエディターで開いたものをコピーして  
+下記のコメント部分に挿入します。
 ```javascript
 function loadBinary() {
     if (location.href.match(`^file`)) {
@@ -77,6 +79,8 @@ function loadBinary() {
 ```
 
 #### pngファイルの挿入例（上記で`ball`を追加した場合）
+- pngファイルをbase64変換したテキストをコピーして下記のコメント部分に挿入します。  
+変換方法は、「[Base64エンコーダ](https://lab.syncer.jp/Tool/Base64-encode/)」など外部サイトより変換してください。
 ```javascript
 function loadBinary() {
     if (location.href.match(`^file`)) {
