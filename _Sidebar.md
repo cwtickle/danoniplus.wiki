@@ -35,6 +35,7 @@
 * [オブジェクト一覧](ObjectReferenceIndex) [:pencil:](ObjectReferenceIndex/_edit)  
 * [オブジェクト構成・ボタン](DOM) [:pencil:](DOM/_edit)  
 * [カスタムjs(スキンjs)による処理割込み](AboutCustomJs) [:pencil:](AboutCustomJs/_edit)  
+* [色付きオブジェクト仕様](AboutColorObject) [:pencil:](AboutColorObject/_edit)
 * [ローカルストレージ仕様](LocalStorage) [:pencil:](LocalStorage/_edit)  
 * [オーディオ仕様](Audio) [:pencil:](Audio/_edit)  
 * [主要オブジェクトのプロパティ](objectMainRef) [:pencil:](objectMainRef/_edit)
