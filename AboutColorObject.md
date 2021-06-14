@@ -5,7 +5,34 @@
 
 - 色付きオブジェクトの生成仕様については[`createColorObject2`関数](fnc-c0003-createColorObject2)の項目を参照ください。
 
-## 色付きオブジェクト追加方法
+## 色付きオブジェクト群の入替方法
+- 色付きオブジェクト群は、現状を維持したまま入れ替えることが可能です。
+[img]フォルダ配下に任意の名前のサブフォルダを作成し、その中に一式を入れます。  
+<img src="./wiki/colorobject2.png" width="40%">
+
+- サブフォルダ内には、以下のファイル全てが揃っている必要があります。  
+また、拡張子は全てのファイルで揃える必要があります。  
+画像ファイルは、[img]フォルダ直下のものを一部流用しても問題ありません。
+
+|ファイル名|内容|
+|----|----|
+|cursor.svg(png)|キーコンフィグのカーソル|
+|frzbar.svg(png)|フリーズアローバー、ライフゲージ本体|
+|borderline.svg(png)|ノルマ制ゲージのとき、ボーダー位置を表示する画像。|
+|arrow.svg(png)|矢印本体|
+|arrowShadow.svg(png)|矢印の裏側描画用。フリーズアローで使う。|
+|c.svg(png)|AA(しぃ)|
+|giko.svg(png)|AA(ギコ)|
+|iyo.svg(png)|AA(ぃょぅ)|
+|monar.svg(png)|AA(モナー)|
+|morara.svg(png)|AA(モララー)|
+|onigiri.svg(png)|AA(おにぎり)|
+|aaShadow.svg(png)|AAキャラクタの裏側描画用。フリーズアローで使う。|
+
+- ファイル一式を揃えた後、[danoni_setting.js](dos_setting#デフォルト画像セットの設定-g_presetimageset) (作品共通) もしくは [imgType](dos-h0082-imgType) (作品個別) にて  
+上記サブフォルダの画像を使用するよう、設定を変更します。
+
+## 色付きオブジェクトの追加方法
 - 色付きオブジェクトが追加できるのは、  
 現状矢印・おにぎりなどステップゾーンで利用している画像のみです。
 
@@ -45,6 +72,21 @@ function loadBinary() {
         g_imgObj.ballShadow = `data:image/svg+xml,${encodeURIComponent('/*ここにsvg本体コード（単発ノート影用）を入れる*/')}`;
         g_imgObj.ballStep = `data:image/svg+xml,${encodeURIComponent('/*ここにsvg本体コード（ステップゾーン用）を入れる*/')}`;
         g_imgObj.ballStepHit = `data:image/svg+xml,${encodeURIComponent('/*ここにsvg本体コード（ステップヒット時オブジェクト）を入れる*/')}`;
+    }
+}
+```
+
+#### pngファイルの挿入例（上記で`ball`を追加した場合）
+```javascript
+function loadBinary() {
+    if (location.href.match(`^file`)) {
+        // 省略
+        C_IMG_LIFEBORDER = `data:image/svg+xml,${encodeURIComponent('<svg id="borderline" data-name="borderline" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 160"><path d="M400,160H80L0,80,80.8,0H400Z"/></svg>')}`;
+        // ここに追加
+        g_imgObj.ball = `data:image/png;base64,/*ここにbase64変換したコード（単発ノート用）を入れる*/`;
+        g_imgObj.ballShadow = `data:image/png;base64,/*ここにbase64変換したコード（単発ノート影用）を入れる*/`;
+        g_imgObj.ballStep = `data:image/png;base64,/*ここにbase64変換したコード（ステップゾーン用）を入れる*/`;
+        g_imgObj.ballStepHit = `data:image/png;base64,/*ここにbase64変換したコード（ステップヒット時オブジェクト）を入れる*/`;
     }
 }
 ```
