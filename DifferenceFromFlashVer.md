@@ -152,11 +152,13 @@
 |ライフゲージの設定 (Gauge)|:heavy_check_mark:<br>(独自ゲージ設定可)|:warning:<br>(ゲージ設定固定)|:x:|
 |オートプレイ (AutoMode)|:heavy_check_mark:|:heavy_check_mark:|:x:|
 |ミラー、ランダム (Shuffle)|:heavy_check_mark:|:heavy_check_mark:|:x:|
+|ミラー、ランダム範囲の部分変更|:heavy_check_mark:|:x:|:x:|
 |判定位置の設定 (JudgePos)|:x:|:heavy_check_mark:|:x:|
 |判定幅の設定 (JudgeRange)|:x:|:heavy_check_mark:|:x:|
 |Fast/Slow表示 (TimingCheck)|:heavy_check_mark:|:heavy_check_mark:|:x:|
 |空押し判定有無 (Pgya)|:x:|:heavy_check_mark:|:x:|
 |矢印色調整 (ColorType)|:heavy_check_mark:|:heavy_check_mark:|:x:|
+|矢印色の部分変更|:heavy_check_mark:|:x:|:x:|
 
 ## オプション（環境設定）
 
