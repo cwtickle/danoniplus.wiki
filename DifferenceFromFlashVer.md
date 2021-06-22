@@ -16,7 +16,7 @@
 |項目|CW Edition<br>(GitHub)|ParaFla! ver 5.34x<br>(おにぎり☆ぼっくす)|Flash MX ver2<br>(祭'05)|
 |----|----|----|----|
 |動作環境|:heavy_check_mark:<br>Windows, MacOS, <br>Android, iOS (iPadOS)<br>(モバイルはキーボードが<br>使用できる場合に限る)|:warning:<br>Windowsのみ|:warning:<br>Windowsのみ|
-|動作ブラウザ|:warning:<br>Chrome, MS Edge, Vivaldi<br>(Blink系)|:warning:<br>IE, Chrome, <br>MS Edge, Vivaldi|:warning:<br>IE, Chrome, <br>MS Edge, Vivaldi|
+|動作ブラウザ|下記参照|下記参照|下記参照|
 |開発環境|:heavy_check_mark:<br>Windows, MacOS|:warning:<br>Windowsのみ|:heavy_check_mark:<br>Windows, MacOS|
 |開発言語|JavaScript (ES6), CSS 3|ActionScript 1.0|ActionScript 1.0|
 |開発ツール|テキストエディター<br>(Visual Studio Code 他)|ParaFla!|Flash MX|
@@ -24,6 +24,17 @@
 |使用可能音源|:heavy_check_mark:<br>mp3, wav, ogg|:warning:<br>mp3のみ|:warning:<br>mp3, wav|
 |画面最小サイズ|500px x 500px<br>(設定にて変更可)|500px x 400px<br>(設定にて変更可)|350px x 350px<br>(設定にて変更不可)|
 |キーコンフィグ|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+
+### 動作ブラウザ
+
+|項目|CW Edition<br>(GitHub)|ParaFla! ver 5.34x<br>(おにぎり☆ぼっくす)|Flash MX ver2<br>(祭'05)|
+|----|----|----|----|
+|Chrome|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|Firefox|:heavy_check_mark:<br>(サーバ上限定)|:warning:<br>(処理落ち)|:warning:<br>(処理落ち)|
+|Vivaldi|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|Microsoft Edge|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|Internet Explorer 11|:x:|:heavy_check_mark:|:heavy_check_mark:|
+|Safari|:heavy_check_mark:|:heavy_minus_sign:|:heavy_minus_sign:|
 
 ## 譜面データ
 - 従来のエディターはほぼそのまま使えます。
