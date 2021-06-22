@@ -12,6 +12,7 @@
 <img src="./wiki/flash-html5.png" width="90%" alt="flash-html5">
 
 ## 動作環境
+- ParaFla!及びFlashは2020年末(Flash Playerサポート終了前)の情報を参考に掲載しています。
 
 |項目|CW Edition<br>(GitHub)|ParaFla! ver 5.34x<br>(おにぎり☆ぼっくす)|Flash MX ver2<br>(祭'05)|
 |----|----|----|----|
