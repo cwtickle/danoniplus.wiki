@@ -85,6 +85,18 @@
 |ダミー単発矢印|:heavy_check_mark:|:x:|:x:|
 |ダミーフリーズアロー|:heavy_check_mark:|:x:|:x:|
 
+### 使用できるキャラクタの種類
+
+|項目|CW Edition<br>(GitHub)|ParaFla! ver 5.34x<br>(おにぎり☆ぼっくす)|Flash MX ver2<br>(祭'05)|
+|----|----|----|----|
+|おにぎり|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|ギコ|:heavy_check_mark:|:heavy_check_mark:|:x:|
+|ぃょぅ|:heavy_check_mark:|:heavy_check_mark:|:x:|
+|しぃ|:heavy_check_mark:|:x:|:x:|
+|モナー|:heavy_check_mark:|:x:|:x:|
+|モララー|:heavy_check_mark:|:x:|:x:|
+|(独自カスタム)|:heavy_check_mark:|:x:|:x:|
+
 ## 譜面エフェクト
 - CW Editionの場合、従来のFlash版の仕様に加えて拡張仕様があります。  
 詳細は「[譜面エフェクト仕様](dos_effect)」をご覧ください。
