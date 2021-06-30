@@ -16,7 +16,19 @@ https://github.com/ruffle-rs/ruffle/releases/
 - [Using Ruffle](https://github.com/ruffle-rs/ruffle/wiki/Using-Ruffle)のDesktopをご覧ください。 
 
 ## 利用側(ブラウザ拡張)で対応する場合
-- [Using Ruffle](https://github.com/ruffle-rs/ruffle/wiki/Using-Ruffle)のBrowser Extensionをご覧ください。  
+- [Using Ruffle](https://github.com/ruffle-rs/ruffle/wiki/Using-Ruffle)のBrowser Extensionをご覧ください。
+
+### Chrome(, Vivaldi, Edge)
+- [Chrome Web Store](https://chrome.google.com/webstore/detail/ruffle/donbcfbmhbcapadipfkeojnmajbakjdc)から拡張機能として追加します。  
+※Chrome Web Storeは拡張機能のポリシーにより、最新ではありません。  
+　最新版を利用したい場合は、Ruffleの[Download](https://ruffle.rs/#downloads)よりダウンロード・設定してください。
+
+<img src="./wiki/ruffle3.png" width="60%">  
+
+### Firefox
+- Ruffleの[Download](https://ruffle.rs/#downloads)より、「Firefox」をクリックして実行すると追加できます。  
+※下記のキャプチャは2021/06時点のものです。今後、変わる可能性があります。
+<img src="./wiki/ruffle4.png" width="80%">
 
 ## サーバー側(作品公開元)で準備する場合 (Self-Hosted)
 - RuffleではWebAssemblyを利用しているため、.wasm のファイルを利用できるようにする設定が必要です。
