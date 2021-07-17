@@ -1,3 +1,5 @@
+[<- Home](./) || [運指型](AboutKeys-fingering) | [バランス型](AboutKeys-balance) | [指移動型](AboutKeys-finger-movement) | [スクラッチ型](AboutKeys-scratch)
+
 # 多鍵の種類（バランス型）
 - 対応キーに対し、指の位置がほぼ決まっているパターン。  
 いわゆる崩しがないため、演奏感のある譜面が作りやすい傾向にあります。  
