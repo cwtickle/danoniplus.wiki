@@ -93,3 +93,5 @@
 <img src="./wiki/keys/key24.png" width="80%">
 
 - 23keyと同時期に登場。12keyのダブルプレイに上段のおにぎりがついたもの。  
+
+[<- Home](./) || [運指型](AboutKeys-fingering) | [バランス型](AboutKeys-balance) | [指移動型](AboutKeys-finger-movement) | [スクラッチ型](AboutKeys-scratch)
