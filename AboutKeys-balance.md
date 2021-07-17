@@ -38,3 +38,4 @@
 7iのキャラクタの部分が5つになったキーです。  
 キャラクタと矢印のスクロールが逆になっており、左右を分離するような構成が映えそうなキー構成になっています。  
 
+[<- Home](./) || [運指型](AboutKeys-fingering) | [バランス型](AboutKeys-balance) | [指移動型](AboutKeys-finger-movement) | [スクラッチ型](AboutKeys-scratch)
