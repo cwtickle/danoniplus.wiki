@@ -1,4 +1,4 @@
-[<- Homeへ戻る](./)
+[<- Home](./) || [運指型](AboutKeys-fingering) | [バランス型](AboutKeys-balance) | [指移動型](AboutKeys-finger-movement) | [スクラッチ型](AboutKeys-scratch)
 
 # 多鍵の種類（運指型）
 - 状況によって対応キーの打ち方を変えるパターン。  
