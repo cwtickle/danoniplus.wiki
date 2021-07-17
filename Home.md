@@ -18,8 +18,6 @@ The source published here is its **HTML5 (HTML Living Standard)** version.
 Compared to the previous version, we have made various enhancements. Click [here](DifferenceFromFlashVer) for details.
 
 ### Dancing☆Onigiriとその派生作品について
-![32game-main2](./wiki/32game-main2.png)
-
 - [運指型](AboutKeys-fingering) / [バランス型](AboutKeys-balance) / [指移動型](AboutKeys-finger-movement) / [スクラッチ型](AboutKeys-scratch)
 
 ### まとめサイト  
