@@ -28,3 +28,12 @@ Enter要素は無いですが、分類的に近い表現ができるのでスク
 
 - Tab＋9Akey＋Enterが特徴の11jkey。  
 左右にEnterの要素が加わり、左手もダイナミックな表現ができるようになっています。
+
+## 16ekey
+<img src="./wiki/keyimg/key16e_01.jpg" width="40%">
+<img src="./wiki/keyimg/key16e_02.jpg" width="40%">
+
+<img src="./wiki/keys/key16e.png" width="80%">
+
+- 中央のキーの段違いが特徴のキー。  
+スクラッチとは違いますが11Wkeyらしい位置移動があるので分類上はこちらにしました。
