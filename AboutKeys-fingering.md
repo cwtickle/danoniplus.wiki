@@ -61,3 +61,33 @@
 
 - 多鍵祭'20に登場した、12keyのダブルプレイ。  
 縦横に広くプレイできることが特徴で、自由度が非常に高いです。  
+
+---
+
+## 10pkey
+<img src="./wiki/keyimg/key10p_01.jpg" width="40%">
+<img src="./wiki/keyimg/key10p_02.jpg" width="40%">
+<img src="./wiki/keyimg/key10p_03.jpg" width="40%">
+<img src="./wiki/keyimg/key10p_04.jpg" width="40%">
+
+<img src="./wiki/keys/key10p.png" width="80%">
+
+- X型の配置が両サイドについたキー。  
+代替キーが多く、柔軟なキー運びが求められそうなキーです。
+
+## 12Lkey
+<img src="./wiki/keyimg/key12L_01.jpg" width="40%">
+<img src="./wiki/keyimg/key12L_02.jpg" width="40%">
+
+<img src="./wiki/keys/key12L.png" width="80%">
+
+- 12keyを左右反転したキー。  
+おにぎり位置が反転している点が12keyとは異なります。
+
+## 24key
+<img src="./wiki/keyimg/key24_01.jpg" width="40%">
+<img src="./wiki/keyimg/key24_02.jpg" width="40%">
+
+<img src="./wiki/keys/key24.png" width="80%">
+
+- 23keyと同時期に登場。12keyのダブルプレイに上段のおにぎりがついたもの。  
