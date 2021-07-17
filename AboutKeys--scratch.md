@@ -1,0 +1,30 @@
+# 多鍵の種類（スクラッチ型）
+- Enterなどスクラッチのようなキーがあるパターン。  
+Dancing★Onigiriではすでにおにぎりがあるため、さらに＋αのキーがつくことで違った表現を出すことができます。
+
+## 8key
+<img src="./wiki/keys/key8.png" width="80%">
+
+- 7key＋Enterが特徴の8key。  
+Enterは小指で取れる位置にあり、7key右側（J K L）との同時押しのようなパターンも見られます。
+
+## 11Wkey
+<img src="./wiki/keys/key11W.png" width="80%">
+
+- 下段の7keyに対して、上段が大きく離れているのが特徴の11Wkey。  
+Enter要素は無いですが、分類的に近い表現ができるのでスクラッチ型に分類しています。  
+斜めの要素が加わることで、また一味違った構成が楽しめます。  
+
+---
+
+## 10key
+<img src="./wiki/keys/key10.png" width="80%">
+
+- 9Akey＋Enterが特徴の10key。  
+8key同様にEnterの要素が加わることで、9Akeyにプラスした要素が楽しめます。  
+
+## 11jkey
+<img src="./wiki/keys/key11j.png" width="80%">
+
+- Tab＋9Akey＋Enterが特徴の11jkey。  
+左右にEnterの要素が加わり、左手もダイナミックな表現ができるようになっています。
