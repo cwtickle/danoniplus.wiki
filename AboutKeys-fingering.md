@@ -4,6 +4,8 @@
 その特性ゆえか、癖のあるキーが多いのも特徴の一つです。  
 
 ## 5key
+<img src="./wiki/keyimg/key5_1.jpg" width="40%">
+
 ### 矢印キーを使った配列
 <img src="./wiki/keys/key5_1.png" width="80%">
 
