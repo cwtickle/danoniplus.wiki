@@ -1,3 +1,5 @@
+[<- Home](./) || [運指型](AboutKeys-fingering) | [バランス型](AboutKeys-balance) | [指移動型](AboutKeys-finger-movement) | [スクラッチ型](AboutKeys-scratch)
+
 # 多鍵の種類（スクラッチ型）
 - Enterなどスクラッチのようなキーがあるパターン。  
 Dancing★Onigiriではすでにおにぎりがあるため、さらに＋αのキーがつくことで違った表現を出すことができます。
