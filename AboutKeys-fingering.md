@@ -36,27 +36,27 @@
 キー種が複雑なため、下段のみ、一部キーのみに絞った譜面も見られます。
 
 ## 14key
-<img src="./wiki/keys/keys14.png" width="80%">
+<img src="./wiki/keys/key14.png" width="80%">
 
 - 癖の強いキー12keyに対し、さらに左右の斜め矢印がついたキーが14keyです。  
 上段が増えたことでさらに幅が広がり、より柔軟な捌き方が求められます。  
 12keyの強化版の印象が強いものの、代替キーも多いためまた違った特徴を秘めたキーともいえます。  
 
 ## 11ikey
-<img src="./wiki/keys/keys11i.png" width="80%">
+<img src="./wiki/keys/key11i.png" width="80%">
 
 - D(ギコ)とK(イヨウ)を中心に4keyが並び、おにぎりが真ん中にある変則11keyです。  
 キー配置が独特で、必要に応じて手を傾けたりする動作が入ることからこの分類としました。  
 
 ## 17key
-<img src="./wiki/keys/keys17.png" width="80%">
+<img src="./wiki/keys/key17.png" width="80%">
 
 - 左右に多くの矢印が並び、真ん中におにぎりがある17key。  
 - スクロールをAlternateにすることでキーを9key+9keyに分離することが可能で、  
 キーの視認性も相まって、注目されているキーの一つになっています。
 
 ## 23key
-<img src="./wiki/keys/keys17.png" width="80%">
+<img src="./wiki/keys/key23.png" width="80%">
 
 - 多鍵祭'20に登場した、12keyのダブルプレイ。  
 縦横に広くプレイできることが特徴で、自由度が非常に高いです。  
