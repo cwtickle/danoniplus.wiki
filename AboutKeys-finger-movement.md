@@ -1,3 +1,5 @@
+[<- Home](./) || [運指型](AboutKeys-fingering) | [バランス型](AboutKeys-balance) | [指移動型](AboutKeys-finger-movement) | [スクラッチ型](AboutKeys-scratch)
+
 # 多鍵の種類（指移動型）
 - 手をダイナミックに動かす、指移動が存在するパターン。  
 複数のキーを合成した形になっており、楽曲の流れやポイントでこの指移動を使うと強い印象を与えることができます。  
