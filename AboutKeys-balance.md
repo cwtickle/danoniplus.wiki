@@ -6,6 +6,8 @@
 大階段が映えるのもこれらのキーの特徴です。  
 
 ## 7key
+[ 難易度表 : [通常](http://dodl4.g3.xrea.com/normal7/) / [発狂](http://dodl4.g3.xrea.com/insane7/) ]
+
 <img src="./wiki/keys/key7_1.png" width="80%">
 
 おにぎりを中央に、左右に3つずつ並ぶキーが7keyです。  
@@ -13,6 +15,8 @@
 3つ押し以上の同時押しがきれいに嵌りやすく、使い方によって譜面を軽くも重くもできる幅広さがあります。  
 
 ## 9Akey [ダブルプレイ]
+[ 難易度表 : [通常](http://dodl4.g3.xrea.com/normal9/) ]
+
 <img src="./wiki/keys/key9A.png" width="80%">
 
 7keyを拡張し、両方に上キーがくっついた形が9Akeyです。  
@@ -20,12 +24,16 @@
 デュエット曲など左右を意識した曲で使われることが多い傾向にあります。  
 
 ## 9Bkey
+[ 難易度表 : [通常](http://dodl4.g3.xrea.com/normal9/) ]
+
 <img src="./wiki/keys/key9B.png" width="80%">
 
 7keyを横に拡張し、「A, +」キーがくっついた形が9Bkeyです。  
 7keyよりもダイナミックな表現が可能で、ピアノ曲でよく使われる傾向にあります。  
 
 ## 7ikey
+[ 難易度表 : [通常](http://dodl4.g3.xrea.com/normal7i/) ]
+
 <img src="./wiki/keys/key7i.png" width="80%">
 
 矢印キーに、ギコ・おにぎり・イヨウのキャラクタが「Z X C」に対応する変則7keyです。  
@@ -33,6 +41,8 @@
 ところによって5key、7keyのような使い分けができるのはこのキーの強みと言えるでしょう。  
 
 ## 9ikey
+[ 多鍵DB : [9ikey](https://apoi108.sakura.ne.jp/danoni/ta/?keys=9i) ]
+
 <img src="./wiki/keys/key9i.png" width="80%">
 
 7iのキャラクタの部分が5つになったキーです。  
