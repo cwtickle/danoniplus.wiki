@@ -6,7 +6,7 @@
 その特性ゆえか、癖のあるキーが多いのも特徴の一つです。  
 
 ## 5key
-[ 難易度表：[片手通常](http://dodl4.g3.xrea.com/normal5s/) / [両手通常](http://dodl4.g3.xrea.com/normal5d/) / [片手発狂](http://dodl4.g3.xrea.com/insane5s/) / [両手発狂](http://dodl4.g3.xrea.com/insane5d/) ]
+[ 難易度表 : [片手通常](http://dodl4.g3.xrea.com/normal5s/) / [両手通常](http://dodl4.g3.xrea.com/normal5d/) / [片手発狂](http://dodl4.g3.xrea.com/insane5s/) / [両手発狂](http://dodl4.g3.xrea.com/insane5d/) ]
 
 <img src="./wiki/keyimg/key5_01.jpg" width="40%">
 
@@ -29,6 +29,8 @@
 見方によってはバランス型・スクラッチ型にも取れる部分があり、ある意味で万能だと言えます。
 
 ## 12key 
+[ 多鍵DB : [12key](http://apoi108.sakura.ne.jp/danoni/ta/?keys=12) / [8key(12key下段)](http://apoi108.sakura.ne.jp/danoni/ta/?keys=8%2812%29) ]
+
 <img src="./wiki/keys/key12.png" width="80%">
 
 - Dancing★Onigiriに存在するキーの中で、特に癖の強いキーがこの12keyです。  
@@ -41,6 +43,8 @@
 キー種が複雑なため、下段のみ、一部キーのみに絞った譜面も見られます。
 
 ## 14key
+[ 多鍵DB : [14key](http://apoi108.sakura.ne.jp/danoni/ta/?keys=14) ]
+
 <img src="./wiki/keys/key14.png" width="80%">
 
 - 癖の強いキー12keyに対し、さらに左右の斜め矢印がついたキーが14keyです。  
@@ -48,12 +52,16 @@
 12keyの強化版の印象が強いものの、代替キーも多いためまた違った特徴を秘めたキーともいえます。  
 
 ## 11ikey
+[ 多鍵DB : [14key](http://apoi108.sakura.ne.jp/danoni/ta/?keys=11i) ]
+
 <img src="./wiki/keys/key11i.png" width="80%">
 
 - D(ギコ)とK(イヨウ)を中心に4keyが並び、おにぎりが真ん中にある変則11keyです。  
 キー配置が独特で、必要に応じて手を傾けたりする動作が入ることからこの分類としました。  
 
 ## 17key
+[ 多鍵DB : [14key](http://apoi108.sakura.ne.jp/danoni/ta/?keys=17) ]
+
 <img src="./wiki/keys/key17.png" width="80%">
 
 - 左右に多くの矢印が並び、真ん中におにぎりがある17key。  
@@ -61,6 +69,8 @@
 キーの視認性も相まって、注目されているキーの一つになっています。
 
 ## 23key
+[ 多鍵DB : [14key](http://apoi108.sakura.ne.jp/danoni/ta/?keys=23) / [15key(23key下段)(https://apoi108.sakura.ne.jp/danoni/ta/?keys=15%2823%29)] ]
+
 <img src="./wiki/keys/key23.png" width="80%">
 
 - 多鍵祭'20に登場した、12keyのダブルプレイ。  
@@ -69,6 +79,8 @@
 ---
 
 ## 10pkey
+[ 多鍵DB : [10pkey](http://apoi108.sakura.ne.jp/danoni/ta/?keys=10p) ]
+
 <img src="./wiki/keyimg/key10p_01.jpg" width="40%">
 <img src="./wiki/keyimg/key10p_02.jpg" width="40%">
 <img src="./wiki/keyimg/key10p_03.jpg" width="40%">
@@ -80,6 +92,8 @@
 代替キーが多く、柔軟なキー運びが求められそうなキーです。
 
 ## 12Lkey
+[ 多鍵DB : [10pkey](http://apoi108.sakura.ne.jp/danoni/ta/?keys=12L) ]
+
 <img src="./wiki/keyimg/key12L_01.jpg" width="40%">
 <img src="./wiki/keyimg/key12L_02.jpg" width="40%">
 
@@ -89,6 +103,8 @@
 おにぎり位置が反転している点が12keyとは異なります。
 
 ## 24key
+[ 多鍵DB : [10pkey](http://apoi108.sakura.ne.jp/danoni/ta/?keys=24) ]
+
 <img src="./wiki/keyimg/key24_01.jpg" width="40%">
 <img src="./wiki/keyimg/key24_02.jpg" width="40%">
 
