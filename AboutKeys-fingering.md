@@ -52,7 +52,7 @@
 12keyの強化版の印象が強いものの、代替キーも多いためまた違った特徴を秘めたキーともいえます。  
 
 ## 11ikey
-[ 多鍵DB : [14key](http://apoi108.sakura.ne.jp/danoni/ta/?keys=11i) ]
+[ 多鍵DB : [11ikey](http://apoi108.sakura.ne.jp/danoni/ta/?keys=11i) ]
 
 <img src="./wiki/keys/key11i.png" width="80%">
 
@@ -60,7 +60,7 @@
 キー配置が独特で、必要に応じて手を傾けたりする動作が入ることからこの分類としました。  
 
 ## 17key
-[ 多鍵DB : [14key](http://apoi108.sakura.ne.jp/danoni/ta/?keys=17) ]
+[ 多鍵DB : [17key](http://apoi108.sakura.ne.jp/danoni/ta/?keys=17) ]
 
 <img src="./wiki/keys/key17.png" width="80%">
 
@@ -69,7 +69,7 @@
 キーの視認性も相まって、注目されているキーの一つになっています。
 
 ## 23key
-[ 多鍵DB : [14key](http://apoi108.sakura.ne.jp/danoni/ta/?keys=23) / [15key(23key下段)(https://apoi108.sakura.ne.jp/danoni/ta/?keys=15%2823%29)] ]
+[ 多鍵DB : [23key](http://apoi108.sakura.ne.jp/danoni/ta/?keys=23) / [15key(23key下段)(https://apoi108.sakura.ne.jp/danoni/ta/?keys=15%2823%29)] ]
 
 <img src="./wiki/keys/key23.png" width="80%">
 
@@ -92,7 +92,7 @@
 代替キーが多く、柔軟なキー運びが求められそうなキーです。
 
 ## 12Lkey
-[ 多鍵DB : [10pkey](http://apoi108.sakura.ne.jp/danoni/ta/?keys=12L) ]
+[ 多鍵DB : [12Lkey](http://apoi108.sakura.ne.jp/danoni/ta/?keys=12L) ]
 
 <img src="./wiki/keyimg/key12L_01.jpg" width="40%">
 <img src="./wiki/keyimg/key12L_02.jpg" width="40%">
@@ -103,7 +103,7 @@
 おにぎり位置が反転している点が12keyとは異なります。
 
 ## 24key
-[ 多鍵DB : [10pkey](http://apoi108.sakura.ne.jp/danoni/ta/?keys=24) ]
+[ 多鍵DB : [24key](http://apoi108.sakura.ne.jp/danoni/ta/?keys=24) ]
 
 <img src="./wiki/keyimg/key24_01.jpg" width="40%">
 <img src="./wiki/keyimg/key24_02.jpg" width="40%">
