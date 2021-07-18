@@ -14,6 +14,8 @@
 - 詳細については次のページもご覧ください。⇒ [Movレベル基準について](https://cw7.sakura.ne.jp/howto/11key_mov.html)
 
 ## 11key
+[ 難易度表 : [通常](http://dodl4.g3.xrea.com/normal11/) / [発狂](http://dodl4.g3.xrea.com/insane11/) / [Overjoy](https://suzme.github.io/11key-overjoy/) ]
+
 <img src="./wiki/keys/key11.png" width="80%">
 
 - 5keyと7keyを組み合わせたような形を持つのが11keyです。  
@@ -22,6 +24,8 @@
 5key部と7keyの右側の両方を取る「左手移動」や「クロス移動」によってダイナミックな表現が可能なのが大きな特徴です。  
 
 ## 11Lkey
+[ 難易度表 : [通常](http://dodl4.g3.xrea.com/normal11/) / [発狂](http://dodl4.g3.xrea.com/insane11/) ]
+
 <img src="./wiki/keys/key11L.png" width="80%">
 
 - 11keyの左手版の11Lkey。左手が担当するキーは7～8個と、癖の強いキー構成です。  
@@ -31,6 +35,8 @@
 - 11keyと比較して指移動しやすいため、場面に応じた変化というよりは11個のキー全体をフルに使う譜面が多い印象があります。
 
 ## 13key [トリプルプレイ]
+[ 多鍵DB : [13key](https://apoi108.sakura.ne.jp/danoni/ta/?keys=13) ]
+
 <img src="./wiki/keys/key13.png" width="80%">
 
 - 5keyと9Akeyを組み合わせたような形を持つのが13keyです。  
@@ -38,18 +44,24 @@
 下段の9Akeyが持つ両方の↑キーを使うことで、11keyとは違った表現ができるキーです。  
 
 ## 15Akey
+[ 多鍵DB : [15Akey](https://apoi108.sakura.ne.jp/danoni/ta/?keys=15A) ]
+
 <img src="./wiki/keys/key15A.png" width="80%">
 
 - 11keyと11Lkeyを組み合わせた形を持つのが15Akeyです。  
 双方の特色を持っており、11keyのダイナミックな移動に加えて11Lkeyの二次元配置もできるという、欲張りなキー構成になっています。  
 
 ## 15Bkey
+[ 多鍵DB : [15Bkey](https://apoi108.sakura.ne.jp/danoni/ta/?keys=15B) ]
+
 <img src="./wiki/keys/key15B.png" width="80%">
 
 - 7keyの上に9Akeyが乗っかったような構成になっているのが15Bkeyです。  
 移動がしやすい11Lkeyの特性を活かし、上下に駆け回る移動ができるのがこのキーの特徴です。
 
 ## 14ikey
+[ 多鍵DB : [14ikey](https://apoi108.sakura.ne.jp/danoni/ta/?keys=14i) ]
+
 <img src="./wiki/keys/key14i.png" width="80%">
 
 - 7ikeyと7keyを組み合わせた形の14ikey。  
@@ -59,6 +71,8 @@
 キー配置や11Lの影響で、リバースにしたり「ZXC」を「WER」にキーコンするプレイも見られます。
 
 ## 16ikey
+[ 多鍵DB : [16ikey](https://apoi108.sakura.ne.jp/danoni/ta/?keys=16i) ]
+
 <img src="./wiki/keys/key16i.png" width="80%">
 
 - 7ikeyと9Bkeyを組み合わせた形の16ikey。  
