@@ -23,6 +23,16 @@ Enter要素は無いですが、分類的に近い表現ができるのでスク
 
 ---
 
+## 1key
+[ 作品一覧 : [1key](https://cw7.sakura.ne.jp/lstart/?keys=1) ]
+
+<img src="./wiki/keyimg/key1_01.jpg" width="40%">
+
+<img src="./wiki/keys/key1.png" width="80%">
+
+- Dancing★Onigiriの中で別の意味で存在感があるのがこの1keyです。  
+おにぎりしかありませんが代替キーがあり、それにより通常のおにぎりの山の譜面が別の形に見えることも(？)
+
 ## 10key
 [ 多鍵DB : [10key](https://apoi108.sakura.ne.jp/danoni/ta/?keys=10) ]
 
