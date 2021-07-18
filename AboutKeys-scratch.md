@@ -23,7 +23,8 @@ Enter要素は無いですが、分類的に近い表現ができるのでスク
 
 ---
 
-## 1key
+## オリジナルキー
+### 1key
 [ 作品一覧 : [1key](https://cw7.sakura.ne.jp/lstart/?keys=1) ]
 
 <img src="./wiki/keyimg/key1_01.jpg" width="40%">
@@ -33,7 +34,7 @@ Enter要素は無いですが、分類的に近い表現ができるのでスク
 - Dancing★Onigiriの中で別の意味で存在感があるのがこの1keyです。  
 おにぎりしかありませんが作品によっては代替キーが用意されている場合もあります。
 
-## 10key
+### 10key
 [ 多鍵DB : [10key](https://apoi108.sakura.ne.jp/danoni/ta/?keys=10) ]
 
 <img src="./wiki/keys/key10.png" width="80%">
@@ -41,7 +42,7 @@ Enter要素は無いですが、分類的に近い表現ができるのでスク
 - 9Akey＋Enterが特徴の10key。  
 8key同様にEnterの要素が加わることで、9Akeyにプラスした要素が楽しめます。  
 
-## 11jkey
+### 11jkey
 [ 多鍵DB : [11jkey](https://apoi108.sakura.ne.jp/danoni/ta/?keys=11j) ]
 
 <img src="./wiki/keys/key11j.png" width="80%">
@@ -49,7 +50,7 @@ Enter要素は無いですが、分類的に近い表現ができるのでスク
 - Tab＋9Akey＋Enterが特徴の11jkey。  
 左右にEnterの要素が加わり、左手もダイナミックな表現ができるようになっています。
 
-## 16ekey
+### 16ekey
 [ 多鍵DB : [16ekey](https://apoi108.sakura.ne.jp/danoni/ta/?keys=16e) ]
 
 <img src="./wiki/keyimg/key16e_01.jpg" width="40%">
