@@ -69,7 +69,7 @@
 キーの視認性も相まって、注目されているキーの一つになっています。
 
 ## 23key
-[ 多鍵DB : [23key](http://apoi108.sakura.ne.jp/danoni/ta/?keys=23) / [15key(23key下段)](https://apoi108.sakura.ne.jp/danoni/ta/?keys=15%2823%29)] ]
+[ 多鍵DB : [23key](http://apoi108.sakura.ne.jp/danoni/ta/?keys=23) / [15key(23key下段)](https://apoi108.sakura.ne.jp/danoni/ta/?keys=15%2823%29) ]
 
 <img src="./wiki/keys/key23.png" width="80%">
 
