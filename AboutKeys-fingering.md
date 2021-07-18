@@ -6,6 +6,8 @@
 その特性ゆえか、癖のあるキーが多いのも特徴の一つです。  
 
 ## 5key
+[ 難易度表：[片手通常](http://dodl4.g3.xrea.com/normal5s/) / [両手通常](http://dodl4.g3.xrea.com/normal5d/) / [片手発狂](http://dodl4.g3.xrea.com/insane5s/) / [両手発狂](http://dodl4.g3.xrea.com/insane5d/) ]
+
 <img src="./wiki/keyimg/key5_01.jpg" width="40%">
 
 ### 矢印キーを使った配列
