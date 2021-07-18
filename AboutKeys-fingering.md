@@ -78,7 +78,8 @@
 
 ---
 
-## 10pkey
+## オリジナルキー
+### 10pkey
 [ 多鍵DB : [10pkey](http://apoi108.sakura.ne.jp/danoni/ta/?keys=10p) ]
 
 <img src="./wiki/keyimg/key10p_01.jpg" width="40%">
@@ -91,7 +92,7 @@
 - X型の配置が両サイドについたキー。  
 代替キーが多く、柔軟なキー運びが求められそうなキーです。
 
-## 12Lkey
+### 12Lkey
 [ 多鍵DB : [12Lkey](http://apoi108.sakura.ne.jp/danoni/ta/?keys=12L) ]
 
 <img src="./wiki/keyimg/key12L_01.jpg" width="40%">
@@ -102,7 +103,7 @@
 - 12keyを左右反転したキー。  
 おにぎり位置が反転している点が12keyとは異なります。
 
-## 24key
+### 24key
 [ 多鍵DB : [24key](http://apoi108.sakura.ne.jp/danoni/ta/?keys=24) ]
 
 <img src="./wiki/keyimg/key24_01.jpg" width="40%">
