@@ -5,12 +5,16 @@
 Dancing★Onigiriではすでにおにぎりがあるため、さらに＋αのキーがつくことで違った表現を出すことができます。
 
 ## 8key
+[ 多鍵DB : [8key](https://apoi108.sakura.ne.jp/danoni/ta/?keys=8) ]
+
 <img src="./wiki/keys/key8.png" width="80%">
 
 - 7key＋Enterが特徴の8key。  
 Enterは小指で取れる位置にあり、7key右側（J K L）との同時押しのようなパターンも見られます。
 
 ## 11Wkey
+[ 多鍵DB : [11Wkey](https://apoi108.sakura.ne.jp/danoni/ta/?keys=11W) ]
+
 <img src="./wiki/keys/key11W.png" width="80%">
 
 - 下段の7keyに対して、上段が大きく離れているのが特徴の11Wkey。  
@@ -20,18 +24,24 @@ Enter要素は無いですが、分類的に近い表現ができるのでスク
 ---
 
 ## 10key
+[ 多鍵DB : [10key](https://apoi108.sakura.ne.jp/danoni/ta/?keys=10) ]
+
 <img src="./wiki/keys/key10.png" width="80%">
 
 - 9Akey＋Enterが特徴の10key。  
 8key同様にEnterの要素が加わることで、9Akeyにプラスした要素が楽しめます。  
 
 ## 11jkey
+[ 多鍵DB : [11jkey](https://apoi108.sakura.ne.jp/danoni/ta/?keys=11j) ]
+
 <img src="./wiki/keys/key11j.png" width="80%">
 
 - Tab＋9Akey＋Enterが特徴の11jkey。  
 左右にEnterの要素が加わり、左手もダイナミックな表現ができるようになっています。
 
 ## 16ekey
+[ 多鍵DB : [16ekey](https://apoi108.sakura.ne.jp/danoni/ta/?keys=16e) ]
+
 <img src="./wiki/keyimg/key16e_01.jpg" width="40%">
 <img src="./wiki/keyimg/key16e_02.jpg" width="40%">
 
