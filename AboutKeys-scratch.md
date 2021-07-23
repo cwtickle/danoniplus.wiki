@@ -36,7 +36,7 @@ Enter要素は無いですが、分類的に近い表現ができるのでスク
 - 難易度表や多鍵DBの掲載対象ではないため、探すのが大変ですが一定の人気(？)があります。
 
 ### 3ikey
-[ 作品一覧 : [1key](https://cw7.sakura.ne.jp/lstart/?keys=3i) ]
+[ 作品一覧 : [3ikey](https://cw7.sakura.ne.jp/lstart/?keys=3i) ]
 
 <img src="./wiki/keyimg/key3i_01.png" width="40%">
 
