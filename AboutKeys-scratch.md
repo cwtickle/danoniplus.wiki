@@ -38,7 +38,7 @@ Enter要素は無いですが、分類的に近い表現ができるのでスク
 ### 3ikey
 [ 作品一覧 : [1key](https://cw7.sakura.ne.jp/lstart/?keys=3i) ]
 
-<img src="./wiki/keyimg/key3i_01.jpg" width="40%">
+<img src="./wiki/keyimg/key3i_01.png" width="40%">
 
 <img src="./wiki/keys/key3i.png" width="80%">
 
@@ -48,7 +48,7 @@ Enter要素は無いですが、分類的に近い表現ができるのでスク
 ### 10key
 [ 多鍵DB : [10key](https://apoi108.sakura.ne.jp/danoni/ta/?keys=10) ]
 
-<img src="./wiki/keyimg/key10_01.jpg" width="40%">
+<img src="./wiki/keyimg/key10_01.png" width="40%">
 
 <img src="./wiki/keys/key10.png" width="80%">
 
