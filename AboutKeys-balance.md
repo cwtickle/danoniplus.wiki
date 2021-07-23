@@ -34,6 +34,8 @@
 ## 7ikey
 [ 難易度表 : [通常](http://dodl4.g3.xrea.com/normal7i/) ]
 
+<img src="./wiki/keyimg/key7i_01.png" width="40%">
+
 <img src="./wiki/keys/key7i.png" width="80%">
 
 矢印キーに、ギコ・おにぎり・イヨウのキャラクタが「Z X C」に対応する変則7keyです。  
