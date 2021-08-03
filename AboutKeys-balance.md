@@ -41,7 +41,7 @@
 <img src="./wiki/keyimg/key7i_02.png" width="40%">
 <img src="./wiki/keyimg/key7i_03.png" width="40%">
 
-<img src="./wiki/keyimg/key7i_01.png" width="70%">
+<img src="./wiki/keyimg/key7i_01.png" width="40%">
 
 <img src="./wiki/keys/key7i.png" width="80%">
 
