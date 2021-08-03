@@ -8,6 +8,8 @@
 ## 7key
 [ 難易度表 : [通常](http://dodl4.g3.xrea.com/normal7/) / [発狂](http://dodl4.g3.xrea.com/insane7/) ]
 
+<img src="./wiki/keyimg/key7_01.png" width="40%">
+
 <img src="./wiki/keys/key7_1.png" width="80%">
 
 おにぎりを中央に、左右に3つずつ並ぶキーが7keyです。  
@@ -16,6 +18,8 @@
 
 ## 9Akey [ダブルプレイ]
 [ 難易度表 : [通常](http://dodl4.g3.xrea.com/normal9/) ]
+
+<img src="./wiki/keyimg/key9A_01.png" width="40%">
 
 <img src="./wiki/keys/key9A.png" width="80%">
 
@@ -34,7 +38,10 @@
 ## 7ikey
 [ 難易度表 : [通常](http://dodl4.g3.xrea.com/normal7i/) ]
 
-<img src="./wiki/keyimg/key7i_01.png" width="40%">
+<img src="./wiki/keyimg/key7i_02.png" width="40%">
+<img src="./wiki/keyimg/key7i_03.png" width="40%">
+
+<img src="./wiki/keyimg/key7i_01.png" width="70%">
 
 <img src="./wiki/keys/key7i.png" width="80%">
 
