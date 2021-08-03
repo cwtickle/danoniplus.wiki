@@ -10,6 +10,9 @@
 
 <img src="./wiki/keyimg/key5_01.jpg" width="40%">
 
+<img src="./wiki/keyimg/key5_02.png" width="40%">
+<img src="./wiki/keyimg/key5_03.png" width="40%">
+
 ### 矢印キーを使った配列
 <img src="./wiki/keys/key5_1.png" width="80%">
 
@@ -30,6 +33,9 @@
 
 ## 12key 
 [ 多鍵DB : [12key](http://apoi108.sakura.ne.jp/danoni/ta/?keys=12) / [8key(12key下段)](http://apoi108.sakura.ne.jp/danoni/ta/?keys=8%2812%29) ]
+
+<img src="./wiki/keyimg/key12_01.png" width="40%">
+<img src="./wiki/keyimg/key12_02.png" width="40%">
 
 <img src="./wiki/keys/key12.png" width="80%">
 
@@ -70,6 +76,9 @@
 
 ## 23key
 [ 多鍵DB : [23key](http://apoi108.sakura.ne.jp/danoni/ta/?keys=23) / [15key(23key下段)](https://apoi108.sakura.ne.jp/danoni/ta/?keys=15%2823%29) ]
+
+<img src="./wiki/keyimg/key23_01.png" width="40%">
+<img src="./wiki/keyimg/key23_02.png" width="40%">
 
 <img src="./wiki/keys/key23.png" width="80%">
 
