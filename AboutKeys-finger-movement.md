@@ -16,6 +16,8 @@
 ## 11key
 [ 難易度表 : [通常](http://dodl4.g3.xrea.com/normal11/) / [発狂](http://dodl4.g3.xrea.com/insane11/) / [Overjoy](https://suzme.github.io/11key-overjoy/) ]
 
+<img src="./wiki/keyimg/key11_01.png" width="40%">
+
 <img src="./wiki/keys/key11.png" width="80%">
 
 - 5keyと7keyを組み合わせたような形を持つのが11keyです。  
