@@ -74,4 +74,11 @@ Enter要素は無いですが、分類的に近い表現ができるのでスク
 - 中央のキーの段違いが特徴のキー。  
 スクラッチとは違いますが11Wkeyらしい位置移動があるので分類上はこちらにしました。
 
+----
+
+### Special Thanks
+- しょーでん、蒼宮あいす
+
+----
+
 [<- Home](./) || [運指型](AboutKeys-fingering) | [バランス型](AboutKeys-balance) | [指移動型](AboutKeys-finger-movement) | [スクラッチ型](AboutKeys-scratch)
