@@ -84,4 +84,11 @@
 - 11keyの移動、14ikeyの二次元配置に加えて、9Bkeyのダイナミックな配置ができるという贅沢なキーです。  
 さまざまな表現性を秘めています。
 
+----
+
+### Special Thanks
+- しょーでん、decresc.
+
+----
+
 [<- Home](./) || [運指型](AboutKeys-fingering) | [バランス型](AboutKeys-balance) | [指移動型](AboutKeys-finger-movement) | [スクラッチ型](AboutKeys-scratch)
