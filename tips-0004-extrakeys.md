@@ -21,7 +21,7 @@
 ```json
 {
 	"20": {
-		"id": 21,
+		"id": 21, // すでに他キーをカスタムで追加している場合、数字が被らないようにしてください
 		"num": 20,
 		"keys": ["KeyW", "KeyE", "Digit3", "KeyR", "KeyG", "KeyN", "KeyJ", "KeyM", "KeyK", "Comma", "KeyL", "Period", "KeyU", "KeyI", "Digit8", "KeyO", "KeyZ", "KeyX", "KeyC", "KeyV"],
 		"alternativeKeys": ["", "", "Digit4", "", "KeyH", "", "", "", "", "", "", "", "", "", "Digit9", "", "", "", "", "" ],
