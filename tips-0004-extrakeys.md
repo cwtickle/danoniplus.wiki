@@ -1,8 +1,39 @@
 [← Tips Indexに戻る](tips-index)
 # カスタムキーテンプレート
-- 比較的利用頻度の多い多鍵(カスタムキー)のテンプレートを明記します。
+- 多鍵(カスタムキー)のテンプレートを明記します。
+
+## 20key
+### 譜面データ本体
+```
+|keyExtraList=20|
+|color20=4,4,4,4,3,3,3,3,4,4,4,4,2,0,1,0,1,0,1,0$4,4,4,4,3,3,3,3,4,4,4,4,2,0,1,0,1,0,1,0|
+|chara20=aleft,adown,aup,aright,sleft,sdown,sup,sright,bleft,bdown,bup,bright,oni,left,leftdia,down,space,up,rightdia,right$aleft,adown,aup,aright,sleft,sdown,sup,sright,bleft,bdown,bup,bright,oni,left,leftdia,down,space,up,rightdia,right|
+|stepRtn20=0,-90,90,180,0,-90,90,180,0,-90,90,180,onigiri,0,30,60,90,120,150,180$20=0,-90,90,180,0,-90,90,180,0,-90,90,180,onigiri,0,30,60,90,120,150,180|
+|pos20=1,2,3,4,6,7,8,9,11,12,13,14,15,16,17,18,19,20,21,22$1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20|
+|div20=15$13|
+|keyCtrl20=87/0,69/0,51/52,82/0,85/0,73/0,56/57,79/0,37/0,40/0,38/0,39/0,32/0,78/0,74/0,77/0,75/0,188/0,76/0,190/0$87/0,69/0,51/52,82/0,85/0,73/0,56/57,79/0,37/0,40/0,38/0,39/0,32/0,78/0,74/0,77/0,75/0,188/0,76/0,190/0|
+|blank20=55$55|
+|scale20=1$1| 
+|shuffle20=3,3,3,3,0,0,0,0,4,4,4,4,1,2,2,2,2,2,2,2$3,3,3,3,0,0,0,0,4,4,4,4,1,2,2,2,2,2,2,2|
+```
+### Dancing☆Onigiriエディター (CW Edition対応)
+```json
+{
+	"20": {
+		"id": 21,
+		"num": 20,
+		"keys": ["KeyW", "KeyE", "Digit3", "KeyR", "KeyG", "KeyN", "KeyJ", "KeyM", "KeyK", "Comma", "KeyL", "Period", "KeyU", "KeyI", "Digit8", "KeyO", "KeyZ", "KeyX", "KeyC", "KeyV"],
+		"alternativeKeys": ["", "", "Digit4", "", "KeyH", "", "", "", "", "", "", "", "", "", "Digit9", "", "", "", "", "" ],
+		"noteNames": ["aleft_data", "adown_data", "aup_data", "aright_data", "oni_data", "left_data", "leftdia_data", "down_data", "space_data", "up_data", "rightdia_data", "right_data", "sleft_data", "sdown_data","sup_data", "sright_data", "bleft_data", "bdown_data","bup_data", "bright_data"],
+		"freezeNames": ["afrzLeft_data", "afrzDown_data", "afrzUp_data", "afrzRight_data", "foni_data", "frzLeft_data", "frzLdia_data", "frzDown_data", "frzSpace_data", "frzUp_data", "frzRdia_data", "frzRight_data", "sfrzLeft_data", "sfrzDown_data","sfrzUp_data", "sfrzRight_data", "bfrzLeft_data", "bfrzDown_data","bfrzUp_data", "bfrzRight_data"],
+		"colorGroup": [3, 3, 3, 3, 2, 0, 1, 0, 1, 0, 1, 0, 2, 2, 2 ,2, 3, 3, 3, 3]
+	}
+}
+```
 
 ## 23key
+- 23keyは標準実装されたため、あくまで参考として掲載しています。
+
 ### 譜面データ本体
 ```
 |keyExtraList=23|
