@@ -17,7 +17,7 @@
 * [アップグレードガイド](MigrationGuide) [:pencil:](MigrationGuide/_edit)
 * [更新情報概要](UpdateInfo) [:pencil:](UpdateInfo/_edit)
 * [更新を終了したバージョンの不具合情報](DeprecatedVersionBugs) [:pencil:](DeprecatedVersionBugs/_edit)
-* [Changelog](Changelog-v22) [:pencil:](Changelog-v22/_edit)
+* [Changelog](Changelog-v23) [:pencil:](Changelog-v23/_edit)
 
 ## Specification (for creators)<br>(仕様・製作者向け)
 * [譜面ヘッダー仕様](dos_header) [:pencil:](dos_header/_edit)
