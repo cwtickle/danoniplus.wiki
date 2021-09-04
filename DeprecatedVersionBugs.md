@@ -5,6 +5,9 @@
 - 更新終了時の最終バージョンでの不具合情報です。  
 それ以前のバージョンでは、別の不具合が残っている可能性があります。  
 
+## v20
+- (現状なし)
+
 ## v18
 - 空の矢印データを含む譜面にS-Randomをかけるとフルコン演出が早まって表示される ⇒ ( [v21.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1044) )
 
@@ -24,6 +27,9 @@
 ColorTypeの挙動により、Display:Colorの切り替えができてしまう ⇒ ( [v18.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.3.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/892) )
 - 速度データ(speed_change)が空の場合、データがあると判断されてしまい  
 speed_changeが優先されてしまう ⇒ ( [v18.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.1.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/884) )
+
+## v14
+- (現状なし)
 
 ## v13
 - 空の矢印データを含む譜面にS-Randomをかけるとフルコン演出が早まって表示される ⇒ ( [v21.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1044) )
