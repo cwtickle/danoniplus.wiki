@@ -4,10 +4,10 @@
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
 ## ⭐ v23 ([Changelog](Changelog-v23))
-- Adjustmentを0.1フレーム単位で設定できる機能を追加
+- Adjustmentを**0.1フレーム単位で設定**できる機能を追加
 - Adjustment (画面)の刻み幅を変更 (内側: 1->0.5f, 外側: 5 -> 3f)
 - Adjustment (画面)について、ラベルボタンもしくはAlt＋「+」「-」で0.1f幅の調整ができるよう変更
-- デフォルト画像セット(ImgType)を複数指定できるように変更
+- デフォルト画像セット(ImgType)を**複数指定**できるように変更
 
 ### 💡 Feature Updates
 - [**v23.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v23.0.0)
