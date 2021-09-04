@@ -2,6 +2,9 @@
 
 [**<- v15**](Changelog-v15) | **v14** | [**v13 ->**](Changelog-v13)
 
+## [Warning] 更新終了後の不具合情報
+- [更新を終了したバージョンの不具合情報#v14](DeprecatedVersionBugs#v14) を参照
+
 ## v14.5.21 ([2021-05-16](https://github.com/cwtickle/danoniplus/releases/tag/v14.5.21))
 - 🐞 17key(パターン2)のシャッフルグループ間違いを修正 ( PR [#1084](https://github.com/cwtickle/danoniplus/pull/1084) ) <- :boom: [**v3.1.0**](Changelog-v3#v310-2019-02-26)
 
