@@ -32,10 +32,12 @@
 |<kbd>Shift</kbd>+<kbd>A</kbd>|AutoPlay (左回り)|
 |<kbd>G</kbd>|Gauge (右回り)|
 |<kbd>Shift</kbd>+<kbd>G</kbd>|Gauge (左回り)|
-|<kbd>+</kbd> or <kbd>Num+</kbd>|Adjustment (右回り、1刻み)|
-|<kbd>-</kbd> or <kbd>Num-</kbd>|Adjustment (左回り、1刻み)|
-|<kbd>Shift</kbd>+<kbd>+</kbd>|Adjustment (右回り、5刻み)|
-|<kbd>Shift</kbd>+<kbd>-</kbd>|Adjustment (左回り、5刻み)|
+|<kbd>+</kbd> or <kbd>Num+</kbd>|Adjustment (右回り、0.5刻み) ※v22以前は1刻み|
+|<kbd>-</kbd> or <kbd>Num-</kbd>|Adjustment (左回り、0.5刻み) ※v22以前は1刻み|
+|<kbd>Shift</kbd>+<kbd>+</kbd>|Adjustment (右回り、3刻み) ※v22以前は5刻み|
+|<kbd>Shift</kbd>+<kbd>-</kbd>|Adjustment (左回り、3刻み) ※v22以前は5刻み|
+|<kbd>Alt</kbd>+<kbd>+</kbd>|Adjustment (右回り、0.1刻み)|
+|<kbd>Alt</kbd>+<kbd>-</kbd>|Adjustment (左回り、0.1刻み)|
 |<kbd>V</kbd>|Volume (右回り)|
 |<kbd>Shift</kbd>+<kbd>V</kbd>|Volume (左回り)|
 |<kbd>I</kbd>|譜面詳細データ開閉 (速度グラフ、密度グラフ、ツール値)|
@@ -132,6 +134,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v23.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.0.0)|・Adjustmentのショートカット割り当て仕様を変更|
 |[v21.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.5.0)|・譜面明細表示の逆回しに対するショートカットキーを割り当て<br>・タイトル画面、結果画面において「Ctrl+C」(コピー)が機能するように空のショートカットキーを割り当て|
 |[v21.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.0.0)|・譜面セレクターに関するショートカットキー割り当てを追加|
 |[v20.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v20.4.0)|・タイトル画面、ロード画面のショートカットキー割り当てを追加|
