@@ -166,15 +166,17 @@ const g_presetSettingUse = {
 const g_presetFrzStartjdgUse = `false`;
 ```
 
-### デフォルト画像セットの設定 (g_presetImageSet)
+### デフォルト画像セットの設定 (g_presetImageSets)
 ⇒ 指定があった場合に優先される譜面ヘッダー：[imgType](dos-h0082-imgType)
 - デフォルトで指定する矢印・フリーズアロー等の基本画像を変更できます。  
 [img]フォルダ内にサブフォルダを作成し、そこに画像一式を格納してから使用します。  
 `サブフォルダ名,拡張子`の順に指定します。
 ```javascript
-const const g_presetImageSet = `classic,png`;  // 「classic」フォルダに基本画像一式があり、拡張子「png」のものを使用
+const const g_presetImageSets = [`classic,png`, `classic-thin,png`];
+// 1つ目：「classic」フォルダに基本画像一式があり、拡張子「png」のものを使用
+// 2つ目：「classic-thin」フォルダに基本画像一式があり、拡張子「png」のものを使用
 ```
-
+※ver22.5.1のみ、`g_presetImageSet`(配列で無く文字列で1要素のみ定義)となっています。
 
 ### デフォルト画像の拡張子設定 (g_presetOverrideExtension)
 ⇒ 指定があった場合に優先される譜面ヘッダー：なし
@@ -454,6 +456,7 @@ const g_lblRenames = {
 
 |Version|変更内容|
 |----|----|
+|[v23.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.0.0)|・デフォルト画像セットの設定名、定義方法を変更 (g_presetImageSet -> g_presetImageSets)|
 |[v22.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v22.5.1)|・デフォルト画像セットの設定 (g_presetImageSet)、<br>　追加指定する画像のリスト (g_presetCustomImageList)を実装|
 |[v20.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v20.3.1)|・設定名の上書き可否設定 (g_lblRenames)を実装|
 |[v19.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.3.0)|・ラベルテキスト、オンマウステキスト、確認メッセージ定義設定<br>　 (g_local_lblNameObj, g_local_msgObj)を実装<br>・デフォルトスキン／カスタムJs (g_presetSkinType, g_presetCustomJs)を実装|
