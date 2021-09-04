@@ -17,8 +17,8 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v23.0.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v22.5.1...v23.0.0#files_bucket)
 
-<img src="./wiki/changelog/v23_0001.png" alt="v23_0001" width="70%">
+<img src="./wiki/changelog/v23_0001.png" alt="v23_0001" width="80%">
 
-<img src="./wiki/changelog/v23_0002.png" alt="v23_0002" width="70%">
+<img src="./wiki/changelog/v23_0002.png" alt="v23_0002" width="80%">
 
 | **v23** | [**v22 ->**](Changelog-v22)
