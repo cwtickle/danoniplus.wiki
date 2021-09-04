@@ -2,6 +2,22 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases)をご覧ください。
 - 更新情報の概要については[更新情報(UpdateInfo)](UpdateInfo)もご覧ください。
 
+## ⭐ v22 -> v23
+ReleasesのFiles Changedの項目を参照してください。
+
+### 1. デフォルト画像セット(danoni_setting.js)の一部変数変更
+- v22.5.1で導入したデフォルト画像セット用の変数名が変わっています。
+
+```javascript
+// 旧変数
+const g_presetImageSet = `classic,png`;
+
+// 新変数 (旧変数と同じ内容にする場合)
+const g_presetImageSets = [`classic,png`];
+```
+#### 🛠 修正事項
+- 旧変数を使用している場合、新変数を使うよう変更してください。
+
 ## ⭐ v21 -> v22
 ReleasesのFiles Changedの項目を参照してください。 
 
