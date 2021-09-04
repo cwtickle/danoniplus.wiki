@@ -1,6 +1,6 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
 
- | **v22** | [**v21 ->**](Changelog-v21)
+ [**<- v23**](Changelog-v23) | **v22** | [**v21 ->**](Changelog-v21)
 
 ## v22.5.1 ([2021-06-13](https://github.com/cwtickle/danoniplus/releases/tag/v22.5.1))
 - ⭐ サーバ上のデフォルト画像セットの切り替え、設定戻しに対応 ( PR [#1090](https://github.com/cwtickle/danoniplus/pull/1090), [#1092](https://github.com/cwtickle/danoniplus/pull/1092) )
@@ -68,4 +68,4 @@
 
 <img src="./wiki/changelog/v22_0003.png" alt="v22_0003" width="45%"><img src="./wiki/changelog/v22_0004.png" alt="v22_0004" width="55%">
 
- | **v22** | [**v21 ->**](Changelog-v21)
+ [**<- v23**](Changelog-v23)  | **v22** | [**v21 ->**](Changelog-v21)
