@@ -106,6 +106,8 @@
     - lnkAdjustmentL
     - lnkAdjustmentRR
     - lnkAdjustmentLL
+    - lnkAdjustmentRRR - 最内側のボタン。ショートカットキー専用（非表示）
+    - lnkAdjustmentLLL - 最内側のボタン。ショートカットキー専用（非表示）
     - scAdjustment
   - fadeinSprite
     - lblFadein [[lbl.Fadein](obj-v0015-g_lblNameObj#設定画面ラベル)]
