@@ -254,6 +254,10 @@
 - lnkColorType
 - lnkColorTypeL
 - lnkColorTypeR
+- lblImgType [[lbl.ImgType](obj-v0015-g_lblNameObj#キーコンフィグ画面)]
+- lnkImgType
+- lnkImgTypeL
+- lnkImgTypeR
 - lblcolorGroup [[lbl.ColorGroup](obj-v0015-g_lblNameObj#キーコンフィグ画面)]
 - lnkColorGroup
 - lnkColorGroupL
