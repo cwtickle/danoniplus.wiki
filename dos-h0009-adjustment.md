@@ -14,6 +14,10 @@ $区切りで譜面単位に設定でき、単一指定で全譜面に対して�
 ### 楽曲開始位置、blankFrame、adjustmentの関係
 ![dos-h0006-01.png](./wiki/dos-h0006-01.png)
 
+- v23以後は音源再生位置を調整することで、小数フレームも扱えるようになっています。  
+
+<img src="./wiki/dos-h0008-02.png" width="80%">
+
 ### 関連項目
 - [**difData**](dos-h0002-difData) (*, ★) [:pencil:](dos-h0002-difData/_edit) 譜面情報 
 - [startFrame](dos-h0005-startFrame) (★) [:pencil:](dos-h0005-startFrame/_edit) プレイ開始フレーム数
