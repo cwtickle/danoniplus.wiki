@@ -16,7 +16,7 @@ $区切りで譜面単位に設定でき、単一指定で全譜面に対して�
 
 - v23以後は音源再生位置を調整することで、小数フレームも扱えるようになっています。  
 
-<img src="./wiki/dos-h0008-02.png" width="80%">
+<img src="./wiki/dos-h0008-02.png" width="90%">
 
 ### 関連項目
 - [**difData**](dos-h0002-difData) (*, ★) [:pencil:](dos-h0002-difData/_edit) 譜面情報 
