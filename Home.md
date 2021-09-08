@@ -21,7 +21,7 @@ Many works have been published since O-Toro published as Flash source in 2003.
 The source published here is its **HTML5 (HTML Living Standard)** version.  
 Compared to the previous version, we have made various enhancements. Click [here](DifferenceFromFlashVer) for details.
 
-### プレイ方法, 譜面作成方法 / How to Play, How to Make
+## プレイ方法, 譜面作成方法 / How to Play, How to Make
 詳細については右メニューもご覧ください。  
 See also the sidebars for details.
 
@@ -30,7 +30,7 @@ See also the sidebars for details.
 - [譜面の作成概要 / How to Make](HowtoMake)
 - [作品データのWeb公開方法 / How to upload files](HowToFileUpload)
 
-### Dancing☆Onigiriとその派生作品について
+## Dancing☆Onigiriとその派生作品について
 
 Dancing☆Onigiriでは5key/7keyを中心に、さまざまなスタイルのキー種（多鍵）があります。  
 キー種によりステップゾーンに対応するキーが異なり、多様な遊び方ができることが特徴です。
@@ -46,7 +46,7 @@ The key corresponding to the step zone differs depending on the key type, you ca
 |[スクラッチ型](AboutKeys-scratch)|[8key](AboutKeys-scratch#8key) / [11Wkey](AboutKeys-scratch#11wkey)<br>(オリジナルキー: [1key](AboutKeys-scratch#1key) / [3ikey](AboutKeys-scratch#3ikey) / [10key](AboutKeys-scratch#10key) / [11jkey](AboutKeys-scratch#11jkey) / [16ekey](AboutKeys-scratch#16ekey))|
 
 
-### まとめサイト  
+## まとめサイト  
 - [Dancing☆Onigiri サイト一覧](https://cw7.sakura.ne.jp/danonidb/)  
 - [Dancing☆Onigiri 作品一覧](https://cw7.sakura.ne.jp/lst/)  
 - [Dancing☆Onigiri 難易度表 for.js](http://dodl4.g3.xrea.com/) 
