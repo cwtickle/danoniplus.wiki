@@ -2,14 +2,13 @@
 
 ## Dancing☆Onigiriとは？ (What's Dancing☆Onigiri?)
 
-Dancing☆Onigiri(通称ダンおに)とは、  
-ブラウザで動作する**キーボードを使ったリズムゲーム**です。  
+![howtoplay2](https://github.com/cwtickle/danoniplus/wiki/wiki/howtoplay2.png)
+
+Dancing☆Onigiri(通称ダンおに)とは、ブラウザで動作する**キーボードを使ったリズムゲーム**です。  
 リズムや音に合わせて画面上を流れてくる矢印が、画面上に固定して表示されている矢印（ステップゾーン）と重なった瞬間に、
 その矢印に対応するキーを押します。
 
 2003年にO-ToroさんがFlashソースとして公開して以来、多くの作品が公開されています。  
-
-![howtoplay2](https://github.com/cwtickle/danoniplus/wiki/wiki/howtoplay2.png)
 
 ここで公開しているソースは、従来Cross Walkerで公開していた  
 ParaFla!ソースの概念をベースとした**HTML5 (HTML Living Standard)版**です。  
