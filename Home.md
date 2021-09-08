@@ -6,6 +6,7 @@ Dancing☆Onigiri(通称ダンおに)とは、
 ブラウザで動作する**キーボードを使ったリズムゲーム**です。  
 リズムや音に合わせて画面上を流れてくる矢印が、画面上に固定して表示されている矢印（ステップゾーン）と重なった瞬間に、
 その矢印に対応するキーを押します。
+
 2003年にO-ToroさんがFlashソースとして公開して以来、多くの作品が公開されています。  
 
 ![howtoplay2](https://github.com/cwtickle/danoniplus/wiki/wiki/howtoplay2.png)
