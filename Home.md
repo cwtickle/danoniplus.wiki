@@ -8,7 +8,7 @@ Dancing☆Onigiri(通称ダンおに)とは、
 その矢印に対応するキーを押します。
 2003年にO-ToroさんがFlashソースとして公開して以来、多くの作品が公開されています。  
 
-![howtoplay2](./wiki/howtoplay2.png)
+![howtoplay2](https://github.com/cwtickle/danoniplus/wiki/howtoplay2.png)
 
 ここで公開しているソースは、従来Cross Walkerで公開していた  
 ParaFla!ソースの概念をベースとした**HTML5 (HTML Living Standard)版**です。  
