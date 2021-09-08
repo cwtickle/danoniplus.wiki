@@ -25,9 +25,9 @@ Compared to the previous version, we have made various enhancements. Click [here
 詳細については右メニューもご覧ください。  
 See also the sidebars for details.
 
-- [ゲーム画面の説明 / AboutGameSystem](AboutGameSystem)
+- [ゲーム画面の説明 / About game system](AboutGameSystem)
 - [ゲーム内ショートカット / Shortcut](Shortcut)
-- [譜面の作成概要 / How to Make](HowtoMake)
+- [譜面の作成概要](HowtoMake) / [How to make chart overview](HowtoMake-En)
 - [作品データのWeb公開方法 / How to upload files](HowToFileUpload)
 
 ## Dancing☆Onigiriとその派生作品について
