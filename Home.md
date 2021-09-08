@@ -1,6 +1,6 @@
 # Dancing☆Onigiri (CW Edition)  
 
-## Dancing☆Onigiriとは？ (What's Dancing☆Onigiri?)
+## Dancing☆Onigiriとは？ / What's Dancing☆Onigiri?
 
 ![howtoplay2](https://github.com/cwtickle/danoniplus/wiki/wiki/howtoplay2.png)
 
@@ -20,6 +20,15 @@ Many works have been published since O-Toro published as Flash source in 2003.
 
 The source published here is its **HTML5 (HTML Living Standard)** version.  
 Compared to the previous version, we have made various enhancements. Click [here](DifferenceFromFlashVer) for details.
+
+### プレイ方法, 譜面作成方法 / How to Play, How to Make
+詳細については右メニューもご覧ください。  
+See also the sidebars for details.
+
+- [ゲーム画面の説明 / AboutGameSystem](AboutGameSystem)
+- [ゲーム内ショートカット / Shortcut](Shortcut)
+- [譜面の作成概要 / How to Make](HowtoMake)
+- [作品データのWeb公開方法 / How to upload files](HowToFileUpload)
 
 ### Dancing☆Onigiriとその派生作品について
 
