@@ -1,69 +1,69 @@
-# ゲーム内で使用できるショートカット
+# Shortcuts / ゲーム内で使用できるショートカット
 
 ## GameTitle / ゲームタイトル
 
 |対応キー|操作|
 |----|----|
-|<kbd>C</kbd>|コメントウィンドウの開閉<br>(<kbd>Ctrl</kbd>+<kbd>C</kbd>)時は無効)|
-|<kbd>/ ?</kbd> or <kbd>F1</kbd>|ゲーム画面の説明（外部リンク）|
-|<kbd>Enter</kbd>|次の画面へ|
+|<kbd>C</kbd>|コメントウィンドウの開閉 (<kbd>Ctrl</kbd>+<kbd>C</kbd>)時は無効)<br>Opening and closing the comment window (Invalid when <kbd>Ctrl</kbd>+<kbd>C</kbd>)|
+|<kbd>/ ?</kbd> or <kbd>F1</kbd>|ゲーム画面の説明（外部リンク）<br>About game system (external link)|
+|<kbd>Enter</kbd> or <kbd>NumEnter</kbd>|次の画面へ<br>Transition to the next screen|
 
 ## Settings / 設定画面
 <img src="https://user-images.githubusercontent.com/44026291/107326936-a3a29000-6aef-11eb-94fe-eca4b385a1ed.png" width="70%">
 
 |対応キー|操作|
 |----|----|
-|<kbd>D</kbd>|Difficulty (右回り)|
-|<kbd>Shift</kbd>+<kbd>D</kbd>|Difficulty (左回り)|
-|<kbd>L</kbd>|譜面セレクターを表示 ※対応時のみ|
-|<kbd>→</kbd>|Speed (右回り、0.25x刻み)|
-|<kbd>←</kbd>|Speed (左回り、0.25x刻み)|
-|<kbd>Shift</kbd>+<kbd>→</kbd>|Speed (右回り、1x刻み)|
-|<kbd>Shift</kbd>+<kbd>←</kbd>|Speed (左回り、1x刻み)|
-|<kbd>M</kbd>|Motion (右回り)|
-|<kbd>Shift</kbd>+<kbd>M</kbd>|Motion (左回り)|
+|<kbd>D</kbd>|Difficulty (右回り / Next item)|
+|<kbd>Shift</kbd>+<kbd>D</kbd>|Difficulty (左回り / Previous item)|
+|<kbd>L</kbd>|譜面セレクターを表示　※対応時のみ<br>View charts list|
+|<kbd>→</kbd>|Speed (右回り、0.25x刻み / Next item, every 0.25x)|
+|<kbd>←</kbd>|Speed (左回り、0.25x刻み / Previous item, every 0.25x)|
+|<kbd>Shift</kbd>+<kbd>→</kbd>|Speed (右回り、1x刻み / Next item, every 1x)|
+|<kbd>Shift</kbd>+<kbd>←</kbd>|Speed (左回り、1x刻み / Previous item, every 1x)|
+|<kbd>M</kbd>|Motion (右回り / Next item)|
+|<kbd>Shift</kbd>+<kbd>M</kbd>|Motion (左回り / Previous item)|
 |<kbd>↑</kbd>|Reverse ※Scrollがある場合|
-|<kbd>↓</kbd>|Scroll (右回り)|
-|<kbd>Shift</kbd>+<kbd>↓</kbd>|Scroll (左回り)|
+|<kbd>↓</kbd>|Scroll (右回り / Next item)|
+|<kbd>Shift</kbd>+<kbd>↓</kbd>|Scroll (左回り / Previous item)|
 |<kbd>R</kbd>|Reverse ※Scrollがない場合|
-|<kbd>S</kbd>|Shuffle (右回り)|
-|<kbd>Shift</kbd>+<kbd>S</kbd>|Shaffle (左回り)|
-|<kbd>A</kbd>|AutoPlay (右回り)|
-|<kbd>Shift</kbd>+<kbd>A</kbd>|AutoPlay (左回り)|
-|<kbd>G</kbd>|Gauge (右回り)|
-|<kbd>Shift</kbd>+<kbd>G</kbd>|Gauge (左回り)|
-|<kbd>+</kbd> or <kbd>Num+</kbd>|Adjustment (右回り、0.5刻み) ※v22以前は1刻み|
-|<kbd>-</kbd> or <kbd>Num-</kbd>|Adjustment (左回り、0.5刻み) ※v22以前は1刻み|
-|<kbd>Shift</kbd>+<kbd>+</kbd>|Adjustment (右回り、3刻み) ※v22以前は5刻み|
-|<kbd>Shift</kbd>+<kbd>-</kbd>|Adjustment (左回り、3刻み) ※v22以前は5刻み|
-|<kbd>Alt</kbd>+<kbd>+</kbd>|Adjustment (右回り、0.1刻み)|
-|<kbd>Alt</kbd>+<kbd>-</kbd>|Adjustment (左回り、0.1刻み)|
-|<kbd>V</kbd>|Volume (右回り)|
-|<kbd>Shift</kbd>+<kbd>V</kbd>|Volume (左回り)|
-|<kbd>I</kbd>|譜面詳細データ開閉 (速度グラフ、密度グラフ、ツール値)|
-|<kbd>Q</kbd>|譜面詳細データ切替 (速度 -> 密度 -> ツール値)|
-|<kbd>Shift</kbd>+<kbd>Q</kbd>|譜面詳細データ切替 (ツール値 -> 密度 -> 速度)|
-|<kbd>P</kbd>|譜面詳細データ出力|
-|<kbd>Z</kbd>|セーブ有無切替|
-|<kbd>Escape</kbd>|前の画面へ<br>(もしくは<kbd>Shift</kbd>+<kbd>Tab</kbd>)|
-|<kbd>Space</kbd>|キーコンフィグ画面へ|
-|<kbd>Enter</kbd>|次の画面へ|
-|<kbd>Tab</kbd>|設定画面（Display）へ|
+|<kbd>S</kbd>|Shuffle (右回り / Next item)|
+|<kbd>Shift</kbd>+<kbd>S</kbd>|Shuffle (左回り / Previous item)|
+|<kbd>A</kbd>|AutoPlay (右回り / Next item)|
+|<kbd>Shift</kbd>+<kbd>A</kbd>|AutoPlay (左回り / Previous item)|
+|<kbd>G</kbd>|Gauge (右回り / Next item)|
+|<kbd>Shift</kbd>+<kbd>G</kbd>|Gauge (左回り / Previous item)|
+|<kbd>+</kbd> or <kbd>Num+</kbd>|Adjustment (右回り、0.5刻み / Next item, every 0.5frame) ※v22以前は1刻み|
+|<kbd>-</kbd> or <kbd>Num-</kbd>|Adjustment (左回り、0.5刻み / Previous item, every 0.5frame) ※v22以前は1刻み|
+|<kbd>Shift</kbd>+<kbd>+</kbd>|Adjustment (右回り、3刻み / Next item, every 3frame) ※v22以前は5刻み|
+|<kbd>Shift</kbd>+<kbd>-</kbd>|Adjustment (左回り、3刻み / Previous item, every 3frame) ※v22以前は5刻み|
+|<kbd>Alt</kbd>+<kbd>+</kbd>|Adjustment (右回り、0.1刻み / Next item, every 0.1frame)|
+|<kbd>Alt</kbd>+<kbd>-</kbd>|Adjustment (左回り、0.1刻み / Previous item, every 0.1frame)|
+|<kbd>V</kbd>|Volume (右回り / Next item)|
+|<kbd>Shift</kbd>+<kbd>V</kbd>|Volume (左回り / Previous item)|
+|<kbd>I</kbd>|譜面詳細データ開閉 (速度グラフ、密度グラフ、ツール値)<br>View charts detail data (speed graph, density graph and difficulty calculated value)|
+|<kbd>Q</kbd>|譜面詳細データ切替 (速度 -> 密度 -> ツール値)<br>Next charts detail data (Speed graph -> Density graph -> Difficulty calculated value)| 
+|<kbd>Shift</kbd>+<kbd>Q</kbd>|譜面詳細データ切替 (ツール値 -> 密度 -> 速度)<br>Previous charts detail data (Difficulty calculated value -> Density graph -> Speed graph)|
+|<kbd>P</kbd>|譜面詳細データ出力<br>Output charts detail data|
+|<kbd>Z</kbd>|セーブ有無切替<br>Switch with or without save|
+|<kbd>Escape</kbd>|前の画面へ(もしくは<kbd>Shift</kbd>+<kbd>Tab</kbd>)<br>Go to the previous screen (can also use <kbd>Shift</kbd>+<kbd>Tab</kbd>)|
+|<kbd>Space</kbd>|キーコンフィグ画面へ<br>Go to the key config screen|
+|<kbd>Enter</kbd> or <kbd>NumEnter</kbd>|次の画面へ<br>Go to next screen|
+|<kbd>Tab</kbd>|設定画面（Display）へ<br>Go to display setting screen|
 
 ### 設定 - 譜面セレクター
 <img src="https://user-images.githubusercontent.com/44026291/110326834-887a6000-805c-11eb-807e-96d5e8f4eba7.png" width="70%">
 
 |対応キー|操作|
 |----|----|
-|<kbd>D</kbd>|Difficulty (右回り)|
-|<kbd>Shift</kbd>+<kbd>D</kbd>|Difficulty (左回り)|
-|<kbd>↑</kbd>|前の譜面へ|
-|<kbd>↓</kbd>|次の譜面へ|
-|<kbd>R</kbd>|譜面ランダム選択|
-|<kbd>Enter</kbd>|譜面セレクターを閉じる|
-|<kbd>Escape</kbd>|前の画面へ<br>(もしくは<kbd>Shift</kbd>+<kbd>Tab</kbd>)|
-|<kbd>Space</kbd>|キーコンフィグ画面へ|
-|<kbd>Tab</kbd>|設定画面（Display）へ|
+|<kbd>D</kbd>|Difficulty (右回り / Next item)|
+|<kbd>Shift</kbd>+<kbd>D</kbd>|Difficulty (左回り / Previous item)|
+|<kbd>↑</kbd>|前の譜面へ<br>Previous chart|
+|<kbd>↓</kbd>|次の譜面へ<br>Next chart|
+|<kbd>R</kbd>|譜面ランダム選択<br>Select chart randomly|
+|<kbd>Enter</kbd> or <kbd>NumEnter</kbd>|譜面セレクターを閉じる<br>Close the charts list|
+|<kbd>Escape</kbd>|前の画面へ(もしくは<kbd>Shift</kbd>+<kbd>Tab</kbd>)<br>Go to the previous screen (can also use <kbd>Shift</kbd>+<kbd>Tab</kbd>)|
+|<kbd>Space</kbd>|キーコンフィグ画面へ<br>Go to the key config screen|
+|<kbd>Tab</kbd>|設定画面（Display）へ<br>Go to display setting screen|
 
 ## Display Settings / 画面の見え方
 <img src="https://user-images.githubusercontent.com/44026291/107326981-b61cc980-6aef-11eb-9371-2e8330523e4e.png" width="70%">
@@ -83,21 +83,21 @@
 |<kbd>+</kbd> or <kbd>Num+</kbd>|Display - Background|
 |<kbd>-</kbd> or <kbd>Num-</kbd>|Display - ArrowEffect|
 |<kbd>/</kbd> or <kbd>Num/</kbd>|Display - Special|
-|<kbd>A</kbd>|Appearance (右回り)|
-|<kbd>Shift</kbd>+<kbd>A</kbd>|Appearance (左回り)|
-|<kbd>O</kbd>|Opacity (右回り)|
-|<kbd>Shift</kbd>+<kbd>O</kbd>|Opacity (左回り)|
-|<kbd>Escape</kbd>|前の画面へ<br>(もしくは<kbd>Shift</kbd>+<kbd>Tab</kbd>)|
-|<kbd>Space</kbd>|キーコンフィグ画面へ|
-|<kbd>Enter</kbd>|次の画面へ|
-|<kbd>Tab</kbd>|設定画面（Settings）へ|
+|<kbd>A</kbd>|Appearance (右回り / Next item)|
+|<kbd>Shift</kbd>+<kbd>A</kbd>|Appearance (左回り / Previous item)|
+|<kbd>O</kbd>|Opacity (右回り / Next item)|
+|<kbd>Shift</kbd>+<kbd>O</kbd>|Opacity (左回り / Previous item)|
+|<kbd>Escape</kbd>|前の画面へ(もしくは<kbd>Shift</kbd>+<kbd>Tab</kbd>)<br>Go to the previous screen (can also use <kbd>Shift</kbd>+<kbd>Tab</kbd>)|
+|<kbd>Space</kbd>|キーコンフィグ画面へ<br>Go to the key config screen|
+|<kbd>Enter</kbd> or <kbd>NumEnter</kbd>|次の画面へ<br>Go to next screen|
+|<kbd>Tab</kbd>|設定画面（Settings）へ<br>Go to display setting screen|
 
 ## Keyconfig / キーコンフィグ（矢印に対応するキーの割り当て）
 <img src="https://user-images.githubusercontent.com/44026291/107331118-c89a0180-6af5-11eb-8676-0ccc7b07ed13.png" width="70%">
 
 |対応キー|操作|
 |----|----|
-|<kbd>Escape</kbd>|前の画面へ戻る|
+|<kbd>Escape</kbd>|前の画面へ戻る<br>Return to the previous screen|
 
 ## Loading / ロード画面
 - この画面は通常ボタンは無いが、iOSの仕様上一部にボタンがある。
@@ -105,7 +105,7 @@
 
 |対応キー|操作|
 |----|----|
-|<kbd>Enter</kbd>|次の画面へ(iOS限定)|
+|<kbd>Enter</kbd> or <kbd>NumEnter</kbd>|次の画面へ(iOS限定)<br>Go to the next screen (iOS only)|
 
 ## Main / プレイ画面
 - プレイ画面におけるショートカットキーは一般的な場合。  
@@ -114,8 +114,8 @@
 
 |対応キー|操作|
 |----|----|
-|<kbd>Delete</kbd>|タイトルバック<br>(MacOS/iPadでは<kbd>Shift</kbd>+<kbd>Delete</kbd>)|
-|<kbd>Backspace</kbd>|リトライ<br>(MacOS/iPadでは<kbd>Delete</kbd>)|
+|<kbd>Delete</kbd>|タイトルバック(MacOS/iPadでは<kbd>Shift</kbd>+<kbd>Delete</kbd>)<br>Return to title (<kbd>Shift</kbd>+<kbd>Delete</kbd> in MacOS, iPad)|
+|<kbd>Backspace</kbd>|リトライ(MacOS/iPadでは<kbd>Delete</kbd>)<br>Play again (<kbd>Delete</kbd> in MacOS, iPad)|
 
 ## Result / 結果画面
 <img src="https://user-images.githubusercontent.com/44026291/107331203-e49da300-6af5-11eb-8cec-559db176eac8.png" width="70%">
@@ -124,16 +124,17 @@
 
 |対応キー|操作|
 |----|----|
-|<kbd>Escape</kbd>|前の画面へ<br>(もしくは<kbd>Shift</kbd>+<kbd>Tab</kbd>)|
-|<kbd>C</kbd>|結果をクリップボードへコピー<br>(<kbd>Ctrl</kbd>+<kbd>C</kbd>)時は無効)|
-|<kbd>T</kbd>|結果をTwitterへ投稿|
-|<kbd>G</kbd>|結果をGitterへ投稿（リンクのみ）|
-|<kbd>Backspace</kbd>|リトライ<br>(MacOS/iPadでは<kbd>Delete</kbd>)|
+|<kbd>Escape</kbd>|前の画面へ(もしくは<kbd>Shift</kbd>+<kbd>Tab</kbd>)<br>Go to the previous screen (can also use <kbd>Shift</kbd>+<kbd>Tab</kbd>)|
+|<kbd>C</kbd>|結果をクリップボードへコピー(<kbd>Ctrl</kbd>+<kbd>C</kbd>)時は無効)<br>Copy the result to the clipboard (Invalid when <kbd>Ctrl</kbd>+<kbd>C</kbd>)|
+|<kbd>T</kbd>|結果をTwitterへ投稿<br>Post the results to Twitter|
+|<kbd>G</kbd>|結果をGitterへ投稿（リンクのみ）<br>Post the results to Gitter (link only)|
+|<kbd>Backspace</kbd>|リトライ(MacOS/iPadでは<kbd>Delete</kbd>)<br>Play again (<kbd>Delete</kbd> in MacOS, iPad)|
 
 ### 更新履歴
 
 |Version|変更内容|
 |----|----|
+|[v23.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.0)|・Enterキーに割り当てている操作に対してテンキーにも対応|
 |[v23.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.0.0)|・Adjustmentのショートカット割り当て仕様を変更|
 |[v21.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.5.0)|・譜面明細表示の逆回しに対するショートカットキーを割り当て<br>・タイトル画面、結果画面において「Ctrl+C」(コピー)が機能するように空のショートカットキーを割り当て|
 |[v21.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.0.0)|・譜面セレクターに関するショートカットキー割り当てを追加|
