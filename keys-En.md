@@ -1,6 +1,6 @@
 [<- Menu Title (English)](Sidebar-En)
-# Keys Specification
-![keys](http://cw7.sakura.ne.jp/danoni/wiki/keys1.png)
+# Keys' Specification
+<img src="./wiki/keys1.png" width="400">
 
 Each key of "Dancing Onigiri" consists of a combination of keys and patterns.  
 The following indicates that it is the 1st(0th) pattern of "11key".  
@@ -24,6 +24,10 @@ The order in which the sequences are listed must be from left to right and top t
 |transKeyX_Y|Set different key mode|Specifies the name of the key if the specified key pattern is for another key. <u>Do not specify for the same key. </u><br>If specified, the key specified here will be displayed as supplementary information on the result screen. <br> Also, while playing in another key mode, high score, key config, etc. are not saved.|
 |keyRetryX_Y|Retry key|Specify the key code of the key that can be retried with the shortcut during play. <br>The default is 8 (BackSpace).|
 |keyTitleBackX_Y|Title back key|Specify the key code of the key that can be used for title back with the shortcut during play. <br> The default is 46 (Delete).|
+|scrollNameX|Scroll extension name|The name used in the scroll extension. The default is `---`。|
+|scrollDirX_Y|Scroll extension direction setting|Direction setting for each arrow. "1" flows from bottom to top, and "-1" flows from top to bottom.|
+|assistNameX|Key assist name|The name used to assist some keys. This does not include ALL or OFF. The default is not set.|
+|assistPosX_Y|Setting of keys to assist|Assist setting for each arrow. "1" is for auto play, "0" is not for auto play.|
 
 ## A little concrete example (in case of 11key) 
 
@@ -87,6 +91,19 @@ A list of keys to add. You can add any number separated by commas.
 They correspond to colorX_Y, charaX_Y, divX_Y, stepRtnX_Y, keyCtrlX_Y, blankX_Y, shuffleX_Y, respectively. Separate multiple specifications with "$".  
 For keyCtrl, separate alternate key specifications with a slash (/).    
 
+### scrollX, assistX
+Connect two colons and describe so that the name is before the colon and the setting is for each arrow after the colon.
+To increase the setting, separate it with a slash "/".
+If there are multiple key patterns, separate them with "$".
+
+Only these are different from the normal key variable definition method.
+
+|Specified name with unique key|Variable name with normal key|
+|----|----|
+|scrollX|scrollNameX<br>scrollDirX_Y|
+|assistX|assistNameX<br>assistPosX_Y|
+
+
 |Element|Example|
 |----|----|
 |colorX|color6=0,1,0,1,0,2$0,1,0,1,0,2|
@@ -99,3 +116,5 @@ For keyCtrl, separate alternate key specifications with a slash (/).
 |transKeyX|transKey6=$6i|
 |keyRetryX|keyRetry6=9|
 |keyTitleBackX|keyTitleBack6=46|
+|scrollX|scroll6=Cross::1,1,-1,-1,1,1/Split::1,1,1,-1,-1,-1/Alternate::1,-1,1,-1,1,-1$Cross::1,1,-1,-1,1,1/Split::1,1,1,-1,-1,-1/Alternate::1,-1,1,-1,1,-1|
+|assistX|assist6=Onigiri::0,0,0,0,0,1/AA::0,0,0,1,1,1$...|
