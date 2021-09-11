@@ -458,6 +458,7 @@ const g_lblRenames = {
 
 |Version|変更内容|
 |----|----|
+|[v23.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.0)|・デフォルト画像セットの設定(g_presetImageSets)に3つ目、4つ目の項目を追加|
 |[v23.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.0.0)|・デフォルト画像セットの設定名、定義方法を変更<br>　(g_presetImageSet -> g_presetImageSets)|
 |[v22.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v22.5.1)|・デフォルト画像セットの設定 (g_presetImageSet)、<br>　追加指定する画像のリスト (g_presetCustomImageList)を実装|
 |[v20.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v20.3.1)|・設定名の上書き可否設定 (g_lblRenames)を実装|
