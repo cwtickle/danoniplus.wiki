@@ -2,6 +2,18 @@
 
 | **v23** | [**v22 ->**](Changelog-v22)
 
+## v23.1.0 ([2021-09-11](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.0))
+- ⭐ ImgTypeの追加画像セットとして「note」を追加、各種設定を追加 ( PR [#1108](https://github.com/cwtickle/danoniplus/pull/1108) )
+- ⭐ ImgType: Original の位置を自由に変更できるよう対応 ( PR [#1105](https://github.com/cwtickle/danoniplus/pull/1105) )
+- ⭐ 7keyの別キーモードとして7ikeyを追加 ( PR [#1106](https://github.com/cwtickle/danoniplus/pull/1106) )
+- ⭐ 速度設定をショートカットキー限定で0.05倍速刻みで設定できるように変更 ( PR [#1107](https://github.com/cwtickle/danoniplus/pull/1107) )
+- 🛠️ Enterキーに割り当てている操作に対してテンキーにも対応 ( PR [#1104](https://github.com/cwtickle/danoniplus/pull/1104) )
+- 🛠️ Adjustment設定について、0.1フレーム刻みの設定をショートカットキーのみに限定 ( PR [#1107](https://github.com/cwtickle/danoniplus/pull/1107) )
+- 🛠️ 画像セット「classic」の影矢印(arrowShadow.png)を差し替え ( PR [#1108](https://github.com/cwtickle/danoniplus/pull/1108) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v23.1.0)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v23.0.1...v23.1.0#files_bucket)
+
 ## v23.0.1 ([2021-09-06](https://github.com/cwtickle/danoniplus/releases/tag/v23.0.1))
 - 🐞 blankFrame, 譜面データが極端に小さいフレーム数のときにAdjustmentが一部利かない問題を修正 ( PR [#1102](https://github.com/cwtickle/danoniplus/pull/1102), Issue [#1101](https://github.com/cwtickle/danoniplus/pull/1101) ) <- :boom: [**v23.0.0**](Changelog-v23#v2300-2021-09-04)
 
