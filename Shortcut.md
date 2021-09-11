@@ -20,6 +20,8 @@
 |<kbd>←</kbd>|Speed (左回り、0.25x刻み / Previous item, every 0.25x)|
 |<kbd>Shift</kbd>+<kbd>→</kbd>|Speed (右回り、1x刻み / Next item, every 1x)|
 |<kbd>Shift</kbd>+<kbd>←</kbd>|Speed (左回り、1x刻み / Previous item, every 1x)|
+|<kbd>Alt</kbd>+<kbd>→</kbd>|Speed (右回り、0.05x刻み / Next item, every 0.05x)|
+|<kbd>Alt</kbd>+<kbd>←</kbd>|Speed (左回り、0.05x刻み / Previous item, every 0.05x)|
 |<kbd>M</kbd>|Motion (右回り / Next item)|
 |<kbd>Shift</kbd>+<kbd>M</kbd>|Motion (左回り / Previous item)|
 |<kbd>↑</kbd>|Reverse ※Scrollがある場合|
@@ -134,7 +136,7 @@
 
 |Version|変更内容|
 |----|----|
-|[v23.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.0)|・Enterキーに割り当てている操作に対してテンキーにも対応|
+|[v23.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.0)|・Speedについて±0.05倍速刻みのショートカットキーを割り当て<br>・Enterキーに割り当てている操作に対してテンキーにも対応|
 |[v23.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.0.0)|・Adjustmentのショートカット割り当て仕様を変更|
 |[v21.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.5.0)|・譜面明細表示の逆回しに対するショートカットキーを割り当て<br>・タイトル画面、結果画面において「Ctrl+C」(コピー)が機能するように空のショートカットキーを割り当て|
 |[v21.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.0.0)|・譜面セレクターに関するショートカットキー割り当てを追加|
