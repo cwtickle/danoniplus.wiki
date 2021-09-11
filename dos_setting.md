@@ -170,11 +170,13 @@ const g_presetFrzStartjdgUse = `false`;
 ⇒ 指定があった場合に優先される譜面ヘッダー：[imgType](dos-h0082-imgType)
 - デフォルトで指定する矢印・フリーズアロー等の基本画像を変更できます。  
 [img]フォルダ内にサブフォルダを作成し、そこに画像一式を格納してから使用します。  
-`サブフォルダ名,拡張子`の順に指定します。
+`サブフォルダ名,拡張子,画像回転有無(true or false),Flat時ステップ間隔`の順に指定します。  
+※詳細は[imgType](dos-h0082-imgType)の項目もご覧ください。
 ```javascript
-const const g_presetImageSets = [`classic,png`, `classic-thin,png`];
+const const g_presetImageSets = [`classic,png`, `classic-thin,png`, `note,svg,true,10`];
 // 1つ目：「classic」フォルダに基本画像一式があり、拡張子「png」のものを使用
 // 2つ目：「classic-thin」フォルダに基本画像一式があり、拡張子「png」のものを使用
+// 3つ目：「note」フォルダに基本画像一式があり、拡張子「svg」のものを使用
 ```
 ※ver22.5.1のみ、`g_presetImageSet`(配列で無く文字列で1要素のみ定義)となっています。
 
