@@ -5,6 +5,7 @@
 ```
 |imgType=classic,png|
 |imgType=classic,png$classic-thin,png|
+|imgType=$classic,png$classic-thin,png$note,svg,false,10|
 ```
 ### 説明
 [共通設定ファイル設定](dos_setting)の[デフォルト画像セットの設定](dos_setting#デフォルト画像セットの設定-g_presetimageset)の作品別設定版です。  
@@ -16,7 +17,9 @@ ver23.0.0より $区切りによる複数指定に対応しました。
 |番号|設定例|内容|
 |----|----|----|
 |1|classic|使用する画像セットのサブフォルダ名。<br>デフォルトは`空白`(imgフォルダ直下の画像を使用)|
-|2|png|使用する画像セットの拡張子。デフォルトはsvg形式。| 
+|2|png|使用する画像セットの拡張子。デフォルトはsvg形式。|
+|3|true|画像回転有無。デフォルトはtrue(回転する)。<br>矢印のように向きの関係のないオブジェクトの場合、回転が不要のためこのオプションが存在している。|
+|4|10|Flat時ステップ間隔。デフォルトは50(矢印サイズ)。<br>Scroll: Flat時、ステップゾーンの代わりに2つのバーが用意されるが、その2つのバー間隔をpx単位で設定できる。|
 
 ### 関連項目
 - [共通設定ファイル設定](dos_setting)
@@ -26,5 +29,6 @@ ver23.0.0より $区切りによる複数指定に対応しました。
 
 |Version|変更内容|
 |----|----|
+|[v23.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.0)|・無指定（デフォルト）指定に対応<br>・3番目、4番目項目を追加|
 |[v23.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.0.0)|・$区切りによる複数指定に対応|
 |[v22.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v22.5.1)|・初回実装|
