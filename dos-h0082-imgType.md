@@ -24,6 +24,9 @@ ver23.0.0より $区切りによる複数指定に対応しました。
 #### 画像回転有無の設定例 (左：false, 右：true)
 <img src="./wiki/dos-h0082-01.png" width="50%"><img src="./wiki/dos-h0082-02.png" width="50%">
 
+#### Flat時ステップ間隔の設定例 (左：10px, 右：50px)
+<img src="./wiki/dos-h0082-03.png" width="50%"><img src="./wiki/dos-h0082-04.png" width="50%">
+
 ### 関連項目
 - [共通設定ファイル設定](dos_setting)
 - [色付きオブジェクト仕様](AboutColorObject)
