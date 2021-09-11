@@ -8,9 +8,13 @@
 - Adjustment (画面)の刻み幅を変更 (内側: 1->0.5f, 外側: 5 -> 3f)
 - Adjustment (画面)について、ラベルボタンもしくはAlt＋「+」「-」で0.1f幅の調整ができるよう変更
 - デフォルト画像セット(ImgType)を**複数指定**できるように変更
+- ImgTypeの追加画像セットとして「note」を追加、各種設定を追加
+- ImgType: Original の位置を自由に変更できるよう対応
+- 7keyの別キーモードとして7ikeyを追加
+- 速度設定をショートカットキー限定で0.05倍速刻みで設定できるように変更
 
 ### 💡 Feature Updates
-- [**v23.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v23.0.0)
+- [**v23.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.0) / [**v23.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v23.0.0)
 
 ## 📔 Documentation
 - [共通設定ファイル仕様](dos_setting)
