@@ -132,6 +132,9 @@
 |<kbd>G</kbd>|結果をGitterへ投稿（リンクのみ）<br>Post the results to Gitter (link only)|
 |<kbd>Backspace</kbd>|リトライ(MacOS/iPadでは<kbd>Delete</kbd>)<br>Play again (<kbd>Delete</kbd> in MacOS, iPad)|
 
+### 関連項目
+- オブジェクト一覧 &gt; [g_shortcutObj](obj-v0017-g_shortcutObj)
+
 ### 更新履歴
 
 |Version|変更内容|
