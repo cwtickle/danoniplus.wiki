@@ -164,6 +164,7 @@ const g_shortcutObj = {
 
 ### 関連項目
 - [ゲーム内で使用できるショートカット](Shortcut)
+- [ID一覧](idReferenceIndex)
 
 ### 更新履歴
 
