@@ -46,6 +46,8 @@
     - lnkSpeedL
     - lnkSpeedRR
     - lnkSpeedLL
+    - lnkSpeedRRR - 最内側のボタン。ショートカットキー専用（非表示）
+    - lnkSpeedLLL - 最内側のボタン。ショートカットキー専用（非表示）
     - scSpeed
     - btnGraph - 譜面詳細子画面の開閉ボタン
       - scGraph
