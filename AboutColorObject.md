@@ -29,8 +29,18 @@
 |onigiri.svg(png)|AA(おにぎり)|
 |aaShadow.svg(png)|AAキャラクタの裏側描画用。フリーズアローで使う。|
 
-- ファイル一式を揃えた後、[danoni_setting.js](dos_setting#デフォルト画像セットの設定-g_presetimageset) (作品共通) もしくは [imgType](dos-h0082-imgType) (作品個別) にて  
+- ファイル一式を揃えた後、[danoni_setting.js](dos_setting#デフォルト画像セットの設定-g_presetimagesets) (作品共通) もしくは [imgType](dos-h0082-imgType) (作品個別) にて  
 上記サブフォルダの画像を使用するよう、設定を変更します。
+
+### 譜面ヘッダーで設定する場合
+```
+|imgType=classic,png|  // サブフォルダ名を1番目に、拡張子を2番目に指定
+```
+
+### danoni_setting.js で設定する場合
+```javascript
+const g_presetImageSets = [``, `classic,png`];
+```
 
 ## 色付きオブジェクトの追加方法
 - 色付きオブジェクトが追加できるのは、  
