@@ -11,6 +11,11 @@
   - id : 実行するボタンのID名を指定。
   - reset (任意) : 実行前にキーを押した状態を解除する場合は`true`を指定。
 他のサイトへ移動する場合、onkeyupイベントが動かないためこの項目を設定している。
+- ショートカットキーの検索は画面プロパティ別に上から順番に行う。  
+このため、複数キーの組み合わせは単一キーより前に持ってくる必要がある。  
+    - 「A」→「Shift+A」の順では、実際に「Shift+A」が押されても「A」が合致してしまい、  
+「Shift+A」に対応するボタンが反応しない。  
+この場合は、「Shift+A」→「A」の順にすることで想定通りの動きになる。
 
 ### 生成タイミング
 - 初回起動時
@@ -20,6 +25,7 @@
 const g_shortcutObj = {
     title: {
         Enter: { id: `btnStart` },
+        NumpadEnter: { id: `btnStart` },
         Slash: { id: `btnHelp`, reset: true },
         F1: { id: `btnHelp`, reset: true },
         ControlLeft_KeyC: { id: `` },
@@ -29,8 +35,10 @@ const g_shortcutObj = {
         ShiftLeft_KeyD: { id: `lnkDifficultyL` },
         KeyD: { id: `lnkDifficultyR` },
         ShiftLeft_ArrowRight: { id: `lnkSpeedR` },
+        AltLeft_ArrowRight: { id: `lnkSpeedRRR` },
         ArrowRight: { id: `lnkSpeedRR` },
         ShiftLeft_ArrowLeft: { id: `lnkSpeedL` },
+        AltLeft_ArrowLeft: { id: `lnkSpeedLLL` },
         ArrowLeft: { id: `lnkSpeedLL` },
         KeyL: { id: `lnkDifficulty` },
 
@@ -49,13 +57,17 @@ const g_shortcutObj = {
         KeyG: { id: `lnkGaugeR` },
 
         ShiftLeft_Semicolon: { id: `lnkAdjustmentR` },
+        AltLeft_Semicolon: { id: `lnkAdjustmentRRR` },
         Semicolon: { id: `lnkAdjustmentRR` },
         ShiftLeft_Minus: { id: `lnkAdjustmentL` },
+        AltLeft_Minus: { id: `lnkAdjustmentLLL` },
         Minus: { id: `lnkAdjustmentLL` },
 
         ShiftLeft_NumpadAdd: { id: `lnkAdjustmentR` },
+        AltLeft_NumpadAdd: { id: `lnkAdjustmentRRR` },
         NumpadAdd: { id: `lnkAdjustmentRR` },
         ShiftLeft_NumpadSubtract: { id: `lnkAdjustmentL` },
+        AltLeft_NumpadSubtract: { id: `lnkAdjustmentLLL` },
         NumpadSubtract: { id: `lnkAdjustmentLL` },
 
         ShiftLeft_KeyV: { id: `lnkVolumeL` },
@@ -70,6 +82,7 @@ const g_shortcutObj = {
         Escape: { id: `btnBack` },
         Space: { id: `btnKeyConfig` },
         Enter: { id: `btnPlay` },
+        NumpadEnter: { id: `btnPlay` },
         ShiftLeft_Tab: { id: `btnBack` },
         Tab: { id: `btnDisplay` },
     },
@@ -84,6 +97,7 @@ const g_shortcutObj = {
         Escape: { id: `btnBack` },
         Space: { id: `btnKeyConfig` },
         Enter: { id: `lnkDifficulty` },
+        NumpadEnter: { id: `lnkDifficulty` },
         ShiftLeft_Tab: { id: `btnBack` },
         Tab: { id: `btnDisplay` },
     },
@@ -121,9 +135,11 @@ const g_shortcutObj = {
         NumpadSubtract: { id: `lnkarrowEffect` },
         NumpadDivide: { id: `lnkspecial` },
 
+        KeyZ: { id: `btnSave` },
         Escape: { id: `btnBack` },
         Space: { id: `btnKeyConfig` },
         Enter: { id: `btnPlay` },
+        NumpadEnter: { id: `btnPlay` },
         ShiftLeft_Tab: { id: `btnBack` },
         Tab: { id: `btnSettings` },
     },
@@ -132,6 +148,7 @@ const g_shortcutObj = {
     },
     loadingIos: {
         Enter: { id: `btnPlay` },
+        NumpadEnter: { id: `btnPlay` },
     },
     result: {
         Escape: { id: `btnBack` },
@@ -145,10 +162,15 @@ const g_shortcutObj = {
 };
 ```
 
+### 関連項目
+- [ゲーム内で使用できるショートカット](Shortcut)
+
 ### 更新履歴
 
 |Version|変更内容|
 |----|----|
+|[v23.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.0)|・Speedについて±0.05倍速刻みのショートカットキーを割り当て<br>・Enterキーに割り当てている操作に対してテンキーにも対応|
+|[v23.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.0.0)|・Adjustmentのショートカット割り当て仕様を変更|
 |[v21.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.5.0)|・譜面明細表示の逆回しに対するショートカットキーを割り当て<br>・タイトル画面、結果画面において「Ctrl+C」(コピー)が機能するように空のショートカットキーを割り当て|
 |[v21.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.0.0)|・譜面セレクター（子画面）のショートカットキーを割り当て|
 |[v20.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v20.4.0)|・タイトル画面のヘルプ、コメント画面開閉ボタンに対応するキーを割り当て<br>・loadingIos項目を追加(iOS系専用開始待ち画面)|
