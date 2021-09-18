@@ -3,6 +3,34 @@
 - グループごとに共通設定を分けることが可能です。詳細は譜面ヘッダー：[settingType](dos-h0056-settingType)をご覧ください。
 - 対応する譜面ヘッダーがある場合は、譜面ヘッダーの値が優先されます。
 
+<details>
+<summary>Table of Contents / 目次</summary>
+
+- [設定可能項目](#設定可能項目)
+  - [譜面製作者名 (g_presetTuning)](#譜面製作者名-g_presettuning)
+  - [譜面製作者URL (g_presetTuningUrl)](#譜面製作者URL-g_presetTuningUrl)
+  - [デフォルトスキン (g_presetSkinType)](#デフォルトスキン-g_presetSkinType)
+  - [デフォルトカスタムJs (g_presetCustomJs)](#デフォルトカスタムJs-g_presetCustomJs)
+  - [デフォルトのゲージ設定 (g_presetGauge)](#デフォルトのゲージ設定-g_presetGauge)
+  - [デフォルト以外のゲージ値の初期設定 (g_presetGaugeCustom)](#デフォルト以外のゲージ値の初期設定-g_presetGaugeCustom)
+  - [カスタムゲージリスト (g_presetGaugeList)](#カスタムゲージリスト-g_presetGaugeList)
+  - [フリーズアローのデフォルト色セットの利用有無 (g_presetFrzColors)](#フリーズアローのデフォルト色セットの利用有無-g_presetFrzColors)
+  - [デフォルトデザインの使用有無設定 (g_presetCustomDesignUse)](#デフォルトデザインの使用有無設定-g_presetCustomDesignUse)
+  - [オプション有効化設定 (g_presetSettingUse)](#オプション有効化設定-g_presetSettingUse)
+  - [フリーズアローの始点判定設定 (g_presetFrzStartjdgUse)](#フリーズアローの始点判定設定-g_presetFrzStartjdgUse)
+  - [デフォルト画像セットの設定 (g_presetImageSets)](#デフォルト画像セットの設定-g_presetImageSets)
+  - [デフォルト画像の拡張子設定 (g_presetOverrideExtension)](#デフォルト画像の拡張子設定-g_presetOverrideExtension)
+  - [追加指定する画像のリスト (g_presetCustomImageList)](#追加指定する画像のリスト-g_presetCustomImageList)
+  - [Reverse時の歌詞の自動反転制御設定 (g_presetWordAutoReverse)](#Reverse時の歌詞の自動反転制御設定-g_presetWordAutoReverse)
+  - [リザルトデータのフォーマット設定 (g_presetResultFormat)](#リザルトデータのフォーマット設定-g_presetResultFormat)
+  - [リザルトデータ用のカスタム変数群 (g_presetResultVals)](#リザルトデータ用のカスタム変数群-g_presetResultVals)
+  - [ラベルテキスト設定 (g_local_lblNameObj)](#ラベルテキスト設定-g_local_lblNameObj)
+  - [オンマウステキスト、確認メッセージ定義設定 (g_local_msgObj)](#オンマウステキスト、確認メッセージ定義設定-g_local_msgObj)
+  - [設定名の上書き可否設定 (g_lblRenames)](#設定名の上書き可否設定-g_lblRenames)
+- [更新履歴](#更新履歴)
+
+</details>
+
 ## 設定可能項目
 ### 譜面製作者名 (g_presetTuning)
 ⇒ 指定があった場合に優先される譜面ヘッダー：[tuning](dos-h0017-tuning)
