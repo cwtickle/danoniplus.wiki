@@ -2,6 +2,15 @@
 
 | **v23** | [**v22 ->**](Changelog-v22)
 
+## v23.2.0 ([2021-09-20](https://github.com/cwtickle/danoniplus/releases/tag/v23.2.0))
+- 🛠️ 設定画面のAdjustmentボタン・ショートカットキー仕様変更 ( PR [#1114](https://github.com/cwtickle/danoniplus/pull/1114) )
+- 🛠️ 3つ同時押しのショートカットキーに対応 ( PR [#1114](https://github.com/cwtickle/danoniplus/pull/1114) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v23.2.0)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v23.1.1...v23.2.0#files_bucket)
+
+<img src="./wiki/changelog/v23_0004.png" alt="v23_0004" width="80%">
+
 ## v23.1.1 ([2021-09-17](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.1))
 - 🛠️ Motion: Boost時の軌道計算方法を見直し ( PR [#1111](https://github.com/cwtickle/danoniplus/pull/1111) )
 - 🐞 フリーズアローを押し直したとき終端の位置がずれる問題を修正 ( PR [#1110](https://github.com/cwtickle/danoniplus/pull/1110) ) <- :boom: **initial**
