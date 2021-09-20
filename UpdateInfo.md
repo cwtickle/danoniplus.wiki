@@ -14,9 +14,10 @@
 - 速度設定をショートカットキー限定で0.05倍速刻みで設定できるように変更
 
 ### 💡 Feature Updates
-- [**v23.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.0) / [**v23.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v23.0.0)
+- [**v23.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v23.2.0) / [**v23.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.0) / [**v23.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v23.0.0)
 
 ## 📔 Documentation
+- [ID一覧](IdReferenceIndex)
 - [共通設定ファイル仕様](dos_setting)
 - 譜面ヘッダー仕様 ( [imgType](dos-h0082-imgType) / [adjustment](dos-h0009-adjustment) )
 - [色付きオブジェクト仕様](AboutColorObject)
