@@ -3,7 +3,7 @@
 | **v23** | [**v22 ->**](Changelog-v22)
 
 ## v23.2.0 ([2021-09-20](https://github.com/cwtickle/danoniplus/releases/tag/v23.2.0))
-- 🛠️ 設定画面のAdjustmentボタン・ショートカットキー仕様変更 ( PR [#1114](https://github.com/cwtickle/danoniplus/pull/1114) )
+- 🛠️ 設定画面のAdjustmentボタン・ショートカットキー仕様変更 ( PR [#1114](https://github.com/cwtickle/danoniplus/pull/1114), Gitter [2021-09-20](https://gitter.im/danonicw/community?at=6147dde6f428f97a9f95ef24) )
 - 🛠️ 3つ同時押しのショートカットキーに対応 ( PR [#1114](https://github.com/cwtickle/danoniplus/pull/1114) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v23.2.0)
