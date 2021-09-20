@@ -34,12 +34,14 @@
 |<kbd>Shift</kbd>+<kbd>A</kbd>|AutoPlay (左回り / Previous item)|
 |<kbd>G</kbd>|Gauge (右回り / Next item)|
 |<kbd>Shift</kbd>+<kbd>G</kbd>|Gauge (左回り / Previous item)|
-|<kbd>+</kbd> or <kbd>Num+</kbd>|Adjustment (右回り、0.5刻み / Next item, every 0.5frame) ※v22以前は1刻み|
-|<kbd>-</kbd> or <kbd>Num-</kbd>|Adjustment (左回り、0.5刻み / Previous item, every 0.5frame) ※v22以前は1刻み|
-|<kbd>Shift</kbd>+<kbd>+</kbd>|Adjustment (右回り、3刻み / Next item, every 3frame) ※v22以前は5刻み|
-|<kbd>Shift</kbd>+<kbd>-</kbd>|Adjustment (左回り、3刻み / Previous item, every 3frame) ※v22以前は5刻み|
-|<kbd>Alt</kbd>+<kbd>+</kbd>|Adjustment (右回り、0.1刻み / Next item, every 0.1frame)|
-|<kbd>Alt</kbd>+<kbd>-</kbd>|Adjustment (左回り、0.1刻み / Previous item, every 0.1frame)|
+|<kbd>+</kbd> or <kbd>Num+</kbd>|Adjustment (右回り、1刻み / Next item, every 1frame)|
+|<kbd>-</kbd> or <kbd>Num-</kbd>|Adjustment (左回り、1刻み / Previous item, every 1frame)|
+|<kbd>Shift</kbd>+<kbd>+</kbd>|Adjustment (右回り、5刻み / Next item, every 5frame)|
+|<kbd>Shift</kbd>+<kbd>-</kbd>|Adjustment (左回り、5刻み / Previous item, every 5frame)|
+|<kbd>Alt</kbd>+<kbd>+</kbd>|Adjustment (右回り、0.5刻み / Next item, every 0.5frame)|
+|<kbd>Alt</kbd>+<kbd>-</kbd>|Adjustment (左回り、0.5刻み / Previous item, every 0.5frame)|
+|<kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>+</kbd>|Adjustment (右回り、0.1刻み / Next item, every 0.1frame)|
+|<kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>-</kbd>|Adjustment (左回り、0.1刻み / Previous item, every 0.1frame)|
 |<kbd>V</kbd>|Volume (右回り / Next item)|
 |<kbd>Shift</kbd>+<kbd>V</kbd>|Volume (左回り / Previous item)|
 |<kbd>I</kbd>|譜面詳細データ開閉 (速度グラフ、密度グラフ、ツール値)<br>View charts detail data (speed graph, density graph and difficulty calculated value)|
@@ -139,6 +141,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v23.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.2.0)|・Adjustmentのショートカット割り当て仕様を変更|
 |[v23.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.0)|・Speedについて±0.05倍速刻みのショートカットキーを割り当て<br>・Enterキーに割り当てている操作に対してテンキーにも対応|
 |[v23.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.0.0)|・Adjustmentのショートカット割り当て仕様を変更|
 |[v21.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.5.0)|・譜面明細表示の逆回しに対するショートカットキーを割り当て<br>・タイトル画面、結果画面において「Ctrl+C」(コピー)が機能するように空のショートカットキーを割り当て|
