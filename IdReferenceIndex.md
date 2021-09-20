@@ -46,8 +46,8 @@
     - lnkSpeedL
     - lnkSpeedRR
     - lnkSpeedLL
-    - lnkSpeedRRR - 最内側のボタン。ショートカットキー専用（非表示）
-    - lnkSpeedLLL - 最内側のボタン。ショートカットキー専用（非表示）
+    - lnkSpeedHR - ショートカットキー専用（非表示）
+    - lnkSpeedHL - ショートカットキー専用（非表示）
     - scSpeed
     - btnGraph - 譜面詳細子画面の開閉ボタン
       - scGraph
@@ -108,8 +108,10 @@
     - lnkAdjustmentL
     - lnkAdjustmentRR
     - lnkAdjustmentLL
-    - lnkAdjustmentRRR - 最内側のボタン。ショートカットキー専用（非表示）
-    - lnkAdjustmentLLL - 最内側のボタン。ショートカットキー専用（非表示）
+    - lnkAdjustmentRRR - 最内側のボタン
+    - lnkAdjustmentLLL - 最内側のボタン
+    - lnkAdjustmentHR - ショートカットキー専用（非表示）
+    - lnkAdjustmentHL - ショートカットキー専用（非表示）
     - scAdjustment
   - fadeinSprite
     - lblFadein [[lbl.Fadein](obj-v0015-g_lblNameObj#設定画面ラベル)]
