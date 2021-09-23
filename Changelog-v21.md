@@ -1,6 +1,7 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
 
-[**<- v22**](Changelog-v22) | **v21** | [**v20 ->**](Changelog-v20)
+[**<- v22**](Changelog-v22) | **v21** | [**v20 ->**](Changelog-v20)  
+(**🔖 8 Releases**)
 
 ## v21.5.2 ([2021-09-17](https://github.com/cwtickle/danoniplus/releases/tag/v21.5.2))
 - 🛠️ Motion: Boost時の軌道計算方法を見直し ( PR [#1111](https://github.com/cwtickle/danoniplus/pull/1111) )
