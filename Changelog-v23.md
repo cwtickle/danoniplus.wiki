@@ -1,7 +1,14 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
 
 | **v23** | [**v22 ->**](Changelog-v22)  
-(**🔖 5 Releases**)
+(**🔖 6 Releases**)
+
+## v23.3.0 ([2021-09-23](https://github.com/cwtickle/danoniplus/releases/tag/v23.3.0))
+- ⭐ 12, 14keyにキーボードの左側を使ったキーパターンを追加 ( PR [#1117](https://github.com/cwtickle/danoniplus/pull/1117), Gitter [2021-09-23](https://gitter.im/danonicw/community?at=614b507467e789189c115da3) )
+- 🛠️ 設定画面のAdjustmentのオンマウス説明文の修正、コード修正 ( PR [#1116](https://github.com/cwtickle/danoniplus/pull/1116) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v23.3.0)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v23.2.0...v23.3.0#files_bucket)
 
 ## v23.2.0 ([2021-09-20](https://github.com/cwtickle/danoniplus/releases/tag/v23.2.0))
 - 🛠️ 設定画面のAdjustmentボタン・ショートカットキー仕様変更 ( PR [#1114](https://github.com/cwtickle/danoniplus/pull/1114), Gitter [2021-09-20](https://gitter.im/danonicw/community?at=6147dde6f428f97a9f95ef24) )
