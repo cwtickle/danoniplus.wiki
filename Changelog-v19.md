@@ -1,6 +1,7 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
 
-[**<- v20**](Changelog-v20) | **v19** | [**v18** ->](Changelog-v18)
+[**<- v20**](Changelog-v20) | **v19** | [**v18** ->](Changelog-v18)  
+(**🔖 14 Releases**)
 
 ## v19.5.9 ([2021-09-17](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.9))
 - 🛠️ Motion: Boost時の軌道計算方法を見直し ( PR [#1111](https://github.com/cwtickle/danoniplus/pull/1111) )
