@@ -1,6 +1,7 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
 
-[**<- v12**](Changelog-v12) | **v11** | [**v10 ->**](Changelog-v10)
+[**<- v12**](Changelog-v12) | **v11** | [**v10 ->**](Changelog-v10)  
+(**🔖 14 Releases**)
 
 ## [Warning] 更新終了後の不具合情報
 - [更新を終了したバージョンの不具合情報#v11](DeprecatedVersionBugs#v11) を参照
