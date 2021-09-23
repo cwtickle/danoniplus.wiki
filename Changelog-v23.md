@@ -10,6 +10,8 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v23.3.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v23.2.0...v23.3.0#files_bucket)
 
+<img src="./wiki/changelog/v23_0005.png" alt="v23_0005" width="80%">
+
 ## v23.2.0 ([2021-09-20](https://github.com/cwtickle/danoniplus/releases/tag/v23.2.0))
 - 🛠️ 設定画面のAdjustmentボタン・ショートカットキー仕様変更 ( PR [#1114](https://github.com/cwtickle/danoniplus/pull/1114), Gitter [2021-09-20](https://gitter.im/danonicw/community?at=6147dde6f428f97a9f95ef24) )
 - 🛠️ 3つ同時押しのショートカットキーに対応 ( PR [#1114](https://github.com/cwtickle/danoniplus/pull/1114) )
