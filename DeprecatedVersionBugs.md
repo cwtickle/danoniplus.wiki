@@ -6,6 +6,7 @@
 それ以前のバージョンでは、別の不具合が残っている可能性があります。  
 
 ## v20
+- Reverseのショートカットキー(Rキー)について、拡張スクロールがある場合でもバックグラウンドで動いてしまう ⇒ ( [v23.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v23.3.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1120) )
 - Scroll無効時、Reverseの左キーとラベルボタンの一部が押せない ⇒ ( [v23.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v23.3.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1120) )
 - フリーズアローを押し直したとき終端の位置がずれる ⇒ ( [v23.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1110) )
 - フリーズアローを離したとき全体の位置がずれる ⇒ ( [v23.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1110) )
