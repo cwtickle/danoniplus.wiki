@@ -39,6 +39,8 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v23.1.1)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v23.1.0...v23.1.1#files_bucket)
 
+<img src="./wiki/changelog/v23_0006.png" alt="v23_0006" width="80%">
+
 ## v23.1.0 ([2021-09-11](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.0))
 - ⭐ ImgTypeの追加画像セットとして「note」を追加、各種設定を追加 ( PR [#1108](https://github.com/cwtickle/danoniplus/pull/1108) )
 - ⭐ ImgType: Original の位置を自由に変更できるよう対応 ( PR [#1105](https://github.com/cwtickle/danoniplus/pull/1105) )
