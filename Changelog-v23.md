@@ -1,7 +1,15 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
 
 | **v23** | [**v22 ->**](Changelog-v22)  
-(**🔖 6 Releases**)
+(**🔖 7 Releases**)
+
+## v23.3.1 ([2021-09-24](https://github.com/cwtickle/danoniplus/releases/tag/v23.3.1))
+- 🛠️ 設定画面のショートカットキーについて、ReverseをRキー、Scrollを上下キーに変更 ( PR [#1120](https://github.com/cwtickle/danoniplus/pull/1120), [#1121](https://github.com/cwtickle/danoniplus/pull/1121) )
+- 🐞 Scroll無効時、Reverseの左キーとラベルボタンの一部が押せない問題を修正 ( PR [#1120](https://github.com/cwtickle/danoniplus/pull/1120) ) <- :boom: [**v10.2.1**](Changelog-v10#v1021-2019-11-20)
+- 🐞 Scroll有効かつ9ikeyや17keyのような拡張スクロールが無い場合、Reverseの左右キーが押せない問題を修正 ( PR [#1120](https://github.com/cwtickle/danoniplus/pull/1120) ) <- :boom: [**v23.0.0**](Changelog-v23#v2300-2021-09-04)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v23.3.1)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v23.3.0...v23.3.1#files_bucket)
 
 ## v23.3.0 ([2021-09-23](https://github.com/cwtickle/danoniplus/releases/tag/v23.3.0))
 - ⭐ 12, 14keyにキーボードの左側を使ったキーパターンを追加 ( PR [#1117](https://github.com/cwtickle/danoniplus/pull/1117), Gitter [2021-09-23](https://gitter.im/danonicw/community?at=614b507467e789189c115da3) )
