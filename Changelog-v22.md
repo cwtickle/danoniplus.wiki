@@ -1,7 +1,15 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
 
  [**<- v23**](Changelog-v23) | **v22** | [**v21 ->**](Changelog-v21)  
-(**🔖 7 Releases**)
+(**🔖 8 Releases**)
+
+## v22.5.3 ([2021-09-24](https://github.com/cwtickle/danoniplus/releases/tag/v22.5.3))
+- 🛠️ 設定画面のショートカットキーについて、ReverseをRキー、Scrollを上下キーに変更 ( PR [#1120](https://github.com/cwtickle/danoniplus/pull/1120), [#1121](https://github.com/cwtickle/danoniplus/pull/1121) )
+- 🐞 Scroll無効時、Reverseの左キーとラベルボタンの一部が押せない問題を修正 ( PR [#1120](https://github.com/cwtickle/danoniplus/pull/1120) ) <- :boom: [**v10.2.1**](Changelog-v10#v1021-2019-11-20)
+- 🐞 Scroll有効かつ9ikeyや17keyのような拡張スクロールが無い場合、Reverseの左右キーが押せない問題を修正 ( PR [#1120](https://github.com/cwtickle/danoniplus/pull/1120) ) <- :boom: [**v23.0.0**](Changelog-v23#v2300-2021-09-04)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v22.5.3)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v22.5.2...v22.5.3#files_bucket)
 
 ## v22.5.2 ([2021-09-17](https://github.com/cwtickle/danoniplus/releases/tag/v22.5.2))
 - 🛠️ Motion: Boost時の軌道計算方法を見直し ( PR [#1111](https://github.com/cwtickle/danoniplus/pull/1111) )
