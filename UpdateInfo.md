@@ -12,12 +12,13 @@
 - ImgType: Original の位置を自由に変更できるよう対応
 - 7keyの別キーモードとして7ikeyを追加
 - 速度設定をショートカットキー限定で0.05倍速刻みで設定できるように変更
+- 12, 14keyにキーボードの左側を使ったキーパターンを追加
 
 ※Adjustment (画面)について、v23.0.0～v23.1.1の間のみ  
 　外側のボタン：3frame刻み、内側のボタン：0.5frame刻みの仕様です。
 
 ### 💡 Feature Updates
-- [**v23.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v23.2.0) / [**v23.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.0) / [**v23.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v23.0.0)
+- [v23.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.3.0) / [**v23.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v23.2.0) / [**v23.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.0) / [**v23.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v23.0.0)
 
 ## 📔 Documentation
 - [ID一覧](IdReferenceIndex)
