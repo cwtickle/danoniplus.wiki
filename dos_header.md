@@ -92,7 +92,7 @@ ParaFla版をベースとしているため、ほとんどの項目はそのま�
 - [**skinType**](dos-h0054-skinType) [:pencil:](dos-h0054-skinType/_edit) スキン設定
 - [settingType](dos-h0056-settingType) [:pencil:](dos-h0056-settingType/_edit) 共通設定名
 - [imgType](dos-h0082-imgType) [:pencil:](dos-h0082-imgType/_edit) 矢印・フリーズアロー等の基本画像セット名及び設定
-- [backBright](dos-h0081-backBright) [:pencil:](dos-h0081-backBright/_edit) 背景の明暗状態
+- [baseBright](dos-h0081-baseBright) [:pencil:](dos-h0081-baseBright/_edit) 背景の明暗状態
 
 ## 🍂 デフォルトデザインの利用有無
 - [**customTitleUse**](dos-h0025-customTitleUse) [:pencil:](dos-h0025-customTitleUse/_edit) タイトルの曲名文字
