@@ -1,8 +1,8 @@
 [← 譜面ヘッダー仕様に戻る](dos_header)
-## backBright
+## baseBright
 ### 使い方
 ```
-|backBright=true|  // 背景を明色扱いにする
+|baseBright=true|  // 背景を明色扱いにする
 ```
 ### 説明
 背景を強制的に明色扱い／暗色扱いにするかどうかを設定します。  
