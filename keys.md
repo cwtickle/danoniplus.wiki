@@ -13,6 +13,7 @@ pos<b>11</b>_<b>0</b>
 
 |要素|意味|詳細|
 |----|----|----|
+|keyNameX|キー数の名前|キー数の名前。未指定時はXになる。|
 |charaX_Y|読込変数の接頭辞|left_data, down_dataなどの _dataより前の文字列を表す。|
 |colorX_Y|矢印色の割り当て|譜面データ内「setColor」で記載のカラーコードを割り振る。<br>通常0～4が利用可能で、それぞれ「setColor」を配列にした場合の番号に対応した色が初期色として割り当てられる。|
 |stepRtnX_Y|角度/AAの種類|左向き矢印を基準に、何度回転した矢印を配置するかを表す。<br>もしくは、対象のアスキーアート(AA)を指定する。<br>指定できるAAは、「onigiri」「giko」「iyo」「c」「morara」「monar」の6種類。|
@@ -100,6 +101,9 @@ keyCtrl11_0: [[37, 0], [40, 0], [38, 0], [39, 0], [83, 0], [68, 0], [70, 0], [32
 |keyExtraList=6|
 </pre>
 
+### keyNameX
+keyNameX(キー数の名前)と同義。
+
 ### colorX, charaX, divX, stepRtnX, keyCtrlX, blankX, shuffleX
 それぞれ、colorX_Y, charaX_Y, divX_Y, stepRtnX_Y, keyCtrlX_Y, blankX_Y, shuffleX_Yに相当します。複数指定の場合は"$"で区切ります。  
 keyCtrlの場合、代替キー指定はスラッシュ(/)で区切ります。    
@@ -120,6 +124,7 @@ keyCtrlの場合、代替キー指定はスラッシュ(/)で区切ります。
 
 |要素|指定の仕方|
 |----|----|
+|keyNameX|keyName6=6j|
 |colorX|color6=0,1,0,1,0,2$0,1,0,1,0,2|
 |charaX|chara6=arrowA,arrowB,arrowC,arrowD,arrowE,arrowF$arrowA,arrowB,arrowC,arrowD,arrowE,arrowF|
 |divX|div6=6$3|
@@ -138,6 +143,7 @@ keyCtrlの場合、代替キー指定はスラッシュ(/)で区切ります。
 
 |Version|変更内容|
 |----|----|
+|[v23.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.4.0)|・キー数の名前設定(keyNameX)を追加|
 |[v15.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.2.0)|・キーアシスト設定(assistNameX, assistPosX_Y)を追加|
 |[v12.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v12.1.0)|・矢印描画エリアを縮小する設定(scaleX_Y)を追加|
 |[v10.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v10.2.1)|・スクロール拡張設定(scrollNameX, scrollDirX_Y)を追加|
