@@ -27,7 +27,7 @@
 ## 📔 Documentation
 - [ID一覧](IdReferenceIndex)
 - [共通設定ファイル仕様](dos_setting)
-- 譜面ヘッダー仕様 ( [imgType](dos-h0082-imgType) / [adjustment](dos-h0009-adjustment) / [customCreditWidth](https://github.com/cwtickle/danoniplus/wiki/dos-h0083-customCreditWidth) )
+- 譜面ヘッダー仕様 ( [imgType](dos-h0082-imgType) / [adjustment](dos-h0009-adjustment) / [customCreditWidth](dos-h0083-customCreditWidth) )
 - [色付きオブジェクト仕様](AboutColorObject)
 - [キー数仕様](keys) 
 - [ゲーム内で使用できるショートカット](Shortcut)
