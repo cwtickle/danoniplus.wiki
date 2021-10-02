@@ -10,6 +10,8 @@
 
 デフォルトは0pxです。
 
+<img src="./wiki/dos-h0083-01.png" width="80%">
+
 ### 関連項目
 - [playingX](dos-h0070-playingX) [:pencil:](dos-h0070-playingX/_edit) ゲーム表示エリアのX座標
 - [playingWidth](dos-h0071-playingWidth) [:pencil:](dos-h0071-playingWidth/_edit) ゲーム表示エリアの横幅
