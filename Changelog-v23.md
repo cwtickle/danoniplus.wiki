@@ -1,7 +1,21 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
 
 | **v23** | [**v22 ->**](Changelog-v22)  
-(**🔖 7 Releases**)
+(**🔖 8 Releases**)
+
+## v23.4.0 ([2021-10-02](https://github.com/cwtickle/danoniplus/releases/tag/v23.4.0))
+- ⭐ ランクAPの実装 ( PR [#1123](https://github.com/cwtickle/danoniplus/pull/1123) )
+- ⭐ プレイ画面に譜面名を表示、それに合わせレイアウトを見直し ( PR [#1124](https://github.com/cwtickle/danoniplus/pull/1124), [#1126](https://github.com/cwtickle/danoniplus/pull/1126), Gitter [2021-09-24](https://gitter.im/danonicw/community?at=614d9e3363dca81891792046) )
+- ⭐ キーコンフィグ画面のプレイボタンを追加、レイアウト修正 ( PR [#1125](https://github.com/cwtickle/danoniplus/pull/1125), Gitter [2021-09-26](https://gitter.im/danonicw/community?at=614fe93163dca818917dfe46) )
+- ⭐ カスタムキーの名前を変更できる機能を追加 ( PR [#1128](https://github.com/cwtickle/danoniplus/pull/1128) )
+- 🛠️ 曲名が長い場合にプレイ画面のクレジットフォントサイズを自動調整するよう変更 ( PR [#1124](https://github.com/cwtickle/danoniplus/pull/1124) )
+- 🛠️ タイトル画面のクレジットフォントサイズを自動調整するよう変更 ( PR [#1124](https://github.com/cwtickle/danoniplus/pull/1124) )
+- 🛠️ サンプルhtmlの画像リンク間違いを修正 ( PR [#1129](https://github.com/cwtickle/danoniplus/pull/1129) )
+- 🛠️ コントリビューター (CONTRIBUTORS.md) の追加 ( PR [#1130](https://github.com/cwtickle/danoniplus/pull/1130) )
+- 🛠️ 歌詞表示 (word_data) の初期色をCSSに任せる設定に変更 ( PR [#1131](https://github.com/cwtickle/danoniplus/pull/1131) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v23.4.0)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v23.3.1...v23.4.0#files_bucket)
 
 ## v23.3.1 ([2021-09-24](https://github.com/cwtickle/danoniplus/releases/tag/v23.3.1))
 - 🛠️ 設定画面のショートカットキーについて、ReverseをRキー、Scrollを上下キーに変更 ( PR [#1120](https://github.com/cwtickle/danoniplus/pull/1120), [#1121](https://github.com/cwtickle/danoniplus/pull/1121) )
