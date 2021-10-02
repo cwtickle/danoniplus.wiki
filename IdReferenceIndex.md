@@ -320,6 +320,7 @@
   - wordSprite - 歌詞表示エリア
     - lblword*N*
   - lblCredit - 楽曲クレジット
+  - lblDifName - 譜面名（一部楽曲クレジット）
   - lblTime1 - 現在の経過時間
   - lblTime2 - 総時間
   - charaJ - 判定キャラクタ（矢印）
