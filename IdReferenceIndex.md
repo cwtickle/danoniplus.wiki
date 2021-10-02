@@ -276,6 +276,7 @@
 - btnPtnChangeR
 - btnPtnChangeL
 - btnReset [[lbl.b_reset](obj-v0015-g_lblNameObj#画面移動系ボタン)]
+- btnPlay [[lbl.b_play](obj-v0015-g_lblNameObj#画面移動系ボタン)]
 
 ## ロード画面
 - divBack
