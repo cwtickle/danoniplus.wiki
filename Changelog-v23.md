@@ -14,6 +14,10 @@
 - 🛠️ コントリビューター (CONTRIBUTORS.md) の追加 ( PR [#1130](https://github.com/cwtickle/danoniplus/pull/1130) )
 - 🛠️ 歌詞表示 (word_data) の初期色をCSSに任せる設定に変更 ( PR [#1131](https://github.com/cwtickle/danoniplus/pull/1131) )
 
+<img src="./wiki/changelog/v23_0007.png" alt="v23_0007" width="80%">
+
+<img src="./wiki/changelog/v23_0008.png" alt="v23_0008" width="60%">
+
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v23.4.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v23.3.1...v23.4.0#files_bucket)
 
