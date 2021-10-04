@@ -3,6 +3,12 @@
 [**<- v22**](Changelog-v22) | **v21** | [**v20 ->**](Changelog-v20)  
 (**🔖 9 Releases**)
 
+## v21.5.4 ([2021-10-04](https://github.com/cwtickle/danoniplus/releases/tag/v21.5.4))
+- 🐞 矢印データが昇順で無いときに一部矢印が表示されないことがある問題を修正 ( PR [#1134](https://github.com/cwtickle/danoniplus/pull/1134) ) <- :boom: **initial**
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v21.5.4)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v21.5.3...v21.5.4#files_bucket)
+
 ## v21.5.3 ([2021-09-24](https://github.com/cwtickle/danoniplus/releases/tag/v21.5.3))
 - 🛠️ 設定画面のショートカットキーについて、ReverseをRキー、Scrollを上下キーに変更 ( PR [#1120](https://github.com/cwtickle/danoniplus/pull/1120), [#1121](https://github.com/cwtickle/danoniplus/pull/1121) )
 - 🐞 Reverseのショートカットキー(Rキー)について、拡張スクロールがある場合でもバックグラウンドで動いてしまう問題を修正 ( PR [#1120](https://github.com/cwtickle/danoniplus/pull/1120) ) <- :boom: [**v19.5.0**](Changelog-v19#v1950-2021-02-09)
