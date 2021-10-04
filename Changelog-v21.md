@@ -1,7 +1,7 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
 
 [**<- v22**](Changelog-v22) | **v21** | [**v20 ->**](Changelog-v20)  
-(**🔖 9 Releases**)
+(**🔖 10 Releases**)
 
 ## v21.5.4 ([2021-10-04](https://github.com/cwtickle/danoniplus/releases/tag/v21.5.4))
 - 🐞 矢印データが昇順で無いときに一部矢印が表示されないことがある問題を修正 ( PR [#1134](https://github.com/cwtickle/danoniplus/pull/1134) ) <- :boom: **initial**
