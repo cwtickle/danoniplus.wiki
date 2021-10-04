@@ -1,7 +1,13 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
 
 | **v23** | [**v22 ->**](Changelog-v22)  
-(**🔖 8 Releases**)
+(**🔖 9 Releases**)
+
+## v23.4.1 ([2021-10-04](https://github.com/cwtickle/danoniplus/releases/tag/v23.4.1))
+- 🐞 矢印データが昇順で無いときに一部矢印が表示されないことがある問題を修正 ( PR [#1134](https://github.com/cwtickle/danoniplus/pull/1134) ) <- :boom: **initial**
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v23.4.1)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v23.4.0...v23.4.1#files_bucket)
 
 ## v23.4.0 ([2021-10-02](https://github.com/cwtickle/danoniplus/releases/tag/v23.4.0))
 - ⭐ ランクAPの実装 ( PR [#1123](https://github.com/cwtickle/danoniplus/pull/1123) )
