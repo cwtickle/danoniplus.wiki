@@ -190,7 +190,7 @@ Also, if "Data Save" is set to "ON" on the setting screen,
 From the next time, the set key configuration will be saved as a whole pattern.
 Saved keys are displayed in "blue".)
 
-<img src="./wiki/21game-keyconfig1-1_v23.png" width="70%">
+<img src="./wiki/21game-keyconfig1-1_v23.png" width="90%">
 
 ### ConfigType
 キーコンフィグ対象の矢印群を切り替えます。  
