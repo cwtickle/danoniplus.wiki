@@ -2,6 +2,8 @@
 
 ## GameTitle / ゲームタイトル
 
+<img src="./wiki/shortcut_title.png" width="70%">
+
 |対応キー|操作|
 |----|----|
 |<kbd>C</kbd>|コメントウィンドウの開閉 (<kbd>Ctrl</kbd>+<kbd>C</kbd>)時は無効)<br>Opening and closing the comment window (Invalid when <kbd>Ctrl</kbd>+<kbd>C</kbd>)|
@@ -9,7 +11,7 @@
 |<kbd>Enter</kbd> or <kbd>NumEnter</kbd>|次の画面へ<br>Transition to the next screen|
 
 ## Settings / 設定画面
-<img src="https://user-images.githubusercontent.com/44026291/107326936-a3a29000-6aef-11eb-94fe-eca4b385a1ed.png" width="70%">
+<img src="./wiki/shortcut_settings.png" width="70%">
 
 |対応キー|操作|
 |----|----|
@@ -96,7 +98,7 @@
 |<kbd>Tab</kbd>|設定画面（Settings）へ<br>Go to display setting screen|
 
 ## Keyconfig / キーコンフィグ（矢印に対応するキーの割り当て）
-<img src="https://user-images.githubusercontent.com/44026291/107331118-c89a0180-6af5-11eb-8676-0ccc7b07ed13.png" width="70%">
+<img src="./wiki/shortcut_keyconfig.png" width="70%">
 
 |対応キー|操作|
 |----|----|
@@ -121,7 +123,7 @@
 |<kbd>Backspace</kbd>|リトライ(MacOS/iPadでは<kbd>Delete</kbd>)<br>Play again (<kbd>Delete</kbd> in MacOS, iPad)|
 
 ## Result / 結果画面
-<img src="https://user-images.githubusercontent.com/44026291/107331203-e49da300-6af5-11eb-8cec-559db176eac8.png" width="70%">
+<img src="./wiki/shortcut_result.png" width="70%">
 
 - 結果画面のみ、2秒の待ち時間を設けてから有効化する
 
