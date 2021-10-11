@@ -14,3 +14,13 @@
 |shuffle5z=0,0,0,0,1$1,0,0,0,0$0,0,1,0,0|
 |scroll5z=Cross::1,-1,-1,1,1/Split::1,1,-1,-1,-1/Alternate::1,-1,1,-1,1$Cross::1,1,-1,-1,1/Split::1,1,1,-1,-1/Alternate::1,-1,1,-1,1$Cross::1,-1,-1,-1,1/Split::1,1,-1,-1,-1/Alternate::1,-1,1,-1,1|
 ```
+
+## 7key
+```
+|keyExtraList=7z|keyName7z=7|
+|color7z=0,1,0,2,0,1,0$0,1,0,2,0,1,0$2,2,2,0,0,0,0$2,0,1,0,1,0,1,0$2,0,1,0,1,0,1,0$2,0,1,0,1,0,1,0$2,0,1,0,1,0,1,0|
+|chara7z=left,leftdia,down,space,up,rightdia,right$left,leftdia,down,space,up,rightdia,right$left,leftdia,down,space,up,rightdia,right$oni,left,leftdia,down,space,up,rightdia,right$oni,left,leftdia,down,space,up,rightdia,right$oni,left,leftdia,down,space,up,rightdia,right$oni,left,leftdia,down,space,up,rightdia,right|
+|stepRtn7z=0,-45,-90,onigiri,90,135,180$0,-45,-90,onigiri,90,135,180$giko,onigiri,iyo,0,-90,90,180$onigiri,0,30,60,90,120,150,180$onigiri,0,30,60,90,120,150,180$onigiri,0,30,60,90,120,150,180$onigiri,0,30,60,90,120,150,180|
+|pos7z=0,1,2,3,4,5,6$0,1,2,3,4,5,6$0,1,2,3,4,5,6$0,1,2,3,4,5,6,7$0,1,2,3,4,5,6,7$0,1,2,3,4,5,6,7$0,1,2,3,4,5,6,7|
+|div7z=7$7$7$7$7$7$7|
+```
