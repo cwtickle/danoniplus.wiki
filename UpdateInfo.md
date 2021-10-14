@@ -17,12 +17,14 @@
 - プレイ画面に譜面名を表示、それに合わせレイアウトを見直し
 - キーコンフィグ画面のプレイボタンを追加、レイアウト修正
 - カスタムキーの名前を変更できる機能を追加
+- 譜面変更時、キーが同一の場合にReverse/Scroll/AutoPlay/キーパターンを引き継ぐよう変更
+- 曲中リトライキーの猶予フレームを廃止
 
 ※Adjustment (画面)について、v23.0.0～v23.1.1の間のみ  
 　外側のボタン：3frame刻み、内側のボタン：0.5frame刻みの仕様です。
 
 ### 💡 Feature Updates
-- [**v23.4.0**](https://github.com/cwtickle/danoniplus/releases/tag/v23.4.0) / [v23.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.3.0) / [**v23.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v23.2.0) / [**v23.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.0) / [**v23.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v23.0.0)
+- [v23.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.5.0) / [**v23.4.0**](https://github.com/cwtickle/danoniplus/releases/tag/v23.4.0) / [v23.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.3.0) / [**v23.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v23.2.0) / [**v23.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.0) / [**v23.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v23.0.0)
 
 ## 📔 Documentation
 - [ID一覧](IdReferenceIndex)
