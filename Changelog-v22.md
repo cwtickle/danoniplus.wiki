@@ -1,7 +1,14 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
 
  [**<- v23**](Changelog-v23) | **v22** | [**v21 ->**](Changelog-v21)  
-(**🔖 9 Releases**)
+(**🔖 10 Releases**)
+
+## v22.5.5 ([2021-10-14](https://github.com/cwtickle/danoniplus/releases/tag/v22.5.5))
+- 🛠️ 曲中リトライキーの猶予フレームを廃止 ( PR [#1137](https://github.com/cwtickle/danoniplus/pull/1137), Gitter [2021-10-14](https://gitter.im/danonicw/community?at=6167f968fb8ca0572bbf48d6) ) )
+- 🐞 Display, キーコンフィグ画面から直接開始した場合、プレイ後キーコンフィグ画面に戻るとキーパターンがデータセーブ有効時、Selfにならない問題を修正 ( PR [#1136](https://github.com/cwtickle/danoniplus/pull/1136) ) <- :boom: [**v4.6.0**](Changelog-v4#v460-2019-05-03)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v22.5.5)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v22.5.4...v22.5.5#files_bucket)
 
 ## v22.5.4 ([2021-10-04](https://github.com/cwtickle/danoniplus/releases/tag/v22.5.4))
 - 🐞 矢印データが昇順で無いときに一部矢印が表示されないことがある問題を修正 ( PR [#1134](https://github.com/cwtickle/danoniplus/pull/1134), Gitter [2021-10-03](https://gitter.im/danonicw/community?at=61595d062197144e84443743) ) <- :boom: **initial**
