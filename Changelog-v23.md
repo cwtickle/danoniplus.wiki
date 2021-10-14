@@ -1,7 +1,15 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
 
 | **v23** | [**v22 ->**](Changelog-v22)  
-(**🔖 9 Releases**)
+(**🔖 10 Releases**)
+
+## v23.5.0 ([2021-10-14](https://github.com/cwtickle/danoniplus/releases/tag/v23.5.0))
+- ⭐ 譜面変更時、キーが同一の場合にReverse/Scroll/AutoPlay/キーパターンを引き継ぐよう変更 ( PR [#1136](https://github.com/cwtickle/danoniplus/pull/1136) )
+- 🛠️ 曲中リトライキーの猶予フレームを廃止 ( PR [#1137](https://github.com/cwtickle/danoniplus/pull/1137), Gitter [2021-10-14](https://gitter.im/danonicw/community?at=6167f968fb8ca0572bbf48d6) )
+- 🐞 Display, キーコンフィグ画面から直接開始した場合、プレイ後キーコンフィグ画面に戻るとキーパターンがデータセーブ有効時、Selfにならない問題を修正 ( PR [#1136](https://github.com/cwtickle/danoniplus/pull/1136) ) <- :boom: [**v4.6.0**](Changelog-v4#v460-2019-05-03)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v23.5.0)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v23.4.1...v23.5.0#files_bucket)
 
 ## v23.4.1 ([2021-10-04](https://github.com/cwtickle/danoniplus/releases/tag/v23.4.1))
 - 🐞 矢印データが昇順で無いときに一部矢印が表示されないことがある問題を修正 ( PR [#1134](https://github.com/cwtickle/danoniplus/pull/1134), Gitter [2021-10-03](https://gitter.im/danonicw/community?at=61595d062197144e84443743) ) <- :boom: **initial**
