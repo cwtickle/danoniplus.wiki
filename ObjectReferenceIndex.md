@@ -44,6 +44,7 @@
     - loadCustomJs (_afterFunc)
 2. タイトル表示
     - titleInit ()
+       - getLinkSiz (_name)
     - flowTitleTimeline ()
 3. 設定画面表示
     - optionInit ()
@@ -63,6 +64,7 @@
        - setData (_data, _minLength)
 7. プレイ画面表示
     - mainInit ()
+      - checkMusicSiz (_text, _siz)
       - mainKeyDownActFunc[_autoAllFlg] (_keyCode)
       - mainKeyUpActFunc[_autoAllFlg] ()
       - changeColorFunc[_arrow] (_j, _k)
@@ -189,6 +191,7 @@
 - getGaugeSetting (_dosObj, _name, _difLength, { scoreId })
   - setGaugeDetails (_scoreId, _gaugeDetails)
   - getGaugeDetailList (_scoreId, _defaultGaugeList)
+- getKeyName (_key)
 - **keysConvert** (_dosObj)
   - existParam (_data, _paramName)
   - newKeyMultiParam (_key, _name, _convFunc, { errCd, baseCopyFlg, loopFunc })
@@ -224,10 +227,11 @@
     - changeLifeMode (_baseObj)
   - gaugeFormat (_mode, _border, _rcv, _dmg, _init, _lifeValFlg)
   - **setDifficulty** (_initFlg)
-- **createGeneralSetting** (_obj, _settingName, { unitName, skipTerm, settingLabel, displayName, scLabel })
+- **createGeneralSetting** (_obj, _settingName, { unitName, skipTerms, hiddenBtn, addRFunc, addLFunc, settingLabel, displayName, scLabel, roundNum })
 - createLblSetting (_settingName, _adjY, _settingLabel)
 - setSetting (_scrollNum, _settingName, _unitName)
 - makeDisabledLabel (_id, _heightPos, _defaultStr)
+- getKeyReverse (_localStorage, _extraKeyName)
 - **getKeyCtrl** (_localStorage, _extraKeyName)
 - makeSettingLblCssButton (_id, _name, _heightPos, _func, { x, y, w, h, siz, cxtFunc, ...rest })
 - makeDifLblCssButton (_id, _name, _heightPos, _func, { x, w, btnStyle })
@@ -240,6 +244,7 @@
 - interlockingButton (_headerObj, _name, _current, _next, _buttonFlg)
 
 ### キーコンフィグ画面
+- updateImgType (_imgType)
 - getKeyConfigColor (_j, _colorPos)
 - changeKeyConfigColor (_j, _k, _cssName)
 - changeTmpColor (_j, _scrollNum)
@@ -252,6 +257,7 @@
 - searchNextCursor (_pos)
 - setConfigType (_scrollNum)
 - setColorType (_scrollNum)
+- setImageType (_scrollNum)
 - setKeyConfigCursor ()
 - resetCursor (_resetPos, _resetCursorFlg)
 - searchPattern (_tempPtn, _sign, _transKeyUse, _keyCheck)
