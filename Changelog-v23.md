@@ -1,7 +1,13 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
 
 | **v23** | [**v22 ->**](Changelog-v22)  
-(**🔖 10 Releases**)
+(**🔖 11 Releases**)
+
+## v23.5.1 ([2021-10-16](https://github.com/cwtickle/danoniplus/releases/tag/v23.5.1))
+- 🐞 保存したキーコンフィグが無いときに設定画面で止まることがある問題を修正 ( PR [#1139](https://github.com/cwtickle/danoniplus/pull/1139), Gitter [2021-10-16](https://gitter.im/danonicw/community?at=616a7890fb8ca0572bc5147f) ) <- :boom: [**v23.5.0**](Changelog-v23#v2350-2021-10-14)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v23.5.1)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v23.5.0...v23.5.1#files_bucket)
 
 ## v23.5.0 ([2021-10-14](https://github.com/cwtickle/danoniplus/releases/tag/v23.5.0))
 - ⭐ 譜面変更時、キーが同一の場合にReverse/Scroll/AutoPlay/キーパターンを引き継ぐよう変更 ( PR [#1136](https://github.com/cwtickle/danoniplus/pull/1136) )
