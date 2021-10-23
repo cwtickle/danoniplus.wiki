@@ -1,6 +1,6 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
 
-| **v23** | [**v22 ->**](Changelog-v22)  
+[**<- v24**](Changelog-v24) | **v23** | [**v22 ->**](Changelog-v22)  
 (**🔖 11 Releases**)
 
 ## v23.5.1 ([2021-10-16](https://github.com/cwtickle/danoniplus/releases/tag/v23.5.1))
