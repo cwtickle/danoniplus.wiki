@@ -5,6 +5,9 @@
 - 更新終了時の最終バージョンでの不具合情報です。  
 それ以前のバージョンでは、別の不具合が残っている可能性があります。  
 
+## v21
+- (現状なし)
+
 ## v20
 - Display画面から直接開始した場合、プレイ後キーコンフィグ画面に戻るとキーパターンがデータセーブ有効時、Selfにならない ⇒ ( [v23.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.5.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1136) )
 - 矢印データが昇順で無いときに一部矢印が表示されないことがある ⇒ ( [v23.4.1](https://github.com/cwtickle/danoniplus/releases/tag/v23.4.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1134) )
