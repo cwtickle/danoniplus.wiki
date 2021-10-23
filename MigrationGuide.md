@@ -2,6 +2,39 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases)をご覧ください。
 - 更新情報の概要については[更新情報(UpdateInfo)](UpdateInfo)もご覧ください。
 
+## ⭐ v23 -> v24
+ReleasesのFiles Changedの項目を参照してください。
+
+### 1. ラベル・メッセージ定義上書き仕様の一部変更(danoni_setting.js)
+- v24.0.0で導入した複数言語対応により、g_local_msgObj, g_local_lblNameObjの定義に変更があります。
+
+|変更前|変更後|
+|----|----|
+|g_local_msgObj.(ID名)|g_local_msgObj.**Ja**.(ID名)|
+|g_local_lblNameObj.(ID名)|g_local_lblNameObj.**Ja**.(ID名)|
+
+#### 🛠 修正事項
+- これらの設定を使用している場合、上記のように変数名を見直してください。
+
+### 2. メイン画面のラベル上書き設定
+- danoni_setting.js にて定義している`g_lblRenames`について、
+1.で定義したラベル上書きをメイン画面にも適用する場合、一部追記が必要です。
+
+#### 🛠 修正事項
+- 下記設定を danoni_setting.js に追加してください。
+```javascript
+/**
+ * 設定名の上書き可否設定
+ */
+const g_lblRenames = {
+	option: true,
+	settingsDisplay: true,
+	main: true, // この行を追加する
+	keyConfig: true,
+	result: true,
+};
+```
+
 ## ⭐ v22 -> v23
 ReleasesのFiles Changedの項目を参照してください。
 
