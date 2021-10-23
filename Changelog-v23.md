@@ -119,4 +119,4 @@
 
 <img src="./wiki/changelog/v23_0002.png" alt="v23_0002" width="80%">
 
-| **v23** | [**v22 ->**](Changelog-v22)
+[**<- v24**](Changelog-v24) | **v23** | [**v22 ->**](Changelog-v22)
