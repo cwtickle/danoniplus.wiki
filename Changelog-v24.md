@@ -12,6 +12,8 @@
 - 🛠️ 設定引き継ぎ関連のコードを一部見直し ( PR [#1142](https://github.com/cwtickle/danoniplus/pull/1142) )
 - 🛠️ 独自のラベルテキスト、オンマウステキストについて言語で振り分けできるよう変更 ( PR [#1144](https://github.com/cwtickle/danoniplus/pull/1144) )
 
+<img src="./wiki/changelog/v24_0001.png" alt="v24_0001" width="80%">
+
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.0.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v23.5.1...v24.0.0#files_bucket)
 
