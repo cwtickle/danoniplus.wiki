@@ -35,6 +35,27 @@ const g_lblRenames = {
 };
 ```
 
+### 3. g_msgObj, g_lblNameObj を直接変更する場合の留意点
+- v24.0.0の言語対応により、`g_msgObj`, `g_lblNameObj`は  
+一度`g_lang_msgObj.(lang)`, `g_lang_lblNameObj.(lang)`からのデータで上書きされるようになりました。
+- これにより、直接`g_msgObj`, `g_lblNameObj`を変更している場合、  
+表示名が変わらない事象が発生する可能性があります。
+
+#### 🛠 修正事項
+- `g_msgObj`, `g_lblNameObj`の直接修正を止め、別の`danoni_setting.js`を作成することを検討してください。
+- [settingType](dos-h0056-settingType)を使えば、別グループの共通設定を作成することができます。  
+|settingType=works|と指定した場合、`danoni_setting_works.js` をその作品の共通設定にできます。
+- その上で、`g_local_msgObj.(lang)`, `g_local_lblNameObj.(lang)`を`g_msgObj`, `g_lblNameObj`の代わりに使用すれば、
+メッセージの上書きが可能になります。
+
+```javascript
+// danoni_setting_works.js (別設定ファイルで定義)
+g_local_msgObj.Ja = {
+    difficulty: `譜面を選択します。この作品では使用しません`,
+    shuffle: `この作品では使用できません`,
+};
+```
+
 ## ⭐ v22 -> v23
 ReleasesのFiles Changedの項目を参照してください。
 
