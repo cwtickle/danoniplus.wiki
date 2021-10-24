@@ -42,7 +42,8 @@ const g_lblRenames = {
 表示名が変わらない事象が発生する可能性があります。
 
 #### 🛠 修正事項
-- `g_msgObj`, `g_lblNameObj`の直接修正を止め、別の`danoni_setting.js`を作成することを検討してください。
+- `g_msgObj`, `g_lblNameObj`の直接修正を止め、  
+別の`danoni_setting.js`を作成することを検討してください。
 - [settingType](dos-h0056-settingType)を使えば、別グループの共通設定を作成することができます。  
 |settingType=works|と指定した場合、`danoni_setting_works.js` をその作品の共通設定にできます。
 - その上で、`g_local_msgObj.(lang)`, `g_local_lblNameObj.(lang)`を`g_msgObj`, `g_lblNameObj`の代わりに使用すれば、
