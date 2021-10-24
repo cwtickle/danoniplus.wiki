@@ -3,6 +3,18 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
+## ⭐ v24 ([Changelog](Changelog-v24))
+- 各種メッセージの**日本語・英語の切り替え**機能を追加
+- プレイ画面の譜面名にシャッフル名称を追加
+- 他キー移動時でも該当の拡張スクロールがあれば設定を引き継ぐよう変更 
+- アシストプレイ時の設定名を変更できる機能を追加
+
+### 💡 Feature Updates
+- [**v24.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v24.0.0)
+
+## 📔 Documentation
+- [ゲーム画面の説明](AboutGameSystem)
+
 ## ⭐ v23 ([Changelog](Changelog-v23))
 - Adjustmentを**0.1フレーム単位で設定**できる機能を追加
 - Adjustment (画面)の新たな刻み幅ボタンを追加 (最内側: 0.5f)
