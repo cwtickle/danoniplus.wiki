@@ -36,7 +36,7 @@ const g_lblRenames = {
 ```
 
 ### 3. g_msgObj, g_lblNameObj を直接変更する場合の留意点
-- v24.0.0の言語対応により、`g_msgObj`, `g_lblNameObj`は  
+- v24.0.0の言語対応により、`g_msgObj`, `g_lblNameObj`は
 一度`g_lang_msgObj.(lang)`, `g_lang_lblNameObj.(lang)`からのデータで上書きされるようになりました。
 - これにより、直接`g_msgObj`, `g_lblNameObj`を変更している場合、  
 表示名が変わらない事象が発生する可能性があります。
