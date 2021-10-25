@@ -182,6 +182,7 @@
 - getMusicNameSimple (_musicName)
 - getMusicNameMultiLine (_musicName)
 - **preheaderConvert** (_dosObj)
+- updateLocalDesc ()
 - **headerConvert** (_dosObj)
 - resetBaseColorList (_baseObj, _dosObj, { scoreId })
   - setColorList (_data, _colorInit, _colorInitLength,  
