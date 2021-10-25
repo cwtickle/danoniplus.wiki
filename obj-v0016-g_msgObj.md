@@ -1,6 +1,6 @@
 [← オブジェクトリファレンスに戻る](ObjectReferenceIndex)  
 
-## g_msgObj / g_lbl_msgObj
+## g_msgObj / g_local_msgObj
 
 ### 概要
 - オンマウステキスト、確認メッセージを管理するオブジェクト。
