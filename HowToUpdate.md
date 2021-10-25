@@ -47,7 +47,7 @@ Release上は名前を「danoni_XXXX-template.js」としています。
 お手持ちのファイルと比較し、変更部分を確認した上で追加が必要であれば、対応してください。  
 （基本はオプションがほとんどであり、追加しなくても良いような変更をしています）
 
-「danoni_setting.js」の場合、[共通設定ファイル仕様](dos_settting)をご覧ください。
+「danoni_setting.js」の場合、[共通設定ファイル仕様](dos_setting)をご覧ください。
 
 
 ## Release上に表記される記号について
