@@ -482,6 +482,7 @@ const g_lblRenames = {
 	option: true,
 	settingsDisplay: true,
 	keyConfig: true,
+        main: true,
 	result: true,
 };
 ```
