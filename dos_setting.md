@@ -299,20 +299,26 @@ g_resultObj.exScores = 300;  // [exScore]は`300`に置き換えられる
 ⇒ 指定があった場合に優先される譜面ヘッダー：なし
 - danoni_constants.jsにある [g_lblNameObj](obj-v0015-g_lblNameObj) を上書きする設定を定義できます。  
 上書きするプロパティに対して、適用したい値を指定してください。変更したい分だけ追加が可能です。  
-この設定は、カスタムjsやスキンjsでも利用可能です。
+この設定は、カスタムjsやスキンjsでも利用可能です。  
+※v24以降は言語別(Ja:日本語, En:英語)に指定します。指定しない場合はデフォルト値が適用されます。
 ```javascript
 const g_local_lblNameObj = {
-    settings: `オプション`,
+    Ja: {
+        settings: `オプション`,
+    },
+    En: {
+        settings: `Options`,
+    }
 };
 ```
 <details>
 <summary>g_lblNameObj で定義されているプロパティ一覧</summary>
 
 - ここで定義されているプロパティを、`g_local_lblNameObj`で上書きできます。  
-※下記は一例です。詳細は [g_lblNameObj](obj-v0015-g_lblNameObj) をご覧ください。
+※下記は一例です。詳細は [g_lblNameObj (g_lang_lblNameObj)](obj-v0015-g_lblNameObj) をご覧ください。
 
 ```javascript
-const g_lblNameObj = {
+g_lang_lblNameObj.Ja = {
     dancing: `DANCING`,
     star: `☆`,
     onigiri: `ONIGIRI`,
@@ -393,20 +399,26 @@ const g_lblNameObj = {
 ### オンマウステキスト、確認メッセージ定義設定 (g_local_msgObj)
 ⇒ 指定があった場合に優先される譜面ヘッダー：なし
 - danoni_constants.jsにある [g_msgObj](obj-v0016-g_msgObj) を上書きする設定を定義できます。  
-この設定は、カスタムjsやスキンjsでも利用可能です。
+この設定は、カスタムjsやスキンjsでも利用可能です。  
+※v24以降は言語別(Ja:日本語, En:英語)に指定します。指定しない場合はデフォルト値が適用されます。
 ```javascript
 const g_local_msgObj = {
-    reload: `ページを再読込します。`,
+    Ja: {
+        reload: `ページを再読込します。`,
+    },
+    En: {
+        reload: `Reload this page.`,
+    },
 };
 ```
 <details>
 <summary>g_msgObj で定義されているプロパティ一覧</summary>
 
 - ここで定義されているプロパティを、`g_local_msgObj`で上書きできます。  
-※下記は一例です。詳細は [g_msgObj](obj-v0016-g_msgObj) をご覧ください。
+※下記は一例です。詳細は [g_msgObj (g_lang_msgObj)](obj-v0016-g_msgObj) をご覧ください。
 
 ```javascript
-const g_msgObj = {
+g_lang_msgObj.Ja = {
 
     reload: `ページを再読込します。`,
     howto: `ゲーム画面の見方や設定の詳細についてのページへ移動します（GitHub Wiki）。`,
@@ -494,6 +506,7 @@ const g_lblRenames = {
 
 |Version|変更内容|
 |----|----|
+|[v24.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v24.0.0)|・ラベルテキスト、オンマウステキスト、確認メッセージ定義について言語別の設定に対応 (g_local_lblNameObj, g_local_msgObj)|
 |[v23.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.0)|・デフォルト画像セットの設定(g_presetImageSets)に3つ目、4つ目の項目を追加|
 |[v23.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.0.0)|・デフォルト画像セットの設定名、定義方法を変更<br>　(g_presetImageSet -> g_presetImageSets)|
 |[v22.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v22.5.1)|・デフォルト画像セットの設定 (g_presetImageSet)、<br>　追加指定する画像のリスト (g_presetCustomImageList)を実装|
