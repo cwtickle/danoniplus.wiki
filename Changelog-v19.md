@@ -1,7 +1,13 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
 
 [**<- v20**](Changelog-v20) | **v19** | [**v18** ->](Changelog-v18)  
-(**🔖 17 Releases**)
+(**🔖 18 Releases**)
+
+## v19.5.13 ([2021-10-27](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.13))
+- 🐞 Reverse時のarrowMotionDataが正しく反映されない問題を修正 ( PR [#1146](https://github.com/cwtickle/danoniplus/pull/1146) ) <- :boom: [**v19.5.11**](Changelog-v19#v19511-2021-10-04)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v19.5.13)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.5.12...v19.5.13#files_bucket)
 
 ## v19.5.12 ([2021-10-14](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.12))
 - 🛠️ 曲中リトライキーの猶予フレームを廃止 ( PR [#1137](https://github.com/cwtickle/danoniplus/pull/1137), Gitter [2021-10-14](https://gitter.im/danonicw/community?at=6167f968fb8ca0572bbf48d6) )
