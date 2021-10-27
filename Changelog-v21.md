@@ -1,10 +1,16 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
 
 [**<- v22**](Changelog-v22) | **v21** | [**v20 ->**](Changelog-v20)  
-(**🔖 11 Releases**)
+(**🔖 12 Releases**)
 
 ## [Warning] 更新終了後の不具合情報
 - [更新を終了したバージョンの不具合情報#v21](DeprecatedVersionBugs#v21) を参照
+
+## v21.5.6 ([2021-10-27](https://github.com/cwtickle/danoniplus/releases/tag/v21.5.6))
+- 🐞 Reverse時のarrowMotionDataが正しく反映されない問題を修正 ( PR [#1146](https://github.com/cwtickle/danoniplus/pull/1146) ) <- :boom: [**v21.5.4**](Changelog-v21#v2154-2021-10-04)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v21.5.6)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v21.5.5...v21.5.6#files_bucket)
 
 ## v21.5.5 ([2021-10-14](https://github.com/cwtickle/danoniplus/releases/tag/v21.5.5))
 - 🛠️ 曲中リトライキーの猶予フレームを廃止 ( PR [#1137](https://github.com/cwtickle/danoniplus/pull/1137), Gitter [2021-10-14](https://gitter.im/danonicw/community?at=6167f968fb8ca0572bbf48d6) )
