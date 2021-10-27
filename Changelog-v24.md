@@ -1,7 +1,14 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
 
 | **v24** | [**v23 ->**](Changelog-v23)  
-(**🔖 1 Release**)
+(**🔖 2 Releases**)
+
+## v24.0.1 ([2021-10-27](https://github.com/cwtickle/danoniplus/releases/tag/v24.0.1))
+- 🛠️ 速度変化・色変化・矢印モーションデータのソート部分のコード見直し ( PR [#1147](https://github.com/cwtickle/danoniplus/pull/1147) )
+- 🐞 Reverse時のarrowMotionDataが正しく反映されない問題を修正 ( PR [#1146](https://github.com/cwtickle/danoniplus/pull/1146) ) <- :boom: [**v23.4.1**](Changelog-v23#v2341-2021-10-04)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.0.1)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.0.0...v24.0.1#files_bucket)
 
 ## v24.0.0 ([2021-10-24](https://github.com/cwtickle/danoniplus/releases/tag/v24.0.0))
 - ⭐ 各種メッセージの日本語・英語の切り替え機能を追加 ( PR [#1144](https://github.com/cwtickle/danoniplus/pull/1144) )
