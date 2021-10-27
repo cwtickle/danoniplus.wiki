@@ -1,7 +1,13 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
 
 [**<- v24**](Changelog-v24) | **v23** | [**v22 ->**](Changelog-v22)  
-(**🔖 11 Releases**)
+(**🔖 12 Releases**)
+
+## v23.5.2 ([2021-10-27](https://github.com/cwtickle/danoniplus/releases/tag/v23.5.2))
+- 🐞 Reverse時のarrowMotionDataが正しく反映されない問題を修正 ( PR [#1146](https://github.com/cwtickle/danoniplus/pull/1146) ) <- :boom: [**v23.4.1**](Changelog-v23#v2341-2021-10-04)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v23.5.2)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v23.5.1...v23.5.2#files_bucket)
 
 ## v23.5.1 ([2021-10-16](https://github.com/cwtickle/danoniplus/releases/tag/v23.5.1))
 - 🐞 保存したキーコンフィグが無いときに設定画面で止まることがある問題を修正 ( PR [#1139](https://github.com/cwtickle/danoniplus/pull/1139), Gitter [2021-10-16](https://gitter.im/danonicw/community?at=616a7890fb8ca0572bc5147f) ) <- :boom: [**v23.5.0**](Changelog-v23#v2350-2021-10-14)
