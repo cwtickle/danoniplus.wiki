@@ -1,7 +1,13 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
 
 | **v24** | [**v23 ->**](Changelog-v23)  
-(**🔖 2 Releases**)
+(**🔖 3 Releases**)
+
+## v24.0.2 ([2021-10-30](https://github.com/cwtickle/danoniplus/releases/tag/v24.0.2))
+- 🐞 Firefox時、警告ウィンドウの高さが最小化される問題を修正 ( PR [#1149](https://github.com/cwtickle/danoniplus/pull/1149) ) <- :boom: [**v24.0.0**](Changelog-v24#v2400-2021-10-24)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.0.2)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.0.1...v24.0.2#files_bucket)
 
 ## v24.0.1 ([2021-10-27](https://github.com/cwtickle/danoniplus/releases/tag/v24.0.1))
 - 🛠️ 速度変化・色変化・矢印モーションデータのソート部分のコード見直し ( PR [#1147](https://github.com/cwtickle/danoniplus/pull/1147) )
