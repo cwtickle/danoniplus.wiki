@@ -4,12 +4,14 @@
 (**🔖 11 Releases**)
 
 ## v22.5.6 ([2021-10-27](https://github.com/cwtickle/danoniplus/releases/tag/v22.5.6))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v22.5.6/support/v22?style=social)](https://github.com/cwtickle/danoniplus/compare/v22.5.6...support/v22#files_bucket) 
 - 🐞 Reverse時のarrowMotionDataが正しく反映されない問題を修正 ( PR [#1146](https://github.com/cwtickle/danoniplus/pull/1146) ) <- :boom: [**v22.5.4**](Changelog-v22#v2254-2021-10-04)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v22.5.6)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v22.5.5...v22.5.6#files_bucket)
 
 ## v22.5.5 ([2021-10-14](https://github.com/cwtickle/danoniplus/releases/tag/v22.5.5))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v22.5.5/support/v22?style=social)](https://github.com/cwtickle/danoniplus/compare/v22.5.5...support/v22#files_bucket) 
 - 🛠️ 曲中リトライキーの猶予フレームを廃止 ( PR [#1137](https://github.com/cwtickle/danoniplus/pull/1137), Gitter [2021-10-14](https://gitter.im/danonicw/community?at=6167f968fb8ca0572bbf48d6) )
 - 🐞 Display画面から直接開始した場合、プレイ後キーコンフィグ画面に戻るとキーパターンがデータセーブ有効時、Selfにならない問題を修正 ( PR [#1136](https://github.com/cwtickle/danoniplus/pull/1136) ) <- :boom: [**v4.6.0**](Changelog-v4#v460-2019-05-03)
 
@@ -17,6 +19,7 @@
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v22.5.4...v22.5.5#files_bucket)
 
 ## v22.5.4 ([2021-10-04](https://github.com/cwtickle/danoniplus/releases/tag/v22.5.4))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v22.5.4/support/v22?style=social)](https://github.com/cwtickle/danoniplus/compare/v22.5.4...support/v22#files_bucket) 
 - 🐞 矢印データが昇順で無いときに一部矢印が表示されないことがある問題を修正 ( PR [#1134](https://github.com/cwtickle/danoniplus/pull/1134), Gitter [2021-10-03](https://gitter.im/danonicw/community?at=61595d062197144e84443743) ) <- :boom: **initial**
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v22.5.4)
@@ -24,6 +27,7 @@
 
 
 ## v22.5.3 ([2021-09-24](https://github.com/cwtickle/danoniplus/releases/tag/v22.5.3))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v22.5.3/support/v22?style=social)](https://github.com/cwtickle/danoniplus/compare/v22.5.3...support/v22#files_bucket) 
 - 🛠️ 設定画面のショートカットキーについて、ReverseをRキー、Scrollを上下キーに変更 ( PR [#1120](https://github.com/cwtickle/danoniplus/pull/1120), [#1121](https://github.com/cwtickle/danoniplus/pull/1121) )
 - 🐞 Reverseのショートカットキー(Rキー)について、拡張スクロールがある場合でもバックグラウンドで動いてしまう問題を修正 ( PR [#1120](https://github.com/cwtickle/danoniplus/pull/1120) ) <- :boom: [**v19.5.0**](Changelog-v19#v1950-2021-02-09)
 - 🐞 Scroll無効時、Reverseの左キーとラベルボタンの一部が押せない問題を修正 ( PR [#1120](https://github.com/cwtickle/danoniplus/pull/1120) ) <- :boom: [**v10.2.1**](Changelog-v10#v1021-2019-11-20)
@@ -32,6 +36,7 @@
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v22.5.2...v22.5.3#files_bucket)
 
 ## v22.5.2 ([2021-09-17](https://github.com/cwtickle/danoniplus/releases/tag/v22.5.2))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v22.5.2/support/v22?style=social)](https://github.com/cwtickle/danoniplus/compare/v22.5.2...support/v22#files_bucket) 
 - 🛠️ Motion: Boost時の軌道計算方法を見直し ( PR [#1111](https://github.com/cwtickle/danoniplus/pull/1111) )
 - 🐞 フリーズアローを押し直したとき終端の位置がずれる問題を修正 ( PR [#1110](https://github.com/cwtickle/danoniplus/pull/1110) ) <- :boom: **initial**
 - 🐞 フリーズアローを離したとき全体の位置がずれる問題を修正 ( PR [#1110](https://github.com/cwtickle/danoniplus/pull/1110) ) <- :boom: **initial**
@@ -44,6 +49,7 @@
 ---
 
 ## v22.5.1 ([2021-06-13](https://github.com/cwtickle/danoniplus/releases/tag/v22.5.1))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v22.5.1/support/v22?style=social)](https://github.com/cwtickle/danoniplus/compare/v22.5.1...support/v22#files_bucket) 
 - ⭐ サーバ上のデフォルト画像セットの切り替え、設定戻しに対応 ( PR [#1090](https://github.com/cwtickle/danoniplus/pull/1090), [#1092](https://github.com/cwtickle/danoniplus/pull/1092) )
 - ⭐ キャラクタ画像の追加に部分的に対応 ( PR [#1090](https://github.com/cwtickle/danoniplus/pull/1090) )
 - 🛠️ メイン画面以外でキーリピート禁止を緩和 ( PR [#1088](https://github.com/cwtickle/danoniplus/pull/1088) )
@@ -54,6 +60,7 @@
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v22.4.1...v22.5.1#files_bucket)
 
 ## v22.4.1 ([2021-05-16](https://github.com/cwtickle/danoniplus/releases/tag/v22.4.1))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v22.4.1/support/v22?style=social)](https://github.com/cwtickle/danoniplus/compare/v22.4.1...support/v22#files_bucket) 
 - ⭐ 色グループのまとめ変更機能の実装（通常キーのみ） ( PR [#1084](https://github.com/cwtickle/danoniplus/pull/1084) )
 - ⭐ 17keyのシャッフルグループを追加 ( PR [#1084](https://github.com/cwtickle/danoniplus/pull/1084) )
 - 🛠️ シャッフルグループ番号、初期色の一時変更に関するメッセージ記述を画面左下に追加 ( PR [#1084](https://github.com/cwtickle/danoniplus/pull/1084), [#1086](https://github.com/cwtickle/danoniplus/pull/1086) )
@@ -65,6 +72,7 @@
 
 
 ## v22.3.2 ([2021-05-13](https://github.com/cwtickle/danoniplus/releases/tag/v22.3.2))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v22.3.2/support/v22?style=social)](https://github.com/cwtickle/danoniplus/compare/v22.3.2...support/v22#files_bucket) 
 - ⭐ 一時的にシャッフルグループ番号を変更できる機能を実装 ( PR [#1075](https://github.com/cwtickle/danoniplus/pull/1075), [#1079](https://github.com/cwtickle/danoniplus/pull/1079), [#1081](https://github.com/cwtickle/danoniplus/pull/1081) )
 - ⭐ 9A/11ikeyのシャッフルグループを追加 ( PR [#1074](https://github.com/cwtickle/danoniplus/pull/1074) )
 - 🛠️ キーコンフィグ設定、カーソル処理に関するコード見直し ( PR [#1076](https://github.com/cwtickle/danoniplus/pull/1076), [#1077](https://github.com/cwtickle/danoniplus/pull/1077) )
@@ -73,6 +81,7 @@
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v22.2.0...v22.3.2#files_bucket)
 
 ## v22.2.0 ([2021-05-05](https://github.com/cwtickle/danoniplus/releases/tag/v22.2.0))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v22.2.0/support/v22?style=social)](https://github.com/cwtickle/danoniplus/compare/v22.2.0...support/v22#files_bucket) 
 - ⭐ ColorTypeに「Type3」「Type4」を追加 ( PR [#1071](https://github.com/cwtickle/danoniplus/pull/1071) )
 - ⭐ Asym-Mirrorが適用できるように14keyのシャッフルグループを追加 ( PR [#1069](https://github.com/cwtickle/danoniplus/pull/1069) )
 - 🛠️ 一時矢印色変更時に影矢印も色変更するよう見直し ( PR [#1070](https://github.com/cwtickle/danoniplus/pull/1070) )
@@ -87,6 +96,7 @@
 <img src="./wiki/changelog/v22_0005.png" alt="v22_0005" width="75%">
 
 ## v22.1.0 ([2021-05-03](https://github.com/cwtickle/danoniplus/releases/tag/v22.1.0))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v22.1.0/support/v22?style=social)](https://github.com/cwtickle/danoniplus/compare/v22.1.0...support/v22#files_bucket) 
 - ⭐ Shuffle設定において非対称ミラー (Asym-Mirror) を実装 ( PR [#1067](https://github.com/cwtickle/danoniplus/pull/1067) )
 - ⭐ Shuffle設定でシャッフルグループ内の入れ替えのみ可能な設定を追加 ( Issue [#1065](https://github.com/cwtickle/danoniplus/pull/1065), PR [#1066](https://github.com/cwtickle/danoniplus/pull/1066) )
 - 🛠️ シャッフルグループが複数の場合、「Random+」「S-Random+」の表記を統一 ( PR [#1064](https://github.com/cwtickle/danoniplus/pull/1064) )
@@ -95,6 +105,7 @@
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v22.0.0...v22.1.0#files_bucket)
 
 ## v22.0.0 ([2021-04-28](https://github.com/cwtickle/danoniplus/releases/tag/v22.0.0))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v22.0.0/support/v22?style=social)](https://github.com/cwtickle/danoniplus/compare/v22.0.0...support/v22#files_bucket) 
 - ⭐ 通常キーにおいてシャッフルグループの複数指定に対応 ( PR [#1059](https://github.com/cwtickle/danoniplus/pull/1059) )
 - ⭐ 一時的に初期矢印色の割当先を変更できる機能を実装 ( PR [#1060](https://github.com/cwtickle/danoniplus/pull/1060) )
 - ⭐ キーコンフィグ画面内の設定ボタンに対し、オンマウスで説明が出るよう変更 ( PR [#1059](https://github.com/cwtickle/danoniplus/pull/1059) )
