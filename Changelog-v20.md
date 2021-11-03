@@ -7,7 +7,6 @@
 - [更新を終了したバージョンの不具合情報#v20](DeprecatedVersionBugs#v20) を参照
 
 ## v20.5.4 ([2021-05-16](https://github.com/cwtickle/danoniplus/releases/tag/v20.5.4))
-[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v20.5.4/support/v20?style=social)](https://github.com/cwtickle/danoniplus/compare/v20.5.4...support/v20#files_bucket) 
 - 🐞 17key(パターン2)のシャッフルグループ間違いを修正 ( PR [#1084](https://github.com/cwtickle/danoniplus/pull/1084) ) <- :boom: [**v3.1.0**](Changelog-v3#v310-2019-02-26)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v20.5.4)
