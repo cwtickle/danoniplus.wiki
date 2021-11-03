@@ -28,6 +28,7 @@
 ```
 
 #### 補足メッセージ
+- 日本語/英語で表記が異なります。
 ```javascript
 {
     kcDesc: `[{0}:スキップ / {1}:(代替キーのみ)キー無効化]`,
@@ -90,6 +91,7 @@
     Volume: `Volume`,
 
     multi: `x`,
+    frame: `f`,
     percent: `%`,
 }
 ```
@@ -98,7 +100,7 @@
 ```javascript
 {
     sc_speed: `←→`,
-    sc_scroll: `↑/↓`,
+    sc_scroll: `R/↑↓`,
     sc_adjustment: `- +`,
 }
 ```
@@ -114,6 +116,7 @@
 ```
 
 #### 設定画面（速度・密度グラフ、ツール値表示）
+- s_level ~ s_printHeader は日本語/英語で異なる
 ```javascript
 {
     s_speed: `Speed`,
@@ -177,6 +180,7 @@
     'u_Reverse': `Reverse`,
 
     'u_Mirror': `Mirror`,
+    'u_Asym-Mirror': `Asym-Mirror`,
     'u_Random': `Random`,
     'u_Random+': `Random+`,
     'u_S-Random': `S-Random`,
@@ -186,6 +190,7 @@
     'u_Onigiri': `Onigiri`,
     'u_Left': `Left`,
     'u_Right': `Right`,
+    'u_less': `Less`,
 
     'u_Original': `Original`,
     'u_Heavy': `Heavy`,
@@ -216,6 +221,8 @@
     'u_Type0': `Type0`,
     'u_Type1': `Type1`,
     'u_Type2': `Type2`,
+    'u_Type3': `Type3`,
+    'u_Type4': `Type4`,
 
     'u_Group1': `Group1`,
     'u_Group2': `Group2`,
@@ -228,12 +235,15 @@
 {
     ConfigType: `ConfigType`,
     ColorType: `ColorType`,
-    ShuffleGroup: `ShuffleGroup`,
+    ImgType: `ImgType`,
+    ColorGroup: `ColorGr`,
+    ShuffleGroup: `ShuffleGr`,
     KeyPattern: `KeyPattern`,
 }
 ```
 
 #### 判定キャラクタ、パーフェクト演出
+- 判定キャラクタは日本語/英語で異なる
 ```javascript
 {
     j_ii: "(・∀・)ｲｲ!!",
@@ -288,6 +298,13 @@
 
 |Version|変更内容|
 |----|----|
-|[v22.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v22.0.0)|・キーコンフィグ（シャッフルグループ関連）項目を追加|
+|[v24.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v24.0.0)|・各種設定項目にアシストプレイ時の設定名(u_less)を追加|
+|[v23.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v23.3.1)|・ショートカットキー変更に伴い、設定画面（ショートカット表示）の sc_scroll の値を変更|
+|[v23.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.0.0)|・設定画面（ラベル）にフレーム単位を追加|
+|[v22.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v22.5.1)|・キーコンフィグ画面にImgTypeを追加|
+|[v22.4.1](https://github.com/cwtickle/danoniplus/releases/tag/v22.4.1)|・キーコンフィグ画面にColorGroupを追加|
+|[v22.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v22.2.0)|・各種設定項目にType3, Type4(u_Type3, u_Type4)を追加|
+|[v22.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v22.1.0)|・各種設定項目にAsym-Mirror(u_Asym-Mirror)を追加|
+|[v22.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v22.0.0)|・キーコンフィグ画面にShuffleGroupを追加|
 |[v20.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v20.3.1)|・各種設定項目、結果画面（ラベル、略名表示）を追加|
 |[v19.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.3.0)|・初回実装|
