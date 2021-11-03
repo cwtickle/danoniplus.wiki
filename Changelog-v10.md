@@ -14,12 +14,14 @@
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v10.5.3...v10.5.5#files_bucket)
 
 ## v10.5.3 ([2019-12-27](https://github.com/cwtickle/danoniplus/releases/tag/v10.5.3))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v10.5.3/support/v10?style=social)](https://github.com/cwtickle/danoniplus/compare/v10.5.3...support/v10#files_bucket) 
 - 🐞 ライフが0のとき、ライフ値が反映されない問題を修正 ( PR [#573](https://github.com/cwtickle/danoniplus/pull/573), [#576](https://github.com/cwtickle/danoniplus/pull/576) ) <- :boom: [**v10.5.0**](Changelog-v10#v1050-2019-12-13)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v10.5.3)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v10.5.2...v10.5.3#files_bucket)
 
 ## v10.5.2 ([2019-12-22](https://github.com/cwtickle/danoniplus/releases/tag/v10.5.2))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v10.5.2/support/v10?style=social)](https://github.com/cwtickle/danoniplus/compare/v10.5.2...support/v10#files_bucket) 
 - 🐞 結果画面（曲名）のid重複を修正 ( PR [#567](https://github.com/cwtickle/danoniplus/pull/567) ) <- :boom: [**v3.5.0**](Changelog-v3#v350-2019-03-23)
 - 🐞 実装途中の未定義関数により、低速時エラーで止まる問題を修正 ( PR [#570](https://github.com/cwtickle/danoniplus/pull/570) ) <- :boom: [**v10.3.0**](Changelog-v10#v1030-2019-12-01)
 
@@ -27,6 +29,7 @@
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v10.5.1...v10.5.2#files_bucket)
 
 ## v10.5.1 ([2019-12-14](https://github.com/cwtickle/danoniplus/releases/tag/v10.5.1))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v10.5.1/support/v10?style=social)](https://github.com/cwtickle/danoniplus/compare/v10.5.1...support/v10#files_bucket) 
 - 🛠️ fileでも起動可能なようにcrossorigin属性の付加条件を変更 ( PR [#564](https://github.com/cwtickle/danoniplus/pull/564) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v10.5.1)
@@ -35,6 +38,7 @@
 ----
 
 ## v10.5.0 ([2019-12-13](https://github.com/cwtickle/danoniplus/releases/tag/v10.5.0))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v10.5.0/support/v10?style=social)](https://github.com/cwtickle/danoniplus/compare/v10.5.0...support/v10#files_bucket) 
 - 🛠️ ファイル読込関係のコードを整理 ( PR [#560](https://github.com/cwtickle/danoniplus/pull/560) )
 - 🛠️ Localhostアクセス時にフレーム数を表示するように対応 ( PR [#561](https://github.com/cwtickle/danoniplus/pull/561) )
 - 🛠️ リザルト画面のカスタム関数の位置見直し ( PR [#557](https://github.com/cwtickle/danoniplus/pull/557) )
@@ -44,6 +48,7 @@
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v10.4.1...v10.5.0#files_bucket)
 
 ## v10.4.1 ([2019-12-07](https://github.com/cwtickle/danoniplus/releases/tag/v10.4.1))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v10.4.1/support/v10?style=social)](https://github.com/cwtickle/danoniplus/compare/v10.4.1...support/v10#files_bucket) 
 - 🛠️ 重複記述部分のコードを整理 ( PR [#552](https://github.com/cwtickle/danoniplus/pull/552) )
 - 🐞 リザルト用ラベルの指定間違いを修正 ( PR [#553](https://github.com/cwtickle/danoniplus/pull/553) ) <- :boom: [**v10.4.0**](Changelog-v10#v1040-2019-12-07)
 
@@ -51,6 +56,7 @@
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v10.4.0...v10.4.1#files_bucket)
 
 ## v10.4.0 ([2019-12-07](https://github.com/cwtickle/danoniplus/releases/tag/v10.4.0))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v10.4.0/support/v10?style=social)](https://github.com/cwtickle/danoniplus/compare/v10.4.0...support/v10#files_bucket) 
 - ⭐️ 矢印のヒット部分を押したタイミングに応じて変わるように変更 ( PR [#547](https://github.com/cwtickle/danoniplus/pull/547) )
 - ⭐️ 矢印名で指定できる種類を拡張
 （ある程度任意の名前を指定しても、フリーズアローが自動で対応するように変更）( PR [#550](https://github.com/cwtickle/danoniplus/pull/550) )
@@ -61,30 +67,35 @@
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v10.3.0...v10.4.0#files_bucket)
 
 ## v10.3.0 ([2019-12-01](https://github.com/cwtickle/danoniplus/releases/tag/v10.3.0))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v10.3.0/support/v10?style=social)](https://github.com/cwtickle/danoniplus/compare/v10.3.0...support/v10#files_bucket) 
 - 🛠️ 重複記述部分のコードを整理 ( PR [#541](https://github.com/cwtickle/danoniplus/pull/541), [#542](https://github.com/cwtickle/danoniplus/pull/542), [#543](https://github.com/cwtickle/danoniplus/pull/543) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v10.3.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v10.2.4...v10.3.0#files_bucket)
 
 ## v10.2.4 ([2019-11-24](https://github.com/cwtickle/danoniplus/releases/tag/v10.2.4))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v10.2.4/support/v10?style=social)](https://github.com/cwtickle/danoniplus/compare/v10.2.4...support/v10#files_bucket) 
 - 🐞 譜面選択リストの長さ間違いを修正 ( PR [#539](https://github.com/cwtickle/danoniplus/pull/539) ) <- :boom: [**v10.2.1**](Changelog-v10#v1021-2019-11-20)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v10.2.4)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v10.2.3...v10.2.4#files_bucket)
 
 ## v10.2.3 ([2019-11-24](https://github.com/cwtickle/danoniplus/releases/tag/v10.2.3))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v10.2.3/support/v10?style=social)](https://github.com/cwtickle/danoniplus/compare/v10.2.3...support/v10#files_bucket) 
 - 🐞 ぃょぅがギコの画像になっている問題を修正 ( PR [#537](https://github.com/cwtickle/danoniplus/pull/537) ) <- :boom: [**v10.0.0**](Changelog-v10#v1000-2019-11-04)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v10.2.3)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v10.2.2...v10.2.3#files_bucket)
 
 ## v10.2.2 ([2019-11-23](https://github.com/cwtickle/danoniplus/releases/tag/v10.2.2))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v10.2.2/support/v10?style=social)](https://github.com/cwtickle/danoniplus/compare/v10.2.2...support/v10#files_bucket) 
 - 🐞 15A, 15Bkey用のスクロール拡張設定誤りを修正 ( PR [#535](https://github.com/cwtickle/danoniplus/pull/535) ) <- :boom: [**v10.2.1**](Changelog-v10#v1021-2019-11-20)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v10.2.2)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v10.2.1...v10.2.2#files_bucket)
 
 ## v10.2.1 ([2019-11-20](https://github.com/cwtickle/danoniplus/releases/tag/v10.2.1))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v10.2.1/support/v10?style=social)](https://github.com/cwtickle/danoniplus/compare/v10.2.1...support/v10#files_bucket) 
 - ⭐️ スクロール拡張（Cross / Split / Flat 他）に対応 ( PR [#530](https://github.com/cwtickle/danoniplus/pull/530) )
 - ⭐️ スクロール拡張に対応した歌詞表示・背景／マスクモーションを追加 ( PR [#530](https://github.com/cwtickle/danoniplus/pull/530) )
 - 🛠️ 共通定数・旧バージョン互換関数を別ファイルに分離 ( PR [#529](https://github.com/cwtickle/danoniplus/pull/529) )
@@ -96,12 +107,14 @@
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v10.1.1...v10.2.1#files_bucket)
 
 ## v10.1.1 ([2019-11-11](https://github.com/cwtickle/danoniplus/releases/tag/v10.1.1))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v10.1.1/support/v10?style=social)](https://github.com/cwtickle/danoniplus/compare/v10.1.1...support/v10#files_bucket) 
 - 🐞 MacOS, iOS (Safari)においてWeb Audio APIが動作しない問題を修正 ( PR [#527](https://github.com/cwtickle/danoniplus/pull/527) ) <- :boom: **initial**
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v10.1.1)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v10.1.0...v10.1.1#files_bucket)
 
 ## v10.1.0 ([2019-11-10](https://github.com/cwtickle/danoniplus/releases/tag/v10.1.0))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v10.1.0/support/v10?style=social)](https://github.com/cwtickle/danoniplus/compare/v10.1.0...support/v10#files_bucket) 
 - 🛠️ skinTypeがdefault以外の場合、背景オブジェクトを作成するよう変更 ( PR [#524](https://github.com/cwtickle/danoniplus/pull/524) )
 - 🐞 iOS利用時にロードで止まる問題を一部修正 ( PR [#523](https://github.com/cwtickle/danoniplus/pull/523), [#525](https://github.com/cwtickle/danoniplus/pull/525) ) <- :boom: **initial**
 - 🐞 iOS利用時にAppearanceが動作しない問題を修正 ( PR [#523](https://github.com/cwtickle/danoniplus/pull/523) ) <- :boom: **initial**
@@ -110,6 +123,7 @@
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v10.0.0...v10.1.0#files_bucket)
 
 ## v10.0.0 ([2019-11-04](https://github.com/cwtickle/danoniplus/releases/tag/v10.0.0))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v10.0.0/support/v10?style=social)](https://github.com/cwtickle/danoniplus/compare/v10.0.0...support/v10#files_bucket) 
 - ⭐️ スキン機能の実装 ( Issue [#185](https://github.com/cwtickle/danoniplus/pull/185), PR [#514](https://github.com/cwtickle/danoniplus/pull/514), [#515](https://github.com/cwtickle/danoniplus/pull/515), [#516](https://github.com/cwtickle/danoniplus/pull/516), [#520](https://github.com/cwtickle/danoniplus/pull/520) )
 - ⭐️ 背景・マスクに対象拡張子のデータがあれば、自動でpreloadする機能を実装 ( PR [#513](https://github.com/cwtickle/danoniplus/pull/513) )
 - ⭐️ 矢印、アスキーアート画像のファイル名を変更し、mask-imageをjs側へ移動 ( Issue [#507](https://github.com/cwtickle/danoniplus/pull/507), PR [#511](https://github.com/cwtickle/danoniplus/pull/511) )
