@@ -7,12 +7,14 @@
 - [更新を終了したバージョンの不具合情報#v20](DeprecatedVersionBugs#v20) を参照
 
 ## v20.5.4 ([2021-05-16](https://github.com/cwtickle/danoniplus/releases/tag/v20.5.4))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v20.5.4/support/v20?style=social)](https://github.com/cwtickle/danoniplus/compare/v20.5.4...support/v20#files_bucket) 
 - 🐞 17key(パターン2)のシャッフルグループ間違いを修正 ( PR [#1084](https://github.com/cwtickle/danoniplus/pull/1084) ) <- :boom: [**v3.1.0**](Changelog-v3#v310-2019-02-26)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v20.5.4)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v20.5.3...v20.5.4#files_bucket)
 
 ## v20.5.3 ([2021-04-07](https://github.com/cwtickle/danoniplus/releases/tag/v20.5.3))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v20.5.3/support/v20?style=social)](https://github.com/cwtickle/danoniplus/compare/v20.5.3...support/v20#files_bucket) 
 - 🐞 空の矢印データを含む譜面にS-Randomをかけるとフルコン演出が早まる問題を修正
  ( PR [#1044](https://github.com/cwtickle/danoniplus/pull/1044), Gitter [2021-04-06](https://gitter.im/danonicw/community?at=606c808592a3431fd67b1640) ) <- :boom: [**v3.1.0**](Changelog-v3#v310-2019-02-26)
 
@@ -21,12 +23,14 @@
 ----
 
 ## v20.5.2 ([2021-03-09](https://github.com/cwtickle/danoniplus/releases/tag/v20.5.2))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v20.5.2/support/v20?style=social)](https://github.com/cwtickle/danoniplus/compare/v20.5.2...support/v20#files_bucket) 
 - 🐞 グラデーション文字列にdeg/radなどが入っているときに文字が表示されない問題を修正 ( PR [#1014](https://github.com/cwtickle/danoniplus/pull/1014) ) <- :boom: [**v20.5.1**](Changelog-v20#v2051-2021-03-06)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v20.5.2)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v20.5.1...v20.5.2#files_bucket)
 
 ## v20.5.1 ([2021-03-06](https://github.com/cwtickle/danoniplus/releases/tag/v20.5.1))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v20.5.1/support/v20?style=social)](https://github.com/cwtickle/danoniplus/compare/v20.5.1...support/v20#files_bucket) 
 - 🛠️ Base64エンコードした曲データを直接デコードするよう変更 ( PR [#1009](https://github.com/cwtickle/danoniplus/pull/1009) )
 - 🛠️ キーコンフィグ、グラデーション周りのコード整理 ( PR [#1006](https://github.com/cwtickle/danoniplus/pull/1006), [#1007](https://github.com/cwtickle/danoniplus/pull/1007), [#1008](https://github.com/cwtickle/danoniplus/pull/1008) )
 
@@ -34,6 +38,7 @@
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v20.4.0...v20.5.1#files_bucket)
 
 ## v20.4.0 ([2021-02-27](https://github.com/cwtickle/danoniplus/releases/tag/v20.4.0))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v20.4.0/support/v20?style=social)](https://github.com/cwtickle/danoniplus/compare/v20.4.0...support/v20#files_bucket) 
 - ⭐ タイトル画面、ロード画面(iOSのみ)のショートカットキーを追加 ( PR [#1002](https://github.com/cwtickle/danoniplus/pull/1002) )
 - 🛠️ ショートカットキーでキーコンフィグ画面へ移動した場合、0.5秒の待ち時間を設けるよう変更 ( PR [#1002](https://github.com/cwtickle/danoniplus/pull/1002) )
 - 🛠️ clearWindow関数にキーを押した状態の初期化処理、背景再描画処理を統合 ( PR [#1002](https://github.com/cwtickle/danoniplus/pull/1002), [#1003](https://github.com/cwtickle/danoniplus/pull/1003) ) 
@@ -46,6 +51,7 @@
 <img src="./wiki/changelog/v20_0002.png" alt="v20_0002" width="45%">
 
 ## v20.3.1 ([2021-02-24](https://github.com/cwtickle/danoniplus/releases/tag/v20.3.1))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v20.3.1/support/v20?style=social)](https://github.com/cwtickle/danoniplus/compare/v20.3.1...support/v20#files_bucket) 
 - ⭐ 設定名、結果画面用の省略名を置き換える機能を実装 ( PR [#995](https://github.com/cwtickle/danoniplus/pull/995) )
 - 🛠️ 譜面選択リストにあるキー別フィルターボタンのID重複を解消 ( PR [#994](https://github.com/cwtickle/danoniplus/pull/994) )
 - 🛠️ MacOSのキー表示関係、ランク表示部分、その他コード重複部分を見直し ( PR [#994](https://github.com/cwtickle/danoniplus/pull/994), [#996](https://github.com/cwtickle/danoniplus/pull/996), [#998](https://github.com/cwtickle/danoniplus/pull/998), [#1000](https://github.com/cwtickle/danoniplus/pull/1000) )
@@ -60,6 +66,7 @@
 <img src="./wiki/changelog/v20_0004.png" alt="v20_0004" width="75%">
 
 ## v20.2.1 ([2021-02-20](https://github.com/cwtickle/danoniplus/releases/tag/v20.2.1))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v20.2.1/support/v20?style=social)](https://github.com/cwtickle/danoniplus/compare/v20.2.1...support/v20#files_bucket) 
 - 🛠️ KeyConfig画面のTo Settingsボタンの表示部にg_lblNameObjを適用 ( PR [#986](https://github.com/cwtickle/danoniplus/pull/986) )
 - 🛠️ ショートカット表示部分のフォーマット方法を拡張 ( PR [#987](https://github.com/cwtickle/danoniplus/pull/987) )
 - 🛠️ imgタグ生成時においてcrossOrigin属性を付与するよう変更 ( PR [#988](https://github.com/cwtickle/danoniplus/pull/988) )
@@ -69,6 +76,7 @@
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v20.2.0...v20.2.1#files_bucket)
 
 ## v20.2.0 ([2021-02-16](https://github.com/cwtickle/danoniplus/releases/tag/v20.2.0))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v20.2.0/support/v20?style=social)](https://github.com/cwtickle/danoniplus/compare/v20.2.0...support/v20#files_bucket) 
 - ⭐ ボタン・ショートカットキー有効化までのフレーム数設定を実装 ( PR [#982](https://github.com/cwtickle/danoniplus/pull/982) )
 - ⭐ 11ikeyに方向表示が異なるキーパターンを追加 ( PR [#936](https://github.com/cwtickle/danoniplus/pull/936) )
 - 🛠️ キーコンフィグ画面以外の戻るボタンのショートカットキーにShift+Tabを追加割り当て ( PR [#981](https://github.com/cwtickle/danoniplus/pull/981) )
@@ -83,6 +91,7 @@
 <img src="./wiki/changelog/v20_0005.png" alt="v20_0005" width="75%">
 
 ## v20.1.2 ([2021-02-14](https://github.com/cwtickle/danoniplus/releases/tag/v20.1.2))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v20.1.2/support/v20?style=social)](https://github.com/cwtickle/danoniplus/compare/v20.1.2...support/v20#files_bucket) 
 - ⭐ タイトル文字、譜面名のフォントサイズの自動設定方法を改善 ( PR [#975](https://github.com/cwtickle/danoniplus/pull/975) )
 - 🛠️ Adjustment設定のショートカットにテンキーの「+」「-」を追加で割り当て ( PR [#973](https://github.com/cwtickle/danoniplus/pull/973) )
 
@@ -92,6 +101,7 @@
 <img src="./wiki/changelog/v20_0006.png" alt="v20_0006" width="75%">
 
 ## v20.0.0 ([2021-02-12](https://github.com/cwtickle/danoniplus/releases/tag/v20.0.0))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v20.0.0/support/v20?style=social)](https://github.com/cwtickle/danoniplus/compare/v20.0.0...support/v20#files_bucket) 
 - ⭐ ボタン処理を画面移動系とそれ以外に分離 ( PR [#970](https://github.com/cwtickle/danoniplus/pull/970) )
 - ⭐ ボタンの割り込み処理を本体処理より前に挿入できるよう変更 ( PR [#970](https://github.com/cwtickle/danoniplus/pull/970) )
 - ⭐ 右クリック操作の無いボタンに対して処理を追加できるように変更 ( PR [#970](https://github.com/cwtickle/danoniplus/pull/970) )
