@@ -4,12 +4,14 @@
 (**🔖 3 Releases**)
 
 ## v24.0.2 ([2021-10-30](https://github.com/cwtickle/danoniplus/releases/tag/v24.0.2))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.0.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.0.2...master#files_bucket) 
 - 🐞 Firefox時、警告ウィンドウの高さが最小化される問題を修正 ( PR [#1149](https://github.com/cwtickle/danoniplus/pull/1149) ) <- :boom: [**v24.0.0**](Changelog-v24#v2400-2021-10-24)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.0.2)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.0.1...v24.0.2#files_bucket)
 
 ## v24.0.1 ([2021-10-27](https://github.com/cwtickle/danoniplus/releases/tag/v24.0.1))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.0.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.0.1...master#files_bucket) 
 - 🛠️ 速度変化・色変化・矢印モーションデータのソート部分のコード見直し ( PR [#1147](https://github.com/cwtickle/danoniplus/pull/1147) )
 - 🐞 Reverse時のarrowMotionDataが正しく反映されない問題を修正 ( PR [#1146](https://github.com/cwtickle/danoniplus/pull/1146) ) <- :boom: [**v23.4.1**](Changelog-v23#v2341-2021-10-04)
 
@@ -17,6 +19,7 @@
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.0.0...v24.0.1#files_bucket)
 
 ## v24.0.0 ([2021-10-24](https://github.com/cwtickle/danoniplus/releases/tag/v24.0.0))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.0.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.0.0...master#files_bucket) 
 - ⭐ 各種メッセージの日本語・英語の切り替え機能を追加 ( PR [#1144](https://github.com/cwtickle/danoniplus/pull/1144) )
 - ⭐ プレイ画面の譜面名にシャッフル名称を追加 ( PR [#1141](https://github.com/cwtickle/danoniplus/pull/1141) )
 - ⭐ 他キー移動時でも該当の拡張スクロールがあれば設定を引き継ぐよう変更 ( PR [#1142](https://github.com/cwtickle/danoniplus/pull/1142) )
