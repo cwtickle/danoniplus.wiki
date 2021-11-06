@@ -16,7 +16,7 @@
 - PLAYボタンを押すとゲームがスタートします。  
 譜面のタイミングがずれるときは、Adjustmentの設定を上下させてみてください。
 
-![11game-setting1](./wiki/11game-setting1-1_v10.png)
+<img src="./wiki/11game-setting1-1_v24.png" width="60%">
 
 ### Difficulty (譜面)
 譜面が複数あれば、変更することができます。  
@@ -137,7 +137,7 @@ High score is not saved if you start from the middle.)
 (Set the in-game volume.)
 
 ## Display Settings / 画面の見え方
-![12game-setting2](./wiki/12game-setting2-1_v10.png)
+<img src="./wiki/12game-setting2-1_v24.png" width="60%">
 
 ### Display (オブジェクト等の表示／非表示)
 プレイ画面上に存在するものの表示／非表示を切り替えます。  
