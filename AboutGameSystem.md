@@ -16,7 +16,7 @@
 - PLAYボタンを押すとゲームがスタートします。  
 譜面のタイミングがずれるときは、Adjustmentの設定を上下させてみてください。
 
-<img src="./wiki/11game-setting1-1_v24.png" width="60%">
+<img src="./wiki/11game-setting1-1_v24.png" width="90%">
 
 ### Difficulty (譜面)
 譜面が複数あれば、変更することができます。  
@@ -137,7 +137,7 @@ High score is not saved if you start from the middle.)
 (Set the in-game volume.)
 
 ## Display Settings / 画面の見え方
-<img src="./wiki/12game-setting2-1_v24.png" width="60%">
+<img src="./wiki/12game-setting2-1_v24.png" width="70%">
 
 ### Display (オブジェクト等の表示／非表示)
 プレイ画面上に存在するものの表示／非表示を切り替えます。  
@@ -247,4 +247,4 @@ However, the key config and high score will not be saved because it is not a reg
 The final judgment, rank, high score diffs, fast and slow values are displayed on the screen.
 You can post to Twitter by pressing the "Tweet" button.)
 
-<img src="./wiki/41game-resultView1_v24.png" width="60%">
+<img src="./wiki/41game-resultView1_v24.png" width="70%">
