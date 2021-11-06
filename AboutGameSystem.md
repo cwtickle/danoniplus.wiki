@@ -14,7 +14,9 @@
 (You can change the charts (Difficulty) and the speed of the sequences.
  In DanOni, we call the sequences "arrows".)  
 - PLAYボタンを押すとゲームがスタートします。  
-譜面のタイミングがずれるときは、Adjustmentの設定を上下させてみてください。
+譜面のタイミングがずれるときは、Adjustmentの設定を上下させてみてください。  
+(Press the PLAY button to start the game.  
+If the timing of the score shifts, try moving the Adjustment setting up or down.)
 
 <img src="./wiki/11game-setting1-1_v24.png" width="90%">
 
