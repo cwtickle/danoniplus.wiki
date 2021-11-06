@@ -106,6 +106,7 @@ The amount of recovery and damage is fixed regardless of the number of sequences
 |Heavy|Originalよりも回復量が小さく、ダメージが大きい設定です。<br>(The amount of recovery is smaller than "Original", and the damage is large.)|
 |NoRecovery|ゲージが最初からMAXの状態で開始しますが、回復しません。<br>(The gauge starts from the beginning in the state of MAX but does not recover.)|
 |SuddenDeath|1ミス(ウワァン/イクナイ)で終了するモードです。<br>(It is a mode to end with 1 mistake.)|
+|Practice|ゲージの変動が無い練習用モードです。<br>(This is a practice mode with no gauge fluctuation.)|
 
 ■ ノルマ制ゲージ（回復・ダメージ変動） / Norm Mode
 - プレイ終了時、ライフゲージがノルマに達している必要があります。  
