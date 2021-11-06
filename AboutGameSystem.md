@@ -244,7 +244,7 @@ However, the key config and high score will not be saved because it is not a reg
 最終的な判定やランク、ハイスコア差分やFast/Slowが画面に表示されます。  
 「Tweet」ボタンを押すことでTwitterへ投稿が可能です。  
 (When the game is over, the screen shifts to the result screen.
-The final judgment, rank, high score diffs, Fast and slow values are displayed on the screen.
+The final judgment, rank, high score diffs, fast and slow values are displayed on the screen.
 You can post to Twitter by pressing the "Tweet" button.)
 
 <img src="./wiki/41game-resultView1_v24.png" width="60%">
