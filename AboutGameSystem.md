@@ -182,8 +182,7 @@ High score is not saved if you start from the middle.)
 (Set the transparency of the judgment character, the number of combos, Fast and Slow, and the border line display of "Hidden+" and "Sudden+".)
 
 ## KeyConfig / キーコンフィグ（矢印に対応するキーの割り当て）
-- 画面が表示されている間に対応するキーを押すことで、割り当てるキーを変えることができます。  
-変更されたキーは「黄色」で表示されます。  
+- 画面が表示されている間に対応するキーを押すことで、割り当てるキーを変えることができます。変更されたキーは「黄色」で表示されます。  
 - また、設定画面で「Data Save」を「ON」にしていれば、  
 次回以降、設定したキーコンフィグをパターンとして丸ごと保存します。  
 保存したキーは青色で表示されます。  
