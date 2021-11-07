@@ -148,12 +148,12 @@ High score is not saved if you start from the middle.)
 
 |種類|内容|
 |----|----|
-|StepZone|ステップゾーンの表示<br>(Step zone)|
-|Judgment|判定キャラクタ・コンボの表示<br>(Judgment character and combo)|
+|StepZone|ステップゾーンの表示<br>(Display step zone)|
+|Judgment|判定キャラクタ・コンボの表示<br>(Display judgment character and combo)|
 |FastSlow|Fast/Slow表示<br>(Displays the number of difference frames by determining whether the timing of pressing is early or late)|
-|LifeGauge|ライフゲージの表示<br>(Life gauge)|
-|Score|現時点の判定数を表示<br>(Display the current judgment count)|
-|MusicInfo|音楽情報（現状は時間表示のみ）<br>(Music information (currently time display only))|
+|LifeGauge|ライフゲージの表示<br>(Display life gauge)|
+|Score|現時点の判定数を表示<br>(Display the current number of judgments)|
+|MusicInfo|楽曲情報、時間表記の表示<br>(Display the music credits and current time)|
 |FilterLine|Hidden+, Sudden+使用時のフィルターの境界線表示<br>(Filter border display when using "Hidden+" or "Sudden+")|
 |Speed|途中変速、個別加速の有効化<br>(Enable mid-shift and individual acceleration)|
 |Color|色変化の有効化<br>(Enable color change)|
