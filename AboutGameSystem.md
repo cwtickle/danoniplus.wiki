@@ -181,7 +181,7 @@ High score is not saved if you start from the middle.)
 判定キャラクタ、コンボ数、Fast/Slow、Hidden+/Sudden+の境界線表示の透明度を設定します。  
 (Set the transparency of the judgment character, the number of combos, Fast and Slow, and the border line display of "Hidden+" and "Sudden+".)
 
-## Keyconfig / キーコンフィグ（矢印に対応するキーの割り当て）
+## KeyConfig / キーコンフィグ（矢印に対応するキーの割り当て）
 - 画面が表示されている間に対応するキーを押すことで、割り当てるキーを変えることができます。  
 変更されたキーは「黄色」で表示されます。  
 - また、設定画面で「Data Save」を「ON」にしていれば、  
@@ -216,7 +216,7 @@ In this case, you can change it by setting "ConfigType" on the top left to "Repl
 "Previous key configuration pattern" → "pattern 1" (→ "pattern 2" → ...)
 It changes in order of.)
 
-#### 別キーモード (TransKey Mode)
+#### 別キーモード (Another Key Mode)
 キーによっては、形状の似ている別のキーで遊ぶことができます。  
 ただし、正規の譜面では無い遊び方のため、キーコンフィグやハイスコアは保存されません。  
 (Depending on the key, you can play with another key that has a similar shape.  
@@ -231,16 +231,16 @@ However, the key config and high score will not be saved because it is not a reg
 ※ゲームによって、表示の仕方が異なる場合があります。  
 (The game starts after "Ready?".)
 
-![31game-main1](./wiki/31game-main1.png)
+<img src="./wiki/31game-main1.png" width="70%">
 
 タイミング良くキーボードを押すと(・∀・)ｲｲ!!や(ﾟ∀ﾟ)ｷﾀｰ!!となり、ライフが上がります。  
 一方、タイミングを外すと(´・ω・\`)ｼｮﾎﾞｰﾝ、(\`Д´)ｳﾜｧﾝ、(・A・)ｲｸﾅｲとなり、ライフが下がります。  
 ゲーム終了までにライフゲージのライフが残っているか、ノルマ以上であればゲームクリアです。  
 (When you press the keyboard with good timing (・∀・)ｲｲ!! (ﾟ∀ﾟ)ｷﾀｰ!! and life will go up. On the other hand, if you remove the timing (´・ω・\`)ｼｮﾎﾞｰﾝ, (`Д´)ｳﾜｧﾝ, (・A・)ｲｸﾅｲ will be, life falls. If the life of the life gauge remains by the end of the game or it is over the quota, the game is cleared.)  
 
-![howtoplay2](./wiki/howtoplay2.png)
+<img src="./wiki/howtoplay2.png" width="70%">
 
-![32game-main2](./wiki/32game-main2.png)
+<img src="./wiki/32game-main2.png" width="70%">
 
 ## Result / 結果画面
 - ゲームが終わると、結果画面へ移行します。  
