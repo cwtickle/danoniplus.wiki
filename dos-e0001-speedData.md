@@ -25,6 +25,7 @@
 
 ### 関連項目
 - [displayUse](dos-h0057-displayUse) [:pencil:](dos-h0035-displayUse/_edit) Display項目の利用有無
+- [速度変化仕様](SpeedChange) [:pencil:](SpeedChange/_edit)  
 
 ### 更新履歴
 
