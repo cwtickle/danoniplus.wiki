@@ -10,10 +10,11 @@
 - アシストプレイ時の設定名を変更できる機能を追加
 
 ### 💡 Feature Updates
-- [**v24.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v24.0.0)
+- [v24.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v24.1.0) / [**v24.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v24.0.0)
 
 ## 📔 Documentation
 - [ゲーム画面の説明](AboutGameSystem)
+- [オブジェクト一覧](ObjectReferenceIndex) ( [makeWarningWindow](fnc-c0013-makeWarningWindow) )
 
 ## ⭐ v23 ([Changelog](Changelog-v23))
 - Adjustmentを**0.1フレーム単位で設定**できる機能を追加
