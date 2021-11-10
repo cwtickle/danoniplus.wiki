@@ -33,8 +33,8 @@ imgフォルダ以下の画像の変更は適用されません。
 
 |引数|型|デフォルト|用途|
 |----|----|----|----|
-|resetFlg|boolean|false|メッセージをリセットするかどうかのフラグ (false:リセットしない / true:リセットする)|
-|backBtnUse|boolean|false|警告ウィンドウ表示時にBackボタンを表示するか設定 (false:表示しない / true:表示する)|
+|resetFlg|boolean|false|メッセージをリセットするかどうかのフラグ<br>(false:リセットしない / true:リセットする)|
+|backBtnUse|boolean|false|警告ウィンドウ表示時にBackボタンを表示するか設定<br>(false:表示しない / true:表示する)|
 
 ### 返却値
 - なし
