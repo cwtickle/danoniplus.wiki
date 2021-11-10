@@ -3,6 +3,19 @@
 | **v24** | [**v23 ->**](Changelog-v23)  
 (**🔖 3 Releases**)
 
+## v24.1.0 ([2021-11-10](https://github.com/cwtickle/danoniplus/releases/tag/v24.1.0))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.1.0...master#files_bucket) 
+- 🛠️ 音楽ファイルが無いとき、Backボタンで復帰できるように変更 ( PR [#1151](https://github.com/cwtickle/danoniplus/pull/1151) )
+- 🛠️ musicUrlが未指定で強制スタートした場合、nosound.mp3を見るように変更 ( PR [#1151](https://github.com/cwtickle/danoniplus/pull/1151) ) 
+- 🛠️ デフォルト音源利用時、無音であることをプレイ画面で表示するよう変更 ( PR [#1152](https://github.com/cwtickle/danoniplus/pull/1152) ) 
+- 🛠️ 判定キャラクタ位置（X座標）とコンボ位置の間を少し広げるよう変更 ( PR [#1153](https://github.com/cwtickle/danoniplus/pull/1153) ) 
+- 🛠️ 英語時の判定名を大文字のみから小文字混じりに変更 ( PR [#1153](https://github.com/cwtickle/danoniplus/pull/1153) ) 
+- 🛠️ 共通系部分のコード見直し ( PR [#1151](https://github.com/cwtickle/danoniplus/pull/1151), [#1154](https://github.com/cwtickle/danoniplus/pull/1154), [#1155](https://github.com/cwtickle/danoniplus/pull/1155) ) 
+- 🐞 musicUrlが未指定の場合にタイトル画面で止まることがある問題を修正 ( PR [#1151](https://github.com/cwtickle/danoniplus/pull/1151) ) <- :boom: [**v23.0.0**](Changelog-v23#v2300-2021-09-04)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.1.0)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.0.2...v24.1.0#files_bucket)
+
 ## v24.0.2 ([2021-10-30](https://github.com/cwtickle/danoniplus/releases/tag/v24.0.2))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.0.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.0.2...master#files_bucket) 
 - 🐞 Firefox時、警告ウィンドウの高さが最小化される問題を修正 ( PR [#1149](https://github.com/cwtickle/danoniplus/pull/1149) ) <- :boom: [**v24.0.0**](Changelog-v24#v2400-2021-10-24)
