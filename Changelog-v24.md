@@ -1,7 +1,7 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
 
 | **v24** | [**v23 ->**](Changelog-v23)  
-(**🔖 3 Releases**)
+(**🔖 4 Releases**)
 
 ## v24.1.0 ([2021-11-10](https://github.com/cwtickle/danoniplus/releases/tag/v24.1.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.1.0...master#files_bucket) 
