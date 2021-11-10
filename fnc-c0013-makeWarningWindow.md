@@ -26,7 +26,15 @@ imgフォルダ以下の画像の変更は適用されません。
 |引数|型|必須|指定内容|
 |----|----|----|----|
 |_text|string|*|メッセージウィンドウに追記するテキスト|
-|_resetFlg|boolean||メッセージをリセットするかどうかのフラグ (false:リセットしない / true:リセットする)|
+|----|object||※下記のオブジェクト引数を参照|
+
+### オブジェクト引数
+- オブジェクト引数は全て任意。指定が無い場合はデフォルト値が採用される。
+
+|引数|型|デフォルト|用途|
+|----|----|----|----|
+|resetFlg|boolean|false|メッセージをリセットするかどうかのフラグ (false:リセットしない / true:リセットする)|
+|backBtnUse|boolean|false|警告ウィンドウ表示時にBackボタンを表示するか設定 (false:表示しない / true:表示する)|
 
 ### 返却値
 - なし
@@ -62,6 +70,7 @@ if (location.href.match(/^file/)) {
 
 |Version|変更内容|
 |----|----|
+|[v24.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v24.1.0)|・引数`resetFlg`をオブジェクト引数に追加<br>・オブジェクト引数に`backBtnUse`を追加|
 |[v21.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.2.0)|・引数`resetFlg`を追加|
 |[v16.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v16.1.0)|・makeInfoWindow関数との共通部をsetWindowStyle関数へ切り出し|
 |[v1.0.0<br>(v0.59.x)](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|・初回実装|
