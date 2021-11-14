@@ -12,7 +12,7 @@ ver21.2.0以降は基本保持される仕様に変更された。
 - メッセージがすでに `g_errMsgObj`の画面別プロパティに存在する場合は、二重登録しない仕組み。
 - 第二引数の`resetFlg`を`true`にした場合、この画面別プロパティがクリアされる。（デフォルトは`false`）
 - メッセージ枠の縦の長さは、(メッセージ内の`<br>`タグの数＋`g_errMsgObj`の画面別プロパティの配列長 -１)×21px で決まる。  
-v24以降は、range.getClientRects()が使える場合はそちらを優先する。  
+v24以降は、[range.getClientRects()](https://developer.mozilla.org/en-US/docs/Web/API/Range/getClientRects) が使える場合はそちらを優先する。  
 ここで算出された数値が150pxを超える場合は、縦スクロール付きのメッセージ枠になる。
 
 #### 警告メッセージ格納イメージ
