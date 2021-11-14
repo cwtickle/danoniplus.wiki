@@ -18,7 +18,6 @@
 
 ### 関数の依存関係
 - makeInfoWindow
-  - getTitleDivLabel
   - setWindowStyle
 
 ### 使用例
