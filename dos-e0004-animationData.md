@@ -46,15 +46,17 @@ back_data, mask_dataはメイン画面用のため、譜面別にデータを持
 メイン(リバース)は未指定の場合、メイン(通常)のものが採用されます。  
 メイン(Cross, Split 他)についても同様です。  
 
-|画面|背景用モーション|マスク用モーション|
-|----|----|----|
-|タイトル|backtitle_data|masktitle_data|
-|メイン(通常)|back_data, <br>back2_data, <br>...|mask_data, <br>mask2_data, <br>...|
-|メイン(リバース)|backRev_data, <br>backRev2_data, <br>...|maskRev_data, <br>maskRev2_data, <br>...|
-|メイン(Cross, Split 他)|backAlt_data, <br>backAlt2_data, <br>...|maskAlt_data, <br>maskAlt2_data, <br>...|
-|リザルト(クリア時)|backresult_data<br>backresult2_data<br>...|maskresult_data<br>maskresult2_data<br>...|
-|リザルト(途中終了時)|backfailedS_data<br>backfailedS2_data<br>...|maskfailedS_data<br>maskfailedS2_data<br>...|
-|リザルト(ノルマ失敗時)|backfailedB_data<br>backfailedB2_data<br>...|maskfailedB_data<br>maskfailedB2_data<br>...|
+ver24.2.0以降は背景・マスクモーションについて日本語・英語で言語を切り替えた際に表示を変えることができます。
+
+|画面|背景モーション<br>(言語未指定)|マスクモーション<br>(言語未指定)|マスクモーション<br>(英語)|
+|----|----|----|----|
+|タイトル|backtitle_data|masktitle_data|masktitle**En**_data|
+|メイン(通常)|back_data, <br>back2_data, <br>...|mask_data, <br>mask2_data, <br>...|mask**En**_data, <br>mask**En**2_data, <br>...|
+|メイン(リバース)|backRev_data, <br>backRev2_data, <br>...|maskRev_data, <br>maskRev2_data, <br>...|maskRev**En**_data, <br>maskRev**En**2_data, <br>...|
+|メイン(Cross, Split 他)|backAlt_data, <br>backAlt2_data, <br>...|maskAlt_data, <br>maskAlt2_data, <br>...|maskAlt**En**_data, <br>maskAlt**En**2_data, <br>...|
+|リザルト(クリア時)|backresult_data<br>backresult2_data<br>...|maskresult_data<br>maskresult2_data<br>...|maskresult**En**_data<br>maskresult**En**2_data<br>...|
+|リザルト(途中終了時)|backfailedS_data<br>backfailedS2_data<br>...|maskfailedS_data<br>maskfailedS2_data<br>...|maskfailedS**En**_data<br>maskfailedS**En**2_data<br>...|
+|リザルト(ノルマ失敗時)|backfailedB_data<br>backfailedB2_data<br>...|maskfailedB_data<br>maskfailedB**En**2_data<br>...|maskfailedB_data<br>maskfailedB**En**2_data<br>...|
 
 1行1セット。他と異なり、改行区切りです。  
 それぞれはカンマ区切りで、最初の2つ以外は省略が可能です。  
@@ -144,6 +146,7 @@ back_data, mask_dataはメイン画面用のため、譜面別にデータを持
 
 |Version|変更内容|
 |----|----|
+|[v24.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v24.2.0)|・背景、マスクモーションの多言語対応|
 |[v18.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.4.0)|・&lt;span&gt;タグ版のDisplayにおいてHTMLタグが使えるように変更|
 |[v15.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.0)|・フレーム数、深度において数式記法に対応|
 |[v10.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v10.2.1)|・スクロール拡張設定用背景・マスクモーション<br>(backAlt_data, maskAlt_data)の実装|
