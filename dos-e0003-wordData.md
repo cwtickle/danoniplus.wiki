@@ -25,9 +25,9 @@ Cross, Split 他についてはScrollが`---`以外が指定された場合（�
 
 |画面|歌詞表示<br>(言語未指定)|歌詞表示<br>(日本語)|歌詞表示<br>(英語)|
 |----|----|----|----|
-|メイン(通常)|word_data, <br>word2_data, <br>...|wordJa_data, <br>wordJa2_data, <br>...|wordEn_data, <br>wordEn2_data, <br>...|
-|メイン(リバース)|wordRev_data, <br>wordRev2_data, <br>...|wordRevJa_data, <br>wordRevJa2_data, <br>...|wordRevEn_data, <br>wordRevEn2_data, <br>...|
-|メイン(Cross, Split 他)|wordAlt_data, <br>wordAlt2_data, <br>...|wordAltJa_data, <br>wordAltJa2_data, <br>...|wordAltEn_data, <br>wordAltEn2_data, <br>...|
+|メイン(通常)|word_data, <br>word2_data, <br>...|word**Ja**_data, <br>word**Ja**2_data, <br>...|word**En**_data, <br>word**En**2_data, <br>...|
+|メイン(リバース)|wordRev_data, <br>wordRev2_data, <br>...|wordRev**Ja**_data, <br>wordRev**Ja**2_data, <br>...|wordRev**En**_data, <br>wordRev**En**2_data, <br>...|
+|メイン(Cross, Split 他)|wordAlt_data, <br>wordAlt2_data, <br>...|wordAlt**Ja**_data, <br>wordAlt**Ja**2_data, <br>...|wordAlt**En**_data, <br>wordAlt**En**2_data, <br>...|
 
 例えば 2譜面目リバース時については以下の順で適用されます。
 
