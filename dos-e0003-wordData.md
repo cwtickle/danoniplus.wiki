@@ -23,11 +23,11 @@ ParaFla版と比較して、フェードイン・アウトなどの機能が追�
 リバース用はReverse専用です。指定が無ければ、通常のものが使用されます。  
 Cross, Split 他についてはScrollが`---`以外が指定された場合（通常、ステップゾーンが上下両方にある場合）のものです。
 
-|画面|歌詞表示|
-|----|----|
-|メイン(通常)|word_data, <br>word2_data, <br>...|
-|メイン(リバース)|wordRev_data, <br>wordRev2_data, <br>...|
-|メイン(Cross, Split 他)|wordAlt_data, <br>wordAlt2_data, <br>...|
+|画面|歌詞表示<br>(言語未指定)|歌詞表示<br>(日本語)|歌詞表示<br>(英語)|
+|----|----|----|----|
+|メイン(通常)|word_data, <br>word2_data, <br>...|wordJa_data, <br>wordJa2_data, <br>...|wordEn_data, <br>wordEn2_data, <br>...|
+|メイン(リバース)|wordRev_data, <br>wordRev2_data, <br>...|wordRevJa_data, <br>wordRevJa2_data, <br>...|wordRevEn_data, <br>wordRevEn2_data, <br>...|
+|メイン(Cross, Split 他)|wordAlt_data, <br>wordAlt2_data, <br>...|wordAltJa_data, <br>wordAltJa2_data, <br>...|wordAltEn_data, <br>wordAltEn2_data, <br>...|
 
 例えば 2譜面目リバース時については以下の順で適用されます。
 
@@ -80,6 +80,7 @@ Cross, Split 他についてはScrollが`---`以外が指定された場合（�
 
 |Version|変更内容|
 |----|----|
+|[v24.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v24.2.0)|・歌詞表示の多言語対応|
 |[v15.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.5.0)|・歌詞表示のフォントサイズ変更に対応|
 |[v15.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.3.0)|・Reverse時に条件付きで歌詞を上下逆の位置に表示するよう変更|
 |[v15.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.0)|・フレーム数、深度において数式記法に対応|
