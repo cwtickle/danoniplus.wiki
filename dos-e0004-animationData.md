@@ -56,7 +56,7 @@ ver24.2.0以降は背景・マスクモーションについて日本語・英�
 |メイン(Cross, Split 他)|backAlt_data, <br>backAlt2_data, <br>...|maskAlt_data, <br>maskAlt2_data, <br>...|maskAlt**En**_data, <br>maskAlt**En**2_data, <br>...|
 |リザルト(クリア時)|backresult_data<br>backresult2_data<br>...|maskresult_data<br>maskresult2_data<br>...|maskresult**En**_data<br>maskresult**En**2_data<br>...|
 |リザルト(途中終了時)|backfailedS_data<br>backfailedS2_data<br>...|maskfailedS_data<br>maskfailedS2_data<br>...|maskfailedS**En**_data<br>maskfailedS**En**2_data<br>...|
-|リザルト(ノルマ失敗時)|backfailedB_data<br>backfailedB2_data<br>...|maskfailedB_data<br>maskfailedB**En**2_data<br>...|maskfailedB_data<br>maskfailedB**En**2_data<br>...|
+|リザルト(ノルマ失敗時)|backfailedB_data<br>backfailedB2_data<br>...|maskfailedB_data<br>maskfailedB2_data<br>...|maskfailedB**En**_data<br>maskfailedB**En**2_data<br>...|
 
 1行1セット。他と異なり、改行区切りです。  
 それぞれはカンマ区切りで、最初の2つ以外は省略が可能です。  
