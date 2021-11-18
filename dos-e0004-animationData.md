@@ -70,10 +70,14 @@ ver24.2.0以降は背景・マスクモーションについて日本語・英�
 
 |適用順|適用モーション|意味|
 |----|----|----|
-|1|backfailedB2_data|リザルト(ノルマ失敗時)の２譜面目|
-|2|backfailedB_data|リザルト(ノルマ失敗時)の１譜面目|
-|3|backresult2_data|リザルト(クリア時)の２譜面目|
-|4|backresult_data|リザルト(クリア時)の１譜面目|
+|1|backfailedBJa2_data / backfailedBEn2_data|リザルト(ノルマ失敗時)の２譜面目 ※言語指定あり|
+|2|backfailedBJa_data / backfailedBEn_data|リザルト(ノルマ失敗時)の１譜面目 ※言語指定あり|
+|3|backfailedB2_data|リザルト(ノルマ失敗時)の２譜面目|
+|4|backfailedB_data|リザルト(ノルマ失敗時)の１譜面目|
+|5|backresultJa2_data / backresultEn2_data|リザルト(クリア時)の２譜面目 ※言語指定あり|
+|6|backresultJa_data / backresultEn_data|リザルト(クリア時)の１譜面目 ※言語指定あり|
+|7|backresult2_data|リザルト(クリア時)の２譜面目|
+|8|backresult_data|リザルト(クリア時)の１譜面目|
 
 ### &lt;img&gt;タグ版
 
