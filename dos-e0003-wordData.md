@@ -33,10 +33,14 @@ Cross, Split 他についてはScrollが`---`以外が指定された場合（�
 
 |適用順|適用モーション|意味|
 |----|----|----|
-|1|wordRev2_data|歌詞表示(リバース時)の２譜面目|
-|2|wordRev_data|歌詞表示(リバース時)の１譜面目|
-|3|word2_data|歌詞表示(通常時)の２譜面目|
-|4|word_data|歌詞表示(通常時)の１譜面目|
+|1|wordRevJa2_data / wordRevEn2_data|歌詞表示(リバース時)の２譜面目 ※言語指定あり|
+|2|wordRevJa_data / wordRevEn_data|歌詞表示(リバース時)の１譜面目 ※言語指定あり|
+|3|wordRev2_data|歌詞表示(リバース時)の２譜面目|
+|4|wordRev_data|歌詞表示(リバース時)の１譜面目|
+|5|wordJa2_data / wordEn2_data|歌詞表示(通常時)の２譜面目 ※言語指定あり|
+|6|wordJa_data / wordEn_data|歌詞表示(通常時)の１譜面目 ※言語指定あり|
+|7|word2_data|歌詞表示(通常時)の２譜面目|
+|8|word_data|歌詞表示(通常時)の１譜面目|
 
 ### 通常表記
 
