@@ -15,6 +15,11 @@
 htmlタグも使えますが、シングルクォートなどの特殊文字は[譜面データ中の特殊文字の取り扱い](SpecialCharacters)に従って置き換えてください。  
 なお、区切り文字の関係でダブルクォートは必須ではありません。
 
+#### 言語別の設定
+ver24.2.1以降より、言語別に設定できるようになりました。  
+日本語指定の場合は`commentValJa`, 英語指定の場合は`commentValEn`で行います。  
+使い方は `commentVal` と同じです。
+
 ### 関連項目
 - [commentAutoBr](dos-h0067-commentAutoBr) [:pencil:](dos-h0067-commentAutoBr/_edit) コメント表示時に改行タグを自動挿入する設定
 - [commentExternal](dos-h0068-commentExternal) [:pencil:](dos-h0068-commentExternal/_edit) コメントを本体の外部に置く設定
@@ -24,4 +29,5 @@ htmlタグも使えますが、シングルクォートなどの特殊文字は[
 
 |Version|変更内容|
 |----|----|
-|[v15.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.2.0)|初回実装|
+|[v24.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v24.2.1)|・言語別の設定に対応|
+|[v15.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.2.0)|・初回実装|
