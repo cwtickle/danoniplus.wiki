@@ -84,7 +84,7 @@ Cross, Split 他についてはScrollが`---`以外が指定された場合（�
 
 |Version|変更内容|
 |----|----|
-|[v24.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v24.2.0)|・歌詞表示の多言語対応|
+|[v24.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v24.2.1)|・歌詞表示の多言語対応|
 |[v15.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.5.0)|・歌詞表示のフォントサイズ変更に対応|
 |[v15.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.3.0)|・Reverse時に条件付きで歌詞を上下逆の位置に表示するよう変更|
 |[v15.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.0)|・フレーム数、深度において数式記法に対応|
