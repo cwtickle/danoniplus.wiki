@@ -1,7 +1,16 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
 
 | **v24** | [**v23 ->**](Changelog-v23)  
-(**🔖 4 Releases**)
+(**🔖 5 Releases**)
+
+## v24.2.1 ([2021-11-19](https://github.com/cwtickle/danoniplus/releases/tag/v24.2.1))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.2.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.2.1...master#files_bucket) 
+- ⭐ 歌詞表示、背景・マスクモーションについて多言語表示に対応 ( PR [#1157](https://github.com/cwtickle/danoniplus/pull/1157), [#1158](https://github.com/cwtickle/danoniplus/pull/1158) )
+- ⭐ コメント文の多言語表示に対応 ( PR [#1161](https://github.com/cwtickle/danoniplus/pull/1161) )
+- ⭐ playbackRate使用時に小数フレーム値が考慮されるよう変更 ( PR [#1159](https://github.com/cwtickle/danoniplus/pull/1159) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.2.1)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.1.0...v24.2.1#files_bucket)
 
 ## v24.1.0 ([2021-11-10](https://github.com/cwtickle/danoniplus/releases/tag/v24.1.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.1.0...master#files_bucket) 
