@@ -26,9 +26,9 @@ pos<b>11</b>_<b>0</b>
 |transKeyX_Y|別キーモードの設定|指定されたキーパターンが別キーのものである場合にそのキーの名前を指定。<u>同一キーの場合は指定しない。</u><br>指定した場合、結果画面にてここで指定したキーが補足情報として表示される。<br>また、別キーモードでプレイ中はハイスコアやキーコンフィグ等の保存対象外となる。|
 |keyRetryX_Y|リトライキー|プレイ中ショートカットで、リトライが行えるキーのキーコードを指定。<br>デフォルトは8(BackSpace)。|
 |keyTitleBackX_Y|タイトルバックキー|プレイ中ショートカットで、タイトルバックが行えるキーのキーコードを指定。<br>デフォルトは46(Delete)。|
-|scrollNameX|スクロール拡張名|スクロール拡張で使用する名前。デフォルトは`---`。|
+|scrollNameX|スクロール拡張名|スクロール拡張で使用する名前。デフォルトは`---`。<br>※ver24.3.0以降は`scrollDirX_Y`に統合、この項目は廃止|
 |scrollDirX_Y|スクロール拡張の方向設定|矢印毎の方向設定。「1」は下から上へ、「-1」は上から下へ流れる。|
-|assistNameX|キーアシスト名|一部のキーのアシストで使用する名前。これにALL(全て)やOFFは含まれない。デフォルトはなし。|
+|assistNameX|キーアシスト名|一部のキーのアシストで使用する名前。これにALL(全て)やOFFは含まれない。デフォルトはなし。<br>※ver24.3.0以降は`assistPosX_Y`に統合、この項目は廃止|
 |assistPosX_Y|アシストするキーの設定|矢印毎のアシスト設定。「1」はオートプレイ対象、「0」はオートプレイ対象外。|
 
 ## 少しだけ具体例 (11keyの場合)  
@@ -114,6 +114,7 @@ keyCtrlの場合、代替キー指定はスラッシュ(/)で区切ります。
 キーパターンが複数ある場合は"$"で区切ります。 
 
 これらのみ、通常キーの変数の定義方法とは異なります。 
+※ver24.3.0以降はscrollNameX, assistNameXが廃止となりました。
 
 |追加キーでの指定名|通常キーでの変数名|
 |----|----|
@@ -139,10 +140,33 @@ keyCtrlの場合、代替キー指定はスラッシュ(/)で区切ります。
 |scrollX|scroll6=Cross::1,1,-1,-1,1,1/Split::1,1,1,-1,-1,-1/Alternate::1,-1,1,-1,1,-1$Cross::1,1,-1,-1,1,1/Split::1,1,1,-1,-1,-1/Alternate::1,-1,1,-1,1,-1|
 |assistX|assist6=Onigiri::0,0,0,0,0,1/AA::0,0,0,1,1,1$...|
 
+### カスタムキーにおける略記指定について
+ver24.3.0以降より、設定が全く同じである場合に限り、別パターンの指定を丸ごと持ってこれる設定を追加しました。  
+`(対象キー数)_(パターン番号 - 1)`の形式で指定します。
+
+下記の例では、`6_0`が6keyのパターン1と同じ設定を持ってくることを表します。
+```
+|color6=0,1,0,1,0,2$6_0|
+|chara6=arrowA,arrowB,arrowC,arrowD,arrowE,arrowF$6_0|
+|div6=6$3|
+|stepRtn6=0,45,-90,135,180,onigiri$6_0|
+|keyCtrl6=75,79,76,80,187,32/0$6_0|
+```
+略さずに書いた場合は下記と同等となります。
+```
+|color6=0,1,0,1,0,2$0,1,0,1,0,2|
+|chara6=arrowA,arrowB,arrowC,arrowD,arrowE,arrowF$arrowA,arrowB,arrowC,arrowD,arrowE,arrowF|
+|div6=6$3|
+|stepRtn6=0,45,-90,135,180,onigiri$0,45,-90,135,180,onigiri|
+|keyCtrl6=75,79,76,80,187,32/0$75,79,76,80,187,32/0|
+```
+
+
 ### 更新履歴
 
 |Version|変更内容|
 |----|----|
+|[v24.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v24.3.0)|・スクロール拡張、キーアシストの名称設定(scrollNameX, assistNameX)を廃止<br>・カスタムキー設定において別パターンの略記指定を追加|
 |[v23.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.4.0)|・キー数の名前設定(keyNameX)を追加|
 |[v15.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.2.0)|・キーアシスト設定(assistNameX, assistPosX_Y)を追加|
 |[v12.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v12.1.0)|・矢印描画エリアを縮小する設定(scaleX_Y)を追加|
