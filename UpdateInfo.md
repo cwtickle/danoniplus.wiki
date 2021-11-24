@@ -8,13 +8,21 @@
 - プレイ画面の譜面名にシャッフル名称を追加
 - 他キー移動時でも該当の拡張スクロールがあれば設定を引き継ぐよう変更 
 - アシストプレイ時の設定名を変更できる機能を追加
+- 歌詞表示、背景・マスクモーション、コメント文の多言語表示に対応
+- playbackRate使用時に小数フレーム値が考慮されるよう変更
+- **キーコンフィグパターン個別に**スクロール拡張、アシスト設定が行える機能を実装
+- 9ikey, 17keyに対して**部分的にスクロール拡張**を追加
+- カスタムキーパターン設定の**略記指定**に対応
 
 ### 💡 Feature Updates
-- [v24.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v24.1.0) / [**v24.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v24.0.0)
+- [**v24.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v24.3.0) / [v24.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v24.2.1) / [v24.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v24.1.0) / [**v24.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v24.0.0)
 
 ## 📔 Documentation
 - [ゲーム画面の説明](AboutGameSystem)
 - [オブジェクト一覧](ObjectReferenceIndex) ( [makeWarningWindow](fnc-c0013-makeWarningWindow) )
+- [キーの仕様について](keys)
+- 譜面エフェクト仕様 ( [word_data](dos-e0003-wordData) / [back/mask_data](dos-e0004-animationData) )
+- 譜面ヘッダー仕様 ( [commentVal / commentValJa / commentValEn ](dos-h0066-commentVal) )
 
 ## ⭐ v23 ([Changelog](Changelog-v23))
 - Adjustmentを**0.1フレーム単位で設定**できる機能を追加
