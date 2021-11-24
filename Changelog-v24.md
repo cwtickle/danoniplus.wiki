@@ -7,8 +7,8 @@
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.3.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.3.0...master#files_bucket) 
 - ⭐ キーコンフィグパターン個別にスクロール拡張、アシスト設定が行える機能を実装 ( PR [#1163](https://github.com/cwtickle/danoniplus/pull/1163) )
 - ⭐ 9ikey, 17keyに対して部分的にスクロール拡張を追加 ( PR [#1163](https://github.com/cwtickle/danoniplus/pull/1163) )
-- ⭐ 特殊キーパターン設定の略記指定に対応 ( PR [#1164](https://github.com/cwtickle/danoniplus/pull/1164) )
-- 🛠️ 特殊キーでスクロール拡張、アシスト設定を行う際に同じ設定を二重に指定した場合、二重にリスト登録されないように変更 ( PR [#1163](https://github.com/cwtickle/danoniplus/pull/1163) )
+- ⭐ カスタムキーパターン設定の略記指定に対応 ( PR [#1164](https://github.com/cwtickle/danoniplus/pull/1164) )
+- 🛠️ カスタムキーでスクロール拡張、アシスト設定を行う際に同じ設定を二重に指定した場合、二重にリスト登録されないように変更 ( PR [#1163](https://github.com/cwtickle/danoniplus/pull/1163) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.3.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.2.1...v24.3.0#files_bucket)
