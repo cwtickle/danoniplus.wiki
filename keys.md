@@ -105,7 +105,7 @@ keyCtrl11_0: [[37, 0], [40, 0], [38, 0], [39, 0], [83, 0], [68, 0], [70, 0], [32
 ### keyNameX
 keyNameX(キー数の名前)と同義。
 
-### colorX, charaX, divX, stepRtnX, keyCtrlX, blankX, shuffleX
+### colorX, charaX, stepRtnX, keyCtrlX, blankX, shuffleX
 それぞれ、colorX_Y, charaX_Y, stepRtnX_Y, keyCtrlX_Y, blankX_Y, shuffleX_Yに相当します。
 キーパターンが複数ある場合は"$"で区切ります。  
 keyCtrlの場合、代替キー指定はスラッシュ(/)で区切ります。    
