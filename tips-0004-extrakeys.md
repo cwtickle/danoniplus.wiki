@@ -2,6 +2,19 @@
 # カスタムキーテンプレート
 - 多鍵(カスタムキー)のテンプレートを明記します。
 
+## 11jkey
+### 譜面データ本体
+```
+|keyExtraList=11j|
+|color11j=2,0,0,0,0,2,3,3,3,3,2|
+|chara11j=gor,left,down,up,right,space,sleft,sdown,sup,sright,siyo|
+|stepRtn11j=giko,0,-90,90,180,onigiri,0,-90,90,180,iyo|
+|div11j=11|
+|keyCtrl11j=9/0,83,68,69/82,70,32/0,74,75,73/79,76,13/0|
+|blank11j=50|
+|shuffle11j=0,1,1,1,1,2,3,3,3,3,4|
+```
+
 ## 20key
 ### 譜面データ本体
 ```
