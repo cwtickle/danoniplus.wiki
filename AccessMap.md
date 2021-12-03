@@ -17,6 +17,16 @@
 - [Dancing☆Onigiri サイト一覧](https://cw7.sakura.ne.jp/danonidb/) ／ [Dancing☆Onigiri 作品一覧](https://cw7.sakura.ne.jp/lst/)  
 - [Dancing☆Onigiri 難易度表 for.js](http://dodl4.g3.xrea.com/) ／ [多鍵データベース](https://apoi108.sakura.ne.jp/danoni/ta/)
 
+## 最新機能を知る／更新する
+### 最近の本体更新状況を知りたい
+- [Releases (最新)](https://github.com/cwtickle/danoniplus/releases/latest) ／ [Security Policy](https://github.com/cwtickle/danoniplus/security/policy)
+
+### バージョンアップ方法・留意点を知りたい
+- [本体のバージョンアップ方法](HowToUpdate) ／ [アップグレードガイド](MigrationGuide)
+
+### 過去バージョンの不具合情報を知りたい
+- [更新を終了したバージョンの不具合情報](DeprecatedVersionBugs)
+
 ## Dancing☆Onigiriを作る
 ### 作り方を知りたい、公開したい
 - [譜面の作成概要](HowtoMake) ／ [エディターを使った譜面作成の流れ](https://github.com/superkuppabros/danoni-editor/wiki/%E8%AD%9C%E9%9D%A2%E4%BD%9C%E6%88%90%E3%81%AE%E6%B5%81%E3%82%8C) ／ [エディター操作早見表](https://github.com/superkuppabros/danoni-editor/wiki/%E6%93%8D%E4%BD%9C%E6%97%A9%E8%A6%8B%E8%A1%A8)
@@ -54,14 +64,4 @@
 
 ### 警告が出た場合の対処方法を知りたい
 - [実行時エラー一覧](ErrorList)
-
-## 最新機能を知る／更新する
-### 最近の本体更新状況を知りたい
-- [Releases (最新)](https://github.com/cwtickle/danoniplus/releases/latest) ／ [Security Policy](https://github.com/cwtickle/danoniplus/security/policy)
-
-### バージョンアップ方法・留意点を知りたい
-- [本体のバージョンアップ方法](HowToUpdate) ／ [アップグレードガイド](MigrationGuide)
-
-### 過去バージョンの不具合情報を知りたい
-- [更新を終了したバージョンの不具合情報](DeprecatedVersionBugs)
 
