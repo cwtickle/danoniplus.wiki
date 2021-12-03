@@ -218,8 +218,10 @@ It changes in order of.)
 #### 別キーモード (Another Key Mode)
 キーによっては、形状の似ている別のキーで遊ぶことができます。  
 ただし、正規の譜面では無い遊び方のため、キーコンフィグやハイスコアは保存されません。  
+詳細は[こちらのページ](AnotherKeysMode)をご覧ください。
 (Depending on the key, you can play with another key that has a similar shape.  
-However, the key config and high score will not be saved because it is not a regular music.)
+However, the key config and high score will not be saved because it is not a regular music.  
+See [this page](AnotherKeysMode) for details.)
 
 ### Reset (KeyConfigのリセット)
 キーコンフィグのキー配列をデフォルトのキーパターンに戻します。  
