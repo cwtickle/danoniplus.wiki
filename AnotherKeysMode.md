@@ -22,7 +22,11 @@ It can be set by changing KeyPattern on the key config screen.
 
 <img src="./wiki/21game-keyconfig1-1_v23.png" width="90%">
 
-## 更新履歴 / History
+### 関連項目 / Related Pages
+- [キーの仕様について](keys)
+- [ゲーム画面の説明 (About Game System)](AboutGameSystem)
+
+### 更新履歴 / History
 
 |Version|変更内容 / What is changed|
 |----|----|
