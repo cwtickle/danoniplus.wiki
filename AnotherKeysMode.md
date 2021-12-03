@@ -18,3 +18,5 @@ High scores etc. cannot be saved during another key mode.
 ## 設定方法
 - キーコンフィグ画面にて KeyPattern を変更すると設定できます。  
 It can be set by changing KeyPattern on the key config screen.
+
+<img src="./wiki/21game-keyconfig1-1_v23.png" width="90%">
