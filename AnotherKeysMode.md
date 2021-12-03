@@ -6,7 +6,7 @@ High scores etc. cannot be saved during another key mode.
 
 ## 対応キーの一覧 / Another Keys Mode List
 
-|キー数<br>Keys|対応している別キー<br>Alternate Keys|
+|キー数<br>Keys|対応している別キー<br>Another Keys|
 |----|----|
 |7key|7ikey, 12key(下段)|
 |9Akey|9Bkey, 11ikey|
