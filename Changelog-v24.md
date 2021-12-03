@@ -1,7 +1,16 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
 
 | **v24** | [**v23 ->**](Changelog-v23)  
-(**🔖 6 Releases**)
+(**🔖 7 Releases**)
+
+## v24.4.0 ([2021-12-03](https://github.com/cwtickle/danoniplus/releases/tag/v24.4.0))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.4.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.4.0...master#files_bucket) 
+- ⭐ 9A/9B/9i/11ikeyにおいてTwist/Asymmetryを実装 ( PR [#1167](https://github.com/cwtickle/danoniplus/pull/1167) )
+- 🛠️ キーコンフィグ画面のPlayボタンにショートカットを追加 ( PR [#1168](https://github.com/cwtickle/danoniplus/pull/1168) )
+- 🛠️ autoPreload設定をデフォルト有効に変更 ( PR [#1169](https://github.com/cwtickle/danoniplus/pull/1169) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.4.0)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.3.0...v24.4.0#files_bucket)
 
 ## v24.3.0 ([2021-11-24](https://github.com/cwtickle/danoniplus/releases/tag/v24.3.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.3.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.3.0...master#files_bucket) 
