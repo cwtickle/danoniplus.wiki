@@ -31,13 +31,13 @@
 |用途|主な設定項目|
 |----|----|
 |[楽曲・譜面情報](dos_header#-楽曲譜面情報)|[musicTitle](dos-h0001-musicTitle) (楽曲情報) / [difData](dos-h0002-difData) (譜面情報) / <br>[musicUrl](dos-h0011-musicUrl) (楽曲ファイル)|
-|[プレイ時間制御・譜面位置調整](dos_header#-プレイ時間制御譜面位置調整)|[endFrame](dos-h0007-endFrame) (終了フレーム数) / [fadeFrame](dos-h0008-fadeFrame) (フェードアウト設定) / <br>[adjustment](dos-h0009-adjustment) (譜面位置の調整) / [playbackRate](dos-h0010-playbackRate) (楽曲再生速度)|
-|[設定画面のカスタマイズ](dos_header#-設定時の初期設定)|[settingUse](dos-h0035-settingUse) / [displayUse](dos-h0057-displayUse) (一部オプションの禁止) /<br>[customGauge](dos-h0053-customGauge) (ゲージ設定の独自リスト) / [gaugeX](dos-h0022-gaugeX) (ゲージ設定の詳細)|
-|[プレイ画面のカスタマイズ](dos_header#-プレイ時の初期設定)<br>(オブジェクト色)|[setColor](dos-h0003-setColor) (矢印色) / [frzColor](dos-h0004-frzColor) (フリーズアロー色) /<br>[defaultColorgrd](dos-h0061-defaultColorgrd) (自動グラデーション設定) / [グラデーション仕様](dos-c0001-gradation)|
+|[プレイ時間制御・<br>譜面位置調整](dos_header#-プレイ時間制御譜面位置調整)|[endFrame](dos-h0007-endFrame) (終了フレーム数) / [fadeFrame](dos-h0008-fadeFrame) (フェードアウト設定) / <br>[adjustment](dos-h0009-adjustment) (譜面位置の調整) / [playbackRate](dos-h0010-playbackRate) (楽曲再生速度)|
+|[設定画面の<br>カスタマイズ](dos_header#-設定時の初期設定)|[settingUse](dos-h0035-settingUse) / [displayUse](dos-h0057-displayUse) (一部オプションの禁止) /<br>[customGauge](dos-h0053-customGauge) (ゲージ設定の独自リスト) / [gaugeX](dos-h0022-gaugeX) (ゲージ設定の詳細)|
+|[プレイ画面の<br>カスタマイズ](dos_header#-プレイ時の初期設定)<br>(オブジェクト色)|[setColor](dos-h0003-setColor) (矢印色) / [frzColor](dos-h0004-frzColor) (フリーズアロー色) /<br>[defaultColorgrd](dos-h0061-defaultColorgrd) (自動グラデーション設定) / [グラデーション仕様](dos-c0001-gradation)|
 |(プレイ画面位置)|[stepY](dos-h0014-stepY) / [stepYR](dos-h0049-stepYR) (ステップゾーン位置) /<br>[arrowJdgY / frzJdgY](dos-h0058-jdgY) (判定キャラクタ位置) /<br> [jdgPosReset](dos-h0065-jdgPosReset) (判定キャラクタ位置のリセット) /<br>[bottomWordSet](dos-h0059-bottomWordSet) (ステップゾーン位置に合わせて歌詞表示を移動)|
 |(判定関連)|[frzStartjdgUse](dos-h0037-frzStartjdgUse) (フリーズアロー開始判定ON) /<br>[frzAttempt](dos-h0038-frzAttempt) (フリーズアローを離したときの許容フレーム数)|
 |(画面表示)|[readyDelayFrame](dos-h0052-readyDelayFrame) / [readyAnimationFrame](dos-h0073-readyAnimationFrame) / [readyAnimationName](dos-h0074-readyAnimationName) / <br>[readyColor](dos-h0075-readyColor) / [readyHtml](dos-h0080-readyHtml) (プレイ開始時文字の各種設定) / <br>[finishView](dos-h0023-finishView) (フルコンボ演出OFF)|
-|[タイトル・結果画面の設定](dos_header#%EF%B8%8F-タイトル結果画面の初期設定)|[commentVal / commentValJa / commentValEn](dos-h0066-commentVal) (制作者コメント) /<br>[commentExternal](dos-h0068-commentExternal) (コメントを作品本体の外部に配置) /<br>[resultDelayFrame](dos-h0076-resultDelayFrame) (CLEARED/FAILEDが表示されるまでの遅延フレーム数) / <br>[resultFormat](dos-h0072-resultFormat) (リザルトテキストのフォーマット)|
+|[タイトル・<br>結果画面の設定](dos_header#%EF%B8%8F-タイトル結果画面の初期設定)|[commentVal / commentValJa / commentValEn](dos-h0066-commentVal) (制作者コメント) /<br>[commentExternal](dos-h0068-commentExternal) (コメントを作品本体の外部に配置) /<br>[resultDelayFrame](dos-h0076-resultDelayFrame) (CLEARED/FAILEDが表示されるまでの遅延フレーム数) / <br>[resultFormat](dos-h0072-resultFormat) (リザルトテキストのフォーマット)|
 |[タイトル文字の設定](dos_header#-タイトル曲名文字デフォルトデザインのエフェクト)|[titlesize](dos-h0030-titlesize) (文字サイズ) / [titlefont](dos-h0031-titlefont) (フォント) /<br> [titlegrd / titlearrowgrd](dos-h0032-titlegrd) (グラデーション) / [titlepos](dos-h0033-titlepos) (文字位置調整) / <br>[titleanimation](dos-h0077-titleanimation) (アニメーション設定)|
 |[クレジット](dos_header#-クレジット関連)|[tuning](dos-h0017-tuning) (制作者情報) / [makerView](dos-h0050-makerView) (譜面別の制作者表示) / <br>[hashTag](dos-h0018-hashTag) (ハッシュタグ) / [releaseDate](dos-h0036-releaseDate) (更新日)|
 
