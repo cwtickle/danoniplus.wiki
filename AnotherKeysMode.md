@@ -15,7 +15,7 @@ High scores etc. cannot be saved during another key mode.
 |11Lkey|11key, 12key|
 |11Wkey|12key|
 
-## 設定方法
+## 設定方法 / How to set
 - キーコンフィグ画面にて KeyPattern を変更すると設定できます。  
 It can be set by changing KeyPattern on the key config screen.
 
