@@ -103,6 +103,7 @@
 |対応キー|操作|
 |----|----|
 |<kbd>Escape</kbd>|前の画面へ戻る<br>Return to the previous screen|
+|<kbd>Backspace</kbd>+<kbd>Enter</kbd> or <br><kbd>Backspace</kbd>+<kbd>NumEnter</kbd>|次の画面へ<br>Go to next screen<br>(MacOS/iPadでは<kbd>Delete</kbd>)|
 
 ## Loading / ロード画面
 - この画面は通常ボタンは無いが、iOSの仕様上一部にボタンがある。
