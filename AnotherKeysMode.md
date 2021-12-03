@@ -1,6 +1,6 @@
 # 別キーモード / Another Key Mode
 - Dancing☆Onigiri (CW Edition) では、対象のキー数とは別のキーにコンバートして遊ぶことができるモードがあります。  
-*Dancing Onigiri "CW Edition" has a function that you can play by converting to a different keys' style from the target keys' style.
+*Dancing Onigiri "CW Edition"* has a function that you can play by converting to a different keys' style from the target keys' style.
 - 別キーモード中はハイスコア等を保存することはできません。  
 High scores etc. cannot be saved during another key mode.
 
