@@ -22,7 +22,7 @@ The source published here is its **HTML5 (HTML Living Standard)** version.
 Compared to the previous version, we have made various enhancements. Click [here](DifferenceFromFlashVer) for details.
 
 ## プレイ方法, 譜面作成方法 / How to Play, How to Make
-詳細については右メニューもご覧ください。  
+詳細については右メニュー、[用途別アクセスマップ](AccessMap)もご覧ください。  
 See also the sidebars for details.
 
 - [ゲーム画面の説明 / About game system](AboutGameSystem)
