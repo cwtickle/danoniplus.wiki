@@ -1,6 +1,6 @@
 ## [Home](https://github.com/cwtickle/danoniplus/wiki/)
 
-### [用途別アクセスマップ](AccessMap)
+* [用途別アクセスマップ](AccessMap) [:pencil:](AccessMap/_edit)
 
 ## How To Play<br>(プレイ方法)
 * [ゲーム画面の説明](AboutGameSystem) [:pencil:](AboutGameSystem/_edit)
