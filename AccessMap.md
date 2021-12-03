@@ -35,6 +35,14 @@
 ### Flash作品を移植したい、違いを知りたい
 - [ParaFla!ユーザ向け移行概要](forParaFlaUser) ／ [Flash版との機能差異](DifferenceFromFlashVer)
 
+### 譜面にエフェクトや歌詞をつけたい
+- [譜面エフェクト仕様](dos_effect)
+    - [速度変化](dos-e0001-speedData) ／ [色変化](dos-e0002-colorData) ／ [歌詞表示](dos-e0003-wordData)
+    - [背景・マスクの設定](dos-e0004-animationData) ／ [矢印・フリーズアローモーション](dos-e0005-motionData)
+
+### 使用禁止文字について知りたい
+- [譜面データにおける特殊文字の取り扱い](SpecialCharacters)
+
 ### 作品内の各種設定をカスタマイズしたい
 - [譜面ヘッダー仕様 (初期設定)](dos_header) ／ [共通ファイル設定](dos_setting)
 
@@ -51,17 +59,8 @@
 |[タイトル文字の設定](dos_header#-タイトル曲名文字デフォルトデザインのエフェクト)|[titlesize](dos-h0030-titlesize) (文字サイズ) / [titlefont](dos-h0031-titlefont) (フォント) /<br> [titlegrd / titlearrowgrd](dos-h0032-titlegrd) (グラデーション) / [titlepos](dos-h0033-titlepos) (文字位置調整) / <br>[titleanimation](dos-h0077-titleanimation) (アニメーション設定)|
 |[クレジット](dos_header#-クレジット関連)|[tuning](dos-h0017-tuning) (制作者情報) / [makerView](dos-h0050-makerView) (譜面別の制作者表示) / <br>[hashTag](dos-h0018-hashTag) (ハッシュタグ) / [releaseDate](dos-h0036-releaseDate) (更新日)|
 
-### 譜面にエフェクトや歌詞をつけたい
-- [譜面エフェクト仕様](dos_effect)
-    - [速度変化](dos-e0001-speedData) ／ [色変化](dos-e0002-colorData) ／ [歌詞表示](dos-e0003-wordData)
-    - [背景・マスクの設定](dos-e0004-animationData) ／ [矢印・フリーズアローモーション](dos-e0005-motionData)
-
-### 使用禁止文字について知りたい
-- [譜面データにおける特殊文字の取り扱い](SpecialCharacters)
-
 ### 自分でカスタムキーを作成したい
 - [キー数仕様](keys) ／ [カスタムキーテンプレート](tips-0004-extrakeys) ／ [色付きオブジェクト仕様](AboutColorObject)
 
 ### 警告が出た場合の対処方法を知りたい
 - [実行時エラー一覧](ErrorList)
-
