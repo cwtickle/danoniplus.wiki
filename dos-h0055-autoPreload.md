@@ -13,8 +13,8 @@
 
 |値|既定|内容|
 |----|----|----|
-|false|*|画像をプリロードしない|
-|true||画像をプリロードする|
+|false||画像をプリロードしない|
+|true|*|画像をプリロードする|
 
 ### 関連項目
 - [**preloadImages**](dos-h0021-preloadImages) [:pencil:](dos-h0021-preloadImages/_edit) 画像ファイルの事前読み込み設定
@@ -24,4 +24,5 @@
 
 |Version|変更内容|
 |----|----|
-|[v10.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v10.0.0)|初回実装|
+|[v24.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v24.4.0)|・デフォルト値を`false`から`true`に変更|
+|[v10.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v10.0.0)|・初回実装|
