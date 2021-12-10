@@ -51,6 +51,7 @@
 ## 14key
 [ 多鍵DB : [14key](http://apoi108.sakura.ne.jp/danoni/ta/?keys=14) ]
 
+<img src="./wiki/keyimg/key14_01.jpg" width="60%">  
 <img src="./wiki/keys/key14.png" width="80%">
 
 - 癖の強いキー12keyに対し、さらに左右の斜め矢印がついたキーが14keyです。  
