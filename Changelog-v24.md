@@ -1,7 +1,15 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
 
 | **v24** | [**v23 ->**](Changelog-v23)  
-(**🔖 7 Releases**)
+(**🔖 8 Releases**)
+
+## v24.5.0 ([2021-12-11](https://github.com/cwtickle/danoniplus/releases/tag/v24.5.0))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.5.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.5.0...master#files_bucket) 
+- ⭐ Hidden+/Sudden+/Hid&Sud+のレーンカバーの初期位置、ロックの設定を実装 ( PR [#1171](https://github.com/cwtickle/danoniplus/pull/1171), [#1172](https://github.com/cwtickle/danoniplus/pull/1172) )
+- 🛠️ createGeneralSetting関数で真ん中のボタンに対してボタン拡張が行えるように変更 ( PR [#1171](https://github.com/cwtickle/danoniplus/pull/1171) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.5.0)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.4.0...v24.5.0#files_bucket)
 
 ## v24.4.0 ([2021-12-03](https://github.com/cwtickle/danoniplus/releases/tag/v24.4.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.4.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.4.0...master#files_bucket) 
