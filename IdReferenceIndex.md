@@ -190,6 +190,9 @@
     - lnkAppearanceR
     - lnkAppearanceL
     - scAppearance
+    - lblAppearancePos
+    - lblAppearanceBar
+    - lnkLockBtn
   - opacitySprite
     - lblOpacity [[lbl.Opacity](obj-v0015-g_lblNameObj#設定画面display画面)]
     - lnkOpacity
