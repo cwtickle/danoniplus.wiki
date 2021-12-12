@@ -241,6 +241,8 @@
 
 ### 設定画面（Display）
 - createSettingsDisplayWindow (_sprite)
+  - setLockView (_btn)
+  - dispAppearanceSlider ()
   - makeDisplayButton (_name, _heightPos, _widthPos)
     - makeDisabledDisplayLabel (_id, _heightPos, _widthPos, _defaultStr, _flg)
 - interlockingButton (_headerObj, _name, _current, _next, _buttonFlg)
