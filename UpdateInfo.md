@@ -14,11 +14,13 @@
 - 9ikey, 17keyに対して**部分的にスクロール拡張**を追加
 - カスタムキーパターン設定の**略記指定**に対応
 - 9A/9B/9i/11ikeyにおいてTwist/Asymmetryを実装
+- Hidden+/Sudden+/Hid&Sud+の**レーンカバーの初期位置、ロックの設定**を実装
 
 ### 💡 Feature Updates
-- [v24.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v24.4.0) / [**v24.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v24.3.0) / [v24.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v24.2.1) / [v24.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v24.1.0) / [**v24.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v24.0.0)
+- [**v24.5.0**](https://github.com/cwtickle/danoniplus/releases/tag/v24.5.0) / [v24.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v24.4.0) / [**v24.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v24.3.0) / [v24.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v24.2.1) / [v24.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v24.1.0) / [**v24.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v24.0.0)
 
 ## 📔 Documentation
+- [ID一覧](IdReferenceIndex)
 - [ゲーム画面の説明](AboutGameSystem)
 - [ゲーム内で使用できるショートカット](Shortcut)
 - [オブジェクト一覧](ObjectReferenceIndex) ( [makeWarningWindow](fnc-c0013-makeWarningWindow) )
