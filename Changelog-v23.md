@@ -1,7 +1,17 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
 
 [**<- v24**](Changelog-v24) | **v23** | [**v22 ->**](Changelog-v22)  
-(**🔖 12 Releases**)
+(**🔖 13 Releases**)
+
+## v23.5.4 ([2021-12-13](https://github.com/cwtickle/danoniplus/releases/tag/v23.5.4))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v23.5.4/support/v23?style=social)](https://github.com/cwtickle/danoniplus/compare/v23.5.4...support/v23#files_bucket) 
+- 🛠️ シャッフルグループ・カラーグループ周りの処理を見直し ( PR [#1176](https://github.com/cwtickle/danoniplus/pull/1176), [#1177](https://github.com/cwtickle/danoniplus/pull/1177), [#1178](https://github.com/cwtickle/danoniplus/pull/1178) )
+- 🐞 シャッフルグループ・カラーグループに関する挙動不具合を修正 ( PR [#1174](https://github.com/cwtickle/danoniplus/pull/1174), [#1175](https://github.com/cwtickle/danoniplus/pull/1175), [#1176](https://github.com/cwtickle/danoniplus/pull/1176), [#1177](https://github.com/cwtickle/danoniplus/pull/1177), Gitter [2021-12-12](https://gitter.im/danonicw/community?at=61b5b044abdd6644e3d30f14) ) <- :boom: [**v22.4.1**](Changelog-v22#v2241-2021-05-16)
+- 🐞 musicUrlが未指定の場合にタイトル画面で止まることがある問題を修正 ( PR [#1151](https://github.com/cwtickle/danoniplus/pull/1151) ) 
+<- :boom: [**v23.0.0**](Changelog-v23#v2300-2021-09-04)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v23.5.4)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v23.5.2...v23.5.4#files_bucket)
 
 ## v23.5.2 ([2021-10-27](https://github.com/cwtickle/danoniplus/releases/tag/v23.5.2))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v23.5.2/support/v23?style=social)](https://github.com/cwtickle/danoniplus/compare/v23.5.2...support/v23#files_bucket) 
