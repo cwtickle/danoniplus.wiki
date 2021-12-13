@@ -1,11 +1,19 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
 
 | **v24** | [**v23 ->**](Changelog-v23)  
-(**🔖 8 Releases**)
+(**🔖 9 Releases**)
+
+## v24.5.1 ([2021-12-13](https://github.com/cwtickle/danoniplus/releases/tag/v24.5.1))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.5.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.5.1...master#files_bucket) 
+- 🛠️ シャッフルグループ・カラーグループ周りの処理を見直し ( PR [#1176](https://github.com/cwtickle/danoniplus/pull/1176), [#1177](https://github.com/cwtickle/danoniplus/pull/1177), [#1178](https://github.com/cwtickle/danoniplus/pull/1178) )
+- 🐞 シャッフルグループ・カラーグループに関する挙動不具合を修正 ( PR [#1174](https://github.com/cwtickle/danoniplus/pull/1174), [#1175](https://github.com/cwtickle/danoniplus/pull/1175), [#1176](https://github.com/cwtickle/danoniplus/pull/1176), [#1177](https://github.com/cwtickle/danoniplus/pull/1177), Gitter [2021-12-12](https://gitter.im/danonicw/community?at=61b5b044abdd6644e3d30f14) ) <- :boom: [**v22.4.1**](Changelog-v22#v2241-2021-05-16)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.5.1)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.5.0...v24.5.1#files_bucket)
 
 ## v24.5.0 ([2021-12-11](https://github.com/cwtickle/danoniplus/releases/tag/v24.5.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.5.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.5.0...master#files_bucket) 
-- ⭐ Hidden+/Sudden+/Hid&Sud+のレーンカバーの初期位置、ロックの設定を実装 ( PR [#1171](https://github.com/cwtickle/danoniplus/pull/1171), [#1172](https://github.com/cwtickle/danoniplus/pull/1172) )
+- ⭐ Hidden+/Sudden+/Hid&Sud+のレーンカバーの初期位置、ロックの設定を実装 ( PR [#1171](https://github.com/cwtickle/danoniplus/pull/1171), [#1172](https://github.com/cwtickle/danoniplus/pull/1172), Gitter [2021-12-10](https://gitter.im/danonicw/community?at=61b3598ecdb5c1081a57b0d1) )
 - 🛠️ createGeneralSetting関数で真ん中のボタンに対してボタン拡張が行えるように変更 ( PR [#1171](https://github.com/cwtickle/danoniplus/pull/1171) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.5.0)
