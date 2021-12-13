@@ -199,6 +199,7 @@
   - newKeyMultiParam (_key, _name, _convFunc, { errCd, baseCopyFlg, loopFunc })
   - newKeySingleParam (_key, _name, _type)
   - newKeyPairParam(_key, _name, _pairName, _defaultName, _defaultVal)
+  - copyChildArray (_k, _header)
 
 ### 設定画面
 - commonSettingBtn (_labelName)
@@ -251,6 +252,7 @@
 - updateImgType (_imgType)
 - getKeyConfigColor (_j, _colorPos)
 - changeKeyConfigColor (_j, _k, _cssName)
+- changeTmpData (_type, _len, _j, _scrollNum)
 - changeTmpColor (_j, _scrollNum)
 - changeTmpShuffleNum (_j, _scrollNum)
 - makeKCButtonHeader (_id, _name, {x, y, w, h, siz, align, ...rest}, ..._classes)
