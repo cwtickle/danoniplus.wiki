@@ -8,7 +8,7 @@
 - 🛠️ シャッフルグループ・カラーグループ周りの処理を見直し ( PR [#1176](https://github.com/cwtickle/danoniplus/pull/1176), [#1177](https://github.com/cwtickle/danoniplus/pull/1177), [#1178](https://github.com/cwtickle/danoniplus/pull/1178) )
 - 🐞 9Akeyでキーパターン移動中に9Bkeyを通過すると9Akey(Pattern: 1)の配色がおかしくなる問題を修正 ( PR [#1174](https://github.com/cwtickle/danoniplus/pull/1174), [#1175](https://github.com/cwtickle/danoniplus/pull/1175) ), Gitter [2021-12-12](https://gitter.im/danonicw/community?at=61b5b044abdd6644e3d30f14) ) <- :boom: [**v22.4.1**](Changelog-v22#v2241-2021-05-16)
 - 🐞 データ保存有効時、シャッフルグループを変更してもタイトルに戻った後シャッフルグループが元に戻ってしまう問題を修正 ( PR [#1174](https://github.com/cwtickle/danoniplus/pull/1174) ) <- :boom: [**v22.4.1**](Changelog-v22#v2241-2021-05-16)
-- 🐞 9BkeyをColorGrp: 2にしてプレイした後、キーコン画面に戻るとColorGrp: 2と表示されるが実際の色はColorGrd: 1になる問題を修正 ( PR [#1176](https://github.com/cwtickle/danoniplus/pull/1176) ) <- :boom: [**v22.4.1**](Changelog-v22#v2241-2021-05-16)
+- 🐞 9BkeyをColorGrp: 2にしてプレイした後、キーコン画面に戻るとColorGrp: 2と表示されるが実際の色はColorGrp: 1になる問題を修正 ( PR [#1176](https://github.com/cwtickle/danoniplus/pull/1176) ) <- :boom: [**v22.4.1**](Changelog-v22#v2241-2021-05-16)
 - 🐞 キーコン画面で矢印色を一時的に変更した際、他のKeyPatternにも色変更が反映されることがある問題を修正 ( PR [#1174](https://github.com/cwtickle/danoniplus/pull/1174) ) <- :boom: [**v22.4.1**](Changelog-v22#v2241-2021-05-16)
 - 🐞 musicUrlが未指定の場合にタイトル画面で止まることがある問題を修正 ( PR [#1151](https://github.com/cwtickle/danoniplus/pull/1151) ) 
 <- :boom: [**v23.0.0**](Changelog-v23#v2300-2021-09-04)
