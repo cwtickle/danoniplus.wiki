@@ -7,7 +7,7 @@
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.5.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.5.1...master#files_bucket) 
 - 🛠️ シャッフルグループ・カラーグループ周りの処理を見直し ( PR [#1176](https://github.com/cwtickle/danoniplus/pull/1176), [#1177](https://github.com/cwtickle/danoniplus/pull/1177), [#1178](https://github.com/cwtickle/danoniplus/pull/1178) )
 - 🐞 9Akeyでキーパターン移動中に9Bkeyを通過すると9Akey(Pattern: 1)の配色がおかしくなる問題を修正 ( PR [#1174](https://github.com/cwtickle/danoniplus/pull/1174), [#1175](https://github.com/cwtickle/danoniplus/pull/1175) ), Gitter [2021-12-12](https://gitter.im/danonicw/community?at=61b5b044abdd6644e3d30f14) ) <- :boom: [**v22.4.1**](Changelog-v22#v2241-2021-05-16)
-- 🐞 データ保存有効時、シャッフルグループを変更してもタイトルに戻った後シャッフルグループが元に戻ってしまう問題を修正 ( PR [#1174](https://github.com/cwtickle/danoniplus/pull/1174) ) <- :boom: [**v24.3.0**](Changelog-v24#v2430-2021-11-24)
+- 🐞 データ保存有効時、シャッフルグループを変更してもタイトルに戻った後、元に戻ってしまう問題を修正 ( PR [#1174](https://github.com/cwtickle/danoniplus/pull/1174) ) <- :boom: [**v24.3.0**](Changelog-v24#v2430-2021-11-24)
 - 🐞 キーコン画面で矢印色を一時的に変更した際、他のKeyPatternにも色変更が反映されることがある問題を修正 ( PR [#1174](https://github.com/cwtickle/danoniplus/pull/1174) ) <- :boom: [**v22.4.1**](Changelog-v22#v2241-2021-05-16)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.5.1)
