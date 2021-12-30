@@ -21,6 +21,7 @@
 ## 8ikey
 ### 譜面データ本体
 ```
+|keyExtraList=8i|
 |color8i=1,1,1,2,0,0,0,0$1,1,1,2,0,0,0,0$0,1,0,2,0,1,0,3$3,0,1,0,2,0,1,0$3,3,3,3,2,0,1,0,1,0,1,0|
 |chara8i=left,leftdia,down,space,up,rightdia,right,sleft$left,leftdia,down,space,up,rightdia,right,sleft$left,leftdia,down,up,rightdia,right,slef,space$space,left,leftdia,down,up,rightdia,right,slef$sleft,sdown,sup,sright,oni,left,leftdia,down,space,up,rightdia,right|
 |div8i=8$8$8$8$4|
