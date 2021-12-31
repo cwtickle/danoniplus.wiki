@@ -22,13 +22,14 @@
 ### 譜面データ本体
 ```
 |keyExtraList=8i|
-|color8i=1,1,1,2,0,0,0,0$1,1,1,2,0,0,0,0$0,1,0,2,0,1,0,3$3,0,1,0,2,0,1,0$3,3,3,3,2,0,1,0,1,0,1,0|
-|chara8i=left,leftdia,down,space,up,rightdia,right,sleft$left,leftdia,down,space,up,rightdia,right,sleft$left,leftdia,down,up,rightdia,right,slef,space$space,left,leftdia,down,up,rightdia,right,slef$sleft,sdown,sup,sright,oni,left,leftdia,down,space,up,rightdia,right|
-|div8i=8$8$8$8$4|
-|stepRtn8i=0,-90,180,onigiri,0,-90,90,180$giko,morara,iyo,onigiri,0,-90,90,180$0,-45,-90,onigiri,90,135,180,onigiri$onigiri,0,-45,-90,onigiri,90,135,180$0,-90,90,180,onigiri,0,30,60,90,120,150,180|
-|keyCtrl8i=65/90,83/88,68/67,32/0,37/0,40/0,38/0,39/0$65/90,83/88,68/67,32/0,37/0,40/0,38/0,39/0$83/0,68/0,70/0,32/0,74/0,75/0,76/0,13/0$13/0,83/0,68/0,70/0,32/0,74/0,75/0,76/0$85/0,73/0,56/57,79/0,32/0,78/0,74/0,77/0,75/0,188/0,76/0,190/0|
-|shuffle8i=0,0,0,2,1,1,1,1$0,0,0,2,1,1,1,1$0,1,0,2,0,1,0,3$3,0,1,0,2,0,1,0$0,0,0,0,1,2,2,2,2,2,2,2|
-|transKey8i=$$8$8$12|
+|color8i=1,1,1,2,0,0,0,0$1,1,1,2,0,0,0,0$0,1,0,2,0,1,0,2$2,0,1,0,2,0,1,0$8_2$8_3$8_4$8_5|
+|chara8i=left,leftdia,down,space,up,rightdia,right,sleft$left,leftdia,down,space,up,rightdia,right,sleft$left,leftdia,down,up,rightdia,right,slef,space$space,left,leftdia,down,up,rightdia,right,sleft$8_2$8_3$8_4$8_5|
+|pos8i=0,1,2,3,4,5,6,7$8i_0$8i_0$8i_0$8_2$8_3$8_4$8_5|
+|div8i=8$8$8$8$8$8$8$8|
+|stepRtn8i=0,-90,180,onigiri,0,-90,90,180$giko,morara,iyo,onigiri,0,-90,90,180$0,-45,-90,onigiri,90,135,180,onigiri$onigiri,0,-45,-90,onigiri,90,135,180$8_2$8_3$8_4$8_5|
+|keyCtrl8i=65/90,83/88,68/67,32/0,37/0,40/0,38/0,39/0$65/90,83/88,68/67,32/0,37/0,40/0,38/0,39/0$83/0,68/0,70/0,32/0,74/0,75/0,76/0,13/0$13/0,83/0,68/0,70/0,32/0,74/0,75/0,76/0$8_2$8_3$8_4$8_5|
+|shuffle8i=0,0,0,2,1,1,1,1$0,0,0,2,1,1,1,1$0,1,0,2,0,1,0,3$3,0,1,0,2,0,1,0$8_2$8_3$8_4$8_5|
+|transKey8i=$$8$8$12$12$12$12|
 ```
 
 ## 10key
