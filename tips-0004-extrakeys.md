@@ -22,7 +22,7 @@
 ### 譜面データ本体
 ```
 |keyExtraList=8i|
-|color8i=1,1,1,2,0,0,0,0$1,1,1,2,0,0,0,0$0,1,0,2,0,1,0,2$2,0,1,0,2,0,1,0$8_2$8_3$8_4$8_5|
+|color8i=1,1,1,2,0,0,0,0$8i_0$8_0$8_1$8_2$8_3$8_4$8_5|
 |chara8i=left,leftdia,down,space,up,rightdia,right,sleft$left,leftdia,down,space,up,rightdia,right,sleft$left,leftdia,down,up,rightdia,right,sleft,space$space,left,leftdia,down,up,rightdia,right,sleft$8i_3$8i_3$8i_3$8i_3|
 |pos8i=0,1,2,3,4,5,6,7$8i_0$8_0$8_1$8_2$8_3$8_4$8_5|
 |stepRtn8i=0,-90,180,onigiri,0,-90,90,180$giko,morara,iyo,onigiri,0,-90,90,180$8_0$8_1$8_2$8_3$8_4$8_5|
