@@ -23,12 +23,12 @@
 ```
 |keyExtraList=8i|
 |color8i=1,1,1,2,0,0,0,0$8i_0$8_0$8_1$8_2$8_3$8_4$8_5|
-|chara8i=left,leftdia,down,space,up,rightdia,right,sleft$left,leftdia,down,space,up,rightdia,right,sleft$left,leftdia,down,up,rightdia,right,sleft,space$space,left,leftdia,down,up,rightdia,right,sleft$8i_3$8i_3$8i_3$8i_3|
+|chara8i=left,leftdia,down,space,up,rightdia,right,sleft$8i_0$left,leftdia,down,up,rightdia,right,sleft,space$space,left,leftdia,down,up,rightdia,right,sleft$8i_3$8i_3$8i_3$8i_3|
 |pos8i=0,1,2,3,4,5,6,7$8i_0$8_0$8_1$8_2$8_3$8_4$8_5|
 |div8i=8$8$8$8$8$8$8$8|
 |stepRtn8i=0,-90,180,onigiri,0,-90,90,180$giko,morara,iyo,onigiri,0,-90,90,180$8_0$8_1$8_2$8_3$8_4$8_5|
-|keyCtrl8i=65/90,83/88,68/67,32/0,37/0,40/0,38/0,39/0$65/90,83/88,68/67,32/0,37/0,40/0,38/0,39/0$8_0$8_1$8_2$8_3$8_4$8_5|
-|shuffle8i=0,0,0,2,1,1,1,1$0,0,0,2,1,1,1,1$8_0$8_1$8_2$8_3$8_4$8_5|
+|keyCtrl8i=65/90,83/88,68/67,32/0,37/0,40/0,38/0,39/0$8i_0$8_0$8_1$8_2$8_3$8_4$8_5|
+|shuffle8i=0,0,0,2,1,1,1,1$8i_0$8_0$8_1$8_2$8_3$8_4$8_5|
 |transKey8i=$$8$8$12$12$12$12|
 ```
 
