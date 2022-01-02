@@ -105,6 +105,8 @@
 - setAttrs (_baseObj, { ...rest })
 - getNumAttr (_baseObj, _attrkey)
 - [**hasVal** (_data)](fnc-c0017-hasVal) [:pencil:](fnc-c0017-hasVal/_edit)
+- hasValInArray (_val, _array, _pos)
+- hasArrayList (_data, _length)
 - [**listMatching** (_str, _list, { prefix, suffix })](fnc-c0006-listMatching) [:pencil:](fnc-c0006-listMatching/_edit)
 - [**fuzzyListMatching** (_str, _headerList, _footerList)](fnc-c0039-fuzzyListMatching) [:pencil:](fnc-c0039-fuzzyMatching/_edit)
 - [**checkLightOrDark** (_colorStr)](fnc-c0041-checkLightOrDark) [:pencil:](fnc-c0041-checkLightOrDark/_edit)
@@ -296,8 +298,9 @@
 - **pushArrows** (_dataObj, _speedOnFrame, _motionOnFrame, _firstArrivalFrame)
   - **setNotes** (_j, _k, _data, _startPoint, _header, _frzFlg)
   - **calcNotes** (_j, _data, _header, _frzFlg)
-  - **calcColorData** (_header)
-  - calcCssMotion (_header)
+  - **calcDataTiming** (_type, _header, _term, _setFunc, { _colorFlg, _calcFrameFlg } )
+  - calcColorData (_header) ※ ver24.6.0で廃止 
+  - calcCssMotion (_header) ※ ver24.6.0で廃止
 - **getArrowStartFrame** (_frame, _speedOnFrame, _motionOnFrame)
 - isFrzHitColor (_val)
 - **getFrzLength** (_speedOnFrame, _startFrame, _endFrame)
