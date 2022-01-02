@@ -1,7 +1,16 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
 
 | **v24** | [**v23 ->**](Changelog-v23)  
-(**🔖 9 Releases**)
+(**🔖 10 Releases**)
+
+## v24.6.0 ([2022-01-02](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.0))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.6.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.6.0...master#files_bucket) 
+- ⭐ フェードイン時にそれまでの色変化・モーションデータを保持するように変更 ( PR [#1181](https://github.com/cwtickle/danoniplus/pull/1181) )
+- ⭐ 13keyのスクロール拡張にCrossを追加 ( PR [#1180](https://github.com/cwtickle/danoniplus/pull/1180) )
+- 🛠️ 色変化計算部分について計算スキップを廃止 ( PR [#1182](https://github.com/cwtickle/danoniplus/pull/1182) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.6.0)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.5.1...v24.6.0#files_bucket)
 
 ## v24.5.1 ([2021-12-13](https://github.com/cwtickle/danoniplus/releases/tag/v24.5.1))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.5.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.5.1...master#files_bucket) 
