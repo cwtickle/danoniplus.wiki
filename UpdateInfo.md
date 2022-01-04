@@ -3,6 +3,16 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
+## ⭐ v25 ([Changelog](Changelog-v25))
+- フェードイン時にそれまでの歌詞表示、背景・マスク表示データを保持するように変更
+
+### 💡 Feature Updates
+- [**v25.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v25.0.0)
+
+## 📔 Documentation
+- [共通設定ファイル仕様](dos_setting)
+- 譜面ヘッダー設定 ( [unStockCategory](dos-h0084-unStockCategory) / [wordStockForceDel / backStockForceDel / maskStockForceDel](dos-h0085-stockForceDel) )
+
 ## ⭐ v24 ([Changelog](Changelog-v24))
 - 各種メッセージの**日本語・英語の切り替え**機能を追加
 - プレイ画面の譜面名にシャッフル名称を追加
