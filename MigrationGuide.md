@@ -2,6 +2,35 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases)をご覧ください。
 - 更新情報の概要については[更新情報(UpdateInfo)](UpdateInfo)もご覧ください。
 
+## ⭐ v24 -> v25
+ReleasesのFiles Changedの項目を参照してください。
+
+### 1. フェードイン前のデータの保持方法変更
+- v25.0.0より、歌詞表示及び背景・マスク表示についてはフェードイン前のデータを原則保持するようになりました。  
+ただし同一階層のものは原則不要のため、除外しています。  
+- この変更のほとんどは影響を受けませんが、背景・マスク表示でCSSフェードアウトを多用している場合、
+フェードインでプレイ時、表示がおかしくなる可能性があります。
+
+#### 🛠 修正事項 (方法1)
+- CSSフェードアウトしているアニメーション名を拾い出し、danoni_setting.jsの下記変数名にリストアップしてください。  
+なお下記リストは部分一致で検索を行うため、文字列の一部を共通化できる場合、まとめた方が記述を少なくできます。
+```javascript
+const g_presetStockForceDelList = {
+	word: [],
+	back: [`fade`, `out`, `disappear`],
+	mask: [`fade`, `out`],
+};
+```
+
+- 作品別の指定も可能です。[こちら](dos-h0085-stockForceDel)を参考にしてください。
+
+#### 🛠 修正事項 (方法2)
+- danoni_setting.jsに以下の記述を行うことで、従来の設定を維持できます。  
+まとめて無効化する方法で、取り急ぎ対策を取る場合に有用です。
+```javascript
+const g_presetUnStockCategories = [`word`, `back`, `mask`];
+```
+
 ## ⭐ v23 -> v24
 ReleasesのFiles Changedの項目を参照してください。
 
