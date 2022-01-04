@@ -28,6 +28,7 @@ ver25.0.0より、フェードイン時にフェードイン前のデータを�
 
 ### 関連項目
 - [unStockCategory](dos-h0084-unStockCategory) [:pencil:](dos-h0084-unStockCategory/_edit) フェードイン前のデータを保持しない種別のリスト
+- [共通設定ファイル仕様](dos_setting)
 
 ### 更新履歴
 
