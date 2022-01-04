@@ -503,10 +503,44 @@ const g_lblRenames = {
 }
 ```
 
+### フェードイン前のデータを保持しない種別の設定 (g_presetUnStockCategories)
+⇒ 指定があった場合に優先される譜面ヘッダー：[UnStockCategory](dos-h0084-UnStockCategory)
+- ver25.0.0より、フェードイン時にフェードイン前のデータを原則保持し、  
+プレイ開始時にそのデータを同時に表示する形式に変わりました。
+ただ、作品によっては不都合が出ることが想定されるため、この設定を使って、従来通り保持しない設定をまとめて行うことができます。
+
+```javascript
+const g_presetUnStockCategories = [`back`, `mask`];
+```
+※譜面ヘッダーと同時に指定した場合、両方の設定が反映されます。
+
+### フェードイン前のデータを保持しないパターンの設定 (g_presetStockForceDelList)
+⇒ 指定があった場合に優先される譜面ヘッダー：[word/back/maskStockForceDel](dos-h0085-stockForceDel)
+- ver25.0.0より、フェードイン時にフェードイン前のデータを原則保持し、  
+プレイ開始時にそのデータを同時に表示する形式に変わりました。
+g_presetUnStockCategories と同様、作品によっては不都合が出ることを回避するための設定ですが、この設定では種別ごとにどのパターンを除外するかを指定することが可能です。
+
+|種別|無効にするパターンの対象|
+|----|----|
+|word (歌詞表示)|歌詞表示本体|
+|back, mask (背景・マスク)|アニメーション名|
+
+```javascript
+const g_presetStockForceDelList = {
+	word: [],
+	back: [`fade`, `out`], // アニメーション名に「fade」「Fade」「out」が含まれる場合はフェードイン前のデータは読み込まない
+	mask: [],
+};
+```
+※英字は小文字で指定する必要があります。
+※譜面ヘッダーと同時に指定した場合、両方の設定が反映されます。
+
+
 ## 更新履歴
 
 |Version|変更内容|
 |----|----|
+|[v25.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.0.0)|・フェードイン前のデータを保持しない設定(g_presetUnStockCategories, g_presetStockForceDelList)を追加|
 |[v24.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v24.0.0)|・ラベルテキスト、オンマウステキスト、確認メッセージ定義について<br>　言語別の設定に対応 (g_local_lblNameObj, g_local_msgObj)|
 |[v23.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.0)|・デフォルト画像セットの設定(g_presetImageSets)に3つ目、4つ目の項目を追加|
 |[v23.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.0.0)|・デフォルト画像セットの設定名、定義方法を変更<br>　(g_presetImageSet -> g_presetImageSets)|
