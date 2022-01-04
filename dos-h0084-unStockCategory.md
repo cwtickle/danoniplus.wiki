@@ -1,0 +1,23 @@
+[← 譜面ヘッダー仕様に戻る](dos_header)
+## unStockCategory
+
+### 使い方
+```
+|unStockCategory=back,mask|
+```
+### 説明
+ver25.0.0より、フェードイン時にフェードイン前のデータを原則保持し、  
+プレイ開始時にそのデータを同時に表示する形式に変わりました。  
+ただ、作品によっては不都合が出ることが想定されるため、従来通り保持しない設定をまとめて行うための設定です。
+
+指定可能な値は、「word」(歌詞表示)、「back」（背景表示・モーション）、「mask」（マスク表示・モーション）の3種類です。  
+カンマ区切りで複数指定が可能です。
+
+### 関連項目
+- [word/back/maskStockForceDel](dos-h0085-stockForceDel) [:pencil:](dos-h0085-stockForceDel/_edit) フェードイン前のデータを保持しないパターンの設定
+
+### 更新履歴
+
+|Version|変更内容|
+|----|----|
+|[v25.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.0.0)|・初回実装|
