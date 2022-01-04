@@ -4,7 +4,7 @@
 ### 使い方
 ```
 |wordStockForceDel=|         // 無指定のため、除外条件なし
-|backStockForceDel=fade|  // leftToRightFade、fadeoutなどのアニメーションが除外対象
+|backStockForceDel=fade|     // leftToRightFade、fadeoutなどのアニメーションが除外対象
 |maskStockForceDel=fade,disappear|
 ```
 ### 説明
