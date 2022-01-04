@@ -3,6 +3,9 @@
  [**<- v23**](Changelog-v23) | **v22** | [**v21 ->**](Changelog-v21)  
 (**🔖 11 Releases**)
 
+## [Warning] 更新終了後の不具合情報
+- [更新を終了したバージョンの不具合情報#v22](DeprecatedVersionBugs#v22) を参照
+
 ## v22.5.6 ([2021-10-27](https://github.com/cwtickle/danoniplus/releases/tag/v22.5.6))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v22.5.6/support/v22?style=social)](https://github.com/cwtickle/danoniplus/compare/v22.5.6...support/v22#files_bucket) 
 - 🐞 Reverse時のarrowMotionDataが正しく反映されない問題を修正 ( PR [#1146](https://github.com/cwtickle/danoniplus/pull/1146) ) <- :boom: [**v22.5.4**](Changelog-v22#v2254-2021-10-04)
