@@ -22,6 +22,8 @@
   - [ラベルテキスト設定 (g_local_lblNameObj)](#ラベルテキスト設定-g_local_lblNameObj)
   - [オンマウステキスト、確認メッセージ定義設定 (g_local_msgObj)](#オンマウステキスト確認メッセージ定義設定-g_local_msgobj)
   - [設定名の上書き可否設定 (g_lblRenames)](#設定名の上書き可否設定-g_lblRenames)
+  - [フェードイン前のデータを保持しない種別の設定 (g_presetUnStockCategories)](#フェードイン前のデータを保持しない種別の設定-g_presetUnStockCategories)
+  - [フェードイン前のデータを保持しないパターンの設定 (g_presetStockForceDelList)](#フェードイン前のデータを保持しないパターンの設定-g_presetStockForceDelList)
 - [更新履歴](#更新履歴)
 
 </details>
