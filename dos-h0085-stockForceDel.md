@@ -7,6 +7,8 @@
 |backStockForceDel=fade|     // leftToRightFade、fadeoutなどのアニメーションが除外対象
 |maskStockForceDel=fade,disappear|
 ```
+※英字は小文字で指定する必要があります。
+
 ### 説明
 ver25.0.0より、フェードイン時にフェードイン前のデータを原則保持し、  
 プレイ開始時にそのデータを同時に表示する形式に変わりました。  
