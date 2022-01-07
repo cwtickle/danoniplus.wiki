@@ -45,6 +45,8 @@ const g_presetFrzColors = true;
 -> |frzColor=a,a,a,a$b,b,b,b$c,c,c,c$d,d,d,d$e,e,e,e|
 ```
 
+ver25.1.0以降は、この値をfalseに設定したとき、矢印に適用している個別／全体色変化もフリーズアローに適用するよう変更しました。  
+trueの場合はこのルールは適用しません。
 
 ### 関連項目
 - [**frzColor**](dos-h0004-frzColor) (*, ★) [:pencil:](dos-h0004-frzColor/_edit) フリーズアロー色
@@ -53,5 +55,6 @@ const g_presetFrzColors = true;
 
 |Version|変更内容|
 |----|----|
+|[v25.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.1.0)|・falseに設定したとき、矢印に適用している個別／全体色変化もフリーズアローに適用するよう変更|
 |[v13.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v13.3.1)|・フリーズアロー色(frzColor)の補完ルールを一部変更|
 |[v13.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v13.1.1)|・初回実装|
