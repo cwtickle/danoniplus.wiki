@@ -38,6 +38,28 @@ const g_presetStockForceDelList = {
 const g_presetUnStockCategories = [`word`, `back`, `mask`];
 ```
 
+### 2. 内部変数名の扱い変更
+- ver25.1.0より、個別・全体色変化をまとめて扱うように変更したことで、  
+内部変数の扱いが変わっています。
+
+#### 変数名が統合されたもの
+
+|従来変数|変更後変数|用途|
+|----|----|----|
+|g_workObj.mkColor<br>g_workObj.mkAColor|g_workObj.mkColor|個別・全体色変化（矢印の種別）|
+|g_workObj.mkColorCd<br>g_workObj.mkAColorCd|g_workObj.mkColorCd|個別・全体色変化（矢印用カラーコード）|
+|g_workObj.mkFColor<br>g_workObj.mkFAColor|g_workObj.mkFColorNormal<br>g_workObj.mkFColorNormalBar<br>g_workObj.mkFColorHit<br>g_workObj.mkFColorHitBar|個別・全体色変化（フリーズアローの種別）|
+|g_workObj.mkFColorCd<br>g_workObj.mkFAColorCd|g_workObj.mkFColorNormalCd<br>g_workObj.mkFColorNormalBarCd<br>g_workObj.mkFColorHitCd<br>g_workObj.mkFColorHitBarCd|個別・全体色変化（フリーズアロー用カラーコード）|
+
+#### 変数名は同じだが配列の扱いが変わったもの
+
+|対象変数|従来の扱い|今後の扱い|
+|----|----|----|
+|g_scoreObj.colorData|(フレーム数, 色番号, カラーコード)の3つ1セット|(フレーム数, 色番号, カラーコード, 全体色変化フラグ)の4つ1セット|
+
+#### 🛠 修正事項
+- これらの変数群を使用している場合、上記のように変数名を見直してください。
+
 ## ⭐ v23 -> v24
 ReleasesのFiles Changedの項目を参照してください。
 
