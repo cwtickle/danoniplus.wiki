@@ -5,7 +5,7 @@
 
 ## v25.2.0 ([2022-01-15](https://github.com/cwtickle/danoniplus/releases/tag/v25.2.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v25.2.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v25.2.0...master#files_bucket) 
-- ⭐ キーコンフィグが隠れる場合に横スクロールできるよう対応 ( PR [#1189](https://github.com/cwtickle/danoniplus/pull/1189) )
+- ⭐ キーコンフィグ画面でオブジェクトの一部が隠れる場合に横スクロールできるよう対応 ( PR [#1189](https://github.com/cwtickle/danoniplus/pull/1189) )
 - 🛠️ 設定画面間のページ移動を関数化 ( PR [#1189](https://github.com/cwtickle/danoniplus/pull/1189) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v25.2.0)
