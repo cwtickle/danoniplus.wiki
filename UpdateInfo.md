@@ -5,9 +5,12 @@
 
 ## ⭐ v25 ([Changelog](Changelog-v25))
 - フェードイン時にそれまでの歌詞表示、背景・マスク表示データを保持するように変更
+- 条件付きで矢印の色変化に追随して**フリーズアローにも同じ色変化を適用**する機能を実装
+- フェードイン時に個別色変化と全体色変化が混在している場合でも色変化が反映されるよう変更
+- キーコンフィグ画面でオブジェクトの一部が隠れる場合に横スクロールできるよう対応
 
 ### 💡 Feature Updates
-- [**v25.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v25.0.0)
+- [v25.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.2.0) / [**v25.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v25.1.0) / [**v25.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v25.0.0)
 
 ## 📔 Documentation
 - [共通設定ファイル仕様](dos_setting)
