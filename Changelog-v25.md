@@ -1,7 +1,17 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
 
 | **v25** | [**v24 ->**](Changelog-v24)  
-(**🔖 3 Releases**)
+(**🔖 4 Releases**)
+
+## v25.3.0 ([2022-01-16](https://github.com/cwtickle/danoniplus/releases/tag/v25.3.0))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v25.2.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v25.3.0...master#files_bucket) 
+- ⭐ customjs, skinTypeの2ファイル制限を撤廃 ( PR [#1191](https://github.com/cwtickle/danoniplus/pull/1191) )
+- ⭐ カスタム関数 （XXXInit, XXXInit2 など）について、XXXInitが無くてもXXXInit2の直接呼び出しが可能になるよう変更 ( PR [#1191](https://github.com/cwtickle/danoniplus/pull/1191) )
+- ⭐ 独自のcssファイルを読み込む設定を実装 ( PR [#1193](https://github.com/cwtickle/danoniplus/pull/1193) )
+- 🛠️ 14i, 16ikeyのAA部分の代替キーを設定 ( PR [#1192](https://github.com/cwtickle/danoniplus/pull/1192) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v25.3.0)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v25.2.0...v25.3.0#files_bucket)
 
 ## v25.2.0 ([2022-01-15](https://github.com/cwtickle/danoniplus/releases/tag/v25.2.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v25.2.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v25.2.0...master#files_bucket) 
