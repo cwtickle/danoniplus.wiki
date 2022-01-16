@@ -12,6 +12,8 @@
 未指定の場合、`default`スキンが適用されます。  
 1つ目は共通スキン、2つ目は作品個別スキンのような使い方が可能です。
 
+ver25.3.0以降は最大2つの制限が無くなり、3つ以上も指定できるようになりました。
+
 ### 補足  
 両方で同じスタイルが指定された場合は、以下の優先度で適用されます。  
 なお、`!important`指定した場合はこの限りではありません。
@@ -23,11 +25,13 @@
 - [**frzColor**](dos-h0004-frzColor) (*, ★) [:pencil:](dos-h0004-frzColor/_edit) フリーズアロー色
 - [setShadowColor](dos-h0041-setShadowColor) [:pencil:](dos-h0041-setShadowColor/_edit) 矢印の内側を塗りつぶす設定および色の設定
 - [**customjs**](dos-h0019-customjs) [:pencil:](dos-h0019-customjs/_edit) カスタムjsファイルの指定
+- [customcss](dos-h0086-customcss) [:pencil:](dos-h0086-customcss/_edit) カスタムcssファイルの指定
 - [settingType](dos-h0056-settingType) [:pencil:](dos-h0056-settingType/_edit) 共通設定名
 
 ### 更新履歴
 
 |Version|変更内容|
 |----|----|
+|[v25.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.3.0)|・最大2ファイルの制限を撤廃|
 |[v19.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.3.0)|・カレント＋サブディレクトリ指定に対応|
 |[v10.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v10.0.0)|・初回実装|
