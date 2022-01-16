@@ -18,6 +18,8 @@
 
 ## 📔 Documentation
 - [共通設定ファイル仕様](dos_setting)
+- [カスタム関数の定義](AboutCustomFunction)
+- [カスタムjs(スキンjs)による処理割込み](AboutCustomJs)
 - 譜面ヘッダー設定 ( [unStockCategory](dos-h0084-unStockCategory) / [wordStockForceDel / backStockForceDel / maskStockForceDel](dos-h0085-stockForceDel) / [customjs](dos-h0019-customjs) / [customcss](dos-h0086-customcss) / [skinType](dos-h0054-skinType) )
 
 ## ⭐ v24 ([Changelog](Changelog-v24))
