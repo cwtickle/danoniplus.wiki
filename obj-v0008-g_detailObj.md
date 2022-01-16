@@ -25,13 +25,13 @@ const g_detailObj = {
 
 ### プロパティ
 ※設定されるプロパティはすべて譜面毎の配列になっています。
-- arrowCnt
-- frzCnt
-- maxDensity
-- densityData
-- startFrame
-- playingFrame
-- playingFrameWithBlank
-- speedData
-- boostData
-- toolDif
+- arrowCnt - 矢印数
+- frzCnt - フリーズアロー数
+- maxDensity - 最大密度
+- densityData - 密度グラフデータ(16分割)
+- startFrame - 開始フレーム数
+- playingFrame - プレイフレーム数
+- playingFrameWithBlank - プレイフレーム数(blankFrame込み)
+- speedData - 全体速度変化数
+- boostData - 個別速度変化数
+- toolDif - レベル計算ツール算出値
