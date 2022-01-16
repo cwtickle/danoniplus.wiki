@@ -8,13 +8,17 @@
 - 条件付きで矢印の色変化に追随して**フリーズアローにも同じ色変化を適用**する機能を実装
 - フェードイン時に個別色変化と全体色変化が混在している場合でも色変化が反映されるよう変更
 - キーコンフィグ画面でオブジェクトの一部が隠れる場合に横スクロールできるよう対応
+- customjs, skinTypeの**2ファイル制限を撤廃**
+- カスタム関数（XXXInit, XXXInit2 など）について、XXXInitが無くてもXXXInit2の直接呼び出しが可能になるよう変更
+- 独自のcssファイルを読み込む設定を実装
+- 14i, 16ikeyのAA部分の代替キーを設定
 
 ### 💡 Feature Updates
-- [v25.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.2.0) / [**v25.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v25.1.0) / [**v25.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v25.0.0)
+- [**v25.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v25.3.0) / [v25.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.2.0) / [**v25.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v25.1.0) / [**v25.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v25.0.0)
 
 ## 📔 Documentation
 - [共通設定ファイル仕様](dos_setting)
-- 譜面ヘッダー設定 ( [unStockCategory](dos-h0084-unStockCategory) / [wordStockForceDel / backStockForceDel / maskStockForceDel](dos-h0085-stockForceDel) )
+- 譜面ヘッダー設定 ( [unStockCategory](dos-h0084-unStockCategory) / [wordStockForceDel / backStockForceDel / maskStockForceDel](dos-h0085-stockForceDel) / [customjs](dos-h0019-customjs) / [customcss](dos-h0086-customcss) / [skinType](dos-h0054-skinType) )
 
 ## ⭐ v24 ([Changelog](Changelog-v24))
 - 各種メッセージの**日本語・英語の切り替え**機能を追加
