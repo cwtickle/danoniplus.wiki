@@ -64,7 +64,8 @@
 - [キー数仕様](keys) ／ [カスタムキーテンプレート](tips-0004-extrakeys) ／ [色付きオブジェクト仕様](AboutColorObject)
 
 ### 通常の設定でできないような仕掛けを作りたい (上級者向け、考え方のみ)
-- [カスタムjs(スキンjs)による処理割込み](AboutCustomJs) ／ [オブジェクト構成・ボタン](DOM)
+- [カスタムjs(スキンjs)による処理割込み](AboutCustomJs) ／ [カスタム関数の定義](AboutCustomFunction)
+- [オブジェクト構成・ボタン](DOM)
 - [ID一覧](IdReferenceIndex) ／ [オブジェクト一覧](ObjectReferenceIndex)
 
 ### 警告が出た場合の対処方法を知りたい
