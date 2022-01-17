@@ -1,7 +1,16 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
 
 [**<- v25**](Changelog-v25) | **v24** | [**v23 ->**](Changelog-v23)  
-(**🔖 10 Releases**)
+(**🔖 11 Releases**)
+
+## v24.6.1 ([2022-01-18](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.1))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.6.1/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.6.1...support/v24#files_bucket) 
+- 🛠️ 0フレーム指定の色変化、モーションデータに対応 ( PR [#1197](https://github.com/cwtickle/danoniplus/pull/1197) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.6.1)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.6.0...v24.6.1#files_bucket)
+
+---
 
 ## v24.6.0 ([2022-01-02](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.6.0/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.6.0...support/v24#files_bucket) 
