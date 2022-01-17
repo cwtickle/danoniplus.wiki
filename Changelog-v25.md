@@ -1,7 +1,14 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
 
 | **v25** | [**v24 ->**](Changelog-v24)  
-(**🔖 4 Releases**)
+(**🔖 5 Releases**)
+
+## v25.3.1 ([2022-01-18](https://github.com/cwtickle/danoniplus/releases/tag/v25.3.1))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v25.3.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v25.3.1...master#files_bucket) 
+- 🐞 g_scoreObj.baseFrame の初期化誤りを修正 ( Issue [#1196](https://github.com/cwtickle/danoniplus/pull/1196), PR [#1197](https://github.com/cwtickle/danoniplus/pull/1197) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v25.3.1)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v25.3.0...v25.3.1#files_bucket)
 
 ## v25.3.0 ([2022-01-16](https://github.com/cwtickle/danoniplus/releases/tag/v25.3.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v25.3.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v25.3.0...master#files_bucket) 
