@@ -31,6 +31,7 @@ importCssFile(`${g_headerObj.skinRoot}danoni_skin_${g_headerObj.skinType}.css?${
 
 ### 関連項目
 - [loadScript](fnc-c0010-loadScript)
+- [loadMultipleFiles](fnc-c0044-loadMultipleFiles)
 
 ### 更新履歴
 
