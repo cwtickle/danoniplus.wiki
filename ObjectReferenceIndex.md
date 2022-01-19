@@ -41,7 +41,7 @@
     - initAfterDosLoaded ()
       - initAfterCssLoaded ()
     - loadSettingJs ()
-    - loadMultipleFiles(_j, _fileData, _loadType, _afterFunc)
+    - [**loadMultipleFiles** (_j, _fileData, _loadType, _afterFunc)](fnc-c0044-loadMultipleFiles) [:pencil:](fnc-c0044-loadMultipleFiles/_edit)
 2. タイトル表示
     - titleInit ()
        - getLinkSiz (_name)
