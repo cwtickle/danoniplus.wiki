@@ -8,10 +8,34 @@
 ```javascript
 const g_hidSudObj = {
     filterPos: 10,
-    pgDown: {},
-    pgUp: {},
-    std: {},
-    filterPosDefault: {},
+
+    'Visible': 1,
+    'Hidden': 0,
+    'Hidden+': 0,
+    'Sudden': 1,
+    'Sudden+': 1,
+    'Hid&Sud+': 1,
+
+    filterPosDefault: {
+        'Visible': 0,
+        'Hidden': 50,
+        'Sudden': 40,
+    },
+    pgDown: {
+        'Hidden+': { OFF: `PageDown`, ON: `PageUp`, },
+        'Sudden+': { OFF: `PageUp`, ON: `PageDown`, },
+        'Hid&Sud+': { OFF: `PageUp`, ON: `PageDown`, },
+    },
+    pgUp: {
+        'Hidden+': { OFF: `PageUp`, ON: `PageDown`, },
+        'Sudden+': { OFF: `PageDown`, ON: `PageUp`, },
+        'Hid&Sud+': { OFF: `PageDown`, ON: `PageUp`, },
+    },
+    std: {
+        'Hidden+': { OFF: 0, ON: 1, },
+        'Sudden+': { OFF: 1, ON: 0, },
+        'Hid&Sud+': { OFF: 1, ON: 0, },
+    },
 };
 ```
 
