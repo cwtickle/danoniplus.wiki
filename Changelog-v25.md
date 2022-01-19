@@ -1,7 +1,14 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
 
 | **v25** | [**v24 ->**](Changelog-v24)  
-(**🔖 5 Releases**)
+(**🔖 6 Releases**)
+
+## v25.3.3 ([2022-01-19](https://github.com/cwtickle/danoniplus/releases/tag/v25.3.3))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v25.3.3/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v25.3.3...master#files_bucket) 
+- 🐞 skinTypeがDefaultのとき、背景が正しく表示されないことがある問題を修正 ( PR [#1201](https://github.com/cwtickle/danoniplus/pull/1201) ) <- 💥 [**v25.3.0**](Changelog-v25#v2530-2022-01-16)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v25.3.3)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v25.3.2...v25.3.3#files_bucket)
 
 ## v25.3.2 ([2022-01-18](https://github.com/cwtickle/danoniplus/releases/tag/v25.3.2))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v25.3.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v25.3.2...master#files_bucket) 
