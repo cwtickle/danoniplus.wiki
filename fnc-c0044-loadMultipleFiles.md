@@ -1,0 +1,39 @@
+[← オブジェクトリファレンスに戻る](ObjectReferenceIndex)  
+
+# loadMultipleFiles
+### 概要
+- ファイル名、ディレクトリ（絶対パス）のデータを1セットとした配列を使って  
+ファイルの読み込みを再帰的に行う関数。
+- _loadTypeが`js`の場合で、連携されたファイル名の拡張子が「.css」の場合、cssファイルとして読み込む。
+- _loadTypeが`css`の場合は、連携されたファイル名が「.js」ファイルであっても、「.css」に置き換えて読み込む。
+
+### _fileDataのフォーマット例
+```javascript
+const _fileData = [[`danoni_custom.js`, `C:/danoni/danoniplus/js/`], [`danoni_special.css`, `C:/danoni/danoniplus/css/`]];
+```
+
+### 引数（括弧内はデフォルト値）
+
+|引数|型|必須|指定内容|
+|----|----|----|----|
+|_j|number|*|_fileDataの取得位置(0以上を指定)|
+|_fileData|array2|*|ファイル名, ディレクトリ名を1セットとした二次元配列。<br>通常、**getFilePath**関数で取得した値を使う。|
+|_loadType|string|*|読み込むファイルの拡張子を指定。現状はjs, cssに対応。|
+|_afterFunc|function||読込完了後に実行する関数|
+
+### 返却値
+- なし
+
+### 使用例
+```javascript
+loadMultipleFiles(0, g_headerObj.jsData, `js`, _ => {
+	loadLegacyCustomFunc();
+	loadDos(_ => getScoreDetailData(0), 0, true);
+});
+```
+
+### 更新履歴
+
+|Version|変更内容|
+|----|----|
+|[v25.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.3.0)|・初回実装|
