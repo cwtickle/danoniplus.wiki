@@ -41,7 +41,7 @@
     - initAfterDosLoaded ()
       - initAfterCssLoaded ()
     - loadSettingJs ()
-    - loadCustomJs (_afterFunc)
+    - loadMultipleFiles(_j, _fileData, _loadType, _afterFunc)
 2. タイトル表示
     - titleInit ()
        - getLinkSiz (_name)
