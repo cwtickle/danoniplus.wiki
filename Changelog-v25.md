@@ -5,7 +5,7 @@
 
 ## v25.3.2 ([2022-01-18](https://github.com/cwtickle/danoniplus/releases/tag/v25.3.2))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v25.3.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v25.3.2...master#files_bucket) 
-- 🛠️ 0フレーム指定の色変化、モーションデータに対応 ( PR [#1197](https://github.com/cwtickle/danoniplus/pull/1197) )
+- 🛠️ 0フレーム指定の色変化、モーションデータに対応 ( PR [#1199](https://github.com/cwtickle/danoniplus/pull/1199) )
 - 🐞 g_scoreObj.baseFrame の初期化誤りを修正 ( Issue [#1196](https://github.com/cwtickle/danoniplus/pull/1196), PR [#1197](https://github.com/cwtickle/danoniplus/pull/1197) ) <- 💥 [**v25.3.0**](Changelog-v25#v2530-2022-01-16)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v25.3.2)
