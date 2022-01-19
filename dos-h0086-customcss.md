@@ -1,5 +1,5 @@
 [← 譜面ヘッダー仕様に戻る](dos_header)
-## customjs
+## customcss
 
 ### 使い方
 ```
