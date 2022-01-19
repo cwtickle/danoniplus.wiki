@@ -32,6 +32,10 @@ loadMultipleFiles(0, g_headerObj.jsData, `js`, _ => {
 });
 ```
 
+### 関連項目
+- [**getFilePath** (_fileName, _directory)](fnc-c0037-getFilePath)
+- [**loadDos** (_afterFunc, _scoreId, _cyclicFlg)](fnc-c0011-loadDos)
+
 ### 更新履歴
 
 |Version|変更内容|
