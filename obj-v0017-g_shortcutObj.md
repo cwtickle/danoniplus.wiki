@@ -35,17 +35,16 @@ const g_shortcutObj = {
         ShiftLeft_KeyD: { id: `lnkDifficultyL` },
         KeyD: { id: `lnkDifficultyR` },
         ShiftLeft_ArrowRight: { id: `lnkSpeedR` },
-        AltLeft_ArrowRight: { id: `lnkSpeedRRR` },
+        AltLeft_ArrowRight: { id: `lnkSpeedHR` },
         ArrowRight: { id: `lnkSpeedRR` },
         ShiftLeft_ArrowLeft: { id: `lnkSpeedL` },
-        AltLeft_ArrowLeft: { id: `lnkSpeedLLL` },
+        AltLeft_ArrowLeft: { id: `lnkSpeedHL` },
         ArrowLeft: { id: `lnkSpeedLL` },
         KeyL: { id: `lnkDifficulty` },
 
         ShiftLeft_KeyM: { id: `lnkMotionL` },
         KeyM: { id: `lnkMotionR` },
-        ArrowUp: { id: `btnReverse` },
-        ShiftLeft_ArrowDown: { id: `lnkScrollL` },
+        ArrowUp: { id: `lnkScrollL` },
         ArrowDown: { id: `lnkScrollR` },
         KeyR: { id: `lnkReverseR` },
 
@@ -56,16 +55,20 @@ const g_shortcutObj = {
         ShiftLeft_KeyG: { id: `lnkGaugeL` },
         KeyG: { id: `lnkGaugeR` },
 
+        AltLeft_ShiftLeft_Semicolon: { id: `lnkAdjustmentHR` },
         ShiftLeft_Semicolon: { id: `lnkAdjustmentR` },
         AltLeft_Semicolon: { id: `lnkAdjustmentRRR` },
         Semicolon: { id: `lnkAdjustmentRR` },
+        AltLeft_ShiftLeft_Minus: { id: `lnkAdjustmentHL` },
         ShiftLeft_Minus: { id: `lnkAdjustmentL` },
         AltLeft_Minus: { id: `lnkAdjustmentLLL` },
         Minus: { id: `lnkAdjustmentLL` },
 
+        AltLeft_ShiftLeft_NumpadAdd: { id: `lnkAdjustmentHR` },
         ShiftLeft_NumpadAdd: { id: `lnkAdjustmentR` },
         AltLeft_NumpadAdd: { id: `lnkAdjustmentRRR` },
         NumpadAdd: { id: `lnkAdjustmentRR` },
+        AltLeft_ShiftLeft_NumpadSubtract: { id: `lnkAdjustmentHL` },
         ShiftLeft_NumpadSubtract: { id: `lnkAdjustmentL` },
         AltLeft_NumpadSubtract: { id: `lnkAdjustmentLLL` },
         NumpadSubtract: { id: `lnkAdjustmentLL` },
@@ -145,6 +148,8 @@ const g_shortcutObj = {
     },
     keyConfig: {
         Escape: { id: `btnBack` },
+        Backspace_Enter: { id: `btnPlay` },
+        Backspace_NumpadEnter: { id: `btnPlay` },
     },
     loadingIos: {
         Enter: { id: `btnPlay` },
@@ -170,8 +175,11 @@ const g_shortcutObj = {
 
 |Version|変更内容|
 |----|----|
+|[v24.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v24.4.0)|・キーコンフィグ画面のPlayボタンにショートカットキーを割り当て|
+|[v23.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v23.3.1)|・ReverseをRキー、Scrollを上下キーに変更|
+|[v23.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.2.0)|・Adjustmentのショートカット割り当て仕様を変更<br>( <kbd>Shift</kbd>+<kbd>+ / -</kbd> ±5frame / <kbd>+ / -</kbd> ±1frame / <kbd>Alt</kbd>+<kbd>+ / -</kbd> ±0.5frame / <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>+ / -</kbd> ±0.1frame)|
 |[v23.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.0)|・Speedについて±0.05倍速刻みのショートカットキーを割り当て<br>・Enterキーに割り当てている操作に対してテンキーにも対応|
-|[v23.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.0.0)|・Adjustmentのショートカット割り当て仕様を変更|
+|[v23.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.0.0)|・Adjustmentのショートカット割り当て仕様を変更<br>( <kbd>Shift</kbd>+<kbd>+ / -</kbd> ±3frame / <kbd>+ / -</kbd> ±0.5frame / <kbd>Alt</kbd>+<kbd>+ / -</kbd> ±0.1frame)|
 |[v21.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.5.0)|・譜面明細表示の逆回しに対するショートカットキーを割り当て<br>・タイトル画面、結果画面において「Ctrl+C」(コピー)が機能するように空のショートカットキーを割り当て|
 |[v21.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.0.0)|・譜面セレクター（子画面）のショートカットキーを割り当て|
 |[v20.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v20.4.0)|・タイトル画面のヘルプ、コメント画面開閉ボタンに対応するキーを割り当て<br>・loadingIos項目を追加(iOS系専用開始待ち画面)|
