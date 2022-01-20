@@ -278,13 +278,13 @@ g_headerObj.backTitleDepth = 6;
 
 ### 背景・マスク設定（リザルト）
 ※headerConvertではなくscoreConvertで定義
-- backResultData (array)
+- backResultData (array2)
 - backResultMaxDepth (number)
-- maskResultData (array)
+- maskResultData (array2)
 - maskResultMaxDepth (number)
-- backFailedData (array)
+- backFailedData (array2)
 - backFailedMaxDepth (number)
-- maskFailedData (array)
+- maskFailedData (array2)
 - maskFailedMaxDepth (number)
 
 ### カラーデータの過去データ互換設定
