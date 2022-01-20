@@ -18,26 +18,73 @@ g_headerObj.keyX = value;
 
 ### プロパティ
 (* :初期定義中に値が決まるプロパティ、@ :設定により置き換わる可能性のあるプロパティ)
+
+#### ファイル読込関係
+- jsData (array2)
+```javascript
+// カスタムjs, スキンjs, カスタムcssファイルのファイル名とディレクトリ名を管理
+g_headerObj.jsData = [[`danoni_custom.js`, `C:/danoniplus/js/`], [`danoni_skin_default.js`, `C:/danoniplus/skin/`]];
+```
+- defaultSkinFlg (boolean)
+
+#### 初期フォント
 - customFont (string) *
+
+#### オブジェクトの種類
+- imgType (array)
+```javascript
+// オブジェクトの種類(imgType)を定義。g_presetImageSetsと使い方は同じ
+g_headerObj.imgType[1] = {
+    name: `classic`,        // セット対象のフォルダ名：(img/classicフォルダ直下に画像一式を置く)
+    extension: `png`,       // 拡張子：`png`形式
+    rotateEnabled: true,    // 画像回転有無：true(回転有り)
+    flatStepHeight: 50,     // Flat時ステップ間隔：50(px) ※矢印サイズ
+};
+```
+
+#### 楽曲情報
 - musicTitles (array)
 - musicTitlesForView (array)
-- artistNames (array)
 - musicNos (array)
+```javascript
+// musicTitlesは1行用の曲名表示、musicTitlesForViewは複数行管理
+g_headerObj.musicTitles = [`曲名1-Special-`, `曲名2`];
+g_headerObj.musicTitlesForView = [[`曲名1`,`-Special-`], [`曲名2`]];
+
+// この場合、1・2譜面目は「曲名1-Special-」、3譜面目は「曲名2」
+g_headerObj.musicNos = [0, 0, 1];
+```
+- artistNames (array)
 - artistName (string)
 - artistUrl (string)
+
+#### 速度上限、下限
 - minSpeed (float)
 - maxSpeed (float)
+
+#### リトライ、タイトルバックのキーコード
 - keyRetry (number)
 - keyRetryDef (number)
 - keyTitleBack (number)
 - keyTitleBackDef (number)
+
+#### フリーズアローの許容フレーム数
 - frzAttempt (number)
+
+#### 制作者クレジット
 - tuning (string) @
 - creatorUrl (string)
 - tuningInit (string)
+
+#### 譜面情報
 - keyLabels (array)
 - difLabels (array)
 - initSpeeds (array)
+```javascript
+g_headerObj.keyLabels = [`7`, `11L`, `12`, `12`]; // 譜面毎のキー数
+g_headerObj.difLabels = [`Normal`, `Hard`, `Extreme`, `Extra`]; // 譜面毎の名前
+g_headerObj.initSpeeds = [2, 3, 4, 4.5]; // 譜面毎の初期速度。2x, 3x, 4x, 4.5x
+```
 - lifeBorders (array)
 - lifeRecoverys (array)
 - lifeDamages (array)
@@ -45,9 +92,14 @@ g_headerObj.keyX = value;
 - creatorNames (array)
 - keyLists (array)
 - difSelectorUse (boolean)
+
+#### グラデーション設定、矢印色設定
 - defaultColorgrd (array)
+```javascript
+// 自動グラデーション設定。1つ目は初期有効化の有無、2つ目はグラデーション有効時の中間色
+g_headerObj.defaultColorgrd = [false, `#111111`];
+```
 - colorCdPaddingUse (boolean)
-- maxLifeVal (float)
 - defaultFrzColorUse (boolean)
 - setColorInit (array)
 - setColor (array) @
@@ -75,7 +127,14 @@ g_headerObj.keyX = value;
 - frzShadowColorInit (array)
 - frzShadowColor (array2)
 - setDummyColor (array)
+
+#### ライフゲージ上限
+- maxLifeVal (float)
+
+#### ダミーノート割り当て用No
 - dummyScoreNos (array)
+
+#### 音楽再生位置、開始・終了位置の設定
 - blankFrame (number) @
 - blankFrameDef (number)
 - startFrame (array)
@@ -83,22 +142,41 @@ g_headerObj.keyX = value;
 - endFrame (array)
 - adjustment (array)
 - playbackRate (float)
-- jsData (array2)
-- defaultSkinFlg (boolean)
+
+#### Reverse時の歌詞表示をステップゾーン位置に追随する設定
 - bottomWordSetFlg (boolean)
+
+#### 楽曲ファイル設定
 - musicFolder (string)
 - musicUrls (array)
+
+#### ハッシュタグ設定
 - hashTag (string)
+
+#### 画像などの読込設定
 - autoPreload (boolean) *
 - preloadImages (array)
+
+#### 最終演出設定
 - finishView (string)
+
+#### 作品更新日
 - releaseDate (string)
+
+#### タイトル文字などのカスタム可否設定
 - customTitleUse (boolean)
 - customTitleArrowUse (boolean)
 - customBackUse (boolean)
 - customBackMainUse (boolean)
 - customReadyUse (boolean)
+
+#### Ready設定及びアニメーション、遅延設定
 - readyDelayFrame (number)
+- resultDelayFrame (number)
+- readyAnimationFrame (number)
+- readyAnimationName (string)
+
+#### デフォルトタイトルの詳細設定
 - titlesize (number)
 - titlefont (string)
 - titlegrds (array)
@@ -107,8 +185,14 @@ g_headerObj.keyX = value;
 - titlearrowgrd (string)
 - titlepos (string)
 - titlelineheight (number)
+
+#### フリーズアローの始点判定
 - frzStartjdgUse (boolean)
+
+#### 譜面名に制作者を付加する設定
 - makerView (boolean)
+
+#### 各種設定の禁止可否
 - motionUse (boolean)
 - scrollUse (boolean)
 - shuffleUse (boolean)
@@ -155,20 +239,40 @@ g_headerObj.keyX = value;
 - specialSet (switch) 
 - specialChainOFF (array)
 - transKeyUse (boolean) 
+
+#### 背景・マスク設定（タイトル・リザルト）
 - backTitleData (array)
 - backTitleMaxDepth (number)
 - maskTitleData (array)
 - maskTitleMaxDepth (number)
 - maskTitleButton (boolean) 
 - maskResultButton (boolean) 
+
+#### カラーデータの過去データ互換設定
 - colorDataType (string)
+
+#### リザルトモーション、譜面詳細画面の表示可否設定
 - resultMotionSet (boolean)
 - scoreDetailUse (boolean)
+
+#### 演出OFF時に判定位置をリセットする設定
 - jdgPosReset (boolean)
+
+#### コメント表示関連
 - commentVal (string)
 - commentExternal (boolean)
+
+#### Reverse時の歌詞の自動反転制御
 - wordAutoReverse (string)
+
+#### プレイ位置調整
 - playingWidth (number)
 - playingX (number)
+- customViewWidth (number)
 - justFrames (number)
+
+#### リザルトデータのカスタマイズ
 - resultFormat (string)
+
+#### フェードイン時にそれ以前のデータを蓄積しない種別(word, back, mask)を指定
+- unStockCategories (array)
