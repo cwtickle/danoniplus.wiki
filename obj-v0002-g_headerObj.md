@@ -21,6 +21,7 @@ g_headerObj.keyX = value;
 
 ### ファイル読込関係
 - jsData (array2)
+    - 関連項目: [loadMultipleFiles](fnc-c0044-loadMultipleFiles)
 ```javascript
 // カスタムjs, スキンjs, カスタムcssファイルのファイル名とディレクトリ名を管理
 g_headerObj.jsData = [[`danoni_custom.js`, `C:/danoniplus/js/`], [`danoni_skin_default.js`, `C:/danoniplus/skin/`]];
@@ -32,6 +33,7 @@ g_headerObj.jsData = [[`danoni_custom.js`, `C:/danoniplus/js/`], [`danoni_skin_d
 
 ### オブジェクトの種類
 - imgType (array)
+    - 関連項目: [imgType](dos-h0082-imgType)
 ```javascript
 // オブジェクトの種類(imgType)を定義。g_presetImageSetsと使い方は同じ
 g_headerObj.imgType[1] = {
@@ -46,6 +48,7 @@ g_headerObj.imgType[1] = {
 - musicTitles (array)
 - musicTitlesForView (array)
 - musicNos (array)
+    - 関連項目: [musicTitle](dos-h0001-musicTitle), [musicNo](dos-h0012-musicNo)
 ```javascript
 // musicTitlesは1行用の曲名表示、musicTitlesForViewは複数行管理
 g_headerObj.musicTitles = [`曲名1-Special-`, `曲名2`];
@@ -80,6 +83,7 @@ g_headerObj.musicNos = [0, 0, 1];
 - keyLabels (array)
 - difLabels (array)
 - initSpeeds (array)
+    - 関連項目: [difData](dos-h0002-difData)
 ```javascript
 g_headerObj.keyLabels = [`7`, `11L`, `12`, `12`]; // 譜面毎のキー数
 g_headerObj.difLabels = [`Normal`, `Hard`, `Extreme`, `Extra`]; // 譜面毎の名前
@@ -95,6 +99,7 @@ g_headerObj.initSpeeds = [2, 3, 4, 4.5]; // 譜面毎の初期速度。2x, 3x, 4
 
 ### グラデーション設定、矢印色設定
 - defaultColorgrd (array)
+    - 関連項目: [defaultColorgrd](dos-h0061-defaultColorgrd)
 ```javascript
 // 自動グラデーション設定。1つ目は初期有効化の有無、2つ目はグラデーション有効時の中間色
 g_headerObj.defaultColorgrd = [false, `#111111`];
@@ -110,6 +115,7 @@ g_headerObj.defaultColorgrd = [false, `#111111`];
 - setColorStrType0 (array)
 - setColorOrg (array)
 - setColorOrgType0 (array)
+    - 関連項目: [グラデーション仕様](dos-c0001-gradation)
 ```javascript
 // グラデーション適用後の矢印色設定
 g_headerObj.setColor = [`linear-gradient(to right, #ffff99, #9999ff)`, `#ffff0080`, ...];
@@ -210,6 +216,7 @@ g_headerObj.setColorOrg = [`#ffff99`, `#ffff0080`, ...];
 - stepzoneUse (boolean)
 - stepzoneSet (switch)
 - stepzoneChainOFF (array)
+    - 関連項目: [displayUse](dos-h0057-displayUse), [displayChainOFF](dos-h0064-displayChainOFF)
 ```javascript
 g_headerObj.stepzoneUse = true;  // ボタンの有効・無効（この場合は有効）
 g_headerObj.stepzoneSet = `OFF`; // ボタンのデフォルト値（この場合はデフォルトOFF）
@@ -260,6 +267,7 @@ g_headerObj.stepzoneChainOFF = [`judgment`, `fastSlow`];
 - backTitleMaxDepth (number)
 - maskTitleData (array2)
 - maskTitleMaxDepth (number)
+    - 関連項目: [背景・マスクモーション](dos-e0004-animationData)
 ```javascript
 // フレーム、深度毎の二次元配列でタイトルモーションを管理
 g_headerObj.backTitleData[frame][depth] = {
