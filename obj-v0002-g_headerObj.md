@@ -110,6 +110,14 @@ g_headerObj.defaultColorgrd = [false, `#111111`];
 - setColorStrType0 (array)
 - setColorOrg (array)
 - setColorOrgType0 (array)
+```javascript
+// グラデーション適用後の矢印色設定
+g_headerObj.setColor = [`linear-gradient(to right, #ffff99, #9999ff)`, `#ffff0080`, ...];
+// 譜面ヘッダーで指定した矢印色設定
+g_headerObj.setColorStr = [`#ffff99:#9999ff`, `yellow;128`, ...];
+// 譜面ヘッダーで指定した矢印色設定から先頭のカラーコードを抽出したリスト
+g_headerObj.setColorOrg = [`#ffff99`, `#ffff0080`, ...];
+```
 - setShadowColorInit (array)
 - setShadowColor (array)
 - setShadowColorStr (array)
@@ -252,6 +260,19 @@ g_headerObj.stepzoneChainOFF = [`judgment`, `fastSlow`];
 - backTitleMaxDepth (number)
 - maskTitleData (array2)
 - maskTitleMaxDepth (number)
+```javascript
+// フレーム、深度毎の二次元配列でタイトルモーションを管理
+g_headerObj.backTitleData[frame][depth] = {
+    depth: 2,                // 背景・マスクの深度
+    command: `[jump]`,       // 指定キーワード(タイトル・リザルトモーションのみ)
+    jumpFrame: `1000:2000`,  // [loop][jump]のとき、移動先のフレーム数（この場合は1000フレームか2000フレームのどちらかへランダム移動）
+    maxLoop: 4,              // [jump]のとき、ループ終了回数。
+    animationName: ``,       // アニメーション名。フェードイン時のアニメーション除外条件で使用。
+    htmlText: ``,            // 背景・マスクに表示する本体。タグなどもここに入る。
+}
+// タイトルモーションで使用する最大深度（この数字を元にタイトルモーション用の枠を作成）
+g_headerObj.backTitleDepth = 6;
+```
 - maskTitleButton (boolean) 
 - maskResultButton (boolean) 
 
