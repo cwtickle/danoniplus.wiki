@@ -16,14 +16,14 @@
 |プロパティ名|ベースとなる変数など|
 |----|----|
 |speeds (速度)|[maxSpeed](dos-h0016-maxSpeed), [minSpeed](dos-h0015-minSpeed) (譜面ヘッダー)|
-|scrolls (スクロール)|[g_keyObj.scrollNameX, g_keyObj.scrollDirX_Y](keys)|
+|scrolls (スクロール)|[g_keyObj.scrollDirX_Y](keys)|
 |gauges (ゲージ設定)|[customGauge](dos-h0053-customGauge), [gaugeX](dos-h0022-gaugeX) (譜面ヘッダー), <br>[g_gaugeOptionObj](obj-v0007-g_gaugeOptionObj)|
-|autoPlays (オートプレイ)|[g_keyObj.assistNameX, g_keyObj.assistPosX_Y](keys)|
+|autoPlays (オートプレイ)|[g_keyObj.assistPosX_Y](keys)|
 
 ### プロパティ
 ```javascript
 const g_settings = {
-    speeds: [...Array((C_MAX_SPEED - C_MIN_SPEED) * 4 + 1).keys()].map(i => C_MIN_SPEED + i / 4),
+    speeds: [...Array((C_MAX_SPEED - C_MIN_SPEED) * 20 + 1).keys()].map(i => C_MIN_SPEED + i / 20),
     speedNum: 0,
 
     motions: [C_FLG_OFF, `Boost`, `Brake`],
@@ -35,7 +35,7 @@ const g_settings = {
     scrolls: [],
     scrollNum: 0,
 
-    shuffles: [C_FLG_OFF, `Mirror`, `Random`, `Random+`, `S-Random`, `S-Random+`],
+    shuffles: [C_FLG_OFF, `Mirror`, `Asym-Mirror`, `Random`, `Random+`, `S-Random`, `S-Random+`],
     shuffleNum: 0,
 
     gauges: [],
@@ -44,13 +44,16 @@ const g_settings = {
     autoPlays: [C_FLG_OFF, C_FLG_ALL],
     autoPlayNum: 0,
 
-    adjustments: [...Array(C_MAX_ADJUSTMENT * 2 + 1).keys()].map(i => i - C_MAX_ADJUSTMENT),
-    adjustmentNum: C_MAX_ADJUSTMENT,
+    adjustments: [...Array(C_MAX_ADJUSTMENT * 20 + 1).keys()].map(i => (i - C_MAX_ADJUSTMENT * 10) / 10),
+    adjustmentNum: C_MAX_ADJUSTMENT * 10,
 
     volumes: [0, 0.5, 1, 2, 5, 10, 25, 50, 75, 100],
 
     appearances: [`Visible`, `Hidden`, `Hidden+`, `Sudden`, `Sudden+`, `Hid&Sud+`],
     appearanceNum: 0,
+
+    filterLocks: [C_FLG_OFF, C_FLG_ON],
+    filterLockNum: 0,
 
     opacitys: [10, 25, 50, 75, 100],
 
