@@ -276,7 +276,8 @@ g_headerObj.backTitleDepth = 6;
 - maskTitleButton (boolean) 
 - maskResultButton (boolean) 
 
-### 背景・マスク設定（リザルト）※headerConvertではなくscoreConvertで定義
+### 背景・マスク設定（リザルト）
+※headerConvertではなくscoreConvertで定義
 - backResultData (array)
 - backResultMaxDepth (number)
 - maskResultData (array)
