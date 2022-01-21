@@ -24,6 +24,7 @@
   - [設定名の上書き可否設定 (g_lblRenames)](#設定名の上書き可否設定-g_lblRenames)
   - [フェードイン前のデータを保持しない種別の設定 (g_presetUnStockCategories)](#フェードイン前のデータを保持しない種別の設定-g_presetUnStockCategories)
   - [フェードイン前のデータを保持しないパターンの設定 (g_presetStockForceDelList)](#フェードイン前のデータを保持しないパターンの設定-g_presetStockForceDelList)
+  - [背景・マスクモーションで使う画像パスの基準フォルダ設定 (g_presetSyncBackPath)](#背景・マスクモーションで使う画像パスの基準フォルダ設定-g_presetSyncBackPath)
 - [更新履歴](#更新履歴)
 
 </details>
