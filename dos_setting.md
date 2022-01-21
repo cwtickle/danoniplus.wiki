@@ -537,7 +537,7 @@ const g_presetStockForceDelList = {
 ※英字は小文字で指定する必要があります。  
 ※譜面ヘッダーと同時に指定した場合、両方の設定が反映されます。
 
-### 背景／マスクモーションで使用する画像パスの指定方法を他の設定に合わせる設定 (g_presetSyncBackPath)
+### 背景・マスクモーションで使う画像パスの基準フォルダ設定 (g_presetSyncBackPath)
 ⇒ 指定があった場合に優先される譜面ヘッダー：[syncBackPath](dos-h0087-syncBackPath)
 - 背景／マスクモーションで使用する画像パスの指定方法を  
 customjsやskinTypeのようなカレントディレクトリ指定に合わせる設定です。`true`で有効化します。
@@ -550,7 +550,7 @@ const g_presetSyncBackPath = true;
 
 |Version|変更内容|
 |----|----|
-|[v25.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.4.0)|・背景／マスクモーションで使用する画像パスの指定方法を他の設定に合わせる設定(g_presetSyncBackPath)を追加|
+|[v25.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.4.0)|・背景・マスクモーションで使う画像パスの基準フォルダ設定(g_presetSyncBackPath)を追加|
 |[v25.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.0.0)|・フェードイン前のデータを保持しない設定(g_presetUnStockCategories, g_presetStockForceDelList)を追加|
 |[v24.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v24.0.0)|・ラベルテキスト、オンマウステキスト、確認メッセージ定義について<br>　言語別の設定に対応 (g_local_lblNameObj, g_local_msgObj)|
 |[v23.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.0)|・デフォルト画像セットの設定(g_presetImageSets)に3つ目、4つ目の項目を追加|
