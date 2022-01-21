@@ -80,7 +80,6 @@ g_workObj.mkColorCd[frame] = [`#ffff99`, `#ffff99`, `#ffff99`]; // 変更する�
 - keyCtrlN (array2)
 - keyHitFlg (array2)
 - judgFrzHitCnt (array)
-
 - arrowColors (array)
 - arrowColorsAll (array)
 - frzNormalColors (array)
@@ -91,7 +90,6 @@ g_workObj.mkColorCd[frame] = [`#ffff99`, `#ffff99`, `#ffff99`]; // 変更する�
 - frzHitColorsAll (array)
 - frzHitBarColors (array)
 - frzHitBarColorsAll (array)
-
 - arrowCssMotions (array)
 - frzCssMotions (array)
 
