@@ -31,6 +31,7 @@ g_workObj.mkArrow[frame] = [0, 1, 2];
 - mkFrzLength (array2)
 - mkColor (array2)
 - mkColorCd (array2)
+```javascript
 // 対象フレーム数のときに1, 2, 3番目の矢印の色を黄色に変更
 g_workObj.mkColor[frame] = [0, 1, 2];  // 対象矢印
 g_workObj.mkColorCd[frame] = [`#ffff99`, `#ffff99`, `#ffff99`]; // 変更するカラーコード
