@@ -97,6 +97,7 @@ ParaFla版をベースとしているため、ほとんどの項目はそのま�
 - [settingType](dos-h0056-settingType) [:pencil:](dos-h0056-settingType/_edit) 共通設定名
 - [imgType](dos-h0082-imgType) [:pencil:](dos-h0082-imgType/_edit) 矢印・フリーズアロー等の基本画像セット名及び設定
 - [baseBright](dos-h0081-baseBright) [:pencil:](dos-h0081-baseBright/_edit) 背景の明暗状態
+- [syncBackPath](dos-h0087-syncBackPath) [:pencil:](dos-h0087-syncBackPath/_edit) 背景・マスクモーションで使う画像パスの基準フォルダ設定
 
 ## 🍂 デフォルトデザインの利用有無
 - [**customTitleUse**](dos-h0025-customTitleUse) [:pencil:](dos-h0025-customTitleUse/_edit) タイトルの曲名文字
