@@ -1,7 +1,17 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
 
 | **v25** | [**v24 ->**](Changelog-v24)  
-(**🔖 6 Releases**)
+(**🔖 7 Releases**)
+
+## v25.4.0 ([2022-01-22](https://github.com/cwtickle/danoniplus/releases/tag/v25.4.0))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v25.3.3/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v25.3.3...master#files_bucket) 
+- ⭐ 背景・マスクモーションで使用する画像パスのカレントディレクトリ指定に対応 ( PR [#1204](https://github.com/cwtickle/danoniplus/pull/1204) )
+- ⭐ キー名部分について名称を変更できるよう対応 ( PR [#1205](https://github.com/cwtickle/danoniplus/pull/1205) )
+- 🛠️ クリップボードコピーの方法について Clipboard API を使うよう変更 ( PR [#1203](https://github.com/cwtickle/danoniplus/pull/1203) )
+- 🛠️ スライダー処理を一部共通化 ( PR [#1205](https://github.com/cwtickle/danoniplus/pull/1205) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v25.4.0)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v25.3.3...v25.4.0#files_bucket)
 
 ## v25.3.3 ([2022-01-19](https://github.com/cwtickle/danoniplus/releases/tag/v25.3.3))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v25.3.3/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v25.3.3...master#files_bucket) 
