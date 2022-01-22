@@ -27,6 +27,7 @@ g_headerObj.keyX = value;
 g_headerObj.jsData = [[`danoni_custom.js`, `C:/danoniplus/js/`], [`danoni_skin_default.js`, `C:/danoniplus/skin/`]];
 ```
 - defaultSkinFlg (boolean)
+- syncBackPath (boolean)
 
 ### 初期フォント
 - customFont (string) *
