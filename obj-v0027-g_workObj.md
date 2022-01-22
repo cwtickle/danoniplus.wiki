@@ -80,6 +80,8 @@ g_workObj.mkColorCd[frame] = [`#ffff99`, `#ffff99`, `#ffff99`]; // 変更する�
 - keyCtrlN (array2)
 - keyHitFlg (array2)
 - judgFrzHitCnt (array)
+
+### 現在設定中の色情報（個別、全体色変化双方）
 - arrowColors (array)
 - arrowColorsAll (array)
 - frzNormalColors (array)
@@ -90,6 +92,40 @@ g_workObj.mkColorCd[frame] = [`#ffff99`, `#ffff99`, `#ffff99`]; // 変更する�
 - frzHitColorsAll (array)
 - frzHitBarColors (array)
 - frzHitBarColorsAll (array)
+
+### レーン毎のモーション保持情報
 - arrowCssMotions (array)
 - frzCssMotions (array)
 
+### Displayの表示有無
+※ステップゾーンなど表示系で使用。speedDisp、colorDispなどもあるが実際には使用していない。
+- stepzoneDisp (string)
+- judgmentDisp (string)
+- fastslowDisp (string)
+- lifegaugeDisp (string)
+- scoreDisp (string)
+- filterlineDisp (string)
+
+### ライフゲージ値
+- lifeVal (number)
+
+### 歌詞表示のフェードイン、アウト
+- fadeInNo (array)
+- fadeOutNo (array)
+- lastFadeFrame (array)
+- wordFadeFrame (array)
+
+### 現在の速度（全体、矢印個別）
+- currentSpeed
+- boostSpd
+
+### 現在の判定済レーン別矢印数
+- judgArrowCnt
+- judgDummyArrowCnt
+- judgFrzCnt
+- judgDummyFrzCnt
+
+### 現在表示している歌詞内容
+※間の数字は歌詞表示の階層を表し、階層の数だけ存在
+- word0Data (string)
+- word1Data (string)
