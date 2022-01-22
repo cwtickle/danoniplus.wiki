@@ -116,14 +116,14 @@ g_workObj.mkColorCd[frame] = [`#ffff99`, `#ffff99`, `#ffff99`]; // 変更する�
 - wordFadeFrame (array)
 
 ### 現在の速度（全体、矢印個別）
-- currentSpeed
-- boostSpd
+- currentSpeed (float)
+- boostSpd (float)
 
 ### 現在の判定済レーン別矢印数
-- judgArrowCnt
-- judgDummyArrowCnt
-- judgFrzCnt
-- judgDummyFrzCnt
+- judgArrowCnt (array)
+- judgDummyArrowCnt (array)
+- judgFrzCnt (array)
+- judgDummyFrzCnt (array)
 
 ### 現在表示している歌詞内容
 ※間の数字は歌詞表示の階層を表し、階層の数だけ存在
