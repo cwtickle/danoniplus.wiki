@@ -165,6 +165,8 @@
 {
     'u_x': `x`,
     'u_%': `%`,
+    'u_key': `key`,
+    'u_k-': `k-`,
 
     'u_OFF': `OFF`,
     'u_ON': `ON`,
@@ -224,10 +226,6 @@
     'u_Type2': `Type2`,
     'u_Type3': `Type3`,
     'u_Type4': `Type4`,
-
-    'u_Group1': `Group1`,
-    'u_Group2': `Group2`,
-    'u_Group3': `Group3`,
 }
 ```
 
