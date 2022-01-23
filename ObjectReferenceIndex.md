@@ -32,6 +32,7 @@
 - g_imgObj 
 - g_cssObj
 - [**g_workObj**](obj-v0027-g_workObj) [:pencil:](obj-v0027-g_workObj/_edit)
+- [**g_customJsObj / g_skinJsObj**](AboutCustomFunction) [:pencil:](AboutCustomFunction/_edit)
 
 ## 画面定義関数
 1. [タイトル前処理](dsp-m0001-initialControl)
