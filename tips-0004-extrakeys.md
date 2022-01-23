@@ -5,6 +5,7 @@
 本体バージョンがver24.3.0以降で無いと使用できない場合があります。
 - カスタムキー定義については [キーの仕様について](keys) もご覧ください。
 - 複数のカスタムキーを使用する際は、`|keyExtraList=6,11j|`のようにkeyExtraListのみまとめる必要があります。
+- Dancing☆Onigiriエディター (CW Edition対応)における定義方法については[こちらのページ](https://github.com/superkuppabros/danoni-editor/wiki/%E9%9D%9E%E6%A8%99%E6%BA%96%E3%82%AD%E3%83%BC%E3%81%AE%E3%82%A8%E3%83%87%E3%82%A3%E3%82%BF%E5%AE%9A%E7%BE%A9%E3%81%BE%E3%81%A8%E3%82%81)をご覧ください。
 
 ## 6key
 ### 譜面データ本体
