@@ -13,12 +13,15 @@
   - [Cross Walker](http://cw7.sakura.ne.jp/)   
 -> [Tools]   
 　-> Dan★Oniエディター(Ver3.6.0以降)
-  - [気分転換にRPG](http://www.kt-rpg.sakura.ne.jp/)  
--> [ツール類]   
-　-> editor200.lzh (5/7/7i/9/11key用) または nkeyeditor.lzh (他キー用)  
-    - 「気分転換にRPG」のエディターを利用する場合、  
+  - [気分転換にRPG](http://www.kt-rpg.sakura.ne.jp/)   ※利用の際はテンプレートファイルの置き換えを推奨
+      - ツール類 > editor300.zip
+        - [拡張キーテンプレート](./tools/template_editor_fuji_v3.zip) - CW Editionの標準キー + 11j, 20keyのテンプレート  
+    - ツール類 > editor200.lzh (5/7/7i/9/11key用) または nkeyeditor.lzh (他キー用)  
+        - [拡張キーテンプレート(CW Edition対応版)](./tools/template_editor_fuji_v2.zip)
+<!--
+「気分転換にRPG」のエディターを利用する場合、  
 [こちら](https://cw7.sakura.ne.jp/gift/editorFuji_templateHTML5.zip)よりテンプレートファイルのダウンロード＆置き換えをお願いします。  
-
+-->
 - テキストエディター (使いやすいものを利用して良い。以下はおススメを記載。)  
   - [サクラエディタ](https://sakura-editor.github.io/) : HTML, CSS編集用  
   - [Visual Studio Code](https://code.visualstudio.com/) : HTML, CSS + JavaScriptも触る人向け  
