@@ -10,7 +10,7 @@
 「Source code(zip)」を押すと一式がダウンロードできます。
 - Dancing☆Onigiriエディター　※いずれかを利用します。
   - [Dancing☆Onigiri エディター(CW Edition 対応)](https://superkuppabros.github.io/danoni-editor/)
-  - [気分転換にRPG](http://www.kt-rpg.sakura.ne.jp/)   ※利用の際はテンプレートファイルの置き換えを推奨
+  - [気分転換にRPG](http://www.kt-rpg.sakura.ne.jp/)   (利用の際はテンプレートファイルの置き換えを推奨)
       - ツール類 > editor300.zip
         - [拡張キーテンプレート](./tools/template_editor_fuji_v3.zip) - CW Editionの標準キー + 11j, 20keyのテンプレート  
     - ツール類 > editor200.lzh (5/7/7i/9/11key用) または nkeyeditor.lzh (他キー用)  
