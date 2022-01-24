@@ -5,7 +5,7 @@
 
 ## v25.4.1 ([2022-01-22](https://github.com/cwtickle/danoniplus/releases/tag/v25.4.1))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v25.4.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v25.4.1...master#files_bucket) 
-- 🐞 http環境でクリップボードコピーに失敗する問題を修正 ( PR [#1208](https://github.com/cwtickle/danoniplus/pull/1208) ) <- 💥 [**v25.4.0**](Changelog-v25#v2540-2022-01-22)
+- 🐞 http環境でクリップボードコピーに失敗する問題を修正 ( PR [#1207](https://github.com/cwtickle/danoniplus/pull/1207) ) <- 💥 [**v25.4.0**](Changelog-v25#v2540-2022-01-22)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v25.4.1)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v25.4.0...v25.4.1#files_bucket)
