@@ -358,13 +358,13 @@
   - lblDisplayData - Display設定（1行目）
   - lblDisplay2Data - Display設定（2行目）
 - resultWindow
-  - lbl*Judge* - 判定キャラクタ
+  - lbl*Judge* [[lbl.j_ii, ...](obj-v0015-g_lblNameObj#判定キャラクタパーフェクト演出)] - 判定キャラクタ
   - lbl*Judge*S - 判定キャラクタに対する判定数
-  - lblFast - Fast（ラベル）
-  - lblSlow - Slow（ラベル）
+  - lblFast [[lbl.j_fast](obj-v0015-g_lblNameObj#判定キャラクタパーフェクト演出)] - Fast（ラベル）
+  - lblSlow [[lbl.j_slow](obj-v0015-g_lblNameObj#判定キャラクタパーフェクト演出)] - Slow（ラベル）
   - lblFastS - Fast値
   - lblSlowS - Slow値
-  - lblAdj - 推定Adj値（ラベル）
+  - lblAdj [[lbl.j_adj](obj-v0015-g_lblNameObj#判定キャラクタパーフェクト演出)] - 推定Adj値（ラベル）
   - lblAdjS - 推定Adj値
   - lblRank - ランク
   - lbl*Judge*L1 - ハイスコア差分（左括弧）
