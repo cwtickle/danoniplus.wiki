@@ -561,7 +561,7 @@ const g_presetSyncBackPath = true;
 
 |Version|変更内容|
 |----|----|
-|[v25.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.5.0)|・矢印色変化に対応してフリーズアロー色を追随する範囲の設定(g_presetFrzScopeFromAC)を追加|
+|[v25.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v25.5.1)|・矢印色変化に対応してフリーズアロー色を追随する範囲の設定(g_presetFrzScopeFromAC)を追加|
 |[v25.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.4.0)|・背景・マスクモーションで使う画像パスの基準フォルダ設定(g_presetSyncBackPath)を追加|
 |[v25.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.0.0)|・フェードイン前のデータを保持しない設定(g_presetUnStockCategories, g_presetStockForceDelList)を追加|
 |[v24.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v24.0.0)|・ラベルテキスト、オンマウステキスト、確認メッセージ定義について<br>　言語別の設定に対応 (g_local_lblNameObj, g_local_msgObj)|
