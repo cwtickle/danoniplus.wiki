@@ -57,7 +57,7 @@ ver25.5.0以降は元に戻しています（代わりに、[frzScopeFromAC](dos
 
 |Version|変更内容|
 |----|----|
-|[v25.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.5.0)|・falseに設定したときの矢印色変化→フリーズアロー色変化の自動適用を取り止め|
+|[v25.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v25.5.1)|・falseに設定したときの矢印色変化→フリーズアロー色変化の自動適用を取り止め|
 |[v25.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.1.0)|・falseに設定したとき、矢印に適用している個別／全体色変化もフリーズアローに適用するよう変更|
 |[v13.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v13.3.1)|・フリーズアロー色(frzColor)の補完ルールを一部変更|
 |[v13.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v13.1.1)|・初回実装|
