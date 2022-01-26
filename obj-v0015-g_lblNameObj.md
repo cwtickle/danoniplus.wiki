@@ -300,7 +300,7 @@
 |----|----|
 |[v25.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v25.5.1)|・推定Adjustment値のラベル(j_adj)を追加|
 |[v25.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.4.0)|・キー名部分(u_key, u_k-)を追加|
-|[v24.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v24.0.0)|・各種設定項目にアシストプレイ時の設定名(u_less)を追加|
+|[v24.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v24.0.0)|・各種設定項目にアシストプレイ時の設定名(u_less)を追加<br>・言語別のオブジェクト(g_lang_lblNameObj)を追加|
 |[v23.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v23.3.1)|・ショートカットキー変更に伴い、設定画面（ショートカット表示）の sc_scroll の値を変更|
 |[v23.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.0.0)|・設定画面（ラベル）にフレーム単位を追加|
 |[v22.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v22.5.1)|・キーコンフィグ画面にImgTypeを追加|
