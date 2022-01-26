@@ -10,6 +10,7 @@
   - [デフォルト以外のゲージ値の初期設定 (g_presetGaugeCustom)](#デフォルト以外のゲージ値の初期設定-g_presetGaugeCustom)
   - [カスタムゲージリスト (g_presetGaugeList)](#カスタムゲージリスト-g_presetGaugeList)
   - [フリーズアローのデフォルト色セットの利用有無 (g_presetFrzColors)](#フリーズアローのデフォルト色セットの利用有無-g_presetFrzColors)
+  - [矢印色変化に対応してフリーズアロー色を追随する範囲の設定 (g_presetFrzScopeFromAC)](#矢印色変化に対応してフリーズアロー色を追随する範囲の設定-g_presetfrzscopefromac)
   - [デフォルトデザインの使用有無設定 (g_presetCustomDesignUse)](#デフォルトデザインの使用有無設定-g_presetCustomDesignUse)
   - [オプション有効化設定 (g_presetSettingUse)](#オプション有効化設定-g_presetSettingUse)
   - [フリーズアローの始点判定設定 (g_presetFrzStartjdgUse)](#フリーズアローの始点判定設定-g_presetFrzStartjdgUse)
@@ -141,6 +142,15 @@ const g_presetGaugeList = {
 未指定の場合は`true`となります。
 ```javascript
 const g_presetFrzColors = true;
+```
+
+### 矢印色変化に対応してフリーズアロー色を追随する範囲の設定 (g_presetFrzScopeFromAC)
+⇒ 指定があった場合に優先される譜面ヘッダー：[frzScopeFromAC](dos-h0088-frzScopeFromAC)
+- `g_presetFrzColors`もしくは[defaultFrzColorUse](dos-h0063-defaultFrzColorUse)が`false`(矢印色優先) のときに使用できる設定です。
+- 矢印色変化に対応してフリーズアロー色を追随する範囲を、「Normal（通常時）」「Hit（ヒット時）」で指定できます。  
+未指定の場合はいずれにも追随しません。
+```javascript
+const g_presetFrzScopeFromAC = [`Normal`]; // 通常時のみ追随
 ```
 
 ### デフォルトデザインの使用有無設定 (g_presetCustomDesignUse)
@@ -551,6 +561,7 @@ const g_presetSyncBackPath = true;
 
 |Version|変更内容|
 |----|----|
+|[v25.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.5.0)|・矢印色変化に対応してフリーズアロー色を追随する範囲の設定(g_presetFrzScopeFromAC)を追加|
 |[v25.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.4.0)|・背景・マスクモーションで使う画像パスの基準フォルダ設定(g_presetSyncBackPath)を追加|
 |[v25.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.0.0)|・フェードイン前のデータを保持しない設定(g_presetUnStockCategories, g_presetStockForceDelList)を追加|
 |[v24.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v24.0.0)|・ラベルテキスト、オンマウステキスト、確認メッセージ定義について<br>　言語別の設定に対応 (g_local_lblNameObj, g_local_msgObj)|
