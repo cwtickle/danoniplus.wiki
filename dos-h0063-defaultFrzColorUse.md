@@ -51,6 +51,7 @@ ver25.5.0以降は元に戻しています（代わりに、[frzScopeFromAC](dos
 ### 関連項目
 - [**frzColor**](dos-h0004-frzColor) (*, ★) [:pencil:](dos-h0004-frzColor/_edit) フリーズアロー色
 - [frzScopeFromAC](dos-h0088-frzScopeFromAC) [:pencil:](dos-h0088-frzScopeFromAC/_edit) 矢印色変化をフリーズアロー色変化に自動適用する範囲の設定
+- [共通設定ファイル仕様](dos_setting)
 
 ### 更新履歴
 
