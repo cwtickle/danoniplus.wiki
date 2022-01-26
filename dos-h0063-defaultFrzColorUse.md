@@ -45,16 +45,18 @@ const g_presetFrzColors = true;
 -> |frzColor=a,a,a,a$b,b,b,b$c,c,c,c$d,d,d,d$e,e,e,e|
 ```
 
-ver25.1.0以降は、この値をfalseに設定したとき、矢印に適用している個別／全体色変化もフリーズアローに適用するよう変更しました。  
-trueの場合はこのルールは適用しません。
+ver25.1.0以降は、この値をfalseに設定したとき、矢印に適用している個別／全体色変化もフリーズアローに適用するよう変更しましたが、    
+ver25.5.0以降は元に戻しています（代わりに、[frzScopeFromAC](dos-h0088-frzScopeFromAC)の設定を追加）。
 
 ### 関連項目
 - [**frzColor**](dos-h0004-frzColor) (*, ★) [:pencil:](dos-h0004-frzColor/_edit) フリーズアロー色
+- [frzScopeFromAC](dos-h0088-frzScopeFromAC) [:pencil:](dos-h0088-frzScopeFromAC/_edit) 矢印色変化をフリーズアロー色変化に自動適用する範囲の設定
 
 ### 更新履歴
 
 |Version|変更内容|
 |----|----|
+|[v25.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.5.0)|・falseに設定したときの矢印色変化→フリーズアロー色変化の自動適用を取り止め|
 |[v25.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.1.0)|・falseに設定したとき、矢印に適用している個別／全体色変化もフリーズアローに適用するよう変更|
 |[v13.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v13.3.1)|・フリーズアロー色(frzColor)の補完ルールを一部変更|
 |[v13.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v13.1.1)|・初回実装|
