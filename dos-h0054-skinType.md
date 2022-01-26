@@ -26,7 +26,7 @@ ver25.3.0以降は最大2つの制限が無くなり、3つ以上も指定でき
 - [setShadowColor](dos-h0041-setShadowColor) [:pencil:](dos-h0041-setShadowColor/_edit) 矢印の内側を塗りつぶす設定および色の設定
 - [**customjs**](dos-h0019-customjs) [:pencil:](dos-h0019-customjs/_edit) カスタムjsファイルの指定
 - [customcss](dos-h0086-customcss) [:pencil:](dos-h0086-customcss/_edit) カスタムcssファイルの指定
-- [settingType](dos-h0056-settingType) [:pencil:](dos-h0056-settingType/_edit) 共通設定名
+- [**settingType**](dos-h0056-settingType) [:pencil:](dos-h0056-settingType/_edit) 共通設定名
 
 ### 更新履歴
 
