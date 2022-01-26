@@ -5,8 +5,8 @@
 
 ## v25.5.0 ([2022-01-26](https://github.com/cwtickle/danoniplus/releases/tag/v25.5.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v25.5.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v25.5.0...master#files_bucket) 
-- ⭐ 結果画面に推定Adjustment値を表示する機能を追加 ( PR [#1210](https://github.com/cwtickle/danoniplus/pull/1210) )
-- ⭐ 矢印色変化に対するフリーズアローの追従設定を分離 ( PR [#1211](https://github.com/cwtickle/danoniplus/pull/1211) )
+- ⭐ 結果画面に推定Adjustment値を表示する機能を追加 ( PR [#1210](https://github.com/cwtickle/danoniplus/pull/1210), Gitter [2022-01-24, 25](https://gitter.im/danonicw/community?at=61ee6e44742c3d4b21b22154) )
+- ⭐ 矢印色変化に対するフリーズアローの追従設定を分離 ( PR [#1211](https://github.com/cwtickle/danoniplus/pull/1211), Gitter [2022-01-26](https://gitter.im/danonicw/community?at=61f0389c9a335454063e2e1d) )
 - 🛠️ 二重定義箇所、定義コメントの誤りを修正 ( PR [#1209](https://github.com/cwtickle/danoniplus/pull/1209) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v25.5.0)
