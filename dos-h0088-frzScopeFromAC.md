@@ -3,8 +3,9 @@
 
 ### 使い方
 ```
-|frzScopeFromAC=Normal|
-|frzScopeFromAC=Normal,Hit|
+|frzScopeFromAC=Normal|     // フリーズ通常時のみ追随する
+|frzScopeFromAC=Normal,Hit| // フリーズ通常時、ヒット時双方追随する
+|frzScopeFromAC=None|       // 追随しない（danoni_setting.jsの設定を上書きしたい場合にのみ指定）
 ```
 ### 説明
 - `g_presetFrzColors`もしくは[defaultFrzColorUse](dos-h0063-defaultFrzColorUse)がfalse(矢印色優先) のときに使用できる設定です。
@@ -16,6 +17,7 @@
 |----|----|
 |Normal|フリーズアロー（通常時）の矢印・帯に対して適用する|
 |Hit|フリーズアロー（ヒット時）の矢印・帯に対して適用する|
+|None|何もしない。通常指定する必要は無いが、`g_presetFrzScopeFromAC`が設定されている状態でこの作品には適用したくない場合、入れておくことで無効にできる|
 
 ### 補足
 - この設定は `danoni_setting.js`にも全体の設定として対応する項目があります。  
