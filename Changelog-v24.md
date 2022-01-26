@@ -1,7 +1,15 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
 
 [**<- v25**](Changelog-v25) | **v24** | [**v23 ->**](Changelog-v23)  
-(**🔖 11 Releases**)
+(**🔖 12 Releases**)
+
+## v24.6.2 ([2022-01-26](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.2))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.6.2/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.6.2...support/v24#files_bucket) 
+- 🛠️ 二重定義箇所、定義コメントの誤りを修正 ( PR [#1209](https://github.com/cwtickle/danoniplus/pull/1209) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.6.2)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.6.1...v24.6.2#files_bucket)
+
 
 ## v24.6.1 ([2022-01-18](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.1))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.6.1/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.6.1...support/v24#files_bucket) 
