@@ -364,6 +364,8 @@
   - lblSlow - Slow（ラベル）
   - lblFastS - Fast値
   - lblSlowS - Slow値
+  - lblAdj - 推定Adj値（ラベル）
+  - lblAdjS - 推定Adj値
   - lblRank - ランク
   - lbl*Judge*L1 - ハイスコア差分（左括弧）
   - lbl*Judge*LS - ハイスコア差分値
