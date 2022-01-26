@@ -13,15 +13,17 @@
 - 独自のcssファイルを読み込む設定を実装
 - 14i, 16ikeyのAA部分の代替キーを設定
 - 背景・マスクモーションで使用する画像パスのカレントディレクトリ指定に対応
+- 結果画面に**推定Adjustment値を表示**する機能を追加
 
 ### 💡 Feature Updates
-- [v25.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.4.0) / [**v25.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v25.3.0) / [v25.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.2.0) / [**v25.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v25.1.0) / [**v25.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v25.0.0)
+- [**v25.5.0**](https://github.com/cwtickle/danoniplus/releases/tag/v25.5.0) / [v25.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.4.0) / [**v25.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v25.3.0) / [v25.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.2.0) / [**v25.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v25.1.0) / [**v25.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v25.0.0)
 
 ## 📔 Documentation
+- [ID一覧](IdReferenceIndex)
 - [共通設定ファイル仕様](dos_setting)
 - [カスタム関数の定義](AboutCustomFunction)
 - [カスタムjs(スキンjs)による処理割込み](AboutCustomJs)
-- 譜面ヘッダー設定 ( [unStockCategory](dos-h0084-unStockCategory) / [wordStockForceDel / backStockForceDel / maskStockForceDel](dos-h0085-stockForceDel) / [customjs](dos-h0019-customjs) / [customcss](dos-h0086-customcss) / [skinType](dos-h0054-skinType) / [syncBackPath](dos-h0087-syncBackPath) )
+- 譜面ヘッダー設定 ( [unStockCategory](dos-h0084-unStockCategory) / [wordStockForceDel / backStockForceDel / maskStockForceDel](dos-h0085-stockForceDel) / [customjs](dos-h0019-customjs) / [customcss](dos-h0086-customcss) / [skinType](dos-h0054-skinType) / [syncBackPath](dos-h0087-syncBackPath) / [frzScopeFromAC](dos-h0088-frzScopeFromAC) / [defaultFrzColorUse](dos-h0063-defaultFrzColorUse) )
 
 ## ⭐ v24 ([Changelog](Changelog-v24))
 - 各種メッセージの**日本語・英語の切り替え**機能を追加
