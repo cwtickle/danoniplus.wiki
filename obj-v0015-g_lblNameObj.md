@@ -260,6 +260,7 @@
 
     j_fast: `Fast`,
     j_slow: `Slow`,
+    j_adj: `推定Adj`,
 
     allPerfect: `All Perfect!!`,
     perfect: `Perfect!!`,
