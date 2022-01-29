@@ -5,8 +5,8 @@
 
 ## v25.5.2 ([2022-01-26](https://github.com/cwtickle/danoniplus/releases/tag/v25.5.2))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v25.5.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v25.5.2...master#files_bucket) 
-- 🐞 シャッフル・カラーグループを変更した際にその内容が反映されない問題を修正 ( PR [#1215](https://github.com/cwtickle/danoniplus/pull/1215), Gitter [2022-01-29](https://gitter.im/danonicw/community?at=61f42696bfe2f54b2e3f0422) )
-- 🐞 結果画面のNo Recordの文字が推定Adjと重なる問題を修正 ( PR [#1216](https://github.com/cwtickle/danoniplus/pull/1216), Gitter [2022-01-29](https://gitter.im/danonicw/community?at=61f4147fd41a5853f9728967) )
+- 🐞 シャッフル・カラーグループを変更した際にその内容が反映されない問題を修正 ( PR [#1215](https://github.com/cwtickle/danoniplus/pull/1215), Gitter [2022-01-29](https://gitter.im/danonicw/community?at=61f42696bfe2f54b2e3f0422) ) <- :boom: [**v24.5.1**](Changelog-v24#v2451-2021-12-13)
+- 🐞 結果画面のNo Recordの文字が推定Adjと重なる問題を修正 ( PR [#1216](https://github.com/cwtickle/danoniplus/pull/1216), Gitter [2022-01-29](https://gitter.im/danonicw/community?at=61f4147fd41a5853f9728967) ) <- :boom: [**v25.5.1**](Changelog-v25#v2551-2022-01-26)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v25.5.2)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v25.5.1...v25.5.2#files_bucket)
