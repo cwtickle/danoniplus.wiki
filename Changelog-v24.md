@@ -5,7 +5,7 @@
 
 ## v24.6.3 ([2022-01-26](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.3))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.6.3/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.6.3...support/v24#files_bucket) 
-- 🐞 シャッフル・カラーグループを変更した際にその内容が反映されない問題を修正 ( PR [#1215](https://github.com/cwtickle/danoniplus/pull/1215), Gitter [2022-01-29](https://gitter.im/danonicw/community?at=61f42696bfe2f54b2e3f0422) ) <- :boom: [**v24.5.1**](Changelog-v22#v2451-2021-12-13)
+- 🐞 シャッフル・カラーグループを変更した際にその内容が反映されない問題を修正 ( PR [#1215](https://github.com/cwtickle/danoniplus/pull/1215), Gitter [2022-01-29](https://gitter.im/danonicw/community?at=61f42696bfe2f54b2e3f0422) ) <- :boom: [**v24.5.1**](Changelog-v24#v2451-2021-12-13)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.6.3)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.6.2...v24.6.3#files_bucket)
