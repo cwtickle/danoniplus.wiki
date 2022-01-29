@@ -1,7 +1,14 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
 
 [**<- v24**](Changelog-v24) | **v23** | [**v22 ->**](Changelog-v22)  
-(**🔖 14 Releases**)
+(**🔖 15 Releases**)
+
+## v23.5.6 ([2022-01-29](https://github.com/cwtickle/danoniplus/releases/tag/v23.5.6))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v23.5.6/support/v23?style=social)](https://github.com/cwtickle/danoniplus/compare/v23.5.6...support/v23#files_bucket) 
+- 🐞 シャッフル・カラーグループを変更した際にその内容が反映されない問題を修正 ( PR [#1215](https://github.com/cwtickle/danoniplus/pull/1215), Gitter [2022-01-29](https://gitter.im/danonicw/community?at=61f42696bfe2f54b2e3f0422) ) <- :boom: [**v23.5.4**](Changelog-v23#v2451-2021-12-13)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v23.5.6)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v23.5.5...v23.5.6#files_bucket)
 
 ## v23.5.5 ([2022-01-26](https://github.com/cwtickle/danoniplus/releases/tag/v23.5.5))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v23.5.5/support/v23?style=social)](https://github.com/cwtickle/danoniplus/compare/v23.5.5...support/v23#files_bucket) 
