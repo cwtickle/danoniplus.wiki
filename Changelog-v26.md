@@ -11,4 +11,4 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v26.0.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v25.5.2...v26.0.0#files_bucket)
 
-[**<- v26**](Changelog-v26) | **v25** | [**v24 ->**](Changelog-v24)  
+| **v26** | [**v25 ->**](Changelog-v25)  
