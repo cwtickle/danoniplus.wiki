@@ -2,6 +2,22 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases)をご覧ください。
 - 更新情報の概要については[更新情報(UpdateInfo)](UpdateInfo)もご覧ください。
 
+## ⭐ v25 -> v26
+ReleasesのFiles Changedの項目を参照してください。
+
+### 1. 一部内部関数の引数変更
+- コード整理により、一部の関数の引数に変更があります。
+（内部用関数のため、直接参照しているケースはほぼ無いと思われます）
+
+|関数名|従来|変更後|
+|----|----|----|
+|mergeColorData|_header<br>(引数デフォルト: `color`)|_header<br>(引数デフォルト: ``)|
+|changeColors|_mkColor, _mkColorCd, _objType|_mkColor, _mkColorCd, _header, _name|
+|changeCssMotions|_mkCssMotion, _mkCssMotionName, _name|_header, _name, _frameNum|
+
+#### 🛠 修正事項
+- もしカスタム側でこれらの関数を使用している場合は、引数を見直してください。
+
 ## ⭐ v24 -> v25
 ReleasesのFiles Changedの項目を参照してください。
 
