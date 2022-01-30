@@ -3,6 +3,15 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
+## ⭐ v26 ([Changelog](Changelog-v26))
+- **ダミー矢印・フリーズアロー**に対して色変化・モーションデータを実装 
+
+### 💡 Feature Updates
+- [**v26.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v26.0.0)
+
+### 📔 Documentation
+- (現状なし)
+
 ## ⭐ v25 ([Changelog](Changelog-v25))
 - フェードイン時にそれまでの歌詞表示、背景・マスク表示データを保持するように変更
 - 条件付きで矢印の色変化に追随して**フリーズアローにも同じ色変化を適用**する機能を実装
@@ -18,7 +27,7 @@
 ### 💡 Feature Updates
 - [**v25.5.1**](https://github.com/cwtickle/danoniplus/releases/tag/v25.5.1) / [v25.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.4.0) / [**v25.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v25.3.0) / [v25.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.2.0) / [**v25.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v25.1.0) / [**v25.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v25.0.0)
 
-## 📔 Documentation
+### 📔 Documentation
 - [ID一覧](IdReferenceIndex)
 - [共通設定ファイル仕様](dos_setting)
 - [カスタム関数の定義](AboutCustomFunction)
@@ -43,7 +52,7 @@
 ### 💡 Feature Updates
 - [**v24.6.0**](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.0) / [**v24.5.0**](https://github.com/cwtickle/danoniplus/releases/tag/v24.5.0) / [v24.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v24.4.0) / [**v24.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v24.3.0) / [v24.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v24.2.1) / [v24.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v24.1.0) / [**v24.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v24.0.0)
 
-## 📔 Documentation
+### 📔 Documentation
 - [ID一覧](IdReferenceIndex)
 - [ゲーム画面の説明](AboutGameSystem)
 - [ゲーム内で使用できるショートカット](Shortcut)
@@ -75,7 +84,7 @@
 ### 💡 Feature Updates
 - [v23.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.5.0) / [**v23.4.0**](https://github.com/cwtickle/danoniplus/releases/tag/v23.4.0) / [v23.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.3.0) / [**v23.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v23.2.0) / [**v23.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.0) / [**v23.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v23.0.0)
 
-## 📔 Documentation
+### 📔 Documentation
 - [ID一覧](IdReferenceIndex)
 - [共通設定ファイル仕様](dos_setting)
 - 譜面ヘッダー仕様 ( [imgType](dos-h0082-imgType) / [adjustment](dos-h0009-adjustment) / [customCreditWidth](dos-h0083-customCreditWidth) )
