@@ -3,6 +3,9 @@
 [**<- v24**](Changelog-v24) | **v23** | [**v22 ->**](Changelog-v22)  
 (**🔖 15 Releases**)
 
+## [Warning] 更新終了後の不具合情報
+- [更新を終了したバージョンの不具合情報#v23](DeprecatedVersionBugs#v23) を参照
+
 ## v23.5.6 ([2022-01-29](https://github.com/cwtickle/danoniplus/releases/tag/v23.5.6))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v23.5.6/support/v23?style=social)](https://github.com/cwtickle/danoniplus/compare/v23.5.6...support/v23#files_bucket) 
 - 🐞 シャッフル・カラーグループを変更した際にその内容が反映されない問題を修正 ( PR [#1215](https://github.com/cwtickle/danoniplus/pull/1215), Gitter [2022-01-29](https://gitter.im/danonicw/community?at=61f42696bfe2f54b2e3f0422) ) <- :boom: [**v23.5.4**](Changelog-v23#v2354-2021-12-13)
