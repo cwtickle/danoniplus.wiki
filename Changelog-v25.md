@@ -1,7 +1,15 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
 
-| **v25** | [**v24 ->**](Changelog-v24)  
-(**🔖 10 Releases**)
+[**<- v26**](Changelog-v26) | **v25** | [**v24 ->**](Changelog-v24)  
+(**🔖 11 Releases**)
+
+## v25.5.3 ([2022-01-29](https://github.com/cwtickle/danoniplus/releases/tag/v25.5.3))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v25.5.3/support/v25?style=social)](https://github.com/cwtickle/danoniplus/compare/v25.5.3...support/v25#files_bucket) 
+- 🐞 全体色変化かつフリーズヒット時、AAの色が変わらない問題を修正 ( PR [#1218](https://github.com/cwtickle/danoniplus/pull/1218) ) <- :boom: [**v25.1.0**](Changelog-v25#v2510-2022-01-07)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v25.5.3)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v25.5.2...v25.5.3#files_bucket)
+
 
 ## v25.5.2 ([2022-01-29](https://github.com/cwtickle/danoniplus/releases/tag/v25.5.2))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v25.5.2/support/v25?style=social)](https://github.com/cwtickle/danoniplus/compare/v25.5.2...support/v25#files_bucket) 
@@ -87,4 +95,4 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v25.0.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.6.0...v25.0.0#files_bucket)
 
-| **v25** | [**v24 ->**](Changelog-v24)  
+[**<- v26**](Changelog-v26) | **v25** | [**v24 ->**](Changelog-v24)  
