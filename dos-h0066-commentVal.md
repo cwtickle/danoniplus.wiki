@@ -7,6 +7,8 @@
 このような形で
 コメントを入れます。
 <img src="image.png" alt="画像タグや"><a href="index.html">リンクも可能です。</a>
+
+ver26.1.0からは{g_detailObj.toolDif[0].tool}のように定義済み変数も扱えます。
 |
 ```
 ### 説明
@@ -14,6 +16,8 @@
 詳細の設定は関連譜面ヘッダーにて指定します。  
 htmlタグも使えますが、シングルクォートなどの特殊文字は[譜面データ中の特殊文字の取り扱い](SpecialCharacters)に従って置き換えてください。  
 なお、区切り文字の関係でダブルクォートは必須ではありません。
+
+ver26.1.0からは定義済み変数が使えるようになりました。中括弧内の文字列が定義済み変数に置き換えられます。
 
 #### 言語別の設定
 ver24.2.1以降より、言語別に設定できるようになりました。  
@@ -29,5 +33,6 @@ ver24.2.1以降より、言語別に設定できるようになりました。
 
 |Version|変更内容|
 |----|----|
+|[v26.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v26.1.0)|・定義済み変数を埋め込みできるように変更|
 |[v24.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v24.2.1)|・言語別の設定に対応|
 |[v15.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.2.0)|・初回実装|
