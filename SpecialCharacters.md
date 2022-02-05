@@ -17,6 +17,8 @@
 |\*dollar\*|$|ドル|
 |\*lt\*|<|タグ括弧(左)|
 |\*gt\*|>|タグ括弧(右)|
+|\*lbrace\*|{|中括弧(左)|
+|\*rbrace\*|}|中括弧(右)|
 
 ## 特殊文字の使用例
 ```
@@ -41,7 +43,8 @@ true/falseを前提とした譜面ヘッダー　他
 
 |Version|変更内容|
 |----|----|
-|[v18.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.4.0)|タグ括弧文字を対象に追加|
-|[v14.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v14.5.1)|バッククォート(\`), シングルクォート(')文字を対象に追加|
-|[v14.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v14.4.0)|カンマ(\,), ドル($)文字を対象に追加|
-|[v14.3.4](https://github.com/cwtickle/danoniplus/releases/tag/v14.3.4)|初回実装|
+|[v26.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v26.1.0)|・中括弧文字を対象に追加|
+|[v18.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.4.0)|・タグ括弧文字を対象に追加|
+|[v14.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v14.5.1)|・バッククォート(\`), シングルクォート(')文字を対象に追加|
+|[v14.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v14.4.0)|・カンマ(\,), ドル($)文字を対象に追加|
+|[v14.3.4](https://github.com/cwtickle/danoniplus/releases/tag/v14.3.4)|・初回実装|
