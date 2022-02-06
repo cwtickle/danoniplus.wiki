@@ -7,7 +7,7 @@
 ## 環境対応表
 - CW Editionでは、従来FlashやParaFla!で行っている部分をJavaScriptや譜面データで置き換えます。  
 ※完全ではありません。
-- HTML5やJavaScriptにはフレームの概念はありませんが、疑似的に再現しています。
+- HTML5やJavaScriptにはフレームの概念はありませんが、[疑似的に再現](AboutFrameProcessing)しています。
 
 <img src="./wiki/flash-html5.png" width="90%" alt="flash-html5">
 
