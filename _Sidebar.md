@@ -36,6 +36,7 @@
 * [ID一覧](IdReferenceIndex) [:pencil:](IdReferenceIndex/_edit)  
 * [オブジェクト一覧](ObjectReferenceIndex) [:pencil:](ObjectReferenceIndex/_edit)  
 * [オブジェクト構成・ボタン](DOM) [:pencil:](DOM/_edit)  
+* [疑似フレーム処理仕様](AboutFrameProcessing) [:pencil:](AboutFrameProcessing/_edit)
 * [カスタムjs(スキンjs)による処理割込み](AboutCustomJs) [:pencil:](AboutCustomJs/_edit)  
 * [色付きオブジェクト仕様](AboutColorObject) [:pencil:](AboutColorObject/_edit)
 * [ローカルストレージ仕様](LocalStorage) [:pencil:](LocalStorage/_edit)  
