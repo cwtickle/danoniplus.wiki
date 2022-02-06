@@ -35,3 +35,4 @@ setTimeoutの仕様で、処理が遅れていても4msはウェイトが入り�
 
 ## 関連項目
 - [**adjustment**](dos-h0009-adjustment) [:pencil:](dos-h0009-adjustment/_edit) 譜面位置の初期調整
+- [**playbackRate**](dos-h0010-playbackRate) [:pencil:](dos-h0010-playbackRate/_edit) 楽曲再生速度（主にテストプレイ用）
