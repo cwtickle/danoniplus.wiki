@@ -5,7 +5,7 @@
 
 ## v26.1.0 ([2022-02-05](https://github.com/cwtickle/danoniplus/releases/tag/v26.1.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.0.0...master#files_bucket) 
-- ⭐ コメント文中に定義済み変数を埋め込む機能を追加 ( PR [#1222](https://github.com/cwtickle/danoniplus/pull/1222) )
+- ⭐ コメント文中に定義済み変数を埋め込む機能を追加 ( PR [#1222](https://github.com/cwtickle/danoniplus/pull/1222), Issue [#1195](https://github.com/cwtickle/danoniplus/pull/1195) )
 - ⭐ 譜面密度グラフで二重押し/多重押し状況を表示するよう変更 ( PR [#1223](https://github.com/cwtickle/danoniplus/pull/1223) )
 - ⭐ 推定Adjの計算方法を単純平均から誤差が正規分布になると仮定した場合の推定値になるよう変更 ( PR [#1224](https://github.com/cwtickle/danoniplus/pull/1224) )
 - 🛠️ コメントエリアを選択できるように変更、ボタンサイズ調整 ( PR [#1221](https://github.com/cwtickle/danoniplus/pull/1221) )
