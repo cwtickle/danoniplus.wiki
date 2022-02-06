@@ -1,4 +1,4 @@
-# 疑似フレーム処理について
+# 疑似フレーム処理仕様
 - Dancing☆Onigiri (CW Edition)では旧Flashでのフレーム処理を再現するため、  
 [setTimeout](https://developer.mozilla.org/ja/docs/Web/API/setTimeout) を使って制御しています。そのイメージを下記に示します。  
 
