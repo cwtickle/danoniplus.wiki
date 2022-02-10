@@ -1,7 +1,14 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
 
 | **v26** | [**v25 ->**](Changelog-v25)  
-(**🔖 2 Releases**)
+(**🔖 3 Releases**)
+
+## v26.1.1 ([2022-02-10](https://github.com/cwtickle/danoniplus/releases/tag/v26.1.1))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.1.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.0.0...master#files_bucket) 
+- 🐞 推定Adjの計算式を修正 ( PR [#1226](https://github.com/cwtickle/danoniplus/pull/1226) ) <- :boom: [**v26.1.0**](Changelog-v26#v2610-2022-02-05)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v26.1.1)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v26.1.0...v26.1.1#files_bucket)
 
 ## v26.1.0 ([2022-02-05](https://github.com/cwtickle/danoniplus/releases/tag/v26.1.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.0.0...master#files_bucket) 
