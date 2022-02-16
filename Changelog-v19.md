@@ -1,7 +1,14 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
 
 [**<- v20**](Changelog-v20) | **v19** | [**v18** ->](Changelog-v18)  
-(**🔖 18 Releases**)
+(**🔖 19 Releases**)
+
+## v19.5.14 ([2021-10-27](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.14))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v19.5.14/support/v19?style=social)](https://github.com/cwtickle/danoniplus/compare/v19.5.13...support/v19#files_bucket) 
+- 🛠️ npm環境用にディレクトリ構成を見直し ( PR [#1228](https://github.com/cwtickle/danoniplus/pull/1228) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v19.5.14)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.5.13...v19.5.14#files_bucket)
 
 ## v19.5.13 ([2021-10-27](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.13))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v19.5.13/support/v19?style=social)](https://github.com/cwtickle/danoniplus/compare/v19.5.13...support/v19#files_bucket) 
