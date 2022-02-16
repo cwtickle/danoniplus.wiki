@@ -26,9 +26,9 @@ Dancing☆Onigiri(CW Edition)ソースの各ファイルの詳細説明です。
 |js|lib/danoni_legacy_function.js||過去互換関数。customで利用していない限りは不要。|
 |js|lib/danoni_localbinary.js||ローカル起動用のデフォルト画像セット。<br>このファイルはサーバーにアップする必要はありません。|
 |js|danoni_main.js|*|メインソース。danoni_main.cssとセットで使用。<br>ライブラリのような位置づけで、通常このファイルがバージョンアップのたびに差し替えられる。<br>改造したいときは、下記customファイルの利用を推奨。|
-|js|danoni_setting.js||ユーザ共通設定。<br>ver3.0.0より追加。作品共通で設定する項目に使用する。|
-|js|danoni_custom.js||ユーザカスタム用ソースその１（共通カスタム）。<br>danoni_main.jsから呼び出して使う。<br>名前変更も可能だが、その場合は[譜面ヘッダー#customjs](dos-h0019-customjs)にて設定が必須。|
-|js|danoni_custom2.js||ユーザカスタム用ソースその２（作品別カスタム）。<br>danoni_main.jsから呼び出して使う。利用は任意。<br>使用の際は、[譜面ヘッダー#customjs](dos-h0019-customjs)にて設定しないと使用できない。|
+|js|template/danoni_setting.js||ユーザ共通設定。<br>ver3.0.0より追加。作品共通で設定する項目に使用する。<br>使用するときはjs/直下に配置する。|
+|js|template/danoni_custom.js||ユーザカスタム用ソースその１（共通カスタム）。<br>danoni_main.jsから呼び出して使う。<br>使用するときはjs/直下に配置する。<br>名前変更や場所変更も可能だが、その場合は[譜面ヘッダー#customjs](dos-h0019-customjs)にて設定が必須。|
+|js|template/danoni_custom2.js||ユーザカスタム用ソースその２（作品別カスタム）。<br>danoni_main.jsから呼び出して使う。利用は任意。<br>使用の際は、[譜面ヘッダー#customjs](dos-h0019-customjs)にて設定しないと使用できない。|
 |music|---|*|音楽ファイルの格納場所。[譜面ヘッダー#musicFolder](dos-h0013-musicFolder)にて作品別に変えることもできる他、v10からは`(..)`をファイル名の前に指定することでカレントディレクトリ指定も可能。|
 |music|nosound.mp3|*|最初から入っている無音ファイル。|
 |skin|---|*|スキン用のcss/jsファイルの格納場所。<br>danoni_skin_XXX.cssの形で指定。カレントディレクトリ指定も可能。|
