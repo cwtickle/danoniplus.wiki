@@ -1,7 +1,14 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
 
 [**<- v26**](Changelog-v26) | **v25** | [**v24 ->**](Changelog-v24)  
-(**🔖 12 Releases**)
+(**🔖 13 Releases**)
+
+## v25.5.5 ([2022-02-16](https://github.com/cwtickle/danoniplus/releases/tag/v25.5.5))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v25.5.5/support/v25?style=social)](https://github.com/cwtickle/danoniplus/compare/v25.5.5...support/v25#files_bucket) 
+- 🛠️ npm環境用にディレクトリ構成を見直し ( PR [#1228](https://github.com/cwtickle/danoniplus/pull/1228) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v25.5.5)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v25.5.4...v25.5.5#files_bucket)
 
 ## v25.5.4 ([2022-02-05](https://github.com/cwtickle/danoniplus/releases/tag/v25.5.4))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v25.5.4/support/v25?style=social)](https://github.com/cwtickle/danoniplus/compare/v25.5.4...support/v25#files_bucket) 
