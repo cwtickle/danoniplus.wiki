@@ -155,7 +155,7 @@
 - ⭐ 各種メッセージの日本語・英語の切り替え機能を追加 ( PR [#1144](https://github.com/cwtickle/danoniplus/pull/1144) )
     - Added the ability to switch between English and Japanese for various messages.
 - ⭐ プレイ画面の譜面名にシャッフル名称を追加 ( PR [#1141](https://github.com/cwtickle/danoniplus/pull/1141) )
-    - Added shuffle name to the name of the score on the play screen.
+    - Added shuffle name to the name of the chart on the play screen.
 - ⭐ 他キー移動時でも該当の拡張スクロールがあれば設定を引き継ぐよう変更 ( PR [#1142](https://github.com/cwtickle/danoniplus/pull/1142) )
     - Changed so that settings will be inherited even when moving to other keys if the corresponding expansion scroll is present.
 - ⭐ アシストプレイ時の設定名を変更できる機能を追加 ( PR [#1143](https://github.com/cwtickle/danoniplus/pull/1143) )
