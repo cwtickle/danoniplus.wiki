@@ -172,4 +172,4 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.0.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v23.5.1...v24.0.0#files_bucket)
 
-| **v24** | [**v23 ->**](Changelog-v23)  
+[**<- v25**](Changelog-v25) | **v24** | [**v23 ->**](Changelog-v23)   
