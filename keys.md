@@ -99,6 +99,7 @@ keyCtrl11_0: [[37, 0], [40, 0], [38, 0], [39, 0], [83, 0], [68, 0], [70, 0], [32
 
 ### keyExtraList
 追加するキーのリストです。カンマ区切りでいくつでも追加できます。  
+※ver26.2.0以降は、作品別の設定に限り任意項目になりました。
 <pre>
 |keyExtraList=6|
 </pre>
@@ -176,6 +177,7 @@ ver24.3.0以降より、設定が全く同じである場合に限り、別パ�
 
 |Version|変更内容|
 |----|----|
+|[v26.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v26.2.0)|・作品別のカスタムキー定義に限り、keyExtraList項目を任意化|
 |[v24.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v24.3.0)|・スクロール拡張、キーアシストの名称設定(scrollNameX, assistNameX)を廃止<br>・カスタムキー設定において別パターンの略記指定を追加|
 |[v23.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.4.0)|・キー数の名前設定(keyNameX)を追加|
 |[v15.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.2.0)|・キーアシスト設定(assistNameX, assistPosX_Y)を追加|
