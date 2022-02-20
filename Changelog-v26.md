@@ -10,6 +10,7 @@
 - ⭐ 作品別のカスタムキー定義について、keyExtraList指定を任意化 ( PR [#1231](https://github.com/cwtickle/danoniplus/pull/1231), [#1232](https://github.com/cwtickle/danoniplus/pull/1232) )
     - Make the *keyExtraList* specification optional for custom key definitions by work.
 - 🐞 g_lblRenames未定義時に各種名称の上書きができない問題を修正 ( PR [#1230](https://github.com/cwtickle/danoniplus/pull/1230) ) <- :boom: [**v20.3.1**](Changelog-v20#v2031-2021-02-24)
+    - Fixed an issue that various names cannot be overwritten when *g_lblRenames* is not defined.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v26.2.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v26.1.2...v26.2.0#files_bucket)
