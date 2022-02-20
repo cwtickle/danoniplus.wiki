@@ -1,7 +1,19 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
 
 | **v26** | [**v25 ->**](Changelog-v25)  
-(**🔖 4 Releases**)
+(**🔖 5 Releases**)
+
+## v26.2.0 ([2022-02-20](https://github.com/cwtickle/danoniplus/releases/tag/v26.2.0))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.2.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.2.0...master#files_bucket) 
+- ⭐ danoni_setting.js 上で共通のカスタムキー定義ができるように対応 ( PR [#1231](https://github.com/cwtickle/danoniplus/pull/1231) )
+    - Added support for common custom key definitions in *danoni_setting.js*.
+- ⭐ 作品別のカスタムキー定義について、keyExtraList指定を任意化 ( PR [#1231](https://github.com/cwtickle/danoniplus/pull/1231), [#1232](https://github.com/cwtickle/danoniplus/pull/1232) )
+    - Make the *keyExtraList* specification optional for custom key definitions by work.
+- 🐞 g_lblRenames未定義時に各種名称の上書きができない問題を修正 ( PR [#1230](https://github.com/cwtickle/danoniplus/pull/1230) ) <- :boom: [**v20.3.1**](Changelog-v20#v2031-2021-02-24)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v26.2.0)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v26.1.2...v26.2.0#files_bucket)
+
 
 ## v26.1.2 ([2022-02-16](https://github.com/cwtickle/danoniplus/releases/tag/v26.1.2))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.1.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.1.2...master#files_bucket) 
