@@ -1,7 +1,15 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
 
 [**<- v25**](Changelog-v25) | **v24** | [**v23 ->**](Changelog-v23)  
-(**🔖 14 Releases**)
+(**🔖 15 Releases**)
+
+## v24.6.5 ([2022-02-20](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.5))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.6.5/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.6.5...support/v24#files_bucket) 
+- 🐞 g_lblRenames未定義時に各種名称の上書きができない問題を修正 ( PR [#1230](https://github.com/cwtickle/danoniplus/pull/1230) ) <- :boom: [**v20.3.1**](Changelog-v20#v2031-2021-02-24)
+    - Fixed an issue that various names cannot be overwritten when *g_lblRenames* is not defined.
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.6.5)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.6.4...v24.6.5#files_bucket)
 
 ## v24.6.4 ([2022-02-16](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.4))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.6.4/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.6.4...support/v24#files_bucket) 
