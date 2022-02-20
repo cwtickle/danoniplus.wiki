@@ -108,7 +108,7 @@
 - [**hasVal** (_data)](fnc-c0017-hasVal) [:pencil:](fnc-c0017-hasVal/_edit)
 - hasValInArray (_val, _array, _pos)
 - hasArrayList (_data, _length)
-- makeDedupliArray (_array1, _array2)
+- makeDedupliArray (_array1, ..._arrays)
 - [**listMatching** (_str, _list, { prefix, suffix })](fnc-c0006-listMatching) [:pencil:](fnc-c0006-listMatching/_edit)
 - [**fuzzyListMatching** (_str, _headerList, _footerList)](fnc-c0039-fuzzyListMatching) [:pencil:](fnc-c0039-fuzzyMatching/_edit)
 - [**checkLightOrDark** (_colorStr)](fnc-c0041-checkLightOrDark) [:pencil:](fnc-c0041-checkLightOrDark/_edit)
