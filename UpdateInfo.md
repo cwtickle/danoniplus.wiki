@@ -8,13 +8,17 @@
 - コメント文中に定義済み変数を埋め込む機能を追加
 - 譜面密度グラフで二重押し/多重押し状況を表示するよう変更
 - 推定Adjの計算方法を単純平均から誤差が正規分布になると仮定した場合の推定値になるよう変更
+- danoni_setting.js 上で共通のカスタムキー定義ができるように対応
+- 作品別のカスタムキー定義について、keyExtraList指定を任意化
 
 ### 💡 Feature Updates
-- [**v26.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v26.1.0) / [**v26.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v26.0.0)
+- [**v26.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v26.2.0) / [**v26.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v26.1.0) / [**v26.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v26.0.0)
 
 ### 📔 Documentation
+- [共通設定ファイル仕様](dos_setting)
 - 譜面ヘッダー仕様 ( [commentVal](dos-h0066-commentVal) )
 - [譜面データにおける特殊文字の取り扱い](SpecialCharacters)
+- [キー数仕様](keys)
 
 ## ⭐ v25 ([Changelog](Changelog-v25))
 - フェードイン時にそれまでの歌詞表示、背景・マスク表示データを保持するように変更
