@@ -43,7 +43,10 @@
 ```
 npm outdated
 ```
-- `Current`が現在のバージョン、`Wanted`がpackage.json に記載された semver の条件を満たす最新のバージョン、`Latest`が最新版を表します。
+<img src="https://user-images.githubusercontent.com/44026291/154836753-315c6c77-6c7c-4d15-892e-e3227c3249cc.png" width="60%">
+
+- `Current`が現在のバージョン、`Wanted`がpackage.json に記載された semver の条件を満たす最新のバージョン、`Latest`が最新版を表します。  
+※上記のように、Latestが必ずしも**最終版でない**ことがあります。バージョン名にご注意ください。
 - 下記コマンド(@以降はバージョン名を指定)にてソースを更新できます。  
 一通りプレイして、問題がなければそのまま使用してください。
 ```
