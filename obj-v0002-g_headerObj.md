@@ -96,6 +96,8 @@ g_headerObj.initSpeeds = [2, 3, 4, 4.5]; // 譜面毎の初期速度。2x, 3x, 4
 - lifeInits (array)
 - creatorNames (array)
 - keyLists (array)
+- undefinedKeyLists (array)
+- keyExtraList (array)
 - difSelectorUse (boolean)
 
 ### グラデーション設定、矢印色設定
