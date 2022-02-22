@@ -1,5 +1,7 @@
 [← 共通設定ファイル仕様に戻る](dos_setting)
 
+[ <- 制作者クレジット ](dos-s0001-makerInfo) | カスタムファイル設定 | [ゲージ設定 -> ](dos-s0003-initialGauge)
+
 ## カスタムファイル設定
 ### デフォルトスキン (g_presetObj.skinType)
 ⇒ 指定があった場合に優先される譜面ヘッダー：[skinType](dos-h0054-skinType)
