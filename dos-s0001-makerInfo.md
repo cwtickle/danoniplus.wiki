@@ -1,5 +1,7 @@
 [← 共通設定ファイル仕様に戻る](dos_setting)
 
+| [カスタムファイル設定 -> ](dos-s0002-customFile)
+
 ## 制作者クレジット
 ### 譜面製作者名 (g_presetObj.tuning)
 ⇒ 指定があった場合に優先される譜面ヘッダー：[tuning](dos-h0017-tuning)
