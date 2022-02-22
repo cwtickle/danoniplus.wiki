@@ -1,4 +1,6 @@
-[← 共通設定ファイル仕様に戻る](dos_setting)
+[↑ 共通設定ファイル仕様に戻る](dos_setting)
+
+[ <- リザルトデータ ](dos-s0008-resultVals) | ラベルテキスト・メッセージの上書き | [カスタムキー定義 -> ](dos-s0010-customKeys)
 
 ## ラベルテキスト・メッセージの上書き
 ### ラベルテキスト設定 (g_presetObj.lblName)
