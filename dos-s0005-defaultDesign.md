@@ -38,7 +38,7 @@ g_presetObj.imageSets = [`classic,png`, `classic-thin,png`, `note,svg,true,10`];
 
 ※ver22.5.1のみ、`g_presetImageSet`(配列で無く文字列で1要素のみ定義)となっています。
 
-### デフォルト画像の拡張子設定 (g_presetOverrideExtension)
+### デフォルト画像の拡張子設定 (g_presetObj.overrideExtension)
 ⇒ 指定があった場合に優先される譜面ヘッダー：なし
 - 矢印、おにぎり等のデフォルト画像（独自で追加している画像は除きます）について、  
 svg画像を使用するか、他の拡張子（png画像など）を使用するかを設定します。  
