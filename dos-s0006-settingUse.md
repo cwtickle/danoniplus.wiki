@@ -1,0 +1,44 @@
+[← 共通設定ファイル仕様に戻る](dos_setting)
+
+## オプション有効化
+### オプション有効化設定 (g_presetObj.settingUse)
+⇒ 指定があった場合に優先される譜面ヘッダー：[settingUse](dos-h0035-settingUse), [displayUse](dos-h0057-displayUse)
+- オプションをデフォルト無効化する設定を行います。  
+オプション名を指定し、`false`で無効化します。  
+Displayオプションの場合は、`(無効化の設定),(初期値)`の順に指定します。  
+使い方は譜面ヘッダー：[settingUse](dos-h0035-settingUse)や[displayUse](dos-h0057-displayUse)をご確認ください。
+```javascript
+const g_presetSettingUse = {
+	motion: `true`,
+	scroll: `true`,
+	shuffle: `true`,
+	autoPlay: `true`,
+	gauge: `true`,
+	appearance: `true`,
+
+	stepZone: `true`,
+	judgment: `true`,
+	fastSlow: `true`,
+	lifeGauge: `true,OFF`, // 複数指定の場合はこのようにカンマを入れて繋げる
+	score: `true`,
+	musicInfo: `false,ON`, // 複数指定の場合はこのようにカンマを入れて繋げる
+	filterLine: `true`,
+	speed: `true`,
+	color: `true`,
+	lyrics: `true`,
+	background: `true`,
+	arrowEffect: `true`,
+	special: `true`,
+};
+```
+
+## 更新履歴
+
+|Version|変更内容|
+|----|----|
+|[v26.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.0)|・変数名変更<br>　・g_presetSettingUse -> g_presetObj.settingUse|
+|[v14.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v14.0.2)|・オプション有効化設定 (g_presetSettingUse)のDisplayオプションについて、<br>　デフォルトOFF設定及び有効/無効化設定を実装|
+|[v13.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v13.4.0)|・オプション有効化設定 (g_presetSettingUse)について<br>　Displayオプションも指定できるように変更|
+|[v9.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v9.0.0)|・オプション有効化設定 (g_presetSettingUse)についてAppearanceの設定有無を追加|
+|[v3.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v3.1.1)|・オプション有効化設定 (g_presetSettingUse)についてGaugeの設定有無を追加|
+|[v3.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.1.0)|・オプション有効化設定 (g_presetSettingUse)を実装|
