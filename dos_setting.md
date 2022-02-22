@@ -7,15 +7,15 @@
 
 |カテゴリー|設定項目|
 |----|----|
-|[制作者クレジット](dos-s0001-makerInfo)|**tuning** (譜面製作者名) / **tuningUrl** (譜面製作者URL)|
-|[カスタムファイル設定](dos-s0002-customFile)|**skinType** (デフォルトスキン) / **customJs** (カスタムJS) / **customCss** (カスタムCss) / **syncBackPath** (背景・マスクモーションで使う画像パスの基準フォルダ設定)|
-|[ゲージ設定](dos-s0003-initialGauge)|**gauge** (デフォルトのゲージ設定) / **gaugeCustom** (デフォルト以外のゲージ値の初期設定) / **gaugeList** (カスタムゲージリスト)|
-|[フリーズアロー設定](dos-s0004-frzArrow)|**frzColors** (フリーズアローのデフォルト色セットの利用有無) / <br>**frzScopeFromAC** (矢印色変化に対応してフリーズアロー色を追随する範囲の設定) / **frzStartjdgUse** (フリーズアローの始点判定設定)|
-|[デフォルトデザイン・画像設定](dos-s0005-defaultDesign)|**customDesignUse** (デフォルトデザインの使用有無設定) / **imageSets** (デフォルト画像セットの設定) / **overrideExtension** (デフォルト画像の拡張子設定) / **customImageList** (追加指定する画像のリスト)|
+|[制作者クレジット](dos-s0001-makerInfo)|**tuning** (譜面製作者名)<br>**tuningUrl** (譜面製作者URL)|
+|[カスタムファイル設定](dos-s0002-customFile)|**skinType** (デフォルトスキン)<br>**customJs** (カスタムJS)<br>**customCss** (カスタムCss)<br>**syncBackPath** (背景・マスクモーションで使う画像パスの基準フォルダ設定)|
+|[ゲージ設定](dos-s0003-initialGauge)|**gauge** (デフォルトのゲージ設定)<br>**gaugeCustom** (デフォルト以外のゲージ値の初期設定)<br>**gaugeList** (カスタムゲージリスト)|
+|[フリーズアロー設定](dos-s0004-frzArrow)|**frzColors** (フリーズアローのデフォルト色セットの利用有無)<br><br>**frzScopeFromAC** (矢印色変化に対応してフリーズアロー色を追随する範囲の設定)<br>**frzStartjdgUse** (フリーズアローの始点判定設定)|
+|[デフォルトデザイン・画像設定](dos-s0005-defaultDesign)|**customDesignUse** (デフォルトデザインの使用有無設定)<br>**imageSets** (デフォルト画像セットの設定)<br>**overrideExtension** (デフォルト画像の拡張子設定)<br>**customImageList** (追加指定する画像のリスト)|
 |[オプション有効化](dos-s0006-settingUse)|settingUse (オプション有効化設定)|
-|[プレイ画面制御](dos-s0007-viewControl)|**wordAutoReverse** (Reverse時の歌詞の自動反転制御設定) / **unStockCategories** (フェードイン前のデータを保持しない種別の設定) / **stockForceDelList** (フェードイン前のデータを保持しないパターンの設定)|
-|[リザルトデータ](dos-s0008-resultVals)|**resultFormat** (リザルトデータのフォーマット設定) / **resultVals** (リザルトデータ用のカスタム変数群)|
-|[ラベルテキスト・メッセージの上書き](dos-s0009-labelUpdate)|**lblName** (ラベルテキスト設定) / **msg** (オンマウステキスト、確認メッセージ定義設定) /  **lblRenames** (設定名の上書き可否設定)|
+|[プレイ画面制御](dos-s0007-viewControl)|**wordAutoReverse** (Reverse時の歌詞の自動反転制御設定)<br>**unStockCategories** (フェードイン前のデータを保持しない種別の設定)<br>**stockForceDelList** (フェードイン前のデータを保持しないパターンの設定)|
+|[リザルトデータ](dos-s0008-resultVals)|**resultFormat** (リザルトデータのフォーマット設定)<br>**resultVals** (リザルトデータ用のカスタム変数群)|
+|[ラベルテキスト・メッセージの上書き](dos-s0009-labelUpdate)|**lblName** (ラベルテキスト設定)<br>**msg** (オンマウステキスト、確認メッセージ定義設定)<br> **lblRenames** (設定名の上書き可否設定)|
 |[カスタムキー定義](dos-s0010-customKeys)|**keysData** (共通カスタムキー定義)|
 
 
