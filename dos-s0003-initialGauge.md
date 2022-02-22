@@ -1,4 +1,4 @@
-[← 共通設定ファイル仕様に戻る](dos_setting)
+[↑ 共通設定ファイル仕様に戻る](dos_setting)
 
 [ <- カスタムファイル設定 ](dos-s0002-customFile) | ゲージ設定 | [フリーズアロー設定 -> ](dos-s0004-frzArrow)
 
