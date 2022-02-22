@@ -1,0 +1,34 @@
+[← 共通設定ファイル仕様に戻る](dos_setting)
+
+## カスタムファイル設定
+### デフォルトスキン (g_presetObj.skinType)
+⇒ 指定があった場合に優先される譜面ヘッダー：[skinType](dos-h0054-skinType)
+- デフォルトスキンを**1つ**設定できます。譜面ヘッダーが指定された場合は上書きされます。  
+カレントディレクトリ指定などの方法は譜面ヘッダーと同じです。
+```javascript
+const g_presetSkinType = `light`;
+```
+
+### デフォルトカスタムJs (g_presetObj.customJs)
+⇒ 指定があった場合に優先される譜面ヘッダー：[customjs](dos-h0019-customjs)
+- デフォルトのカスタムJsをカンマ区切りで複数設定できます。譜面ヘッダーが指定された場合は上書きされます。  
+カレントディレクトリ指定などの方法は譜面ヘッダーと同じです。
+```javascript
+const g_presetCustomJs = `mainCustom.js,groupCustom.js`;
+```
+
+### デフォルトカスタムCss (g_presetObj.customCss)
+⇒ 指定があった場合に優先される譜面ヘッダー：[customcss](dos-h0086-customcss)
+- デフォルトのカスタムCssをカンマ区切りで複数設定できます。譜面ヘッダーが指定された場合は上書きされます。  
+カレントディレクトリ指定などの方法は譜面ヘッダーと同じです。
+```javascript
+const g_presetCustomCss = `danoni_custom.css`;
+```
+
+## 更新履歴
+
+|Version|変更内容|
+|----|----|
+|[v26.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.0)|・変数名変更<br>　・g_presetSkinType -> g_presetObj.skinType<br>　・g_presetCustomJs -> g_presetObj.customJs<br>　・g_presetCustomCss -> g_presetObj.customCss|
+|[v25.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.3.0)|・カスタムCss (g_presetCustomCss)を実装|
+|[v19.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.3.0)|・デフォルトスキン／カスタムJs (g_presetSkinType, g_presetCustomJs)を実装|
