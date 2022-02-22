@@ -6,7 +6,7 @@
 - デフォルトスキンを**1つ**設定できます。譜面ヘッダーが指定された場合は上書きされます。  
 カレントディレクトリ指定などの方法は譜面ヘッダーと同じです。
 ```javascript
-const g_presetSkinType = `light`;
+g_presetObj.skinType = `light`;
 ```
 
 ### デフォルトカスタムJs (g_presetObj.customJs)
@@ -14,7 +14,7 @@ const g_presetSkinType = `light`;
 - デフォルトのカスタムJsをカンマ区切りで複数設定できます。譜面ヘッダーが指定された場合は上書きされます。  
 カレントディレクトリ指定などの方法は譜面ヘッダーと同じです。
 ```javascript
-const g_presetCustomJs = `mainCustom.js,groupCustom.js`;
+g_presetObj.customJs = `mainCustom.js,groupCustom.js`;
 ```
 
 ### デフォルトカスタムCss (g_presetObj.customCss)
@@ -22,7 +22,7 @@ const g_presetCustomJs = `mainCustom.js,groupCustom.js`;
 - デフォルトのカスタムCssをカンマ区切りで複数設定できます。譜面ヘッダーが指定された場合は上書きされます。  
 カレントディレクトリ指定などの方法は譜面ヘッダーと同じです。
 ```javascript
-const g_presetCustomCss = `danoni_custom.css`;
+g_presetObj.customCss = `danoni_custom.css`;
 ```
 
 ## 更新履歴
