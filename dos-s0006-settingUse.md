@@ -8,7 +8,7 @@
 Displayオプションの場合は、`(無効化の設定),(初期値)`の順に指定します。  
 使い方は譜面ヘッダー：[settingUse](dos-h0035-settingUse)や[displayUse](dos-h0057-displayUse)をご確認ください。
 ```javascript
-const g_presetSettingUse = {
+g_presetObj.settingUse = {
 	motion: `true`,
 	scroll: `true`,
 	shuffle: `true`,
