@@ -1,4 +1,6 @@
-[← 共通設定ファイル仕様に戻る](dos_setting)
+[↑ 共通設定ファイル仕様に戻る](dos_setting)
+
+[ <- プレイ画面制御 ](dos-s0007-viewControl) | リザルトデータ | [ラベルテキスト・メッセージの上書き -> ](dos-s0009-labelUpdate)
 
 ## リザルトデータ
 ### リザルトデータのフォーマット設定 (g_presetObj.resultFormat)
