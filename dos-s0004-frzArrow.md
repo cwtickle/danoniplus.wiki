@@ -1,5 +1,7 @@
 [← 共通設定ファイル仕様に戻る](dos_setting)
 
+[ <- ゲージ設定 ](dos-s0003-initialGauge) | フリーズアロー設定 | [デフォルトデザイン・画像設定 -> ](dos-s0005-defaultDesign)
+
 ## フリーズアロー設定
 ### フリーズアローのデフォルト色セットの利用有無 (g_presetObj.frzColors)
 ⇒ 指定があった場合に優先される譜面ヘッダー：[defaultFrzColorUse](dos-h0063-defaultFrzColorUse)
