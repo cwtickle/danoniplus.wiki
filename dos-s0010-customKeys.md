@@ -1,4 +1,6 @@
-[← 共通設定ファイル仕様に戻る](dos_setting)
+[↑ 共通設定ファイル仕様に戻る](dos_setting)
+
+[ <- ラベルテキスト・メッセージの上書き ](dos-s0009-labelUpdate) | カスタムキー定義 |
 
 ## カスタムキー定義
 ### 共通カスタムキー定義 (g_presetObj.keysData)
