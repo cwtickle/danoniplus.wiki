@@ -1,4 +1,4 @@
-[← 共通設定ファイル仕様に戻る](dos_setting)
+[↑ 共通設定ファイル仕様に戻る](dos_setting)
 
 [ <- オプション有効化 ](dos-s0006-settingUse) | プレイ画面制御 | [リザルトデータ -> ](dos-s0008-resultVals)
 
