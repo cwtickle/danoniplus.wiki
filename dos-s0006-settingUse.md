@@ -1,5 +1,7 @@
 [← 共通設定ファイル仕様に戻る](dos_setting)
 
+[ <- デフォルトデザイン・画像設定 ](dos-s0005-defaultDesign) | オプション有効化 | [プレイ画面制御 -> ](dos-s0007-viewControl)
+
 ## オプション有効化
 ### オプション有効化設定 (g_presetObj.settingUse)
 ⇒ 指定があった場合に優先される譜面ヘッダー：[settingUse](dos-h0035-settingUse), [displayUse](dos-h0057-displayUse)
