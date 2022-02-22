@@ -1,4 +1,4 @@
-[← 共通設定ファイル仕様に戻る](dos_setting)
+[↑ 共通設定ファイル仕様に戻る](dos_setting)
 
 [ <- ゲージ設定 ](dos-s0003-initialGauge) | フリーズアロー設定 | [デフォルトデザイン・画像設定 -> ](dos-s0005-defaultDesign)
 
