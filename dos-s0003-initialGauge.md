@@ -1,5 +1,7 @@
 [← 共通設定ファイル仕様に戻る](dos_setting)
 
+[ <- カスタムファイル設定 ](dos-s0002-customFile) | ゲージ設定 | [フリーズアロー設定 -> ](dos-s0004-frzArrow)
+
 ## ゲージ設定
 ### デフォルトのゲージ設定 (g_presetObj.gauge)
 ⇒ 指定があった場合に優先される譜面ヘッダー：[difData](dos-h0002-difData), [gaugeX](dos-h0022-gaugeX)
