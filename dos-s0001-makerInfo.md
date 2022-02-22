@@ -1,4 +1,4 @@
-[← 共通設定ファイルに戻る](dos_header)
+[← 共通設定ファイル仕様に戻る](dos_setting)
 
 ## 制作者クレジット
 ### 譜面製作者名 (g_presetObj.tuning)
