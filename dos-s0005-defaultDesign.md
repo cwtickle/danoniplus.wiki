@@ -1,5 +1,7 @@
 [← 共通設定ファイル仕様に戻る](dos_setting)
 
+[ <- フリーズアロー設定 ](dos-s0004-frzArrow) | デフォルトデザイン・画像設定 | [オプション有効化 -> ](dos-s0006-settingUse)
+
 ## デフォルトデザイン・画像設定
 ### デフォルトデザインの使用有無設定 (g_presetObj.customDesignUse)
 ⇒ 指定があった場合に優先される譜面ヘッダー：[customTitleUse](dos-h0025-customTitleUse), [customTitleArrowUse](dos-h0026-customTitleArrowUse), [customTitleAnimationUse](dos-h0078-customTitleAnimationUse), [customBackUse](dos-h0027-customBackUse), [customBackMainUse](dos-h0028-customBackMainUse), [customReadyUse](dos-h0029-customReadyUse)
