@@ -1,8 +1,8 @@
 [↑ 共通設定ファイル仕様に戻る](dos_setting)
 
-[ <- リザルトデータ ](dos-s0008-resultVals) | ラベルテキスト・メッセージの上書き | [カスタムキー定義 -> ](dos-s0010-customKeys)
+[ <- リザルトデータ ](dos-s0008-resultVals) | ラベルテキスト・メッセージ | [カスタムキー定義 -> ](dos-s0010-customKeys)
 
-## ラベルテキスト・メッセージの上書き
+## ラベルテキスト・メッセージ
 ### ラベルテキスト設定 (g_presetObj.lblName)
 ⇒ 指定があった場合に優先される譜面ヘッダー：なし
 - danoni_constants.jsにある [g_lblNameObj](obj-v0015-g_lblNameObj) を上書きする設定を定義できます。  
