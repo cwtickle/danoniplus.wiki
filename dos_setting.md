@@ -15,7 +15,7 @@
 |[オプション有効化](dos-s0006-settingUse) [:pencil:](dos-s0006-settingUse/_edit)|**settingUse** (オプション有効化設定)|
 |[プレイ画面制御](dos-s0007-viewControl) [:pencil:](dos-s0007-viewControl/_edit)|**wordAutoReverse** (Reverse時の歌詞の自動反転制御設定)<br>**unStockCategories** (フェードイン前のデータを保持しない種別の設定)<br>**stockForceDelList** (フェードイン前のデータを保持しないパターンの設定)|
 |[リザルトデータ](dos-s0008-resultVals) [:pencil:](dos-s0008-resultVals/_edit)|**resultFormat** (リザルトデータのフォーマット設定)<br>**resultVals** (リザルトデータ用のカスタム変数群)|
-|[ラベルテキスト・メッセージの上書き](dos-s0009-labelUpdate) [:pencil:](dos-s0009-labelUpdate/_edit)|**lblName** (ラベルテキスト設定)<br>**msg** (オンマウステキスト、確認メッセージ定義設定)<br> **lblRenames** (設定名の上書き可否設定)|
+|[ラベルテキスト・メッセージ](dos-s0009-labelUpdate) [:pencil:](dos-s0009-labelUpdate/_edit)|**lblName** (ラベルテキスト設定)<br>**msg** (オンマウステキスト、確認メッセージ定義設定)<br> **lblRenames** (設定名の上書き可否設定)|
 |[カスタムキー定義](dos-s0010-customKeys) [:pencil:](dos-s0010-customKeys/_edit)|**keysData** (共通カスタムキー定義)|
 
 
