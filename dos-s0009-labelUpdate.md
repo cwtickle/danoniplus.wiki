@@ -8,7 +8,7 @@
 この設定は、カスタムjsやスキンjsでも利用可能です。  
 ※v24以降は言語別(Ja:日本語, En:英語)に指定します。指定しない場合はデフォルト値が適用されます。
 ```javascript
-const g_local_lblNameObj = {
+g_presetObj.lblName = {
     Ja: {
         settings: `オプション`,
     },
@@ -108,7 +108,7 @@ g_lang_lblNameObj.Ja = {
 この設定は、カスタムjsやスキンjsでも利用可能です。  
 ※v24以降は言語別(Ja:日本語, En:英語)に指定します。指定しない場合はデフォルト値が適用されます。
 ```javascript
-const g_local_msgObj = {
+g_presetObj.msg = {
     Ja: {
         reload: `ページを再読込します。`,
     },
