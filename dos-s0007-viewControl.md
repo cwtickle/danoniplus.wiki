@@ -1,5 +1,7 @@
 [← 共通設定ファイル仕様に戻る](dos_setting)
 
+[ <- オプション有効化 ](dos-s0006-settingUse) | プレイ画面制御 | [リザルトデータ -> ](dos-s0008-resultVals)
+
 ## プレイ画面制御
 ### Reverse時の歌詞の自動反転制御設定 (g_presetObj.wordAutoReverse)
 ⇒ 指定があった場合に優先される譜面ヘッダー：[wordAutoReverse](dos-h0069-wordAutoReverse)
