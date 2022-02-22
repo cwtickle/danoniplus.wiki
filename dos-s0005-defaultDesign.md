@@ -62,6 +62,8 @@ stepRtnX_Yで設定する名前に使用することができる（＝キャラ�
 g_presetObj.customImageList = [`ball`, `square`];
 ```
 
+## 更新履歴
+
 |Version|変更内容|
 |----|----|
 |[v26.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.0)|・変数名変更<br>　・g_presetCustomDesignUse -> g_presetObj.customDesignUse<br>　・g_presetImageSets -> g_presetObj.imageSets<br>　・g_presetOverrideExtension -> g_presetObj.overrideExtension<br>　・g_presetCustomImageList -> g_presetObj.customImageList|
