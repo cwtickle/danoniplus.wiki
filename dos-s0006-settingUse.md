@@ -1,4 +1,4 @@
-[← 共通設定ファイル仕様に戻る](dos_setting)
+[↑ 共通設定ファイル仕様に戻る](dos_setting)
 
 [ <- デフォルトデザイン・画像設定 ](dos-s0005-defaultDesign) | オプション有効化 | [プレイ画面制御 -> ](dos-s0007-viewControl)
 
