@@ -59,10 +59,10 @@ loadMultipleFiles(0, g_headerObj.jsData, `js`, _ => {
 ```
 
 ### 関連項目
-- [**getFilePath** (_fileName, _directory)](fnc-c0037-getFilePath) [:pencil:](fnc-c0037-getFilePath/_edit)
-- [**loadDos** (_afterFunc, _scoreId, _cyclicFlg)](fnc-c0011-loadDos) [:pencil:](fnc-c0011-loadDos/_edit)
-- [**loadScript** (_url, _callback, _requiredFlg, _charset)](fnc-c0010-loadScript) [:pencil:](fnc-c0010-loadScript/_edit)
-- [importCssFile (_href, _func)](fnc-c0020-importCssFile) [:pencil:](fnc-c0020-importCssFile/_edit)
+- [**getFilePath**](fnc-c0037-getFilePath)
+- [**loadDos**](fnc-c0011-loadDos)
+- [**loadScript**](fnc-c0010-loadScript)
+- [importCssFile](fnc-c0020-importCssFile)
 
 ### 更新履歴
 
