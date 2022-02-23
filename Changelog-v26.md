@@ -1,7 +1,22 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
 
 | **v26** | [**v25 ->**](Changelog-v25)  
-(**🔖 5 Releases**)
+(**🔖 6 Releases**)
+
+## v26.3.0 ([2022-02-23](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.0))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.3.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.3.0...master#files_bucket) 
+- ⭐ danoni_setting.js 上の変数群を g_presetObj へ移行 ( PR [#1235](https://github.com/cwtickle/danoniplus/pull/1235) )
+    - Migrate variables in *danoni_setting.js* to *g_presetObj*.
+- ⭐ customjsの読込位置を headerConvert関数の前に変更 ( PR [#1236](https://github.com/cwtickle/danoniplus/pull/1236) )
+    - Change the reading position of *customjs* to before the *headerConvert* function.
+- 🛠️ 従来の danoni_setting.js の変数の互換用関数を作成 ( PR [#1235](https://github.com/cwtickle/danoniplus/pull/1235) )
+    - Create functions for compatibility with existing *danoni_setting.js* variables.
+- 🛠️ ファイル読込部分のコード見直し ( PR [#1236](https://github.com/cwtickle/danoniplus/pull/1236) )
+    - Reviewed the code of the file reading part.
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v26.3.0)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v26.2.0...v26.3.0#files_bucket)
+
 
 ## v26.2.0 ([2022-02-20](https://github.com/cwtickle/danoniplus/releases/tag/v26.2.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.2.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.2.0...master#files_bucket) 
