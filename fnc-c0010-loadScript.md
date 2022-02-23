@@ -6,8 +6,8 @@
 読み込みが必須ではない場合は`_requireFlg`に`false`を指定することで  
 その後の処理を続行できる。
 - 読み込みに成功した場合、g_loadObj[ファイル名]に`true`を返し、失敗した場合は`false`を返す。
-- **loadScript**関数の後継として、ver26.3.0より**loadScript2**関数に切り替えています。  
-コールバック関数が不要で、async/awaitを使って呼び出します。
+- **loadScript**関数の後継として、ver26.3.0より**loadScript2**関数に切り替えている。  
+コールバック関数が不要で、async/awaitを使って呼び出す。
 
 ## loadScript2
 ### 引数（括弧内はデフォルト値）
