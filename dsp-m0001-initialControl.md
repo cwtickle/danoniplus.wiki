@@ -33,12 +33,12 @@
 読み込んだ譜面データを分解し、`&key=value`を`g_rootObj.key=value;`の形式に変換する ( **dosConvert** 関数 )  
 7. 共通設定ファイル (デフォルト：danoni_setting.js) があれば、取り込みする ( **loadBaseFiles** 関数 )
 8. URLのクエリに`scoreId`が含まれていれば、譜面番号を取得する ( **loadBaseFiles** 関数 )
-9. CSSファイル読込前に必要な譜面ヘッダーを読み込んだ後、CSSファイルを読み込む ( **preheaderConvert**, **importCssFile** 関数 )
+9. CSSファイル読込前に必要な譜面ヘッダーを読み込んだ後、CSSファイル、customJsファイルを読み込む ( **preheaderConvert**, [**loadMultipleFiles2**](fnc-c0044-loadMultipleFiles) 関数 )
 10. 譜面ヘッダー、特殊キー情報の取り込み処理を行う ( **headerConvert**, **keysConvert** 関数 )  
 このタイミングで g_headerObj 及び g_keyObj が初期化される。
 11. CSSファイル内の背景情報を取得するために再描画を行う ( **loadBaseFiles** 関数 )
 12. スキンCSSファイル、プリロード指定したファイルを読み込む ( **loadBaseFiles** 関数 )
-13. customJsファイル、譜面情報取得のため譜面全データの読込 ( **loadMultipleFiles2**, [**loadDos**](fnc-c0011-loadDos), **reloadDos** 関数 )  
+13. customJsファイル、譜面情報取得のため譜面全データの読込 ( [**loadDos**](fnc-c0011-loadDos), **reloadDos** 関数 )  
 このタイミングで g_detailObj が初期化される。
 
 以上の処理が完了後、タイトル画面描画を行う ( **titleinit** 関数 )
