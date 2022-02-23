@@ -7,7 +7,7 @@
 
 ### 処理の流れ
 1. danoni_main.jsが配置されているパスを取得 ( **current** 関数 )
-2. 下記のファイルを読込 ( [**loadScript**](fnc-c0010-loadScript) 関数 )
+2. 下記のファイルを読込 ( [**loadScript2**](fnc-c0010-loadScript) 関数 )
     - 1.で取得したパスをルートパスとして読み込む。
 
 |フォルダ|ファイル名|必須|備考|
