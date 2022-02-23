@@ -20,7 +20,7 @@
 
 ### 関数の依存関係
 - **loadDos**
-  - [loadScript](fnc-c0010-loadScript)
+  - [loadScript2](fnc-c0010-loadScript)
   - reloadDos
   - resetBaseColorList
   - resetCustomGauge
@@ -36,6 +36,7 @@ loadDos(_ => loadSettingJs(), 0);
 
 |Version|変更内容|
 |----|----|
+|[v26.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1)|・[loadScript2](fnc-c0010-loadScript)導入に伴い、async function化|
 |[v21.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.1.0)|・譜面分割時に個別のカスタムゲージリストを取得する処理を追加|
 |[v21.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.0.0)|・譜面分割時に個別のカラーリストを取得する処理を追加|
 |[v12.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v12.0.0)|・譜面番号、再読込フラグを追加|
