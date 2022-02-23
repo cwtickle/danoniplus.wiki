@@ -19,7 +19,7 @@
 |_charset|string||_urlで指定したファイルの文字コード。デフォルトは`UTF-8`。|
 
 ### 返却値
-- Promise<any>
+- Promise&lt;any&gt;
 
 ### 使用例
 ```javascript
