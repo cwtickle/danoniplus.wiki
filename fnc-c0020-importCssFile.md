@@ -30,7 +30,6 @@ async function load() {
         await importCssFile(`${g_headerObj.skinRoot2}danoni_skin_${g_headerObj.skinType2}.css?${randTime}`);  // 呼び出し時にawaitを前につける
     }
     initAfterCssLoaded();
-});
 }
 ```
 
