@@ -11,7 +11,7 @@
     - Change the reading position of *customjs* to before the *headerConvert* function.
 - 🛠️ 従来の danoni_setting.js の変数の互換用関数を作成 ( PR [#1235](https://github.com/cwtickle/danoniplus/pull/1235) )
     - Create functions for compatibility with existing *danoni_setting.js* variables.
-- 🛠️ ファイル読込部分のコード見直し ( PR [#1236](https://github.com/cwtickle/danoniplus/pull/1236) )
+- 🛠️ ファイル読込部分のコード見直し ( PR [#1236](https://github.com/cwtickle/danoniplus/pull/1236), [#1238](https://github.com/cwtickle/danoniplus/pull/1238) )
     - Reviewed the code of the file reading part.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v26.3.1)
