@@ -39,9 +39,7 @@
     - initialControl ()
     - getScoreDetailData (_scoreId)
     - storeBaseData (_scoreId, _scoreObj, _keyCtrlPtn)
-    - initAfterDosLoaded ()
-      - initAfterCssLoaded ()
-    - loadSettingJs ()
+    - loadBaseFiles ()
     - [**loadMultipleFiles2** (_fileData, _loadType)](fnc-c0044-loadMultipleFiles) [:pencil:](fnc-c0044-loadMultipleFiles/_edit)
 2. タイトル表示
     - titleInit ()
