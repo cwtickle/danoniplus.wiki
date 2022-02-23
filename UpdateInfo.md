@@ -10,13 +10,16 @@
 - 推定Adjの計算方法を単純平均から誤差が正規分布になると仮定した場合の推定値になるよう変更
 - danoni_setting.js 上で共通のカスタムキー定義ができるように対応
 - 作品別のカスタムキー定義について、keyExtraList指定を任意化
+- danoni_setting.js 上の変数群を **g_presetObj** へ移行
+- customjsの読込位置を headerConvert関数の前に変更
 
 ### 💡 Feature Updates
-- [**v26.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v26.2.0) / [**v26.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v26.1.0) / [**v26.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v26.0.0)
+- [**v26.3.1**](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1) / [**v26.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v26.2.0) / [**v26.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v26.1.0) / [**v26.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v26.0.0)
 
 ### 📔 Documentation
 - [共通設定ファイル仕様](dos_setting)
 - 譜面ヘッダー仕様 ( [commentVal](dos-h0066-commentVal) )
+- [オブジェクト一覧](ObjectReferenceIndex) ( [loadScript2](fnc-c0010-loadScript) / [importCssFile2](fnc-c0020-importCssFile) / [loadMultipleFiles](fnc-c0044-loadMultipleFiles) )
 - [譜面データにおける特殊文字の取り扱い](SpecialCharacters)
 - [キー数仕様](keys)
 
