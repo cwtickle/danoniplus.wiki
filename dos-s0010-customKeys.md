@@ -35,5 +35,5 @@ g_presetObj.keysData = `
 
 |Version|変更内容|
 |----|----|
-|[v26.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.0)|・変数名変更<br>　・g_presetKeysData -> g_presetObj.keysData|
+|[v26.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1)|・変数名変更<br>　・g_presetKeysData -> g_presetObj.keysData|
 |[v26.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v26.2.0)|・共通カスタムキー定義(g_presetKeysData)を追加|

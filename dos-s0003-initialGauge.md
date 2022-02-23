@@ -75,7 +75,7 @@ g_presetObj.gaugeList = {
 
 |Version|変更内容|
 |----|----|
-|[v26.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.0)|・変数名変更<br>　・g_presetGauge -> g_presetObj.gauge<br>　・g_presetGaugeCustom -> g_presetObj.gaugeCustom<br>　・g_presetGaugeList -> g_presetObj.gaugeList|
+|[v26.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1)|・変数名変更<br>　・g_presetGauge -> g_presetObj.gauge<br>　・g_presetGaugeCustom -> g_presetObj.gaugeCustom<br>　・g_presetGaugeList -> g_presetObj.gaugeList|
 |[v19.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.1.0)|・カスタムゲージリスト (g_presetGaugeList)を実装|
 |[v9.4.2](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.2)|・デフォルト以外のゲージ値の初期設定 (g_presetGaugeCustom)の内容更新<br>　(カスタムゲージ実装によるライフ上限値可変に伴い)|
 |[v9.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.0)|・デフォルト以外のゲージ値の初期設定 (g_presetGaugeCustom)の内容更新<br>　(NoRecovery, SuddenDeath, Practiceを追加)|

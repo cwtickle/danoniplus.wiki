@@ -38,7 +38,7 @@ g_presetObj.settingUse = {
 
 |Version|変更内容|
 |----|----|
-|[v26.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.0)|・変数名変更<br>　・g_presetSettingUse -> g_presetObj.settingUse|
+|[v26.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1)|・変数名変更<br>　・g_presetSettingUse -> g_presetObj.settingUse|
 |[v14.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v14.0.2)|・オプション有効化設定 (g_presetSettingUse)のDisplayオプションについて、<br>　デフォルトOFF設定及び有効/無効化設定を実装|
 |[v13.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v13.4.0)|・オプション有効化設定 (g_presetSettingUse)について<br>　Displayオプションも指定できるように変更|
 |[v9.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v9.0.0)|・オプション有効化設定 (g_presetSettingUse)についてAppearanceの設定有無を追加|

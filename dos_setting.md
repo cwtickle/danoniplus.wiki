@@ -23,6 +23,6 @@
 
 |Version|変更内容|
 |----|----|
-|[v26.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.0)|・共通設定ファイルで使用する変数名を g_presetObj へ統合|
+|[v26.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1)|・共通設定ファイルで使用する変数名を g_presetObj へ統合|
 |[v10.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v10.0.0)|・共通設定ファイルの変更、分割設定（-> [settingType](dos-h0056-settingType)）の実装|
 |[v3.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.0.0)|・初期実装|

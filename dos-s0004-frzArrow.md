@@ -33,7 +33,7 @@ g_presetObj.frzStartjdgUse = `false`;
 
 |Version|変更内容|
 |----|----|
-|[v26.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.0)|・変数名変更<br>　・g_presetFrzColors -> g_presetObj.frzColors<br>　・g_presetFrzScopeFromAC -> g_presetObj.frzScopeFromAC<br>　・g_presetFrzStartjdgUse -> g_presetObj.frzStartjdgUse|
+|[v26.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1)|・変数名変更<br>　・g_presetFrzColors -> g_presetObj.frzColors<br>　・g_presetFrzScopeFromAC -> g_presetObj.frzScopeFromAC<br>　・g_presetFrzStartjdgUse -> g_presetObj.frzStartjdgUse|
 |[v25.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v25.5.1)|・矢印色変化に対応してフリーズアロー色を追随する範囲の設定(g_presetFrzScopeFromAC)を追加<br>・フリーズアローのデフォルト色セットの利用有無 (g_presetFrzColors)がfalse時の色追随設定を解除|
 |[v25.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.1.0)|・フリーズアローのデフォルト色セットの利用有無 (g_presetFrzColors)がfalse時、矢印色変化に対応してフリーズアロー色を追随するよう変更|
 |[v13.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v13.3.1)|・フリーズアローのデフォルト色セットの利用有無 (g_presetFrzColors)を実装|

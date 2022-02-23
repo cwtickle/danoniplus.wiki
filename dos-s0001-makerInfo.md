@@ -22,5 +22,5 @@ g_presetObj.tuningUrl = `https://www.google.co.jp/`;
 
 |Version|変更内容|
 |----|----|
-|[v26.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.0)|・変数名変更<br>　・g_presetTuning -> g_presetObj.tuning<br>　・g_presetTuningUrl -> g_presetObj.tuningUrl|
+|[v26.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1)|・変数名変更<br>　・g_presetTuning -> g_presetObj.tuning<br>　・g_presetTuningUrl -> g_presetObj.tuningUrl|
 |[v3.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.0.0)|・初期実装|

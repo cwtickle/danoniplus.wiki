@@ -68,7 +68,7 @@ g_presetObj.customImageList = [`ball`, `square`];
 
 |Version|変更内容|
 |----|----|
-|[v26.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.0)|・変数名変更<br>　・g_presetCustomDesignUse -> g_presetObj.customDesignUse<br>　・g_presetImageSets -> g_presetObj.imageSets<br>　・g_presetOverrideExtension -> g_presetObj.overrideExtension<br>　・g_presetCustomImageList -> g_presetObj.customImageList|
+|[v26.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1)|・変数名変更<br>　・g_presetCustomDesignUse -> g_presetObj.customDesignUse<br>　・g_presetImageSets -> g_presetObj.imageSets<br>　・g_presetOverrideExtension -> g_presetObj.overrideExtension<br>　・g_presetCustomImageList -> g_presetObj.customImageList|
 |[v23.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.0)|・デフォルト画像セットの設定(g_presetImageSets)に3つ目、4つ目の項目を追加|
 |[v23.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.0.0)|・デフォルト画像セットの設定名、定義方法を変更<br>　(g_presetImageSet -> g_presetImageSets)|
 |[v22.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v22.5.1)|・デフォルト画像セットの設定 (g_presetImageSet)、<br>　追加指定する画像のリスト (g_presetCustomImageList)を実装|

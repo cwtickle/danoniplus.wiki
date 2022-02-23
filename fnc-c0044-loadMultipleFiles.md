@@ -6,7 +6,7 @@
 ファイルの読み込みを再帰的に行う関数。
 - _loadTypeが`js`の場合で、連携されたファイル名の拡張子が「.css」の場合、cssファイルとして読み込む。
 - _loadTypeが`css`の場合は、連携されたファイル名が「.js」ファイルであっても、「.css」に置き換えて読み込む。
-- **loadMultipleFiles**関数の後継として、ver26.3.0より**loadMultipleFiles2**関数に切り替えている。  
+- **loadMultipleFiles**関数の後継として、ver26.3.1より**loadMultipleFiles2**関数に切り替えている。  
 コールバック関数が不要で、async/awaitを使って呼び出す。
 
 ### _fileDataのフォーマット例
@@ -68,5 +68,5 @@ loadMultipleFiles(0, g_headerObj.jsData, `js`, _ => {
 
 |Version|変更内容|
 |----|----|
-|[v26.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.0)|・loadMultipleFiles2関数として作り直し|
+|[v26.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1)|・loadMultipleFiles2関数として作り直し|
 |[v25.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.3.0)|・初回実装|

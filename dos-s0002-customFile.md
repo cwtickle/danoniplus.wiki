@@ -40,7 +40,7 @@ g_presetObj.syncBackPath = true;
 
 |Version|変更内容|
 |----|----|
-|[v26.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.0)|・変数名変更<br>　・g_presetSkinType -> g_presetObj.skinType<br>　・g_presetCustomJs -> g_presetObj.customJs<br>　・g_presetCustomCss -> g_presetObj.customCss|
+|[v26.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1)|・変数名変更<br>　・g_presetSkinType -> g_presetObj.skinType<br>　・g_presetCustomJs -> g_presetObj.customJs<br>　・g_presetCustomCss -> g_presetObj.customCss|
 |[v25.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.4.0)|・背景・マスクモーションで使う画像パスの基準フォルダ設定(g_presetSyncBackPath)を追加|
 |[v25.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.3.0)|・カスタムCss (g_presetCustomCss)を実装|
 |[v19.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.3.0)|・デフォルトスキン／カスタムJs (g_presetSkinType, g_presetCustomJs)を実装|
