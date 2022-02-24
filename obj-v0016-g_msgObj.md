@@ -1,11 +1,11 @@
 [← オブジェクトリファレンスに戻る](ObjectReferenceIndex)  
 
-## g_msgObj / g_local_msgObj
+## g_msgObj / g_lang_msgObj
 
 ### 概要
 - オンマウステキスト、確認メッセージを管理するオブジェクト。
-- `g_local_msgObj`は`g_msgObj`のローカル版で、  
-`g_local_msgObj`側のプロパティが優先される設定になっている。
+- `g_lang_msgObj`は`g_msgObj`の言語別版で、  
+`g_lang_msgObj.Ja/En`側のプロパティが優先される設定になっている。
 
 ### 生成タイミング
 - 初回起動時  
