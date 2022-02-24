@@ -15,8 +15,8 @@
 - [g_resultMsgObj](obj-v0012-g_resultMsgObj) [:pencil:](obj-v0012-g_resultMsgObj/_edit) - v19.5.2以降廃止
 - [g_rankObj](obj-v0013-g_rankObj) [:pencil:](obj-v0013-g_rankObj/_edit)
 - [g_hidSudObj](obj-v0014-g_hidSudObj) [:pencil:](obj-v0014-g_hidSudObj/_edit)
-- [**g_lblNameObj / g_local_lblNameObj**](obj-v0015-g_lblNameObj) [:pencil:](obj-v0015-g_lblNameObj/_edit)
-- [**g_msgObj / g_local_msgObj**](obj-v0016-g_msgObj) [:pencil:](obj-v0016-g_msgObj/_edit)
+- [**g_lblNameObj / g_lang_lblNameObj**](obj-v0015-g_lblNameObj) [:pencil:](obj-v0015-g_lblNameObj/_edit)
+- [**g_msgObj / g_lang_msgObj**](obj-v0016-g_msgObj) [:pencil:](obj-v0016-g_msgObj/_edit)
 - [g_msgInfoObj](obj-v0024-g_msgInfoObj) [:pencil:](obj-v0024-g_msgInfoObj/_edit)
 - [g_errMsgObj](obj-v0026-g_errMsgObj) [:pencil:](obj-v0026-g_errMsgObj/_edit)
 - [**g_btnAddFunc** / **g_cxtAddFunc**](obj-v0018-g_btnAddFunc) [:pencil:](obj-v0018-g_btnAddFunc/_edit)
