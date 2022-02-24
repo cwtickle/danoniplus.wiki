@@ -31,7 +31,7 @@ async function load(_scoreId){
 
 ## resetColorAndGauge
 ### 概要
-- 再帰呼び出し時かつ譜面ファイル分割が有効な場合で、初期色設定もしくはゲージ個別設定が各個別の譜面ファイルに書かれていた場合、初期色設定とゲージ個別設定を再設定する処理を行う。
+- 譜面ファイル分割が有効な場合で、初期色設定もしくはゲージ個別設定が各個別の譜面ファイルに書かれていた場合、初期色設定とゲージ個別設定を再設定する処理を行う。
 
 ### 引数（括弧内はデフォルト値）
 
@@ -45,7 +45,7 @@ async function load(_scoreId){
 
 ## loadDos (旧関数)
 - ver26.3.1まで使用していた関数。上記 loadChartFile と resetColorAndGauge の関数の役割を持っていた。  
-ver26.4.0以降は loadChartFile と resetColorAndGauge に分離し、当関数は廃止。
+ver26.4.0以降は loadChartFile と resetColorAndGauge に分離し、当関数及びreloadDos関数は廃止。
 
 ### 引数（括弧内はデフォルト値）
 
