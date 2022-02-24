@@ -1,11 +1,11 @@
 [← オブジェクトリファレンスに戻る](ObjectReferenceIndex)  
 
-## g_lblNameObj / g_local_lblNameObj
+## g_lblNameObj / g_lang_lblNameObj
 
 ### 概要
 - ラベル全般を管理するオブジェクト。
-- `g_local_lblNameObj`は`g_lblNameObj`のローカル版で、  
-`g_local_lblNameObj`側のプロパティが優先される設定になっている。
+- `g_lang_lblNameObj`は`g_lblNameObj`の言語別版で、  
+`g_lang_lblNameObj.Ja/En`側のプロパティが優先される設定になっている。
 - どこにマッピングされるかについては、[ID一覧](IdReferenceIndex)を参照。
 
 ### 生成タイミング
