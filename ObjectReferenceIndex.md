@@ -86,8 +86,8 @@
     - flowResultTimeline ()
 
 ## 画面定義関数（補助）
-- [**loadDos** (_afterFunc, _scoreId, _cyclicFlg)](fnc-c0011-loadDos) [:pencil:](fnc-c0011-loadDos/_edit)
-- **reloadDos** (_scoreId)
+- [**loadChartFile** (_scoreId)](fnc-c0011-loadChartFile) [:pencil:](fnc-c0011-loadChartFile/_edit)
+- [resetColorAndGauge (_scoreId)](fnc-c0011-loadChartFile#resetcolorandgauge)
 - copySetColor(_baseObj, _scoreId)
 - [makeWarningWindow (_text, { resetFlg, backBtnUse })](fnc-c0013-makeWarningWindow) [:pencil:](fnc-c0013-makeWarningWindow/_edit)
 - [makeInfoWindow (_text, _animationName)](fnc-c0012-makeInfoWindow) [:pencil:](fnc-c0012-makeInfoWindow/_edit)
