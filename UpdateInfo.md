@@ -14,12 +14,12 @@
 - customjsの読込位置を headerConvert関数の前に変更
 
 ### 💡 Feature Updates
-- [**v26.3.1**](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1) / [**v26.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v26.2.0) / [**v26.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v26.1.0) / [**v26.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v26.0.0)
+- [v26.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v26.4.0) / [**v26.3.1**](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1) / [**v26.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v26.2.0) / [**v26.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v26.1.0) / [**v26.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v26.0.0)
 
 ### 📔 Documentation
 - [共通設定ファイル仕様](dos_setting)
 - 譜面ヘッダー仕様 ( [commentVal](dos-h0066-commentVal) )
-- [オブジェクト一覧](ObjectReferenceIndex) ( [loadScript2](fnc-c0010-loadScript) / [importCssFile2](fnc-c0020-importCssFile) / [loadMultipleFiles](fnc-c0044-loadMultipleFiles) )
+- [オブジェクト一覧](ObjectReferenceIndex) ( [loadScript2](fnc-c0010-loadScript) / [importCssFile2](fnc-c0020-importCssFile) / [loadMultipleFiles](fnc-c0044-loadMultipleFiles) / [loadChartFile](fnc-c0011-loadChartFile) )
 - [譜面データにおける特殊文字の取り扱い](SpecialCharacters)
 - [キー数仕様](keys)
 
