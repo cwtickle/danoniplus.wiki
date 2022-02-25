@@ -1,7 +1,19 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
 
 | **v26** | [**v25 ->**](Changelog-v25)  
-(**🔖 6 Releases**)
+(**🔖 7 Releases**)
+
+## v26.4.0 ([2022-02-25](https://github.com/cwtickle/danoniplus/releases/tag/v26.4.0))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.4.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.4.0...master#files_bucket) 
+- 🛠️ 譜面ファイル読込部分のコード見直し ( PR [#1240](https://github.com/cwtickle/danoniplus/pull/1240), [#1241](https://github.com/cwtickle/danoniplus/pull/1241), [#1242](https://github.com/cwtickle/danoniplus/pull/1242) )
+    - Reviewed chords in chart file import section.
+- 🛠️ 必要以上に同じ譜面ファイルを読み込んでいる問題を改善 ( PR [#1241](https://github.com/cwtickle/danoniplus/pull/1241) )
+    - Fixed an issue of loading the same chart file more than necessary.
+- 🛠️ 外部ファイル名末尾のランダム値を一部固定化 ( PR [#1242](https://github.com/cwtickle/danoniplus/pull/1242) )
+    - Fixed some random values at the end of external file names.
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v26.4.0)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v26.3.1...v26.4.0#files_bucket)
 
 ## v26.3.1 ([2022-02-23](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.3.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.3.1...master#files_bucket) 
