@@ -68,6 +68,7 @@ g_presetObj.settingUse = {
 - [stepY](dos-h0014-stepY) [:pencil:](dos-h0014-stepY/_edit) ステップゾーンのY座標位置
 - [stepYR](dos-h0049-stepYR) [:pencil:](dos-h0049-stepYR/_edit) ステップゾーン(下)のY座標現位置からの差分
 - [arrowJdgY / frzJdgY](dos-h0058-jdgY) [:pencil:](dos-h0058-jdgY/_edit) 判定キャラクタのY座標位置
+- [共通設定ファイル仕様](dos_setting) &gt; [オプション有効化](dos-s0006-settingUse)
 
 ### 更新履歴
 
