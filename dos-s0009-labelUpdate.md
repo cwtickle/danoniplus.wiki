@@ -178,7 +178,7 @@ g_lang_msgObj.Ja = {
 
 ### 設定名の上書き可否設定 (g_presetObj.lblRenames)
 ⇒ 指定があった場合に優先される譜面ヘッダー：なし
-- [g_lblNameObj / g_local_lblNameObj](obj-v0015-g_lblNameObj) のうち、  
+- [g_lblNameObj / g_lang_lblNameObj](obj-v0015-g_lblNameObj) のうち、  
 プロパティ名が`u_`で始まるプロパティを設定した値で置き換えるかを画面別に設定します。 
 - デフォルトはすべて`true`で、設定した値で書き換えるようになっています。 `false`にすると書き換えません。
 - `u_`で始まらないプロパティは無条件で置き換えます。  
