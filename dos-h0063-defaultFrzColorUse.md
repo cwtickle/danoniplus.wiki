@@ -21,7 +21,7 @@
 どちらも設定があった場合は、譜面ヘッダーの値(defaultFrzColorUse)が優先されます。
 ```javascript
 // フリーズアローのデフォルト色セットの利用有無 (true: 使用, false: 矢印色を優先してセット)
-const g_presetFrzColors = true;
+g_presetObj.frzColors = true;
 ```
 
 またv13.3.1以降は、`danoni_setting.js`で定義された`g_presetFrzColors`が`false`、  

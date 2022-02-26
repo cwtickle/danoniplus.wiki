@@ -39,7 +39,7 @@
 
 ### danoni_setting.js で設定する場合
 ```javascript
-const g_presetImageSets = [``, `classic,png`];
+g_presetObj.imageSets = [``, `classic,png`];
 ```
 
 ## 色付きオブジェクトの追加方法
@@ -47,10 +47,10 @@ const g_presetImageSets = [``, `classic,png`];
 現状矢印・おにぎりなどステップゾーンで利用している画像のみです。
 
 ### 1. サーバ上の場合
-- danoni_setting.js の g_presetCustomImageListへ登録が必要です。  
+- danoni_setting.js の g_presetObj.customImageListへ登録が必要です。  
 ここでは、`ball`という名前の色付きオブジェクトを追加する例を示します。
 ```javascript
-const g_presetCustomImageList = [`ball`];
+g_presetObj.customImageList = [`ball`];
 ```
 - ここに例えば「ball」という名前の画像を追加する場合、  
 次の名前の画像データを用意する必要があります。  

@@ -42,7 +42,7 @@ v14より、カンマ区切りで2番目の要素を指定できます。
 両方指定があった場合、譜面ヘッダー側 (displayUse) が優先されます。  
 
 ```javascript
-const g_presetSettingUse = {
+g_presetObj.settingUse = {
 	stepZone: `true`,
 	judgment: `true`,
 	fastSlow: `true`,

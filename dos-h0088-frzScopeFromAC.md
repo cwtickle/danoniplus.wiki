@@ -23,7 +23,7 @@
 - この設定は `danoni_setting.js`にも全体の設定として対応する項目があります。  
 どちらも設定があった場合は、譜面ヘッダーの値(frzScopeFromAC)が優先されます。
 ```javascript
-const g_presetFrzScopeFromAC = [`Normal`]; // 通常時のみ追随
+g_presetObj.frzScopeFromAC = [`Normal`]; // 通常時のみ追随
 ```
 
 ### 関連項目

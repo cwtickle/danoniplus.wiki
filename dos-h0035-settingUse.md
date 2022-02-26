@@ -31,7 +31,7 @@
 両方指定があった場合、譜面ヘッダー側 (settingUse) が優先されます。  
 
 ```javascript
-const g_presetSettingUse = {
+g_presetObj.settingUse = {
 	motion: `true`,
 	scroll: `true`,
 	shuffle: `true`,

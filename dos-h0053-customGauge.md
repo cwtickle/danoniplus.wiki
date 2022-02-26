@@ -4,7 +4,7 @@
 ```
 |customGauge=Original::F,Normal::V,Escape::V|
 |customGauge2=Original::F,Normal::V,Escape::V,SuddenDeath::F|
-|customGauge3=customDefault| // 共通設定ファイルより g_presetGaugeList に設定されたリストを継承
+|customGauge3=customDefault| // 共通設定ファイルより g_presetObj.gaugeList に設定されたリストを継承
 |customGauge4=survival|      // ライフ制ゲージの設定を継承
 |customGauge5=border|        // ノルマ制ゲージの設定を継承
 
@@ -29,7 +29,7 @@
 |----|----|
 |survival|ライフ制ゲージ<br>[`Original`, `Heavy`, `NoRecovery`, `SuddenDeath`, `Practice`, `Light`]|
 |border|ノルマ制ゲージ<br>[`Normal`, `Hard`, `SuddenDeath`, `Easy`]|
-|customDefault|共通設定ファイルの g_presetGaugeList で定義されたリスト|
+|customDefault|共通設定ファイルの g_presetObj.gaugeList で定義されたリスト|
 
 ### 補足
 - カスタムゲージを指定した場合は [gaugeX](dos-h0022-gaugeX) の指定 もしくは  
@@ -45,7 +45,7 @@
 
 ```javascript
 // ゲージ設定（デフォルト以外）
-const g_presetGaugeCustom = {
+g_presetObj.gaugeCustom = {
 	// (省略)
 	Escape: {
 		Border: 70,

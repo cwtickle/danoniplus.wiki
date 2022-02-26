@@ -13,10 +13,10 @@ ParaFla版では読込完了用の一変数でしたが、CW Editionではヘッ
 「danoni_setting.js」に以下の記述を行うことでデフォルト値を指定できます。  
 ```javascript
 // 譜面製作者名
-const g_presetTuning = `name`;
+g_presetObj.tuning = `name`;
 
 // 譜面製作者URL
-const g_presetTuningUrl = `https://www.google.co.jp/`;
+g_presetObj.tuningUrl = `https://www.google.co.jp/`;
 ```
 
 ver2以前の場合は、「danoni_custom.js」（ユーザカスタムファイル）の
