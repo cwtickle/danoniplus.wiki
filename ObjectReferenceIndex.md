@@ -2,6 +2,7 @@
 
 ## 主要オブジェクト
 - [g_rootObj](obj-v0001-g_rootObj) [:pencil:](obj-v0001-g_rootObj/_edit)
+- [**g_presetObj** (共通設定ファイル)](dos_setting) [:pencil:](dos_setting/_edit) 
 - [**g_headerObj**](obj-v0002-g_headerObj) [:pencil:](obj-v0002-g_headerObj/_edit) 
 - [**g_keyObj**](obj-v0003-g_keyObj) [:pencil:](obj-v0003-g_keyObj/_edit) 
 - [**g_stateObj**](obj-v0004-g_stateObj) [:pencil:](obj-v0004-g_stateObj/_edit) 
