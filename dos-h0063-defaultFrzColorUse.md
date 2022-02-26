@@ -24,7 +24,7 @@
 g_presetObj.frzColors = true;
 ```
 
-またv13.3.1以降は、`danoni_setting.js`で定義された`g_presetFrzColors`が`false`、  
+またv13.3.1以降は、`danoni_setting.js`で定義された`g_presetObj.frzColors`が`false`、  
 もしくは譜面ヘッダー`|defaultFrzColorUse=false|`のとき、  
 `frzColor`が1要素でも定義されていれば、その`frzColor`の値を使用します。
 

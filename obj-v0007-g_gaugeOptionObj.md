@@ -43,7 +43,7 @@ const g_gaugeOptionObj = {
 - survival (array)
 - border (array)
 - custom (array)
-- customDefault (array) ※共通設定ファイルで`g_presetGaugeList`を指定した場合のリスト 
+- customDefault (array) ※共通設定ファイルで`g_presetObj.gaugeList`を指定した場合のリスト 
 - customX (array) ※[customGauge](dos-h0053-customGauge)指定時、譜面毎に作成
 
 #### 初期ライフ値、回復量、ダメージ量
@@ -64,7 +64,7 @@ const g_gaugeOptionObj = {
 - varSurvival (array)
 - varBorder (array)
 - varCustom (array)
-- varCustomDefault (array) ※共通設定ファイルで`g_presetGaugeList`を指定した場合のリスト 
+- varCustomDefault (array) ※共通設定ファイルで`g_presetObj.gaugeList`を指定した場合のリスト 
 - varCustomX (array) ※[customGauge](dos-h0053-customGauge)指定時、譜面毎に作成
 
 #### クリアするためのボーダーライン

@@ -8,7 +8,7 @@
 |frzScopeFromAC=None|       // 追随しない（danoni_setting.jsの設定を上書きしたい場合にのみ指定）
 ```
 ### 説明
-- `g_presetFrzColors`もしくは[defaultFrzColorUse](dos-h0063-defaultFrzColorUse)がfalse(矢印色優先) のときに使用できる設定です。
+- `g_presetObj.frzColors`もしくは[defaultFrzColorUse](dos-h0063-defaultFrzColorUse)がfalse(矢印色優先) のときに使用できる設定です。
 - 矢印色変化に対応してフリーズアロー色を追随する範囲を、「Normal（通常時）」「Hit（ヒット時）」で指定できます。  
 未指定の場合はいずれにも追随しません。
 - 両方指定する場合、カンマで区切って指定します。
@@ -17,7 +17,7 @@
 |----|----|
 |Normal|フリーズアロー（通常時）の矢印・帯に対して適用する|
 |Hit|フリーズアロー（ヒット時）の矢印・帯に対して適用する|
-|None|何もしない。通常指定する必要は無いが、`g_presetFrzScopeFromAC`が設定されている状態でこの作品には適用したくない場合、入れておくことで無効にできる|
+|None|何もしない。通常指定する必要は無いが、`g_presetObj.frzScopeFromAC`が設定されている状態でこの作品には適用したくない場合、入れておくことで無効にできる|
 
 ### 補足
 - この設定は `danoni_setting.js`にも全体の設定として対応する項目があります。  

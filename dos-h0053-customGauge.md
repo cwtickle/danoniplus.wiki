@@ -33,14 +33,14 @@
 
 ### 補足
 - カスタムゲージを指定した場合は [gaugeX](dos-h0022-gaugeX) の指定 もしくは  
-`danoni_setting.js`の`g_presetGaugeCustom`の設定が必須です。  
+`danoni_setting.js`の`g_presetObj.gaugeCustom`の設定が必須です。  
 また、OriginalとNormalがデフォルトゲージで無い場合についても、  
 設定が必須となります。ご注意ください。  
 - 原則、ライフ設定は [difData](dos-h0002-difData) ではなく [gaugeX](dos-h0022-gaugeX) で行い、  
 自動設定されているゲージ設定についても、個別に設定してください。
 - カスタムゲージを設定した場合、その作品全体でゲージ設定が共有されます。  
 譜面個別にゲージ設定を設定する場合は、customGauge2, customGauge3, ...で指定します。
-- `danoni_setting.js`の`g_presetGaugeCustom`に追加するゲージ設定を記載することで  
+- `danoni_setting.js`の`g_presetObj.gaugeCustom`に追加するゲージ設定を記載することで  
 どの作品に対してもカスタムゲージを適用できるようになります。
 
 ```javascript

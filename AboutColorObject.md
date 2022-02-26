@@ -63,7 +63,7 @@ g_presetObj.customImageList = [`ball`];
 |ball**Shadow**.svg(png)|ステップゾーン、単発ノートの影部分|
 |ball**StepHit**.svg(png)|ステップゾーンヒット時のオブジェクト|
 
-- なお、拡張子については danoni_setting.js の `g_presetOverrideExtension`の値に従います。  
+- なお、拡張子については danoni_setting.js の `g_presetObj.overrideExtension`の値に従います。  
 未指定の場合は、`svg`形式の画像を用意する必要があります。
 
 ### 2. ローカル・ファイル直接起動の場合

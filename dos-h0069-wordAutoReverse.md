@@ -22,7 +22,7 @@ back/mask_dataとの兼ね合いや、word_dataの歌詞以外の使われ方に
 
 ### 補足
 - 作品全体に適用する場合は、`danoni_setting.js`でも設定が可能です。  
-その場合の設定値は、`g_presetWordAutoReverse`です。（適用できる値は同じ）
+その場合の設定値は、`g_presetObj.wordAutoReverse`です。（適用できる値は同じ）
 
 ### 関連項目
 - [stepYR](dos-h0049-stepYR) [:pencil:](dos-h0049-stepYR/_edit) ステップゾーン(下)のY座標現位置からの差分
