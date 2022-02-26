@@ -66,6 +66,7 @@
 ### 通常の設定でできないような仕掛けを作りたい (上級者向け、考え方のみ)
 - [カスタムjs(スキンjs)による処理割込み](AboutCustomJs) ／ [カスタム関数の定義](AboutCustomFunction)
 - [オブジェクト構成・ボタン](DOM) ／ [疑似フレーム処理仕様](AboutFrameProcessing)
+- [ローカルストレージ仕様](LocalStorage) ／ [速度変化仕様](SpeedChange) ／ [オーディオ仕様](Audio)
 - [ID一覧](IdReferenceIndex) ／ [オブジェクト一覧](ObjectReferenceIndex)
 
 ### 警告が出た場合の対処方法を知りたい
