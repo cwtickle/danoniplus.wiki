@@ -29,7 +29,7 @@
     - Adjustment, Volume, Appearance, Opacityの設定があれば適用、無ければ初期化を行う。
     - ハイスコア情報があればそのまま、無ければ初期化を行う。
 
-6. HTML埋め込み、もしくは外部ファイルより譜面データを読み込む ( [**loadDos**](fnc-c0011-loadDos) 関数 )  
+6. HTML埋め込み、もしくは外部ファイルより譜面データを読み込む ( [**loadChartFile**](fnc-c0011-loadChartFile) 関数 )  
 読み込んだ譜面データを分解し、`&key=value`を`g_rootObj.key=value;`の形式に変換する ( **dosConvert** 関数 )  
 7. 共通設定ファイル (デフォルト：danoni_setting.js) があれば、取り込みする ( **initialControl** 関数 )
 8. URLのクエリに`scoreId`が含まれていれば、譜面番号を取得する ( **initialControl** 関数 )
