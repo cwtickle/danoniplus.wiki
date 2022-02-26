@@ -62,6 +62,7 @@ g_presetObj.gaugeCustom = {
 - [maxLifeVal](dos-h0045-maxLifeVal) [:pencil:](dos-h0045-maxLifeVal/_edit) ライフの上限値
 - [frzStartjdgUse](dos-h0037-frzStartjdgUse) [:pencil:](dos-h0037-frzStartjdgUse/_edit) フリーズアロー開始判定の設定有無
 - [frzAttempt](dos-h0038-frzAttempt) [:pencil:](dos-h0038-frzAttempt/_edit) フリーズアローヒット時の許容フレーム数
+- [共通設定ファイル仕様](dos_setting) &gt; [ゲージ設定](dos-s0003-initialGauge)
 
 ### 更新履歴
 
