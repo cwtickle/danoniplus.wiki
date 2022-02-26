@@ -29,7 +29,7 @@ g_presetObj.frzScopeFromAC = [`Normal`]; // 通常時のみ追随
 ### 関連項目
 - [**frzColor**](dos-h0004-frzColor) (*, ★) [:pencil:](dos-h0004-frzColor/_edit) フリーズアロー色
 - [defaultFrzColorUse](dos-h0063-defaultFrzColorUse) [:pencil:](dos-h0063-defaultFrzColorUse/_edit) フリーズアロー初期色(frzColor)が未指定時の適用方法
-- [共通設定ファイル仕様](dos_setting)
+- [共通設定ファイル仕様](dos_setting) &gt; [フリーズアロー設定](dos-s0004-frzArrow)
 
 ### 更新履歴
 
