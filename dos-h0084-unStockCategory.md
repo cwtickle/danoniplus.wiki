@@ -17,7 +17,7 @@ ver25.0.0より、フェードイン時にフェードイン前のデータを�
 
 ### 関連項目
 - [word/back/maskStockForceDel](dos-h0085-stockForceDel) [:pencil:](dos-h0085-stockForceDel/_edit) フェードイン前のデータを保持しないパターンの設定
-- [共通設定ファイル仕様](dos_setting)
+- [共通設定ファイル仕様](dos_setting) &gt; [プレイ画面制御](dos-s0007-viewControl)
 
 ### 更新履歴
 
