@@ -35,6 +35,7 @@ if (g_headerObj.creatorUrl === location.href) {
 ### 関連項目
 - [**makerView**](dos-h0050-makerView) [:pencil:](dos-h0050-makerView/_edit) 譜面別の制作者名表示設定 
 - [releaseDate](dos-h0036-releaseDate) [:pencil:](dos-h0036-releaseDate/_edit) 作品公開日
+- [共通設定ファイル仕様](dos_setting) &gt; [制作者クレジット](dos-s0001-makerInfo)
 
 ### 更新履歴
 
