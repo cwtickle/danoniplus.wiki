@@ -38,9 +38,13 @@
 ## 画面定義関数
 1. [タイトル前処理](dsp-m0001-initialControl)
     - initialControl ()
-    - getScoreDetailData (_scoreId)
-    - storeBaseData (_scoreId, _scoreObj, _keyCtrlPtn)
-    - [**loadMultipleFiles2** (_fileData, _loadType)](fnc-c0044-loadMultipleFiles) [:pencil:](fnc-c0044-loadMultipleFiles/_edit)
+        - getScoreDetailData (_scoreId)
+            - storeBaseData (_scoreId, _scoreObj, _keyCtrlPtn)
+                - **calcLevel** (_scoreObj)
+        - [**loadMultipleFiles2** (_fileData, _loadType)](fnc-c0044-loadMultipleFiles) [:pencil:](fnc-c0044-loadMultipleFiles/_edit)
+    - **preheaderConvert** (_dosObj)
+        - updateLocalDesc ()
+    - **headerConvert** (_dosObj)
 2. タイトル表示
     - titleInit ()
        - getLinkSiz (_name)
@@ -100,35 +104,62 @@
 
 ## 主要関数
 ### 汎用
+#### 要素・属性
+- [**$id** (_id)](fnc-c0014-id) [:pencil:](fnc-c0014-id/_edit)
 - [**multiAppend** (_baseObj, ...rest)](fnc-c0042-multiAppend) [:pencil:](fnc-c0042-multiAppend/_edit)
 - setAttrs (_baseObj, { ...rest })
 - getNumAttr (_baseObj, _attrkey)
+
+#### 値や配列のチェック・変換
 - [**hasVal** (_data)](fnc-c0017-hasVal) [:pencil:](fnc-c0017-hasVal/_edit)
-- hasValInArray (_val, _array, _pos)
-- hasArrayList (_data, _length)
-- makeDedupliArray (_array1, ..._arrays)
-- [**listMatching** (_str, _list, { prefix, suffix })](fnc-c0006-listMatching) [:pencil:](fnc-c0006-listMatching/_edit)
-- [**fuzzyListMatching** (_str, _headerList, _footerList)](fnc-c0039-fuzzyListMatching) [:pencil:](fnc-c0039-fuzzyMatching/_edit)
-- [**checkLightOrDark** (_colorStr)](fnc-c0041-checkLightOrDark) [:pencil:](fnc-c0041-checkLightOrDark/_edit)
-- **copyArray2d** (_array2d)
-- **sumData** (_array)
-- **nextPos** (_basePos, _num, _length)
-- transCode (_setKey)
-- blockCode (_setKey)
-- [**openLink** (_url)](fnc-c0018-openLink) [:pencil:](fnc-c0018-openLink/_edit)
-- **splitLF** (_str)
 - [**setVal** (_checkStr, _default, _type)](fnc-c0001-setVal) [:pencil:](fnc-c0001-setVal/_edit)
-- [**$id** (_id)](fnc-c0014-id) [:pencil:](fnc-c0014-id/_edit)
 - [toCapitalize (_str)](fnc-c0015-toCapitalize) [:pencil:](fnc-c0015-toCapitalize/_edit)
 - [roundZero (_num, _init = 0)](fnc-c0016-roundZero) [:pencil:](fnc-c0016-roundZero/_edit)
+- hasValInArray (_val, _array, _pos)
+- hasArrayList (_data, _length)
+- **splitLF** (_str)
+- makeDedupliArray (_array1, ..._arrays)
+- **copyArray2d** (_array2d)
+- **sumData** (_array)
+- [**listMatching** (_str, _list, { prefix, suffix })](fnc-c0006-listMatching) [:pencil:](fnc-c0006-listMatching/_edit)
+- [**fuzzyListMatching** (_str, _headerList, _footerList)](fnc-c0039-fuzzyListMatching) [:pencil:](fnc-c0039-fuzzyMatching/_edit)
+- replaceStr (_str, _pairs)
+- [**escapeHtml** (_str, _escapeList)](fnc-c0032-escapeHtml) [:pencil:](fnc-c0032-escapeHtml/_edit)
+- [**escapeHtmlForEnabledTag** (_str)](fnc-c0032-escapeHtml) [:pencil:](fnc-c0032-escapeHtml/_edit)
+- [**unEscapeHtml** (_str)](fnc-c0033-unEscapeHtml) [:pencil:](fnc-c0033-unEscapeHtml/_edit)
+- escapeHtmlForArray (_array)
+- **nextPos** (_basePos, _num, _length)
+
+#### キーコード関連
+- transCode (_setKey)
+- blockCode (_setKey)
+
+#### ファイル・リンク制御
+- [**openLink** (_url)](fnc-c0018-openLink) [:pencil:](fnc-c0018-openLink/_edit)
 - [preloadFile (_as, _href, _type, _crossOrigin)](fnc-c0019-preloadFile) [:pencil:](fnc-c0019-preloadFile/_edit)
+- [**loadScript2** (_url, _requiredFlg, _charset)](fnc-c0010-loadScript) [:pencil:](fnc-c0010-loadScript/_edit)
 - [importCssFile2 (_href)](fnc-c0020-importCssFile) [:pencil:](fnc-c0020-importCssFile/_edit)
+- [**getFilePath** (_fileName, _directory)](fnc-c0037-getFilePath) [:pencil:](fnc-c0037-getFilePath/_edit)
+    - **getFolderAndType** (_path, _pos, _directory)
+
+#### 色・グラデーション設定
+- [**checkLightOrDark** (_colorStr)](fnc-c0041-checkLightOrDark) [:pencil:](fnc-c0041-checkLightOrDark/_edit)
+- [colorToHex (_color)](fnc-c0027-colorToHex) [:pencil:](fnc-c0027-colorToHex/_edit)
+    - [colorNameToCode (_color)](fnc-c0040-colorNameToCode) [:pencil:](fnc-c0040-colorNameToCode/_edit)
+    - byteToHex (_num)
+- isColorCd (_str)
+- hasAnglePointInfo (_str)
+- colorCdPadding (_useFlg, _colorStr)
+- [**makeColorGradation** (_colorStr, { _defaultColorgrd, _colorCdPaddingUse, _objType, _shadowFlg })](fnc-c0036-makeColorGradation) [:pencil:](fnc-c0036-makeColorGradation/_edit)
+
+#### フォント設定
 - [getBasicFont (_priorityFont)](fnc-c0029-getBasicFont) [:pencil:](fnc-c0029-getBasicFont/_edit)
 - [**getFontSize** (_str, _maxWidth, _font, _maxFontsize)](fnc-c0009-getFontSize) [:pencil:](fnc-c0009-getFontSize/_edit)
     - getStrWidth (_str, _fontsize, _font)
-- [copyTextToClipboard (_textVal)](fnc-c0028-copyTextToClipboard) [:pencil:](fnc-c0028-copyTextToClipboard/_edit)
-- setUserSelect (_style, _value)
+
+#### ラベル・ボタン・オブジェクトの作成
 - createDiv (_id, _x, _y, _width, _height)
+- setUserSelect (_style, _value)
 - [**createDivCss2Label** (_id, {x, y, w, h, siz, align, ...rest}, ..._classes)](fnc-c0002-createDivCss2Label) [:pencil:](fnc-c0002-createDivCss2Label/_edit)
 - createImg (_id, _imgPath, _x, _y, _width, _height)
 - [**createColorObject2** (_id, {x, y, w, h, rotate, styleName, ...rest}, ..._classes)](fnc-c0003-createColorObject2) [:pencil:](fnc-c0003-createColorObject2/_edit)
@@ -141,28 +172,16 @@
 - [**clearWindow** (_redrawFlg, _customDisplayName)](fnc-c0021-clearWindow) [:pencil:](fnc-c0021-clearWindow/_edit)
   - resetKeyControl ()
   - [drawDefaultBackImage (_key)](fnc-c0024-drawDefaultBackImage) [:pencil:](fnc-c0024-drawDefaultBackImage/_edit)
-- [**loadScript2** (_url, _requiredFlg, _charset)](fnc-c0010-loadScript) [:pencil:](fnc-c0010-loadScript/_edit)
 - [checkDuplicatedObjects (_obj)](fnc-c0038-checkDuplicatedObjects) [:pencil:](fnc-c0038-checkDuplicatedObjects/_edit)
+
+#### その他の設定
+- [copyTextToClipboard (_textVal)](fnc-c0028-copyTextToClipboard) [:pencil:](fnc-c0028-copyTextToClipboard/_edit)
 - [**getQueryParamVal** (_name)](fnc-c0025-getQueryParamVal) [:pencil:](fnc-c0025-getQueryParamVal/_edit)
 - [transFrameToTimer (_frame)](fnc-c0030-transFrameToTimer) [:pencil:](fnc-c0030-transFrameToTimer/_edit)
 - [transTimerToFrame (_str)](fnc-c0031-transTimerToFrame) [:pencil:](fnc-c0031-transTimerToFrame/_edit)
-- **calcLevel** (_scoreObj)
-- [**getFilePath** (_fileName, _directory)](fnc-c0037-getFilePath) [:pencil:](fnc-c0037-getFilePath/_edit)
-    - **getFolderAndType** (_path, _pos, _directory)
+
 - [**checkImage** (_str)](fnc-c0026-checkImage) [:pencil:](fnc-c0026-checkImage/_edit)
-- [colorToHex (_color)](fnc-c0027-colorToHex) [:pencil:](fnc-c0027-colorToHex/_edit)
-    - [colorNameToCode (_color)](fnc-c0040-colorNameToCode) [:pencil:](fnc-c0040-colorNameToCode/_edit)
-    - byteToHex (_num)
-- isColorCd (_str)
-- hasAnglePointInfo (_str)
-- colorCdPadding (_useFlg, _colorStr)
-- [**makeColorGradation** (_colorStr, { _defaultColorgrd, _colorCdPaddingUse, _objType, _shadowFlg })](fnc-c0036-makeColorGradation) [:pencil:](fnc-c0036-makeColorGradation/_edit)
 - [**keyIsDown** (_keyCode)](fnc-c0023-keyIsDown) [:pencil:](fnc-c0023-keyIsDown/_edit)
-- replaceStr (_str, _pairs)
-- [**escapeHtml** (_str, _escapeList)](fnc-c0032-escapeHtml) [:pencil:](fnc-c0032-escapeHtml/_edit)
-- [**escapeHtmlForEnabledTag** (_str)](fnc-c0032-escapeHtml) [:pencil:](fnc-c0032-escapeHtml/_edit)
-- [**unEscapeHtml** (_str)](fnc-c0033-unEscapeHtml) [:pencil:](fnc-c0033-unEscapeHtml/_edit)
-- escapeHtmlForArray (_array)
 
 ### 共通（汎用的で無いもの）
 - **current** ()
@@ -184,9 +203,6 @@
 - **dosConvert** (_dos)
 - getMusicNameSimple (_musicName)
 - getMusicNameMultiLine (_musicName)
-- **preheaderConvert** (_dosObj)
-- updateLocalDesc ()
-- **headerConvert** (_dosObj)
 - resetBaseColorList (_baseObj, _dosObj, { scoreId })
   - setColorList (_data, _colorInit, _colorInitLength,  
 { _defaultColorgrd, _colorCdPaddingUse, _defaultFrzColorUse, _objType, _shadowFlg})
