@@ -12,9 +12,10 @@
 - 作品別のカスタムキー定義について、keyExtraList指定を任意化
 - danoni_setting.js 上の変数群を **g_presetObj** へ移行
 - customjsの読込位置を headerConvert関数の前に変更
+- カスタムキー定義のpos項目について小数点に対応
 
 ### 💡 Feature Updates
-- [v26.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v26.4.0) / [**v26.3.1**](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1) / [**v26.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v26.2.0) / [**v26.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v26.1.0) / [**v26.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v26.0.0)
+- [v26.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v26.5.0) / [v26.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v26.4.0) / [**v26.3.1**](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1) / [**v26.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v26.2.0) / [**v26.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v26.1.0) / [**v26.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v26.0.0)
 
 ### 📔 Documentation
 - [共通設定ファイル仕様](dos_setting)
