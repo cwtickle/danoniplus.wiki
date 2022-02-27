@@ -1,7 +1,19 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
 
 | **v26** | [**v25 ->**](Changelog-v25)  
-(**🔖 7 Releases**)
+(**🔖 8 Releases**)
+
+## v26.5.0 ([2022-02-27](https://github.com/cwtickle/danoniplus/releases/tag/v26.5.0))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.5.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.5.0...master#files_bucket) 
+- ⭐ カスタムキー定義のpos項目について小数点に対応 ( PR [#1244](https://github.com/cwtickle/danoniplus/pull/1244) )
+    - Support decimal point for *pos* item in custom key definition.
+- 🛠️ 関数の表示順序を見直し ( PR [#1246](https://github.com/cwtickle/danoniplus/pull/1246), [#1247](https://github.com/cwtickle/danoniplus/pull/1247) )
+    - Revise the display order of functions.
+- 🐞 譜面密度グラフで同時押しのカウント誤りを修正 ( PR [#1245](https://github.com/cwtickle/danoniplus/pull/1245) ) <- :boom: [**v26.1.0**](Changelog-v26#v2610-2022-02-05)
+    - Fixed an error in counting simultaneous presses in the score density graph.
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v26.5.0)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v26.4.0...v26.5.0#files_bucket)
 
 ## v26.4.0 ([2022-02-25](https://github.com/cwtickle/danoniplus/releases/tag/v26.4.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.4.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.4.0...master#files_bucket) 
