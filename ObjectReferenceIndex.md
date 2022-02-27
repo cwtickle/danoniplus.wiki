@@ -38,6 +38,7 @@
 ## 画面定義関数
 1. [タイトル前処理](dsp-m0001-initialControl)
     - initialControl ()
+        - loadLocalStorage ()
         - getScoreDetailData (_scoreId)
             - storeBaseData (_scoreId, _scoreObj, _keyCtrlPtn)
                 - **calcLevel** (_scoreObj)
@@ -179,7 +180,6 @@
 - [**getQueryParamVal** (_name)](fnc-c0025-getQueryParamVal) [:pencil:](fnc-c0025-getQueryParamVal/_edit)
 - [transFrameToTimer (_frame)](fnc-c0030-transFrameToTimer) [:pencil:](fnc-c0030-transFrameToTimer/_edit)
 - [transTimerToFrame (_str)](fnc-c0031-transTimerToFrame) [:pencil:](fnc-c0031-transTimerToFrame/_edit)
-
 - [**checkImage** (_str)](fnc-c0026-checkImage) [:pencil:](fnc-c0026-checkImage/_edit)
 - [**keyIsDown** (_keyCode)](fnc-c0023-keyIsDown) [:pencil:](fnc-c0023-keyIsDown/_edit)
 
@@ -188,7 +188,6 @@
 - makeSpriteData (_data, _calcFrame)
     - makeSpriteImage (_obj)
     - makeSpriteText (_obj)
-- loadLocalStorage ()
 - makePlayButton(_func)
 - drawSpriteData (_frame, _spriteName, _depthName)
 - drawMainSpriteData (_frame, _depthName)
