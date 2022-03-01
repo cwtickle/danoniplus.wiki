@@ -50,6 +50,7 @@
 * [XXXX-tipsテンプレート](tips-XXXX-template) [:pencil:](tips-XXXX-template/_edit)
 
 ## Repository Local Rules<br>(リポジトリルール・管理者向け)
+* [機能実装方針](FunctionalPolicy) [:pencil:](FunctionalPolicy/_edit)
 * [ブランチポリシー](BranchesPolicy) [:pencil:](BranchesPolicy/_edit)
 * [バージョン管理ポリシー](VersioningPolicy) [:pencil:](VersioningPolicy/_edit)
 
