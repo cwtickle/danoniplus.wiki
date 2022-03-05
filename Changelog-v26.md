@@ -1,7 +1,15 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
 
 | **v26** | [**v25 ->**](Changelog-v25)  
-(**🔖 8 Releases**)
+(**🔖 9 Releases**)
+
+## v26.6.0 ([2022-03-05](https://github.com/cwtickle/danoniplus/releases/tag/v26.6.0))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.6.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.6.0...master#files_bucket) 
+- 🛠️ 通常の関数をアロー関数へ置き換え ( PR [#1249](https://github.com/cwtickle/danoniplus/pull/1249) )
+    - Replace normal functions with arrow functions.
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v26.6.0)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v26.5.0...v26.6.0#files_bucket)
 
 ## v26.5.0 ([2022-02-27](https://github.com/cwtickle/danoniplus/releases/tag/v26.5.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.5.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.5.0...master#files_bucket) 
