@@ -12,6 +12,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/f03b2caa8d7a3cb4b439b5b76698ecc5651418cd)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/68b8deb7f149f0720cb913ddcbb27a2f56fc7e14...f03b2caa8d7a3cb4b439b5b76698ecc5651418cd#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/f03b2ca.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/f03b2ca.tar.gz) )
 / 📃 [**Main source**](https://github.com/cwtickle/danoniplus/raw/f03b2caa8d7a3cb4b439b5b76698ecc5651418cd/js/danoni_main.js)
 
 ## v0.76.x (2018-11-24)
