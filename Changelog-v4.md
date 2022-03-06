@@ -26,6 +26,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v4.10.20)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.10.19...v4.10.20#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.10.20.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.10.20.tar.gz) )
 
 ## v4.10.19 ([2019-09-23](https://github.com/cwtickle/danoniplus/releases/tag/v4.10.19))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v4.10.19/support/v4?style=social)](https://github.com/cwtickle/danoniplus/compare/v4.10.19...support/v4#files_bucket) 
