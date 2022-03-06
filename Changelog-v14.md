@@ -232,7 +232,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v14.1.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v14.0.2...v14.1.0#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v14.1.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v14.1.0.tar.gz) ) ⚪🔵🔴+[img]
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v14.1.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v14.1.0.tar.gz) ) ⚪🔵🔴+(img)
 
 ## v14.0.2 ([2020-04-29](https://github.com/cwtickle/danoniplus/releases/tag/v14.0.2))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v14.0.2/support/v14?style=social)](https://github.com/cwtickle/danoniplus/compare/v14.0.2...support/v14#files_bucket) 
