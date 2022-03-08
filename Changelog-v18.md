@@ -12,7 +12,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v18.9.6)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v18.9.5...v18.9.6#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.9.6.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.9.6.tar.gz) ) ⚪
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.9.6.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.9.6.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v18.9.6/js/danoni_main.js)
 
 ## v18.9.5 ([2021-02-20](https://github.com/cwtickle/danoniplus/releases/tag/v18.9.5))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v18.9.5/support/v18?style=social)](https://github.com/cwtickle/danoniplus/compare/v18.9.5...support/v18#files_bucket) 
@@ -21,7 +21,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v18.9.5)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v18.9.4...v18.9.5#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.9.5.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.9.5.tar.gz) ) ⚪
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.9.5.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.9.5.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v18.9.5/js/danoni_main.js)
 
 ## v18.9.4 ([2021-02-12](https://github.com/cwtickle/danoniplus/releases/tag/v18.9.4))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v18.9.4/support/v18?style=social)](https://github.com/cwtickle/danoniplus/compare/v18.9.4...support/v18#files_bucket) 
@@ -30,7 +30,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v18.9.4)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v18.9.3...v18.9.4#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.9.4.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.9.4.tar.gz) ) ⚪
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.9.4.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.9.4.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v18.9.4/js/danoni_main.js)
 ----
 
 ## v18.9.3 ([2021-01-07](https://github.com/cwtickle/danoniplus/releases/tag/v18.9.3))
@@ -39,7 +39,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v18.9.3)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v18.9.2...v18.9.3#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.9.3.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.9.3.tar.gz) ) ⚪
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.9.3.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.9.3.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v18.9.3/js/danoni_main.js)
 
 ## v18.9.2 ([2021-01-05](https://github.com/cwtickle/danoniplus/releases/tag/v18.9.2))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v18.9.2/support/v18?style=social)](https://github.com/cwtickle/danoniplus/compare/v18.9.2...support/v18#files_bucket) 
@@ -47,7 +47,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v18.9.2)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v18.9.1...v18.9.2#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.9.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.9.2.tar.gz) ) ⚪
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.9.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.9.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v18.9.2/js/danoni_main.js)
 
 ## v18.9.1 ([2021-01-03](https://github.com/cwtickle/danoniplus/releases/tag/v18.9.1))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v18.9.1/support/v18?style=social)](https://github.com/cwtickle/danoniplus/compare/v18.9.1...support/v18#files_bucket) 
@@ -55,7 +55,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v18.9.1)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v18.9.0...v18.9.1#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.9.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.9.1.tar.gz) ) ⚪
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.9.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.9.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v18.9.1/js/danoni_main.js)
 
 ## v18.9.0 ([2021-01-02](https://github.com/cwtickle/danoniplus/releases/tag/v18.9.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v18.9.0/support/v18?style=social)](https://github.com/cwtickle/danoniplus/compare/v18.9.0...support/v18#files_bucket) 
@@ -63,7 +63,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v18.9.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v18.8.2...v18.9.0#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.9.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.9.0.tar.gz) ) ⚪
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.9.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.9.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v18.9.0/js/danoni_main.js)
 
 ## v18.8.2 ([2020-12-30](https://github.com/cwtickle/danoniplus/releases/tag/v18.8.2))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v18.8.2/support/v18?style=social)](https://github.com/cwtickle/danoniplus/compare/v18.8.2...support/v18#files_bucket) 
@@ -71,7 +71,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v18.8.2)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v18.8.1...v18.8.2#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.8.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.8.2.tar.gz) ) ⚪🔵
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.8.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.8.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v18.8.2/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v18.8.2/js/lib/danoni_constants.js)
 
 ## v18.8.1 ([2020-12-28](https://github.com/cwtickle/danoniplus/releases/tag/v18.8.1))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v18.8.1/support/v18?style=social)](https://github.com/cwtickle/danoniplus/compare/v18.8.1...support/v18#files_bucket) 
@@ -79,7 +79,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v18.8.1)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v18.8.0...v18.8.1#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.8.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.8.1.tar.gz) ) ⚪🔵
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.8.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.8.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v18.8.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v18.8.1/js/lib/danoni_constants.js)
 
 ## v18.8.0 ([2020-12-27](https://github.com/cwtickle/danoniplus/releases/tag/v18.8.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v18.8.0/support/v18?style=social)](https://github.com/cwtickle/danoniplus/compare/v18.8.0...support/v18#files_bucket) 
@@ -88,7 +88,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v18.8.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v18.7.0...v18.8.0#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.8.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.8.0.tar.gz) ) ⚪🔵
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.8.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.8.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v18.8.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v18.8.0/js/lib/danoni_constants.js)
 
 <img src="./wiki/changelog/v18_0001.png" alt="v18_0001" width="70%">
 
@@ -100,7 +100,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v18.7.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v18.6.1...v18.7.0#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.7.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.7.0.tar.gz) ) ⚪🔵
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.7.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.7.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v18.7.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v18.7.0/js/lib/danoni_constants.js)
 
 <img src="./wiki/changelog/v18_0002.png" alt="v18_0002" width="50%">
 
@@ -110,7 +110,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v18.6.1)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v18.6.0...v18.6.1#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.6.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.6.1.tar.gz) ) ⚪
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.6.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.6.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v18.6.1/js/danoni_main.js)
 
 ## v18.6.0 ([2020-12-21](https://github.com/cwtickle/danoniplus/releases/tag/v18.6.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v18.6.0/support/v18?style=social)](https://github.com/cwtickle/danoniplus/compare/v18.6.0...support/v18#files_bucket) 
@@ -120,7 +120,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v18.6.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v18.5.0...v18.6.0#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.6.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.6.0.tar.gz) ) ⚪
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.6.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.6.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v18.6.0/js/danoni_main.js)
 
 ## v18.5.0 ([2020-12-20](https://github.com/cwtickle/danoniplus/releases/tag/v18.5.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v18.5.0/support/v18?style=social)](https://github.com/cwtickle/danoniplus/compare/v18.5.0...support/v18#files_bucket) 
@@ -130,7 +130,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v18.5.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v18.4.0...v18.5.0#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.5.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.5.0.tar.gz) ) ⚪🔵
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.5.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.5.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v18.5.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v18.5.0/js/lib/danoni_constants.js)
 
 <img src="./wiki/changelog/v18_0003.png" alt="v18_0003" width="70%">
 
@@ -143,7 +143,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v18.4.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v18.3.0...v18.4.0#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.4.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.4.0.tar.gz) ) ⚪🔵
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.4.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.4.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v18.4.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v18.4.0/js/lib/danoni_constants.js)
 
 ## v18.3.0 ([2020-11-18](https://github.com/cwtickle/danoniplus/releases/tag/v18.3.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v18.3.0/support/v18?style=social)](https://github.com/cwtickle/danoniplus/compare/v18.3.0...support/v18#files_bucket) 
@@ -155,7 +155,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v18.3.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v18.2.0...v18.3.0#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.3.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.3.0.tar.gz) ) ⚪🔵
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.3.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.3.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v18.3.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v18.3.0/js/lib/danoni_constants.js)
 
 ## v18.2.0 ([2020-11-08](https://github.com/cwtickle/danoniplus/releases/tag/v18.2.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v18.2.0/support/v18?style=social)](https://github.com/cwtickle/danoniplus/compare/v18.2.0...support/v18#files_bucket) 
@@ -165,7 +165,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v18.2.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v18.1.0...v18.2.0#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.2.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.2.0.tar.gz) ) ⚪🔵
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.2.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.2.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v18.2.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v18.2.0/js/lib/danoni_constants.js)
 
 <img src="./wiki/changelog/v18_0005.png" alt="v18_0005" width="70%">
 
@@ -178,7 +178,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v18.1.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v18.0.1...v18.1.0#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.1.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.1.0.tar.gz) ) ⚪🔵
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.1.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.1.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v18.1.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v18.1.0/js/lib/danoni_constants.js)
 
 ## v18.0.1 ([2020-10-31](https://github.com/cwtickle/danoniplus/releases/tag/v18.0.1))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v18.0.1/support/v18?style=social)](https://github.com/cwtickle/danoniplus/compare/v18.0.1...support/v18#files_bucket) 
@@ -186,7 +186,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v18.0.1)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v18.0.0...v18.0.1#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.0.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.0.1.tar.gz) ) ⚪
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.0.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.0.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v18.0.1/js/danoni_main.js)
 
 ## v18.0.0 ([2020-10-25](https://github.com/cwtickle/danoniplus/releases/tag/v18.0.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v18.0.0/support/v18?style=social)](https://github.com/cwtickle/danoniplus/compare/v18.0.0...support/v18#files_bucket) 
@@ -195,6 +195,6 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v18.0.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v17.5.1...v18.0.0#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.0.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.0.0.tar.gz) ) ⚪🔵
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.0.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v18.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v18.0.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v18.0.0/js/lib/danoni_constants.js)
 
 [**<- v19**](Changelog-v19) | **v18** | [**v17 ->**](Changelog-v17)
