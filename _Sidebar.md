@@ -53,6 +53,7 @@
 * [機能実装方針](FunctionalPolicy) [:pencil:](FunctionalPolicy/_edit)
 * [ブランチポリシー](BranchesPolicy) [:pencil:](BranchesPolicy/_edit)
 * [バージョン管理ポリシー](VersioningPolicy) [:pencil:](VersioningPolicy/_edit)
+* [ライフサイクルポリシー](LifecyclePolicy) [:pencil:](LifecyclePolicy/_edit)
 
 ## Others<br>(その他)
 * [Ruffleの使い方](Ruffle) [:pencil:](Ruffle/_edit)
