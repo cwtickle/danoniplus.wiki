@@ -5,6 +5,11 @@
 
 <img src="https://user-images.githubusercontent.com/44026291/157678773-6dd8825f-f58c-421c-8c2c-bc4b40b209df.png" width="80%">
 
+## 関連項目
+- [Security Policy](https://github.com/cwtickle/danoniplus/security/policy)
+- [バージョン管理ポリシー](VersioningPolicy)
+- [更新を終了したバージョンの不具合情報](DeprecatedVersionBugs)
+
 ## 注意点
 - 今後の更新頻度によって、予告なく見直す場合があります。
 
