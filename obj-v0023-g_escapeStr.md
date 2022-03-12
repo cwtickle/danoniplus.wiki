@@ -10,7 +10,7 @@
 - 初回起動時
 
 ### 補足
-- escapeHtml, escapeHtmlForEnabledTag, unEscapeHtml関数で利用する。
+- replaceStr, escapeHtml, escapeHtmlForEnabledTag, unEscapeHtml関数で利用する。
 
 ### プロパティ
 ```javascript
@@ -27,6 +27,17 @@ const g_escapeStr = {
     ],
     escapeCode: [
         [`<script>`, ``], [`</script>`, ``],
+    ],
+    musicNameSimple: [
+        [`<br>`, ` `], [`<nbr>`, ``], [`<dbr>`, `　`],
+    ],
+    musicNameMultiLine: [
+        [`<nbr>`, `<br>`], [`<dbr>`, `<br>`],
+    ],
+    frzName: [
+        [`leftdia`, `frzLdia`], [`rightdia`, `frzRdia`],
+        [`left`, `frzLeft`], [`down`, `frzDown`], [`up`, `frzUp`], [`right`, `frzRight`],
+        [`space`, `frzSpace`], [`iyo`, `frzIyo`], [`gor`, `frzGor`], [`oni`, `foni`],
     ],
 };
 ```
