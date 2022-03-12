@@ -2,6 +2,17 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases)をご覧ください。
 - 更新情報の概要については[更新情報(UpdateInfo)](UpdateInfo)もご覧ください。
 
+## ⭐ v26 -> v27
+ReleasesのFiles Changedの項目を参照してください。
+
+### 1. プレイ画面から結果画面の移行フレーム廃止
+- プレイ画面から結果画面の移行フレームの100ミリ秒を廃止しました。
+
+#### 🛠 修正事項
+- プレイ画面から結果画面へ移行するようなリザルトモーションを作成している場合、  
+リザルトモーションのフレーム数を見直してください。  
+(backresult_data, maskresult_data)
+
 ## ⭐ v25 -> v26
 ReleasesのFiles Changedの項目を参照してください。
 
