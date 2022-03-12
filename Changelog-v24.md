@@ -6,7 +6,7 @@
 
 ## v24.6.5 ([2022-02-20](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.5))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.6.5/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.6.5...support/v24#files_bucket) 
-- 🐞 g_lblRenames未定義時に各種名称の上書きができない問題を修正 ( PR [#1230](https://github.com/cwtickle/danoniplus/pull/1230) ) <- :boom: [**v20.3.1**](Changelog-v20#v2031-2021-02-24)
+- 🐞**C)** g_lblRenames未定義時に各種名称の上書きができない問題を修正 ( PR [#1230](https://github.com/cwtickle/danoniplus/pull/1230) ) <- :boom: [**v20.3.1**](Changelog-v20#v2031-2021-02-24)
     - Fixed an issue that various names cannot be overwritten when *g_lblRenames* is not defined.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.6.5)
@@ -24,7 +24,7 @@
 
 ## v24.6.3 ([2022-01-29](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.3))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.6.3/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.6.3...support/v24#files_bucket) 
-- 🐞 シャッフル・カラーグループを変更した際にその内容が反映されない問題を修正 ( PR [#1215](https://github.com/cwtickle/danoniplus/pull/1215), Gitter [2022-01-29](https://gitter.im/danonicw/community?at=61f42696bfe2f54b2e3f0422) ) <- :boom: [**v24.5.1**](Changelog-v24#v2451-2021-12-13)
+- 🐞**B)** シャッフル・カラーグループを変更した際にその内容が反映されない問題を修正 ( PR [#1215](https://github.com/cwtickle/danoniplus/pull/1215), Gitter [2022-01-29](https://gitter.im/danonicw/community?at=61f42696bfe2f54b2e3f0422) ) <- :boom: [**v24.5.1**](Changelog-v24#v2451-2021-12-13)
     - Fixed an issue where changes to shuffle group and color group were not reflected.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.6.3)
@@ -69,11 +69,11 @@
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.5.1/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.5.1...support/v24#files_bucket) 
 - 🛠️ シャッフルグループ・カラーグループ周りの処理を見直し ( PR [#1176](https://github.com/cwtickle/danoniplus/pull/1176), [#1177](https://github.com/cwtickle/danoniplus/pull/1177), [#1178](https://github.com/cwtickle/danoniplus/pull/1178) )
     - Reviewed processing around shuffle groups and color groups.
-- 🐞 9Akeyでキーパターン移動中に9Bkeyを通過すると9Akey(Pattern: 1)の配色がおかしくなる問題を修正 ( PR [#1174](https://github.com/cwtickle/danoniplus/pull/1174), [#1175](https://github.com/cwtickle/danoniplus/pull/1175) ), Gitter [2021-12-12](https://gitter.im/danonicw/community?at=61b5b044abdd6644e3d30f14) ) <- :boom: [**v22.4.1**](Changelog-v22#v2241-2021-05-16)
+- 🐞**B)** 9Akeyでキーパターン移動中に9Bkeyを通過すると9Akey(Pattern: 1)の配色がおかしくなる問題を修正 ( PR [#1174](https://github.com/cwtickle/danoniplus/pull/1174), [#1175](https://github.com/cwtickle/danoniplus/pull/1175) ), Gitter [2021-12-12](https://gitter.im/danonicw/community?at=61b5b044abdd6644e3d30f14) ) <- :boom: [**v22.4.1**](Changelog-v22#v2241-2021-05-16)
     - Fixed an issue that the color scheme of 9Akey(Pattern: 1) becomes wrong when passing through 9Bkey while moving the key pattern with 9Akey.
-- 🐞 データ保存有効時、シャッフルグループを変更してもタイトルに戻った後、元に戻ってしまう問題を修正 ( PR [#1174](https://github.com/cwtickle/danoniplus/pull/1174) ) <- :boom: [**v24.3.0**](Changelog-v24#v2430-2021-11-24)
+- 🐞**C)** データ保存有効時、シャッフルグループを変更してもタイトルに戻った後、元に戻ってしまう問題を修正 ( PR [#1174](https://github.com/cwtickle/danoniplus/pull/1174) ) <- :boom: [**v24.3.0**](Changelog-v24#v2430-2021-11-24)
     - Fixed an issue that when data saving is enabled, changing the shuffle group will return to the title and then to the original.
-- 🐞 キーコン画面で矢印色を一時的に変更した際、他のKeyPatternにも色変更が反映されることがある問題を修正 ( PR [#1174](https://github.com/cwtickle/danoniplus/pull/1174) ) <- :boom: [**v22.4.1**](Changelog-v22#v2241-2021-05-16)
+- 🐞**C)** キーコン画面で矢印色を一時的に変更した際、他のKeyPatternにも色変更が反映されることがある問題を修正 ( PR [#1174](https://github.com/cwtickle/danoniplus/pull/1174) ) <- :boom: [**v22.4.1**](Changelog-v22#v2241-2021-05-16)
     - Fixed an issue where a temporary change of arrow color in the key configuration screen could be reflected in other key patterns.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.5.1)
@@ -146,7 +146,7 @@
     - Changed English judgment names from uppercase only to mixed case.
 - 🛠️ 共通系部分のコード見直し ( PR [#1151](https://github.com/cwtickle/danoniplus/pull/1151), [#1154](https://github.com/cwtickle/danoniplus/pull/1154), [#1155](https://github.com/cwtickle/danoniplus/pull/1155) ) 
     - Code review of common system parts.
-- 🐞 musicUrlが未指定の場合にタイトル画面で止まることがある問題を修正 ( PR [#1151](https://github.com/cwtickle/danoniplus/pull/1151) ) <- :boom: [**v23.0.0**](Changelog-v23#v2300-2021-09-04)
+- 🐞**C)** musicUrlが未指定の場合にタイトル画面で止まることがある問題を修正 ( PR [#1151](https://github.com/cwtickle/danoniplus/pull/1151) ) <- :boom: [**v23.0.0**](Changelog-v23#v2300-2021-09-04)
     - Fixed an issue where the game would stop at the title screen if the *musicUrl* was not specified.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.1.0)
@@ -155,7 +155,7 @@
 
 ## v24.0.2 ([2021-10-30](https://github.com/cwtickle/danoniplus/releases/tag/v24.0.2))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.0.2/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.0.2...support/v24#files_bucket) 
-- 🐞 Firefox時、警告ウィンドウの高さが最小化される問題を修正 ( PR [#1149](https://github.com/cwtickle/danoniplus/pull/1149) ) <- :boom: [**v24.0.0**](Changelog-v24#v2400-2021-10-24)
+- 🐞**C)** Firefox時、警告ウィンドウの高さが最小化される問題を修正 ( PR [#1149](https://github.com/cwtickle/danoniplus/pull/1149) ) <- :boom: [**v24.0.0**](Changelog-v24#v2400-2021-10-24)
     - Fixed an issue where the warning window height is minimized in Firefox.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.0.2)
@@ -166,7 +166,7 @@
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.0.1/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.0.1...support/v24#files_bucket) 
 - 🛠️ 速度変化・色変化・矢印モーションデータのソート部分のコード見直し ( PR [#1147](https://github.com/cwtickle/danoniplus/pull/1147) )
     - Reviewed the code for the sorting part of the speed change, color change, and arrow motion data.
-- 🐞 Reverse時のarrowMotionDataが正しく反映されない問題を修正 ( PR [#1146](https://github.com/cwtickle/danoniplus/pull/1146) ) <- :boom: [**v23.4.1**](Changelog-v23#v2341-2021-10-04)
+- 🐞**B)** Reverse時のarrowMotionDataが正しく反映されない問題を修正 ( PR [#1146](https://github.com/cwtickle/danoniplus/pull/1146) ) <- :boom: [**v23.4.1**](Changelog-v23#v2341-2021-10-04)
     - Fixed an issue where *arrowMotionData* is not correctly reflected when reversing.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.0.1)
