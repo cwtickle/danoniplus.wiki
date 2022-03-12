@@ -5,7 +5,7 @@
 (**🔖 11 Releases**)
 
 ## v26.7.0 ([2022-03-12](https://github.com/cwtickle/danoniplus/releases/tag/v26.7.0))
-[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.7.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.7.0...master#files_bucket) 
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.7.0/support/v26?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.7.0...support/v26#files_bucket) 
 - 🛠️ ローカル時、リザルトコピー内容にURL情報を付加しないよう変更 ( Issue [#1253](https://github.com/cwtickle/danoniplus/pull/1253), PR [#1254](https://github.com/cwtickle/danoniplus/pull/1254) )
     - URL information is no longer added to the result copy during local play.
 - 🛠️ 文字列置き換え周りのコードを整理 ( PR [#1255](https://github.com/cwtickle/danoniplus/pull/1255) )
@@ -16,7 +16,7 @@
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v26.7.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v26.7.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v26.7.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v26.7.0/js/lib/danoni_constants.js) 
 
 ## v26.6.1 ([2022-03-06](https://github.com/cwtickle/danoniplus/releases/tag/v26.6.1))
-[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.6.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.6.1...master#files_bucket) 
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.6.1/support/v26?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.6.1...support/v26#files_bucket) 
 - 🐞 マターリを出すとキーが利かなくなる問題を修正 ( PR [#1251](https://github.com/cwtickle/danoniplus/pull/1251) ) <- :boom: [**v26.6.0**](Changelog-v26#v2660-2022-03-05)
     - Fixed an issue with keys not working when "*:| Good*".
 
@@ -26,7 +26,7 @@
 
 
 ## v26.6.0 ([2022-03-05](https://github.com/cwtickle/danoniplus/releases/tag/v26.6.0))
-[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.6.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.6.0...master#files_bucket) 
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.6.0/support/v26?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.6.0...support/v26#files_bucket) 
 - 🛠️ 通常の関数をアロー関数へ置き換え ( PR [#1249](https://github.com/cwtickle/danoniplus/pull/1249) )
     - Replace normal functions with arrow functions.
 
@@ -35,7 +35,7 @@
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v26.6.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v26.6.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v26.6.0/js/danoni_main.js)
 
 ## v26.5.0 ([2022-02-27](https://github.com/cwtickle/danoniplus/releases/tag/v26.5.0))
-[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.5.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.5.0...master#files_bucket) 
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.5.0/support/v26?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.5.0...support/v26#files_bucket) 
 - ⭐ カスタムキー定義のpos項目について小数点に対応 ( PR [#1244](https://github.com/cwtickle/danoniplus/pull/1244) )
     - Support decimal point for *pos* item in custom key definition.
 - 🛠️ 関数の表示順序を見直し ( PR [#1246](https://github.com/cwtickle/danoniplus/pull/1246), [#1247](https://github.com/cwtickle/danoniplus/pull/1247) )
@@ -48,7 +48,7 @@
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v26.5.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v26.5.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v26.5.0/js/danoni_main.js)
 
 ## v26.4.0 ([2022-02-25](https://github.com/cwtickle/danoniplus/releases/tag/v26.4.0))
-[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.4.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.4.0...master#files_bucket) 
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.4.0/support/v26?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.4.0...support/v26#files_bucket) 
 - 🛠️ 譜面ファイル読込部分のコード見直し ( PR [#1240](https://github.com/cwtickle/danoniplus/pull/1240), [#1241](https://github.com/cwtickle/danoniplus/pull/1241), [#1242](https://github.com/cwtickle/danoniplus/pull/1242) )
     - Reviewed chords in chart file import section.
 - 🛠️ 必要以上に同じ譜面ファイルを読み込んでいる問題を改善 ( PR [#1241](https://github.com/cwtickle/danoniplus/pull/1241) )
@@ -61,7 +61,7 @@
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v26.4.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v26.4.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v26.4.0/js/danoni_main.js)
 
 ## v26.3.1 ([2022-02-23](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1))
-[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.3.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.3.1...master#files_bucket) 
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.3.1/support/v26?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.3.1...support/v26#files_bucket) 
 - ⭐ danoni_setting.js 上の変数群を g_presetObj へ移行 ( PR [#1235](https://github.com/cwtickle/danoniplus/pull/1235) )
     - Migrate variables in *danoni_setting.js* to *g_presetObj*.
 - ⭐ customjsの読込位置を headerConvert関数の前に変更 ( PR [#1236](https://github.com/cwtickle/danoniplus/pull/1236) )
@@ -77,7 +77,7 @@
 
 
 ## v26.2.0 ([2022-02-20](https://github.com/cwtickle/danoniplus/releases/tag/v26.2.0))
-[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.2.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.2.0...master#files_bucket) 
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.2.0/support/v26?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.2.0...support/v26#files_bucket) 
 - ⭐ danoni_setting.js 上で共通のカスタムキー定義ができるように対応 ( PR [#1231](https://github.com/cwtickle/danoniplus/pull/1231) )
     - Added support for common custom key definitions in *danoni_setting.js*.
 - ⭐ 作品別のカスタムキー定義について、keyExtraList指定を任意化 ( PR [#1231](https://github.com/cwtickle/danoniplus/pull/1231), [#1232](https://github.com/cwtickle/danoniplus/pull/1232) )
@@ -91,7 +91,7 @@
 
 
 ## v26.1.2 ([2022-02-16](https://github.com/cwtickle/danoniplus/releases/tag/v26.1.2))
-[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.1.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.1.2...master#files_bucket) 
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.1.2/support/v26?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.1.2...support/v26#files_bucket) 
 - 🛠️ npm環境用にディレクトリ構成を見直し ( PR [#1228](https://github.com/cwtickle/danoniplus/pull/1228) )
     - Review directory structure for npm environment.
 
@@ -100,7 +100,7 @@
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v26.1.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v26.1.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v26.1.2/js/danoni_main.js)
 
 ## v26.1.1 ([2022-02-10](https://github.com/cwtickle/danoniplus/releases/tag/v26.1.1))
-[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.1.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.1.1...master#files_bucket) 
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.1.1/support/v26?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.1.1...support/v26#files_bucket) 
 - 🐞 推定Adjの計算式を修正 ( PR [#1226](https://github.com/cwtickle/danoniplus/pull/1226) ) <- :boom: [**v26.1.0**](Changelog-v26#v2610-2022-02-05)
     - Corrected the formula for calculating estimated adjustment.
 
@@ -109,7 +109,7 @@
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v26.1.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v26.1.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v26.1.1/js/danoni_main.js)
 
 ## v26.1.0 ([2022-02-05](https://github.com/cwtickle/danoniplus/releases/tag/v26.1.0))
-[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.1.0...master#files_bucket) 
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.1.0/support/v26?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.1.0...support/v26#files_bucket) 
 - ⭐ コメント文中に定義済み変数を埋め込む機能を追加 ( PR [#1222](https://github.com/cwtickle/danoniplus/pull/1222), Issue [#1195](https://github.com/cwtickle/danoniplus/pull/1195) )
     - Added the ability to embed predefined variables in comment text.
 - ⭐ 譜面密度グラフで二重押し/多重押し状況を表示するよう変更 ( PR [#1223](https://github.com/cwtickle/danoniplus/pull/1223) )
@@ -126,7 +126,7 @@
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v26.1.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v26.1.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v26.1.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v26.1.0/js/lib/danoni_constants.js)
 
 ## v26.0.0 ([2022-01-30](https://github.com/cwtickle/danoniplus/releases/tag/v26.0.0))
-[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.0.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.0.0...master#files_bucket) 
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.0.0/support/v26?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.0.0...support/v26#files_bucket) 
 - ⭐ ダミー矢印・フリーズアローに対して色変化・モーションデータを実装 ( PR [#1218](https://github.com/cwtickle/danoniplus/pull/1218) )
    - Implemented color change and motion data for dummy arrows and freeze arrows.
 - 🐞 全体色変化かつフリーズヒット時、AAの色が変わらない問題を修正 ( PR [#1218](https://github.com/cwtickle/danoniplus/pull/1218) ) <- :boom: [**v25.1.0**](Changelog-v25#v2510-2022-01-07)
