@@ -6,7 +6,7 @@
 
 ## v25.5.6 ([2022-02-20](https://github.com/cwtickle/danoniplus/releases/tag/v25.5.6))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v25.5.6/support/v25?style=social)](https://github.com/cwtickle/danoniplus/compare/v25.5.6...support/v25#files_bucket) 
-- 🐞 g_lblRenames未定義時に各種名称の上書きができない問題を修正 ( PR [#1230](https://github.com/cwtickle/danoniplus/pull/1230) ) <- :boom: [**v20.3.1**](Changelog-v20#v2031-2021-02-24)
+- 🐞**C)** g_lblRenames未定義時に各種名称の上書きができない問題を修正 ( PR [#1230](https://github.com/cwtickle/danoniplus/pull/1230) ) <- :boom: [**v20.3.1**](Changelog-v20#v2031-2021-02-24)
     - Fixed an issue that various names cannot be overwritten when *g_lblRenames* is not defined.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v25.5.6)
@@ -24,7 +24,7 @@
 
 ## v25.5.4 ([2022-02-05](https://github.com/cwtickle/danoniplus/releases/tag/v25.5.4))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v25.5.4/support/v25?style=social)](https://github.com/cwtickle/danoniplus/compare/v25.5.4...support/v25#files_bucket) 
-- 🐞 メイン画面のスキン拡張が利いていない問題を修正 ( PR [#1220](https://github.com/cwtickle/danoniplus/pull/1220) ) <- :boom: [**v25.3.0**](Changelog-v25#v2530-2022-01-16)
+- 🐞**C)** メイン画面のスキン拡張が利いていない問題を修正 ( PR [#1220](https://github.com/cwtickle/danoniplus/pull/1220) ) <- :boom: [**v25.3.0**](Changelog-v25#v2530-2022-01-16)
     - Fixed an issue where the main screen skin extension was not working.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v25.5.4)
@@ -33,7 +33,7 @@
 
 ## v25.5.3 ([2022-01-30](https://github.com/cwtickle/danoniplus/releases/tag/v25.5.3))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v25.5.3/support/v25?style=social)](https://github.com/cwtickle/danoniplus/compare/v25.5.3...support/v25#files_bucket) 
-- 🐞 全体色変化かつフリーズヒット時、AAの色が変わらない問題を修正 ( PR [#1218](https://github.com/cwtickle/danoniplus/pull/1218) ) <- :boom: [**v25.1.0**](Changelog-v25#v2510-2022-01-07)
+- 🐞**B)** 全体色変化かつフリーズヒット時、AAの色が変わらない問題を修正 ( PR [#1218](https://github.com/cwtickle/danoniplus/pull/1218) ) <- :boom: [**v25.1.0**](Changelog-v25#v2510-2022-01-07)
     - Fixed an issue that Ascii Art color does not change when the whole color changes and freeze hit.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v25.5.3)
@@ -44,9 +44,9 @@
 
 ## v25.5.2 ([2022-01-29](https://github.com/cwtickle/danoniplus/releases/tag/v25.5.2))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v25.5.2/support/v25?style=social)](https://github.com/cwtickle/danoniplus/compare/v25.5.2...support/v25#files_bucket) 
-- 🐞 シャッフル・カラーグループを変更した際にその内容が反映されない問題を修正 ( PR [#1215](https://github.com/cwtickle/danoniplus/pull/1215), Gitter [2022-01-29](https://gitter.im/danonicw/community?at=61f42696bfe2f54b2e3f0422) ) <- :boom: [**v24.5.1**](Changelog-v24#v2451-2021-12-13)
+- 🐞**B)** シャッフル・カラーグループを変更した際にその内容が反映されない問題を修正 ( PR [#1215](https://github.com/cwtickle/danoniplus/pull/1215), Gitter [2022-01-29](https://gitter.im/danonicw/community?at=61f42696bfe2f54b2e3f0422) ) <- :boom: [**v24.5.1**](Changelog-v24#v2451-2021-12-13)
     - Fixed an issue where changes to shuffle group and color group were not reflected.
-- 🐞 結果画面のNo Recordの文字が推定Adjと重なる問題を修正 ( PR [#1216](https://github.com/cwtickle/danoniplus/pull/1216), Gitter [2022-01-29](https://gitter.im/danonicw/community?at=61f4147fd41a5853f9728967) ) <- :boom: [**v25.5.1**](Changelog-v25#v2551-2022-01-26)
+- 🐞**C)** 結果画面のNo Recordの文字が推定Adjと重なる問題を修正 ( PR [#1216](https://github.com/cwtickle/danoniplus/pull/1216), Gitter [2022-01-29](https://gitter.im/danonicw/community?at=61f4147fd41a5853f9728967) ) <- :boom: [**v25.5.1**](Changelog-v25#v2551-2022-01-26)
     - Fixed an issue where the "No Record" text in the result screen overlapped with the estimated adjustment.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v25.5.2)
@@ -69,7 +69,7 @@
 
 ## v25.4.1 ([2022-01-22](https://github.com/cwtickle/danoniplus/releases/tag/v25.4.1))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v25.4.1/support/v25?style=social)](https://github.com/cwtickle/danoniplus/compare/v25.4.1...support/v25#files_bucket) 
-- 🐞 http環境でクリップボードコピーに失敗する問題を修正 ( PR [#1207](https://github.com/cwtickle/danoniplus/pull/1207) ) <- 💥 [**v25.4.0**](Changelog-v25#v2540-2022-01-22)
+- 🐞**A)** http環境でクリップボードコピーに失敗する問題を修正 ( PR [#1207](https://github.com/cwtickle/danoniplus/pull/1207) ) <- 💥 [**v25.4.0**](Changelog-v25#v2540-2022-01-22)
     - Fixed an issue where clipboard copy would fail in http environment.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v25.4.1)
@@ -93,7 +93,7 @@
 
 ## v25.3.3 ([2022-01-19](https://github.com/cwtickle/danoniplus/releases/tag/v25.3.3))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v25.3.3/support/v25?style=social)](https://github.com/cwtickle/danoniplus/compare/v25.3.3...support/v25#files_bucket) 
-- 🐞 skinTypeがDefaultのとき、背景が正しく表示されないことがある問題を修正 ( PR [#1201](https://github.com/cwtickle/danoniplus/pull/1201) ) <- 💥 [**v25.3.0**](Changelog-v25#v2530-2022-01-16)
+- 🐞**B)** skinTypeがDefaultのとき、背景が正しく表示されないことがある問題を修正 ( PR [#1201](https://github.com/cwtickle/danoniplus/pull/1201) ) <- 💥 [**v25.3.0**](Changelog-v25#v2530-2022-01-16)
     - Fixed an issue where the background might not be displayed correctly when *skinType* is set to *Default*.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v25.3.3)
@@ -104,7 +104,7 @@
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v25.3.2/support/v25?style=social)](https://github.com/cwtickle/danoniplus/compare/v25.3.2...support/v25#files_bucket) 
 - 🛠️ 0フレーム指定の色変化、モーションデータに対応 ( PR [#1199](https://github.com/cwtickle/danoniplus/pull/1199) )
     - Support for 0-frame specified color change and motion data.
-- 🐞 g_scoreObj.baseFrame の初期化誤りを修正 ( Issue [#1196](https://github.com/cwtickle/danoniplus/pull/1196), PR [#1197](https://github.com/cwtickle/danoniplus/pull/1197) ) <- 💥 [**v25.3.0**](Changelog-v25#v2530-2022-01-16)
+- 🐞**B)** g_scoreObj.baseFrame の初期化誤りを修正 ( Issue [#1196](https://github.com/cwtickle/danoniplus/pull/1196), PR [#1197](https://github.com/cwtickle/danoniplus/pull/1197) ) <- 💥 [**v25.3.0**](Changelog-v25#v2530-2022-01-16)
     - Fixed an initialization error in *g_scoreObj.baseFrame*.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v25.3.2)
