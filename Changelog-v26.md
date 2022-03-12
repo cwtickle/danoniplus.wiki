@@ -2,7 +2,18 @@
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
 | **v26** | [**v25 ->**](Changelog-v25)  
-(**🔖 10 Releases**)
+(**🔖 11 Releases**)
+
+## v26.7.0 ([2022-03-12](https://github.com/cwtickle/danoniplus/releases/tag/v26.7.0))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.7.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.7.0...master#files_bucket) 
+- 🛠️ ローカル時、リザルトコピー内容にURL情報を付加しないよう変更 ( Issue [#1253](https://github.com/cwtickle/danoniplus/pull/1253), PR [#1254](https://github.com/cwtickle/danoniplus/pull/1254) )
+    - URL information is no longer added to the result copy during local play.
+- 🛠️ 文字列置き換え周りのコードを整理 ( PR [#1255](https://github.com/cwtickle/danoniplus/pull/1255) )
+    - Refactor source code around string replacement.
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v26.7.0)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v26.6.1...v26.7.0#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v26.7.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v26.7.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v26.7.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v26.7.0/js/lib/danoni_constants.js) 
 
 ## v26.6.1 ([2022-03-06](https://github.com/cwtickle/danoniplus/releases/tag/v26.6.1))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.6.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.6.1...master#files_bucket) 
