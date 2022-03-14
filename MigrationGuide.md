@@ -13,6 +13,13 @@ ReleasesのFiles Changedの項目を参照してください。
 リザルトモーションのフレーム数を見直してください。  
 (backresult_data, maskresult_data)
 
+### 2. danoni_legacy_function.js へ移動した関数について
+- 現行ソースで未使用の以下の関数を「danoni_legacy_function.js」へ移動しました。  
+対象：loadScript, importCssFile, loadMultipleFiles  
+
+#### 🛠 修正事項
+- 今後も利用する場合は、lib/danoni_legacy_function.js をサーバーへアップロードしてください。
+
 ## ⭐ v25 -> v26
 ReleasesのFiles Changedの項目を参照してください。
 
