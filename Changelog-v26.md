@@ -1,7 +1,7 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
-| **v26** | [**v25 ->**](Changelog-v25)  
+[**<- v27**](Changelog-v27) | **v26** | [**v25 ->**](Changelog-v25)  
 (**🔖 11 Releases**)
 
 ## v26.7.0 ([2022-03-12](https://github.com/cwtickle/danoniplus/releases/tag/v26.7.0))
@@ -136,4 +136,4 @@
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v25.5.2...v26.0.0#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v26.0.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v26.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v26.0.0/js/danoni_main.js)
 
-| **v26** | [**v25 ->**](Changelog-v25)  
+[**<- v27**](Changelog-v27) | **v26** | [**v25 ->**](Changelog-v25)  
