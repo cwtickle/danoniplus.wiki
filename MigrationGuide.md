@@ -18,7 +18,8 @@ ReleasesのFiles Changedの項目を参照してください。
 対象：loadScript, importCssFile, loadMultipleFiles  
 
 #### 🛠 修正事項
-- 今後も利用する場合は、lib/danoni_legacy_function.js をサーバーへアップロードしてください。
+- 今後も利用する場合は、lib/danoni_legacy_function.js をサーバーへアップロードしてください。  
+※未使用の関数はコメントアウトすることをおススメします。
 
 ## ⭐ v25 -> v26
 ReleasesのFiles Changedの項目を参照してください。
