@@ -3,6 +3,14 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
+## ⭐ v27 ([Changelog](Changelog-v27))
+- プレイ画面からリザルト画面移行時の100ミリ秒を廃止
+
+### 💡 Feature Updates
+- [v27.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.0.0)
+
+### 📔 Documentation
+
 ## ⭐ v26 ([Changelog](Changelog-v26))
 - **ダミー矢印・フリーズアロー**に対して色変化・モーションデータを実装 
 - コメント文中に定義済み変数を埋め込む機能を追加
