@@ -10,7 +10,7 @@ ReleasesのFiles Changedの項目を参照してください。
 
 #### 🛠 修正事項
 - プレイ画面から結果画面へ移行するようなリザルトモーションを作成している場合、  
-リザルトモーションのフレーム数を見直してください。  
+endFrameで指定しているフレーム数や、リザルトモーションのフレーム数を見直してください。  
 (backresult_data, maskresult_data)
 
 ### 2. danoni_legacy_function.js へ移動した関数について
