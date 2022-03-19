@@ -32,6 +32,7 @@
 - g_diffObj
 - g_imgObj 
 - g_cssObj
+- g_windowObj
 - [**g_workObj**](obj-v0027-g_workObj) [:pencil:](obj-v0027-g_workObj/_edit)
 - [**g_customJsObj / g_skinJsObj**](AboutCustomFunction) [:pencil:](AboutCustomFunction/_edit)
 
