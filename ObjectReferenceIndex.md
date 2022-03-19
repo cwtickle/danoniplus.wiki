@@ -115,6 +115,8 @@
 #### 値や配列のチェック・変換
 - [**hasVal** (_data)](fnc-c0017-hasVal) [:pencil:](fnc-c0017-hasVal/_edit)
 - [**setVal** (_checkStr, _default, _type)](fnc-c0001-setVal) [:pencil:](fnc-c0001-setVal/_edit)
+- setBoolval (_val, _defaultVal)
+- setIntVal (_val, _defaultVal)
 - [toCapitalize (_str)](fnc-c0015-toCapitalize) [:pencil:](fnc-c0015-toCapitalize/_edit)
 - [roundZero (_num, _init = 0)](fnc-c0016-roundZero) [:pencil:](fnc-c0016-roundZero/_edit)
 - hasValInArray (_val, _array, _pos)
@@ -168,6 +170,7 @@
 - [**createEmptySprite** (_parentObj, _newObjId, {x, y, w, h, title, ...rest}, ..._classes)](fnc-c0043-createEmptySprite) [:pencil:](fnc-c0043-createEmptySprite/_edit)
 - createMultipleSprite(_baseName, _num)
 - [**deleteChildspriteAll** (_parentObjName)](fnc-c0022-deleteChildspriteAll) [:pencil:](fnc-c0022-deleteChildspriteAll/_edit)
+- deleteDiv (_parentId, _idName)
 - [**createCss2Button** (_id, _text, _func, {x, y, w, h, siz, align, title, groupName, initDisabledFlg, resetFunc, cxtFunc, ...rest}, ..._classes)](fnc-c0004-createCss2Button) [:pencil:](fnc-c0004-createCss2Button/_edit)
 - [**changeStyle** (_id, {x, y, w, h, siz, align, title, ...rest})](fnc-c0005-changeStyle) [:pencil:](fnc-c0005-changeStyle/_edit)
 - getTitleDivLabel (_id, _titlename, _x, _y)
