@@ -129,3 +129,6 @@ g_workObj.mkColorCd[frame] = [`#ffff99`, `#ffff99`, `#ffff99`]; // 変更する�
 ※間の数字は歌詞表示の階層を表し、階層の数だけ存在
 - word0Data (string)
 - word1Data (string)
+
+### プレイ画面の最終時間（ミリ秒）
+- mainEndFrame
