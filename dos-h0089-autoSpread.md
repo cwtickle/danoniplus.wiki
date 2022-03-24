@@ -1,0 +1,24 @@
+[← 譜面ヘッダー仕様に戻る](dos_header)
+## autoSpread
+### 使い方
+```
+|autoSpread=false|
+```
+### 説明
+キー別の最小横幅を考慮した横幅になるよう調整するかどうかを設定します。  
+デフォルトは`true`(有効)です。  
+
+|値|既定|内容|
+|----|----|----|
+|false||キー別の最小横幅を考慮せず、作品別の指定幅にする|
+|true|*|キー別の最小横幅を考慮した横幅になるよう自動調整|
+
+### 関連項目
+- [**windowWidth**](dos-h0090-windowWidth) [:pencil:](dos-h0090-windowWidth/_edit) 画面ウィンドウの横幅
+- [**windowAlign**](dos-h0091-windowAlign) [:pencil:](dos-h0091-windowAlign/_edit) 画面ウィンドウの位置
+
+### 更新履歴
+
+|Version|変更内容|
+|----|----|
+|[v27.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.1.0)|・初回実装|
