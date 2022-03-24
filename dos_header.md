@@ -80,9 +80,6 @@ ParaFla版をベースとしているため、ほとんどの項目はそのま�
 - [keyTitleBack](dos-h0040-keyTitleBack) [:pencil:](dos-h0040-keyTitleBack/_edit) タイトルバックを行うショートカットキーのキーコード
 
 ## ⚓️ タイトル・結果画面の初期設定
-- [**autoSpread**](dos-h0089-autoSpread) [:pencil:](dos-h0089-autoSpread/_edit) 自動横幅拡張設定
-- [**windowWidth**](dos-h0090-windowWidth) [:pencil:](dos-h0090-windowWidth/_edit) 画面ウィンドウの横幅
-- [**windowAlign**](dos-h0091-windowAlign) [:pencil:](dos-h0091-windowAlign/_edit) 画面ウィンドウの位置
 - [**commentVal**](dos-h0066-commentVal) [:pencil:](dos-h0066-commentVal/_edit) コメント表示
 - [commentAutoBr](dos-h0067-commentAutoBr) [:pencil:](dos-h0067-commentAutoBr/_edit) コメント表示時に改行タグを自動挿入する設定
 - [commentExternal](dos-h0068-commentExternal) [:pencil:](dos-h0068-commentExternal/_edit) コメントを本体の外部に置く設定
@@ -120,7 +117,10 @@ ParaFla版をベースとしているため、ほとんどの項目はそのま�
 - [**titleanimation**](dos-h0077-titleanimation) [:pencil:](dos-h0077-titleanimation/_edit) アニメーション設定
 - [titleanimationclass](dos-h0079-titleanimationclass) [:pencil:](dos-h0079-titleanimation/_edit) アニメーションクラス設定
 
-## 📋 クレジット関連
+## 📋 クレジット関連、共通設定
+- [**autoSpread**](dos-h0089-autoSpread) [:pencil:](dos-h0089-autoSpread/_edit) 自動横幅拡張設定
+- [**windowWidth**](dos-h0090-windowWidth) [:pencil:](dos-h0090-windowWidth/_edit) 画面ウィンドウの横幅
+- [**windowAlign**](dos-h0091-windowAlign) [:pencil:](dos-h0091-windowAlign/_edit) 画面ウィンドウの位置
 - [**tuning**](dos-h0017-tuning) (★) [:pencil:](dos-h0017-tuning/_edit) 製作者クレジット
 - [**makerView**](dos-h0050-makerView) [:pencil:](dos-h0050-makerView/_edit) 譜面別の制作者名表示設定 
 - [**hashTag**](dos-h0018-hashTag) [:pencil:](dos-h0018-hashTag/_edit) ハッシュタグ
