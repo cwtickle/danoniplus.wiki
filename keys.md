@@ -105,8 +105,8 @@ keyCtrl11_0: [[37, 0], [40, 0], [38, 0], [39, 0], [83, 0], [68, 0], [70, 0], [32
 |keyExtraList=6|
 </pre>
 
-### keyNameX
-keyNameX(キー数の名前)と同義。
+### keyNameX, minWidthX
+区切り文字無し。具体的な値をそのまま指定します。
 
 ### colorX, charaX, stepRtnX, keyCtrlX, blankX, shuffleX
 それぞれ、colorX_Y, charaX_Y, stepRtnX_Y, keyCtrlX_Y, blankX_Y, shuffleX_Yに相当します。
