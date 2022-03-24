@@ -2,7 +2,7 @@
 
 | 制作者クレジット | [カスタムファイル設定 -> ](dos-s0002-customFile)
 
-## 制作者クレジット
+## 制作者クレジット・基本設定
 ### 譜面製作者名 (g_presetObj.tuning)
 ⇒ 指定があった場合に優先される譜面ヘッダー：[tuning](dos-h0017-tuning)
 - デフォルトの制作者名に指定する値を設定します。  
@@ -18,9 +18,32 @@ g_presetObj.tuning = `name`;
 g_presetObj.tuningUrl = `https://www.google.co.jp/`;
 ```
 
+### 自動横幅拡張設定 (g_presetObj.autoSpread)
+⇒ 指定があった場合に優先される譜面ヘッダー：[autoSpread](dos-h0089-autoSpread)
+- キー別の最小横幅を考慮した横幅になるよう調整するかどうかを設定します。デフォルトは`true`(有効)です。 
+```javascript
+g_presetObj.autoSpread = false;
+```
+
+### 最小横幅設定 (g_presetObj.autoMinWidth)
+⇒ 指定があった場合に優先される譜面ヘッダー：[windowWidth](dos-h0090-windowWidth)
+- 作品共通の最小の横幅を設定します。デフォルト値は`500px`です。  
+この設定は自動横幅拡張設定が無効のときには機能しません。
+```javascript
+g_presetObj.autoMinWidth = 600;
+```
+
+### ウィンドウ位置 (g_presetObj.windowAlign)
+⇒ 指定があった場合に優先される譜面ヘッダー：[windowAlign](dos-h0091-windowAlign)
+- 作品部分のウィンドウ位置を左寄せ(left)/中央(center)/右寄せ(right)から選択します。デフォルトは`center`(中央)です。
+```javascript
+g_presetObj.windowAlign = `left`;
+```
+
 ## 更新履歴
 
 |Version|変更内容|
 |----|----|
+|[v27.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.1.0)|・自動横幅拡張設定 (g_presetObj.autoSpread)、最小横幅設定 (g_presetObj.autoMinWidth)、ウィンドウ位置 (g_presetObj.windowAlign)を追加|
 |[v26.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1)|・変数名変更<br>　・g_presetTuning -> g_presetObj.tuning<br>　・g_presetTuningUrl -> g_presetObj.tuningUrl|
 |[v3.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.0.0)|・初期実装|
