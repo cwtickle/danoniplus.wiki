@@ -17,6 +17,7 @@
 ### 関連項目
 - [**autoSpread**](dos-h0089-autoSpread) [:pencil:](dos-h0089-autoSpread/_edit) 自動横幅拡張設定
 - [**windowWidth**](dos-h0090-windowWidth) [:pencil:](dos-h0090-windowWidth/_edit) 画面ウィンドウの横幅
+- [共通設定ファイル仕様](dos_setting) &gt; [制作者クレジット・共通設定](dos-s0001-makerInfo)
 
 ### 更新履歴
 
