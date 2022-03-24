@@ -14,6 +14,7 @@ pos<b>11</b>_<b>0</b>
 |要素|意味|詳細|
 |----|----|----|
 |keyNameX|キー数の名前|キー数の名前。未指定時はXになる。|
+|minWidthX|最小横幅|該当キーが確保する最小の横幅をピクセル単位で指定。デフォルトは600px。|
 |charaX_Y|読込変数の接頭辞|left_data, down_dataなどの _dataより前の文字列を表す。|
 |colorX_Y|矢印色の割り当て|譜面データ内「setColor」で記載のカラーコードを割り振る。<br>通常0～4が利用可能で、それぞれ「setColor」を配列にした場合の番号に対応した色が初期色として割り当てられる。|
 |stepRtnX_Y|角度/AAの種類|左向き矢印を基準に、何度回転した矢印を配置するかを表す。<br>もしくは、対象のアスキーアート(AA)を指定する。<br>指定できるAAは、「onigiri」「giko」「iyo」「c」「morara」「monar」の6種類。<br>[共通設定ファイル#追加指定する画像のリスト](dos_setting#%E8%BF%BD%E5%8A%A0%E6%8C%87%E5%AE%9A%E3%81%99%E3%82%8B%E7%94%BB%E5%83%8F%E3%81%AE%E3%83%AA%E3%82%B9%E3%83%88-g_presetcustomimagelist)に追加していれば、その名前も使用できる。|
@@ -136,6 +137,7 @@ divX_Y, divMaxX_Yを1セットで指定する形式です。
 |要素|指定の仕方|
 |----|----|
 |keyNameX|keyName6=6j|
+|minWidthX|minWidth6=500|
 |colorX|color6=0,1,0,1,0,2$0,1,0,1,0,2|
 |charaX|chara6=arrowA,arrowB,arrowC,arrowD,arrowE,arrowF$arrowA,arrowB,arrowC,arrowD,arrowE,arrowF|
 |divX|div6=6$3|
@@ -177,6 +179,7 @@ ver24.3.0以降より、設定が全く同じである場合に限り、別パ�
 
 |Version|変更内容|
 |----|----|
+|[v27.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.1.0)|・キー別の最小横幅(minWidthX)を追加|
 |[v26.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v26.2.0)|・作品別のカスタムキー定義に限り、keyExtraList項目を任意化|
 |[v24.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v24.3.0)|・スクロール拡張、キーアシストの名称設定(scrollNameX, assistNameX)を廃止<br>・カスタムキー設定において別パターンの略記指定を追加|
 |[v23.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.4.0)|・キー数の名前設定(keyNameX)を追加|
