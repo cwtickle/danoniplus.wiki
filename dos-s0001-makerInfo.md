@@ -20,7 +20,8 @@ g_presetObj.tuningUrl = `https://www.google.co.jp/`;
 
 ### 自動横幅拡張設定 (g_presetObj.autoSpread)
 ⇒ 指定があった場合に優先される譜面ヘッダー：[autoSpread](dos-h0089-autoSpread)
-- キー別の最小横幅を考慮した横幅になるよう調整するかどうかを設定します。デフォルトは`true`(有効)です。 
+- キー別の最小横幅を考慮した横幅になるよう調整するかどうかを設定します。  
+デフォルトは`true`(有効)です。 
 ```javascript
 g_presetObj.autoSpread = false;
 ```
@@ -35,7 +36,8 @@ g_presetObj.autoMinWidth = 600;
 
 ### ウィンドウ位置 (g_presetObj.windowAlign)
 ⇒ 指定があった場合に優先される譜面ヘッダー：[windowAlign](dos-h0091-windowAlign)
-- 作品部分のウィンドウ位置を左寄せ(left)/中央(center)/右寄せ(right)から選択します。デフォルトは`center`(中央)です。
+- 作品部分のウィンドウ位置を左寄せ(left)/中央(center)/右寄せ(right)から選択します。  
+デフォルトは`center`(中央)です。
 ```javascript
 g_presetObj.windowAlign = `left`;
 ```
@@ -44,6 +46,6 @@ g_presetObj.windowAlign = `left`;
 
 |Version|変更内容|
 |----|----|
-|[v27.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.1.0)|・自動横幅拡張設定 (g_presetObj.autoSpread)、最小横幅設定 (g_presetObj.autoMinWidth)、ウィンドウ位置 (g_presetObj.windowAlign)を追加|
+|[v27.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.1.0)|・自動横幅拡張設定 (g_presetObj.autoSpread)、最小横幅設定 (g_presetObj.autoMinWidth)、<br>ウィンドウ位置 (g_presetObj.windowAlign)を追加|
 |[v26.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1)|・変数名変更<br>　・g_presetTuning -> g_presetObj.tuning<br>　・g_presetTuningUrl -> g_presetObj.tuningUrl|
 |[v3.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.0.0)|・初期実装|
