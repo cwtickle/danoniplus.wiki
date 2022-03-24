@@ -1,0 +1,25 @@
+[← 譜面ヘッダー仕様に戻る](dos_header)
+## windowAlign
+### 使い方
+```
+|windowAlign=right|
+```
+### 説明
+作品部分のウィンドウ位置を左寄せ(left)/中央(center)/右寄せ(right)から選択します。
+デフォルトは`center`(中央)です。
+
+|値|既定|内容|
+|----|----|----|
+|left||ウィンドウを左寄せにする|
+|center|*|ウィンドウを中央にする|
+|right||ウィンドウを右寄せにする|
+
+### 関連項目
+- [**autoSpread**](dos-h0089-autoSpread) [:pencil:](dos-h0089-autoSpread/_edit) 自動横幅拡張設定
+- [**windowWidth**](dos-h0090-windowWidth) [:pencil:](dos-h0090-windowWidth/_edit) 画面ウィンドウの横幅
+
+### 更新履歴
+
+|Version|変更内容|
+|----|----|
+|[v27.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.1.0)|・初回実装|
