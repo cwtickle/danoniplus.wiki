@@ -75,6 +75,7 @@
 
 <details>
 <summary>ver27.0.0以前はこちらをクリック</summary> 
+
 ```html
 <!DOCTYPE html>
 <html>
@@ -123,6 +124,7 @@
   </body>
 </html>
 ```
+
 </details>
 
 3. 楽曲ファイルを[music]フォルダに置きます。  
@@ -178,6 +180,7 @@ swfファイルはFlash版のみの話なので、上記のhtmlファイルが�
 
 <details>
 <summary>ver27.0.0以前はこちらをクリック</summary> 
+
 ```html
 <!DOCTYPE html>
 <html>
@@ -208,6 +211,7 @@ swfファイルはFlash版のみの話なので、上記のhtmlファイルが�
   </body>
 </html>
 ```
+
 </details>
 
 外部ファイル(この場合はdos1.txt)の中身  
