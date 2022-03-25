@@ -4,6 +4,7 @@
 ### 使い方
 ```
 |customcss=danoni_custom.css,(..)special.css| // 2つ目は作品ページと同じフォルダを参照
+|customcss=*,special.css|  // 1つ目は g_presetObj.customCss で指定したファイルを適用
 ```
 ### 説明
 既存のcssファイルとは別に読み込むcssファイルを指定します。  
@@ -11,11 +12,27 @@
 デフォルトは「css」フォルダの中のcssファイルを参照します。  
 他の譜面ヘッダーと同様、相対パスや同一パス指定(..)に対応しています。
 
+ver27.1.0以降、「*」を指定することで [g_presetObj.customCss](dos-s0002-customFile) で指定した内容を適用できるようにしました。  
+下記が指定されているとき、
+```javascript
+g_presetObj.customCss = `init.css`;
+```
+譜面ヘッダーで下記を指定した場合、
+```
+|customjs=*,special.css|
+```
+次の定義と同じ意味になります。
+```
+|customjs=init.css,special.css|
+```
+
 ### 関連項目
 - [**customjs**](dos-h0019-customjs) [:pencil:](dos-h0019-customjs/_edit) カスタムjsファイルの指定
+- [共通設定ファイル](dos_setting) &gt; [カスタムファイル設定](dos-s0002-customFile)
 
 ### 更新履歴
 
 |Version|変更内容|
 |----|----|
+|[v27.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.1.0)|・共通設定ファイルで指定した内容を略記指定できる機能を実装|
 |[v25.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.3.0)|・初回実装|
