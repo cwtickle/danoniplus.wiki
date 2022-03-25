@@ -5,9 +5,7 @@
 (**🔖 2 Releases**)
 
 ## v27.1.0 ([2022-03-25](https://github.com/cwtickle/danoniplus/releases/tag/v27.1.0))
-<!--
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v27.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v27.1.0...master#files_bucket) 
--->
 - ⭐ キー別にウィンドウ横幅・配置を自動制御する機能を実装 ( PR [#1267](https://github.com/cwtickle/danoniplus/pull/1267) )
     - Automatic control of window width and placement by keys is implemented.
 - ⭐ 作品別のカスタムファイル指定に対して共通設定を参照する機能を追加 ( PR [#1268](https://github.com/cwtickle/danoniplus/pull/1268) )
