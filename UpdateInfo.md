@@ -14,7 +14,7 @@
 ### 📔 Documentation
 - [譜面の作成概要](HowtoMake)
 - [共通設定ファイル仕様](dos_setting) ( [制作者クレジット・基本設定](dos-s0001-makerInfo) )
-- 譜面ヘッダー仕様 ( [autoSpread](dos-h0089-autoSpread) / [windowWidth](dos-h0090-windowWidth) / [windowAlign](dos-h0091-windowAlign) )
+- 譜面ヘッダー仕様 ( [autoSpread](dos-h0089-autoSpread) / [windowWidth](dos-h0090-windowWidth) / [windowAlign](dos-h0091-windowAlign) / [customjs](dos-h0019-customjs) / [customcss](dos-h0086-customcss) )
 - [キー数仕様](keys)
 
 ## ⭐ v26 ([Changelog](Changelog-v26))
