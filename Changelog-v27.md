@@ -2,7 +2,22 @@
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
 | **v27** | [**v26 ->**](Changelog-v26)  
-(**🔖 1 Release**)
+(**🔖 2 Releases**)
+
+## v27.1.0 ([2022-03-25](https://github.com/cwtickle/danoniplus/releases/tag/v27.1.0))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v27.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v27.1.0...master#files_bucket) 
+- ⭐ キー別にウィンドウ横幅・配置を自動制御する機能を実装 ( PR [#1267](https://github.com/cwtickle/danoniplus/pull/1267) )
+    - Automatic control of window width and placement by keys is implemented.
+- 🛠️ ウィンドウサイズのうち、可変なものを後で再設定する仕様に変更 ( PR [#1267](https://github.com/cwtickle/danoniplus/pull/1267) )
+    - Changed the specification of window size to be variable and re-set later.
+- 🛠️ HTMLファイル上で danoni_main.css を読み込む記述を任意化 ( PR [#1265](https://github.com/cwtickle/danoniplus/pull/1265) )
+    - Optional description of loading "danoni_main.css" on HTML file.
+- 🛠️ 型変換周りのコード整理 ( PR [#1266](https://github.com/cwtickle/danoniplus/pull/1266) )
+    - Organize code around type conversion.
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v27.1.0)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v27.0.0...v27.1.0#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v27.1.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v27.1.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v27.1.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v27.1.0/js/lib/danoni_constants.js) 
 
 ## v27.0.0 ([2022-03-18](https://github.com/cwtickle/danoniplus/releases/tag/v27.0.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v27.0.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v27.0.0...master#files_bucket) 
