@@ -19,11 +19,11 @@ g_presetObj.customCss = `init.css`;
 ```
 譜面ヘッダーで下記を指定した場合、
 ```
-|customjs=*,special.css|
+|customcss=*,special.css|
 ```
 次の定義と同じ意味になります。
 ```
-|customjs=init.css,special.css|
+|customcss=init.css,special.css|
 ```
 
 ### 関連項目
