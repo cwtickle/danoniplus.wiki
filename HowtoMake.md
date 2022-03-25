@@ -29,7 +29,52 @@
 最低限、下記の記述が必要です。(コピペ可)  
 保存先は、[danoni]フォルダもしくは、同じ階層の任意のフォルダに置いてください。  
 これだけの記述でも、起動はできるはずです。  
-譜面ヘッダーで、細かい設定が可能です。詳細は[譜面ヘッダー仕様](dos_header)をご覧ください。  
+譜面ヘッダーで、細かい設定が可能です。詳細は[譜面ヘッダー仕様](dos_header)をご覧ください。 
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <!--// 文字コードの指定(Shift_jis, UTF-8など、htmlの文字コードを指定) //-->
+    <meta charset="utf-8">
+    <!--// Dan☆Oniで使用するJavascript, CSSファイル。このページ用の別CSSファイル等も指定できる。下記は必須。 //-->
+    <script src="../js/danoni_main.js"></script>
+
+  </head>
+  <body>
+    <!--//
+      譜面データ本体。最低限、下記の記述が必要です。
+      括弧書きの部分とhttp://～の箇所は実際のアドレスに直す必要があります。
+        musicTitle: 楽曲情報
+        difData: 譜面情報 (キー数, 譜面名, 初期速度の順に指定。$区切りで複数譜面。)
+        musicUrl: [music]フォルダに格納する楽曲のファイル名を指定します。
+        tuning: 製作者情報
+    //-->
+    <input type="hidden" name="dos" id="dos" value='
+
+|musicTitle=(曲名),(アーティスト名),http://www.google.co.jp/|
+|difData=5,Normal,3.5$5,Hard,3.5|
+|setColor=#99ffff,#ffff33,#ffffff,#ff0066,#ff9966|
+|frzColor=#66ffff,#6666ff,#ffff66,#ffff66|
+|startFrame=0|
+|musicUrl=nosound.mp3|
+
+|left_data=200|down_data=|up_data=|right_data=|space_data=300|
+
+|tuning=(製作者名),http://www.google.co.jp/|
+
+    '>
+    <!--// Dancing☆Onigiri(CW Edition)本体 //-->
+    <div id="canvas-frame">
+	<p>ゲームを準備しています...</p>
+	<p>このメッセージがいつまでも消えない場合、<br>
+		Google ChromeやFirefox等、HTML5に対応したブラウザをご利用ください。</p>
+    </div>
+  </body>
+</html>
+```
+
+<details>
+<summary>ver27.0.0以前はこちらをクリック</summary> 
 ```html
 <!DOCTYPE html>
 <html>
@@ -78,6 +123,7 @@
   </body>
 </html>
 ```
+</details>
 
 3. 楽曲ファイルを[music]フォルダに置きます。  
 2.で記載したhtmlファイルの中の |musicUrl=nosound.mp3| という記述について、  
@@ -105,7 +151,33 @@ swfファイルはFlash版のみの話なので、上記のhtmlファイルが�
 ## 譜面データを外部ファイルで記述する場合 (ver2.5.0以降)
 記述方法が異なるだけで、変数等は同じです。  
 上の方法との組み合わせも可能です。
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <!--// 文字コードの指定(Shift_jis, UTF-8など、htmlの文字コードを指定) //-->
+    <meta charset="utf-8">
+    <!--// Dan☆Oniで使用するJavascript, CSSファイル。このページ用の別CSSファイル等も指定できる。下記は必須。 //-->
+    <script src="../js/danoni_main.js"></script>
 
+  </head>
+  <body>
+    <!--// 譜面データ本体を別ファイルに記載する場合の記述 //-->
+    <input type="hidden" name="externalDos" id="externalDos" value="dos1.txt">
+    <!--// 譜面ファイルの文字コード設定。ページと譜面ファイル双方が同じ文字コードなら不要 //-->
+    <input type="hidden" name="externalDosCharset" id="externalDosCharset" value="Shift_JIS">
+    <!--// Dancing☆Onigiri(CW Edition)本体。widthの値は変更可能。500px以上推奨。 //-->
+    <div id="canvas-frame">
+	<p>ゲームを準備しています...</p>
+	<p>このメッセージがいつまでも消えない場合、<br>
+		Google ChromeやFirefox等、HTML5に対応したブラウザをご利用ください。</p>
+    </div>
+  </body>
+</html>
+```
+
+<details>
+<summary>ver27.0.0以前はこちらをクリック</summary> 
 ```html
 <!DOCTYPE html>
 <html>
@@ -136,6 +208,7 @@ swfファイルはFlash版のみの話なので、上記のhtmlファイルが�
   </body>
 </html>
 ```
+</details>
 
 外部ファイル(この場合はdos1.txt)の中身  
 （上下2行ずつの文字は必須）
