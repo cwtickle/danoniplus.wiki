@@ -6,11 +6,13 @@
 ## ⭐ v27 ([Changelog](Changelog-v27))
 - プレイ画面からリザルト画面移行時の100ミリ秒を廃止
 - キー別にウィンドウ横幅・配置を自動制御する機能を実装
+- 作品別のカスタムファイル指定に対して共通設定を参照する機能を追加
 
 ### 💡 Feature Updates
 - [**v27.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v27.1.0) / [v27.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.0.0)
 
 ### 📔 Documentation
+- [譜面の作成概要](HowtoMake)
 - [共通設定ファイル仕様](dos_setting) ( [制作者クレジット・基本設定](dos-s0001-makerInfo) )
 - 譜面ヘッダー仕様 ( [autoSpread](dos-h0089-autoSpread) / [windowWidth](dos-h0090-windowWidth) / [windowAlign](dos-h0091-windowAlign) )
 - [キー数仕様](keys)
