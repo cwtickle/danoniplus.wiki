@@ -10,6 +10,8 @@
 -->
 - ⭐ キー別にウィンドウ横幅・配置を自動制御する機能を実装 ( PR [#1267](https://github.com/cwtickle/danoniplus/pull/1267) )
     - Automatic control of window width and placement by keys is implemented.
+- ⭐ 作品別のカスタムファイル指定に対して共通設定を参照する機能を追加 ( PR [#1268](https://github.com/cwtickle/danoniplus/pull/1268) )
+    - Added ability to reference common settings for work-specific custom file designations.
 - 🛠️ ウィンドウサイズのうち、可変なものを後で再設定する仕様に変更 ( PR [#1267](https://github.com/cwtickle/danoniplus/pull/1267) )
     - Changed the specification of window size to be variable and re-set later.
 - 🛠️ HTMLファイル上で danoni_main.css を読み込む記述を任意化 ( PR [#1265](https://github.com/cwtickle/danoniplus/pull/1265) )
