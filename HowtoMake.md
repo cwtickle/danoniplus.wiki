@@ -34,9 +34,9 @@
 <!DOCTYPE html>
 <html>
   <head>
-    <!--// 文字コードの指定(Shift_jis, UTF-8など、htmlの文字コードを指定) //-->
+    <!--// 文字コードの指定(UTF-8推奨) //-->
     <meta charset="utf-8">
-    <!--// Dan☆Oniで使用するJavascript, CSSファイル。このページ用の別CSSファイル等も指定できる。下記は必須。 //-->
+    <!--// メインで使用するJavascript。他のファイル類はこのファイルから呼び出す。 //-->
     <script src="../js/danoni_main.js"></script>
 
   </head>
@@ -157,9 +157,9 @@ swfファイルはFlash版のみの話なので、上記のhtmlファイルが�
 <!DOCTYPE html>
 <html>
   <head>
-    <!--// 文字コードの指定(Shift_jis, UTF-8など、htmlの文字コードを指定) //-->
+    <!--// 文字コードの指定(UTF-8推奨) //-->
     <meta charset="utf-8">
-    <!--// Dan☆Oniで使用するJavascript, CSSファイル。このページ用の別CSSファイル等も指定できる。下記は必須。 //-->
+    <!--// メインで使用するJavascript。他のファイル類はこのファイルから呼び出す。 //-->
     <script src="../js/danoni_main.js"></script>
 
   </head>
@@ -168,7 +168,7 @@ swfファイルはFlash版のみの話なので、上記のhtmlファイルが�
     <input type="hidden" name="externalDos" id="externalDos" value="dos1.txt">
     <!--// 譜面ファイルの文字コード設定。ページと譜面ファイル双方が同じ文字コードなら不要 //-->
     <input type="hidden" name="externalDosCharset" id="externalDosCharset" value="Shift_JIS">
-    <!--// Dancing☆Onigiri(CW Edition)本体。widthの値は変更可能。500px以上推奨。 //-->
+    <!--// Dancing☆Onigiri(CW Edition)本体 //-->
     <div id="canvas-frame">
 	<p>ゲームを準備しています...</p>
 	<p>このメッセージがいつまでも消えない場合、<br>
