@@ -4,7 +4,7 @@
 - キーコンフィグパターン個別のスクロール拡張や略記指定を行っているため、  
 本体バージョンがver24.3.0以降で無いと使用できない場合があります。
 - カスタムキー定義については [キーの仕様について](keys) もご覧ください。
-- 複数のカスタムキーを使用する際は、`|keyExtraList=6,11j|`のようにkeyExtraListのみまとめる必要があります。
+- 複数のカスタムキーを使用する際は、`|keyExtraList=6,11j|`のようにkeyExtraListのみまとめる必要があります。(共通設定ファイルに記載する場合)
 - Dancing☆Onigiriエディター (CW Edition対応)における定義方法については[こちらのページ](https://github.com/superkuppabros/danoni-editor/wiki/%E9%9D%9E%E6%A8%99%E6%BA%96%E3%82%AD%E3%83%BC%E3%81%AE%E3%82%A8%E3%83%87%E3%82%A3%E3%82%BF%E5%AE%9A%E7%BE%A9%E3%81%BE%E3%81%A8%E3%82%81)をご覧ください。
 
 ## 6key
@@ -52,6 +52,7 @@
 ### 譜面データ本体
 ```
 |keyExtraList=10|
+|minWidth10=650|
 |color10=0,0,0,0,2,1,1,1,1,2|
 |chara10=left,down,up,right,space,sleft,sdown,sup,sright,sspace|
 |div10=10|
@@ -66,6 +67,7 @@
 ### 譜面データ本体
 ```
 |keyExtraList=10p|
+|minWidth10p=650|
 |color10p=0,1,2,1,0,0,1,2,1,0$0,1,2,1,0,0,1,2,1,0$0,0,2,0,0,3,3,2,3,3|
 |chara10p=left,down,gor,up,right,sleft,sdown,siyo,sup,sright$left,down,gor,up,right,sleft,sdown,siyo,sup,sright$left,down,gor,up,right,sleft,sdown,siyo,sup,sright|
 |stepRtn10p=-45,45,onigiri,135,-135,-45,45,onigiri,135,-135$-45,45,onigiri,135,-135,-45,45,onigiri,135,-135$0,-90,giko,90,180,0,-90,iyo,90,180|
@@ -82,6 +84,7 @@
 ### 譜面データ本体
 ```
 |keyExtraList=11j|
+|minWidth11j=650|
 |color11j=2,0,0,0,0,2,3,3,3,3,2|
 |chara11j=gor,left,down,up,right,space,sleft,sdown,sup,sright,siyo|
 |stepRtn11j=giko,0,-90,90,180,onigiri,0,-90,90,180,iyo|
@@ -96,6 +99,7 @@
 ### 譜面データ本体
 ```
 |keyExtraList=11f|
+|minWidth11f=650|
 |color11f=0,1,0,1,0,2,0,1,0,1,0$11f_0$3,3,3,3,0,1,0,2,0,1,0$0,0,2,0,0,2,3,3,2,3,3|
 |chara11f=left,leftdia,down,space,up,rightdia,right,sleft,sdown,sup,sright$11f_0$leftdia,space,sleft,sup,left,down,up,rightdia,right,sdown,sright$11f_0|
 |pos11f=0,1,2,3,4,5,6,7,8,9,10$11f_0$0,1,4,5,6,7,8,9,10,11,12$11f_0|
@@ -113,6 +117,7 @@
 ### 譜面データ本体
 ```
 |keyExtraList=11g|
+|minWidth11g=650|
 |color11g=0,1,0,1,0,2,0,1,0,1,0$11g_0$3,3,3,3,0,1,0,2,0,1,0$0,0,2,0,0,2,3,3,2,3,3|
 |chara11g=left,down,up,right,space,tspace,sleft,sdown,sup,sright,sspace$11g_0$down,right,sdown,sright,left,up,space,tspace,sleft,sup,sspace$11g_0|
 |pos11g=0,1,2,3,4,5,6,7,8,9,10$11g_0$0,1,4,5,6,7,8,9,10,11,12$11g_0|
@@ -130,6 +135,7 @@
 ### 譜面データ本体
 ```
 |keyExtraList=20|
+|minWidth20=900|
 |color20=4,4,4,4,3,3,3,3,4,4,4,4,2,0,1,0,1,0,1,0$20_0|
 |chara20=aleft,adown,aup,aright,sleft,sdown,sup,sright,bleft,bdown,bup,bright,oni,left,leftdia,down,space,up,rightdia,right$20_0|
 |stepRtn20=0,-90,90,180,0,-90,90,180,0,-90,90,180,onigiri,0,30,60,90,120,150,180$20_0|
