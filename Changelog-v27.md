@@ -2,7 +2,18 @@
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
 | **v27** | [**v26 ->**](Changelog-v26)  
-(**🔖 2 Releases**)
+(**🔖 3 Releases**)
+
+## v27.2.0 ([2022-03-27](https://github.com/cwtickle/danoniplus/releases/tag/v27.2.0))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v27.2.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v27.2.0...master#files_bucket) 
+- ⭐ ColorType:1～4に対して矢印・フリーズアロー色を任意の色に変更する機能を実装 ( PR [#1270](https://github.com/cwtickle/danoniplus/pull/1270), [#1272](https://github.com/cwtickle/danoniplus/pull/1272) )
+    - Implemented the ability to change the arrow and freeze-arrow color to any color for ColorType 1-4.
+- 🐞**C)** canvas要素があるとき背景部の表示が欠けることがある問題を修正 ( PR [#1271](https://github.com/cwtickle/danoniplus/pull/1271) ) <- :boom: [**v27.1.0**](Changelog-v27#v2710-2022-03-25)
+    - Fixed an issue where the display of the background section was sometimes missing when a canvas element was present.
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v27.2.0)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v27.1.0...v27.2.0#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v27.2.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v27.2.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v27.2.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v27.2.0/js/lib/danoni_constants.js) 
 
 ## v27.1.0 ([2022-03-25](https://github.com/cwtickle/danoniplus/releases/tag/v27.1.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v27.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v27.1.0...master#files_bucket) 
