@@ -2,7 +2,16 @@
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
 [**<- v25**](Changelog-v25) | **v24** | [**v23 ->**](Changelog-v23)  
-(**🔖 15 Releases**)
+(**🔖 16 Releases**)
+
+## v24.6.6 ([2022-02-20](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.6))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.6.6/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.6.6...support/v24#files_bucket) 
+- 🐞 **C)** カレントパス、譜面ファイル取得部分をエスケープするよう修正 ( PR [#1277](https://github.com/cwtickle/danoniplus/pull/1277) ) <- :boom: [**v19.4.1**](Changelog-v19#v1941-2021-02-06)
+    - Fixed escaping of current path and chart file acquisition part.
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.6.6)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.6.5...v24.6.6#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v24.6.6.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v24.6.6.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v24.6.6/js/danoni_main.js)
 
 ## v24.6.5 ([2022-02-20](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.5))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.6.5/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.6.5...support/v24#files_bucket) 
