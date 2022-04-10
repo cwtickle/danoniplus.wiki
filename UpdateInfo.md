@@ -11,7 +11,7 @@
 - タイトル画面表示前にカスタム関数を挿入できるよう変更
 
 ### 💡 Feature Updates
-- [v27.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.3.0) / [**v27.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v27.2.0) / [**v27.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v27.1.0) / [v27.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.0.0)
+- [v27.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v27.3.1) / [**v27.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v27.2.0) / [**v27.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v27.1.0) / [v27.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.0.0)
 
 ### 📔 Documentation
 - [譜面の作成概要](HowtoMake)
