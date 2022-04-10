@@ -33,8 +33,11 @@
 - g_imgObj 
 - g_cssObj
 - g_windowObj
+- g_windowAlign
+- **g_lblPosObj**
 - [**g_workObj**](obj-v0027-g_workObj) [:pencil:](obj-v0027-g_workObj/_edit)
 - [**g_customJsObj / g_skinJsObj**](AboutCustomFunction) [:pencil:](AboutCustomFunction/_edit)
+- g_dfColorObj / g_dfColorBaseObj
 
 ## 画面定義関数
 1. [タイトル前処理](dsp-m0001-initialControl)
@@ -50,6 +53,7 @@
 2. タイトル表示
     - titleInit ()
        - getLinkSiz (_name)
+       - createCreditBtn (_id, _text, _url)
     - flowTitleTimeline ()
 3. 設定画面表示
     - optionInit ()
@@ -87,6 +91,7 @@
     - flowTimeline ()
 8. 結果画面表示
     - resultInit ()
+      - resetCommonBtn (_id, _name, _posObj, _func, _cssClass)
       - getShuffleName ()
       - withOptions (_flg, _defaultSet, _displayText)
     - flowResultTimeline ()
@@ -165,6 +170,7 @@
 - createDiv (_id, _x, _y, _width, _height)
 - setUserSelect (_style, _value)
 - [**createDivCss2Label** (_id, {x, y, w, h, siz, align, ...rest}, ..._classes)](fnc-c0002-createDivCss2Label) [:pencil:](fnc-c0002-createDivCss2Label/_edit)
+- createDescDiv (_id, _str, _altId)
 - createImg (_id, _imgPath, _x, _y, _width, _height)
 - [**createColorObject2** (_id, {x, y, w, h, rotate, styleName, ...rest}, ..._classes)](fnc-c0003-createColorObject2) [:pencil:](fnc-c0003-createColorObject2/_edit)
 - [**createEmptySprite** (_parentObj, _newObjId, {x, y, w, h, title, ...rest}, ..._classes)](fnc-c0043-createEmptySprite) [:pencil:](fnc-c0043-createEmptySprite/_edit)
@@ -283,8 +289,10 @@
 - setShuffleGroup (_scrollNum)
 - searchNextCursor (_pos)
 - setConfigType (_scrollNum)
+- changeColorPicker (_j, _type, _color)
 - setColorType (_scrollNum)
-- setImageType (_scrollNum)
+- setImgType (_scrollNum)
+- createColorPickWindow (_j, _type, _func, { x, y }
 - setKeyConfigCursor ()
 - resetCursor (_resetPos, _resetCursorFlg)
 - searchPattern (_tempPtn, _sign, _transKeyUse, _keyCheck)
