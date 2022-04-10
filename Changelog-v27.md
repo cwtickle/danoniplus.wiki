@@ -2,7 +2,22 @@
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
 | **v27** | [**v26 ->**](Changelog-v26)  
-(**🔖 3 Releases**)
+(**🔖 4 Releases**)
+
+## v27.3.0 ([2022-04-10](https://github.com/cwtickle/danoniplus/releases/tag/v27.3.0))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v27.3.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v27.3.0...master#files_bucket) 
+- ⭐ タイトル画面表示前にカスタム関数を挿入できるよう変更 ( PR [#1278](https://github.com/cwtickle/danoniplus/pull/1278)
+    - Changed to allow custom functions to be inserted before the title screen is displayed.
+- 🛠️ ラベル・ボタンの座標・サイズ設定をdanoni_constants.jsへ移動 ( PR [#1275](https://github.com/cwtickle/danoniplus/pull/1275), [#1276]((https://github.com/cwtickle/danoniplus/pull/1276) )
+    - Move label and button coordinate and size settings to *danoni_constants.js*.
+- 🛠️ キーコンフィグ、結果画面周りのコードを整理 ( PR [#1274](https://github.com/cwtickle/danoniplus/pull/1274) )
+    - Organize source code around key configurations and results screens.
+- 🐞 **C)** カレントパス、譜面ファイル取得部分をエスケープするよう修正 ( PR [#1277](https://github.com/cwtickle/danoniplus/pull/1277) ) <- :boom: [**v19.4.1**](Changelog-v19#v1941-2021-02-06)
+    - Fixed escaping of current path and chart file acquisition part.
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v27.3.0)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v27.2.0...v27.3.0#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v27.3.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v27.3.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v27.3.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v27.3.0/js/lib/danoni_constants.js) 
 
 ## v27.2.0 ([2022-03-27](https://github.com/cwtickle/danoniplus/releases/tag/v27.2.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v27.2.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v27.2.0...master#files_bucket) 
