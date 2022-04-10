@@ -12,7 +12,7 @@
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.5.14...v19.5.15#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.15.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.15.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.5.15/js/danoni_main.js)
 
-## v19.5.14 ([2021-10-27](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.14))
+## v19.5.14 ([2022-02-16](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.14))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v19.5.14/support/v19?style=social)](https://github.com/cwtickle/danoniplus/compare/v19.5.14...support/v19#files_bucket) 
 - 🛠️ npm環境用にディレクトリ構成を見直し ( PR [#1228](https://github.com/cwtickle/danoniplus/pull/1228) )
 
