@@ -6,9 +6,9 @@
 
 ## v27.3.0 ([2022-04-10](https://github.com/cwtickle/danoniplus/releases/tag/v27.3.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v27.3.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v27.3.0...master#files_bucket) 
-- ⭐ タイトル画面表示前にカスタム関数を挿入できるよう変更 ( PR [#1278](https://github.com/cwtickle/danoniplus/pull/1278)
+- ⭐ タイトル画面表示前にカスタム関数を挿入できるよう変更 ( PR [#1278](https://github.com/cwtickle/danoniplus/pull/1278) )
     - Changed to allow custom functions to be inserted before the title screen is displayed.
-- 🛠️ ラベル・ボタンの座標・サイズ設定をdanoni_constants.jsへ移動 ( PR [#1275](https://github.com/cwtickle/danoniplus/pull/1275), [#1276]((https://github.com/cwtickle/danoniplus/pull/1276) )
+- 🛠️ ラベル・ボタンの座標・サイズ設定をdanoni_constants.jsへ移動 ( PR [#1275](https://github.com/cwtickle/danoniplus/pull/1275), [#1276](https://github.com/cwtickle/danoniplus/pull/1276) )
     - Move label and button coordinate and size settings to *danoni_constants.js*.
 - 🛠️ キーコンフィグ、結果画面周りのコードを整理 ( PR [#1274](https://github.com/cwtickle/danoniplus/pull/1274) )
     - Organize source code around key configurations and results screens.
