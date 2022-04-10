@@ -8,9 +8,10 @@
 - キー別に**ウィンドウ横幅・配置を自動制御**する機能を実装
 - 作品別のカスタムファイル指定に対して共通設定を参照する機能を追加
 - ColorType:1～4に対して**矢印・フリーズアロー色を任意の色に変更**する機能を実装
+- タイトル画面表示前にカスタム関数を挿入できるよう変更
 
 ### 💡 Feature Updates
-- [**v27.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v27.2.0) / [**v27.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v27.1.0) / [v27.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.0.0)
+- [v27.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.3.0) / [**v27.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v27.2.0) / [**v27.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v27.1.0) / [v27.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.0.0)
 
 ### 📔 Documentation
 - [譜面の作成概要](HowtoMake)
