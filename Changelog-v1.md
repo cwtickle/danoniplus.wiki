@@ -1,7 +1,7 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes
 
 [**<- v2**](Changelog-v2) | **v1** | [**v0 ->**](Changelog-v0)  
-(**🔖 41 Releases**)
+(**🔖 [41 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av1)** )
 
 ## [Warning] 更新終了後の不具合情報
 - [更新を終了したバージョンの不具合情報#v1](DeprecatedVersionBugs#v1) を参照
