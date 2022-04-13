@@ -2,7 +2,7 @@
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
 [**<- v27**](Changelog-v27) | **v26** | [**v25 ->**](Changelog-v25)  
-(**🔖 [12 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av26) **)
+(**🔖 [12 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av26)** )
 
 ## v26.7.1 ([2022-04-10](https://github.com/cwtickle/danoniplus/releases/tag/v26.7.1))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.7.1/support/v26?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.7.1...support/v26#files_bucket) 
