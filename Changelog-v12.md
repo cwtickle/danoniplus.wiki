@@ -2,7 +2,7 @@
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
 [**<- v13**](Changelog-v13) | **v12** | [**v11 ->**](Changelog-v11)  
-(**🔖 [14 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av12)**)
+(**🔖 [14 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av12)** )
 
 ## [Warning] 更新終了後の不具合情報
 - [更新を終了したバージョンの不具合情報#v12](DeprecatedVersionBugs#v12) を参照
