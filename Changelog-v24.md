@@ -2,7 +2,16 @@
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
 [**<- v25**](Changelog-v25) | **v24** | [**v23 ->**](Changelog-v23)  
-(**🔖 [16 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av24)** )
+(**🔖 [17 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av24)** )
+
+## v24.6.7 ([2022-04-16](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.7))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.6.7/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.6.7...support/v24#files_bucket) 
+- 🛠️ 11ikeyの別パターンのアシスト設定に対応 ( PR [#1282](https://github.com/cwtickle/danoniplus/pull/1282) )
+    - Support for another pattern of 11ikey assist settings.
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.6.7)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.6.5...v24.6.7#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v24.6.7.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v24.6.7.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v24.6.7/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v24.6.7/js/lib/danoni_constants.js)
 
 ## v24.6.6 ([2022-04-10](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.6))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.6.6/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.6.6...support/v24#files_bucket) 
