@@ -10,7 +10,7 @@
     - Support for another pattern of 11ikey assist settings.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.6.7)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.6.5...v24.6.7#files_bucket)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.6.6...v24.6.7#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v24.6.7.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v24.6.7.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v24.6.7/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v24.6.7/js/lib/danoni_constants.js)
 
 ## v24.6.6 ([2022-04-10](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.6))
