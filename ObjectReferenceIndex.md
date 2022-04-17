@@ -167,7 +167,7 @@
     - getStrWidth (_str, _fontsize, _font)
 
 #### ラベル・ボタン・オブジェクトの作成
-- createDiv (_id, _x, _y, _width, _height)
+- createDiv (_id, _x, _y, _width, _height, _classes)
 - setUserSelect (_style, _value)
 - [**createDivCss2Label** (_id, {x, y, w, h, siz, align, ...rest}, ..._classes)](fnc-c0002-createDivCss2Label) [:pencil:](fnc-c0002-createDivCss2Label/_edit)
 - createDescDiv (_id, _str, _altId)
