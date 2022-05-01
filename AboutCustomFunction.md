@@ -27,7 +27,8 @@ ver25.3.0より導入され、既存の関数もここで定義される形式�
 
 |プロパティ名|内容|従来関数|
 |----|----|----|
-|title|タイトル画面（初期）|customTitleInit|
+|preTitle|タイトル画面（初期）表示前|-|
+|title|タイトル画面（初期）表示後|customTitleInit|
 |titleEnterFrame|タイトル画面（フレーム毎）|customTitleInitEnterFrame|
 |option|主要設定画面（初期）|customOptionInit|
 |difficulty|主要設定画面（難易度選択時）|customSetDifficulty|
@@ -65,3 +66,9 @@ ver25.3.0より導入され、既存の関数もここで定義される形式�
 |main|プレイ画面（初期）|skinMainInit|
 |result|結果画面（初期）|skinResultInit|
 
+## 更新履歴
+
+|Version|変更内容|
+|----|----|
+|[v26.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1)|・タイトル画面表示前にカスタム関数を挿入できるよう変更<br>　(g_customJsObj.preTitle)|
+|[v25.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.3.0)|・カスタム関数の定義見直し|
