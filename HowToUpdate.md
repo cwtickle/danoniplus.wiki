@@ -54,16 +54,16 @@ npm update danoniplus@26.1.2
 ```
 
 ## 注意点
-「danoni_custom.js」「danoni_custom2.js」「danoni_setting.js」は  
+- 「danoni_custom.js」「danoni_custom2.js」「danoni_setting.js」は  
 利用者がカスタム可能なフォーマットファイルです。  
 通常特別な記載がない限り、入れ替えの必要はありません。  
 カスタムしている場合、個別に設定しているソースが上書きされてしまうため注意が必要です。 
 
-Release上は名前を「danoni_XXXX-template.js」としています。  
+- Release上は名前を「danoni_XXXX-template.js」としています。  
 お手持ちのファイルと比較し、変更部分を確認した上で追加が必要であれば、対応してください。  
 （基本はオプションがほとんどであり、追加しなくても良いような変更をしています）
 
-「danoni_setting.js」の場合、[共通設定ファイル仕様](dos_setting)をご覧ください。
+- 「danoni_setting.js」の場合、[共通設定ファイル仕様](dos_setting)をご覧ください。
 
 
 ## Release上に表記される記号について
