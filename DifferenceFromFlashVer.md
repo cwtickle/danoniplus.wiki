@@ -67,8 +67,8 @@
 |difStep<br>(difDataの旧形式。キー数)|:x:<br>(変換ツールあり)|:heavy_check_mark:|:heavy_minus_sign:|
 |difName<br>(difDataの旧形式。譜面名)|:x:<br>(変換ツールあり)|:heavy_check_mark:|:heavy_minus_sign:|
 |speedlock<br>(difDataの旧形式。初期速度)|:x:<br>(変換ツールあり)|:heavy_check_mark:|:heavy_minus_sign:|
-|setColor<br>(矢印色設定)|:heavy_check_mark:<br>(グラデーション指定可)|:heavy_check_mark:<br>(グラデーション指定不可)|:heavy_minus_sign:|
-|frzColor<br>(フリーズアロー色設定)|:heavy_check_mark:<br>(複数パターン可、グラデーション指定可)|:heavy_check_mark:<br>(1種類のみ, グラデーション指定不可)|:heavy_minus_sign:|
+|setColor<br>(矢印色設定)|:heavy_check_mark:<br>(譜面別指定、グラデーション指定可)|:warning:<br>(全譜面共通、グラデーション指定不可)|:heavy_minus_sign:|
+|frzColor<br>(フリーズアロー色設定)|:heavy_check_mark:<br>(譜面別指定、複数パターン可、グラデーション指定可)|:warning:<br>(1種類のみ, グラデーション指定不可)|:heavy_minus_sign:|
 |startFrame<br>(楽曲フェードイン開始フレーム)|:heavy_check_mark:<br>(譜面毎に設定可)|:heavy_check_mark:<br>(全譜面共通)|:heavy_minus_sign:|
 |fadeFrame<br>(楽曲フェードアウト開始フレーム)|:heavy_check_mark:|:x:|:heavy_minus_sign:|
 |endFrame<br>(楽曲終了フレーム)|:heavy_check_mark:|:x:|:heavy_minus_sign:|
@@ -157,7 +157,7 @@
 |----|----|----|----|
 |代替キー|:heavy_check_mark:<br>(設定で拡張可)|:heavy_check_mark:<br>(設定で拡張不可)|:x:|
 |キーコンフィグパターン|:heavy_check_mark:<br>(設定で拡張可)|:heavy_check_mark:<br>(設定で拡張不可)|:x:|
-|別キーモード|:heavy_check_mark:|:x:|:x:|
+|[別キーモード](AnotherKeysMode)|:heavy_check_mark:|:x:|:x:|
 
 ## オプション
 
