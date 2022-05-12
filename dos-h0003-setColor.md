@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- difData](dos-h0002-difData) | **setColor** | [frzColor ->](dos-h0004-frzColor) |
+
 ## setColor (*)
 
 ### 使い方
