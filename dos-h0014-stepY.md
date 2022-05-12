@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- musicFolder](dos-h0013-musicFolder) | **stepY** | [stepY ->](dos-h0015-minSpeed) |
+| [<- musicFolder](dos-h0013-musicFolder) | **stepY** | [minSpeed ->](dos-h0015-minSpeed) |
 
 ## stepY
 
