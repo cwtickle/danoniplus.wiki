@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- minSpeed](dos-h0015-minSpeed) | **maxSpeed** | [tuning ->](dos-h0017-tuning) |
+
 ## maxSpeed
 [Ver5.x以降]
 
