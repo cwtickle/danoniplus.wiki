@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- musicNo](dos-h0012-musicNo) | **musicFolder** | [stepY ->](dos-h0014-stepY) |
+
 ## musicFolder
 
 ### 使い方
