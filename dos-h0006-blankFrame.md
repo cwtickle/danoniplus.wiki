@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- startFrame](dos-h0005-startFrame) | **blankFrame** | [endFrame ->](dos-h0007-endFrame) |
+
 ## blankFrame
 
 ### 使い方
