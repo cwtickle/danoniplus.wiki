@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- finishView](dos-h0023-finishView) | **transKeyUse** | [customTitleUse ->](dos-h0025-customTitleUse) |
+
 ## transKeyUse
 [ver4.8以降]
 
