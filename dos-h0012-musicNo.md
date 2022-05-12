@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- musicUrl](dos-h0011-musicUrl) | **musicNo** | [musicFolder ->](dos-h0013-musicFolder) |
+
 ## musicNo
 [ver4.x以降]
 
