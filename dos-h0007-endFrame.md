@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- blankFrame](dos-h0006-blankFrame) | **endFrame** | [fadeFrame ->](dos-h0008-fadeFrame) |
+
 ## endFrame
 
 ### 使い方
