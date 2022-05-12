@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- maxSpeed](dos-h0016-maxSpeed) | **tuning** | [hashTag ->](dos-h0018-hashTag) |
+
 ## tuning
 
 ### 使い方
