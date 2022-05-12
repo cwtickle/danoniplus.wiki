@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- endFrame](dos-h0009-adjustment) | **playbackRate** | [musicUrl ->](dos-h0011-musicUrl) |
+
 ## playbackRate
 [ver2.x以降]
 
