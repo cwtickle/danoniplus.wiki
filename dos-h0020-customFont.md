@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- customjs](dos-h0019-customjs) | **customFont** | [preloadImages ->](dos-h0021-preloadImages) |
+
 ## customFont
 
 ### 使い方
