@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- gaugeX](dos-h0022-gaugeX) | **finishView** | [transKeyUse ->](dos-h0024-transKeyUse) |
+
 ## finishView
 
 ### 使い方
