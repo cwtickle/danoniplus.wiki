@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- tuning](dos-h0017-tuning) | **hashTag** | [customjs ->](dos-h0019-customjs) |
+
 ## hashTag
 
 ### 使い方
