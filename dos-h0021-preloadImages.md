@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- customFont](dos-h0020-customFont) | **preloadImages** | [gaugeX ->](dos-h0022-gaugeX) |
+
 ## preloadImages
 
 ### 使い方
