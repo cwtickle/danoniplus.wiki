@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- musicTitle](dos-h0001-musicTitle) | **difData** | [setColor ->](dos-h0003-setColor) |
+
 ## difData (*)
 
 ### 使い方
