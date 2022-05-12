@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- preloadImages](dos-h0021-preloadImages) | **gaugeX** | [finishView ->](dos-h0023-finishView) |
+
 ## gaugeNormal / gaugeEasy / gaugeHard<br>(ノルマ制ゲージ)
 
 ### 使い方
