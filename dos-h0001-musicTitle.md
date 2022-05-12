@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| **musicTitle** | [difData ->](dos-h0002-difData) |
+
 ## musicTitle (*)
 
 ### 使い方
