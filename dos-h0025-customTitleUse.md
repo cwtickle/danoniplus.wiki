@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- transKeyUse](dos-h0024-transKeyUse) | **customTitleUse** | [customTitleArrowUse ->](dos-h0026-customTitleArrowUse) |
+
 ## customTitleUse
 [ver2.x以降]
 
