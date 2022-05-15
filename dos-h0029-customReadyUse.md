@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- customBackMainUse](dos-h0028-customBackMainUse) | **customReadyUse** | [titlesize ->](dos-h0030-titlesize)|
+| [<- customBackMainUse](dos-h0028-customBackMainUse) | **customReadyUse** | [titlesize ->](dos-h0030-titlesize) |
 
 ## customReadyUse
 [ver2.x以降]
