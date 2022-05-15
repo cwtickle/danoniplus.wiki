@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- customTitleUse](dos-h0025-customTitleUse) | **customTitleArrowUse** | [customBackUse ->](dos-h0027-customBackUse) |
+
 ## customTitleArrowUse
 [ver2.x以降]
 
