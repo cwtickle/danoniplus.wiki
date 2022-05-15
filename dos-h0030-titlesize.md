@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- customReadyUse](dos-h0029-customReadyUse) | **titlesize** | [titlefont ->](dos-h0031-titlefont|
+| [<- customReadyUse](dos-h0029-customReadyUse) | **titlesize** | [titlefont ->](dos-h0031-titlefont) |
 
 ## titlesize
 [ver2.x以降]
