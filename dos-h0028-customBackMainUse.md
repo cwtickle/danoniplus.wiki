@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- customBackUse](dos-h0027-customBackUse) | **customBackMainUse** | [customReadyUse ->](dos-h0029-customReadyUse) |
+
 ## customBackMainUse
 [ver2.x以降]
 
