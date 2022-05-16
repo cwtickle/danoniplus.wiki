@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- titlefont](dos-h0031-titlefont) | **titlegrd / titlearrowgrd** | [titlepos ->](dos-h0033-titlepos) |
+
 ## titlegrd / titlearrowgrd
 
 ### 使い方

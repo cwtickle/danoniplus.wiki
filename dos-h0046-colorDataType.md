@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- maxLifeVal](dos-h0045-maxLifeVal) | **colorDataType** | [colorCdPaddingUse ->](dos-h0047-colorCdPaddingUse) |
+
 ## colorDataType
 
 ### 使い方

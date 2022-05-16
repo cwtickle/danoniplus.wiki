@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- stepYR](dos-h0049-stepYR) | **makerView** | [difSelectorUse ->](dos-h0051-difSelectorUse) |
+
 ## makerView
 
 ### 使い方

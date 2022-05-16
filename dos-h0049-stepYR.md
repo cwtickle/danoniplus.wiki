@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- resultMotionSet](dos-h0048-resultMotionSet) | **stepYR** | [makerView ->](dos-h0050-makerView) |
+
 ## stepYR
 
 ### 使い方

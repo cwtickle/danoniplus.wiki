@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- frzStartjdgUse](dos-h0038-frzAttempt) | **keyRetry** | [keyTitleBack ->](dos-h0040-keyTitleBack) |
+
 ## keyRetry
 ### 使い方
 ```

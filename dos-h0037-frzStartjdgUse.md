@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- settingUse](dos-h0036-releaseDate) | **frzStartjdgUse** | [frzAttempt ->](dos-h0038-frzAttempt) |
+
 ## frzStartjdgUse
 ### 使い方
 ```

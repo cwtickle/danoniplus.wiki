@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- titlelineheight](dos-h0034-titlelineheight) | **settingUse** | [releaseDate ->](dos-h0036-releaseDate) |
+
 ## motionUse / scrollUse / shuffleUse / autoPlayUse / gaugeUse / appearanceUse
 
 ### 使い方

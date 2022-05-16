@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- colorCdPaddingUse](dos-h0047-colorCdPaddingUse) | **resultMotionSet** | [stepYR ->](dos-h0049-stepYR) |
+
 ## resultMotionSet
 
 ### 使い方

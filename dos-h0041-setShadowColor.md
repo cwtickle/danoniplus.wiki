@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- keyTitleBack](dos-h0040-keyTitleBack) | **setShadowColor** | [dummyId ->](dos-h0042-dummyId) |
+
 ## setShadowColor
 ### 使い方
 ```

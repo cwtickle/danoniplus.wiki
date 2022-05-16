@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- setShadowColor](dos-h0041-setShadowColor) | **dummyId** | [masktitleButton ->](dos-h0043-masktitleButton) |
+
 ## dummyId
 
 ### 使い方

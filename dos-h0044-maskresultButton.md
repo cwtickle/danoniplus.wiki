@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- masktitleButton](dos-h0043-masktitleButton) | **maskresultButton** | [maxLifeVal ->](dos-h0045-maxLifeVal) |
+
 ## maskresultButton
 
 ### 使い方

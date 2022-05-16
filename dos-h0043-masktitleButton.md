@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- dummyId](dos-h0042-dummyId) | **masktitleButton** | [maskresultButton ->](dos-h0044-maskresultButton) |
+
 ## masktitleButton
 
 ### 使い方
