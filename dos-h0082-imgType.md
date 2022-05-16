@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- baseBright](dos-h0081-baseBright) | **imgType** | [customCreditWidth ->](dos-h0083-customCreditWidth) |
+| [<- settingType](dos-h0056-settingType) | **imgType** | [baseBright ->](dos-h0081-baseBright) |
 
 ## imgType
 

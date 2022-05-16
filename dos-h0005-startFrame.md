@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- frzColor](dos-h0004-frzColor) | **startFrame** | [blankFrame ->](dos-h0006-blankFrame) |
+| [<- dummyId](dos-h0042-dummyId) | **startFrame** | [blankFrame ->](dos-h0006-blankFrame) |
 
 ## startFrame
 

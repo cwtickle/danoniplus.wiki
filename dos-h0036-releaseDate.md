@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- settingUse](dos-h0035-settingUse) | **releaseDate** | [frzStartjdgUse ->](dos-h0037-frzStartjdgUse) |
+| [<- hashTag](dos-h0018-hashTag) | **releaseDate** |
 
 ## releaseDate
 [ver2.x以降]

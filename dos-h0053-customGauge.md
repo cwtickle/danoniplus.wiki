@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- readyDelayFrame](dos-h0052-readyDelayFrame) | **customGauge** | [skinType ->](dos-h0054-skinType) |
+| [<- customFont](dos-h0020-customFont) | **customGauge** | [gaugeX ->](dos-h0022-gaugeX) |
 
 ## customGauge
 ### 使い方

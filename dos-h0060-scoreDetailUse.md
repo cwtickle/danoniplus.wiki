@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- bottomWordSet](dos-h0059-bottomWordSet) | **scoreDetailUse** | [defaultColorgrd ->](dos-h0061-defaultColorgrd) |
+| [<- difSelectorUse](dos-h0051-difSelectorUse) | **scoreDetailUse** | [settingUse ->](dos-h0035-settingUse) |
 
 ## scoreDetailUse
 

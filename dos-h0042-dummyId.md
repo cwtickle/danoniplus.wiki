@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- setShadowColor](dos-h0041-setShadowColor) | **dummyId** | [masktitleButton ->](dos-h0043-masktitleButton) |
+| [<- musicFolder](dos-h0013-musicFolder) | **dummyId** | [startFrame ->](dos-h0005-startFrame) |
 
 ## dummyId
 

@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- endFrame](dos-h0009-adjustment) | **playbackRate** | [musicUrl ->](dos-h0011-musicUrl) |
+| [<- endFrame](dos-h0009-adjustment) | **playbackRate** | [unStockCategory ->](dos-h0084-unStockCategory) |
 
 ## playbackRate
 [ver2.x以降]

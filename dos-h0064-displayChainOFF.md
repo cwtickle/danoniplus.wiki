@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- defaultFrzColorUse](dos-h0063-defaultFrzColorUse) | **displayChainOFF** | [jdgPosReset ->](dos-h0065-jdgPosReset) |
+| [<- displayUse](dos-h0057-displayUse) | **displayChainOFF** | [transKeyUse ->](dos-h0024-transKeyUse) |
 
 ## displayChainOFF<br>(stepZone, judgment, fastSlow, lifeGauge, score, musicInfo, filterLine, speed, color, lyrics, background, arrowEffect, special)
 

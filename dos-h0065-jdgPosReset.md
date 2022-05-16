@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- displayChainOFF](dos-h0064-displayChainOFF) | **jdgPosReset** | [commentVal ->](dos-h0066-commentVal) |
+| [<- jdgY](dos-h0058-jdgY) | **jdgPosReset** | [bottomWordSet ->](dos-h0059-bottomWordSet) |
 
 ## jdgPosReset
 

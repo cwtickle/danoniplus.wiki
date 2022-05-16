@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- titleanimationclass](dos-h0079-titleanimationclass) | **readyHtml** | [baseBright ->](dos-h0081-baseBright) |
+| [<- readyColor](dos-h0075-readyColor) | **readyHtml** | [finishView ->](dos-h0023-finishView) |
 
 ## readyHtml
 ### 使い方

@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- musicNo](dos-h0012-musicNo) | **musicFolder** | [stepY ->](dos-h0014-stepY) |
+| [<- musicNo](dos-h0012-musicNo) | **musicFolder** | [dummyId ->](dos-h0042-dummyId) |
 
 ## musicFolder
 

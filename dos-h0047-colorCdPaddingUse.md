@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- colorDataType](dos-h0046-colorDataType) | **colorCdPaddingUse** | [resultMotionSet ->](dos-h0048-resultMotionSet) |
+| [<- colorDataType](dos-h0046-colorDataType) | **colorCdPaddingUse** | [setColor ->](dos-h0003-setColor) |
 
 ## colorCdPaddingUse
 

@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- difSelectorUse](dos-h0051-difSelectorUse) | **readyDelayFrame** | [customGauge ->](dos-h0053-customGauge) |
+| [<- frzAttempt](dos-h0038-frzAttempt) | **readyDelayFrame** | [readyAnimationFrame ->](dos-h0073-readyAnimationFrame) |
 
 ## readyDelayFrame
 ### 使い方

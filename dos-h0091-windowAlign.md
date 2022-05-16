@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- windowWidth](dos-h0090-windowWidth) | **windowAlign** |
+| [<- windowWidth](dos-h0090-windowWidth) | **windowAlign** | [tuning -> ](dos-h0017-tuning) | 
 
 ## windowAlign
 ### 使い方

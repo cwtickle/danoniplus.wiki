@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- imgType](dos-h0082-imgType) | **customCreditWidth** | [unStockCategory ->](dos-h0084-unStockCategory) |
+| [<- playingWidth](dos-h0071-playingWidth) | **customCreditWidth** | [stepY ->](dos-h0014-stepY) |
 
 ## customCreditWidth
 

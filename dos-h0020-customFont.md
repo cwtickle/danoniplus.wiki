@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- customjs](dos-h0019-customjs) | **customFont** | [preloadImages ->](dos-h0021-preloadImages) |
+| [<- transKeyUse](dos-h0024-transKeyUse) | **customFont** | [customGauge ->](dos-h0053-customGauge) |
 
 ## customFont
 

@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- readyColor](dos-h0075-readyColor) | **resultDelayFrame** | [titleanimation ->](dos-h0077-titleanimation) |
+| [<- masktitleButton](dos-h0043-masktitleButton) | **resultDelayFrame** | [maskresultButton ->](dos-h0044-maskresultButton) |
 
 ## resultDelayFrame
 ### 使い方

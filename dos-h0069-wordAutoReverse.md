@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- commentExternal](dos-h0068-commentExternal) | **wordAutoReverse** | [playingX ->](dos-h0070-playingX) |
+| [<- bottomWordSet](dos-h0059-bottomWordSet) | **wordAutoReverse** | [maxLifeVal ->](dos-h0045-maxLifeVal) |
 
 ## wordAutoReverse
 

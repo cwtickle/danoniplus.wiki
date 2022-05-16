@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- customGauge](dos-h0053-customGauge) | **skinType** | [autoPreload ->](dos-h0055-autoPreload) |
+| [<- autoPreload](dos-h0055-autoPreload) | **skinType** | [settingType ->](dos-h0056-settingType) |
 
 ## skinType
 ### 使い方

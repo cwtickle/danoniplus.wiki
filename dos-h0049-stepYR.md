@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- resultMotionSet](dos-h0048-resultMotionSet) | **stepYR** | [makerView ->](dos-h0050-makerView) |
+| [<- stepY](dos-h0014-stepY) | **stepYR** | [jdgY ->](dos-h0058-jdgY) |
 
 ## stepYR
 

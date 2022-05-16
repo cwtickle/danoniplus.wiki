@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- autoPreload](dos-h0055-autoPreload) | **settingType** | [displayUse ->](dos-h0057-displayUse) |
+| [<- skinType](dos-h0054-skinType) | **settingType** | [imgType ->](dos-h0082-imgType) |
 
 ## settingType
 ### 使い方

@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- titleanimation](dos-h0077-titleanimation) | **customTitleAnimationUse** | [titleanimationclass ->](dos-h0079-titleanimationclass) |
+| [<- customTitleArrowUse](dos-h0026-customTitleArrowUse) | **customTitleAnimationUse** | [customBackUse ->](dos-h0027-customBackUse) |
 
 ## customTitleAnimationUse
 

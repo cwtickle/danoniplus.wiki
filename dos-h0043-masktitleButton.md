@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- dummyId](dos-h0042-dummyId) | **masktitleButton** | [maskresultButton ->](dos-h0044-maskresultButton) |
+| [<- commentExternal](dos-h0068-commentExternal) | **masktitleButton** | [resultDelayFrame ->](dos-h0076-resultDelayFrame) |
 
 ## masktitleButton
 

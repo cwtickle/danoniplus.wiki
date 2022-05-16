@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- readyHtml](dos-h0080-readyHtml) | **baseBright** | [imgType ->](dos-h0082-imgType) |
+| [<- imgType](dos-h0082-imgType) | **baseBright** | [syncBackPath ->](dos-h0087-syncBackPath) |
 
 ## baseBright
 ### 使い方

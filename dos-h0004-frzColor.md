@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- setColor](dos-h0003-setColor) | **frzColor** | [startFrame ->](dos-h0005-startFrame) |
+| [<- setColor](dos-h0003-setColor) | **frzColor** | [setShadowColor ->](dos-h0041-setShadowColor) |
 
 ## frzColor (*)
 

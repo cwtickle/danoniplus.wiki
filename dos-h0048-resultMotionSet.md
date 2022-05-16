@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- colorCdPaddingUse](dos-h0047-colorCdPaddingUse) | **resultMotionSet** | [stepYR ->](dos-h0049-stepYR) |
+| [<- maskresultButton](dos-h0044-maskresultButton) | **resultMotionSet** | [resultFormat ->](dos-h0072-resultFormat) |
 
 ## resultMotionSet
 

@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- playbackRate](dos-h0010-playbackRate) | **musicUrl** | [musicNo ->](dos-h0012-musicNo) |
+| [<- difData](dos-h0002-difData) | **musicUrl** | [musicNo ->](dos-h0012-musicNo) |
 
 ## musicUrl (*)
 

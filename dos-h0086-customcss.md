@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- stockForceDel](dos-h0085-stockForceDel) | **customcss** | [syncBackPath ->](dos-h0087-syncBackPath) |
+| [<- customjs](dos-h0019-customjs) | **customcss** | [preloadImages ->](dos-h0021-preloadImages) |
 
 ## customcss
 

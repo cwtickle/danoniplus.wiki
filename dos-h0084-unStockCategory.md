@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- customCreditWidth](dos-h0083-customCreditWidth) | **unStockCategory** | [stockForceDel ->](dos-h0085-stockForceDel) |
+| [<- playbackRate](dos-h0010-playbackRate) | **unStockCategory** | [stockForceDel ->](dos-h0085-stockForceDel) |
 
 ## unStockCategory
 

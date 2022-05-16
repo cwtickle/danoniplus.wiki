@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- hashTag](dos-h0018-hashTag) | **customjs** | [customFont ->](dos-h0020-customFont) |
+| [<- resultFormat](dos-h0072-resultFormat) | **customjs** | [customcss ->](dos-h0086-customcss) |
 
 ## customjs
 

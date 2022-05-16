@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- customFont](dos-h0020-customFont) | **preloadImages** | [gaugeX ->](dos-h0022-gaugeX) |
+| [<- customcss](dos-h0086-customcss) | **preloadImages** | [autoPreload ->](dos-h0055-autoPreload) |
 
 ## preloadImages
 

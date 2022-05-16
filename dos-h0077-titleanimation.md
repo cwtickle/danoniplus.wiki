@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- resultDelayFrame](dos-h0076-resultDelayFrame) | **titleanimation** | [customTitleAnimationUse ->](dos-h0078-customTitleAnimationUse) |
+| [<- titlelineheight](dos-h0034-titlelineheight) | **titleanimation** | [titleanimationclass ->](dos-h0079-titleanimationclass) |
 
 ## titleanimation
 ### 使い方

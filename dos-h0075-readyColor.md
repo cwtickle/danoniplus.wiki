@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- readyAnimationName](dos-h0074-readyAnimationName) | **readyColor** | [resultDelayFrame ->](dos-h0076-resultDelayFrame) |
+| [<- readyAnimationName](dos-h0074-readyAnimationName) | **readyColor** | [readyHtml ->](dos-h0080-readyHtml) |
 
 ## readyColor
 ### 使い方

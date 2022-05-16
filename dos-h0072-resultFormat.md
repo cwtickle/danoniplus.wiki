@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- playingWidth](dos-h0071-playingWidth) | **resultFormat** | [readyAnimationFrame ->](dos-h0073-readyAnimationFrame) |
+| [<- resultMotionSet](dos-h0048-resultMotionSet) | **resultFormat** | [customjs ->](dos-h0019-customjs) |
 
 ## resultFormat
 

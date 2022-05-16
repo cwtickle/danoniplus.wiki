@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- commentAutoBr](dos-h0067-commentAutoBr) | **commentExternal** | [wordAutoReverse ->](dos-h0069-wordAutoReverse) |
+| [<- commentAutoBr](dos-h0067-commentAutoBr) | **commentExternal** | [masktitleButton ->](dos-h0043-masktitleButton) |
 
 ## commentExternal
 

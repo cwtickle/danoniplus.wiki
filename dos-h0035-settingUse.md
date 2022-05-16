@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- titlelineheight](dos-h0034-titlelineheight) | **settingUse** | [releaseDate ->](dos-h0036-releaseDate) |
+| [<- scoreDetailUse](dos-h0060-scoreDetailUse) | **settingUse** | [displayUse ->](dos-h0057-displayUse) |
 
 ## motionUse / scrollUse / shuffleUse / autoPlayUse / gaugeUse / appearanceUse
 

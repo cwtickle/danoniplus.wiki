@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- minSpeed](dos-h0015-minSpeed) | **maxSpeed** | [tuning ->](dos-h0017-tuning) |
+| [<- minSpeed](dos-h0015-minSpeed) | **maxSpeed** | [difSelectorUse ->](dos-h0051-difSelectorUse) |
 
 ## maxSpeed
 [Ver5.x以降]

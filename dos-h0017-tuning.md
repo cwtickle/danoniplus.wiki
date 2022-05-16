@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- maxSpeed](dos-h0016-maxSpeed) | **tuning** | [hashTag ->](dos-h0018-hashTag) |
+| [<- windowAlign](dos-h0091-windowAlign) | **tuning** | [makerView ->](dos-h0050-makerView) |
 
 ## tuning
 

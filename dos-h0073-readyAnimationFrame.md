@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- resultFormat](dos-h0072-resultFormat) | **readyAnimationFrame** | [readyAnimationName ->](dos-h0074-readyAnimationName) |
+| [<- readyDelayFrame](dos-h0052-readyDelayFrame) | **readyAnimationFrame** | [readyAnimationName ->](dos-h0074-readyAnimationName) |
 
 ## readyAnimationFrame
 ### 使い方

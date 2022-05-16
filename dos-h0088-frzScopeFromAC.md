@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- syncBackPath](dos-h0087-syncBackPath) | **frzScopeFromAC** | [autoSpread ->](dos-h0089-autoSpread) |
+| [<- defaultFrzColorUse](dos-h0063-defaultFrzColorUse) | **frzScopeFromAC** | [playingX ->](dos-h0070-playingX) |
 
 ## frzScopeFromAC
 

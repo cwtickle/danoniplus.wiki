@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- stepYR](dos-h0049-stepYR) | **makerView** | [difSelectorUse ->](dos-h0051-difSelectorUse) |
+| [<- tuning](dos-h0017-tuning) | **makerView** | [hashTag ->](dos-h0018-hashTag) |
 
 ## makerView
 

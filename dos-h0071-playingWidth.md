@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- playingX](dos-h0070-playingX) | **playingWidth** | [resultFormat ->](dos-h0072-resultFormat) |
+| [<- playingX](dos-h0070-playingX) | **playingWidth** | [customCreditWidth ->](dos-h0083-customCreditWidth) |
 
 ## playingWidth
 

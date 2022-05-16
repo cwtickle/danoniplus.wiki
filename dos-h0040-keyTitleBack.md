@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- keyRetry](dos-h0039-keyRetry) | **keyTitleBack** | [setShadowColor ->](dos-h0041-setShadowColor) |
+| [<- keyRetry](dos-h0039-keyRetry) | **keyTitleBack** | [commentVal ->](dos-h0066-commentVal) |
 
 ## keyTitleBack
 ### 使い方

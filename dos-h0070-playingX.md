@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- wordAutoReverse](dos-h0069-wordAutoReverse) | **playingX** | [playingWidth ->](dos-h0071-playingWidth) |
+| [<- frzScopeFromAC](dos-h0088-frzScopeFromAC) | **playingX** | [playingWidth ->](dos-h0071-playingWidth) |
 
 ## playingX
 

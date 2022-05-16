@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- masktitleButton](dos-h0043-masktitleButton) | **maskresultButton** | [maxLifeVal ->](dos-h0045-maxLifeVal) |
+| [<- masktitleButton](dos-h0076-resultDelayFrame) | **maskresultButton** | [resultMotionSet ->](dos-h0048-resultMotionSet) |
 
 ## maskresultButton
 

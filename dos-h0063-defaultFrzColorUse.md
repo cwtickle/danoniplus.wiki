@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- frzShadowColor](dos-h0062-frzShadowColor) | **defaultFrzColorUse** | [displayChainOFF ->](dos-h0064-displayChainOFF) |
+| [<- defaultColorgrd](dos-h0061-defaultColorgrd) | **defaultFrzColorUse** | [frzScopeFromAC ->](dos-h0088-frzScopeFromAC) |
 
 ## defaultFrzColorUse
 

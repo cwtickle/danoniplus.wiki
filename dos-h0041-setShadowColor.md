@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- keyTitleBack](dos-h0040-keyTitleBack) | **setShadowColor** | [dummyId ->](dos-h0042-dummyId) |
+| [<- frzColor](dos-h0004-frzColor) | **setShadowColor** | [frzShadowColor ->](dos-h0062-frzShadowColor) |
 
 ## setShadowColor
 ### 使い方

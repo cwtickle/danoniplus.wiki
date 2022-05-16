@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- maxLifeVal](dos-h0045-maxLifeVal) | **colorDataType** | [colorCdPaddingUse ->](dos-h0047-colorCdPaddingUse) |
+| [<- gaugeX](dos-h0022-gaugeX) | **colorDataType** | [colorCdPaddingUse ->](dos-h0047-colorCdPaddingUse) |
 
 ## colorDataType
 

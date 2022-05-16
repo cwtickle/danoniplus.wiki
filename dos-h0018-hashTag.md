@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- tuning](dos-h0017-tuning) | **hashTag** | [customjs ->](dos-h0019-customjs) |
+| [<- makerView](dos-h0050-makerView) | **hashTag** | [releaseDate ->](dos-h0036-releaseDate) |
 
 ## hashTag
 

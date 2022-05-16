@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- gaugeX](dos-h0022-gaugeX) | **finishView** | [transKeyUse ->](dos-h0024-transKeyUse) |
+| [<- readyHtml](dos-h0080-readyHtml) | **finishView** | [keyRetry ->](dos-h0039-keyRetry) |
 
 ## finishView
 

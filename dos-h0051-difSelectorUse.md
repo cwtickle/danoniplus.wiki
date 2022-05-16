@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- makerView](dos-h0050-makerView) | **difSelectorUse** | [readyDelayFrame ->](dos-h0052-readyDelayFrame) |
+| [<- maxSpeed](dos-h0016-maxSpeed) | **difSelectorUse** | [scoreDetailUse ->](dos-h0060-scoreDetailUse) |
 
 ## difSelectorUse
 
