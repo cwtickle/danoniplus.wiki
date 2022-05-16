@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- resultFormat](dos-h0072-resultFormat) | **readyAnimationFrame** | [readyAnimationName ->](dos-h0074-readyAnimationName) |
+
 ## readyAnimationFrame
 ### 使い方
 ```

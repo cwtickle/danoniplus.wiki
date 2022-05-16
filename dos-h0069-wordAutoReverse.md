@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- commentExternal](dos-h0068-commentExternal) | **wordAutoReverse** | [playingX ->](dos-h0070-playingX) |
+
 ## wordAutoReverse
 
 ### 使い方

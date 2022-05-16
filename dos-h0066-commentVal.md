@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- jdgPosReset](dos-h0065-jdgPosReset) | **commentVal** | [commentAutoBr ->](dos-h0067-commentAutoBr) |
+
 ## commentVal
 
 ### 使い方

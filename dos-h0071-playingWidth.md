@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- playingX](dos-h0070-playingX) | **playingWidth** | [resultFormat ->](dos-h0072-resultFormat) |
+
 ## playingWidth
 
 ### 使い方

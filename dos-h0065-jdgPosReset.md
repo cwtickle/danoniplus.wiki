@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- displayChainOFF](dos-h0064-displayChainOFF) | **jdgPosReset** | [commentVal ->](dos-h0066-commentVal) |
+
 ## jdgPosReset
 
 ### 使い方

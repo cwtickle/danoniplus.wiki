@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- jdgY](dos-h0058-jdgY) | **bottomWordSet** | [scoreDetailUse ->](dos-h0060-scoreDetailUse) |
+
 ## bottomWordSet
 
 ### 使い方

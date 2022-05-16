@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- difSelectorUse](dos-h0051-difSelectorUse) | **readyDelayFrame** | [customGauge ->](dos-h0053-customGauge) |
+
 ## readyDelayFrame
 ### 使い方
 ```

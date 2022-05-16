@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- skinType](dos-h0054-skinType) | **autoPreload** | [settingType ->](dos-h0056-settingType) |
+
 ## autoPreload
 ### 使い方
 ```

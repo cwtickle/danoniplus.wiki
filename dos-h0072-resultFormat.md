@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- playingWidth](dos-h0071-playingWidth) | **resultFormat** | [readyAnimationFrame ->](dos-h0073-readyAnimationFrame) |
+
 ## resultFormat
 
 ### 使い方

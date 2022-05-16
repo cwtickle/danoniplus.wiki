@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- readyAnimationName](dos-h0074-readyAnimationName) | **readyColor** | [resultDelayFrame ->](dos-h0076-resultDelayFrame) |
+
 ## readyColor
 ### 使い方
 ```

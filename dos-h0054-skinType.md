@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- customGauge](dos-h0053-customGauge) | **skinType** | [autoPreload ->](dos-h0055-autoPreload) |
+
 ## skinType
 ### 使い方
 ```

@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- displayUse](dos-h0057-displayUse) | **arrowJdgY / frzJdgY** | [bottomWordSet ->](dos-h0059-bottomWordSet) |
+
 ## arrowJdgY, frzJdgY
 
 ### 使い方

@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- scoreDetailUse](dos-h0060-scoreDetailUse) | **defaultColorgrd** | [frzShadowColor ->](dos-h0062-frzShadowColor) |
+
 ## defaultColorgrd
 
 ### 使い方

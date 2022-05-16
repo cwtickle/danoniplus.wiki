@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- readyDelayFrame](dos-h0052-readyDelayFrame) | **customGauge** | [skinType ->](dos-h0054-skinType) |
+
 ## customGauge
 ### 使い方
 ```

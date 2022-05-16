@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- bottomWordSet](dos-h0059-bottomWordSet) | **scoreDetailUse** | [defaultColorgrd ->](dos-h0061-defaultColorgrd) |
+
 ## scoreDetailUse
 
 ### 使い方
