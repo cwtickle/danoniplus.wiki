@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- stepY](dos-h0014-stepY) | **minSpeed** | [maxSpeed ->](dos-h0016-maxSpeed) |
+| [<- stockForceDel](dos-h0085-stockForceDel) | **minSpeed** | [maxSpeed ->](dos-h0016-maxSpeed) |
 
 ## minSpeed
 [Ver5.x以降]
