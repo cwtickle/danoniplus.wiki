@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- readyHtml](dos-h0080-readyHtml) | **baseBright** | [imgType ->](dos-h0082-imgType) |
+
 ## baseBright
 ### 使い方
 ```

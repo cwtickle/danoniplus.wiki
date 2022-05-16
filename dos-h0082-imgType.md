@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- baseBright](dos-h0081-baseBright) | **imgType** | [customCreditWidth ->](dos-h0083-customCreditWidth) |
+
 ## imgType
 
 ### 使い方

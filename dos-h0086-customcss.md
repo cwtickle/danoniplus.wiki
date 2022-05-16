@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- stockForceDel](dos-h0085-stockForceDel) | **customcss** | [syncBackPath ->](dos-h0087-syncBackPath) |
+
 ## customcss
 
 ### 使い方

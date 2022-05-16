@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- customTitleAnimationUse](dos-h0078-customTitleAnimationUse) | **titleanimationclass** | [readyHtml ->](dos-h0080-readyHtml) |
+
 ## titleanimationclass
 ### 使い方
 ```

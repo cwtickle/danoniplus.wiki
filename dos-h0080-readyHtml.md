@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- titleanimationclass](dos-h0079-titleanimationclass) | **readyHtml** | [baseBright ->](dos-h0081-baseBright) |
+
 ## readyHtml
 ### 使い方
 ```

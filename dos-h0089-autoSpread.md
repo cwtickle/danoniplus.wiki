@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- frzScopeFromAC](dos-h0088-frzScopeFromAC) | **autoSpread** | [windowWidth ->](dos-h0090-windowWidth) |
+
 ## autoSpread
 ### 使い方
 ```

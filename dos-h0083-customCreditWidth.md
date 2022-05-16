@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- imgType](dos-h0082-imgType) | **customCreditWidth** | [unStockCategory ->](dos-h0084-unStockCategory) |
+
 ## customCreditWidth
 
 ### 使い方

@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- windowWidth](dos-h0090-windowWidth) | **windowAlign** |
+
 ## windowAlign
 ### 使い方
 ```

@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- unStockCategory](dos-h0084-unStockCategory) | **stockForceDel** | [customcss ->](dos-h0086-customcss) |
+
 ## wordStockForceDel / backStockForceDel / maskStockForceDel
 
 ### 使い方

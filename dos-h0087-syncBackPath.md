@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- customcss](dos-h0086-customcss) | **syncBackPath** | [frzScopeFromAC ->](dos-h0088-frzScopeFromAC) |
+
 ## syncBackPath
 
 ### 使い方

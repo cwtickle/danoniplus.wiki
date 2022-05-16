@@ -1,4 +1,7 @@
-[← 譜面ヘッダー仕様に戻る](dos_header)
+[↑ 譜面ヘッダー仕様に戻る](dos_header)
+
+| [<- autoSpread](dos-h0089-autoSpread) | **windowWidth** | [windowAlign ->](dos-h0091-windowAlign) |
+
 ## windowWidth
 ### 使い方
 ```
