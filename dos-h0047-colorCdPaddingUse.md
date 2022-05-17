@@ -23,6 +23,9 @@
 ### 補足
 この設定は、旧FlashとJavaScriptで、カラーコードの補完方法が異なるため残しています。
 
+この設定による適用範囲は、譜面ヘッダー：setColor/frzColorのみです。  
+個別色変化(color_data), 全体色変化(acolor_data)には適用されません。
+
 ### 関連項目
 - [**setColor**](dos-h0003-setColor) (◆, ★) [:pencil:](dos-h0003-setColor/_edit) 矢印色
 - [**frzColor**](dos-h0004-frzColor) (◆, ★) [:pencil:](dos-h0004-frzColor/_edit) フリーズアロー色
