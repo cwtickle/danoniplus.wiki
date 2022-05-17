@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- dummyId](dos-h0042-dummyId) | **startFrame** | [blankFrame ->](dos-h0006-blankFrame) |
+| [<- dummyId](dos-h0042-dummyId) || **startFrame** | [blankFrame ->](dos-h0006-blankFrame) |
 
 ## startFrame
 
