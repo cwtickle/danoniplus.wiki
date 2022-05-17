@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- colorCdPaddingUse](dos-h0047-colorCdPaddingUse) | **setColor** | [frzColor ->](dos-h0004-frzColor) |
+| [<- colorCdPaddingUse](dos-h0047-colorCdPaddingUse) || **setColor** | [frzColor ->](dos-h0004-frzColor) |
 
 ## setColor
 
