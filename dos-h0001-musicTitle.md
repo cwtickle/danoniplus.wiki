@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| **musicTitle** | [difData ->](dos-h0002-difData) |
+| [<- releaseDate](dos-h0036-releaseDate) || **musicTitle** | [difData ->](dos-h0002-difData) |
 
 ## musicTitle (*)
 
