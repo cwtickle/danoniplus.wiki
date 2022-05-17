@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- hashTag](dos-h0018-hashTag) | **releaseDate** |
+| [<- hashTag](dos-h0018-hashTag) | **releaseDate** || [musicTitle ->](dos-h0001-musicTitle) |
 
 ## releaseDate
 [ver2.x以降]
