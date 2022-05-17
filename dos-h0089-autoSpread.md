@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- titleanimationclass](dos-h0079-titleanimationclass) | **autoSpread** | [windowWidth ->](dos-h0090-windowWidth) |
+| [<- titleanimationclass](dos-h0079-titleanimationclass) || **autoSpread** | [windowWidth ->](dos-h0090-windowWidth) |
 
 ## autoSpread
 ### 使い方
