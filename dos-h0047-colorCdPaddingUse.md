@@ -17,8 +17,11 @@
 
 |値|既定|内容|
 |----|----|----|
-|false|*|ゼロパディングしない|
-|true||ゼロパディングする|
+|false|*|ゼロパディングしない (JavaScript基準)|
+|true||ゼロパディングする (旧Flash基準)|
+
+### 補足
+この設定は、旧FlashとJavaScriptで、カラーコードの補完方法が異なるため残しています。
 
 ### 関連項目
 - [**setColor**](dos-h0003-setColor) (◆, ★) [:pencil:](dos-h0003-setColor/_edit) 矢印色
