@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- resultMotionSet](dos-h0048-resultMotionSet) | **resultFormat** | [customjs ->](dos-h0019-customjs) |
+| [<- resultMotionSet](dos-h0048-resultMotionSet) | **resultFormat** || [customjs ->](dos-h0019-customjs) |
 
 ## resultFormat
 
