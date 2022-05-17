@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- baseBright](dos-h0081-baseBright) | **syncBackPath** | [customTitleUse ->](dos-h0025-customTitleUse) |
+| [<- baseBright](dos-h0081-baseBright) | **syncBackPath** || [customTitleUse ->](dos-h0025-customTitleUse) |
 
 ## syncBackPath
 
