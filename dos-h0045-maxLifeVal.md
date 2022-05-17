@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- wordAutoReverse](dos-h0069-wordAutoReverse) | **maxLifeVal** | [frzStartjdgUse ->](dos-h0037-frzStartjdgUse) |
+| [<- wordAutoReverse](dos-h0069-wordAutoReverse) || **maxLifeVal** | [frzStartjdgUse ->](dos-h0037-frzStartjdgUse) |
 
 ## maxLifeVal
 
