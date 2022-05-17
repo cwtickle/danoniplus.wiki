@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- musicFolder](dos-h0013-musicFolder) | **dummyId** | [startFrame ->](dos-h0005-startFrame) |
+| [<- musicFolder](dos-h0013-musicFolder) | **dummyId** || [startFrame ->](dos-h0005-startFrame) |
 
 ## dummyId
 
