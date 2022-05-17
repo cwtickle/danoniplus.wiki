@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- bottomWordSet](dos-h0059-bottomWordSet) | **wordAutoReverse** | [maxLifeVal ->](dos-h0045-maxLifeVal) |
+| [<- bottomWordSet](dos-h0059-bottomWordSet) | **wordAutoReverse** || [maxLifeVal ->](dos-h0045-maxLifeVal) |
 
 ## wordAutoReverse
 
