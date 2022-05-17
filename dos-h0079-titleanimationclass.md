@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- titleanimation](dos-h0077-titleanimation) | **titleanimationclass** | [autoSpread ->](dos-h0089-autoSpread) |
+| [<- titleanimation](dos-h0077-titleanimation) | **titleanimationclass** || [autoSpread ->](dos-h0089-autoSpread) |
 
 ## titleanimationclass
 ### 使い方
