@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- unStockCategory](dos-h0084-unStockCategory) | **stockForceDel** | [minSpeed ->](dos-h0015-minSpeed) |
+| [<- unStockCategory](dos-h0084-unStockCategory) | **stockForceDel** || [minSpeed ->](dos-h0015-minSpeed) |
 
 ## wordStockForceDel / backStockForceDel / maskStockForceDel
 
