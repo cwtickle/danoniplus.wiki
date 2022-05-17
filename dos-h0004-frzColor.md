@@ -2,7 +2,7 @@
 
 | [<- setColor](dos-h0003-setColor) | **frzColor** | [setShadowColor ->](dos-h0041-setShadowColor) |
 
-## frzColor (*)
+## frzColor
 
 ### 使い方
 ```
