@@ -29,7 +29,7 @@
 g_presetObj.wordAutoReverse = `auto`;
 ```
 ### フェードイン前のデータを保持しない種別の設定 (g_presetObj.unStockCategories)
-⇒ 指定があった場合に優先される譜面ヘッダー：[UnStockCategory](dos-h0084-UnStockCategory)
+⇒ 指定があった場合に優先される譜面ヘッダー：[unStockCategory](dos-h0084-unStockCategory)
 - ver25.0.0より、フェードイン時にフェードイン前のデータを原則保持し、  
 プレイ開始時にそのデータを同時に表示する形式に変わりました。
 ただ、作品によっては不都合が出ることが想定されるため、この設定を使って、従来通り保持しない設定をまとめて行うことができます。
