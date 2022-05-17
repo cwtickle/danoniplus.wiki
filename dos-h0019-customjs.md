@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- resultFormat](dos-h0072-resultFormat) | **customjs** | [customcss ->](dos-h0086-customcss) |
+| [<- resultFormat](dos-h0072-resultFormat) || **customjs** | [customcss ->](dos-h0086-customcss) |
 
 ## customjs
 
