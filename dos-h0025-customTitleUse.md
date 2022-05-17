@@ -1,6 +1,6 @@
 [↑ 譜面ヘッダー仕様に戻る](dos_header)
 
-| [<- syncBackPath](dos-h0087-syncBackPath) | **customTitleUse** | [customTitleArrowUse ->](dos-h0026-customTitleArrowUse) |
+| [<- syncBackPath](dos-h0087-syncBackPath) || **customTitleUse** | [customTitleArrowUse ->](dos-h0026-customTitleArrowUse) |
 
 ## customTitleUse
 [ver2.x以降]
