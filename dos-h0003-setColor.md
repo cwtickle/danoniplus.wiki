@@ -2,7 +2,7 @@
 
 | [<- colorCdPaddingUse](dos-h0047-colorCdPaddingUse) | **setColor** | [frzColor ->](dos-h0004-frzColor) |
 
-## setColor (*)
+## setColor
 
 ### 使い方
 ```
