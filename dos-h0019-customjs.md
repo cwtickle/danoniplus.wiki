@@ -1,6 +1,6 @@
-[Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [カスタムデータの取込](dos-h0066-commentVal)
+[Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [カスタムデータの取込](dos-h0019-customjs)
 
-| [<- resultFormat](dos-h0072-resultFormat) || **customjs** | [customcss ->](dos-h0019-customjs) |
+| [<- resultFormat](dos-h0072-resultFormat) || **customjs** | [customcss ->](dos-h0086-customcss) |
 
 ## customjs
 
