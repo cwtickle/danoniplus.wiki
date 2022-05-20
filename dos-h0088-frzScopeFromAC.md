@@ -1,4 +1,4 @@
-[↑ 譜面ヘッダー仕様に戻る](dos_header)
+[Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [プレイ時の初期設定](dos-h0003-setColor) &gt; [矢印・フリーズアロー色の設定](dos-h0003-setColor)
 
 | [<- defaultFrzColorUse](dos-h0063-defaultFrzColorUse) | **frzScopeFromAC** || [playingX ->](dos-h0070-playingX) |
 
