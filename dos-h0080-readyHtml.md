@@ -1,4 +1,4 @@
-[↑ 譜面ヘッダー仕様に戻る](dos_header)
+[Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [プレイ時の初期設定](dos-h0003-setColor) &gt; [画面表示・キーコントロール](dos-h0052-readyDelayFrame)
 
 | [<- readyColor](dos-h0075-readyColor) | **readyHtml** | [finishView ->](dos-h0023-finishView) |
 
