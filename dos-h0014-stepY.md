@@ -1,4 +1,4 @@
-[↑ 譜面ヘッダー仕様に戻る](dos_header)
+[Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [プレイ時の初期設定](dos-h0003-setColor) &gt; [プレイ画面位置の設定](dos-h0070-playingX)
 
 | [<- customCreditWidth](dos-h0083-customCreditWidth) | **stepY** | [stepYR ->](dos-h0049-stepYR) |
 
