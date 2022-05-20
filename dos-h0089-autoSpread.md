@@ -1,4 +1,4 @@
-[↑ 譜面ヘッダー仕様に戻る](dos_header)
+[Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [クレジット関連、共通設定](dos-h0089-autoSpread)
 
 | [<- titleanimationclass](dos-h0079-titleanimationclass) || **autoSpread** | [windowWidth ->](dos-h0090-windowWidth) |
 
