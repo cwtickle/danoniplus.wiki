@@ -1,4 +1,4 @@
-[↑ 譜面ヘッダー仕様に戻る](dos_header)
+[Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [カスタムデータの取込](dos-h0019-customjs)
 
 | [<- baseBright](dos-h0081-baseBright) | **syncBackPath** || [customTitleUse ->](dos-h0025-customTitleUse) |
 
