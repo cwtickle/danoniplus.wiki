@@ -1,4 +1,4 @@
-[↑ 譜面ヘッダー仕様に戻る](dos_header)
+[Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [タイトル・結果画面の初期設定](dos-h0066-commentVal)
 
 | [<- masktitleButton](dos-h0076-resultDelayFrame) | **maskresultButton** | [resultMotionSet ->](dos-h0048-resultMotionSet) |
 
