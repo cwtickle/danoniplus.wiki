@@ -1,4 +1,4 @@
-[Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [カスタムデータの取込](dos-h0019-customjs)
+[Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [カスタムデータの取込](dos_header#-カスタムデータの取込)
 
 | [<- resultFormat](dos-h0072-resultFormat) || **customjs** | [customcss ->](dos-h0086-customcss) |
 

@@ -1,4 +1,4 @@
-[Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [タイトル・結果画面の初期設定](dos-h0066-commentVal)
+[Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [タイトル・結果画面の初期設定](dos_header#%EF%B8%8F-タイトル結果画面の初期設定)
 
 | [<- commentAutoBr](dos-h0067-commentAutoBr) | **commentExternal** | [masktitleButton ->](dos-h0043-masktitleButton) |
 

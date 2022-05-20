@@ -1,4 +1,4 @@
-[Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [タイトル曲名文字(デフォルトデザイン)のエフェクト](dos-h0030-titlesize)
+[Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [タイトル曲名文字(デフォルトデザイン)のエフェクト](dos_header#-タイトル曲名文字デフォルトデザインのエフェクト)
 
 | [<- titleanimation](dos-h0077-titleanimation) | **titleanimationclass** || [autoSpread ->](dos-h0089-autoSpread) |
 

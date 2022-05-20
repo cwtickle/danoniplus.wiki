@@ -1,4 +1,4 @@
-[Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [カスタムデータの取込](dos-h0019-customjs)
+[Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [カスタムデータの取込](dos_header#-カスタムデータの取込)
 
 | [<- skinType](dos-h0054-skinType) | **settingType** | [imgType ->](dos-h0082-imgType) |
 

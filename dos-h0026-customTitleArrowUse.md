@@ -1,5 +1,5 @@
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [デフォルトデザインの利用有無
-](dos-h0025-customTitleUse)
+](dos_header#-デフォルトデザインの利用有無)
 
 | [<- customTitleUse](dos-h0025-customTitleUse) | **customTitleArrowUse** | [customTitleAnimationUse ->](dos-h0078-customTitleAnimationUse) |
 
