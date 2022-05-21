@@ -2,7 +2,18 @@
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
 | **v27** | [**v26 ->**](Changelog-v26)  
-(**🔖 [5 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av27)** )
+(**🔖 [6 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av27)** )
+
+## v27.5.0 ([2022-05-21](https://github.com/cwtickle/danoniplus/releases/tag/v27.5.0))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v27.5.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v27.5.0...master#files_bucket) 
+- ⭐ $区切りの一部譜面ヘッダーについて改行区切りに対応 ( PR [#1287](https://github.com/cwtickle/danoniplus/pull/1287) )
+    - Supported line feed delimitation for some $-delimited chart headers.
+- 🛠️ 関数名間違い、コードの一部見直し ( PR [#1285](https://github.com/cwtickle/danoniplus/pull/1285), [#1286](https://github.com/cwtickle/danoniplus/pull/1286) )
+    - Revised function name error and refactor partial source code.
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v27.5.0)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v27.4.0...v27.5.0#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v27.5.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v27.5.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v27.5.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v27.5.0/js/lib/danoni_constants.js) 
 
 ## v27.4.0 ([2022-04-16](https://github.com/cwtickle/danoniplus/releases/tag/v27.4.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v27.4.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v27.4.0...master#files_bucket) 
