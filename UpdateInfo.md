@@ -10,14 +10,15 @@
 - ColorType:1～4に対して**矢印・フリーズアロー色を任意の色に変更**する機能を実装
 - タイトル画面表示前にカスタム関数を挿入できるよう変更
 - カラーオブジェクトについて矢印以外の回転に対応
+- $区切りの一部譜面ヘッダーについて改行区切りに対応
 
 ### 💡 Feature Updates
-- [v27.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.4.0) / [v27.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v27.3.1) / [**v27.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v27.2.0) / [**v27.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v27.1.0) / [v27.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.0.0)
+- [v27.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.5.0) / [v27.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.4.0) / [v27.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v27.3.1) / [**v27.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v27.2.0) / [**v27.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v27.1.0) / [v27.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.0.0)
 
 ### 📔 Documentation
 - [譜面の作成概要](HowtoMake)
 - [共通設定ファイル仕様](dos_setting) ( [制作者クレジット・基本設定](dos-s0001-makerInfo) )
-- 譜面ヘッダー仕様 ( [autoSpread](dos-h0089-autoSpread) / [windowWidth](dos-h0090-windowWidth) / [windowAlign](dos-h0091-windowAlign) / [customjs](dos-h0019-customjs) / [customcss](dos-h0086-customcss) )
+- 譜面ヘッダー仕様 ( [autoSpread](dos-h0089-autoSpread) / [windowWidth](dos-h0090-windowWidth) / [windowAlign](dos-h0091-windowAlign) / [customjs](dos-h0019-customjs) / [customcss](dos-h0086-customcss) / [musicTitle](dos-h0001-musicTitle) / [difData](dos-h0002-difData) / [musicUrl](dos-h0011-musicUrl) / [frzColor](dos-h0004-frzColor) / [gaugeX](dos-h0022-gaugeX) / [imgType](dos-h0082-imgType) )
 - [キー数仕様](keys)
 
 ## ⭐ v26 ([Changelog](Changelog-v26))
