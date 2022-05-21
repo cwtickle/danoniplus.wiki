@@ -9,7 +9,7 @@
 |difData=11W,Normal,3.5,x,10,5$11W,Hard::tickle,3.5,70,2,7$11W,Extra::ティックル,3.5,70,2,7|
 ```
 ### 説明
-譜面情報を記述します。まず、"$"区切りで譜面ごとの設定です。  
+譜面情報を記述します。まず、"$"区切り(ver27.5.0以降は改行区切りも可能)で譜面ごとの設定です。  
 さらにカンマ区切りでキー数、譜面名などを指定します。  
 カンマ区切りの内容は次の通りです。  
 （指定なしでも問題はありませんが、最低限キー数項目は指定した方が無難です。）  
@@ -48,5 +48,6 @@
 
 |Version|変更内容|
 |----|----|
+|[v27.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.5.0)|・$区切りの代替として改行区切りに対応|
 |[v8.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v8.2.0)|譜面別の制作者表示に対応|
 |[v1.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|初回実装|
