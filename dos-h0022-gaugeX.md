@@ -16,7 +16,7 @@
 ゲージパラメータの設定を記述します。 
  
 gaugeNormal, gaugeEasy, gaugeHardがそれぞれNormal, Easy, Hardゲージの設定です。  
-"$"区切りで譜面ごとの設定で、  
+"$"区切り(ver27.5.0以降は改行区切りも可能)で譜面ごとの設定で、  
 さらにカンマ区切りでノルマ割合、ライフ増加・減少割合、初期ライフ割合を指定します。  
 カンマ区切りの内容は次の通りです。  
 
@@ -52,7 +52,7 @@ gaugeNormal, gaugeEasy, gaugeHardがそれぞれNormal, Easy, Hardゲージの�
  
 gaugeOriginal, gaugeLight, gaugeHeavy, gaugeNoRecoveryがそれぞれ  
 Original, Light, Heavy, NoRecoveryゲージの設定です。  
-"$"区切りで譜面ごとの設定で、  
+"$"区切り(ver27.5.0以降は改行区切りも可能)で譜面ごとの設定で、  
 さらにカンマ区切りでノルマ割合、**ライフ増加・減少量(固定)**、初期ライフ割合を指定します。  
 カンマ区切りの内容は次の通りです。  
 
@@ -85,6 +85,7 @@ Original, Light, Heavy, NoRecoveryゲージの設定です。
 
 |Version|変更内容|
 |----|----|
+|[v27.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.5.0)|・$区切りの代替として改行区切りに対応|
 |[v21.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.1.0)|・2譜面目以降の分割書式に対応|
 |[v19.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.0.0)|・2譜面目以降が未指定の場合、1譜面目の設定で補完する設定を追加|
 |[v18.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.6.0)|・gaugeHeavy (ライフ制ゲージ)を実装|
