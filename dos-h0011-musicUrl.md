@@ -59,6 +59,7 @@ musicTitleの"$"区切り、musicNoの番号と連動します。
 
 |Version|変更内容|
 |----|----|
+|[v27.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.5.0)|・$区切りの代替として改行区切りに対応|
 |[v10.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v10.0.0)|`(..)`を先頭に指定することで作品ページと同じフォルダを参照するように変更|
 |[v4.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v4.0.0)|"$"区切りで複数曲指定できるように変更|
 |[v1.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.7.0)|base64変換したmp3データ(jsファイル)を指定できるように変更|
