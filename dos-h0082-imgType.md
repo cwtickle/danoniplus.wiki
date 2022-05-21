@@ -15,7 +15,7 @@
 デフォルトで指定する矢印・フリーズアロー等の基本画像を変更できます。  
 [img]フォルダ内にサブフォルダを作成し、そこに画像一式を格納してから使用します。  
 
-ver23.0.0より $区切りによる複数指定に対応しました。
+ver23.0.0より $区切り(ver27.5.0以降は改行区切りも可能)による複数指定に対応しました。
 
 なお、imgTypeをローカルで有効にするには、ローカルサーバーを立てる必要があります。  
 詳細は関連項目のページもご覧ください。
@@ -42,6 +42,7 @@ ver23.0.0より $区切りによる複数指定に対応しました。
 
 |Version|変更内容|
 |----|----|
+|[v27.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.5.0)|・$区切りの代替として改行区切りに対応|
 |[v23.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.0)|・無指定（デフォルト）指定に対応<br>・3番目、4番目項目を追加|
 |[v23.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.0.0)|・$区切りによる複数指定に対応|
 |[v22.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v22.5.1)|・初回実装|
