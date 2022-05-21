@@ -45,7 +45,7 @@ function musicInit(){
 - https://www.vector.co.jp/soft/win95/util/se128122.html  
 
 ### 補足
-ver4.0.0以降、"$"区切りで複数曲指定できるようになりました。  
+ver4.0.0以降、"$"区切り(ver27.5.0以降は改行区切りも可能)で複数曲指定できるようになりました。  
 musicTitleの"$"区切り、musicNoの番号と連動します。
 
 ### 関連項目
