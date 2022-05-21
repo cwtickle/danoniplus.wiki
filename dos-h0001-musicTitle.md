@@ -13,7 +13,7 @@
 ### 説明
 楽曲情報を記述します。  
 カンマ区切りで、「曲名」「アーティスト名」「アーティストのサイトURL」を指定します。  
-また、ver4.0.0以降は"$"区切りで2曲目以降を指定できます。
+また、ver4.0.0以降は"$"区切り(ver27.5.0以降は改行区切りも可能)で2曲目以降を指定できます。
 
 |番号|設定例|内容|既定値|
 |----|----|----|----|
@@ -61,6 +61,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v27.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.5.0)|・$区切りの代替として改行区切りに対応|
 |[v8.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v8.2.0)|・曲名（複数行）を1行で表示する場合に<br>　間を空白で埋めない（全角で埋める）設定を追加|
 |[v4.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v4.0.0)|・"$"区切りで2曲目以降を指定できるように変更<br>・4番目の項目を追加|
 |[v3.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.5.0)|・曲名指定部分に&lt;br&gt;を入れることで<br>　タイトル・結果画面の曲名表示を2行にできるように変更|
