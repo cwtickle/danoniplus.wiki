@@ -15,6 +15,7 @@
 4つ1セット(カンマ区切り)で、フリーズアローの「矢印(通常時)」「帯(通常時)」「矢印(ヒット時)」「帯(ヒット時)」を表します。  
 さらに、"$"を続けて4つずつ記載することで、「setColor」に対応した矢印レーンごとに  
 フリーズアロー色を変えることができます。  
+(ver27.5.0以降は$の代わりに改行を区切り文字として使用することも可能です。)  
 
 ParaFlaではこういう場合、基本的には矢印色変化を行う必要がありましたが、  
 「frzColor」で最初からある程度制御できるようになりました。 
@@ -55,6 +56,7 @@ frzColor2, frzColor3, ... のように指定します。使い方はfrzColorと�
 
 |Version|変更内容|
 |----|----|
+|[v27.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.5.0)|・$区切りの代替として改行区切りに対応|
 |[v21.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.1.0)|・2譜面目以降の個別設定に対応（譜面分割＆譜面番号可変時）|
 |[v21.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.0.0)|・2譜面目以降の個別設定に対応|
 |[v13.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v13.0.0)|・省略時、setColorから色補完する仕様を追加|
