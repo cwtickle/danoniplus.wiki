@@ -2,7 +2,16 @@
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
 [**<- v26**](Changelog-v26) | **v25** | [**v24 ->**](Changelog-v24)  
-(**🔖 [16 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av25)** )
+(**🔖 [17 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av25)** )
+
+## v25.5.9 ([2022-05-22](https://github.com/cwtickle/danoniplus/releases/tag/v25.5.9))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v25.5.9/support/v25?style=social)](https://github.com/cwtickle/danoniplus/compare/v25.5.9...support/v25#files_bucket) 
+- 🐞 **B)** フォルダに半角スペースや全角文字が含まれている場合に起動できないことがある問題を修正 ( PR [#1289](https://github.com/cwtickle/danoniplus/pull/1289) ) <- :boom: [**v25.5.7**](Changelog-v25#v2557-2022-04-10)
+    - Fixed an issue that may not be able to start when a folder contains single-byte spaces or double-byte characters.
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v25.5.9)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v25.5.8...v25.5.9#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v25.5.9.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v25.5.9.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v25.5.9/js/danoni_main.js)
 
 ## v25.5.8 ([2022-04-16](https://github.com/cwtickle/danoniplus/releases/tag/v25.5.8))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v25.5.8/support/v25?style=social)](https://github.com/cwtickle/danoniplus/compare/v25.5.8...support/v25#files_bucket) 
