@@ -2,7 +2,15 @@
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
 [**<- v20**](Changelog-v20) | **v19** | [**v18** ->](Changelog-v18)  
-(**🔖 [20 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av19)** )
+(**🔖 [21 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av19)** )
+
+## v19.5.16 ([2022-05-22](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.16))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v19.5.16/support/v19?style=social)](https://github.com/cwtickle/danoniplus/compare/v19.5.16...support/v19#files_bucket) 
+- 🐞 フォルダに半角スペースや全角文字が含まれている場合に起動できない問題を修正 ( PR [#1289](https://github.com/cwtickle/danoniplus/pull/1289) ) <- :boom: [**v19.5.15**](Changelog-v19#v19515-2022-04-10)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v19.5.16)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.5.15...v19.5.16#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.16.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.16.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.5.16/js/danoni_main.js)
 
 ## v19.5.15 ([2022-04-10](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.15))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v19.5.15/support/v19?style=social)](https://github.com/cwtickle/danoniplus/compare/v19.5.15...support/v19#files_bucket) 
