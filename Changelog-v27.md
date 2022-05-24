@@ -6,8 +6,8 @@
 
 ## v27.5.1 ([2022-05-22](https://github.com/cwtickle/danoniplus/releases/tag/v27.5.1))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v27.5.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v27.5.1...master#files_bucket) 
-- 🐞 **B)** フォルダに半角スペースや全角文字が含まれている場合に起動できないことがある問題を修正 ( PR [#1289](https://github.com/cwtickle/danoniplus/pull/1289) ) <- :boom: [**v27.3.1**](Changelog-v27#v2731-2022-04-10)
-    - Fixed an issue that may not be able to start when a folder contains single-byte spaces or double-byte characters.
+- 🐞 **B)** フォルダ名に半角スペースや全角文字が含まれている場合に起動できないことがある問題を修正 ( PR [#1289](https://github.com/cwtickle/danoniplus/pull/1289) ) <- :boom: [**v27.3.1**](Changelog-v27#v2731-2022-04-10)
+    - Fixed an issue that may not be able to start when a folder name contains single-byte spaces or double-byte characters.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v27.5.1)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v27.5.0...v27.5.1#files_bucket)
