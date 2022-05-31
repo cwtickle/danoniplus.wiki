@@ -66,7 +66,7 @@ Enter要素は無いですが、分類的に近い表現ができるのでスク
 ### 14ekey
 [ 多鍵DB : [14ekey](https://apoi108.sakura.ne.jp/danoni/ta/?keys=14e) ]
 
-<img src="./wiki/keyimg/key14e_01.jpg" width="40%">
+<img src="./wiki/keyimg/key14e_01.png" width="40%">
 
 <img src="./wiki/keys/key14e.png" width="80%">
 
