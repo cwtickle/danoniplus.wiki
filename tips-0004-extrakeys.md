@@ -136,7 +136,7 @@
 ```
 |keyExtraList=12i|
 |minWidth12i=675|
-|color12i=0,1,0,1,3,3,3,3,1,0,1,0$12i_0|
+|color12i=1,0,1,0,3,3,3,3,0,1,0,1$12i_0|
 |chara12i=oni,left,leftdia,down,sleft,sdown,sup,sright,space,up,rightdia,right$12i_0|
 |pos12i=0,1,2,3,4,5,6,7,8,9,10,11$12i_0|
 |div12i=12$12|
@@ -155,7 +155,7 @@
 |keyExtraList=12|
 |minWidth12=675|
 |chara12=12_0$12_1$12_2$12_3$oni,left,leftdia,down,sleft,sdown,sup,sright,space,up,rightdia,right$12_4|
-|color12=12_0$12_1$12_2$12_3$0,1,0,1,3,3,3,3,1,0,1,0$12_4|
+|color12=12_0$12_1$12_2$12_3$1,0,1,0,3,3,3,3,0,1,0,1$12_4|
 |pos12=12_0$12_1$12_2$12_3$0,1,2,3,4,5,6,7,8,9,10,11$12_4|
 |div12=5$5$5$5$12$12|
 |stepRtn12=12_0$12_1$12_2$12_3$45,0,-45,-90,giko,onigiri,iyo,c,90,135,180,225$12_4|
