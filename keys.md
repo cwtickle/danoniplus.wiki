@@ -108,6 +108,11 @@ keyCtrl11_0: [[37, 0], [40, 0], [38, 0], [39, 0], [83, 0], [68, 0], [70, 0], [32
 ### keyNameX, minWidthX
 区切り文字無し。具体的な値をそのまま指定します。
 
+### appendX
+既存キーに対して、キーパターンを追記する記法を使用する場合、`true`を指定します。  
+カスタムキーの場合には通常使用しません。  
+下記の「既存キーのパターン追加設定について」もご覧ください。
+
 ### colorX, charaX, stepRtnX, keyCtrlX, blankX, shuffleX
 それぞれ、colorX_Y, charaX_Y, stepRtnX_Y, keyCtrlX_Y, blankX_Y, shuffleX_Yに相当します。
 キーパターンが複数ある場合は"$"で区切ります。  
@@ -174,11 +179,30 @@ ver24.3.0以降より、設定が全く同じである場合に限り、別パ�
 |keyCtrl6=75,79,76,80,187,32/0$75,79,76,80,187,32/0|
 ```
 
+### 既存キーのパターン追加設定について
+ver27.6.0以降より、既存キーの設定を維持したまま、キーパターンを追加する記法ができるようになりました。  
+|appendX=true| (Xは既存キー)を指定することで、既存キーのキーパターン記述を省略できます。
+```
+|keyExtraList=12|
+|minWidth12=675|
+|append12=true|
+|chara12=oni,left,leftdia,down,sleft,sdown,sup,sright,space,up,rightdia,right$12_4|
+|color12=1,0,1,0,3,3,3,3,0,1,0,1$12_4|
+|pos12=0,1,2,3,4,5,6,7,8,9,10,11$12_4|
+|div12=12$12|
+|stepRtn12=45,0,-45,-90,giko,onigiri,iyo,c,90,135,180,225$12_4|
+|keyCtrl12=112/0,113/0,114/0,115/0,116/0,117/0,118/0,119/0,120/0,121/0,122/0,123/0$81/0,87/0,69/0,82/0,84/0,89/0,85/0,73/0,79/0,80/0,192/0,219/0|
+|shuffle12=0,0,0,0,1,1,1,1,2,2,2,2$12_4|
+|blank12=50$50|
+|scroll12=Cross::1,1,1,1,-1,-1,-1,-1,1,1,1,1/Split::1,1,1,1,1,1,-1,-1,-1,-1,-1,-1$12_4|
+|transKey12=12i$12i|
+```
 
 ## 更新履歴
 
 |Version|変更内容|
 |----|----|
+|[v27.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.6.0)|・キーパターンの追記設定(appendX)を追加|
 |[v27.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.5.0)|・カスタムキー定義の一部(colorX, charaX, stepRtnX, keyCtrlX, posX, shuffleX, scrollX, assistX)について$区切りの代替として改行区切りに対応|
 |[v27.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.1.0)|・キー別の最小横幅(minWidthX)を追加|
 |[v26.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v26.2.0)|・作品別のカスタムキー定義に限り、keyExtraList項目を任意化|
