@@ -2,7 +2,20 @@
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
 | **v27** | [**v26 ->**](Changelog-v26)  
-(**🔖 [7 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av27)** )
+(**🔖 [8 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av27)** )
+
+## v27.6.0 ([2022-06-07](https://github.com/cwtickle/danoniplus/releases/tag/v27.6.0))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v27.6.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v27.6.0...master#files_bucket) 
+- ⭐ カスタムキーのパターン追記方法を拡張 ( PR [#1293](https://github.com/cwtickle/danoniplus/pull/1293) )
+    - Expanded method of adding custom key patterns.
+- 🛠️ タイトル・設定画面以外のデフォルトイベントを抑止 ( PR [#1292](https://github.com/cwtickle/danoniplus/pull/1292) )
+    - Suppress default events other than title and settings screens.
+- 🛠️ currentScriptが取得できないときの処理を見直し ( PR [#1291](https://github.com/cwtickle/danoniplus/pull/1291) )
+    - Review process when currentScript cannot be obtained.
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v27.6.0)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v27.5.1...v27.6.0#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v27.6.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v27.6.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v27.6.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v27.6.0/js/lib/danoni_constants.js) 
 
 ## v27.5.1 ([2022-05-22](https://github.com/cwtickle/danoniplus/releases/tag/v27.5.1))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v27.5.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v27.5.1...master#files_bucket) 
