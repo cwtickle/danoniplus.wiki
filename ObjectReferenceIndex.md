@@ -127,7 +127,7 @@
 - hasValInArray (_val, _array, _pos)
 - hasArrayList (_data, _length)
 - [**splitLF** (_str)](fnc-c0045-splitLF) [:pencil:](fnc-c0045-splitLF/_edit)
-- **splitLF2** (_str, _delim)
+- [**splitLF2** (_str, _delim)](fnc-c0045-splitLF#splitlf2) [:pencil:](fnc-c0045-splitLF/_edit)
 - makeDedupliArray (_array1, ..._arrays)
 - **copyArray2d** (_array2d)
 - **sumData** (_array)
