@@ -126,7 +126,7 @@
 - [roundZero (_num, _init = 0)](fnc-c0016-roundZero) [:pencil:](fnc-c0016-roundZero/_edit)
 - hasValInArray (_val, _array, _pos)
 - hasArrayList (_data, _length)
-- **splitLF** (_str)
+- [**splitLF** (_str)](fnc-c0045-splitLF) [:pencil:](fnc-c0045-splitLF/_edit)
 - **splitLF2** (_str, _delim)
 - makeDedupliArray (_array1, ..._arrays)
 - **copyArray2d** (_array2d)
