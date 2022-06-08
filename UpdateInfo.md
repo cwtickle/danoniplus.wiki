@@ -20,6 +20,7 @@
 - [譜面の作成概要](HowtoMake)
 - [共通設定ファイル仕様](dos_setting) ( [制作者クレジット・基本設定](dos-s0001-makerInfo) )
 - 譜面ヘッダー仕様 ( [autoSpread](dos-h0089-autoSpread) / [windowWidth](dos-h0090-windowWidth) / [windowAlign](dos-h0091-windowAlign) / [customjs](dos-h0019-customjs) / [customcss](dos-h0086-customcss) / [musicTitle](dos-h0001-musicTitle) / [difData](dos-h0002-difData) / [musicUrl](dos-h0011-musicUrl) / [frzColor](dos-h0004-frzColor) / [gaugeX](dos-h0022-gaugeX) / [imgType](dos-h0082-imgType) )
+- [オブジェクト一覧](ObjectReferenceIndex) ( [setShortcutEvent](fnc-c0035-setShortcutEvent) / [commonKeyDown](fnc-c0007-commonKeyDown) )
 - [キー数仕様](keys)
 
 ## ⭐ v26 ([Changelog](Changelog-v26))
