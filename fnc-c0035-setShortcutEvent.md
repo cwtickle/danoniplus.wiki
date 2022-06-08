@@ -15,6 +15,14 @@
 |_displayName|string|*|画面名|
 |_func|function||ショートカットキー処理後に実行するonKeyDown処理|
 
+### オブジェクト引数
+- オブジェクト引数は全て任意。指定が無い場合はデフォルト値が採用される。
+
+|引数|型|デフォルト|用途|
+|----|----|----|----|
+|displayFlg|boolean|true|対応するショートカットキーを表示するかどうか。<br>デフォルトは`true`(表示する)。|
+|dfEvtFlg|boolean|false|表示している画面でブラウザで適用しているショートカットキーを有効にするかどうか。<br>デフォルトは`false`(無効にする)。|
+
 ### 返却値
 - なし
 
@@ -42,5 +50,6 @@ setShortcutEvent(`title`);
 
 |Version|変更内容|
 |----|----|
+|[v27.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.6.0)|・オブジェクト引数を追加|
 |[v20.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v20.4.0)|・`createScTextCommon`関数を包含するよう変更|
 |[v19.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.0)|・初回実装|
