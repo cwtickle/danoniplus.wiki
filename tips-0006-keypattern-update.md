@@ -44,6 +44,8 @@ g_keyObj.keyTransPattern['12'] = `12A`; // difDataのキー数が12keyなら、1
 ```javascript
 g_presetObj.keysData = `
 
+|keyExtraList=12A| <- この場合は12Aのみを定義していますが、他にもあればカンマ区切りで続けます。
+
 |keyName12A=12|
 |minWidth12A=675|
 |chara12A=12_0$12_1$12_2$12_3$oni,left,leftdia,down,sleft,sdown,sup,sright,space,up,rightdia,right$12A_4|
