@@ -2,10 +2,10 @@
 
 # commonKeyDown
 ### 概要
-  - キーを押したときの動作を定義。
-  - [g_shortcutObj](obj-v0017-g_shortcutObj)より対象画面のショートカットリストを取得し、  
+- キーを押したときの動作を定義。
+- [g_shortcutObj](obj-v0017-g_shortcutObj)より対象画面のショートカットリストを取得し、  
 対象キーに合致していれば、その処理を実行する。
-  - ショートカット処理とは別に実行したい内容を`_func`内で定義することも可能。
+- ショートカット処理とは別に実行したい内容を`_func`内で定義することも可能。
 
 ### 引数（括弧内はデフォルト値）
 
@@ -14,6 +14,13 @@
 |_evt|object|*|イベントオブジェクト|
 |_displayName|string|*|画面名(`g_shortcutObj`で定義したプロパティ名)|
 |_func|function||後続処理（任意）|
+
+### オブジェクト引数
+- オブジェクト引数は全て任意。指定が無い場合はデフォルト値が採用される。
+
+|引数|型|デフォルト|用途|
+|----|----|----|----|
+|dfEvtFlg|boolean|false|表示している画面でブラウザが採用しているショートカットキー操作を有効にするかどうか。例えばF5リロード、F1ヘルプなど。<br>デフォルトは`false`(無効にする)。<br>※WindowsキーなどOS既存のものは無効化されない。|
 
 ### 返却値
 - イベントの真偽値 (イベント実行時は`true`, キャンセルする場合は`false`)
@@ -44,4 +51,5 @@ document.onkeydown = evt => commonKeyDown(evt, `keyConfig`, setCode => {
 
 |Version|変更内容|
 |----|----|
+|[v27.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.6.0)|・オブジェクト引数を追加|
 |[v19.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.0)|・初回実装|
