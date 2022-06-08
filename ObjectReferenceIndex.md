@@ -133,7 +133,7 @@
 - **sumData** (_array)
 - [**listMatching** (_str, _list, { prefix, suffix })](fnc-c0006-listMatching) [:pencil:](fnc-c0006-listMatching/_edit)
 - [**fuzzyListMatching** (_str, _headerList, _footerList)](fnc-c0039-fuzzyListMatching) [:pencil:](fnc-c0039-fuzzyMatching/_edit)
-- replaceStr (_str, _pairs)
+- [**replaceStr (_str, _pairs)**](fnc-c0046-replaceStr) [:pencil:](fnc-c0046-replaceStr/_edit)
 - [**escapeHtml** (_str, _escapeList)](fnc-c0032-escapeHtml) [:pencil:](fnc-c0032-escapeHtml/_edit)
 - [**escapeHtmlForEnabledTag** (_str)](fnc-c0032-escapeHtml) [:pencil:](fnc-c0032-escapeHtml/_edit)
 - [**unEscapeHtml** (_str)](fnc-c0033-unEscapeHtml) [:pencil:](fnc-c0033-unEscapeHtml/_edit)
