@@ -113,6 +113,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v26.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v26.0.0)|・ダミー矢印／フリーズアローの色変化に対応（使い方は通常と同じ）|
 |[v16.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v16.2.1)|・矢印番号1000以上を定義（20個以上のキー数への対応）|
 |[v15.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.0)|・フレーム数、矢印番号において数式記法に対応|
 |[v12.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v12.0.0)|・グラデーション記述に対応|
