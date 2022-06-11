@@ -37,4 +37,6 @@
 
 |Version|変更内容|
 |----|----|
-|[v4.8.0](https://github.com/cwtickle/danoniplus/releases/tag/v4.8.0)|初回実装|
+|[v4.8.0](https://github.com/cwtickle/danoniplus/releases/tag/v4.8.0)|・初回実装|
+
+| [<- displayChainOFF](dos-h0064-displayChainOFF) | **transKeyUse** | [customFont ->](dos-h0020-customFont) |
