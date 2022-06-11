@@ -41,4 +41,6 @@
 
 |Version|変更内容|
 |----|----|
-|[v16.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v16.2.1)|初回実装|
+|[v16.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v16.2.1)|・初回実装|
+
+| [<- resultMotionSet](dos-h0048-resultMotionSet) | **resultFormat** || [customjs ->](dos-h0019-customjs) |
