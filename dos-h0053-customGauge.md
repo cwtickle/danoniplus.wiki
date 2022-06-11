@@ -73,3 +73,5 @@ g_presetObj.gaugeCustom = {
 |----|----|
 |[v21.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.1.0)|・2譜面目以降の個別設定、既存リスト継承設定に対応|
 |[v9.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.0)|・初回実装|
+
+| [<- customFont](dos-h0020-customFont) | **customGauge** | [gaugeX ->](dos-h0022-gaugeX) |
