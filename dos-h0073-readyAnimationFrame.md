@@ -20,4 +20,6 @@ Ready表示のアニメーションフレーム数を指定します。デフォ
 
 |Version|変更内容|
 |----|----|
-|[v16.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v16.3.0)|初回実装|
+|[v16.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v16.3.0)|・初回実装|
+
+| [<- readyDelayFrame](dos-h0052-readyDelayFrame) | **readyAnimationFrame** | [readyAnimationName ->](dos-h0074-readyAnimationName) |
