@@ -19,4 +19,6 @@
 
 |Version|変更内容|
 |----|----|
-|[v6.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v6.5.0)|初回実装|
+|[v6.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v6.5.0)|・初回実装|
+
+| [<- wordAutoReverse](dos-h0069-wordAutoReverse) || **maxLifeVal** | [frzStartjdgUse ->](dos-h0037-frzStartjdgUse) |
