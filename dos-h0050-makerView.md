@@ -28,4 +28,6 @@
 
 |Version|変更内容|
 |----|----|
-|[v8.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v8.2.0)|初回実装|
+|[v8.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v8.2.0)|・初回実装|
+
+| [<- tuning](dos-h0017-tuning) | **makerView** | [hashTag ->](dos-h0018-hashTag) |
