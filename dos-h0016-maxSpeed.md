@@ -12,6 +12,8 @@
 ### 説明
 設定画面で設定できる最高速度を指定します。デフォルトは10。  
 
+<img src="https://user-images.githubusercontent.com/44026291/173166603-8c2c5053-b5ef-4cf4-a77f-d9f92711567b.png" width="80%">
+
 ### 関連項目
 - [minSpeed](dos-h0015-minSpeed) [:pencil:](dos-h0015-minSpeed/_edit) 設定できる最低速度
 
