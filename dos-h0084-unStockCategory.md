@@ -27,3 +27,5 @@ ver25.0.0より、フェードイン時にフェードイン前のデータを�
 |Version|変更内容|
 |----|----|
 |[v25.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.0.0)|・初回実装|
+
+| [<- playbackRate](dos-h0010-playbackRate) | **unStockCategory** | [stockForceDel ->](dos-h0085-stockForceDel) |
