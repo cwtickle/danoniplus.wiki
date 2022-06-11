@@ -20,3 +20,5 @@
 |Version|変更内容|
 |----|----|
 |[v27.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.1.0)|・初回実装|
+
+| [<- autoSpread](dos-h0089-autoSpread) | **windowWidth** | [windowAlign ->](dos-h0091-windowAlign) |
