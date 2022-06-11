@@ -37,4 +37,6 @@ back/mask_dataとの兼ね合いや、word_dataの歌詞以外の使われ方に
 
 |Version|変更内容|
 |----|----|
-|[v15.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.4.0)|初回実装|
+|[v15.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.4.0)|・初回実装|
+
+| [<- bottomWordSet](dos-h0059-bottomWordSet) | **wordAutoReverse** || [maxLifeVal ->](dos-h0045-maxLifeVal) |
