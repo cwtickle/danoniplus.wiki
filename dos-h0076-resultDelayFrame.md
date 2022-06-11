@@ -22,4 +22,6 @@ readyDelayFrameと同様、CSSの`animationDelay`属性を使用しています�
 
 |Version|変更内容|
 |----|----|
-|[v16.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v16.4.0)|初回実装|
+|[v16.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v16.4.0)|・初回実装|
+
+| [<- masktitleButton](dos-h0043-masktitleButton) | **resultDelayFrame** | [maskresultButton ->](dos-h0044-maskresultButton) |
