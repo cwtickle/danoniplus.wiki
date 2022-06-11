@@ -24,4 +24,6 @@
 
 |Version|変更内容|
 |----|----|
-|[v6.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v6.0.0)|初回実装|
+|[v6.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v6.0.0)|・初回実装|
+
+| [<- musicFolder](dos-h0013-musicFolder) | **dummyId** || [startFrame ->](dos-h0005-startFrame) |
