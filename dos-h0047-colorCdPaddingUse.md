@@ -34,4 +34,6 @@
 
 |Version|変更内容|
 |----|----|
-|[v7.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.4.0)|初回実装|
+|[v7.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.4.0)|・初回実装|
+
+| [<- colorDataType](dos-h0046-colorDataType) | **colorCdPaddingUse** || [setColor ->](dos-h0003-setColor) |
