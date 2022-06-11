@@ -26,4 +26,6 @@
 
 |Version|変更内容|
 |----|----|
-|[v6.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v6.4.0)|初回実装|
+|[v6.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v6.4.0)|・初回実装|
+
+| [<- masktitleButton](dos-h0076-resultDelayFrame) | **maskresultButton** | [resultMotionSet ->](dos-h0048-resultMotionSet) |
