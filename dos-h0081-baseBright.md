@@ -26,3 +26,5 @@
 |Version|変更内容|
 |----|----|
 |[v21.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.2.0)|・初回実装|
+
+| [<- imgType](dos-h0082-imgType) | **baseBright** | [syncBackPath ->](dos-h0087-syncBackPath) |
