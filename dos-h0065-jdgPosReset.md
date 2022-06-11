@@ -24,4 +24,6 @@ Backgroundの表示がOFFのときに[arrowJdgY / frzJdgY](dos-h0058-jdgY)を初
 
 |Version|変更内容|
 |----|----|
-|[v15.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.2.0)|初回実装|
+|[v15.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.2.0)|・初回実装|
+
+| [<- jdgY](dos-h0058-jdgY) | **jdgPosReset** | [bottomWordSet ->](dos-h0059-bottomWordSet) |
