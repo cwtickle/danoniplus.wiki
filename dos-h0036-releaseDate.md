@@ -19,4 +19,6 @@
 
 |Version|変更内容|
 |----|----|
-|[v2.8.0](https://github.com/cwtickle/danoniplus/releases/tag/v2.8.0)|初回実装|
+|[v2.8.0](https://github.com/cwtickle/danoniplus/releases/tag/v2.8.0)|・初回実装|
+
+| [<- hashTag](dos-h0018-hashTag) | **releaseDate** || [musicTitle ->](dos-h0001-musicTitle) |
