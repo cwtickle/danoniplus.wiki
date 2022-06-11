@@ -26,4 +26,6 @@
 
 |Version|変更内容|
 |----|----|
-|[v18.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.5.0)|初回実装|
+|[v18.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.5.0)|・初回実装|
+
+| [<- customTitleArrowUse](dos-h0026-customTitleArrowUse) | **customTitleAnimationUse** | [customBackUse ->](dos-h0027-customBackUse) |
