@@ -29,3 +29,5 @@
 |----|----|
 |[v24.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v24.4.0)|・デフォルト値を`false`から`true`に変更|
 |[v10.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v10.0.0)|・初回実装|
+
+| [<- preloadImages](dos-h0021-preloadImages) | **autoPreload** | [skinType ->](dos-h0054-skinType) |
