@@ -91,4 +91,6 @@ Original, Light, Heavy, NoRecoveryゲージの設定です。
 |[v18.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.6.0)|・gaugeHeavy (ライフ制ゲージ)を実装|
 |[v9.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.0)|・gaugeXXXを実装（XXXは任意のカスタムゲージ名）|
 |[v6.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v6.5.0)|・gaugeOriginal / gaugeLight / gaugeNoRecovery (ライフ制ゲージ)を実装。<br>・既定値をゲージ設定ごとに個別設定できるように変更|
-|[v1.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.5.0)|初回実装|
+|[v1.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.5.0)|・初回実装|
+
+| [<- customGauge](dos-h0053-customGauge) | **gaugeX** | [colorDataType ->](dos-h0046-colorDataType) |
