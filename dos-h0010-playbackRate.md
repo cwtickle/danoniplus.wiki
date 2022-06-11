@@ -22,4 +22,6 @@
 
 |Version|変更内容|
 |----|----|
-|[v2.8.0](https://github.com/cwtickle/danoniplus/releases/tag/v2.8.0)|初回実装|
+|[v2.8.0](https://github.com/cwtickle/danoniplus/releases/tag/v2.8.0)|・初回実装|
+
+| [<- endFrame](dos-h0009-adjustment) | **playbackRate** | [unStockCategory ->](dos-h0084-unStockCategory) |
