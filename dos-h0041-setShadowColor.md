@@ -34,3 +34,5 @@ ver13より、setColorと同じようにグラデーション記述方式に対�
 |[v21.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.0.0)|・2譜面目以降の個別設定に対応|
 |[v13.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v13.0.0)|・グラデーション記述に対応|
 |[v5.12.0](https://github.com/cwtickle/danoniplus/releases/tag/v5.12.0)|・初回実装|
+
+| [<- frzColor](dos-h0004-frzColor) | **setShadowColor** | [frzShadowColor ->](dos-h0062-frzShadowColor) |
