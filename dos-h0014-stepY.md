@@ -25,4 +25,6 @@ Reverseの場合は下からstepYを差し引いた位置に配置します。
 
 |Version|変更内容|
 |----|----|
-|[v1.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|初回実装|
+|[v1.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|・初回実装|
+
+| [<- customCreditWidth](dos-h0083-customCreditWidth) | **stepY** | [stepYR ->](dos-h0049-stepYR) |
