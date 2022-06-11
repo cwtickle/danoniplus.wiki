@@ -36,3 +36,5 @@ ver17.3.0より、$区切りで2行目限定のフォントが指定できるよ
 |----|----|
 |[v17.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v17.3.0)|・2行目のフォント設定を追加|
 |[v2.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v2.1.0)|・初回実装|
+
+| [<- customReadyUse](dos-h0030-titlesize) | **titlefont** | [titlegrd ->](dos-h0032-titlegrd) |
