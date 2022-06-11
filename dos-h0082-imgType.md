@@ -46,3 +46,5 @@ ver23.0.0より $区切り(ver27.5.0以降は改行区切りも可能)による�
 |[v23.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.0)|・無指定（デフォルト）指定に対応<br>・3番目、4番目項目を追加|
 |[v23.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.0.0)|・$区切りによる複数指定に対応|
 |[v22.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v22.5.1)|・初回実装|
+
+| [<- settingType](dos-h0056-settingType) | **imgType** | [baseBright ->](dos-h0081-baseBright) |
