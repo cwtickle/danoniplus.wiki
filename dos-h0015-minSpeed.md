@@ -19,4 +19,6 @@
 
 |Version|変更内容|
 |----|----|
-|[v5.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v5.2.0)|初回実装|
+|[v5.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v5.2.0)|・初回実装|
+
+| [<- stockForceDel](dos-h0085-stockForceDel) || **minSpeed** | [maxSpeed ->](dos-h0016-maxSpeed) |
