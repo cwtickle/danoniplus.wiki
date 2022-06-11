@@ -26,4 +26,6 @@
 
 |Version|変更内容|
 |----|----|
-|[v11.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v11.0.0)|初回実装|
+|[v11.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v11.0.0)|・初回実装|
+
+| [<- stepYR](dos-h0049-stepYR) | **arrowJdgY / frzJdgY** | [jdgPosReset ->](dos-h0065-jdgPosReset) |
