@@ -26,4 +26,6 @@
 
 |Version|変更内容|
 |----|----|
-|[v1.15.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.15.0)|初回実装|
+|[v1.15.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.15.0)|・初回実装|
+
+| [<- readyHtml](dos-h0080-readyHtml) | **finishView** | [keyRetry ->](dos-h0039-keyRetry) |
