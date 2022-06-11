@@ -56,3 +56,5 @@ setColor2, setColor3, ... のように指定します。使い方はsetColorと�
 |[v13.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v13.0.0)|・省略時の色補完仕様を変更|
 |[v12.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v12.0.0)|・グラデーション記述に対応|
 |[v1.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|・初回実装|
+
+| [<- colorCdPaddingUse](dos-h0047-colorCdPaddingUse) || **setColor** | [frzColor ->](dos-h0004-frzColor) |
