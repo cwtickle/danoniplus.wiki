@@ -67,3 +67,5 @@ g_presetObj.stockForceDelList = {
 |[v26.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1)|・変数名変更<br>　・g_presetWordAutoReverse -> g_presetObj.wordAutoReverse<br>　・g_presetUnStockCategories -> g_presetObj.unStockCategories<br>　・g_presetStockForceDelList -> g_presetObj.stockForceDelList|
 |[v25.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.0.0)|・フェードイン前のデータを保持しない設定(g_presetUnStockCategories, g_presetStockForceDelList)を追加|
 |[v15.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.4.0)|・Reverse時の歌詞の自動反転制御設定 (g_presetWordAutoReverse)を実装|
+
+[ <- オプション有効化 ](dos-s0006-settingUse) | プレイ画面制御 | [リザルトデータ -> ](dos-s0008-resultVals)

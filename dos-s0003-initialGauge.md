@@ -81,3 +81,4 @@ g_presetObj.gaugeList = {
 |[v9.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.0)|・デフォルト以外のゲージ値の初期設定 (g_presetGaugeCustom)の内容更新<br>　(NoRecovery, SuddenDeath, Practiceを追加)|
 |[v3.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.0.0)|・デフォルトのゲージ設定 (g_presetGauge)、デフォルト以外のゲージ値の初期設定 (g_presetGaugeCustom)を初期実装|
 
+[ <- カスタムファイル設定 ](dos-s0002-customFile) | ゲージ設定 | [フリーズアロー設定 -> ](dos-s0004-frzArrow)

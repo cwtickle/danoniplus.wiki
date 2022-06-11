@@ -218,3 +218,5 @@ g_presetObj.lblRenames = {
 |[v26.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1)|・変数名変更<br>　・g_local_lblNameObj -> g_presetObj.lblName<br>　・g_local_msgObj -> g_presetObj.msg<br>　・g_lblRenames -> g_presetObj.lblRenames|
 |[v20.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v20.3.1)|・設定名の上書き可否設定 (g_lblRenames)を実装|
 |[v19.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.3.0)|・ラベルテキスト、オンマウステキスト、確認メッセージ定義設定<br>　 (g_local_lblNameObj, g_local_msgObj)を実装|
+
+[ <- リザルトデータ ](dos-s0008-resultVals) | ラベルテキスト・メッセージ | [カスタムキー定義 -> ](dos-s0010-customKeys)

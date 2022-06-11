@@ -38,3 +38,5 @@ g_resultObj.exScores = 300;  // [exScore]は`300`に置き換えられる
 |----|----|
 |[v26.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1)|・変数名変更<br>　・g_presetResultFormat -> g_presetObj.resultFormat<br>　・g_presetResultVals -> g_presetObj.resultVals|
 |[v16.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v16.2.1)|・リザルトデータのフォーマット設定 (g_presetResultFormat, g_presetResultVals)を実装|
+
+[ <- プレイ画面制御 ](dos-s0007-viewControl) | リザルトデータ | [ラベルテキスト・メッセージ -> ](dos-s0009-labelUpdate)

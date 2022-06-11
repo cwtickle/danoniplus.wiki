@@ -75,3 +75,5 @@ g_presetObj.customImageList = [`ball`, `square`];
 |[v18.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.5.0)|・タイトル文字のアニメーション設定 (g_presetCustomDesignUse.titleAnimation)を実装|
 |[v15.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.0)|・デフォルト画像の拡張子設定 (g_presetOverrideExtension)を実装|
 |[v3.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.6.0)|・デフォルトデザインの使用有無設定 (g_presetCustomDesignUse)を実装|
+
+[ <- フリーズアロー設定 ](dos-s0004-frzArrow) | デフォルトデザイン・画像設定 | [オプション有効化 -> ](dos-s0006-settingUse)

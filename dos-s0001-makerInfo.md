@@ -1,6 +1,6 @@
 [↑ 共通設定ファイル仕様に戻る](dos_setting)
 
-| 制作者クレジット・基本設定 | [カスタムファイル設定 -> ](dos-s0002-customFile)
+[ <- カスタムキー定義 ](dos-s0010-customKeys) || 制作者クレジット・基本設定 | [カスタムファイル設定 -> ](dos-s0002-customFile)
 
 ## 制作者クレジット・基本設定
 ### 譜面製作者名 (g_presetObj.tuning)
@@ -49,3 +49,5 @@ g_presetObj.windowAlign = `left`;
 |[v27.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.1.0)|・自動横幅拡張設定 (g_presetObj.autoSpread)、最小横幅設定 (g_presetObj.autoMinWidth)、<br>　ウィンドウ位置 (g_presetObj.windowAlign)を追加|
 |[v26.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1)|・変数名変更<br>　・g_presetTuning -> g_presetObj.tuning<br>　・g_presetTuningUrl -> g_presetObj.tuningUrl|
 |[v3.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.0.0)|・初期実装|
+
+[ <- カスタムキー定義 ](dos-s0010-customKeys) || 制作者クレジット・基本設定 | [カスタムファイル設定 -> ](dos-s0002-customFile)
