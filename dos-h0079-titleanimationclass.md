@@ -21,3 +21,5 @@ $区切りで2行目のクラス名を指定できます。1つ目のみを指�
 |Version|変更内容|
 |----|----|
 |[v18.9.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.9.0)|・初回実装|
+
+| [<- titleanimation](dos-h0077-titleanimation) | **titleanimationclass** || [autoSpread ->](dos-h0089-autoSpread) |
