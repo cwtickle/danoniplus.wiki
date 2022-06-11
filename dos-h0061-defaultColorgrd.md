@@ -48,3 +48,5 @@ ver21.2.0より、自動グラデーションの中継色の既定値が [backBr
 |[v21.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.2.0)|・自動グラデーションにする際の中継色のデフォルト値適用条件を変更|
 |[v18.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.2.0)|・自動グラデーションにする際の中継色を実装|
 |[v12.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v12.0.0)|・初回実装|
+
+| [<- frzShadowColor](dos-h0062-frzShadowColor) | **defaultColorgrd** | [defaultFrzColorUse ->](dos-h0063-defaultFrzColorUse) |
