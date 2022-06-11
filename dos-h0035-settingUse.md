@@ -60,3 +60,5 @@ g_presetObj.settingUse = {
 |[v10.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v10.2.1)|・スクロール拡張実装に伴い、Scrollの利用有無設定を追加|
 |[v9.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v9.0.0)|・Appearance実装に伴い、Appearanceの利用有無設定を追加|
 |[v3.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.1.0)|・初回実装|
+
+| [<- scoreDetailUse](dos-h0060-scoreDetailUse) | **settingUse** | [displayUse ->](dos-h0057-displayUse) |
