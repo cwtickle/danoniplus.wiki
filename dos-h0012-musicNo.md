@@ -22,4 +22,6 @@ musicTitle, musicUrlと連動しており、1曲目＝0, 2曲目＝1, 3曲目＝
 
 |Version|変更内容|
 |----|----|
-|[v4.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v4.0.0)|初回実装|
+|[v4.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v4.0.0)|・初回実装|
+
+| [<- musicUrl](dos-h0011-musicUrl) | **musicNo** | [musicFolder ->](dos-h0013-musicFolder) |
