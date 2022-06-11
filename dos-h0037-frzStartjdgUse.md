@@ -29,4 +29,6 @@
 
 |Version|変更内容|
 |----|----|
-|[v5.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v5.7.0)|初回実装|
+|[v5.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v5.7.0)|・初回実装|
+
+| [<- maxLifeVal](dos-h0045-maxLifeVal) | **frzStartjdgUse** | [frzAttempt ->](dos-h0038-frzAttempt) |
