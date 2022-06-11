@@ -39,3 +39,5 @@ g_presetObj.frzScopeFromAC = [`Normal`]; // 通常時のみ追随
 |Version|変更内容|
 |----|----|
 |[v25.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v25.5.1)|・初回実装|
+
+| [<- defaultFrzColorUse](dos-h0063-defaultFrzColorUse) | **frzScopeFromAC** || [playingX ->](dos-h0070-playingX) |
