@@ -20,4 +20,6 @@
 
 |Version|変更内容|
 |----|----|
-|[v1.12.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.12.0)|初回実装|
+|[v1.12.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.12.0)|・初回実装|
+
+| [<- transKeyUse](dos-h0024-transKeyUse) | **customFont** | [customGauge ->](dos-h0053-customGauge) |
