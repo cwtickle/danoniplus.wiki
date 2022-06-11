@@ -26,5 +26,7 @@
 
 |Version|変更内容|
 |----|----|
-|[v7.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.5.0)|連番指定により、複数ファイルのまとめ記述に対応|
-|[v1.0.0<br>(v0.67.1)](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|初回実装|
+|[v7.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.5.0)|・連番指定により、複数ファイルのまとめ記述に対応|
+|[v1.0.0<br>(v0.67.1)](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|・初回実装|
+
+| [<- customcss](dos-h0086-customcss) | **preloadImages** | [autoPreload ->](dos-h0055-autoPreload) |
