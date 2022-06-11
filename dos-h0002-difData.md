@@ -54,5 +54,7 @@
 |Version|変更内容|
 |----|----|
 |[v27.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.5.0)|・$区切りの代替として改行区切りに対応|
-|[v8.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v8.2.0)|譜面別の制作者表示に対応|
-|[v1.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|初回実装|
+|[v8.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v8.2.0)|・譜面別の制作者表示に対応|
+|[v1.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|・初回実装|
+
+| [<- musicTitle](dos-h0001-musicTitle) | **difData** | [musicUrl ->](dos-h0011-musicUrl) |
