@@ -26,4 +26,6 @@ customTitleUseがfalseに設定されているとき、この値は無視され�
 
 |Version|変更内容|
 |----|----|
-|[v3.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.2.0)|初回実装|
+|[v3.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.2.0)|・初回実装|
+
+| [<- titlepos](dos-h0033-titlepos) | **titlelineheight** | [titleanimation ->](dos-h0077-titleanimation) |
