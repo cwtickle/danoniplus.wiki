@@ -32,6 +32,8 @@ ver3.5.0より曲名表示が最大2行となり、カンマ区切り(もしく�
 
 |Version|変更内容|
 |----|----|
-|[v17.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v17.3.0)|曲名表示の2行対応で$区切りにも対応|
-|[v3.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.5.0)|曲名表示の2行対応。<br>カンマ区切りでそれぞれの行サイズを指定できるように変更|
-|[v2.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v2.1.0)|初回実装|
+|[v17.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v17.3.0)|・曲名表示の2行対応で$区切りにも対応|
+|[v3.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.5.0)|・曲名表示の2行対応。<br>カンマ区切りでそれぞれの行サイズを指定できるように変更|
+|[v2.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v2.1.0)|・初回実装|
+
+| [<- customReadyUse](dos-h0029-customReadyUse) || **titlesize** | [titlefont ->](dos-h0031-titlefont) |
