@@ -24,4 +24,6 @@
 
 |Version|変更内容|
 |----|----|
-|[v7.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.3.0)|初回実装|
+|[v7.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.3.0)|・初回実装|
+
+| [<- gaugeX](dos-h0022-gaugeX) | **colorDataType** | [colorCdPaddingUse ->](dos-h0047-colorCdPaddingUse) |
