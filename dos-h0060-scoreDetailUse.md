@@ -24,4 +24,6 @@
 
 |Version|変更内容|
 |----|----|
-|[v11.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v11.3.0)|初回実装|
+|[v11.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v11.3.0)|・初回実装|
+
+| [<- difSelectorUse](dos-h0051-difSelectorUse) | **scoreDetailUse** | [settingUse ->](dos-h0035-settingUse) |
