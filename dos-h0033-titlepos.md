@@ -34,3 +34,5 @@ y座標についてはtitlelineheightとの同時適用が可能です。
 |----|----|
 |[v17.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v17.3.0)|・2行目の位置設定を追加|
 |[v3.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.2.0)|・初回実装|
+
+| [<- titlefont](dos-h0032-titlegrd) | **titlepos** | [titlelineheight ->](dos-h0034-titlelineheight) |
