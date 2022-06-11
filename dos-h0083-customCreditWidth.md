@@ -23,4 +23,6 @@
 
 |Version|変更内容|
 |----|----|
-|[v23.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.4.0)|初回実装|
+|[v23.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.4.0)|・初回実装|
+
+| [<- playingWidth](dos-h0071-playingWidth) | **customCreditWidth** | [stepY ->](dos-h0014-stepY) |
