@@ -27,3 +27,5 @@
 |Version|変更内容|
 |----|----|
 |[v27.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.1.0)|・初回実装|
+
+| [<- windowWidth](dos-h0090-windowWidth) | **windowAlign** | [tuning -> ](dos-h0017-tuning) | 
