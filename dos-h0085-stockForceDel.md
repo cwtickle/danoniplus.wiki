@@ -38,3 +38,5 @@ ver25.0.0より、フェードイン時にフェードイン前のデータを�
 |Version|変更内容|
 |----|----|
 |[v25.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.0.0)|・初回実装|
+
+| [<- unStockCategory](dos-h0084-unStockCategory) | **stockForceDel** || [minSpeed ->](dos-h0015-minSpeed) |
