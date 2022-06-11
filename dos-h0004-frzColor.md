@@ -62,3 +62,5 @@ frzColor2, frzColor3, ... のように指定します。使い方はfrzColorと�
 |[v13.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v13.0.0)|・省略時、setColorから色補完する仕様を追加|
 |[v12.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v12.0.0)|・グラデーション記述に対応|
 |[v1.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|・初回実装|
+
+| [<- setColor](dos-h0003-setColor) | **frzColor** | [setShadowColor ->](dos-h0041-setShadowColor) |
