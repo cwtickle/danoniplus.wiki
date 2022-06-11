@@ -66,3 +66,5 @@
 |[v4.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v4.0.0)|・"$"区切りで2曲目以降を指定できるように変更<br>・4番目の項目を追加|
 |[v3.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.5.0)|・曲名指定部分に&lt;br&gt;を入れることで<br>　タイトル・結果画面の曲名表示を2行にできるように変更|
 |[v1.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|初回実装|
+
+| [<- releaseDate](dos-h0036-releaseDate) || **musicTitle** | [difData ->](dos-h0002-difData) |
