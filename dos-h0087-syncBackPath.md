@@ -29,3 +29,5 @@
 |Version|変更内容|
 |----|----|
 |[v25.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.0.0)|・初回実装|
+
+| [<- baseBright](dos-h0081-baseBright) | **syncBackPath** || [customTitleUse ->](dos-h0025-customTitleUse) |
