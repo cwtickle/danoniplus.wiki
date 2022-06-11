@@ -25,4 +25,6 @@
 
 |Version|変更内容|
 |----|----|
-|[v6.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v6.4.0)|初回実装|
+|[v6.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v6.4.0)|・初回実装|
+
+| [<- commentExternal](dos-h0068-commentExternal) | **masktitleButton** | [resultDelayFrame ->](dos-h0076-resultDelayFrame) |
