@@ -23,3 +23,5 @@ Ready? 表示のテキスト及びスタイルを上書き変更する設定で�
 |Version|変更内容|
 |----|----|
 |[v19.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.3.0)|・初回実装|
+
+| [<- readyColor](dos-h0075-readyColor) | **readyHtml** | [finishView ->](dos-h0023-finishView) |
