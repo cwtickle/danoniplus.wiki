@@ -81,3 +81,5 @@ g_presetObj.settingUse = {
 |[v13.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v13.5.0)|・Display:FilterLine追加に伴う項目追加|
 |[v13.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v13.4.0)|・Display:Judgmentの種別細分化に伴う項目追加|
 |[v11.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v11.0.0)|・初回実装|
+
+| [<- settingUse](dos-h0035-settingUse) | **displayUse** | [displayChainOFF ->](dos-h0064-displayChainOFF) |
