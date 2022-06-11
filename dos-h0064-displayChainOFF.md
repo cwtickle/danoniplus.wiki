@@ -45,3 +45,5 @@ Displayオプションの設定をONにしたときに、
 |Version|変更内容|
 |----|----|
 |[v14.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v14.0.2)|・初回実装|
+
+| [<- displayUse](dos-h0057-displayUse) | **displayChainOFF** | [transKeyUse ->](dos-h0024-transKeyUse) |
