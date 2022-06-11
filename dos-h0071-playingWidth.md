@@ -19,4 +19,6 @@
 
 |Version|変更内容|
 |----|----|
-|[v16.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v16.0.0)|初回実装|
+|[v16.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v16.0.0)|・初回実装|
+
+| [<- playingX](dos-h0070-playingX) | **playingWidth** | [customCreditWidth ->](dos-h0083-customCreditWidth) |
