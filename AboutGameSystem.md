@@ -252,3 +252,23 @@ The final judgment, rank, high score diffs, fast and slow values are displayed o
 You can post to Twitter by pressing the "Tweet" button.)
 
 <img src="./wiki/41game-resultView1_v24.png" width="70%">
+
+### Rank / ランク
+- ランクは下記の基準で決定します。  
+スコアについては、作品により独自の仕様が入っている場合があります。  
+(Ranks will be determined based on the following criteria.  
+Scores may contain unique specifications depending on the work.)
+
+|Rank|ランク決定条件 / Rank Determination Conditions|
+|----|----|
+|AP|スコアが100万点でクリア<br>(Clear with a score of 1,000,000 points)|
+|PF|獲得した判定がイイ、シャキン、キターのみでクリア<br>(Clear with only "perfect", "great", or "O.K.")|
+|SS|スコアが97万点以上でクリア<br>(Clear with a score of 970,000 or more)|
+|S|スコアが90万点以上でクリア<br>(Clear with a score of 900,000 or more)|
+|SA|スコアが85万点以上でクリア<br>(Clear with a score of 850,000 or more)|
+|AAA|スコアが80万点以上でクリア<br>(Clear with a score of 800,000 or more)|
+|AA|スコアが75万点以上でクリア<br>(Clear with a score of 750,000 or more)|
+|A|スコアが70万点以上でクリア<br>(Clear with a score of 700,000 or more)|
+|B|スコアが50万点以上でクリア<br>(Clear with a score of 500,000 or more)|
+|C|スコアが50万点未満でクリア<br>(Clear with a score of less than 500,000 points)|
+|F|クリア失敗<br>(Clear Failure)|
