@@ -269,6 +269,7 @@ Scores may contain unique specifications depending on the work.)
 |AAA|スコアが80万点以上でクリア<br>(Clear with a score of 800,000 or more)|
 |AA|スコアが75万点以上でクリア<br>(Clear with a score of 750,000 or more)|
 |A|スコアが70万点以上でクリア<br>(Clear with a score of 700,000 or more)|
-|B|スコアが50万点以上でクリア<br>(Clear with a score of 500,000 or more)|
-|C|スコアが50万点未満でクリア<br>(Clear with a score of less than 500,000 points)|
+|B|スコアが65万点以上でクリア<br>(Clear with a score of 650,000 or more)|
+|C|スコアが60万点以上でクリア<br>(Clear with a score of 600,000 or more)|
+|D|スコアが60万点未満でクリア<br>(Clear with a score of less than 600,000 points)|
 |F|クリア失敗<br>(Clear Failure)|
