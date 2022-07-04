@@ -8,4 +8,5 @@
 - [[0004] カスタムキーテンプレート](tips-0004-extrakeys) [:pencil:](tips-0004-extrakeys/_edit)
 - [[0005] ボタン処理の拡張・上書き](tips-0005-button-expansion) [:pencil:](tips-0005-button-expansion/_edit)
 - [[0006] 既存キーのキーパターン上書き](tips-0006-keypattern-update) [:pencil:](tips-0006-keypattern-update/_edit)
+- [[0007] 作品ページを任意の場所に配置](tips-0007-works-folder) [:pencil:](tips-0007-works-folder/_edit)
 - [[XXXX] tipsテンプレート](tips-XXXX-template) [:pencil:](tips-XXXX-template/_edit)
