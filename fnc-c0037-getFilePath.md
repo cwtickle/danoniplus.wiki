@@ -22,7 +22,7 @@ console.log(getFilePath(`(..)file.txt`, `../js/`)); // [`file.txt`, ``] => file.
 
 // スキンの場合
 console.log(getFilePath(`(..)light`, `../skin/`)); // [`light`, ``] => danoni_skin_light.css
-console.log(getFilePath(`sub/blue`, `../skin/`)); // [`light`, `../skin/sub/`] => ../skin/sub/danoni_skin_blue.css
+console.log(getFilePath(`sub/blue`, `../skin/`)); // [`blue`, `../skin/sub/`] => ../skin/sub/danoni_skin_blue.css
 ```
 
 ### 関連項目
