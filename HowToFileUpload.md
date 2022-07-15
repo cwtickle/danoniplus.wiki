@@ -111,7 +111,7 @@ wp_enqueue_script('Main-Script','https://xxxx/danoni/js/danoni_main.js');
 
 ### 2. 個別ページ作成
 - 投稿 -> 新規追加からページを作成します。
-<img src="https://user-images.githubusercontent.com/44026291/179142352-e2c8ed1a-103f-4080-a326-b19b784e6f68.png" width="80%">
+<img src="https://user-images.githubusercontent.com/44026291/179142352-e2c8ed1a-103f-4080-a326-b19b784e6f68.png" width="90%">
 
 - 「+」ボタンを押して、「カスタムHTML」を選択してください。
 <img src="https://user-images.githubusercontent.com/44026291/179142870-0f543926-1d85-426a-bc5b-bd06f99a023e.png" width="50%">
