@@ -130,5 +130,5 @@ wp_enqueue_script('Main-Script','https://xxxx/danoni/js/danoni_main.js');
 - 譜面本体を、`<!--作品挿入箇所-->`の部分に貼り付けます。
 <img src="https://user-images.githubusercontent.com/44026291/179143608-c6dcab5a-778f-44bc-9fe7-5a6dac419834.png" width="80%">
 
-- プレビューして、問題なく表示・動作することを確認して、公開するとページが表示されます。
+- プレビューもしくは公開するとページが表示されます。
 <img src="https://user-images.githubusercontent.com/44026291/179143879-688a9dd0-cac7-4bee-9736-fe4bb3ed48d0.png" width="80%">
