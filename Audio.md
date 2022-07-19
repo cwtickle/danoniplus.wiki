@@ -27,10 +27,14 @@
 |音量設定|:heavy_check_mark:<br>問題なし|:heavy_check_mark: (Windows) 問題なし<br>:x: (Mac / iPad) 常時100％|
 |フェードイン音量|:heavy_check_mark:<br>問題なし|:heavy_check_mark: (Windows) 問題なし<br>:x: (Mac / iPad) フェードインしない|
 |フェードアウト音量|:heavy_check_mark:<br>問題なし|:heavy_check_mark: (Windows) 問題なし<br>:x: (Mac / iPad) フェードアウトしない|
+|小数のAdjustment|:heavy_check_mark:<br>有効|:x:<br>無効|
 
 ## iOSにおける開始方法の違い
 - iOSの場合、ユーザ操作無しに楽曲を自動再生することができません。  
 このため、iOSに限り開始直前に開始確認ボタンを追加しています。
 
-
-
+## 関連項目
+- [疑似フレーム処理仕様](AboutFrameProcessing)
+- [**endFrame**](dos-h0007-endFrame) (◇) [:pencil:](dos-h0007-endFrame/_edit) プレイ終了フレーム数
+- [**fadeFrame**](dos-h0008-fadeFrame) (◇) [:pencil:](dos-h0008-fadeFrame/_edit) フェードアウト開始フレーム数
+- [**adjustment**](dos-h0009-adjustment) (◇) [:pencil:](dos-h0009-adjustment/_edit) 譜面位置の初期調整- 
