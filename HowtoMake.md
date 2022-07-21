@@ -21,6 +21,8 @@
 - テキストエディター (使いやすいものを利用して良い。以下はおススメを記載。)  
   - [サクラエディタ](https://sakura-editor.github.io/) : HTML, CSS編集用  
   - [Visual Studio Code](https://code.visualstudio.com/) : HTML, CSS + JavaScriptも触る人向け  
+- 楽曲ファイル (mp3, oggファイルなど)
+  - そのままでも使えますが、遅延が気になる場合は [ダンおに曲データjs化ツール](https://github.com/suzme/danoni-base64) で楽曲ファイルをテキスト化すると便利です。このあたりの仕組みは [オーディオ仕様](https://github.com/cwtickle/danoniplus/wiki/Audio) をご覧ください。
 
 ## 譜面作成の概要
 
