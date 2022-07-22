@@ -36,13 +36,14 @@
 ### Flash作品を移植したい、違いを知りたい
 - [ParaFla!ユーザ向け移行概要](forParaFlaUser) ／ [Flash版との機能差異](DifferenceFromFlashVer)
 
-### 音源の遅延を解消したい
+### 音源の再生遅延を解消したい
 - [オーディオ仕様](Audio) ／ [ダンおに曲データjs化ツール](https://github.com/suzme/danoni-base64)
 
-### 譜面にエフェクトや歌詞をつけたい
+### 譜面にエフェクトや歌詞、背景をつけたい
 - [譜面エフェクト仕様](dos_effect)
     - [速度変化](dos-e0001-speedData) ／ [色変化](dos-e0002-colorData) ／ [歌詞表示](dos-e0003-wordData)
     - [背景・マスクの設定](dos-e0004-animationData) ／ [矢印・フリーズアローモーション](dos-e0005-motionData)
+- [背景の表示方法](tips-0002-background)
 
 ### 使用禁止文字について知りたい
 - [譜面データにおける特殊文字の取り扱い](SpecialCharacters)
