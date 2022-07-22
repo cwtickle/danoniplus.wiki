@@ -36,6 +36,9 @@
 ### Flash作品を移植したい、違いを知りたい
 - [ParaFla!ユーザ向け移行概要](forParaFlaUser) ／ [Flash版との機能差異](DifferenceFromFlashVer)
 
+### 音源の遅延を解消したい
+- [オーディオ仕様](Audio) ／ [ダンおに曲データjs化ツール](https://github.com/suzme/danoni-base64)
+
 ### 譜面にエフェクトや歌詞をつけたい
 - [譜面エフェクト仕様](dos_effect)
     - [速度変化](dos-e0001-speedData) ／ [色変化](dos-e0002-colorData) ／ [歌詞表示](dos-e0003-wordData)
@@ -66,7 +69,7 @@
 ### 通常の設定でできないような仕掛けを作りたい (上級者向け、考え方のみ)
 - [カスタムjs(スキンjs)による処理割込み](AboutCustomJs) ／ [カスタム関数の定義](AboutCustomFunction)
 - [オブジェクト構成・ボタン](DOM) ／ [疑似フレーム処理仕様](AboutFrameProcessing)
-- [ローカルストレージ仕様](LocalStorage) ／ [速度変化仕様](SpeedChange) ／ [オーディオ仕様](Audio)
+- [ローカルストレージ仕様](LocalStorage) ／ [速度変化仕様](SpeedChange)
 - [ID一覧](IdReferenceIndex) ／ [オブジェクト一覧](ObjectReferenceIndex)
 
 ### 警告が出た場合の対処方法を知りたい
