@@ -1,12 +1,13 @@
 # オーディオ仕様 / Audio
-- Dancing☆Onigiri (CW Edition)における音源再生は、可能な限りWeb Audio APIを使っています。  
+- Dancing☆Onigiri (CW Edition)における音源再生は、可能な限りWeb Audio APIを使うことで音源の再生遅延を抑えています。  
 しかし、Web Audio APIの仕様で利用できないケースがあり、  
 一部でHTMLのAudio要素を使用しています。
 
 ## Web Audio APIに対応しているパターン
 - :heavy_check_mark: 対応 / :x: 未対応 (HTML Audioで代用)
+- ローカル/リモートどちらでも再生遅延を抑えるには、楽曲データをjs化するのが早いです。
 
-※js, txt形式(エンコード有)は楽曲データをエンコードしたデータのことです。  
+※js, txt形式(エンコード有)は楽曲データをjs化(エンコード)したデータのことです。  
 　[ダンおに曲データjs化ツール](https://github.com/suzme/danoni-base64)にて変換したデータを作成できます。
 
 |    |mp3, ogg形式|js, txt形式(エンコード有)|
