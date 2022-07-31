@@ -13,12 +13,14 @@
 - $区切りの一部譜面ヘッダーについて改行区切りに対応
 - カスタムキーのパターン追記方法を拡張
 - Dランク追加、B, Cランク基準見直し
+- 譜面明細画面周りのボタン仕様、ショートカットキー仕様を見直し
 
 ### 💡 Feature Updates
-- [v27.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.7.0) / [v27.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.6.0) / [v27.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.5.0) / [v27.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.4.0) / [v27.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v27.3.1) / [**v27.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v27.2.0) / [**v27.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v27.1.0) / [v27.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.0.0)
+- [v27.8.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.8.0) / [v27.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.7.0) / [v27.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.6.0) / [v27.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.5.0) / [v27.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.4.0) / [v27.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v27.3.1) / [**v27.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v27.2.0) / [**v27.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v27.1.0) / [v27.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.0.0)
 
 ### 📔 Documentation
 - [ゲーム画面の説明](AboutGameSystem)
+- [ゲーム内で使用できるショートカット](Shortcut)
 - [譜面の作成概要](HowtoMake)
 - [共通設定ファイル仕様](dos_setting) ( [制作者クレジット・基本設定](dos-s0001-makerInfo) )
 - 譜面ヘッダー仕様 ( [autoSpread](dos-h0089-autoSpread) / [windowWidth](dos-h0090-windowWidth) / [windowAlign](dos-h0091-windowAlign) / [customjs](dos-h0019-customjs) / [customcss](dos-h0086-customcss) / [musicTitle](dos-h0001-musicTitle) / [difData](dos-h0002-difData) / [musicUrl](dos-h0011-musicUrl) / [frzColor](dos-h0004-frzColor) / [gaugeX](dos-h0022-gaugeX) / [imgType](dos-h0082-imgType) )
