@@ -127,9 +127,12 @@
     - lnkVolumeL
     - scVolume
   - scoreDetail - 譜面詳細エリア
-    - lnkScoreDetailB - 譜面明細切替ボタン(逆回し) ※ショートカット専用、通常非表示化
-    - lnkScoreDetail - 譜面明細切替ボタン
-      - scScoreDetail
+    - lnkSpeedG - 速度変化グラフ切替ボタン
+      - scSpeedG
+    - lnkDensityG - 譜面密度グラフ切替ボタン
+      - scDensityG
+    - lnkToolDifG - 譜面レベル表示切替ボタン
+      - scToolDifG
     - detailSpeed - 速度変化グラフ描画エリア
       - graphSpeed
       - lblSpeed [[lbl.s_speed](obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
