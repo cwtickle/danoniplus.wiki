@@ -13,7 +13,7 @@
 - $区切りの一部譜面ヘッダーについて改行区切りに対応
 - カスタムキーのパターン追記方法を拡張
 - Dランク追加、B, Cランク基準見直し
-- 譜面明細画面周りのボタン仕様、ショートカットキー仕様を見直し
+- 譜面明細（速度変化・譜面密度グラフなど）への直接移動ボタン及びショートカットを実装
 
 ### 💡 Feature Updates
 - [v27.8.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.8.0) / [v27.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.7.0) / [v27.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.6.0) / [v27.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.5.0) / [v27.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.4.0) / [v27.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v27.3.1) / [**v27.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v27.2.0) / [**v27.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v27.1.0) / [v27.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.0.0)
