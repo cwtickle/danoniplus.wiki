@@ -6,7 +6,7 @@
 
 ## v27.8.1 ([2022-08-01](https://github.com/cwtickle/danoniplus/releases/tag/v27.8.1))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v27.8.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v27.8.1...master#files_bucket) 
-- 🐞 **C)** 重複するID名の解消 ( PR [#1300](https://github.com/cwtickle/danoniplus/pull/1300) ) <- :boom: [**v27.8.0**](Changelog-v27#v2780-2022-07-31)
+- 🐞 **C)** 重複するID名の解消 ( PR [#1300](https://github.com/cwtickle/danoniplus/pull/1300) ) <- :boom: [**v27.8.0**](Changelog-v27#v2780-2022-07-31), [**v11.4.0**](Changelog-v11#v1140-2020-02-05)
     - Eliminate duplicate ID names.
 - 🐞 **C)** 譜面明細画面でID名に英数以外が入りうる問題の修正 ( PR [#1300](https://github.com/cwtickle/danoniplus/pull/1300) ) <- :boom: [**v19.3.0**](Changelog-v19#v1930-2021-01-30)
     - Fixed an issue where non-alphanumeric characters could be included in ID name on the chart details screen.
