@@ -2,7 +2,18 @@
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
 [**<- v27**](Changelog-v27) | **v26** | [**v25 ->**](Changelog-v25)  
-(**🔖 [14 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av26)** )
+(**🔖 [15 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av26)** )
+
+## v26.7.4 ([2022-05-22](https://github.com/cwtickle/danoniplus/releases/tag/v26.7.4))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.7.4/support/v26?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.7.4...support/v26#files_bucket) 
+- 🐞 **C)** 重複するID名の解消 ( PR [#1300](https://github.com/cwtickle/danoniplus/pull/1300) ) <- [**v11.4.0**](Changelog-v11#v1140-2020-02-05)
+    - Eliminate duplicate ID names.
+- 🐞 **C)** 譜面明細画面でID名に英数以外が入りうる問題の修正 ( PR [#1300](https://github.com/cwtickle/danoniplus/pull/1300) ) <- :boom: [**v19.3.0**](Changelog-v19#v1930-2021-01-30)
+    - Fixed an issue where non-alphanumeric characters could be included in ID name on the chart details screen.
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v26.7.4)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v26.7.3...v26.7.4#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v26.7.4.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v26.7.4.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v26.7.4/js/danoni_main.js)
 
 ## v26.7.3 ([2022-05-22](https://github.com/cwtickle/danoniplus/releases/tag/v26.7.3))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.7.3/support/v26?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.7.3...support/v26#files_bucket) 
