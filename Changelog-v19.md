@@ -2,7 +2,16 @@
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
 [**<- v20**](Changelog-v20) | **v19** | [**v18** ->](Changelog-v18)  
-(**🔖 [21 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av19)** )
+(**🔖 [22 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av19)** )
+
+## v19.5.17 ([2022-08-03](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.17))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v19.5.17/support/v19?style=social)](https://github.com/cwtickle/danoniplus/compare/v19.5.17...support/v19#files_bucket) 
+- 🐞 **C)** 重複するID名の解消 ( PR [#1300](https://github.com/cwtickle/danoniplus/pull/1300) ) <- :boom: [**v11.4.0**](Changelog-v11#v1140-2020-02-05)
+- 🐞 **C)** 譜面明細画面でID名に英数以外が入りうる問題の修正 ( PR [#1300](https://github.com/cwtickle/danoniplus/pull/1300) ) <- :boom: [**v19.3.0**](Changelog-v19#v1930-2021-01-30)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v19.5.17)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.5.16...v19.5.17#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.17.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.17.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.5.17/js/danoni_main.js)
 
 ## v19.5.16 ([2022-05-22](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.16))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v19.5.16/support/v19?style=social)](https://github.com/cwtickle/danoniplus/compare/v19.5.16...support/v19#files_bucket) 
