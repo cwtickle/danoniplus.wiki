@@ -85,6 +85,7 @@ g_stateObj.motion = `Brake`;
 - decimalAdjustment (number) ※初期定義なし
 
 ### imgTypeごとの設定
+項目詳細については [imgType](dos-h0082-imgType) もご覧ください。
 - rotateEnabled (boolean): true
    - 画像回転有無。デフォルトはtrue(回転する)。
 - flatStepHeight (number) : 50
