@@ -43,7 +43,8 @@ g_stateObj.motion = `Brake`;
 - volume (number): 100
 - appearance (string): `Visible`
 - filterLock (switch): `OFF`
-    - Appearance の Hidden+/Sudden+ でプレイ中のカバーを固定するかどうかを設定。デフォルトはOFF(固定しない)。
+    - Appearance の Hidden+/Sudden+ でプレイ中のカバーを固定するかどうかを設定。  
+デフォルトはOFF(固定しない)。
 - opacity (number): 100
 
 ### ライフゲージ設定
