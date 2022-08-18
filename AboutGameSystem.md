@@ -273,3 +273,19 @@ Scores may contain unique specifications depending on the work.)
 |C|スコアが60万点以上でクリア<br>(Clear with a score of 600,000 or more)|
 |D|スコアが60万点未満でクリア<br>(Clear with a score of less than 600,000 points)|
 |F|クリア失敗<br>(Clear Failure)|
+
+## Screen Transition Diagram / 画面遷移図
+
+```mermaid
+ graph TD;
+   GameTitle-->Settings;
+   Settings-->KeyConfig;
+   Settings-->Display;
+   Display-->KeyConfig;
+   Settings-->Main;
+   Display-->Main;
+   KeyConfig-->Main;
+   Main-->Result;
+   Result-->Main;
+   Result-->GameTitle;
+```
