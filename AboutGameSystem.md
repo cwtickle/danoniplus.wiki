@@ -277,15 +277,14 @@ Scores may contain unique specifications depending on the work.)
 ## Screen Transition Diagram / 画面遷移図
 
 ```mermaid
- graph TD;
-   GameTitle-->Settings;
-   Settings-->KeyConfig;
-   Settings-->Display;
-   Display-->KeyConfig;
-   Settings-->Main;
-   Display-->Main;
-   KeyConfig-->Main;
+ graph LR;
+   GameTitle--ClickHere-->Settings/Display;
+   Settings/Display--KeyConfig-->KeyConfig;
+   Settings/Display--Play-->Main;
+   KeyConfig--Play-->Main;
    Main-->Result;
-   Result-->Main;
-   Result-->GameTitle;
+   Result--Retry-->Main;
+   Result--Back-->GameTitle;
+   Result--CopyResult-->Result;
 ```
+
