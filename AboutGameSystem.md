@@ -279,12 +279,13 @@ Scores may contain unique specifications depending on the work.)
 ```mermaid
  graph LR;
    GameTitle--ClickHere-->Settings/Display;
+   Settings/Display--Back-->GameTitle;
    Settings/Display--KeyConfig-->KeyConfig;
    Settings/Display--Play-->Main;
    KeyConfig--Play-->Main;
+   KeyConfig--ToSettings-->Settings/Display;
    Main-->Result;
    Result--Retry-->Main;
    Result--Back-->GameTitle;
    Result--CopyResult-->Result;
 ```
-
