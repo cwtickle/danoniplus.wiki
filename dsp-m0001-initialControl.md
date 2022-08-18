@@ -42,3 +42,18 @@
 このタイミングで g_detailObj が初期化される。
 
 以上の処理が完了後、タイトル画面描画を行う ( **titleinit** 関数 )
+
+### フローチャート
+```mermaid
+flowchart TD
+    current-->|"css/jsファイルの読込"| importCssFile2-->B[loadScript2]-->initialControl;
+    initialControl-->titleInit;
+
+subgraph initialControl
+    A([start])-->|作品別ローカルストレージの読込| loadLocalStorage-->|"譜面データの読み込み(1ファイル目)"| loadChartFile-->|共通設定ファイルパスの取得| getFilePath-->|共通設定ファイルの読込| C[loadScript2]-->|"譜面ヘッダーの読込(外部ファイル他)"| preheaderConvert-->|"カスタムjs/cssファイルの読込"| loadMultipleFiles2-->|譜面ヘッダーの読込| headerConvert-->|"カスタムキー設定の読込"| keysConvert-->|可変ウィンドウサイズを更新| updateWindowSiz-->|譜面詳細情報取得| E[getScoreDetailData]
+    E-->F{外部ファイル};
+    F-->|あり| G[loadChartFile]-->|"譜面をファイル分割時、初期色やゲージ情報を追加取得"| H[resetColorAndGauge]-->K[getScoreDetailData];
+    F-->|なし| Z([end])
+    K-->Z
+end
+```
