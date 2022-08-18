@@ -16,6 +16,7 @@
 以上の処理が完了後、プレイ画面描画を行う ( Maininit 関数 )
 
 ### フローチャート
+- 点線はローカル時もしくはエラー時の遷移を表す。
 ```mermaid
 flowchart TD
     loadMusic-->setAudio
