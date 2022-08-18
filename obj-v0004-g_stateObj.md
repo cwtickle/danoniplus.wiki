@@ -41,6 +41,7 @@ g_stateObj.motion = `Brake`;
 - adjustment (number): 0
 - fadein (number): 0
 - volume (number): 100
+- scoreDetail (string): `Speed`
 - appearance (string): `Visible`
 - filterLock (switch): `OFF`
     - Appearance の Hidden+/Sudden+ でプレイ中のカバーを固定するかどうかを設定。  
@@ -61,7 +62,6 @@ g_stateObj.motion = `Brake`;
 ### 設定画面上の見え方
 - dataSaveFlg (boolean): true
 - scoreDetailViewFlg (boolean): false
-- scoreDetail (string): `Speed`
 
 ### ディスプレイ設定
 - d_stepzone (switch): `ON`
