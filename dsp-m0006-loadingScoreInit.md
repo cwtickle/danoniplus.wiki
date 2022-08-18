@@ -14,3 +14,26 @@
 5. Firefoxのみ、画像ファイルが全て読込済みであることを確認してからプレイを開始 ( **loadScoreInit** 関数 )
 
 以上の処理が完了後、プレイ画面描画を行う ( Maininit 関数 )
+
+### フローチャート
+```mermaid
+flowchart TD
+    loadMusic-->setAudio
+    setAudio-->readyToStart-->initWebAudioAPIfromBase64-->musicAfterLoaded
+    setAudio.->musicAfterLoaded
+    musicAfterLoaded-->loadingScoreInit
+    readyToStart-->loadMp3
+    loadMp3-->initWebAudioAPIfromURL-->musicAfterLoaded
+    loadMp3.->musicAfterLoaded
+    loadingScoreInit-->mainInit
+
+subgraph loadingScoreInit
+    loadChartFile-->scoreConvert-->getLastFrame-->getFirstArrowFrame-->getStartFrame-->setSpeedOnFrame-->setMotionOnFrame-->getFirstArrivalFrame
+    getFirstArrivalFrame-->convertReplaceNums
+    convertReplaceNums-->A{先頭フレームが基点位置より前}
+    A-->|Yes| B[scoreConvert]-->C[setSpeedOnFrame]-->D[getFirstArrivalFrame]-->E[シャッフル/アシスト設定]
+    A-->|No| E
+    E-->calcLifeVals-->pushArrows
+    pushArrows-->getArrowSettings
+end
+```
