@@ -42,6 +42,8 @@ g_stateObj.motion = `Brake`;
 - fadein (number): 0
 - volume (number): 100
 - appearance (string): `Visible`
+- filterLock (switch): `OFF`
+    - Appearance の Hidden+/Sudden+ でプレイ中のカバーを固定するかどうかを設定。デフォルトはOFF(固定しない)。
 - opacity (number): 100
 
 ### ライフゲージ設定
@@ -79,3 +81,9 @@ g_stateObj.motion = `Brake`;
 - realAdjustment (number) ※初期定義なし
 - intAdjustment (number) ※初期定義なし
 - decimalAdjustment (number) ※初期定義なし
+
+### imgTypeごとの設定
+- rotateEnabled (boolean): true
+   - 画像回転有無。デフォルトはtrue(回転する)。
+- flatStepHeight (number) : 50
+   - Flat時ステップ間隔。デフォルトは50(矢印サイズ)。
