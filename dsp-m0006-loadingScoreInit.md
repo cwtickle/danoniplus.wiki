@@ -34,7 +34,7 @@ subgraph loadingScoreInit
     convertReplaceNums-->A{先頭フレームが基点位置より前}
     A-->|Yes| B[scoreConvert]-->C[setSpeedOnFrame]-->D[getFirstArrivalFrame]-->E[シャッフル/アシスト設定]
     A-->|No| E
-    E-->calcLifeVals-->pushArrows
-    pushArrows-->getArrowSettings-->R([end])
+    E-->|"ライフ回復・ダメージ量の算出"| calcLifeVals-->|"矢印・フリーズアローデータの格納"| pushArrows
+    pushArrows-->|メインに入る前の最終初期化処理| getArrowSettings-->R([end])
 end
 ```
