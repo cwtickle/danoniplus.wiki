@@ -42,6 +42,7 @@ g_stateObj.motion = `Brake`;
 - fadein (number): 0
 - volume (number): 100
 - scoreDetail (string): `Speed`
+    - 譜面明細画面の切替ボタンに表示する設定名。ver27.8.0以降はボタンを分割したため、未使用。
 - appearance (string): `Visible`
 - filterLock (switch): `OFF`
     - Appearance の Hidden+/Sudden+ でプレイ中のカバーを固定するかどうかを設定。  
