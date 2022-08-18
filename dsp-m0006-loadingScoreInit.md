@@ -28,7 +28,7 @@ flowchart TD
     loadingScoreInit-->mainInit
 
 subgraph loadingScoreInit
-    loadChartFile-->scoreConvert-->getLastFrame-->getFirstArrowFrame-->getStartFrame-->setSpeedOnFrame-->setMotionOnFrame-->getFirstArrivalFrame
+    Q[(start)]-->loadChartFile-->|譜面ファイル読込| scoreConvert-->getLastFrame-->getFirstArrowFrame-->getStartFrame-->setSpeedOnFrame-->setMotionOnFrame-->getFirstArrivalFrame
     getFirstArrivalFrame-->convertReplaceNums
     convertReplaceNums-->A{先頭フレームが基点位置より前}
     A-->|Yes| B[scoreConvert]-->C[setSpeedOnFrame]-->D[getFirstArrivalFrame]-->E[シャッフル/アシスト設定]
