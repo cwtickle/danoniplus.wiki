@@ -35,8 +35,22 @@ async function load() {
 }
 ```
 
+### フローチャート
+```mermaid
+flowchart TD
+    S([start])-->loadMultipleFiles2-->E([end])
+
+subgraph loadMultipleFiles2
+    A["ファイルの拡張子を取得"]-->B{ファイルの種類}-->|"jsファイル"| loadScript2;
+    B-->|"cssファイル"| importCssFile2;
+end
+```
+
 ## loadMultipleFiles
-- ver26.2.0以前の関数です。今後、非推奨となる予定です。
+- ver26.2.0以前の関数です。現在は非推奨になっています。
+
+<details>
+<summary>（参考）loadMultipleFiles の引数、使い方</summary>
 
 ### 引数（括弧内はデフォルト値）
 
@@ -57,6 +71,8 @@ loadMultipleFiles(0, g_headerObj.jsData, `js`, _ => {
 	loadDos(_ => getScoreDetailData(0), 0, true);
 });
 ```
+
+</details>
 
 ### 関連項目
 - [**getFilePath**](fnc-c0037-getFilePath)
