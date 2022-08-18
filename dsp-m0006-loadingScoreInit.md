@@ -28,12 +28,12 @@ flowchart TD
     loadingScoreInit-->mainInit
 
 subgraph loadingScoreInit
-    Q[(start)]-->loadChartFile-->|譜面ファイル読込| scoreConvert-->getLastFrame-->getFirstArrowFrame-->getStartFrame-->setSpeedOnFrame-->setMotionOnFrame-->getFirstArrivalFrame
-    getFirstArrivalFrame-->convertReplaceNums
+    Q([start])-->|譜面ファイル読込| loadChartFile-->|譜面データ分割| scoreConvert-->|最終フレーム数取得| getLastFrame-->|最初の矢印データがあるフレーム数を取得| getFirstArrowFrame-->|"開始フレーム数の取得(フェードイン加味)"| getStartFrame-->|フレームごとの速度を取得| setSpeedOnFrame-->|Motionオプション適用時の矢印別の速度を取得| setMotionOnFrame-->|"最初のフレームで出現する矢印が、ステップゾーンに到達するまでのフレーム数を取得"|getFirstArrivalFrame
+    getFirstArrivalFrame-->|"キーパターン(デフォルト)に対応する矢印番号を格納"| convertReplaceNums
     convertReplaceNums-->A{先頭フレームが基点位置より前}
     A-->|Yes| B[scoreConvert]-->C[setSpeedOnFrame]-->D[getFirstArrivalFrame]-->E[シャッフル/アシスト設定]
     A-->|No| E
     E-->calcLifeVals-->pushArrows
-    pushArrows-->getArrowSettings
+    pushArrows-->getArrowSettings-->R([end])
 end
 ```
