@@ -187,7 +187,7 @@
 - [checkDuplicatedObjects (_obj)](fnc-c0038-checkDuplicatedObjects) [:pencil:](fnc-c0038-checkDuplicatedObjects/_edit)
 
 #### その他の設定
-- [copyTextToClipboard (_textVal)](fnc-c0028-copyTextToClipboard) [:pencil:](fnc-c0028-copyTextToClipboard/_edit)
+- [**copyTextToClipboard** (_textVal, _msg)](fnc-c0028-copyTextToClipboard) [:pencil:](fnc-c0028-copyTextToClipboard/_edit)
 - [**getQueryParamVal** (_name)](fnc-c0025-getQueryParamVal) [:pencil:](fnc-c0025-getQueryParamVal/_edit)
 - [transFrameToTimer (_frame)](fnc-c0030-transFrameToTimer) [:pencil:](fnc-c0030-transFrameToTimer/_edit)
 - [transTimerToFrame (_str)](fnc-c0031-transTimerToFrame) [:pencil:](fnc-c0031-transTimerToFrame/_edit)
