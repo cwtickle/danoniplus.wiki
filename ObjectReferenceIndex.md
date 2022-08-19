@@ -55,7 +55,7 @@
        - getLinkSiz (_name)
        - createCreditBtn (_id, _text, _url)
     - flowTitleTimeline ()
-3. 設定画面表示
+3. [設定画面表示](dsp-m0003-optionInit)
     - optionInit ()
 4. 設定画面（Display）表示
     - settingsDisplayInit ()
