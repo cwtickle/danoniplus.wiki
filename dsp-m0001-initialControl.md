@@ -53,7 +53,7 @@ subgraph initialControl
     A([start])-->|作品別ローカルストレージの読込| loadLocalStorage-->|"譜面データの読み込み(1ファイル目)"| loadChartFile-->|共通設定ファイルパスの取得| getFilePath-->|共通設定ファイルの読込| C[loadScript2]-->|"譜面ヘッダーの読込(外部ファイル他)"| preheaderConvert-->|"カスタムjs/cssファイルの読込"| loadMultipleFiles2-->|譜面ヘッダーの読込| headerConvert-->|"カスタムキー設定の読込"| keysConvert-->|可変ウィンドウサイズを更新| updateWindowSiz-->|譜面詳細情報取得| E[getScoreDetailData]
     E.->getScoreDetailData;
     E-->F{他の外部譜面ファイル};
-    F-->|なし| Z([end]);
+    F-->|なし| L["カスタム関数の実行<br>(g_customJs.preTitle)"]-->Z([end]);
     F-->|"あり<br>譜面ファイル読込"| G[loadChartFile]-->|"初期色やゲージ情報を追加取得"| H[resetColorAndGauge]-->K[getScoreDetailData];
     K-->F;
     K.->getScoreDetailData;
