@@ -22,12 +22,12 @@
 ```mermaid
 flowchart TD
     load-->setAudio;
-    setAudio-->readyToStart-->initWebAudioAPIfromBase64-->musicAfterLoaded;
-    setAudio.->musicAfterLoaded;
+    setAudio-->readyToStart-->|"エンコード済み音源ファイルがある"| initWebAudioAPIfromBase64-->musicAfterLoaded;
+    setAudio.->|"音源取得失敗時"| musicAfterLoaded;
     musicAfterLoaded-->loadingScoreInit;
     readyToStart-->loadMp3;
-    loadMp3-->initWebAudioAPIfromURL-->musicAfterLoaded;
-    loadMp3.->musicAfterLoaded;
+    loadMp3-->|"音源ファイルが<br>サーバー上にある"| initWebAudioAPIfromURL-->musicAfterLoaded;
+    loadMp3.->|"音源ファイルが<br>ローカルファイルにある"|musicAfterLoaded;
     loadingScoreInit-->mainInit;
 
 subgraph loadMusic
