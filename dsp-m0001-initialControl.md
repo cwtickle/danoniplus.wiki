@@ -100,3 +100,9 @@ click Q "https://github.com/cwtickle/danoniplus/wiki/fnc-c0019-preloadFile" _bla
 style Q stroke:#0000ff;
 style Q stroke-width:4px;
 ```
+
+### 関連項目
+- [ソースの構成](AboutSource)
+- [ローカルストレージ仕様](LocalStorage)
+- [譜面ヘッダー仕様](dos_header)
+- [カスタムJs(スキンJs)による処理割り込み](AboutCustomJs)
