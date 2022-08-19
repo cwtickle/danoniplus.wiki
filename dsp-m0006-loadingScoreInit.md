@@ -46,7 +46,7 @@ subgraph loadingScoreInit
     R-->|Yes| S["譜面データ分割<br>(preblankFrame調整後)<br>scoreConvert"]-->T[setSpeedOnFrame]-->U[getFirstArrivalFrame]-->V[シャッフル/アシスト設定]
     R-->|No| V
     V-->W["ライフ回復・ダメージ量の算出<br>calcLifeVals"]-->X
-    X-->Y["メインに入る前の最終初期化処理<br>getArrowSettings"]-->L["ユーザカスタムイベント<br>(プレイ開始直前)<br>g_customObj.loading"]
+    X-->Y["メインに入る前の最終初期化処理／<br>ローカルストレージ保存処理<br>getArrowSettings"]-->L["ユーザカスタムイベント<br>(プレイ開始直前)<br>g_customObj.loading"]
 -->Z([end])
 end;
 
