@@ -18,6 +18,7 @@
 ### フローチャート
 - 点線はローカル時もしくはエラー時の遷移を表す。
 - カスタムJs/スキンJsによる差し込み処理は水色で表記。
+- 関連ページがあるボックスは青枠で表記。
 ```mermaid
 flowchart TD
     load-->setAudio;
@@ -61,4 +62,7 @@ end;
 style b1 fill:#00ffff;
 style B2 fill:#00ffff;
 style L fill:#00ffff;
+click B "https://github.com/cwtickle/danoniplus/wiki/fnc-c0011-loadChartFile" _blank;
+style B stroke:#0000ff;
+style B stroke-width:4px;
 ```
