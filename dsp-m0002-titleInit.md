@@ -6,6 +6,7 @@
 
 ### フローチャート
 - カスタムJs/スキンJsによる差し込み処理は水色で表記。
+- 関連ページがあるボックスは青枠で表記。
 ```mermaid
 flowchart TD
     A([start])-->titleInit-->Z([end])
@@ -29,4 +30,16 @@ end;
 style G fill:#00ffff;
 style N fill:#00ffff;
 style b2 fill:#00ffff;
+click B "fnc-c0021-clearWindow" _blank;
+style B stroke:#0000ff;
+style B stroke-width:4px;
+click F "fnc-c0013-makeWarningWindow" _blank;
+style F stroke:#0000ff;
+style F stroke-width:4px;
+click M "fnc-c0035-setShortcutEvent" _blank;
+style M stroke:#0000ff;
+style M stroke-width:4px;
+click a1 "fnc-c0036-makeColorGradation" _blank;
+style a1 stroke:#0000ff;
+style a1 stroke-width:4px;
 ```
