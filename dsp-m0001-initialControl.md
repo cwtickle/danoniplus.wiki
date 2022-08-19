@@ -55,7 +55,7 @@ subgraph initialControl
     K-->L{他の外部譜面ファイル};
     L-->|なし| M["カスタム関数の実行<br>g_customJs.preTitle"]-->Z([end]);
     L-->|"あり"| N["譜面ファイル読込<br>loadChartFile"]-->O["初期色やゲージ情報を追加取得<br>resetColorAndGauge"]-->P["譜面詳細情報取得<br>getScoreDetailData"];
-    P-->K;
+    P-->L;
     P.->getScoreDetailData;
 end
 
