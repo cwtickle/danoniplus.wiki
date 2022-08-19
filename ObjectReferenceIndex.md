@@ -50,7 +50,7 @@
     - **preheaderConvert** (_dosObj)
         - updateLocalDesc ()
     - **headerConvert** (_dosObj)
-2. タイトル表示
+2. [タイトル表示](dsp-m0002-titleInit)
     - titleInit ()
        - getLinkSiz (_name)
        - createCreditBtn (_id, _text, _url)
