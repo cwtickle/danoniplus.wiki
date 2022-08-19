@@ -11,8 +11,11 @@ flowchart TD
     A([start])-->titleInit-->Z([end])
 
 subgraph titleInit
-    B["画面クリア・背景再描画<br>clearWindow"]-->C["背景矢印の表示"]-->D["backtitle_data(背景)用オブジェクトの作成"]-->E-->F["警告メッセージの初期表示<br>makeWarningWindow"];
+    B["画面クリア・背景再描画<br>clearWindow"]-->C["背景矢印の表示"]-->D["backtitle_data(背景)用オブジェクトの作成"];
+    D-->E-->F["警告メッセージの初期表示<br>makeWarningWindow"];
     F-->G["ユーザカスタムイベント<br>g_customObj.title"]-->H["バージョン情報取得"]-->I["ボタン作成・配置"]-->J["コメントエリア作成"]-->K["masktitle_data(マスク)用オブジェクトの作成"]-->L-->M["キー操作イベントの作成<br>setShortcutEvent"]-->N["ユーザスキン設定<br>g_skinJsObj.title"];
+    B.->|"デフォルトデザイン<br>未使用時はスキップ"| D;
+    D.->|"デフォルトデザイン<br>未使用時はスキップ"| F;
 end;
 
 subgraph E["タイトル・曲名文字の描画"]
