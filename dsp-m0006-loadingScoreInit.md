@@ -29,12 +29,12 @@ flowchart TD
     loadingScoreInit-->mainInit
 
 subgraph loadingScoreInit
-    Q([start])-->|譜面ファイル読込| loadChartFile-->|譜面データ分割| scoreConvert-->|最終フレーム数取得| getLastFrame-->|最初の矢印データがあるフレーム数を取得| getFirstArrowFrame-->|"開始フレーム数の取得(フェードイン加味)"| getStartFrame-->|フレームごとの速度を取得| setSpeedOnFrame-->|Motionオプション適用時の矢印別の速度を取得| setMotionOnFrame-->|"最初のフレームで出現する矢印が、ステップゾーンに到達するまでのフレーム数を取得"|getFirstArrivalFrame
-    getFirstArrivalFrame-->|"キーパターン(デフォルト)に対応する矢印番号を格納"| convertReplaceNums
-    convertReplaceNums-->A{先頭フレームが基点位置より前}
-    A-->|Yes| B[scoreConvert]-->C[setSpeedOnFrame]-->D[getFirstArrivalFrame]-->E[シャッフル/アシスト設定]
-    A-->|No| E
-    E-->|"ライフ回復・ダメージ量の算出"| calcLifeVals-->|"矢印・フリーズアローデータの格納"| pushArrows
-    pushArrows-->|メインに入る前の最終初期化処理| getArrowSettings-->R([end])
+    A([start])-->B["譜面ファイル読込<br>loadChartFile"]-->C["譜面データ分割<br>(preblankFrame調整前)<br>scoreConvert"]-->D["最終フレーム数取得<br>getLastFrame"]-->E["最初の矢印データがあるフレーム数を取得<br>getFirstArrowFrame"]-->F["開始フレーム数の取得(フェードイン加味)<br>getStartFrame"]-->G["フレームごとの速度を取得<br>setSpeedOnFrame"]-->H["Motionオプション適用時の矢印別の速度を取得<br>setMotionOnFrame"]-->I["最初のフレームで出現する矢印が、<br>ステップゾーンに到達するまでのフレーム数を取得<br>getFirstArrivalFrame"]
+    I-->J["キーパターン(デフォルト)に対応する矢印番号を格納<br>convertReplaceNums"]
+    J-->R{先頭フレームが基点位置より前}
+    R-->|Yes| S["譜面データ分割<br>(preblankFrame調整後)<br>scoreConvert"]-->T[setSpeedOnFrame]-->U[getFirstArrivalFrame]-->V[シャッフル/アシスト設定]
+    R-->|No| V
+    V-->W["ライフ回復・ダメージ量の算出<br>calcLifeVals"]-->X["矢印・フリーズアローデータの格納<br>pushArrows"]
+    X-->Y["メインに入る前の最終初期化処理<br>getArrowSettings"]-->Z([end])
 end
 ```
