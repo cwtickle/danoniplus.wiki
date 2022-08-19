@@ -45,9 +45,17 @@ subgraph loadingScoreInit
     J-->R{先頭フレームが基点位置より前}
     R-->|Yes| S["譜面データ分割<br>(preblankFrame調整後)<br>scoreConvert"]-->T[setSpeedOnFrame]-->U[getFirstArrivalFrame]-->V[シャッフル/アシスト設定]
     R-->|No| V
-    V-->W["ライフ回復・ダメージ量の算出<br>calcLifeVals"]-->X["矢印・フリーズアローデータの格納<br>pushArrows"]
+    V-->W["ライフ回復・ダメージ量の算出<br>calcLifeVals"]-->X
     X-->Y["メインに入る前の最終初期化処理<br>getArrowSettings"]-->L["ユーザカスタムイベント<br>(プレイ開始直前)<br>g_customObj.loading"]
 -->Z([end])
+end;
+
+subgraph X["矢印・フリーズアローデータの格納<br>pushArrows"]
+    x3([start])-->a3["矢印・フリーズアローの出現位置計算<br>calcNotes"]-->b3["個別加速データの出現位置計算"]-->c3["個別・全体色変化、モーションデータの<br>タイミング更新・データ格納<br>calcDataTiming<br>calcAnimationData"]-->d3["フレーム毎速度配列の作成"]-->y3([end]);
+end;
+
+subgraph a3["矢印・フリーズアローの出現位置計算<br>calcNotes"]
+    x4([start])-->a4["全体速度変化の最後尾データ取得<br>(getSpeedPos)"]-->b4[/Loop start\]-->c4["ステップゾーンから逆算して<br>初期位置と出現フレーム数を算出<br>getArrowStartFrame"]-->d4["出現フレーム毎の矢印データを格納<br>(setNotes)"]-->e4[\Loop end/]-->y4([end]);
 end;
 
 style b1 fill:#00ffff;
