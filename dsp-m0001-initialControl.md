@@ -46,7 +46,7 @@
 ### フローチャート
 ```mermaid
 flowchart TD
-    current-->a1["danoni_main.css / danoni_constants.js の読込<br>importCssFile2<br>loadScript2"]-->initialControl;
+    a0["danoni_main.jsが配置されているパスを取得<br>current"]-->a1["danoni_main.css / danoni_constants.js の読込<br>importCssFile2<br>loadScript2"]-->initialControl;
     initialControl-->titleInit;
 
 subgraph initialControl
