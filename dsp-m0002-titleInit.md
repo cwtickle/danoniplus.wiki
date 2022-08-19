@@ -20,7 +20,7 @@ subgraph E["タイトル・曲名文字の描画"]
 end;
 
 subgraph L["タイトル画面でのフレーム毎処理<br>flowTitleTimeline"]
-    a2([start])-->b2["ユーザカスタムイベント<br>(フレーム毎処理)<br>g_customObj.titleEnterFrame"]-->c2["背景・マスクモーションの実行<br>drawTitleResultMotion"]-->d2["フレームカウント処理"]-->e2([end])-->|"フレーム毎に実行"| a2
+    a2([start])-->b2["ユーザカスタムイベント<br>(フレーム毎処理)<br>g_customObj.titleEnterFrame"]-->c2["背景・マスクモーションの実行<br>drawTitleResultMotion"]-->d2["フレームカウント処理"]-->e2([end]).->|"フレーム毎に実行"| a2
 end;
 
 style G fill:#00ffff;
