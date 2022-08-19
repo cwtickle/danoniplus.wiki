@@ -2,6 +2,42 @@
 - Dancing☆Onigiri (CW Edition)では、複数ブランチにより管理しています。  
 暗黙ルールだったため、念のため明文化します。
 
+```mermaid
+gitGraph
+   commit id:"000" tag:"v19.5.0"
+   branch develop
+   checkout develop
+   commit id:"001"
+   branch featureA
+   commit id:"002-1"
+   commit id:"002-2"
+   checkout develop
+   merge featureA
+   branch featureB
+   commit id:"003-1"
+   commit id:"003-2"
+   checkout develop
+   merge featureB
+   commit id:"004"
+   checkout main
+   merge develop tag:"v19.6.0"
+   checkout develop
+   branch featureC
+   commit id:"004-1"
+   commit id:"004-2"
+   checkout main
+   branch support/v19
+   checkout develop
+   merge featureC
+   checkout support/v19
+   commit id:"005-1" tag:"v19.6.1"
+   commit id:"005-2" tag:"v19.6.2"
+   checkout develop
+   commit id:"006"
+   checkout main
+   merge develop tag:"v20.0.0"
+```
+
 ## master
 - リリース専用ブランチ。  
 コミット間違いを除き、このブランチからリリースされます。  
