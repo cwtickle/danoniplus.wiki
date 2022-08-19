@@ -42,4 +42,8 @@ style M stroke-width:4px;
 click a1 "https://github.com/cwtickle/danoniplus/wiki/fnc-c0036-makeColorGradation" _blank;
 style a1 stroke:#0000ff;
 style a1 stroke-width:4px;
+click b1 "https://github.com/cwtickle/danoniplus/wiki/fnc-c0009-getFontSize" _blank;
+style b1 stroke:#0000ff;
+style b1 stroke-width:4px;
+
 ```
