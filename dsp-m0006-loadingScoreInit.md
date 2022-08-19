@@ -70,4 +70,5 @@ style B stroke-width:4px;
 ### 関連項目
 - [速度変化仕様](SpeedChange)
 - [オーディオ仕様](Audio)
+- [ローカルストレージ仕様](LocalStorage)
 - [カスタムJs(スキンJs)による処理割り込み](AboutCustomJs)
