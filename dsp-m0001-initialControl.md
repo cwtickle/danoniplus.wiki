@@ -46,6 +46,9 @@
 ### フローチャート
 - カスタムJs/スキンJsによる差し込み処理は水色で表記。
 - 関連ページがあるボックスは青枠で表記。
+
+※この時点では譜面明細表示（速度変化、譜面密度、レベル計算）に必要なデータのみを取り込む。  
+　色変化・歌詞表示、タイトル以外の背景・マスクモーションはデータ格納しない。
 ```mermaid
 flowchart TD
     a0["danoni_main.jsが配置されているパスを取得<br>current"]-->a1["danoni_main.css の読込<br>importCssFile2"]-->b1["danoni_constants.js の読込<br>loadScript2"]-->initialControl;
@@ -62,7 +65,7 @@ subgraph initialControl
 end
 
 subgraph getScoreDetailData
-    storeBaseData-->scoreConvert
+    storeBaseData-->a2["譜面データ分割<br>scoreConvert ※"]
 end;
 
 style M fill:#00ffff;
