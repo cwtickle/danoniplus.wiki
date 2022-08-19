@@ -44,3 +44,7 @@ style G stroke:#0000ff,stroke-width:4px;
 style H fill:#00ffff;
 style k2 fill:#00ffff;
 ```
+
+### 関連項目
+- [ローカルストレージ仕様](LocalStorage)
+- [カスタムJs(スキンJs)による処理割り込み](AboutCustomJs)
