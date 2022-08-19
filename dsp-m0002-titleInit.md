@@ -10,13 +10,18 @@ flowchart TD
 
 subgraph titleInit
     B["画面クリア・背景再描画<br>clearWindow"]-->C["背景矢印の表示"]-->D["backtitle_data(背景)用オブジェクトの作成"]-->E-->F["警告メッセージの初期表示<br>makeWarningWindow"];
-    F-->G["ユーザカスタムイベント<br>g_customObj.title"]-->H["バージョン情報取得"]-->I["ボタン作成・配置"]-->J["コメントエリア作成"]-->K["masktitle_data(マスク)用オブジェクトの作成"]-->L["キー操作イベントの作成<br>setShortcutEvent"]-->M["ユーザスキン設定<br>g_skinJsObj.title"]
+    F-->G["ユーザカスタムイベント<br>g_customObj.title"]-->H["バージョン情報取得"]-->I["ボタン作成・配置"]-->J["コメントエリア作成"]-->K["masktitle_data(マスク)用オブジェクトの作成"]-->L-->M["キー操作イベントの作成<br>setShortcutEvent"]-->N["ユーザスキン設定<br>g_skinJsObj.title"];
 end;
 
 subgraph E["タイトル・曲名文字の描画"]
     a1["曲名文字のグラデーション取得<br>makeColorGradation"]-->b1["曲名文字のフォントサイズ取得<br>getFontSize"]-->c1["曲名文字のアニメーション設定"];
 end;
 
+subgraph L["タイトル画面でのフレーム毎処理<br>flowTitleTimeline"]
+    a2([start])-->b2["ユーザカスタムイベント<br>(フレーム毎処理)<br>g_customObj.titleEnterFrame"]-->c2["背景・マスクモーションの実行<br>drawTitleResultMotion"]-->d2["フレームカウント処理"]-->e2([end])-->|"フレーム毎に実行"| a2
+end;
+
 style G fill:#00ffff;
-style M fill:#00ffff;
+style N fill:#00ffff;
+style b2 fill:#00ffff;
 ```
