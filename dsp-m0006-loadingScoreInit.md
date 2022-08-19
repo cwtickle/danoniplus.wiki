@@ -66,3 +66,8 @@ click B "https://github.com/cwtickle/danoniplus/wiki/fnc-c0011-loadChartFile" _b
 style B stroke:#0000ff;
 style B stroke-width:4px;
 ```
+
+### 関連項目
+- [速度変化仕様](SpeedChange)
+- [オーディオ仕様](Audio)
+- [カスタムJs(スキンJs)による処理割り込み](AboutCustomJs)
