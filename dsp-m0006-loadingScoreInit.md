@@ -56,7 +56,7 @@ subgraph X["矢印・フリーズアローデータの格納<br>pushArrows"]
 end;
 
 subgraph a3["矢印・フリーズアローの出現位置計算 / calcNotes"]
-    x4([start])-->a4["全体速度変化の最後尾データ取得<br>getSpeedPos"]-->b4[/Loop start\]-->c4["ステップゾーンから逆算して<br>初期位置と出現フレーム数を算出<br>getArrowStartFrame"]-->d4["出現フレーム毎の矢印データを格納<br>setNotes"]-->e4[\Loop end/]-->y4([end]);
+    a4["全体速度変化の最後尾データ取得<br>getSpeedPos"]-->b4[/Loop start\]-->c4["ステップゾーンから逆算して<br>初期位置と出現フレーム数を算出<br>getArrowStartFrame"]-->d4["出現フレーム毎の矢印データを格納<br>setNotes"]-->e4[\Loop end/];
 end;
 
 subgraph b3["個別加速データの出現位置計算"]
