@@ -52,11 +52,19 @@ subgraph loadingScoreInit
 end;
 
 subgraph X["矢印・フリーズアローデータの格納<br>pushArrows"]
-    x3([start])-->a3["矢印・フリーズアローの出現位置計算<br>calcNotes"]-->b3["個別加速データの出現位置計算"]-->c3["個別・全体色変化、モーションデータの<br>タイミング更新・データ格納<br>calcDataTiming<br>calcAnimationData"]-->d3["フレーム毎速度配列の作成"]-->y3([end]);
+    x3([start])-->a3["矢印・フリーズアローの出現位置計算<br>calcNotes"]-->b3["個別加速データの出現位置計算"]-->c3-->d3-->e3["歌詞表示、背景/マスク表示のフェードイン時調整処理<br>calcAnimationData"]-->f3["フレーム毎速度配列の作成"]-->y3([end]);
 end;
 
-subgraph a3["矢印・フリーズアローの出現位置計算<br>calcNotes"]
+subgraph a3["矢印・フリーズアローの出現位置計算 / calcNotes"]
     x4([start])-->a4["全体速度変化の最後尾データ取得<br>(getSpeedPos)"]-->b4[/Loop start\]-->c4["ステップゾーンから逆算して<br>初期位置と出現フレーム数を算出<br>getArrowStartFrame"]-->d4["出現フレーム毎の矢印データを格納<br>(setNotes)"]-->e4[\Loop end/]-->y4([end]);
+end;
+
+subgraph c3["個別・全体色変化のタイミング更新・データ格納 / calcDataTiming"]
+    a5["ステップゾーンから逆算して<br>初期位置と出現フレーム数を算出<br>getArrowStartFrame"]-->b5["色変化データ格納<br>pushColors"];
+end;
+
+subgraph d3["モーションデータのタイミング更新・データ格納 / calcDataTiming"]
+    a6["ステップゾーンから逆算して<br>初期位置と出現フレーム数を算出<br>getArrowStartFrame"]-->b6["モーションデータ格納<br>pushCssMotions"];
 end;
 
 style b1 fill:#00ffff;
