@@ -64,7 +64,7 @@ subgraph c3["個別・全体色変化のタイミング更新・データ格納 
 end;
 
 subgraph d3["モーションデータのタイミング更新・データ格納 / calcDataTiming"]
-    a6["ステップゾーンから逆算して<br>初期位置と出現フレーム数を算出<br>getArrowStartFrame"]-->b6["モーションデータ格納<br>pushCssMotions"];
+    a6["ステップゾーンから逆算して<br>初期位置と出現フレーム数を算出<br>getArrowStartFrame"]-->b6["矢印・フリーズアローモーションデータ格納<br>pushCssMotions"];
 end;
 
 style b1 fill:#00ffff;
