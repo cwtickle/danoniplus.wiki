@@ -67,6 +67,26 @@ style B stroke:#0000ff;
 style B stroke-width:4px;
 ```
 
+#### scoreConvert関数部分
+- データ分解時、Adjustmentの加算処理とソート処理を合わせて行っている。
+```mermaid
+flowchart TD
+    x([start])-->scoreConvert-->y([end]);
+subgraph scoreConvert
+    x1([start])-->a1["Adjustmentの取得(整数・小数の分離)"]-->|"矢印・フリーズアロー"| b1["矢印データの分解"];
+    b1-->c1["矢印名からフリーズアロー名の変換<br>g_escapeStr.frzName"]-->d1["フリーズアローデータの分解"];
+    d1-->|"速度変化"| e1["全体速度変化名の末尾設定<br>(speed_data, speed_change)"];
+    e1-->f1["速度変化データの分解<br>setSpeedData"];
+    f1-->|"色変化"| g1["色変化データの分解<br>setColorData"]-->h1{"譜面詳細データ取得用？"};
+    h1-->|Yes| y1([end]);
+    h1-->|No| i1["全体/個別色変化のマージ処理<br>mergeColorData"];
+    i1-->|"矢印・フリーズアローモーション"| j1["矢印・フリーズアローモーションデータの分解<br>setCssMotionData"];
+    j1-->|"歌詞データ"| k1["歌詞データの分解<br>makeWordData"];
+    k1-->|"背景/マスクデータ"| l1["背景/マスクデータ(プレイ画面用)の分解<br>makeBackgroundData"];
+    l1-->m1["背景/マスクデータ(結果画面用)の分解<br>makeBackgroundResultData"]-->y1;
+end;
+```
+
 ### 関連項目
 - [速度変化仕様](SpeedChange)
 - [オーディオ仕様](Audio)
