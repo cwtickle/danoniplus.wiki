@@ -87,6 +87,8 @@ subgraph scoreConvert
     k1-->|"背景/マスクデータ"| l1["背景/マスクデータ(プレイ画面用)の分解<br>makeBackgroundData"];
     l1-->m1["背景/マスクデータ(結果画面用)の分解<br>makeBackgroundResultData"]-->y1;
 end;
+
+style scoreConvert stroke:#ff0000,stroke-width:4px;
 ```
 
 ### 関連項目
