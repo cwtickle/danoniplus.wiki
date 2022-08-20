@@ -57,7 +57,7 @@
     - flowTitleTimeline ()
 3. [設定画面表示](dsp-m0003-optionInit)
     - optionInit ()
-4. 設定画面（Display）表示
+4. [設定画面（Display）表示](dsp-m0004-settingsDisplayInit)
     - settingsDisplayInit ()
 5. キーコンフィグ画面表示
     - keyConfigInit ()
