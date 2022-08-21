@@ -2,6 +2,11 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases)をご覧ください。
 - 更新情報の概要については[更新情報(UpdateInfo)](UpdateInfo)もご覧ください。
 
+## ⭐ v27 -> v28
+ReleasesのFiles Changedの項目を参照してください。
+
+※移行に関する特記事項はありません。
+
 ## ⭐ v26 -> v27
 ReleasesのFiles Changedの項目を参照してください。
 
