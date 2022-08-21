@@ -5,7 +5,14 @@
 ## ⭐ v27 -> v28
 ReleasesのFiles Changedの項目を参照してください。
 
-※移行に関する特記事項はありません。
+### 1. 譜面明細画面のボタン変更 (ver27.7.0以前からの移行の場合のみ)
+- ver27.8.0より、設定画面中にある譜面明細画面のボタンレイアウトが変わりました。  
+デザインを外部から変更している場合、id名の見直しが必要です。
+
+#### 🛠 修正事項
+- 下記及び[ID一覧](IdReferenceIndex)を参考に、id名を見直してください。
+    - 削除: lnkScoreDetail, lnkScoreDetailB (共通ボタン廃止のため)
+    - 追加: lnkSpeedG, lnkDensityG, lnkToolDifG (個別ボタン追加のため) 
 
 ## ⭐ v26 -> v27
 ReleasesのFiles Changedの項目を参照してください。
