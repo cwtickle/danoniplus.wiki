@@ -10,6 +10,7 @@
 - [v28.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.0.0)
 
 ### 📔 Documentation
+- [ゲーム内で使用できるショートカット](Shortcut)
 
 ## ⭐ v27 ([Changelog](Changelog-v27))
 - プレイ画面からリザルト画面移行時の100ミリ秒を廃止
