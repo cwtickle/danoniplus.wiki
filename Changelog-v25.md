@@ -4,6 +4,9 @@
 [**<- v26**](Changelog-v26) | **v25** | [**v24 ->**](Changelog-v24)  
 (**🔖 [18 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av25)** )
 
+## [Warning] 更新終了後の不具合情報
+- [更新を終了したバージョンの不具合情報#v25](DeprecatedVersionBugs#v25) を参照
+
 ## v25.5.10 ([2022-08-03](https://github.com/cwtickle/danoniplus/releases/tag/v25.5.10))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v25.5.10/support/v25?style=social)](https://github.com/cwtickle/danoniplus/compare/v25.5.10...support/v25#files_bucket) 
 - 🐞 **C)** 重複するID名の解消 ( PR [#1300](https://github.com/cwtickle/danoniplus/pull/1300) ) <- :boom: [**v11.4.0**](Changelog-v11#v1140-2020-02-05)
