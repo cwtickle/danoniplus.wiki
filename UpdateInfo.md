@@ -7,7 +7,7 @@
 - 譜面明細画面でカーソル移動用のショートカットを追加
 
 ### 💡 Feature Updates
-- [v28.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.0.0)
+- [v28.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v28.0.1)
 
 ### 📔 Documentation
 - [ゲーム内で使用できるショートカット](Shortcut)
