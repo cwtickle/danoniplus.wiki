@@ -155,7 +155,7 @@
 
 |Version|変更内容|
 |----|----|
-|[v28.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.0.0)|・譜面明細画面の速度変化／譜面密度グラフ、譜面レベル表示を切替するショートカットキーを復活（画面の非表示を兼ねる）|
+|[v28.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v28.0.1)|・譜面明細画面の速度変化／譜面密度グラフ、譜面レベル表示を切替するショートカットキーを復活（画面の非表示を兼ねる）|
 |[v27.8.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.8.0)|・譜面明細画面の速度変化グラフ、譜面密度グラフ、譜面レベル表示に移動するショートカットキーを割り当て<br>・譜面明細画面のページ切替に関するショートカットを廃止|
 |[v24.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v24.4.0)|・キーコンフィグ画面のPlayボタンにショートカットキーを割り当て|
 |[v23.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v23.3.1)|・ReverseをRキー、Scrollを上下キーに変更|
