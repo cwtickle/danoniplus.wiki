@@ -49,6 +49,7 @@
 |<kbd>1</kbd> or <kbd>Num1</kbd>|速度変化グラフ(Speed)を表示<br>View speed graph|
 |<kbd>2</kbd> or <kbd>Num2</kbd>|譜面密度グラフ(Density)を表示<br>View density graph|
 |<kbd>3</kbd> or <kbd>Num3</kbd>|譜面レベル、矢印数情報(ToolDif)を表示<br>View difficulty calculated value|
+|<kbd>Q</kbd>|譜面詳細データ切替 (速度 -> 密度 -> ツール値 -> 画面非表示)<br>Next charts detail data (Speed graph -> Density graph -> Difficulty calculated value -> screen non-display)|
 |<kbd>P</kbd>|譜面詳細データ出力<br>Output charts detail data|
 |<kbd>Z</kbd>|セーブ有無切替<br>Switch with or without save|
 |<kbd>Escape</kbd>|前の画面へ(もしくは<kbd>Shift</kbd>+<kbd>Tab</kbd>)<br>Go to the previous screen (can also use <kbd>Shift</kbd>+<kbd>Tab</kbd>)|
@@ -60,7 +61,6 @@
 
 |対応キー|操作|
 |----|----|
-|<kbd>Q</kbd>|譜面詳細データ切替 (速度 -> 密度 -> ツール値)<br>Next charts detail data (Speed graph -> Density graph -> Difficulty calculated value)| 
 |<kbd>Shift</kbd>+<kbd>Q</kbd>|譜面詳細データ切替 (ツール値 -> 密度 -> 速度)<br>Previous charts detail data (Difficulty calculated value -> Density graph -> Speed graph)|
 
 ### 設定 - 譜面セレクター
@@ -155,7 +155,8 @@
 
 |Version|変更内容|
 |----|----|
-|[v27.8.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.8.0)|・譜面明細画面の速度変化グラフ、譜面密度グラフ、譜面レベル表示に移動するショートカットキーを割り当て|
+|[v28.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.0.0)|・譜面明細画面の速度変化／譜面密度グラフ、譜面レベル表示を切替するショートカットキーを復活（画面の非表示を兼ねる）|
+|[v27.8.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.8.0)|・譜面明細画面の速度変化グラフ、譜面密度グラフ、譜面レベル表示に移動するショートカットキーを割り当て<br>・譜面明細画面のページ切替に関するショートカットを廃止|
 |[v24.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v24.4.0)|・キーコンフィグ画面のPlayボタンにショートカットキーを割り当て|
 |[v23.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v23.3.1)|・ReverseをRキー、Scrollを上下キーに変更|
 |[v23.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.2.0)|・Adjustmentのショートカット割り当て仕様を変更<br>( <kbd>Shift</kbd>+<kbd>+ / -</kbd> ±5frame / <kbd>+ / -</kbd> ±1frame / <kbd>Alt</kbd>+<kbd>+ / -</kbd> ±0.5frame / <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>+ / -</kbd> ±0.1frame)|
