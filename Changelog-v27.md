@@ -5,7 +5,7 @@
 (**🔖 [11 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av27)** )
 
 ## v27.8.1 ([2022-08-01](https://github.com/cwtickle/danoniplus/releases/tag/v27.8.1))
-[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v27.8.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v27.8.1...master#files_bucket) 
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v27.8.1/support/v27?style=social)](https://github.com/cwtickle/danoniplus/compare/v27.8.1...support/v27#files_bucket) 
 - 🐞 **C)** 重複するID名の解消 ( PR [#1300](https://github.com/cwtickle/danoniplus/pull/1300) ) <- :boom: [**v27.8.0**](Changelog-v27#v2780-2022-07-31) / [**v11.4.0**](Changelog-v11#v1140-2020-02-05)
     - Eliminate duplicate ID names.
 - 🐞 **C)** 譜面明細画面でID名に英数以外が入りうる問題の修正 ( PR [#1300](https://github.com/cwtickle/danoniplus/pull/1300) ) <- :boom: [**v19.3.0**](Changelog-v19#v1930-2021-01-30)
@@ -16,7 +16,7 @@
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v27.8.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v27.8.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v27.8.1/js/danoni_main.js)
 
 ## v27.8.0 ([2022-07-31](https://github.com/cwtickle/danoniplus/releases/tag/v27.8.0))
-[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v27.8.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v27.8.0...master#files_bucket) 
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v27.8.0/support/v27?style=social)](https://github.com/cwtickle/danoniplus/compare/v27.8.0...support/v27#files_bucket) 
 - 🛠️ 譜面明細（速度変化・譜面密度グラフなど）への直接移動ボタン及びショートカットを実装 ( PR [#1297](https://github.com/cwtickle/danoniplus/pull/1297), [#1298](https://github.com/cwtickle/danoniplus/pull/1298) )
     - Direct buttons and shortcuts to chart details (speed change, score density graph, etc.) are implemented.
 
@@ -25,7 +25,7 @@
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v27.8.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v27.8.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v27.8.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v27.8.0/js/lib/danoni_constants.js) 
 
 ## v27.7.0 ([2022-07-01](https://github.com/cwtickle/danoniplus/releases/tag/v27.7.0))
-[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v27.7.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v27.7.0...master#files_bucket) 
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v27.7.0/support/v27?style=social)](https://github.com/cwtickle/danoniplus/compare/v27.7.0...support/v27#files_bucket) 
 - ⭐ Dランク追加、B, Cランク基準見直し ( PR [#1295](https://github.com/cwtickle/danoniplus/pull/1295) )
     - D rank added, B and C rank criteria revised.
 
@@ -34,7 +34,7 @@
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v27.7.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v27.7.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v27.7.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v27.7.0/js/lib/danoni_constants.js) 
 
 ## v27.6.0 ([2022-06-07](https://github.com/cwtickle/danoniplus/releases/tag/v27.6.0))
-[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v27.6.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v27.6.0...master#files_bucket) 
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v27.6.0/support/v27?style=social)](https://github.com/cwtickle/danoniplus/compare/v27.6.0...support/v27#files_bucket) 
 - ⭐ カスタムキーのパターン追記方法を拡張 ( PR [#1293](https://github.com/cwtickle/danoniplus/pull/1293) )
     - Expanded method of adding custom key patterns.
 - 🛠️ タイトル・設定画面以外のデフォルトイベントを抑止 ( PR [#1292](https://github.com/cwtickle/danoniplus/pull/1292) )
@@ -47,7 +47,7 @@
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v27.6.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v27.6.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v27.6.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v27.6.0/js/lib/danoni_constants.js) 
 
 ## v27.5.1 ([2022-05-22](https://github.com/cwtickle/danoniplus/releases/tag/v27.5.1))
-[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v27.5.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v27.5.1...master#files_bucket) 
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v27.5.1/support/v27?style=social)](https://github.com/cwtickle/danoniplus/compare/v27.5.1...support/v27#files_bucket) 
 - 🐞 **B)** フォルダ名に半角スペースや全角文字が含まれている場合に起動できないことがある問題を修正 ( PR [#1289](https://github.com/cwtickle/danoniplus/pull/1289) ) <- :boom: [**v27.3.1**](Changelog-v27#v2731-2022-04-10)
     - Fixed an issue that may not be able to start when a folder name contains single-byte spaces or double-byte characters.
 
@@ -56,7 +56,7 @@
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v27.5.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v27.5.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v27.5.1/js/danoni_main.js) 
 
 ## v27.5.0 ([2022-05-21](https://github.com/cwtickle/danoniplus/releases/tag/v27.5.0))
-[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v27.5.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v27.5.0...master#files_bucket) 
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v27.5.0/support/v27?style=social)](https://github.com/cwtickle/danoniplus/compare/v27.5.0...support/v27#files_bucket) 
 - ⭐ $区切りの一部譜面ヘッダーについて改行区切りに対応 ( PR [#1287](https://github.com/cwtickle/danoniplus/pull/1287) )
     - Supported line feed delimitation for some $-delimited chart headers.
 - 🛠️ 関数名間違い、コードの一部見直し ( PR [#1285](https://github.com/cwtickle/danoniplus/pull/1285), [#1286](https://github.com/cwtickle/danoniplus/pull/1286) )
@@ -67,7 +67,7 @@
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v27.5.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v27.5.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v27.5.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v27.5.0/js/lib/danoni_constants.js) 
 
 ## v27.4.0 ([2022-04-16](https://github.com/cwtickle/danoniplus/releases/tag/v27.4.0))
-[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v27.4.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v27.4.0...master#files_bucket) 
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v27.4.0/support/v27?style=social)](https://github.com/cwtickle/danoniplus/compare/v27.4.0...support/v27#files_bucket) 
 - ⭐ カラーオブジェクトについて矢印以外の回転に対応 ( PR [#1283](https://github.com/cwtickle/danoniplus/pull/1283) )
     - Rotation support for color objects except for arrows.
 - 🛠️ 11ikeyの別パターンのアシスト設定に対応 ( PR [#1282](https://github.com/cwtickle/danoniplus/pull/1282) )
@@ -78,7 +78,7 @@
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v27.4.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v27.4.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v27.4.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v27.4.0/js/lib/danoni_constants.js) 
 
 ## v27.3.1 ([2022-04-10](https://github.com/cwtickle/danoniplus/releases/tag/v27.3.1))
-[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v27.3.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v27.3.1...master#files_bucket) 
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v27.3.1/support/v27?style=social)](https://github.com/cwtickle/danoniplus/compare/v27.3.1...support/v27#files_bucket) 
 - ⭐ タイトル画面表示前にカスタム関数を挿入できるよう変更 ( PR [#1278](https://github.com/cwtickle/danoniplus/pull/1278), [#1280](https://github.com/cwtickle/danoniplus/pull/1280) )
     - Changed to allow custom functions to be inserted before the title screen is displayed.
 - 🛠️ ラベル・ボタンの座標・サイズ設定をdanoni_constants.jsへ移動 ( PR [#1275](https://github.com/cwtickle/danoniplus/pull/1275), [#1276](https://github.com/cwtickle/danoniplus/pull/1276) )
@@ -93,7 +93,7 @@
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v27.3.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v27.3.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v27.3.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v27.3.1/js/lib/danoni_constants.js) 
 
 ## v27.2.0 ([2022-03-27](https://github.com/cwtickle/danoniplus/releases/tag/v27.2.0))
-[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v27.2.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v27.2.0...master#files_bucket) 
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v27.2.0/support/v27?style=social)](https://github.com/cwtickle/danoniplus/compare/v27.2.0...support/v27#files_bucket) 
 - ⭐ ColorType:1～4に対して矢印・フリーズアロー色を任意の色に変更する機能を実装 ( PR [#1270](https://github.com/cwtickle/danoniplus/pull/1270), [#1272](https://github.com/cwtickle/danoniplus/pull/1272) )
     - Implemented the ability to change the arrow and freeze-arrow color to any color for ColorType 1-4.
 - 🐞**C)** canvas要素があるとき背景部の表示が欠けることがある問題を修正 ( PR [#1271](https://github.com/cwtickle/danoniplus/pull/1271) ) <- :boom: [**v27.1.0**](Changelog-v27#v2710-2022-03-25)
@@ -104,7 +104,7 @@
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v27.2.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v27.2.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v27.2.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v27.2.0/js/lib/danoni_constants.js)🔴 
 
 ## v27.1.0 ([2022-03-25](https://github.com/cwtickle/danoniplus/releases/tag/v27.1.0))
-[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v27.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v27.1.0...master#files_bucket) 
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v27.1.0/support/v27?style=social)](https://github.com/cwtickle/danoniplus/compare/v27.1.0...support/v27#files_bucket) 
 - ⭐ キー別にウィンドウ横幅・配置を自動制御する機能を実装 ( PR [#1267](https://github.com/cwtickle/danoniplus/pull/1267) )
     - Automatic control of window width and placement by keys is implemented.
 - ⭐ 作品別のカスタムファイル指定に対して共通設定を参照する機能を追加 ( PR [#1268](https://github.com/cwtickle/danoniplus/pull/1268) )
@@ -121,7 +121,7 @@
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v27.1.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v27.1.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v27.1.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v27.1.0/js/lib/danoni_constants.js) 
 
 ## v27.0.0 ([2022-03-18](https://github.com/cwtickle/danoniplus/releases/tag/v27.0.0))
-[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v27.0.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v27.0.0...master#files_bucket) 
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v27.0.0/support/v27?style=social)](https://github.com/cwtickle/danoniplus/compare/v27.0.0...support/v27#files_bucket) 
 - ⭐ プレイ画面からリザルト画面移行時の100ミリ秒を廃止 ( Issue [#902](https://github.com/cwtickle/danoniplus/pull/902), PR [#1256](https://github.com/cwtickle/danoniplus/pull/1256), [#1261](https://github.com/cwtickle/danoniplus/pull/1261) )
     - Eliminate 100 milliseconds when transitioning from play screen to results screen.
 - 🛠️ 全体的にコードを整理 ( PR [#1258](https://github.com/cwtickle/danoniplus/pull/1258), [#1260](https://github.com/cwtickle/danoniplus/pull/1260), [#1262](https://github.com/cwtickle/danoniplus/pull/1262), [#1263](https://github.com/cwtickle/danoniplus/pull/1263) )
