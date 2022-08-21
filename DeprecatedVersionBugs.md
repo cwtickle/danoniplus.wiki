@@ -12,8 +12,8 @@
 - 重複するID名があり、デザインをカスタムjs側から変更することができない場合がある ⇒ ( [v27.8.1](https://github.com/cwtickle/danoniplus/releases/tag/v27.8.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1300) )
 
 ## v22
-- 9Akeyでキーパターン移動中に9Bkeyを通過すると9Akey(Pattern: 1)の配色がおかしくなる ⇒ ( [v24.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v24.5.1) ) ※実装方法が異なるため、同様の修正が困難
 - 重複するID名があり、デザインをカスタムjs側から変更することができない場合がある ⇒ ( [v27.8.1](https://github.com/cwtickle/danoniplus/releases/tag/v27.8.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1300) )
+- 9Akeyでキーパターン移動中に9Bkeyを通過すると9Akey(Pattern: 1)の配色がおかしくなる ⇒ ( [v24.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v24.5.1) ) ※実装方法が異なるため、同様の修正が困難
 
 ## v21
 - 重複するID名があり、デザインをカスタムjs側から変更することができない場合がある ⇒ ( [v27.8.1](https://github.com/cwtickle/danoniplus/releases/tag/v27.8.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1300) )
