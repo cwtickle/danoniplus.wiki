@@ -3,6 +3,14 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
+## ⭐ v28 ([Changelog](Changelog-v28))
+- 譜面明細画面でカーソル移動用のショートカットを追加
+
+### 💡 Feature Updates
+- [v28.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.0.0)
+
+### 📔 Documentation
+
 ## ⭐ v27 ([Changelog](Changelog-v27))
 - プレイ画面からリザルト画面移行時の100ミリ秒を廃止
 - キー別に**ウィンドウ横幅・配置を自動制御**する機能を実装
