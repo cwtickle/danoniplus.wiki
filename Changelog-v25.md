@@ -163,6 +163,8 @@
 - 🛠️ 14i, 16ikeyのAA部分の代替キーを設定 ( PR [#1192](https://github.com/cwtickle/danoniplus/pull/1192) )
     - Set alternate key for Ascii Art part of 14i, 16ikey.
 
+<img src="https://user-images.githubusercontent.com/44026291/149642999-a7ff5c38-ad49-4faa-89b6-f19809701885.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/149643087-4d7f6966-2166-4eb0-9eff-97de9f615ec5.png" width="45%">
+
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v25.3.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v25.2.0...v25.3.0#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v25.3.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v25.3.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v25.3.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v25.3.0/js/lib/danoni_constants.js) 
@@ -173,6 +175,8 @@
     - Added support for horizontal scrolling when some objects are hidden in the key configuration screen.
 - 🛠️ 設定画面間のページ移動を関数化 ( PR [#1189](https://github.com/cwtickle/danoniplus/pull/1189) )
     - Make page navigation between setting screens a function.
+
+<img src="https://user-images.githubusercontent.com/44026291/149605159-65555f25-0138-4868-911c-518db43a5709.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/149605174-9f804029-48a9-4b07-8eff-436b6e411e19.png" width="45%">
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v25.2.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v25.1.0...v25.2.0#files_bucket)
