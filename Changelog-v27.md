@@ -20,6 +20,8 @@
 - 🛠️ 譜面明細（速度変化・譜面密度グラフなど）への直接移動ボタン及びショートカットを実装 ( PR [#1297](https://github.com/cwtickle/danoniplus/pull/1297), [#1298](https://github.com/cwtickle/danoniplus/pull/1298) )
     - Direct buttons and shortcuts to chart details (speed change, score density graph, etc.) are implemented.
 
+<img src="https://user-images.githubusercontent.com/44026291/182018132-b8734cb3-0aea-470d-9c25-f29b464d8174.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/182018176-815228a0-7a4e-4564-998d-b79431362426.png" width="45%">
+
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v27.8.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v27.7.0...v27.8.0#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v27.8.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v27.8.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v27.8.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v27.8.0/js/lib/danoni_constants.js) 
@@ -28,6 +30,12 @@
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v27.7.0/support/v27?style=social)](https://github.com/cwtickle/danoniplus/compare/v27.7.0...support/v27#files_bucket) 
 - ⭐ Dランク追加、B, Cランク基準見直し ( PR [#1295](https://github.com/cwtickle/danoniplus/pull/1295) )
     - D rank added, B and C rank criteria revised.
+
+|ランク名|ランク基準(変更前)|ランク基準(変更後)|
+|----|----|----|
+|B|スコアが50万以上70万未満でクリア|スコアが**65万**以上70万未満でクリア|
+|C|スコアが50万未満でクリア|スコアが**60万以上65万未満**でクリア|
+|D|-|スコアが60万未満でクリア|
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v27.7.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v27.6.0...v27.7.0#files_bucket)
@@ -98,6 +106,8 @@
     - Implemented the ability to change the arrow and freeze-arrow color to any color for ColorType 1-4.
 - 🐞**C)** canvas要素があるとき背景部の表示が欠けることがある問題を修正 ( PR [#1271](https://github.com/cwtickle/danoniplus/pull/1271) ) <- :boom: [**v27.1.0**](Changelog-v27#v2710-2022-03-25)
     - Fixed an issue where the display of the background section was sometimes missing when a canvas element was present.
+
+<img src="https://user-images.githubusercontent.com/44026291/160271672-cb697a62-5dee-43ea-a131-04b656ed8a2e.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/160271706-b2e1479e-ec24-4349-8764-14cb2219668a.png" width="45%">
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v27.2.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v27.1.0...v27.2.0#files_bucket)
