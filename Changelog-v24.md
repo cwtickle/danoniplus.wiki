@@ -125,6 +125,8 @@
 - 🛠️ createGeneralSetting関数で真ん中のボタンに対してボタン拡張が行えるように変更 ( PR [#1171](https://github.com/cwtickle/danoniplus/pull/1171) )
     - Changed the *createGeneralSetting* function to allow button expansion for the middle button.
 
+<img src="https://user-images.githubusercontent.com/44026291/145671821-4962fdde-30f7-4255-86f7-9798d33e6269.png" width="45%">
+
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.5.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.4.0...v24.5.0#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v24.5.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v24.5.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v24.5.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v24.5.0/js/lib/danoni_constants.js)
@@ -137,6 +139,9 @@
     - Added a shortcut to the *Play* button on the key configuration screen.
 - 🛠️ autoPreload設定をデフォルト有効に変更 ( PR [#1169](https://github.com/cwtickle/danoniplus/pull/1169) )
     - Change *autoPreload* setting to default enabled.
+
+<img src="https://user-images.githubusercontent.com/44026291/144327263-89a78d94-3e6d-4778-9ad4-eb46a70ed3fb.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/144327351-bbc0bb1e-aaaf-4917-9ddf-f2a68ac65a9a.png" width="45%">
+<img src="https://user-images.githubusercontent.com/44026291/144560729-8fcc304a-c84a-4898-bc5f-523ebf41ecf9.png" width="45%">
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.4.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.3.0...v24.4.0#files_bucket)
