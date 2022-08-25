@@ -7,7 +7,7 @@
 ※作品により、画面の見た目が異なる場合があります。  
 (Press Click Here !! to start the game.)
 
-![01game-title](./wiki/01game-title-1_v10.png)
+<img src="./wiki/01game-title-1_v28.png" width="70%">
 
 ## Settings / 設定画面
 - 譜面(Difficulty)や矢印の流れる速度などを変更できます。  
@@ -18,7 +18,7 @@
 (Press the PLAY button to start the game.  
 If the timing of the score shifts, try moving the Adjustment setting up or down.)
 
-<img src="./wiki/11game-setting1-1_v24.png" width="90%">
+<img src="./wiki/11game-setting1-1_v28.png" width="90%">
 
 ### Difficulty (譜面)
 譜面が複数あれば、変更することができます。  
@@ -140,7 +140,7 @@ High score is not saved if you start from the middle.)
 (Set the in-game volume.)
 
 ## Display Settings / 画面の見え方
-<img src="./wiki/12game-setting2-1_v24.png" width="70%">
+<img src="./wiki/12game-setting2-1_v28.png" width="70%">
 
 ### Display (オブジェクト等の表示／非表示)
 プレイ画面上に存在するものの表示／非表示を切り替えます。  
