@@ -65,7 +65,13 @@ subgraph initialControl
 end
 
 subgraph getScoreDetailData
-    storeBaseData-->a2["譜面データ分割<br>scoreConvert ※"]
+    a2["譜面データ分割<br>scoreConvert ※"]-->storeBaseData
+end;
+
+subgraph storeBaseData
+    a3["最終フレームの取得<br>getLastFrame"]-->b3["先頭フレームの取得<br>getStartFrame"]-->c3["最初の矢印のフレーム取得<br>getFirstArrowFrame"];
+    c3-->d3["譜面密度グラフ用に譜面データを時間で16分割し、<br>分割単位ごとの矢印・フリーズアロー数をカウント"]-->e3["譜面難易度の計算<br>calcLevel"];
+    e3-->f3["g_detailObjに譜面密度データ、矢印数、プレイ時間などを設定"];
 end;
 
 style M fill:#00ffff;
