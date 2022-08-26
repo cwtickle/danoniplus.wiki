@@ -25,7 +25,7 @@ Noは上から下、左から右になるように割り振っています。パ
     - This section describes the specifications of the score itself. No. is assigned from top to bottom and left to right. Pattern 1 Standard.
 
 ### 5key
-|No|位置<br>Position|矢印データ名<br>Arrow name|フリーズアローデータ名<br>Freeze-arrow name|キー割当<br>Key assignment|色グループ<br>Color group|シャッフルグループ<br>Shuffle group|
+|No|位置<br>Position|矢印<br>データ名<br>Arrow<br>name|フリーズアロー<br>データ名<br>Freeze-arrow<br>name|キー割当<br>Key<br>assignment|色<br>グループ<br>Color<br>group|シャッフル<br>グループ<br>Shuffle<br>group|
 |----|----|----|----|----|----|----|
 |0|上|left_data|frzLeft_data|←|0|0|
 |1|上|down_data|frzDown_data|↓|0|0|
@@ -34,7 +34,7 @@ Noは上から下、左から右になるように割り振っています。パ
 |4|上|space_data|frzSpace_data|Space|2|1|
 
 ### 7key
-|No|位置<br>Position|矢印データ名<br>Arrow name|フリーズアローデータ名<br>Freeze-arrow name|キー割当<br>Key assignment|色グループ<br>Color group|シャッフルグループ<br>Shuffle group|
+|No|位置<br>Position|矢印<br>データ名<br>Arrow<br>name|フリーズアロー<br>データ名<br>Freeze-arrow<br>name|キー割当<br>Key<br>assignment|色<br>グループ<br>Color<br>group|シャッフル<br>グループ<br>Shuffle<br>group|
 |----|----|----|----|----|----|----|
 |0|上|left_data|frzLeft_data|S|0|0|
 |1|上|leftdia_data|frzLdia_data|D|1|0|
@@ -45,7 +45,7 @@ Noは上から下、左から右になるように割り振っています。パ
 |6|上|right_data|frzRight_data|L|0|0|
 
 ### 7ikey
-|No|位置<br>Position|矢印データ名<br>Arrow name|フリーズアローデータ名<br>Freeze-arrow name|キー割当<br>Key assignment|色グループ<br>Color group|シャッフルグループ<br>Shuffle group|
+|No|位置<br>Position|矢印<br>データ名<br>Arrow<br>name|フリーズアロー<br>データ名<br>Freeze-arrow<br>name|キー割当<br>Key<br>assignment|色<br>グループ<br>Color<br>group|シャッフル<br>グループ<br>Shuffle<br>group|
 |----|----|----|----|----|----|----|
 |0|上|left_data|frzLeft_data|Z|2|0|
 |1|上|leftdia_data|frzLdia_data|X|2|0|
@@ -56,7 +56,7 @@ Noは上から下、左から右になるように割り振っています。パ
 |6|上|right_data|frzRight_data|→|0|1|
 
 ### 8key
-|No|位置<br>Position|矢印データ名<br>Arrow name|フリーズアローデータ名<br>Freeze-arrow name|キー割当<br>Key assignment|色グループ<br>Color group|シャッフルグループ<br>Shuffle group|
+|No|位置<br>Position|矢印<br>データ名<br>Arrow<br>name|フリーズアロー<br>データ名<br>Freeze-arrow<br>name|キー割当<br>Key<br>assignment|色<br>グループ<br>Color<br>group|シャッフル<br>グループ<br>Shuffle<br>group|
 |----|----|----|----|----|----|----|
 |0|上|left_data|frzLeft_data|S|0|0|
 |1|上|leftdia_data|frzLdia_data|D|1|0|
@@ -68,7 +68,7 @@ Noは上から下、左から右になるように割り振っています。パ
 |7|上|sleft_data|sfrzLeft_data|Enter|2|2|
 
 ### 9Akey(DP)
-|No|位置<br>Position|矢印データ名<br>Arrow name|フリーズアローデータ名<br>Freeze-arrow name|キー割当<br>Key assignment|色グループ<br>Color group|シャッフルグループ<br>Shuffle group|
+|No|位置<br>Position|矢印<br>データ名<br>Arrow<br>name|フリーズアロー<br>データ名<br>Freeze-arrow<br>name|キー割当<br>Key<br>assignment|色<br>グループ<br>Color<br>group|シャッフル<br>グループ<br>Shuffle<br>group|
 |----|----|----|----|----|----|----|
 |0|上|left_data|frzLeft_data|S|0|0|
 |1|上|down_data|frzDown_data|D|0|0|
@@ -81,7 +81,7 @@ Noは上から下、左から右になるように割り振っています。パ
 |8|上|sright_data|sfrzRight_data|L|3|2 (0)|
 
 ### 9Bkey
-|No|位置<br>Position|矢印データ名<br>Arrow name|フリーズアローデータ名<br>Freeze-arrow name|キー割当<br>Key assignment|色グループ<br>Color group|シャッフルグループ<br>Shuffle group|
+|No|位置<br>Position|矢印<br>データ名<br>Arrow<br>name|フリーズアロー<br>データ名<br>Freeze-arrow<br>name|キー割当<br>Key<br>assignment|色<br>グループ<br>Color<br>group|シャッフル<br>グループ<br>Shuffle<br>group|
 |----|----|----|----|----|----|----|
 |0|上|left_data|frzLeft_data|A|1 (3)|0|
 |1|上|down_data|frzDown_data|S|0 (2)|0|
@@ -94,7 +94,7 @@ Noは上から下、左から右になるように割り振っています。パ
 |8|上|sright_data|sfrzRight_data|+|1 (3)|0|
 
 ### 9ikey
-|No|位置<br>Position|矢印データ名<br>Arrow name|フリーズアローデータ名<br>Freeze-arrow name|キー割当<br>Key assignment|色グループ<br>Color group|シャッフルグループ<br>Shuffle group|
+|No|位置<br>Position|矢印<br>データ名<br>Arrow<br>name|フリーズアロー<br>データ名<br>Freeze-arrow<br>name|キー割当<br>Key<br>assignment|色<br>グループ<br>Color<br>group|シャッフル<br>グループ<br>Shuffle<br>group|
 |----|----|----|----|----|----|----|
 |0|上|sleft_data|sfrzLeft_data|←|0|0|
 |1|上|sdown_data|sfrzDown_data|↓|0|0|
@@ -108,7 +108,7 @@ Noは上から下、左から右になるように割り振っています。パ
 
 
 ### 11key, 11Lkey
-|No|位置<br>Position|矢印データ名<br>Arrow name|フリーズアローデータ名<br>Freeze-arrow name|キー割当<br>Key assignment|色グループ<br>Color group|シャッフルグループ<br>Shuffle group|
+|No|位置<br>Position|矢印<br>データ名<br>Arrow<br>name|フリーズアロー<br>データ名<br>Freeze-arrow<br>name|キー割当<br>Key<br>assignment|色<br>グループ<br>Color<br>group|シャッフル<br>グループ<br>Shuffle<br>group|
 |----|----|----|----|----|----|----|
 |0|上|sleft_data|sfrzLeft_data|← / W|3|0|
 |1|上|sdown_data|sfrzDown_data|↓ / E|3|0|
@@ -123,7 +123,7 @@ Noは上から下、左から右になるように割り振っています。パ
 |10|下|right_data|frzRight_data|L|0|1 (3)|
 
 ### 11Wkey
-|No|位置<br>Position|矢印データ名<br>Arrow name|フリーズアローデータ名<br>Freeze-arrow name|キー割当<br>Key assignment|色グループ<br>Color group|シャッフルグループ<br>Shuffle group|
+|No|位置<br>Position|矢印<br>データ名<br>Arrow<br>name|フリーズアロー<br>データ名<br>Freeze-arrow<br>name|キー割当<br>Key<br>assignment|色<br>グループ<br>Color<br>group|シャッフル<br>グループ<br>Shuffle<br>group|
 |----|----|----|----|----|----|----|
 |0|上|sleft_data|sfrzLeft_data|1 (2)|2|0|
 |1|上|sdown_data|sfrzDown_data|T|3|0|
@@ -139,7 +139,7 @@ Noは上から下、左から右になるように割り振っています。パ
 
 
 ### 11ikey
-|No|位置<br>Position|矢印データ名<br>Arrow name|フリーズアローデータ名<br>Freeze-arrow name|キー割当<br>Key assignment|色グループ<br>Color group|シャッフルグループ<br>Shuffle group|
+|No|位置<br>Position|矢印<br>データ名<br>Arrow<br>name|フリーズアロー<br>データ名<br>Freeze-arrow<br>name|キー割当<br>Key<br>assignment|色<br>グループ<br>Color<br>group|シャッフル<br>グループ<br>Shuffle<br>group|
 |----|----|----|----|----|----|----|
 |0|上|left_data|frzLeft_data|S|0|0|
 |1|上|down_data|frzDown_data|X (C)|0|0|
@@ -154,7 +154,7 @@ Noは上から下、左から右になるように割り振っています。パ
 |10|上|sright_data|sfrzRight_data|L|3|3 (0)|
 
 ### 12key
-|No|位置<br>Position|矢印データ名<br>Arrow name|フリーズアローデータ名<br>Freeze-arrow name|キー割当<br>Key assignment|色グループ<br>Color group|シャッフルグループ<br>Shuffle group|
+|No|位置<br>Position|矢印<br>データ名<br>Arrow<br>name|フリーズアロー<br>データ名<br>Freeze-arrow<br>name|キー割当<br>Key<br>assignment|色<br>グループ<br>Color<br>group|シャッフル<br>グループ<br>Shuffle<br>group|
 |----|----|----|----|----|----|----|
 |0|上|sleft_data|sfrzLeft_data|U|3|0|
 |1|上|sdown_data|sfrzDown_data|I|3|0|
@@ -170,7 +170,7 @@ Noは上から下、左から右になるように割り振っています。パ
 |11|下|right_data|frzRight_data|&gt;|0|2|
 
 ### 13key(TP)
-|No|位置<br>Position|矢印データ名<br>Arrow name|フリーズアローデータ名<br>Freeze-arrow name|キー割当<br>Key assignment|色グループ<br>Color group|シャッフルグループ<br>Shuffle group|
+|No|位置<br>Position|矢印<br>データ名<br>Arrow<br>name|フリーズアロー<br>データ名<br>Freeze-arrow<br>name|キー割当<br>Key<br>assignment|色<br>グループ<br>Color<br>group|シャッフル<br>グループ<br>Shuffle<br>group|
 |----|----|----|----|----|----|----|
 |0|上|tleft_data|tfrzLeft_data|←|4|0|
 |1|上|tdown_data|tfrzDown_data|↓|4|0|
@@ -187,7 +187,7 @@ Noは上から下、左から右になるように割り振っています。パ
 |12|下|sright_data|sfrzRight_data|L|3|3|
 
 ### 14key
-|No|位置<br>Position|矢印データ名<br>Arrow name|フリーズアローデータ名<br>Freeze-arrow name|キー割当<br>Key assignment|色グループ<br>Color group|シャッフルグループ<br>Shuffle group|
+|No|位置<br>Position|矢印<br>データ名<br>Arrow<br>name|フリーズアロー<br>データ名<br>Freeze-arrow<br>name|キー割当<br>Key<br>assignment|色<br>グループ<br>Color<br>group|シャッフル<br>グループ<br>Shuffle<br>group|
 |----|----|----|----|----|----|----|
 |0|上|sleftdia_data|sfrzLdia_data|T (Y)|4|3|
 |1|上|sleft_data|sfrzLeft_data|U|3|0|
@@ -205,7 +205,7 @@ Noは上から下、左から右になるように割り振っています。パ
 |13|下|right_data|frzRight_data|&gt;|0|2|
 
 ### 14ikey
-|No|位置<br>Position|矢印データ名<br>Arrow name|フリーズアローデータ名<br>Freeze-arrow name|キー割当<br>Key assignment|色グループ<br>Color group|シャッフルグループ<br>Shuffle group|
+|No|位置<br>Position|矢印<br>データ名<br>Arrow<br>name|フリーズアロー<br>データ名<br>Freeze-arrow<br>name|キー割当<br>Key<br>assignment|色<br>グループ<br>Color<br>group|シャッフル<br>グループ<br>Shuffle<br>group|
 |----|----|----|----|----|----|----|
 |0|上|gor_data|frzGor_data|Z (W)|2|0|
 |1|上|space_data|frzSpace_data|X (E)|2|0|
@@ -223,7 +223,7 @@ Noは上から下、左から右になるように割り振っています。パ
 |13|下|sright_data|sfrzRight_data|L|0|2|
 
 ### 15Akey, 15Bkey
-|No|位置<br>Position|矢印データ名<br>Arrow name|フリーズアローデータ名<br>Freeze-arrow name|キー割当<br>Key assignment|色グループ<br>Color group|シャッフルグループ<br>Shuffle group|
+|No|位置<br>Position|矢印<br>データ名<br>Arrow<br>name|フリーズアロー<br>データ名<br>Freeze-arrow<br>name|キー割当<br>Key<br>assignment|色<br>グループ<br>Color<br>group|シャッフル<br>グループ<br>Shuffle<br>group|
 |----|----|----|----|----|----|----|
 |0|上|sleft_data|sfrzLeft_data|W|3|0|
 |1|上|sdown_data|sfrzDown_data|E|3|0|
@@ -242,7 +242,7 @@ Noは上から下、左から右になるように割り振っています。パ
 |14|下|right_data|frzRight_data|L|0|2 (4, 2)|
 
 ### 16ikey
-|No|位置<br>Position|矢印データ名<br>Arrow name|フリーズアローデータ名<br>Freeze-arrow name|キー割当<br>Key assignment|色グループ<br>Color group|シャッフルグループ<br>Shuffle group|
+|No|位置<br>Position|矢印<br>データ名<br>Arrow<br>name|フリーズアロー<br>データ名<br>Freeze-arrow<br>name|キー割当<br>Key<br>assignment|色<br>グループ<br>Color<br>group|シャッフル<br>グループ<br>Shuffle<br>group|
 |----|----|----|----|----|----|----|
 |0|上|gor_data|frzGor_data|Z (W)|2|0|
 |1|上|space_data|frzSpace_data|X (E)|2|0|
@@ -262,7 +262,7 @@ Noは上から下、左から右になるように割り振っています。パ
 |15|下|aright_data|afrzRight_data|+|1|2|
 
 ### 17key
-|No|位置<br>Position|矢印データ名<br>Arrow name|フリーズアローデータ名<br>Freeze-arrow name|キー割当<br>Key assignment|色グループ<br>Color group|シャッフルグループ<br>Shuffle group|
+|No|位置<br>Position|矢印<br>データ名<br>Arrow<br>name|フリーズアロー<br>データ名<br>Freeze-arrow<br>name|キー割当<br>Key<br>assignment|色<br>グループ<br>Color<br>group|シャッフル<br>グループ<br>Shuffle<br>group|
 |----|----|----|----|----|----|----|
 |0|上|aleft_data|afrzLeft_data|A|0 (1)|0|
 |1|上|bleft_data|bfrzLeft_data|Z|1 (0)|0|
@@ -283,7 +283,7 @@ Noは上から下、左から右になるように割り振っています。パ
 |16|上|dright_data|dfrzRight_data|+|4 (1)|2 (0)|
 
 ### 23key
-|No|位置<br>Position|矢印データ名<br>Arrow name|フリーズアローデータ名<br>Freeze-arrow name|キー割当<br>Key assignment|色グループ<br>Color group|シャッフルグループ<br>Shuffle group|
+|No|位置<br>Position|矢印<br>データ名<br>Arrow<br>name|フリーズアロー<br>データ名<br>Freeze-arrow<br>name|キー割当<br>Key<br>assignment|色<br>グループ<br>Color<br>group|シャッフル<br>グループ<br>Shuffle<br>group|
 |----|----|----|----|----|----|----|
 |0|上|aleft_data|afrzLeft_data|W|3|0|
 |1|上|adown_data|afrzDown_data|E|3|0|
