@@ -2,4 +2,4 @@
     - *Dancing Onigiri "CW Edition"* Wiki text available under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ja).
 - [Wiki 更新履歴 / History](_history)
 
-&copy; 2018 cwtickle
+&copy; 2018 cwtickle and [contributors](https://github.com/cwtickle/danoniplus/blob/develop/CONTRIBUTORS.md)
