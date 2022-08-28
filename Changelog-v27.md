@@ -18,7 +18,7 @@
 ## v27.8.0 ([2022-07-31](https://github.com/cwtickle/danoniplus/releases/tag/v27.8.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v27.8.0/support/v27?style=social)](https://github.com/cwtickle/danoniplus/compare/v27.8.0...support/v27#files_bucket) 
 - 🛠️ 譜面明細（速度変化・譜面密度グラフなど）への直接移動ボタン及びショートカットを実装 ( PR [#1297](https://github.com/cwtickle/danoniplus/pull/1297), [#1298](https://github.com/cwtickle/danoniplus/pull/1298) )
-    - Direct buttons and shortcuts to chart details (speed change, score density graph, etc.) are implemented.
+    - Direct buttons and shortcuts to chart details (speed change, chart density graph, etc.) are implemented.
 
 <img src="https://user-images.githubusercontent.com/44026291/182018132-b8734cb3-0aea-470d-9c25-f29b464d8174.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/182018176-815228a0-7a4e-4564-998d-b79431362426.png" width="45%">
 
