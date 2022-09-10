@@ -192,7 +192,7 @@ Noは上から下、左から右になるように割り振っています。パ
 |0|上(Top)|sleftdia_data|sfrzLdia_data|T (Y)|4|3|
 |1|上(Top)|sleft_data|sfrzLeft_data|U|3|0|
 |2|上(Top)|sdown_data|sfrzDown_data|I|3|0|
-|3|上(Top)|sup_data|sfrzUp_data|8 (7, 9)|3|0|
+|3|上(Top)|sup_data|sfrzUp_data|8 (7, 9, 0)|3|0|
 |4|上(Top)|sright_data|sfrzRight_data|O|3|0|
 |5|上(Top)|srightdia_data|sfrzRdia_data|@ (P)|4|3|
 |6|下(Bottom)|oni_data|foni_data|Space|2|1|
