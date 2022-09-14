@@ -46,6 +46,15 @@ The key corresponding to the step zone differs depending on the key type, you ca
 |[スクラッチ型](AboutKeys-scratch)|[8key](AboutKeys-scratch#8key) / [11Wkey](AboutKeys-scratch#11wkey)<br>(オリジナルキー: [1key](AboutKeys-scratch#1key) / [3ikey](AboutKeys-scratch#3ikey) / [10key](AboutKeys-scratch#10key) / [11jkey](AboutKeys-scratch#11jkey) / [14ekey](AboutKeys-scratch#14ekey) / [16ekey](AboutKeys-scratch#16ekey))|
 
 
+## Dancing☆Onigiri History
+例年、作品を集めたイベントが開催されています。詳細は下記のサイト一覧などのページをご覧ください。  
+In previous years, events featuring the works have been held. For details, please see the following [*Dancing-onigiri-sites-list*](https://cw7.sakura.ne.jp/danonidb/).
+
+<img src="https://user-images.githubusercontent.com/44026291/190272428-73042c33-7462-4933-81a5-b361522e0483.png" width="100%">
+
+<img src="https://user-images.githubusercontent.com/44026291/190272494-ba82e99c-9c9e-46a7-9fd3-51b9088e2939.png" width="100%">
+
+
 ## まとめサイト  
 - [Dancing☆Onigiri サイト一覧](https://cw7.sakura.ne.jp/danonidb/)  
 - [Dancing☆Onigiri 作品一覧](https://cw7.sakura.ne.jp/lst/)  
