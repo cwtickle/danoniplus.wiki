@@ -51,7 +51,7 @@ The key corresponding to the step zone differs depending on the key type, you ca
 In previous years, events featuring the works have been held. For details, please see the following [*Dancing-onigiri-sites-list*](https://cw7.sakura.ne.jp/danonidb/).
 
 [![nfes22_winter_banner](https://user-images.githubusercontent.com/44026291/190911333-7c37cab6-9af9-47ac-add7-a4f821a05029.png)](https://apoi108.sakura.ne.jp/event/nfes22_winter/)
-- 多鍵祭'22 Winter / 【開催日】12/28(水)～30(金) / 【参加表明＆作品提出締切】12/18(日) 23:59
+- 多鍵祭'22 Winter / 【開催日】12/28(水)～30(金) / 【作品提出締切】12/18(日) 23:59
 
 <img src="https://user-images.githubusercontent.com/44026291/190275608-d9e32a3d-baa2-40d6-a5f2-1f9c03193bad.png" width="100%">
 
