@@ -19,7 +19,7 @@
 ## 9Akey [ダブルプレイ]
 [ 難易度表 : [通常](http://dodl4.g3.xrea.com/normal9/) ]
 
-<img src="./wiki/keyimg/key9A_01.png" width="40%">
+<img src="./wiki/keyimg/key9A_01.png" width="50%">
 
 <img src="./wiki/keys/key9A.png" width="80%">
 
@@ -51,6 +51,8 @@
 
 ## 9ikey
 [ 多鍵DB : [9ikey](https://apoi108.sakura.ne.jp/danoni/ta/?keys=9i) ]
+
+<img src="./wiki/keyimg/key9i_01.png" width="50%">
 
 <img src="./wiki/keys/key9i.png" width="80%">
 
