@@ -75,7 +75,6 @@
 [ 多鍵DB : [12ikey](https://apoi108.sakura.ne.jp/danoni/ta/?keys=12i) ]
 
 <img src="./wiki/keyimg/key12i_01.png" width="40%">
-<img src="./wiki/keyimg/key12i_02.png" width="40%">
 
 <img src="./wiki/keys/key12i.png" width="80%">
 
