@@ -61,7 +61,7 @@
 ## 11ikey
 [ 多鍵DB : [11ikey](http://apoi108.sakura.ne.jp/danoni/ta/?keys=11i) ]
 
-<img src="./wiki/keyimg/key11i_01.png" width="40%">
+<img src="./wiki/keyimg/key11i_01.png" width="50%">
 
 <img src="./wiki/keys/key11i.png" width="80%">
 
@@ -71,7 +71,7 @@
 ## 17key
 [ 多鍵DB : [17key](http://apoi108.sakura.ne.jp/danoni/ta/?keys=17) ]
 
-<img src="./wiki/keyimg/key17_01.png" width="40%">
+<img src="./wiki/keyimg/key17_01.png" width="60%">
 
 <img src="./wiki/keys/key17.png" width="80%">
 
