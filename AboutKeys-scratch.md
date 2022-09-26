@@ -7,7 +7,7 @@ Dancing★Onigiriではすでにおにぎりがあるため、さらに＋αの�
 ## 8key
 [ 多鍵DB : [8key](https://apoi108.sakura.ne.jp/danoni/ta/?keys=8) ]
 
-<img src="./wiki/keyimg/key8_01.jpg" width="40%">
+<img src="./wiki/keyimg/key8_01.png" width="40%">
 
 <img src="./wiki/keys/key8.png" width="80%">
 
@@ -17,7 +17,7 @@ Enterは小指で取れる位置にあり、7key右側（J K L）との同時押
 ## 11Wkey
 [ 多鍵DB : [11Wkey](https://apoi108.sakura.ne.jp/danoni/ta/?keys=11W) ]
 
-<img src="./wiki/keyimg/key11W_01.jpg" width="40%">
+<img src="./wiki/keyimg/key11W_01.png" width="40%">
 
 <img src="./wiki/keys/key11W.png" width="80%">
 
