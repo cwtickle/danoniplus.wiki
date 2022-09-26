@@ -46,6 +46,7 @@ The key corresponding to the step zone differs depending on the key type, you ca
 |[指移動型](AboutKeys-finger-movement)|[11key](AboutKeys-finger-movement#11key) / [11Lkey](AboutKeys-finger-movement#11lkey) / [13key[トリプルプレイ]](AboutKeys-finger-movement#13key-トリプルプレイ) / [15Akey](AboutKeys-finger-movement#15akey) / [15Bkey](AboutKeys-finger-movement#15Bkey) / [14ikey](AboutKeys-finger-movement#14ikey) / [16ikey](AboutKeys-finger-movement#16ikey)|
 |[スクラッチ型](AboutKeys-scratch)|[8key](AboutKeys-scratch#8key) / [11Wkey](AboutKeys-scratch#11wkey)|
 |[オリジナル](AboutKeys-customKeys)|(Various Keys)|
+|ダンおに以外|[Punching◇Panels](https://github.com/cwtickle/punching-panels) / キリズマ|
 
 
 ## Dancing☆Onigiri History
