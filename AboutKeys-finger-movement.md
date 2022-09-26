@@ -29,6 +29,7 @@
 ## 11Lkey
 [ 難易度表 : [通常](http://dodl4.g3.xrea.com/normal11/) / [発狂](http://dodl4.g3.xrea.com/insane11/) ]
 
+<img src="./wiki/keyimg/key11L_01.png" width="40%">
 <img src="./wiki/keys/key11L.png" width="80%">
 
 - 11keyの左手版の11Lkey。左手が担当するキーは7～8個と、癖の強いキー構成です。  
@@ -49,6 +50,7 @@
 ## 15Akey
 [ 多鍵DB : [15Akey](https://apoi108.sakura.ne.jp/danoni/ta/?keys=15A) ]
 
+<img src="./wiki/keyimg/key15A_01.png" width="40%">
 <img src="./wiki/keys/key15A.png" width="80%">
 
 - 11keyと11Lkeyを組み合わせた形を持つのが15Akeyです。  
@@ -81,8 +83,7 @@
 - 7ikeyと9Bkeyを組み合わせた形の16ikey。  
 元々はキー変化作品の一部だったものが独立したキーになりました。  
 
-- 11keyの移動、14ikeyの二次元配置に加えて、9Bkeyのダイナミックな配置ができるという贅沢なキーです。  
-さまざまな表現性を秘めています。
+- 11keyの移動、14ikeyの二次元配置に加えて、9Bkeyのダイナミックな配置ができるという贅沢なキーです。さまざまな表現性を秘めています。
 
 ----
 
