@@ -1,4 +1,4 @@
-[<- Home](./) || [運指型](AboutKeys-fingering) | [バランス型](AboutKeys-balance) | [指移動型](AboutKeys-finger-movement) | [スクラッチ型](AboutKeys-scratch)
+[<- Home](./) || [運指型](AboutKeys-fingering) | [バランス型](AboutKeys-balance) | [指移動型](AboutKeys-finger-movement) | [スクラッチ型](AboutKeys-scratch) | [オリジナル](AboutKeys-customKeys)
 
 # 多鍵の種類（運指型）
 - 状況によって対応キーの打ち方を変えるパターン。  
@@ -90,43 +90,6 @@
 - 多鍵祭'20に登場した、12keyのダブルプレイ。  
 縦横に広くプレイできることが特徴で、自由度が非常に高いです。  
 
----
-
-## オリジナルキー
-### 10pkey
-[ 多鍵DB : [10pkey](http://apoi108.sakura.ne.jp/danoni/ta/?keys=10p) ]
-
-<img src="./wiki/keyimg/key10p_01.jpg" width="40%">
-<img src="./wiki/keyimg/key10p_02.jpg" width="40%">
-<img src="./wiki/keyimg/key10p_03.jpg" width="40%">
-<img src="./wiki/keyimg/key10p_04.jpg" width="40%">
-
-<img src="./wiki/keys/key10p.png" width="80%">
-
-- X型の配置が両サイドについたキー。  
-代替キーが多く、柔軟なキー運びが求められそうなキーです。
-
-### 12Lkey
-[ 多鍵DB : [12Lkey](http://apoi108.sakura.ne.jp/danoni/ta/?keys=12L) ]
-
-<img src="./wiki/keyimg/key12L_01.jpg" width="40%">
-<img src="./wiki/keyimg/key12L_02.jpg" width="40%">
-
-<img src="./wiki/keys/key12L.png" width="80%">
-
-- 12keyを左右反転したキー。  
-おにぎり位置が反転している点が12keyとは異なります。
-
-### 24key
-[ 多鍵DB : [24key](http://apoi108.sakura.ne.jp/danoni/ta/?keys=24) ]
-
-<img src="./wiki/keyimg/key24_01.jpg" width="40%">
-<img src="./wiki/keyimg/key24_02.jpg" width="40%">
-
-<img src="./wiki/keys/key24.png" width="80%">
-
-- 23keyと同時期に登場。12keyのダブルプレイに上段のおにぎりがついたもの。  
-
 ----
 
 ### Special Thanks
@@ -134,12 +97,12 @@
 
 ----
 
-[<- Home](./) || [運指型](AboutKeys-fingering) | [バランス型](AboutKeys-balance) | [指移動型](AboutKeys-finger-movement) | [スクラッチ型](AboutKeys-scratch)
+[<- Home](./) || [運指型](AboutKeys-fingering) | [バランス型](AboutKeys-balance) | [指移動型](AboutKeys-finger-movement) | [スクラッチ型](AboutKeys-scratch) | [オリジナル](AboutKeys-customKeys)
 
 |種類|対応キー数|
 |----|----|
-|[運指型](AboutKeys-fingering)|[5key](AboutKeys-fingering#5key) / [12key](AboutKeys-fingering#12key) / [14key](AboutKeys-fingering#14key) / [11ikey](AboutKeys-fingering#11ikey) / [17key](AboutKeys-fingering#17key) / [23key](AboutKeys-fingering#23key)<br>(オリジナルキー: [10pkey](AboutKeys-fingering#10pkey) / [12Lkey](AboutKeys-fingering#12lkey) / [24key](AboutKeys-fingering#24key))|
+|[運指型](AboutKeys-fingering)|[5key](AboutKeys-fingering#5key) / [12key](AboutKeys-fingering#12key) / [14key](AboutKeys-fingering#14key) / [11ikey](AboutKeys-fingering#11ikey) / [17key](AboutKeys-fingering#17key) / [23key](AboutKeys-fingering#23key)|
 |[バランス型](AboutKeys-balance)|[7key](AboutKeys-balance#7key) / [9Akey[ダブルプレイ]](AboutKeys-balance#9akey-ダブルプレイ) / [9Bkey](AboutKeys-balance#9bkey) / [7ikey](AboutKeys-balance#7ikey) / [9ikey](AboutKeys-balance#9ikey)|
 |[指移動型](AboutKeys-finger-movement)|[11key](AboutKeys-finger-movement#11key) / [11Lkey](AboutKeys-finger-movement#11lkey) / [13key[トリプルプレイ]](AboutKeys-finger-movement#13key-トリプルプレイ) / [15Akey](AboutKeys-finger-movement#15akey) / [15Bkey](AboutKeys-finger-movement#15Bkey) / [14ikey](AboutKeys-finger-movement#14ikey) / [16ikey](AboutKeys-finger-movement#16ikey)|
-|[スクラッチ型](AboutKeys-scratch)|[8key](AboutKeys-scratch#8key) / [11Wkey](AboutKeys-scratch#11wkey)<br>(オリジナルキー: [1key](AboutKeys-scratch#1key) / [3ikey](AboutKeys-scratch#3ikey) / [10key](AboutKeys-scratch#10key) / [11jkey](AboutKeys-scratch#11jkey) / [14ekey](AboutKeys-scratch#14ekey) / [16ekey](AboutKeys-scratch#16ekey))|
-
+|[スクラッチ型](AboutKeys-scratch)|[8key](AboutKeys-scratch#8key) / [11Wkey](AboutKeys-scratch#11wkey)|
+|[オリジナル](AboutKeys-customKeys)|(Various Keys)|
