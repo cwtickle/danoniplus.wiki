@@ -40,7 +40,7 @@
 8key同様にEnterの要素が加わることで、9Akeyにプラスした要素が楽しめます。  
 
 ## 10pkey
-[ 多鍵DB : [10pkey](http://apoi108.sakura.ne.jp/danoni/ta/?keys=10p) ]
+[ 多鍵DB : [10pkey](https://apoi108.sakura.ne.jp/danoni/ta/?keys=10p) ]
 
 <img src="./wiki/keyimg/key10p_01.jpg" width="40%">
 <img src="./wiki/keyimg/key10p_02.jpg" width="40%">
@@ -61,7 +61,7 @@
 左右にEnterの要素が加わり、左手もダイナミックな表現ができるようになっています。
 
 ## 12Lkey
-[ 多鍵DB : [12Lkey](http://apoi108.sakura.ne.jp/danoni/ta/?keys=12L) ]
+[ 多鍵DB : [12Lkey](https://apoi108.sakura.ne.jp/danoni/ta/?keys=12L) ]
 
 <img src="./wiki/keyimg/key12L_01.jpg" width="40%">
 <img src="./wiki/keyimg/key12L_02.jpg" width="40%">
@@ -72,7 +72,7 @@
 おにぎり位置が反転している点が12keyとは異なります。
 
 ## 12ikey
-[ 多鍵DB : [12ikey](http://apoi108.sakura.ne.jp/danoni/ta/?keys=12i) ]
+[ 多鍵DB : [12ikey](https://apoi108.sakura.ne.jp/danoni/ta/?keys=12i) ]
 
 <img src="./wiki/keyimg/key12i_01.png" width="40%">
 <img src="./wiki/keyimg/key12i_02.png" width="40%">
@@ -108,7 +108,7 @@
 スクラッチとは違いますが11Wkeyらしい位置移動があるので分類上はこちらにしました。
 
 ## 24key
-[ 多鍵DB : [24key](http://apoi108.sakura.ne.jp/danoni/ta/?keys=24) ]
+[ 多鍵DB : [24key](https://apoi108.sakura.ne.jp/danoni/ta/?keys=24) ]
 
 <img src="./wiki/keyimg/key24_01.jpg" width="40%">
 <img src="./wiki/keyimg/key24_02.jpg" width="40%">
