@@ -233,7 +233,7 @@ In this case, you can change it by setting "ConfigType" on the top left to "Repl
 
 ### ShuffleGr. / ColorGr.
 一部のキーでシャッフル、色グループのパターンを変更できます。  
-この変更は、それぞれShuffle設定や色変化に影響します。
+この変更は、それぞれShuffle設定や色変化に影響します。  
 (Some keys can be used to change the shuffle and color group patterns.
 These changes affect the Shuffle setting and color change, respectively.)
 
