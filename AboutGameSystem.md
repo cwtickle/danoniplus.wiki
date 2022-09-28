@@ -229,6 +229,12 @@ Dan★Oniでは、1つの矢印に2つ以上のキーを割り当てることが
 DanOni may be able to assign more than one key per sequence,
 In this case, you can change it by setting "ConfigType" on the top left to "Replaced" or "ALL".)
 
+### ImgType
+矢印、おにぎりなどのノーツスキンを変更できます。  
+サイトによっては、設定できない場合があります。  
+(You can change the skin of arrows, rice balls, and other notes.
+Depending on the site, you may not be able to set them.)
+
 ### ColorType
 矢印色の配色パターンを変更できます。  
 (You can change the color scheme of the arrow color.)
