@@ -260,8 +260,6 @@ It changes in order of.)
 However, the key config and high score will not be saved because it is not a regular music.  
 See [this page](AnotherKeysMode) for details.)
 
-#### キー別の別キーモード利用可否 / Availability of another key mode by keys
-
 |キー数<br>Keys|対応している別キー<br>Another Keys|
 |----|----|
 |7key|7ikey, 12key(下段)|
