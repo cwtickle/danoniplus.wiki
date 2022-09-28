@@ -123,7 +123,7 @@ Dancing☆Onigiri (CW Edition)の場合、
 If the life gauge reaches 0, it will stop prematurely.
 The amount of recovery and damage is fixed regardless of the number of sequences.)
 
-|種類|概要|
+|種類<br>Paramater|内容<br>Description|
 |----|----|
 |Original|回復・ダメージ量固定のデフォルトゲージです。<br>(Default)|
 |Light|Originalと同じですが、Originalよりも回復量が大きくなっています。<br>(Same as "Original", but with greater recovery than "Original")|
@@ -142,7 +142,7 @@ If the norm is 0, it is the same as a "Life-Left Mode".
 The amount of recovery and damage changes according to the number of sequences. (Except SuddenDeath)
 The greater the number of sequences, the smaller the amount of recovery and damage.)
 
-|種類|概要|
+|種類<br>Paramater|内容<br>Description|
 |----|----|
 |Normal|ノルマ制ゲージが指定された場合のデフォルトゲージです。<br>目標ノルマ到達でクリアです。<br>(It is clear by reaching the target quota at the end of the play.)|
 |Easy|Normalと同じですが、Normalよりも回復量が大きくなっています。<br>(Same as Normal, but with greater recovery than Normal)|
@@ -170,7 +170,7 @@ High score is not saved if you start from the middle.)
 プレイ画面上に存在するものの表示／非表示を切り替えます。  
 (Switch between showing and hiding what exists on the play screen.)
 
-|種類|内容|
+|種類<br>Paramater|内容<br>Description|
 |----|----|
 |StepZone|ステップゾーンの表示<br>(Display step zone)|
 |Judgment|判定キャラクタ・コンボの表示<br>(Display judgment character and combo)|
@@ -231,6 +231,17 @@ In this case, you can change it by setting "ConfigType" on the top left to "Repl
 矢印色の配色パターンを変更できます。  
 (You can change the color scheme of the arrow color.)
 
+### ShuffleGr. / ColorGr.
+一部のキーでシャッフル、色グループのパターンを変更できます。  
+この変更は、それぞれShuffle設定や色変化に影響します。
+
+#### キー別のShuffleGr., ColorGr.利用可否 / Availability of shuffle group and color group change functions by keys
+
+|種類<br>Parameter|9A, 11, 11L, 11i, 15A, 15Bkey|9Bkey|17key|Others|
+|----|----|----|----|
+|ShuffleGr.|:heavy_check_mark:||:heavy_check_mark:||
+|ColorGr.||:heavy_check_mark:|:heavy_check_mark:||
+
 ### KeyConfigパターン変更 (<< >> ボタン)
 キーコンフィグの配列パターンを変更します。  
 「前回のキーコンフィグパターン」→「パターン1」(→「パターン2」→・・・)  
@@ -246,6 +257,18 @@ It changes in order of.)
 (Depending on the key, you can play with another key that has a similar shape.  
 However, the key config and high score will not be saved because it is not a regular music.  
 See [this page](AnotherKeysMode) for details.)
+
+#### キー別の別キーモード利用可否 / Availability of another key mode by keys
+
+|キー数<br>Keys|対応している別キー<br>Another Keys|
+|----|----|
+|7key|7ikey, 12key(下段)|
+|8key|12key(下段)|
+|9Akey|9Bkey, 11ikey|
+|9Bkey|9Akey|
+|11key|11Lkey, 12key|
+|11Lkey|11key, 12key|
+|11Wkey|12key|
 
 ### Reset (KeyConfigのリセット)
 キーコンフィグのキー配列をデフォルトのキーパターンに戻します。  
