@@ -62,6 +62,21 @@ If the timing of the score shifts, try moving the Adjustment setting up or down.
 |Asymmetry|Alternateの亜種で、基本的には交互にスクロール方向が反転するよう設定しますが、左右非対称になるよう設定します。<br>(A variant of "Alternate" that basically sets the scroll direction to be alternately reversed, but sets it to be asymmetrical.)|
 |Flat|すべてのレーンが矢印の重なりに関係なく同じ方向に流れます。<br>一部のキーのみ使用できます。<br>(All lanes flow in the same direction regardless of arrow overlap. <br>Only some keys can be used.)|
 
+#### キー別のスクロール機能利用可否 / Availability of scroll function by keys</summary>
+
+|種類|5, 17key|7, 7i, 8, 9A, 9B, 9i*, 11ikey|13key|11, 11L, 11W, 12, 14, 14i, 15A, 15B, 16i, 23key|
+|----|----|----|----|----|
+|Reverse|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|Cross|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:||
+|Split|:heavy_check_mark:|:heavy_check_mark:|||
+|Alternate|:heavy_check_mark:|:heavy_check_mark:|||
+|Twist||:heavy_check_mark:|||
+|Asymmetry||:heavy_check_mark:|||
+|Flat|||:heavy_check_mark:|:heavy_check_mark:|
+
+- 9ikeyはKeyPattern: 2のみCross/Split/Alternate/Twist/Asymmetryが使用可能です。  
+(9ikey can use Cross, Split, Alternate, Twist, and Asymmetry for KeyPattern: 2 only.)
+
 ### Shuffle (ミラー、ランダム)
 譜面を左右反転したり、ランダムにします。  
 ランダムにした場合は別譜面扱いとなり、**ハイスコアは保存されません。**  
