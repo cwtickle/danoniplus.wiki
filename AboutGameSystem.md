@@ -238,7 +238,7 @@ Depending on the site, you may not be able to set them.)
 ### ColorType
 矢印色の配色パターンを変更できます。  
 Type1～4では、左側のカラーパレットを使用することでグループ別に好きな色を一時的に設定可能です。  
-またこのとき、[↓]ボタンを押すことで矢印色とフリーズアロー色を同色にすることが可能です。
+またこのとき、[↓]ボタンを押すことで矢印色とフリーズアロー色を同色にすることが可能です。  
 (You can change the color scheme of the arrow color.
 For Types 1-4, the color palette on the left side can be used to temporarily set a favorite color for each group.
 At this time, the arrow color and freeze arrow color can be set to the same color by pressing the [↓] button.)
