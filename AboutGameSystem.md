@@ -33,7 +33,7 @@ If the timing of the score shifts, try moving the Adjustment setting up or down.
 矢印の速度を一定ではなく、変動させるモーションをつけるか設定します。  
 (Set the motion of sequences to make it faster or slower on the way.)
 
-|種類|内容|
+|種類<br>Paramater|内容<br>Description|
 |----|----|
 |OFF|変化なし<br>(Same speed from beginning to end)|
 |Boost|初めは初速、ステップゾーンに近づくにつれて速くなります。<br>(Initially initial speed, faster as it gets closer to the step zone)|
@@ -43,7 +43,7 @@ If the timing of the score shifts, try moving the Adjustment setting up or down.
 矢印の流れる向きを設定します。  
 (Set the flow direction of the sequences.)
 
-|種類|内容|
+|種類<br>Paramater|内容<br>Description|
 |----|----|
 |OFF|下から上へ流れます。<br>両方にステップゾーンがある場合は一部上から下へも流れます。<br>(Generally, it flows from bottom to top.)|
 |ON|上から下へ流れます。<br>両方にステップゾーンがある場合は、OFFの状態に対してそれぞれ逆になります。<br>(Generally, it flows from  top to bottom.)|
@@ -52,7 +52,7 @@ If the timing of the score shifts, try moving the Adjustment setting up or down.
 各レーンのスクロール方向をパターンに沿って設定します。  
 (Set the scroll direction of each lane according to the pattern.)
 
-|種類|内容|
+|種類<br>Paramater|内容<br>Description|
 |----|----|
 |---|すべてのレーンが同じ方向に流れます。<br>(All lanes flow in the same direction.)|
 |Cross|正、逆、正の順に流れるよう設定します。<br>(Generally, set the flow to be default, reverse, and default.)|
@@ -62,9 +62,9 @@ If the timing of the score shifts, try moving the Adjustment setting up or down.
 |Asymmetry|Alternateの亜種で、基本的には交互にスクロール方向が反転するよう設定しますが、左右非対称になるよう設定します。<br>(A variant of "Alternate" that basically sets the scroll direction to be alternately reversed, but sets it to be asymmetrical.)|
 |Flat|すべてのレーンが矢印の重なりに関係なく同じ方向に流れます。<br>一部のキーのみ使用できます。<br>(All lanes flow in the same direction regardless of arrow overlap. <br>Only some keys can be used.)|
 
-#### キー別のスクロール機能利用可否 / Availability of scroll function by keys</summary>
+#### キー別のスクロール機能利用可否 / Availability of scroll function by keys
 
-|種類|5, 17key|7, 7i, 8, 9A, 9B, 9i*, 11ikey|13key|11, 11L, 11W, 12, 14, 14i, 15A, 15B, 16i, 23key|
+|種類<br>Parameter|5, 17key|7, 7i, 8, 9A, 9B, 9i*, 11ikey|13key|11, 11L, 11W, 12, 14, 14i, 15A, 15B, 16i, 23key|
 |----|----|----|----|----|
 |Reverse|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |Cross|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:||
@@ -83,7 +83,7 @@ If the timing of the score shifts, try moving the Adjustment setting up or down.
 (Flip the sequences left or right or make it random.
 If you make it random, it will be treated as another sequences, and the high score will not be saved.)
 
-|種類|内容|
+|種類<br>Parameter|内容<br>Description|
 |----|----|
 |OFF|変化なし|
 |Mirror|譜面をグループレーンごとに左右反転します。<br>(Flip the sequences horizontally for each group lane.)|
@@ -99,6 +99,15 @@ If you make it random, it will be treated as another sequences, and the high sco
 (Set whether some or all keys are assisted or not.  
 High score is not saved during full auto play.)
 
+#### キー別のキーアシスト機能利用可否 / Availability of key assist function by keys
+
+|種類<br>Parameter|5key|9A, 11i, 17, 23key|Others|
+|----|----|----|----|
+|ALL|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|Onigiri|:heavy_check_mark:|||
+|Left||:heavy_check_mark:||
+|Right||:heavy_check_mark:||
+
 ### Gauge (ライフゲージ設定)
 クリア条件を設定します。  
 Dancing☆Onigiri (CW Edition)の場合、  
@@ -106,7 +115,7 @@ Dancing☆Onigiri (CW Edition)の場合、
 詳細は下記の通りです。  
 (Set the clear condition. The details are as follows.)
 
-■ ライフ制ゲージ（回復・ダメージ固定） / Life-Left Mode
+#### ライフ制ゲージ（回復・ダメージ固定） / Life-Left Mode
 - プレイ終了までにライフゲージが1でも残っていたらクリアです。  
 ライフゲージが0になった場合、途中終了します。  
 回復・ダメージ量は矢印数によらず固定です。  
@@ -123,7 +132,7 @@ The amount of recovery and damage is fixed regardless of the number of sequences
 |SuddenDeath|1ミス(ウワァン/イクナイ)で終了するモードです。<br>(It is a mode to end with 1 mistake.)|
 |Practice|ゲージの変動が無い練習用モードです。<br>(This is a practice mode with no gauge fluctuation.)|
 
-■ ノルマ制ゲージ（回復・ダメージ変動） / Norm Mode
+#### ノルマ制ゲージ（回復・ダメージ変動） / Norm Mode
 - プレイ終了時、ライフゲージがノルマに達している必要があります。  
 ノルマが0の場合は、ライフ制ゲージと同じです。  
 回復・ダメージ量は矢印数に応じて変動します。（SuddenDeathを除く）  
@@ -183,7 +192,7 @@ High score is not saved if you start from the middle.)
 「Hidden+」と「Sudden+」についてはプレイ中に「pageUp」「pageDown」を押すことで可視範囲を調整できます。  
 (For "Hidden+" and "Sudden+", you can adjust the viewable range by pressing "pageUp" or "pageDown" during play.)
 
-|種類|内容|
+|種類<br>Paramater|内容<br>Description|
 |----|----|
 |Visible|すべてが見える状態<br>(Everything is visible)|
 |Hidden|初めの50%までは見えますが、その後は見えなくなります。<br>(Visible up to the first 50%, then disappears)|
