@@ -77,10 +77,10 @@ If the timing of the score shifts, try moving the Adjustment setting up or down.
 |Asymmetry||:heavy_check_mark:|||
 |Flat|||:heavy_check_mark:|:heavy_check_mark:|
 
-- 17keyはKeyPattern: 1のみCross/Split/Alternateが使用可能です。  
-(17key can use Cross, Split and Alternate for KeyPattern: 1 only.)
-- 9ikeyはKeyPattern: 2のみCross/Split/Alternate/Twist/Asymmetryが使用可能です。  
-(9ikey can use Cross, Split, Alternate, Twist, and Asymmetry for KeyPattern: 2 only.)
+- 17keyは**KeyPattern: 1**のみCross/Split/Alternateが使用可能です。  
+(17key can use Cross, Split and Alternate for **KeyPattern: 1** only.)
+- 9ikeyは**KeyPattern: 2**のみCross/Split/Alternate/Twist/Asymmetryが使用可能です。  
+(9ikey can use Cross, Split, Alternate, Twist, and Asymmetry for **KeyPattern: 2** only.)
 
 ### Shuffle (ミラー、ランダム)
 譜面を左右反転したり、ランダムにします。  
