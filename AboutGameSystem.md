@@ -48,6 +48,9 @@ If the timing of the score shifts, try moving the Adjustment setting up or down.
 |OFF|下から上へ流れます。<br>両方にステップゾーンがある場合は一部上から下へも流れます。<br>(Generally, it flows from bottom to top. If there are step zones in both, some flow from top to bottom as well.)|
 |ON|上から下へ流れます。<br>両方にステップゾーンがある場合は、OFFの状態に対してそれぞれ逆になります。<br>(Reverses the scrolling for the "OFF" state.)|
 
+<img src="https://user-images.githubusercontent.com/44026291/193052561-235aa8b9-43a3-4045-a417-26fbced5beb0.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/193052877-fc0b5dc6-307c-4311-befa-22ba29580413.png" width="45%">
+
+
 ### Scroll (各レーンのスクロール方向の設定)
 各レーンのスクロール方向をパターンに沿って設定します。  
 (Set the scroll direction of each lane according to the pattern.)
@@ -202,6 +205,8 @@ High score is not saved if you start from the middle.)
 |Hidden+|基本的にHiddenと同じですが、Hiddenの可視範囲をプレイ中に調整できます。<br>(Same as "Hidden", but the visibility of "Hidden" can be adjusted during play)|
 |Sudden+|基本的にSuddenと同じですが、Suddenの可視範囲をプレイ中に調整できます。<br>(Same as "Sudden", but the visibility of "Sudden" can be adjusted during play)|
 |Hid&Sud+|Hidden+とSudden+を組み合わせて表示します。<br>(The combination of "Hidden+" and "Sudden+" is displayed.)|
+
+<img src="https://user-images.githubusercontent.com/44026291/193053461-47c77dc3-4509-4a6e-923f-1f8e1a440b16.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/193053721-93c59089-daf0-47ed-9192-3c0ab0b21ff0.png" width="45%">
 
 ### Opacity (判定キャラクタの透明度)
 判定キャラクタ、コンボ数、Fast/Slow、Hidden+/Sudden+の境界線表示の透明度を設定します。  
