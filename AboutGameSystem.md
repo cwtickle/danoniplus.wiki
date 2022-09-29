@@ -89,7 +89,7 @@ If you make it random, it will be treated as another sequences, and the high sco
 |----|----|
 |OFF|変化なし|
 |Mirror|譜面をグループレーンごとに左右反転します。<br>(Flip the sequences horizontally for each group lane.)|
-|Asym-Mirror|Mirrorに対して、グループレーンが4の倍数のとき2番目と3番目（上下左右なら、上下矢印）のみさらに反転します。<br>該当キーが無い場合は、Mirrorと同じです。<br>(For Mirror, when the group lane is a multiple of 4, only the second and third arrows (e.g., for up, down, left, and right arrows, only the up and down arrows are applicable) are further inverted. If there is no corresponding key, it is the same as Mirror.)|
+|Asym-Mirror|Mirrorに対して、グループ内のレーン数が4の倍数のとき4n+2番目と4n+3番目（上下左右なら、上下矢印）のみさらに反転します。<br>該当キーが無い場合は、Mirrorと同じです。<br>(For Mirror, when the number of lanes in the group is a multiple of 4, only the 4n+2nd and 4n+3rd arrows (for example, for up/down and left/right arrows, only the up/down arrows are applicable) are further inverted. If there is no corresponding key, it is the same as for Mirror.)|
 |Random|譜面をグループレーンごとにランダムに再配置します。<br>(Rearrange the sequences randomly for each group lane.)|
 |Random+|譜面をグループに関係なくレーンごとにランダムに再配置します。<br>(Rearrange the sequences randomly for each lane regardless of the group.)|
 |S-Random|譜面をグループごとに矢印個別にランダムに再配置します。<br>(Arrange the sequences randomly for each group by arrows.)|
