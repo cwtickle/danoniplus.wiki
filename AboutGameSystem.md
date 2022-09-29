@@ -240,6 +240,8 @@ In this case, you can change it by setting "ConfigType" on the top left to "Repl
 (You can change the skin of arrows, rice balls, and other notes.
 Depending on the site, you may not be able to set them.)
 
+<img src="https://user-images.githubusercontent.com/44026291/193057740-8968cf40-bf88-4e01-8e93-f7e0de61f86d.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/193057878-0f4a2c42-5c60-4733-8c74-b11f5e3bddb6.png" width="45%">
+
 ### ColorType
 矢印色の配色パターンを変更できます。  
 Type1～4では、左側のカラーパレットを使用することでグループ別に好きな色を一時的に設定可能です。  
@@ -247,6 +249,8 @@ Type1～4では、左側のカラーパレットを使用することでグル�
 (You can change the color scheme of the arrow color.
 For Types 1-4, the color palette on the left side can be used to temporarily set a favorite color for each group.
 At this time, the arrow color and freeze arrow color can be set to the same color by pressing the [↓] button.)
+
+<img src="https://user-images.githubusercontent.com/44026291/193058182-9c650be9-66b5-4d3c-8f9c-01c846f7ec08.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/193058317-e9be7c26-5713-448f-88eb-8f453c7807e1.png" width="45%">
 
 ### ShuffleGr. / ColorGr.
 一部のキーでシャッフル、色グループのパターンを変更できます。  
