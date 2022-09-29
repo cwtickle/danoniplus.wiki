@@ -275,6 +275,8 @@ These changes affect the Shuffle setting and color change, respectively.)
 "Previous key configuration pattern" → "pattern 1" (→ "pattern 2" → ...)
 It changes in order of.)
 
+<img src="https://user-images.githubusercontent.com/44026291/193061429-c5bea01c-99d3-4e56-a5eb-fce55bf69681.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/193061590-4b48f9b9-8799-4b3d-bd19-741de598031a.png" width="45%">
+
 #### 別キーモード (Another Key Mode)
 キーによっては、形状の似ている別のキーで遊ぶことができます。  
 ただし、正規の譜面では無い遊び方のため、キーコンフィグやハイスコアは保存されません。  
@@ -282,6 +284,8 @@ It changes in order of.)
 (Depending on the key, you can play with another key that has a similar shape.  
 However, the key config and high score will not be saved because it is not a regular music.  
 See [this page](AnotherKeysMode) for details.)
+
+<img src="https://user-images.githubusercontent.com/44026291/193061901-cbc42b0c-8b96-4c19-a35b-584d203c84d8.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/193062032-6f472daa-c266-44b8-a10d-19adf4ea7b71.png" width="45%">
 
 |キー数<br>Keys|対応している別キー<br>Another Keys|
 |----|----|
