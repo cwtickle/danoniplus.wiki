@@ -258,6 +258,8 @@ At this time, the arrow color and freeze arrow color can be set to the same colo
 (Some keys can be used to change the shuffle and color group patterns.
 These changes affect the Shuffle setting and color change, respectively.)
 
+<img src="https://user-images.githubusercontent.com/44026291/193059585-cef784d4-ebbf-4a04-8e96-b258844ef392.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/193059780-8aed2aa3-11df-4e6c-b50f-795bccaa0dcf.png" width="45%">
+
 #### キー別のShuffleGr., ColorGr.利用可否 / Availability of shuffle group and color group change functions by keys
 
 |種類<br>Parameter|9A, 11, 11L, 11i, 15A, 15Bkey|9Bkey|17key|Others|
