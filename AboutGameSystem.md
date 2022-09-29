@@ -45,8 +45,8 @@ If the timing of the score shifts, try moving the Adjustment setting up or down.
 
 |種類<br>Paramater|内容<br>Description|
 |----|----|
-|OFF|下から上へ流れます。<br>両方にステップゾーンがある場合は一部上から下へも流れます。<br>(Generally, it flows from bottom to top.)|
-|ON|上から下へ流れます。<br>両方にステップゾーンがある場合は、OFFの状態に対してそれぞれ逆になります。<br>(Generally, it flows from  top to bottom.)|
+|OFF|下から上へ流れます。<br>両方にステップゾーンがある場合は一部上から下へも流れます。<br>(Generally, it flows from bottom to top. If there are step zones in both, some flow from top to bottom as well.)|
+|ON|上から下へ流れます。<br>両方にステップゾーンがある場合は、OFFの状態に対してそれぞれ逆になります。<br>(Reverses the scrolling for the "OFF" state.)|
 
 ### Scroll (各レーンのスクロール方向の設定)
 各レーンのスクロール方向をパターンに沿って設定します。  
@@ -89,7 +89,7 @@ If you make it random, it will be treated as another sequences, and the high sco
 |----|----|
 |OFF|変化なし|
 |Mirror|譜面をグループレーンごとに左右反転します。<br>(Flip the sequences horizontally for each group lane.)|
-|Asym-Mirror|Mirrorに対して、上下矢印のみさらに反転します。<br>該当キーが無い場合は、Mirrorと同じです。<br>(For Mirror, only the up and down sequences are flipped further. If there is no corresponding key, it is the same as Mirror.)|
+|Asym-Mirror|Mirrorに対して、グループレーンが4の倍数のとき2番目と3番目（上下左右なら、上下矢印）のみさらに反転します。<br>該当キーが無い場合は、Mirrorと同じです。<br>(For Mirror, when the group lane is a multiple of 4, only the second and third arrows (e.g., for up, down, left, and right arrows, only the up and down arrows are applicable) are further inverted. If there is no corresponding key, it is the same as Mirror.)|
 |Random|譜面をグループレーンごとにランダムに再配置します。<br>(Rearrange the sequences randomly for each group lane.)|
 |Random+|譜面をグループに関係なくレーンごとにランダムに再配置します。<br>(Rearrange the sequences randomly for each lane regardless of the group.)|
 |S-Random|譜面をグループごとに矢印個別にランダムに再配置します。<br>(Arrange the sequences randomly for each group by arrows.)|
