@@ -2,12 +2,25 @@
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
 | **v28** | [**v27 ->**](Changelog-v27)  
-(**🔖 [3 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av28)** )
+(**🔖 [4 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av28)** )
+
+## v28.1.2 ([2022-10-02](https://github.com/cwtickle/danoniplus/releases/tag/v28.1.2))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.1.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.1.2...master#files_bucket)
+- 🛠️ シャッフル名の表示をグループ毎に区別しないよう変更 ( PR [#1314](https://github.com/cwtickle/danoniplus/pull/1314) )
+    - Changed display of shuffle names to not distinguish between shuffle groups.
+- 🐞 **C)** カラーグループを変更した際、個々の矢印のカラーグループが反映されない問題を修正 ( PR [#1313](https://github.com/cwtickle/danoniplus/pull/1313) ) <- :boom: [**v28.1.0**](Changelog-v28#v2810-2022-10-02)
+    - Fixed an issue where individual arrow color groups were not reflected when color groups were changed.
+- 🐞 **B)** キーパターン変更時、カラー・シャッフルグループが前の設定を引きずってしまう問題を修正 ( PR [#1315](https://github.com/cwtickle/danoniplus/pull/1315) ) <- :boom: [**v28.1.0**](Changelog-v28#v2810-2022-10-02)
+    - Fixed an issue with color groups and shuffle groups dragging previous settings when changing key patterns.
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v28.1.2)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v28.1.1...v28.1.2#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.1.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.1.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v28.1.2/js/danoni_main.js)
 
 ## v28.1.1 ([2022-10-02](https://github.com/cwtickle/danoniplus/releases/tag/v28.1.1))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.1.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.1.1...master#files_bucket)
-- 🐞 ColorType: Type0が既定値にならない問題を修正 ( PR [#1311](https://github.com/cwtickle/danoniplus/pull/1311) ) <- :boom: [**v28.1.0**](Changelog-v28#v2810-2022-10-02)
-    - Fixed problem with Type0 of ColorType not defaulting to the default value.
+- 🐞 **C)** ColorType: Type0が既定値にならない問題を修正 ( PR [#1311](https://github.com/cwtickle/danoniplus/pull/1311) ) <- :boom: [**v28.1.0**](Changelog-v28#v2810-2022-10-02)
+    - Fixed an issue with Type0 of ColorType not defaulting to the default value.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v28.1.1)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v28.1.0...v28.1.1#files_bucket)
@@ -16,7 +29,7 @@
 ## v28.1.0 ([2022-10-02](https://github.com/cwtickle/danoniplus/releases/tag/v28.1.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.1.0...master#files_bucket)
 - ⭐ カラーセット、カラーグループ、シャッフルグループのキー別一括保存に対応 ( PR [#1302](https://github.com/cwtickle/danoniplus/pull/1309) )
-    - Support for batch saving of color sets, color group and shuffle group by keys.
+    - Support for batch saving of color sets, color groups and shuffle groups by keys.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v28.1.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v28.0.1...v28.1.0#files_bucket)
