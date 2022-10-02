@@ -5,7 +5,7 @@
 
 ## ⭐ v28 ([Changelog](Changelog-v28))
 - 譜面明細画面でカーソル移動用のショートカットを追加
-- カラーセット、カラーグループ、シャッフルグループのキー別一括保存に対応
+- カラーセット、カラーグループ、シャッフルグループの**キー別一括保存**に対応
 
 ### 💡 Feature Updates
 - [**v28.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v28.1.0) / [v28.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.0.0)
