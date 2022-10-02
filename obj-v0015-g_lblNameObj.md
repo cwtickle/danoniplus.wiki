@@ -33,6 +33,7 @@
 ```javascript
 {
     kcDesc: `[{0}:スキップ / {1}:(代替キーのみ)キー無効化]`,
+    kcShuffleDesc: `番号をクリックでシャッフルグループ、矢印をクリックでカラーグループを一時的に変更`,
     sdDesc: `[クリックでON/OFFを切替、灰色でOFF]`,
     kcShortcutDesc: `プレイ中ショートカット：「{0}」タイトルバック / 「{1}」リトライ`,
     transKeyDesc: `別キーモードではハイスコア、キーコンフィグ等は保存されません`,
@@ -94,6 +95,7 @@
     multi: `x`,
     frame: `f`,
     percent: `%`,
+    filterLock: `Lock`,
 }
 ```
 
@@ -103,6 +105,7 @@
     sc_speed: `←→`,
     sc_scroll: `R/↑↓`,
     sc_adjustment: `- +`,
+    sc_keyConfigPlay: g_isMac ? `Del+Enter` : `BS+Enter`,
 }
 ```
 
@@ -193,7 +196,7 @@
     'u_Onigiri': `Onigiri`,
     'u_Left': `Left`,
     'u_Right': `Right`,
-    'u_less': `Less`,
+    'u_less': `less`,
 
     'u_Original': `Original`,
     'u_Heavy': `Heavy`,
@@ -300,11 +303,13 @@
 |----|----|
 |[v25.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v25.5.1)|・推定Adjustment値のラベル(j_adj)を追加|
 |[v25.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.4.0)|・キー名部分(u_key, u_k-)を追加|
+|[v24.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v24.5.0)|・設定画面（ラベル）にfilterLock(Hidden+, Sudden+のレーンカバーロック用)を追加|
+|[v24.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v24.4.0)|・設定画面（ショートカット表示）にsc_keyConfigPlay(キーコンフィグ画面のプレイボタン用)を追加|
 |[v24.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v24.0.0)|・各種設定項目にアシストプレイ時の設定名(u_less)を追加<br>・言語別のオブジェクト(g_lang_lblNameObj)を追加|
 |[v23.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v23.3.1)|・ショートカットキー変更に伴い、設定画面（ショートカット表示）の sc_scroll の値を変更|
 |[v23.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.0.0)|・設定画面（ラベル）にフレーム単位を追加|
 |[v22.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v22.5.1)|・キーコンフィグ画面にImgTypeを追加|
-|[v22.4.1](https://github.com/cwtickle/danoniplus/releases/tag/v22.4.1)|・キーコンフィグ画面にColorGroupを追加|
+|[v22.4.1](https://github.com/cwtickle/danoniplus/releases/tag/v22.4.1)|・キーコンフィグ画面にColorGroupを追加<br>・補足メッセージにkcShuffleDescを追加|
 |[v22.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v22.2.0)|・各種設定項目にType3, Type4(u_Type3, u_Type4)を追加|
 |[v22.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v22.1.0)|・各種設定項目にAsym-Mirror(u_Asym-Mirror)を追加|
 |[v22.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v22.0.0)|・キーコンフィグ画面にShuffleGroupを追加|
