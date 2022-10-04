@@ -46,6 +46,8 @@
 - ⭐ カラーセット、カラーグループ、シャッフルグループのキー別一括保存に対応 ( PR [#1302](https://github.com/cwtickle/danoniplus/pull/1309) )
     - Support for batch saving of color sets, color groups and shuffle groups by keys.
 
+<img src="https://user-images.githubusercontent.com/44026291/193415334-80a2e988-9576-4481-9eb0-4c3d2babdbca.png" width="50%">
+
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v28.1.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v28.0.1...v28.1.0#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.1.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.1.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v28.1.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v28.1.0/js/lib/danoni_constants.js) 
