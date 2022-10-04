@@ -45,6 +45,13 @@ wp_enqueue_script('Main-Script','https://xxxx/danoni/js/danoni_main.js');
 - プレビューもしくは公開するとページが表示されます。
 <img src="https://user-images.githubusercontent.com/44026291/179143879-688a9dd0-cac7-4bee-9736-fe4bb3ed48d0.png" width="80%">
 
+### 補足
+- WordPressの設定によっては折り返しが利いてしまい画面が崩れることがあります。  
+その場合は、`<div id="canvas-frame"></div>`の部分を下記に置き換えてみてください。
+```html
+<div id="canvas-frame" style="white-space: nowrap;"></div>
+```
+
 ## 動作確認バージョン
 - [v27.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.1.0)以降で利用可能です。
 
