@@ -92,7 +92,7 @@
 8. 結果画面表示
     - resultInit ()
       - resetCommonBtn (_id, _name, _posObj, _func, _cssClass)
-      - getShuffleName ()
+      - getShuffleName () ※v28.1.2廃止
       - withOptions (_flg, _defaultSet, _displayText)
     - flowResultTimeline ()
 
@@ -125,6 +125,7 @@
 - [toCapitalize (_str)](fnc-c0015-toCapitalize) [:pencil:](fnc-c0015-toCapitalize/_edit)
 - [roundZero (_num, _init = 0)](fnc-c0016-roundZero) [:pencil:](fnc-c0016-roundZero/_edit)
 - hasValInArray (_val, _array, _pos)
+- addValtoArray (_arr, _target)
 - hasArrayList (_data, _length)
 - [**splitLF** (_str)](fnc-c0045-splitLF) [:pencil:](fnc-c0045-splitLF/_edit)
 - [**splitLF2** (_str, _delim)](fnc-c0045-splitLF#splitlf2) [:pencil:](fnc-c0045-splitLF/_edit)
@@ -208,6 +209,7 @@
 - getKeyInfo ()
 - updateKeyInfo (_header, _keyCtrlPtn)
 - changeSetColor()
+- resetColorType ({ _from, _to, _fromObj, _toObj })
 
 ### タイトル画面
 - **dosConvert** (_dos)
@@ -225,9 +227,10 @@
 - **keysConvert** (_dosObj)
   - existParam (_data, _paramName)
   - newKeyMultiParam (_key, _name, _convFunc, { errCd, baseCopyFlg, loopFunc })
+  - newKeyTripleParam (_key, _name, { errCd })
   - newKeySingleParam (_key, _name, _type)
   - newKeyPairParam(_key, _name, _pairName, _defaultName, _defaultVal)
-  - copyChildArray (_k, _header)
+  - copyChildArray (_k, _header) ※v28.2.0廃止
 
 ### 設定画面
 - commonSettingBtn (_labelName)
@@ -267,6 +270,7 @@
 - makeSettingLblCssButton (_id, _name, _heightPos, _func, { x, y, w, h, siz, cxtFunc, ...rest })
 - makeDifLblCssButton (_id, _name, _heightPos, _func, { x, w, btnStyle })
 - makeMiniCssButton (_id, _directionFlg, _heightPos, _func, { dx, dy, dw, dh, dsiz })
+- resetGroupList (_type, _keyCtrlPtn)
 
 ### 設定画面（Display）
 - createSettingsDisplayWindow (_sprite)
@@ -296,8 +300,9 @@
 - createColorPickWindow (_j, _type, _func, { x, y }
 - setKeyConfigCursor ()
 - resetCursor (_resetPos, _resetCursorFlg)
-- searchPattern (_tempPtn, _sign, _transKeyUse, _keyCheck)
-- removeClassList (_j, _k) ※v21.4.0に廃止予定
+- searchPattern (_tempPtn, _sign, _transKeyUse)
+- changePattern (_sign)
+- removeClassList (_j, _k) ※v21.4.0に廃止
 
 ### ロード画面
 - setScoreIdHeader (_scoreId, _scoreLockFlg)
@@ -329,8 +334,8 @@
   - **calcNotes** (_j, _data, _header, _frzFlg)
   - **calcDataTiming** (_type, _header, _setFunc, { _term, _colorFlg, _calcFrameFlg } )
   - **calcAnimationData** (_type, _data)
-  - calcColorData (_header) ※ ver24.6.0で廃止 
-  - calcCssMotion (_header) ※ ver24.6.0で廃止
+  - calcColorData (_header) ※ v24.6.0廃止 
+  - calcCssMotion (_header) ※ v24.6.0廃止
 - **getArrowStartFrame** (_frame, _speedOnFrame, _motionOnFrame)
 - isFrzHitColor (_val)
 - **getFrzLength** (_speedOnFrame, _startFrame, _endFrame)
