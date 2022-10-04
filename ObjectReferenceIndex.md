@@ -302,7 +302,7 @@
 - resetCursor (_resetPos, _resetCursorFlg)
 - searchPattern (_tempPtn, _sign, _transKeyUse)
 - changePattern (_sign)
-- removeClassList (_j, _k) ※v21.4.0に廃止
+- removeClassList (_j, _k) ※v21.4.0廃止
 
 ### ロード画面
 - setScoreIdHeader (_scoreId, _scoreLockFlg)
