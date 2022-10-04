@@ -2,7 +2,22 @@
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
 | **v28** | [**v27 ->**](Changelog-v27)  
-(**🔖 [4 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av28)** )
+(**🔖 [5 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av28)** )
+
+## v28.2.0 ([2022-10-04](https://github.com/cwtickle/danoniplus/releases/tag/v28.2.0))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.2.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.2.0...master#files_bucket)
+- ⭐ カスタムキーのカラー・シャッフルグループ実装 ( PR [#1318](https://github.com/cwtickle/danoniplus/pull/1318) )
+    - Implementation of color groups and shuffle groups for custom keys.
+- 🛠️ キーパターン変更ボタンの処理見直し ( PR [#1320](https://github.com/cwtickle/danoniplus/pull/1320) )
+    - Improved source code for key pattern change button.
+- 🐞 **C)** キーパターンがselfのとき、カラー・シャッフルグループが2種類のみになってしまう問題を修正 ( PR [#1317](https://github.com/cwtickle/danoniplus/pull/1317), [#1319](https://github.com/cwtickle/danoniplus/pull/1319) ) <- :boom: [**v28.1.0**](Changelog-v28#v2810-2022-10-02)
+    - Fixed an issue where only two color groups and shuffle groups were available when the key pattern was *self*.
+- 🐞 **C)** データセーブしない場合などにカラー・シャッフルグループの設定が引き継がれない問題を修正 ( PR [#1320](https://github.com/cwtickle/danoniplus/pull/1320) ) <- :boom: [**v28.1.0**](Changelog-v28#v2810-2022-10-02)
+    - Fixed an issue in which color group and shuffle group settings were not taken over when data was not saved.
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v28.2.0)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v28.1.2...v28.2.0#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.2.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.2.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v28.2.0/js/danoni_main.js)
 
 ## v28.1.2 ([2022-10-02](https://github.com/cwtickle/danoniplus/releases/tag/v28.1.2))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.1.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.1.2...master#files_bucket)
