@@ -6,12 +6,14 @@
 ## ⭐ v28 ([Changelog](Changelog-v28))
 - 譜面明細画面でカーソル移動用のショートカットを追加
 - カラーセット、カラーグループ、シャッフルグループの**キー別一括保存**に対応
+- カスタムキーのカラー・シャッフルグループ実装
 
 ### 💡 Feature Updates
-- [**v28.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v28.1.0) / [v28.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.0.0)
+- [**v28.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v28.2.0) / [**v28.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v28.1.0) / [v28.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.0.0)
 
 ### 📔 Documentation
 - [ゲーム内で使用できるショートカット](Shortcut)
+- [キー数仕様](keys)
 
 ## ⭐ v27 ([Changelog](Changelog-v27))
 - プレイ画面からリザルト画面移行時の100ミリ秒を廃止
