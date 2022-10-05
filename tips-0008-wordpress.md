@@ -48,6 +48,7 @@ wp_enqueue_script('Main-Script','https://xxxx/danoni/js/danoni_main.js');
 ### 補足
 - WordPressの設定によっては折り返しが利いてしまい画面が崩れることがあります。  
 その場合は、`<div id="canvas-frame"></div>`の部分を下記に置き換えてみてください。
+- ver28.2.1以降はcss側に同様の記述があるため、`style="white-space: nowrap;"`の記載は不要です。
 ```html
 <div id="canvas-frame" style="white-space: nowrap;"></div>
 ```
