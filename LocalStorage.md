@@ -33,18 +33,6 @@ Dancing☆Onigiri (CW Edition)で使用しているローカルストレージ�
 |opacity|100|Opacityの初期値|
 |colorType|Default|ColorTypeの初期値|
 
-### 作品別 (廃止項目)
-
-|キー|設定値の例|補足|
-|----|----|----|
-|d_stepzone|ON|Display:StepZoneの初期値|
-|d_judgment|ON|Display:Judgmentの初期値|
-|d_fastslow|ON|Display:FastSlowの初期値|
-|d_lifegauge|ON|Display:LifeGaugeの初期値|
-|d_score|ON|Display:Scoreの初期値|
-|d_musicinfo|ON|Display:MusicInfoの初期値|
-|d_filterline|ON|Display:FilterLineの初期値|
-
 ### ハイスコア(highscores)詳細
 
 |キー|設定値の例|補足|
@@ -59,6 +47,19 @@ Dancing☆Onigiri (CW Edition)で使用しているローカルストレージ�
 |maxCombo|200|ハイスコアのMaxCombo数|
 |fmaxCombo|50|ハイスコアのフリーズアローのMaxCombo数|
 |score|947000|ハイスコア|
+
+#### 作品別 (廃止項目)
+
+|キー|設定値の例|補足|
+|----|----|----|
+|d_stepzone|ON|Display:StepZoneの初期値|
+|d_judgment|ON|Display:Judgmentの初期値|
+|d_fastslow|ON|Display:FastSlowの初期値|
+|d_lifegauge|ON|Display:LifeGaugeの初期値|
+|d_score|ON|Display:Scoreの初期値|
+|d_musicinfo|ON|Display:MusicInfoの初期値|
+|d_filterline|ON|Display:FilterLineの初期値|
+
 
 ## キー別 (keyExtraList指定作品を除く)
 - キー：danonicw-Nk (Nにはキー数が入る)
