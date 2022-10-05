@@ -26,6 +26,11 @@ Dancing☆Onigiri (CW Edition)で使用しているローカルストレージ�
 |appearance|Visible|Appearanceの初期値|
 |opacity|100|Opacityの初期値|
 |colorType|Default|ColorTypeの初期値|
+
+### 作品別 (廃止項目)
+
+|キー|設定値の例|補足|
+|----|----|----|
 |d_stepzone|ON|Display:StepZoneの初期値|
 |d_judgment|ON|Display:Judgmentの初期値|
 |d_fastslow|ON|Display:FastSlowの初期値|
@@ -58,11 +63,20 @@ Dancing☆Onigiri (CW Edition)で使用しているローカルストレージ�
 |reverse|ON|Reverseの初期値|
 |keyCtrl|37, 40, (38,0), 39, 83, 68, <br>70, 32, 74, 75, 76|キーコンフィグの初期値|
 |keyCtrlPtn|0|ベースとするキーコンフィグパターン|
+|color|[3, 3, 3, 3, 0, 1, 0, 2, 0, 1, 0]|レーンごとの色番号指定用配列|
+|shuffle|[0, 0, 0, 0, 1, 1, 1, 2, 3, 3, 3]|レーンごとのシャッフル番号指定用配列|
+|setColor|["#ffffff", "#ccccff", "#99ccff", "#ffccff", "#ffcccc"]|色番号毎の矢印色|
+|setShadowColor|
+["#66666660", "#6666ff60", "#3366cc60", "#99339960", "#99333360"]|色番号毎の矢印色（影矢印）|
+|frzColor|[<br>　["#cccccc","#999999","#cccc33","#999933"],<br>　["#ff66e3","#0011ff","#cccc33","#999933"],<br>　["#66ffff","#6600ff","#cccc33","#999933"],<br>　["#cc99cc","#ff99ff","#cccc33","#999933"],<br>　["#ff6666","#ff9999","#cccc33","#999933"]<br>]|色番号毎のフリーズアロー色（通常時の本体・帯、ヒット時の本体・帯）|
+|frzShadowColor|ー|色番号毎のフリーズアロー色（影矢印）※枠だけあるが現状未使用|
 
 ### 更新履歴
 
 |Version|変更内容|
 |----|----|
+|[v28.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v28.2.1)|・作品別からDisplay設定の保存を取り止め|
+|[v28.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.1.0)|・キー別に矢印色、フリーズアロー色のセットを保存する機能を追加|
 |[v24.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v24.0.0)|・ロケール設定を追加|
 |[v18.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.3.0)|・作品別にColorTypeを自動保存する機能を実装|
 |[v18.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.1.0)|・作品別にDisplay設定、Appearance、Opacityを自動保存する機能を実装|
