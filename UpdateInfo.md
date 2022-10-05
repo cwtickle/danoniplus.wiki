@@ -14,6 +14,7 @@
 ### 📔 Documentation
 - [ゲーム内で使用できるショートカット](Shortcut)
 - [キー数仕様](keys)
+- [ローカルストレージ仕様](LocalStorage)
 
 ## ⭐ v27 ([Changelog](Changelog-v27))
 - プレイ画面からリザルト画面移行時の100ミリ秒を廃止
