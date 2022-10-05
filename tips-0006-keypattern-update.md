@@ -70,3 +70,4 @@ g_presetObj.keysData = `
 
 ## 関連項目
 - [キー数仕様](keys)
+- [カスタムキーテンプレート](tips-0004-extrakeys)
