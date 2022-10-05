@@ -2,7 +2,21 @@
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
 | **v28** | [**v27 ->**](Changelog-v27)  
-(**🔖 [5 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av28)** )
+(**🔖 [6 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av28)** )
+
+## v28.2.1 ([2022-10-05](https://github.com/cwtickle/danoniplus/releases/tag/v28.2.1))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.2.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.2.1...master#files_bucket)
+- 🛠️ 画面内の意図しない文字の折り返し設定を無効化 ( PR [#1322](https://github.com/cwtickle/danoniplus/pull/1322) )
+    - Disable setting of unintended text wrapping in the screen.
+- 🛠️ カラー・シャッフル用のローカルストレージキーを変更 ( PR [#1323](https://github.com/cwtickle/danoniplus/pull/1323) )
+    - Changed local storage key for color and shuffle.
+- 🛠️ ローカルストレージ（作品別）の保存対象からDisplay設定を対象外に変更 ( PR [#1323](https://github.com/cwtickle/danoniplus/pull/1323) )
+    - Display setting is changed from the storage target of local storage (by work) to not target.
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v28.2.1)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v28.2.0...v28.2.1#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.2.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.2.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v28.2.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v28.2.1/js/lib/danoni_constants.js)[🔴](https://github.com/cwtickle/danoniplus/blob/v28.2.1/js/lib/danoni_main.css)
+
 
 ## v28.2.0 ([2022-10-04](https://github.com/cwtickle/danoniplus/releases/tag/v28.2.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.2.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.2.0...master#files_bucket)
