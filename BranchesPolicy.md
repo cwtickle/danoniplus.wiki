@@ -47,7 +47,7 @@ gitGraph
    commit id:"004"
    checkout main
    merge develop tag:"v19.6.0"
-   checkout develop
+   checkout main
    branch featureC
    commit id:"004-1"
    commit id:"004-2"
