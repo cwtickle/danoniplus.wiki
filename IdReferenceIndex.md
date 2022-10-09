@@ -244,6 +244,7 @@
 
 ## キーコンフィグ画面
 <img src="./wiki/id04_keyconfig.png" width="70%">  
+<img src="./wiki/id04_keyconfig02.png" width="70%">  
 
 - divBack
 - lblTitle
@@ -276,6 +277,14 @@
 - lnkShuffleGroup
 - lnkShuffleGroupL
 - lnkShuffleGroupR
+- colorPickSprite
+  - lblPickArrow
+  - lblPickFrz
+  - lnkColorCopy
+  - pickarrow*N*
+  - pickarrowShadow*N*
+  - pickfrz*N*
+  - pickfrzBar*N*
 - btnBack
   - scBack
 - lblPattern [[lbl.KeyPattern](obj-v0015-g_lblNameObj#キーコンフィグ画面)]
