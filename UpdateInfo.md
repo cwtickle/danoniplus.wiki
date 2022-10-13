@@ -7,9 +7,10 @@
 - 譜面明細画面でカーソル移動用のショートカットを追加
 - カラーセット、カラーグループ、シャッフルグループの**キー別一括保存**に対応
 - カスタムキーのカラー・シャッフルグループ実装
+- 17key(KeyPattern: 1)のサイズ見直し
 
 ### 💡 Feature Updates
-- [**v28.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v28.2.0) / [**v28.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v28.1.0) / [v28.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.0.0)
+- [v28.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.3.0) / [**v28.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v28.2.0) / [**v28.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v28.1.0) / [v28.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.0.0)
 
 ### 📔 Documentation
 - [ゲーム内で使用できるショートカット](Shortcut)
