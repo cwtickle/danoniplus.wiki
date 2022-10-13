@@ -2,7 +2,20 @@
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
 | **v28** | [**v27 ->**](Changelog-v27)  
-(**🔖 [6 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av28)** )
+(**🔖 [7 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av28)** )
+
+## v28.3.0 ([2022-10-13](https://github.com/cwtickle/danoniplus/releases/tag/v28.3.0))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.3.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.3.0...master#files_bucket)
+- ⭐ 17key(KeyPattern: 1)のサイズ見直し ( PR [#1326](https://github.com/cwtickle/danoniplus/pull/1326) )
+    - Review size of 17key(KeyPattern: 1).
+- ⭐ シャッフルグループのデフォルトからの差分に対して色付け ( PR [#1328](https://github.com/cwtickle/danoniplus/pull/1328), [#1329](https://github.com/cwtickle/danoniplus/pull/1329), Issue [#1327](https://github.com/cwtickle/danoniplus/pull/1327) )
+    - Coloring for differences from default for shuffle groups.
+- 🛠️ 矢印色を変更するカラーピッカー関連の説明文を追加 ( PR [#1325](https://github.com/cwtickle/danoniplus/pull/1325) )
+    - Added description related to color picker to change arrow color.
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v28.3.0)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v28.2.1...v28.3.0#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.3.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.3.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v28.3.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v28.3.0/js/lib/danoni_constants.js)
 
 ## v28.2.1 ([2022-10-05](https://github.com/cwtickle/danoniplus/releases/tag/v28.2.1))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.2.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.2.1...master#files_bucket)
