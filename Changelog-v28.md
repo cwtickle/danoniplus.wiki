@@ -2,7 +2,22 @@
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
 | **v28** | [**v27 ->**](Changelog-v27)  
-(**🔖 [7 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av28)** )
+(**🔖 [8 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av28)** )
+
+## v28.3.1 ([2022-10-13](https://github.com/cwtickle/danoniplus/releases/tag/v28.3.1))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.3.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.3.1...master#files_bucket)
+- 🛠️ コメントエリアについて自然折り返しを有効化 ( PR [#1332](https://github.com/cwtickle/danoniplus/pull/1332) )
+    - Enable natural wrapping for comment area.
+- 🛠️ Display画面において特定項目未使用時に非表示化する設定を追加 ( PR [#1333](https://github.com/cwtickle/danoniplus/pull/1333), [#1334](https://github.com/cwtickle/danoniplus/pull/1334) )
+    - Added a setting to hide specific items on the Display screen when not in use.
+- 🛠️ CSSのベンダープレフィックス指定を一部削除 ( PR [#1331](https://github.com/cwtickle/danoniplus/pull/1331) )
+    - Removed some CSS vendor prefix specifications.
+- 🐞 **C)** 警告ウィンドウについて自然折り返しが利かないことにより、文字が見切れる問題を修正 ( PR [#1332](https://github.com/cwtickle/danoniplus/pull/1332) ) <- :boom: [**v28.2.1**](Changelog-v28#v2821-2022-10-05)
+    - Fixed an issue with the warning window that caused text to be cut off due to lack of natural wrapping.
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v28.3.1)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v28.3.0...v28.3.1#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.3.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.3.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v28.3.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v28.3.1/js/lib/danoni_constants.js)[🔴](https://github.com/cwtickle/danoniplus/blob/v28.3.1/js/lib/danoni_main.css)
 
 ## v28.3.0 ([2022-10-13](https://github.com/cwtickle/danoniplus/releases/tag/v28.3.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.3.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.3.0...master#files_bucket)
