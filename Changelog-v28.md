@@ -4,7 +4,7 @@
 | **v28** | [**v27 ->**](Changelog-v27)  
 (**🔖 [8 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av28)** )
 
-## v28.3.1 ([2022-10-13](https://github.com/cwtickle/danoniplus/releases/tag/v28.3.1))
+## v28.3.1 ([2022-10-16](https://github.com/cwtickle/danoniplus/releases/tag/v28.3.1))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.3.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.3.1...master#files_bucket)
 - 🛠️ コメントエリアについて自然折り返しを有効化 ( PR [#1332](https://github.com/cwtickle/danoniplus/pull/1332) )
     - Enable natural wrapping for comment area.
