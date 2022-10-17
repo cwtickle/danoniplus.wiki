@@ -43,7 +43,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v28.2.1)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v28.2.0...v28.2.1#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.2.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.2.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v28.2.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v28.2.1/js/lib/danoni_constants.js)[🔴](https://github.com/cwtickle/danoniplus/blob/v28.2.1/js/lib/danoni_main.css)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.2.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.2.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v28.2.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v28.2.1/js/lib/danoni_constants.js)[🔴](https://github.com/cwtickle/danoniplus/blob/v28.2.1/css/danoni_main.css)
 
 
 ## v28.2.0 ([2022-10-04](https://github.com/cwtickle/danoniplus/releases/tag/v28.2.0))
