@@ -8,6 +8,10 @@
 |3|Boost/Brake|Motionオプションの指定|矢印の軌道全体に加減速のモーションを掛けます。|
 
 ## 1フレームで移動する計算式
+### ver28.4.0以降
+- (( Speedオプションの数値 )×( 1: 全体変速 )×( 2: 個別加速 ) + (3: Boost/Brake(大きさ)) × (3: Boost/Brake(向き))
+
+### ver28.3.1以前
 - ( Speedオプションの数値 )×( 1: 全体変速 + 3: Boost/Brake )×( 2: 個別加速 )
 
 ## 描画開始位置の計算方法（補足）
@@ -16,3 +20,10 @@
 個別加速では矢印・フリーズアローの移動距離を伸縮させることで実現しています。
 
 <img src="./wiki/speedchange1.png" width="20%">
+
+## 更新履歴（共通）
+
+|Version|変更内容|
+|----|----|
+|[v28.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.4.0)|・Motionの軌道加算分の計算式を変更|
+|[v1.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|・初期実装|
