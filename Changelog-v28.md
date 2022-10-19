@@ -8,9 +8,9 @@
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.4.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.4.0...master#files_bucket)
 - ⭐ Motionの軌道加算部分が個別加速の影響を受けないよう変更 ( PR [#1337](https://github.com/cwtickle/danoniplus/pull/1337) )
     - Changed so that the orbit-adding portion of Motion is not affected by individual acceleration. 
-- ⭐ MotionオプションにHi-Boostを追加 ( PR [#1336](https://github.com/cwtickle/danoniplus/pull/1336)
+- ⭐ MotionオプションにHi-Boostを追加 ( PR [#1336](https://github.com/cwtickle/danoniplus/pull/1336) )
     - Added *Hi-Boost* to Motion options.
-- ⭐ ローカル時に表示されるフレーム数を見かけ上のフレーム数に変更 ( PR [#1338](https://github.com/cwtickle/danoniplus/pull/1338)
+- ⭐ ローカル時に表示されるフレーム数を見かけ上のフレーム数に変更 ( PR [#1338](https://github.com/cwtickle/danoniplus/pull/1338) )
     - Changed the number of frames displayed at local to the apparent number of frames.
 - 🛠️ フェードイン中の個別加速の仕様見直し ( PR [#1339](https://github.com/cwtickle/danoniplus/pull/1339) )
     - Review of individual acceleration specifications during fade-in.
