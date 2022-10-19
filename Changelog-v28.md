@@ -2,7 +2,22 @@
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
 | **v28** | [**v27 ->**](Changelog-v27)  
-(**🔖 [8 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av28)** )
+(**🔖 [9 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av28)** )
+
+## v28.4.0 ([2022-10-20](https://github.com/cwtickle/danoniplus/releases/tag/v28.4.0))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.4.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.4.0...master#files_bucket)
+- ⭐ Motionの軌道加算部分が個別加速の影響を受けないよう変更 ( PR [#1337](https://github.com/cwtickle/danoniplus/pull/1337) )
+    - Changed so that the orbit-adding portion of Motion is not affected by individual acceleration. 
+- ⭐ MotionオプションにHi-Boostを追加 ( PR [#1336](https://github.com/cwtickle/danoniplus/pull/1336)
+    - Added *Hi-Boost* to Motion options.
+- ⭐ ローカル時に表示されるフレーム数を見かけ上のフレーム数に変更 ( PR [#1338](https://github.com/cwtickle/danoniplus/pull/1338)
+    - Changed the number of frames displayed at local to the apparent number of frames.
+- 🛠️ フェードイン中の個別加速の仕様見直し ( PR [#1339](https://github.com/cwtickle/danoniplus/pull/1339) )
+    - Review of individual acceleration specifications during fade-in.
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v28.4.0)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v28.3.1...v28.4.0#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.4.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.4.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v28.4.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v28.4.0/js/lib/danoni_constants.js)
 
 ## v28.3.1 ([2022-10-16](https://github.com/cwtickle/danoniplus/releases/tag/v28.3.1))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.3.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.3.1...master#files_bucket)
