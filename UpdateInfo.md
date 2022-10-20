@@ -8,14 +8,18 @@
 - カラーセット、カラーグループ、シャッフルグループの**キー別一括保存**に対応
 - カスタムキーのカラー・シャッフルグループ実装
 - 17key(KeyPattern: 1)のサイズ見直し
+- Motionの軌道加算部分が**個別加速の影響を受けないよう変更**
+- MotionオプションにHi-Boostを追加
+- ローカル時に表示されるフレーム数を見かけ上のフレーム数に変更
 
 ### 💡 Feature Updates
-- [v28.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.3.0) / [**v28.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v28.2.0) / [**v28.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v28.1.0) / [v28.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.0.0)
+- [**v28.4.0**](https://github.com/cwtickle/danoniplus/releases/tag/v28.4.0) / [v28.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.3.0) / [**v28.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v28.2.0) / [**v28.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v28.1.0) / [v28.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.0.0)
 
 ### 📔 Documentation
 - [ゲーム内で使用できるショートカット](Shortcut)
 - [キー数仕様](keys)
 - [ローカルストレージ仕様](LocalStorage)
+- [速度変化仕様](SpeedChange)
 
 ## ⭐ v27 ([Changelog](Changelog-v27))
 - プレイ画面からリザルト画面移行時の100ミリ秒を廃止
