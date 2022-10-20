@@ -16,6 +16,7 @@
 - [**v28.4.0**](https://github.com/cwtickle/danoniplus/releases/tag/v28.4.0) / [v28.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.3.0) / [**v28.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v28.2.0) / [**v28.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v28.1.0) / [v28.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.0.0)
 
 ### 📔 Documentation
+- [ゲーム画面の説明](AboutGameSystem)
 - [ゲーム内で使用できるショートカット](Shortcut)
 - [キー数仕様](keys)
 - [ローカルストレージ仕様](LocalStorage)
