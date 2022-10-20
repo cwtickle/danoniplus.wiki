@@ -37,7 +37,7 @@ If the timing of the score shifts, try moving the Adjustment setting up or down.
 |----|----|
 |OFF|変化なし<br>(Same speed from beginning to end)|
 |Boost|初めは初速、ステップゾーンに近づくにつれて速くなります。<br>(Initially initial speed, faster as it gets closer to the step zone)|
-|Hi-Boost|基本的にはBoostと同じですが、終端速度が速度に比例して速くなります。<br>(Basically the same as Boost, but the termination speed is proportional to the speed.)|
+|Hi-Boost|基本的にはBoostと同じですが、終端速度が初速に比例して速くなります。<br>(Basically the same as Boost, but the termination speed is proportional to the initial speed.)|
 |Brake|初めは速く、ステップゾーンに近づくにつれて初速になります。<br>(Initially fast, and becomes initial speed as it gets closer to the step zone)|
 
 ### Reverse (矢印の流れる向き)
