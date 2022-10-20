@@ -9,7 +9,7 @@
 - カスタムキーのカラー・シャッフルグループ実装
 - 17key(KeyPattern: 1)のサイズ見直し
 - Motionの軌道加算部分が**個別加速の影響を受けないよう変更**
-- MotionオプションにHi-Boostを追加(v23以前のBoostに相当)
+- MotionオプションにHi-Boostを追加（v23以前のBoostに相当）
 - ローカル時に表示されるフレーム数を見かけ上のフレーム数に変更
 
 ### 💡 Feature Updates
