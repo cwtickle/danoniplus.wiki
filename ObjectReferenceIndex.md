@@ -28,6 +28,15 @@
 - [g_scViewObj](obj-v0022-g_scViewObj) [:pencil:](obj-v0022-g_scViewObj/_edit)
 - [g_escapeStr](obj-v0023-g_escapeStr) [:pencil:](obj-v0023-g_escapeStr/_edit)
 - [g_settings](obj-v0025-g_settings) [:pencil:](obj-v0025-g_settings/_edit)
+- g_keycons
+- g_jumpSettingWindow
+- g_shuffleFunc
+- g_motionFunc
+- g_typeLists
+- g_graphColorObj
+- g_settingBtnObj
+- g_judgObj
+- g_judgPosObj
 - g_posObj
 - g_diffObj
 - g_imgObj 
@@ -328,6 +337,8 @@
 - getStartFrame (_lastFrame, _fadein, _scoreId)
 - **setSpeedOnFrame** (_speedData, _lastFrame)
 - **setMotionOnFrame** ()
+- getBoostTrace (_frms, _spd, _pnFlg)
+- getBrakeTrace (_frms)
 - **getFirstArrivalFrame** (_startFrame, _speedOnFrame, motionOnFrame)
 - **pushArrows** (_dataObj, _speedOnFrame, _motionOnFrame, _firstArrivalFrame)
   - **setNotes** (_j, _k, _data, _startPoint, _header, _frzFlg)
