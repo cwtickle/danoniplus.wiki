@@ -35,7 +35,7 @@
 - g_typeLists
 - g_graphColorObj
 - g_settingBtnObj
-- g_judgObj
+- [g_judgObj](obj-v0028-g_judgObj) [:pencil:](obj-v0028-g_judgObj/_edit)
 - g_judgPosObj
 - g_posObj
 - g_diffObj
