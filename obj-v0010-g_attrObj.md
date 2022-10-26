@@ -13,10 +13,9 @@ const arrowName = `arrow0_20`; // 0番目のレーンの20番目に出現させ�
 g_attrObj[arrowName] = {
 	cnt: g_workObj.arrivalFrame[g_scoreObj.frameNum] + 1,
 	boostCnt: g_workObj.motionFrame[g_scoreObj.frameNum],
-	boostSpd: boostSpdDir, 
-	dividePos: dividePos,
-	prevY: firstPosY,
- 	y: firstPosY,
+	boostSpd: g_workObj.boostSpd, dividePos: dividePos,
+	dir: g_workObj.scrollDir[_j], boostDir: g_workObj.boostDir,
+	prevY: firstPosY, y: firstPosY,
 };
 ```
 
@@ -28,8 +27,10 @@ g_attrObj[arrowName] = {
 #### 矢印／フリーズアロー共通
 - cnt (number) - ステップゾーンまでの残フレーム数
 - boostCnt (number) - ステップゾーンまでの残フレーム数 (Motion用)
-- boostSpd (number) - スクロール方向付き移動倍率 (boost_dataにより変化)
-- dividePos (number) - スクロール方向 (通常:0, リバース:1)
+- boostSpd (number) - 移動倍率 (boost_dataにより変化)
+- dividePos (number) - スクロール方向 (通常:0, リバース:1)　※ステップゾーン位置等で使用
+- dir (number) - スクロール方向 (通常:1, リバース:-1)　※移動量に関する箇所で使用
+- boostDir (number) - boost_dataで設定されているスクロール方向 (通常:1, リバース:-1)
 - y (number) - オブジェクトのY座標
 
 #### 矢印固有
@@ -40,6 +41,5 @@ g_attrObj[arrowName] = {
 - isMoving (boolean) - 移動中フラグ (初期値: `true`)
 - frzBarLength (number) - フリーズアローバーの長さ
 - keyUpFrame (number) - キーを離したフレーム数
-- dir (number) - スクロール方向 (通常:1, リバース:-1)
 - barY (number) - フリーズアローバーの相対Y座標
 - btmY (number) - フリーズアロー(後方矢印)の相対Y座標
