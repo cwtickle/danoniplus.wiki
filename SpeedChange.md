@@ -24,6 +24,7 @@
 ## Motionオプションにおける速度加算仕様
 - Motionオプションを有効にした場合、その設定に応じて矢印の流れる速度に一律変則的な速度を加算します。  
 内部的には`g_workObj.motionOnFrames`でフレーム毎の移動量を管理しています。
+- Motion「Hi-Boost」を設定した場合、Speedオプションの設定により加算される速度幅が**設定した速度に比例して**変わります。
 
 <img src="https://user-images.githubusercontent.com/44026291/198289791-b29df453-3d16-4f38-91e7-c619fad2e480.png" width="80%">
 
