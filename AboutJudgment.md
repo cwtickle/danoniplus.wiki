@@ -34,8 +34,8 @@ A([start])-->judgeArrow-->Z([end])
 subgraph judgeArrow
     B1["次に判定する対象の矢印名を取得"]-->B2["次に判定する対象のフリーズアロー名を取得"];
     B2-->B3{"次の矢印の残余時間と<br>次のフリーズアローの残余時間を比較"};
-    B3-->|"矢印の<br>残余時間が少ない"| B4["judgeTargetArrow<br>矢印を判定"];
-    B3-->|"フリーズアローの<br>残余時間が少ない"| B5["judgeTargetFrzArrow<br>フリーズアロー(始点)を判定"];
+    B3-->|"矢印の<br>残余時間の方が少ない"| B4["judgeTargetArrow<br>矢印を判定"];
+    B3-->|"フリーズアローの<br>残余時間の方が少ない"| B5["judgeTargetFrzArrow<br>フリーズアロー(始点)を判定"];
 end;
 ```
 
