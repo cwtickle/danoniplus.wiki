@@ -21,7 +21,7 @@
 
 <img src="./wiki/speedchange1.png" width="20%">
 
-## 更新履歴（共通）
+## 更新履歴
 
 |Version|変更内容|
 |----|----|
