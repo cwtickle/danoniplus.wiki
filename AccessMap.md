@@ -71,7 +71,7 @@
 
 ### 通常の設定でできないような仕掛けを作りたい (上級者向け、考え方のみ)
 - [カスタムjs(スキンjs)による処理割込み](AboutCustomJs) ／ [カスタム関数の定義](AboutCustomFunction)
-- [オブジェクト構成・ボタン](DOM) ／ [疑似フレーム処理仕様](AboutFrameProcessing)
+- [オブジェクト構成・ボタン](DOM) ／ [疑似フレーム処理仕様](AboutFrameProcessing) ／ [判定仕様](AboutJudgment)
 - [ローカルストレージ仕様](LocalStorage) ／ [速度変化仕様](SpeedChange)
 - [ID一覧](IdReferenceIndex) ／ [オブジェクト一覧](ObjectReferenceIndex)
 
