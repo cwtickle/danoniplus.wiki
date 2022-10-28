@@ -55,3 +55,6 @@ end;
 
 <img src="https://user-images.githubusercontent.com/44026291/198320878-116119e4-d78a-4848-86a2-c0456f51820f.png" width="70%">
 
+## 関連項目
+- [g_judgObj](obj-v0028-g_judgObj)
+- [疑似フレーム処理仕様](AboutFrameProcessing)
