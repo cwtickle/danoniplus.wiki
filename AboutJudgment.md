@@ -57,4 +57,6 @@ end;
 
 ## 関連項目
 - [g_judgObj](obj-v0028-g_judgObj)
+- [frzAttempt](dos-h0038-frzAttempt)
+- [オブジェクト構成・ボタン](DOM)
 - [疑似フレーム処理仕様](AboutFrameProcessing)
