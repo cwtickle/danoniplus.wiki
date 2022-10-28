@@ -19,3 +19,6 @@ const g_judgObj = {
     lockFlgs: [...Array(keyNum)].fill(false),
 };
 ```
+
+## 関連項目
+- [判定仕様](AboutJudgment)
