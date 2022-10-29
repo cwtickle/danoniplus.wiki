@@ -6,10 +6,8 @@
 
 ## v27.8.2 ([2022-10-29](https://github.com/cwtickle/danoniplus/releases/tag/v27.8.2))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v27.8.2/support/v27?style=social)](https://github.com/cwtickle/danoniplus/compare/v27.8.2...support/v27#files_bucket) 
-- 🐞 **C)** 重複するID名の解消 ( PR [#1300](https://github.com/cwtickle/danoniplus/pull/1300) ) <- :boom: [**v27.8.0**](Changelog-v27#v2780-2022-07-31) / [**v11.4.0**](Changelog-v11#v1140-2020-02-05)
-    - Eliminate duplicate ID names.
-- 🐞 **C)** 譜面明細画面でID名に英数以外が入りうる問題の修正 ( PR [#1300](https://github.com/cwtickle/danoniplus/pull/1300) ) <- :boom: [**v19.3.0**](Changelog-v19#v1930-2021-01-30)
-    - Fixed an issue where non-alphanumeric characters could be included in ID name on the chart details screen.
+- 🐞 **C)** フリーズアローを強制削除した場合の判定関数の引数誤りを修正 ( PR [#1343](https://github.com/cwtickle/danoniplus/pull/1343) ) <- :boom: [**v5.12.1**](Changelog-v5#v5121-2019-06-17)
+    - Corrected an error in the judgment function argument when freeze-arrows are forcibly deleted.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v27.8.2)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v27.8.1...v27.8.2#files_bucket)
