@@ -5,7 +5,7 @@
 |----|----|----|----|
 |1|全体変速|[speed_data<br>speed_change](dos-e0001-speedData)|画面上にある矢印・フリーズアローの速度を変更します。|
 |2|個別加速|[boost_data](dos-e0001-speedData)|指定したフレーム以降に判定処理を行う矢印・フリーズアロー以降より速度変化させます。<br>それ以前の矢印の速度はそのままです。|
-|3|Motionオプション<br>(Boost/Hi-Boost/Brake)|Motionオプション|矢印の軌道全体に加減速のモーションを掛けます。|
+|3|Motionオプション<br>(Boost/Hi-Boost/Brake)|Motion<br>オプション|矢印の軌道全体に加減速のモーションを掛けます。|
 
 ## 1フレームで移動する計算式
 ### ver28.4.0以降
