@@ -41,7 +41,7 @@
 * [色付きオブジェクト仕様](AboutColorObject) [:pencil:](AboutColorObject/_edit)
 * [ローカルストレージ仕様](LocalStorage) [:pencil:](LocalStorage/_edit)  
 * [オーディオ仕様](Audio) [:pencil:](Audio/_edit)  
-* [速度変化仕様](SpeedChange) [:pencil:](SpeedChange/_edit)  
+* [速度変化・Motionオプション仕様](SpeedChange) [:pencil:](SpeedChange/_edit)  
 * [判定仕様](AboutJudgment) [:pencil:](AboutJudgment/_edit)
 * [主要オブジェクトのプロパティ](objectMainRef) [:pencil:](objectMainRef/_edit)
 * [オブジェクトリファレンス](varReference) [:pencil:](varReference/_edit)
