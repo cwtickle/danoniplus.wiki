@@ -2,7 +2,16 @@
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
 [**<- v25**](Changelog-v25) | **v24** | [**v23 ->**](Changelog-v23)  
-(**🔖 [19 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av24)** )
+(**🔖 [20 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av24)** )
+
+## v24.6.10 ([2022-10-29](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.10))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.6.10/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.6.10...support/v24#files_bucket) 
+- 🐞 **C)** フリーズアローを強制削除した場合の判定関数の引数誤りを修正 ( PR [#1343](https://github.com/cwtickle/danoniplus/pull/1343) ) <- :boom: [**v5.12.1**](Changelog-v5#v5121-2019-06-17)
+    - Corrected an error in the judgment function argument when freeze-arrows are forcibly deleted.
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.6.10)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.6.9...v24.6.10#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v24.6.10.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v24.6.10.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v24.6.10/js/danoni_main.js)
 
 ## v24.6.9 ([2022-08-03](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.9))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.6.9/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.6.9...support/v24#files_bucket) 
