@@ -2,7 +2,22 @@
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
 | **v28** | [**v27 ->**](Changelog-v27)  
-(**🔖 [9 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av28)** )
+(**🔖 [10 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av28)** )
+
+## v28.5.0 ([2022-10-29](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.5.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.5.0...master#files_bucket)
+- ⭐ 主に縦連打で前の矢印が吸われそうなときに強制的に矢印の判定を移す処理を追加 ( PR [#1342](https://github.com/cwtickle/danoniplus/pull/1342) )
+    - Added a process to forcibly shift the judgment of the arrow when the previous arrow is about to be sucked up, mainly by a vertical stroke.
+- 🛠️ Motion加算部分のコード整理 ( PR [#1341](https://github.com/cwtickle/danoniplus/pull/1341) )
+    - Reorganization of the code for the Motion addition section.
+- 🛠️ 強制的に判定を移す場合のチェック対象をすぐ次の矢印／フリーズアローになるよう変更 ( PR [#1342](https://github.com/cwtickle/danoniplus/pull/1342) )
+    - Changed the check target to be the immediate next arrow/freeze arrow when forcibly transferring judgment.
+- 🐞 **C)** フリーズアローを強制削除した場合の判定関数の引数誤りを修正 ( PR [#1343](https://github.com/cwtickle/danoniplus/pull/1343) ) <- :boom: [**v5.12.1**](Changelog-v5#v5121-2019-06-17)
+    - Corrected an error in the judgment function argument when freeze-arrows are forcibly deleted.
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v28.5.0)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v28.4.0...v28.5.0#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.5.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.5.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v28.5.0/js/danoni_main.js)
 
 ## v28.4.0 ([2022-10-20](https://github.com/cwtickle/danoniplus/releases/tag/v28.4.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.4.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.4.0...master#files_bucket)
