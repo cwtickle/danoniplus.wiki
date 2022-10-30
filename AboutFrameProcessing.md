@@ -33,6 +33,8 @@ setTimeoutの仕様で、処理が遅れていても4msはウェイトが入り�
 |g_scoreObj.nominalFrameNum|preblankFrameのみを反映したタイマー上のフレーム数<br>(左下の経過時間と一致)|
 |g_scoreObj.baseFrame|すべての補正フレームを除いた、譜面作成側から見たフレーム数<br>演出等で利用することを考慮し、小数フレームは切り捨てる<br>(譜面データで指定したフレーム数と一致)|
 
+<img src="https://user-images.githubusercontent.com/44026291/198875901-ea8e9190-bebe-48db-a4ab-a9cb087bbd88.png" width="90%">
+
 ## 疑似フレームの制約を受ける項目、受けない項目
 
 ### 疑似フレームの制約を受ける項目
