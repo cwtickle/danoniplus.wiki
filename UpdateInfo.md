@@ -22,8 +22,8 @@
 - [キー数仕様](keys)
 - [ローカルストレージ仕様](LocalStorage)
 - [速度変化・Motionオプション仕様](SpeedChange)
-- [判定仕様](https://github.com/cwtickle/danoniplus/wiki/AboutJudgment)
-- [疑似フレーム処理仕様](https://github.com/cwtickle/danoniplus/wiki/AboutFrameProcessing)
+- [判定仕様](AboutJudgment)
+- [疑似フレーム処理仕様](AboutFrameProcessing)
 
 ## ⭐ v27 ([Changelog](Changelog-v27))
 - プレイ画面からリザルト画面移行時の100ミリ秒を廃止
