@@ -10,17 +10,20 @@
 - 17key(KeyPattern: 1)のサイズ見直し
 - Motionの軌道加算部分が**個別加速の影響を受けないよう変更**
 - MotionオプションにHi-Boostを追加（v23以前のBoostに相当）
-- ローカル時に表示されるフレーム数を見かけ上のフレーム数に変更
+- 主に縦連打で前の矢印の判定が吸われそうなときに、**強制的に矢印の判定を後の矢印に移す**処理を追加
+- ローカル時に表示されるフレーム数を**譜面データ基準のフレーム数**に変更
 
 ### 💡 Feature Updates
-- [**v28.4.0**](https://github.com/cwtickle/danoniplus/releases/tag/v28.4.0) / [v28.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.3.0) / [**v28.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v28.2.0) / [**v28.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v28.1.0) / [v28.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.0.0)
+- [**v28.5.0**](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0) / [**v28.4.0**](https://github.com/cwtickle/danoniplus/releases/tag/v28.4.0) / [v28.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.3.0) / [**v28.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v28.2.0) / [**v28.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v28.1.0) / [v28.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.0.0)
 
 ### 📔 Documentation
 - [ゲーム画面の説明](AboutGameSystem)
 - [ゲーム内で使用できるショートカット](Shortcut)
 - [キー数仕様](keys)
 - [ローカルストレージ仕様](LocalStorage)
-- [速度変化仕様](SpeedChange)
+- [速度変化・Motionオプション仕様](SpeedChange)
+- [判定仕様](https://github.com/cwtickle/danoniplus/wiki/AboutJudgment)
+- [疑似フレーム処理仕様](https://github.com/cwtickle/danoniplus/wiki/AboutFrameProcessing)
 
 ## ⭐ v27 ([Changelog](Changelog-v27))
 - プレイ画面からリザルト画面移行時の100ミリ秒を廃止
