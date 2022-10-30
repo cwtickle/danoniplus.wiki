@@ -66,5 +66,6 @@ end;
 |Version|変更内容|
 |----|----|
 |[v28.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0)|・前の矢印の判定が終了する前に後の矢印がステップゾーンに到達した場合、例外的に前の矢印から判定を移す処理を追加|
+|[v18.9.1](https://github.com/cwtickle/danoniplus/releases/tag/v18.9.1)|・同一レーン上に通常矢印とフリーズアローが短い間隔で存在するとき、通常矢印の判定が優先されてしまう事象を修正|
 |[v5.12.1](https://github.com/cwtickle/danoniplus/releases/tag/v5.12.1)|・前のフリーズアローの判定が終了する前に後のフリーズアローがステップゾーンに到達した場合、例外的に前のフリーズアローから判定を移す処理を追加<br>　（この処理が無かったことで、フリーズアローが止まる問題として解消）|
 |[v1.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|・初期実装|
