@@ -6,8 +6,8 @@
 
 ## v28.5.0 ([2022-10-29](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.5.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.5.0...master#files_bucket)
-- ⭐ 主に縦連打で前の矢印の判定が吸われそうなときに強制的に矢印の判定を移す処理を追加 ( PR [#1342](https://github.com/cwtickle/danoniplus/pull/1342) )
-    - Added a process to forcibly shift the judgment of the arrow when the judgment of the previous arrow is about to be sucked up, mainly by a vertical stroke.
+- ⭐ 主に縦連打で前の矢印の判定が吸われそうなときに強制的に矢印の判定を後に移す処理を追加 ( PR [#1342](https://github.com/cwtickle/danoniplus/pull/1342) )
+    - Added a process to force the judgment of the arrow to be shifted to the later arrow when the judgment of the previous arrow seems to take precedence, mainly in vertical strikes.
 - 🛠️ Motion加算部分のコード整理 ( PR [#1341](https://github.com/cwtickle/danoniplus/pull/1341) )
     - Reorganization of the code for the Motion addition section.
 - 🛠️ 強制的に判定を移す場合のチェック対象をすぐ次の矢印／フリーズアローになるよう変更 ( PR [#1342](https://github.com/cwtickle/danoniplus/pull/1342) )
