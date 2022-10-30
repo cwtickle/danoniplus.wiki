@@ -9,7 +9,7 @@
 - 🛠️ ローカル時に表示されるフレーム数を譜面データ基準のフレーム数に変更 ( PR [#1345](https://github.com/cwtickle/danoniplus/pull/1345) )
     - Changed the number of frames displayed at local time to the number of frames based on the chart data.
 
-<img src="https://user-images.githubusercontent.com/44026291/198875901-ea8e9190-bebe-48db-a4ab-a9cb087bbd88.png" width="90%">
+<img src="https://user-images.githubusercontent.com/44026291/198877378-08dec2c0-04e6-4443-b785-6a90c665c1c6.png" width="90%">
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v28.5.1)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v28.5.0...v28.5.1#files_bucket)
