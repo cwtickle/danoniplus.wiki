@@ -2,18 +2,7 @@
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
 | **v28** | [**v27 ->**](Changelog-v27)  
-(**🔖 [11 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av28)** )
-
-## v28.5.1 ([2022-10-30](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.1))
-[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.5.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.5.1...master#files_bucket)
-- 🛠️ ローカル時に表示されるフレーム数を譜面データ基準のフレーム数に変更 ( PR [#1345](https://github.com/cwtickle/danoniplus/pull/1345) )
-    - Changed the number of frames displayed at local time to the number of frames based on the chart data.
-
-<img src="https://user-images.githubusercontent.com/44026291/198877378-08dec2c0-04e6-4443-b785-6a90c665c1c6.png" width="90%">
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v28.5.1)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v28.5.0...v28.5.1#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.5.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.5.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v28.5.1/js/danoni_main.js)
+(**🔖 [10 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av28)** )
 
 ## v28.5.0 ([2022-10-29](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.5.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.5.0...master#files_bucket)
