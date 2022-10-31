@@ -11,6 +11,8 @@
 - 🐞 **C)** 譜面データの値が極端に小さい場合、baseFrameの値がずれてしまう問題を修正 ( PR [#1348](https://github.com/cwtickle/danoniplus/pull/1348) ) <- :boom: [**v25.3.2**](Changelog-v25#v2532-2022-01-18)
     - Fixed an issue in which baseFrame values were out of alignment when score data values were extremely small.
 
+<img src="https://user-images.githubusercontent.com/44026291/199033833-6c079bfc-e320-4d27-8ddc-28143cce14a2.png" width="90%">
+
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v28.6.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v28.5.0...v28.6.0#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.6.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.6.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v28.6.0/js/danoni_main.js)
