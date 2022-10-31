@@ -2,7 +2,16 @@
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
 [**<- v27**](Changelog-v27) | **v26** | [**v25 ->**](Changelog-v25)  
-(**🔖 [16 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av26)** )
+(**🔖 [17 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av26)** )
+
+## v26.7.6 ([2022-10-31](https://github.com/cwtickle/danoniplus/releases/tag/v26.7.6))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.7.6/support/v26?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.7.6...support/v26#files_bucket) 
+- 🐞 **C)** 譜面データの値が極端に小さい場合、baseFrameの値がずれてしまう問題を修正 ( PR [#1348](https://github.com/cwtickle/danoniplus/pull/1348) ) <- :boom: [**v25.3.2**](Changelog-v25#v2532-2022-01-18)
+    - Fixed an issue in which baseFrame values were out of alignment when score data values were extremely small.
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v26.7.6)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v26.7.5...v26.7.6#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v26.7.6.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v26.7.6.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v26.7.6/js/danoni_main.js)
 
 ## v26.7.5 ([2022-10-29](https://github.com/cwtickle/danoniplus/releases/tag/v26.7.5))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.7.5/support/v26?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.7.5...support/v26#files_bucket) 
