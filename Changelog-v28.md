@@ -2,7 +2,18 @@
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
 | **v28** | [**v27 ->**](Changelog-v27)  
-(**🔖 [10 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av28)** )
+(**🔖 [11 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av28)** )
+
+## v28.6.0 ([2022-10-31](https://github.com/cwtickle/danoniplus/releases/tag/v28.6.0))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.6.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.6.0...master#files_bucket)
+- ⭐ プレイ画面左上のフレーム数、左下の経過時間表記を譜面データ基準(baseFrame)に変更 ( Issue [#1347](https://github.com/cwtickle/danoniplus/pull/1347), PR [#1345](https://github.com/cwtickle/danoniplus/pull/1345), [#1348](https://github.com/cwtickle/danoniplus/pull/1348) )
+    - Changed the number of frames in the upper left corner of the play screen and the elapsed time in the lower left corner to be based on the chart data (baseFrame).
+- 🐞 **C)** 譜面データの値が極端に小さい場合、baseFrameの値がずれてしまう問題を修正 ( PR [#1348](https://github.com/cwtickle/danoniplus/pull/1348) ) <- :boom: [**v25.3.2**](Changelog-v25#v2532-2022-01-18)
+    - Fixed an issue in which baseFrame values were out of alignment when score data values were extremely small.
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v28.6.0)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v28.5.0...v28.6.0#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.6.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.6.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v28.6.0/js/danoni_main.js)
 
 ## v28.5.0 ([2022-10-29](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.5.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.5.0...master#files_bucket)
