@@ -12,9 +12,10 @@
 - MotionオプションにHi-Boostを追加（v23以前のBoostに相当）
 - 主に縦連打で前の矢印の判定が吸われそうなときに、**強制的に矢印の判定を後の矢印に移す**処理を追加
 - ローカル時に表示されるフレーム数を**譜面データ基準のフレーム数**に変更
+- プレイ画面左上のフレーム数、左下の経過時間表記を譜面データ基準(baseFrame)に変更
 
 ### 💡 Feature Updates
-- [**v28.5.0**](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0) / [**v28.4.0**](https://github.com/cwtickle/danoniplus/releases/tag/v28.4.0) / [v28.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.3.0) / [**v28.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v28.2.0) / [**v28.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v28.1.0) / [v28.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.0.0)
+- [**v28.6.0**](https://github.com/cwtickle/danoniplus/releases/tag/v28.6.0) / [**v28.5.0**](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0) / [**v28.4.0**](https://github.com/cwtickle/danoniplus/releases/tag/v28.4.0) / [v28.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.3.0) / [**v28.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v28.2.0) / [**v28.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v28.1.0) / [v28.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.0.0)
 
 ### 📔 Documentation
 - [ゲーム画面の説明](AboutGameSystem)
