@@ -10,6 +10,8 @@ We will include the information so that you can deal with the situation even in 
 Earlier versions may still have other defects.
 
 ## v25
+- 譜面データの値が極端に小さい場合、baseFrameの値がずれてしまう ⇒ ( [v28.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.6.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1348) )
+    - If the chart data value is extremely small, the baseFrame value will be out of sync.
 - フリーズアローを強制削除した場合の判定関数の引数が判定対象の差分フレーム数になっていない ⇒ ( [v28.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1343) )
     - The argument of the judgment function for forcibly deleting freeze-arrows is not the number of difference frames to be judged.
 
