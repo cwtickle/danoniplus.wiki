@@ -27,10 +27,11 @@
 ![dos-h0059-01.png](./wiki/dos-h0059-01.png)
 
 ### 4. 背景、マスクを除くプレイ画面全体(X座標)
-- 譜面ヘッダー「playingX」「playingWidth」を使って調整します。
-前者は左端の位置、後者はプレイ中の横幅を表します。
+- 譜面ヘッダー「playingX」「playingWidth」を使って調整します。  
+前者は左端の位置、後者はプレイ中の横幅を表します。  
+（下記の例ではわかりやすいように境界線を入れています）
 
-<img src="https://user-images.githubusercontent.com/44026291/199850377-f4516af7-d8c4-452e-8561-4f6f4eade429.png" width="90%">
+<img src="https://user-images.githubusercontent.com/44026291/199850377-f4516af7-d8c4-452e-8561-4f6f4eade429.png" width="100%">
 
 ## 動作確認バージョン
 - 1～3はv11以降、4はv16以降で利用できます。
