@@ -23,6 +23,9 @@
 - ここでは譜面本体の仕様を記述しています。  
 Noは上から下、左から右になるように割り振っています。パターン1基準。  
     - This section describes the specifications of the score itself. No. is assigned from top to bottom and left to right. Pattern 1 Standard.
+- キーコンフィグ画面上のシャッフルグループ番号は、わかりやすいように1, 2, 3, ...の順に割り振っていますが、この表では実際に指定する0, 1, 2, ...の順で明記しています。
+    - The shuffle group numbers on the key configuration screen are assigned in the order *1, 2, 3, ...* for clarity, but in this table they are specified in the order *0, 1, 2, ...*.
+
 
 ### 5key
 <img src="https://user-images.githubusercontent.com/44026291/199854103-75a15326-9c53-4d22-9b6f-f947f04f080e.png" width="70%">
