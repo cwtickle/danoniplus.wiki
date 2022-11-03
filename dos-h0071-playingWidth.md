@@ -11,6 +11,8 @@
 ### 説明
 プレイ画面のうち、ゲーム表示エリアの横幅を指定します。デフォルトはプレイ画面の横幅サイズです。
 
+<img src="https://user-images.githubusercontent.com/44026291/199850377-f4516af7-d8c4-452e-8561-4f6f4eade429.png" width="100%">
+
 ### 関連項目
 - [playingX](dos-h0070-playingX) [:pencil:](dos-h0070-playingX/_edit) ゲーム表示エリアのX座標
 - [customCreditWidth](dos-h0083-customCreditWidth) [:pencil:](dos-h0071-playingWidth/_edit) カスタムクレジットエリアの横幅
