@@ -11,6 +11,8 @@
 ### 説明
 プレイ画面のうち、ゲーム表示エリアのX座標を設定します。デフォルトは0pxです。
 
+<img src="https://user-images.githubusercontent.com/44026291/199850377-f4516af7-d8c4-452e-8561-4f6f4eade429.png" width="100%">
+
 ### 関連項目
 - [playingWidth](dos-h0071-playingWidth) [:pencil:](dos-h0071-playingWidth/_edit) ゲーム表示エリアの横幅
 - [customCreditWidth](dos-h0083-customCreditWidth) [:pencil:](dos-h0071-playingWidth/_edit) カスタムクレジットエリアの横幅
