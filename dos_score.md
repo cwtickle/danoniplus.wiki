@@ -25,6 +25,8 @@ Noは上から下、左から右になるように割り振っています。パ
     - This section describes the specifications of the score itself. No. is assigned from top to bottom and left to right. Pattern 1 Standard.
 
 ### 5key
+<img src="https://user-images.githubusercontent.com/44026291/199854103-75a15326-9c53-4d22-9b6f-f947f04f080e.png" width="70%">
+
 |No|位置<br>Position|矢印<br>データ名<br>Arrow<br>name|フリーズアロー<br>データ名<br>Freeze-arrow<br>name|キー割当<br>Key<br>assignment|色<br>グループ<br>Color<br>group|シャッフル<br>グループ<br>Shuffle<br>group|
 |----|----|----|----|----|----|----|
 |0|上(Top)|left_data|frzLeft_data|←|0|0|
@@ -108,6 +110,8 @@ Noは上から下、左から右になるように割り振っています。パ
 
 
 ### 11key, 11Lkey
+<img src="https://user-images.githubusercontent.com/44026291/199854337-98af3915-698f-4561-80c0-b713f78953c8.png" width="80%">
+
 |No|位置<br>Position|矢印<br>データ名<br>Arrow<br>name|フリーズアロー<br>データ名<br>Freeze-arrow<br>name|キー割当<br>Key<br>assignment|色<br>グループ<br>Color<br>group|シャッフル<br>グループ<br>Shuffle<br>group|
 |----|----|----|----|----|----|----|
 |0|上(Top)|sleft_data|sfrzLeft_data|← / W|3|0|
