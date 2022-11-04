@@ -10,7 +10,7 @@
 ```
 
 ### 説明
-背景・マスクモーションで指定する画像パスを、customjsやskinTypeで指定しているようなカレントディレクトリ指定を有効化するかどうかを指定します。  
+背景・マスクモーションで指定する画像パスを、customjsやskinTypeで指定しているようなカレントディレクトリ指定にするかどうかを指定します。  
 指定すると、カレントディレクトリの基準が常に /danoniplus/js/ になるため、フォルダを移動してもdanoni_main.jsのパスを正しく設定しておけば背景・マスクモーションで指定する画像パスを見直す必要が無くなります。  
 自身の作品のパスを指定したい場合、カレント指定`(..)`が使えます。
 
@@ -18,6 +18,16 @@
 |----|----|----|
 |false|*|カレントディレクトリ指定を使用しない（基準フォルダは作品ページがあるフォルダ）|
 |true||カレントディレクトリ指定を使用する（基準フォルダを /danoniplus/js/ にする）|
+
+#### `syncBackPath`の指定による実際の画像パスの違い
+- ここでは、作品のルートパスを `/danoniplus/works/sub/`とします。
+- `|syncBackPath=false|`の場合、カレント指定`(..)`は適用されません。文字列として扱われます。
+
+|画像パス|実際の画像パス<br>(falseのとき)|実際の画像パス<br>(trueのとき)|
+|----|----|----|
+|image001.png|/danoniplus/works/sub/image001.png|/danoniplus/js/image001.png|
+|../img/image002.png|/danoniplus/works/img/image002.png|/danoniplus/img/image001.png|
+|(..)image003.png|/danoniplus/works/sub/(..)image003.png|/danoniplus/works/sub/image003.png|
 
 ### 関連項目
 - [共通設定ファイル仕様](dos_setting)
