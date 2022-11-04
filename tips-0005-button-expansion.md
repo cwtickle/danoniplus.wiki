@@ -6,17 +6,17 @@
 ## 使い方
 - customjs (danoni_custom.js) のボタンがある関数内に記述します。  
 対応する画面とカスタム関数の対応表は次の通りです。  
-※末尾に`2`がつく関数は2つ目のcustomjsを使用する場合の関数名です。
+※末尾に`2`がつく関数は2つ目のcustomjsを使用する場合の関数名です。  
 
-|画面|対応するカスタム関数|
-|----|----|
-|タイトル画面|customTitleInit<br>customTitleInit2|
-|設定画面|customOptionInit<br>customOptionInit2|
-|設定（ディスプレイ）画面|customSettingsDisplayInit<br>customSettingsDisplayInit2|
-|キーコンフィグ画面|customKeyConfigInit<br>customKeyConfigInit2|
-|メイン画面(初期)|customMainInit<br>customMainInit2|
-|メイン画面(フレーム毎)|customMainEnterFrame<br>customMainEnterFrame2|
-|結果画面|customResultInit<br>customResultInit2|
+|画面|カスタム関数(従来)|カスタム関数(g_customJsObj)|
+|----|----|---|
+|タイトル画面|customTitleInit<br>customTitleInit2|g_customJsObj.title|
+|設定画面|customOptionInit<br>customOptionInit2|g_customJsObj.option|
+|設定（ディスプレイ）画面|customSettingsDisplayInit<br>customSettingsDisplayInit2|g_customJsObj.settingsDisplay|
+|キーコンフィグ画面|customKeyConfigInit<br>customKeyConfigInit2|g_customJsObj.keyconfig|
+|メイン画面(初期)|customMainInit<br>customMainInit2|g_customJsObj.main|
+|メイン画面(フレーム毎)|customMainEnterFrame<br>customMainEnterFrame2|g_customJsObj.mainEnterFrame|
+|結果画面|customResultInit<br>customResultInit2|g_customJsObj.result|
 
 ### 処理を足す
 - `g_btnAddFunc.` の後に処理を追加するボタンのID名を指定します。  
@@ -48,3 +48,4 @@
 
 ## 関連項目
 - [ID一覧](IdReferenceIndex)
+- [カスタム関数の定義](AboutCustomFunction)
