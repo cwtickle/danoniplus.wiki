@@ -4,7 +4,7 @@
 | **v29** | [**v28 ->**](Changelog-v28)  
 (**🔖 [1 Release](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av29)** )
 
-## v29.0.0 ([2022-10-20](https://github.com/cwtickle/danoniplus/releases/tag/v29.0.0))
+## v29.0.0 ([2022-11-05](https://github.com/cwtickle/danoniplus/releases/tag/v29.0.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v29.0.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v29.0.0...master#files_bucket)
 - ⭐ フリーズアロー（始点）に対してFast/Slowを常時カウントするよう変更 ( PR [#1352](https://github.com/cwtickle/danoniplus/pull/1352) )
     - Changed to always count Fast and Slow against the starting point of Freeze Arrow.
