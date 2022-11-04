@@ -2,7 +2,18 @@
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
 | **v28** | [**v27 ->**](Changelog-v27)  
-(**🔖 [11 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av28)** )
+(**🔖 [12 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av28)** )
+
+## v28.6.1 ([2022-11-04](https://github.com/cwtickle/danoniplus/releases/tag/v28.6.1))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.6.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.6.1...master#files_bucket)
+- 🐞 **C)** クレジットリンク表示の折り返しが利かない問題を修正 ( PR [#1350](https://github.com/cwtickle/danoniplus/pull/1350) ) <- :boom: [**v28.2.1**](Changelog-v28#v2821-2022-10-05)
+    - Fixed an issue with long credit links not wrapping.
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v28.6.1)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v28.6.0...v28.6.1#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.6.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.6.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v28.6.1/js/danoni_main.js)
+
+---
 
 ## v28.6.0 ([2022-10-31](https://github.com/cwtickle/danoniplus/releases/tag/v28.6.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.6.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.6.0...master#files_bucket)
