@@ -33,8 +33,13 @@
 
 <img src="https://user-images.githubusercontent.com/44026291/199850377-f4516af7-d8c4-452e-8561-4f6f4eade429.png" width="100%">
 
+### 5. プレイ画面のカスタム表示部分のエリア確保(X方向、横幅指定)
+- プレイ画面のクレジット表示のうち、スコアや速度変化表示などカスタムを行っている理由で、クレジット表示を**被せたくない幅**を「customCreditWidth」で指定できます。
+
+<img src="./wiki/dos-h0083-01.png" width="80%">
+
 ## 動作確認バージョン
-- 1～3はv11以降、4はv16以降で利用できます。
+- 1～3はv11以降、4はv16以降、5はv23.4以降で利用できます。
 
 ## ページ作成者
 - ティックル
@@ -43,7 +48,8 @@
 - [stepY](dos-h0014-stepY) [:pencil:](dos-h0014-stepY/_edit) ステップゾーンのY座標位置
 - [stepYR](dos-h0049-stepYR) [:pencil:](dos-h0049-stepYR/_edit) ステップゾーン(下)のY座標現位置からの差分
 - [arrowJdgY / frzJdgY](dos-h0058-jdgY) [:pencil:](dos-h0058-jdgY/_edit) 判定キャラクタのY座標位置
-- [playingX](dos-h0070-playingX) [:pencil:](dos-h0070-playingX/_edit) ゲーム表示エリアのX座標
-- [playingWidth](dos-h0071-playingWidth) [:pencil:](dos-h0071-playingWidth/_edit) ゲーム表示エリアの横幅
 - [displayUse](dos-h0057-displayUse) [:pencil:](dos-h0035-displayUse/_edit) Display項目の利用有無
 - [bottomWordSet](dos-h0059-bottomWordSet) [:pencil:](dos-h0059-buttomWordSet/_edit) 下側の歌詞表示位置をステップゾーン位置に連動させる設定
+- [playingX](dos-h0070-playingX) [:pencil:](dos-h0070-playingX/_edit) ゲーム表示エリアのX座標
+- [playingWidth](dos-h0071-playingWidth) [:pencil:](dos-h0071-playingWidth/_edit) ゲーム表示エリアの横幅
+- [customCreditWidth](dos-h0083-customCreditWidth) [:pencil:](dos-h0071-playingWidth/_edit) カスタムクレジットエリアの横幅
