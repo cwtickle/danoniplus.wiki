@@ -3,6 +3,14 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
+## ⭐ v29 ([Changelog](Changelog-latest))
+- フリーズアロー（始点）に対してFast/Slowを常時カウントするよう変更
+
+### 💡 Feature Updates
+- [**v29.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v29.0.0)
+
+### 📔 Documentation
+
 ## ⭐ v28 ([Changelog](Changelog-v28))
 - 譜面明細画面でカーソル移動用のショートカットを追加
 - カラーセット、カラーグループ、シャッフルグループの**キー別一括保存**に対応
@@ -15,7 +23,7 @@
 - プレイ画面左上のフレーム数、左下の経過時間表記を譜面データ基準(baseFrame)に変更
 
 ### 💡 Feature Updates
-- [**v28.6.0**](https://github.com/cwtickle/danoniplus/releases/tag/v28.6.0) / [**v28.5.0**](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0) / [**v28.4.0**](https://github.com/cwtickle/danoniplus/releases/tag/v28.4.0) / [v28.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.3.0) / [**v28.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v28.2.0) / [**v28.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v28.1.0) / [v28.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.0.0)
+- [**v28.6.0**](https://github.com/cwtickle/danoniplus/releases/tag/v28.6.0) / [**v28.5.0**](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0) / [**v28.4.0**](https://github.com/cwtickle/danoniplus/releases/tag/v28.4.0) / [v28.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.3.0) / [**v28.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v28.2.0) / [**v28.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v28.1.0) / [v28.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v28.0.1)
 
 ### 📔 Documentation
 - [ゲーム画面の説明](AboutGameSystem)
