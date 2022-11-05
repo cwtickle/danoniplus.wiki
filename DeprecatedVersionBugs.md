@@ -9,6 +9,10 @@ We will include the information so that you can deal with the situation even in 
     - This is information about defects in the last version at the end of the update.  
 Earlier versions may still have other defects.
 
+## v26
+- 現状なし
+    - Nothing
+
 ## v25
 - 譜面データの値が極端に小さい場合、baseFrameの値がずれてしまう ⇒ ( [v28.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.6.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1348) )
     - If the chart data value is extremely small, the baseFrame value will be out of sync.
