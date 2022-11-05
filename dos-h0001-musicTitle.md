@@ -9,6 +9,9 @@
 |musicTitle=プチ・マギエ,Napi,http://mart.kitunebi.com/|
 |musicTitle=にじいろクレヨン,四葉かげろう,http://www.kagerow.net/$にじいろクレヨン -DR style mix-,AOiRO_Manbow,http://manbow.org/|
 |musicTitle=曲名がとても長い曲<br>テストテストテスト,アーティスト名,http://...|
+
+|musicTitleJa=クレマ,木下たまき,https://...|
+|musicTitleEn=Cllema,Kinoshita Tamaki,https://...|
 ```
 ### 説明
 楽曲情報を記述します。  
@@ -42,6 +45,11 @@
 ```
 - 1行にすると「曲名が長い曲＿全角スペース入り」("＿" は全角スペース)と表記。
 
+#### 言語別の設定
+ver29.1.0以降より、言語別に設定できるようになりました。  
+日本語指定の場合は`musicTitleJa`, 英語指定の場合は`musicTitleEn`で行います。  
+使い方は `musicTitle` と同じです。
+
 ### 使用例
 ```
 |musicTitle=Careless Prince Came Back<br>from the Adventure - Web Style -,ASK,https://cw7.sakura.ne.jp/rdart/?artistId=20|
@@ -61,6 +69,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v29.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v29.1.0)|・言語別の設定に対応|
 |[v27.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.5.0)|・$区切りの代替として改行区切りに対応|
 |[v8.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v8.2.0)|・曲名（複数行）を1行で表示する場合に<br>　間を空白で埋めない（全角で埋める）設定を追加|
 |[v4.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v4.0.0)|・"$"区切りで2曲目以降を指定できるように変更<br>・4番目の項目を追加|
