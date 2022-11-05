@@ -4,6 +4,9 @@
 [**<- v27**](Changelog-v27) | **v26** | [**v25 ->**](Changelog-v25)  
 (**🔖 [17 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av26)** )
 
+## [Warning] 更新終了後の不具合情報
+- [更新を終了したバージョンの不具合情報#v26](DeprecatedVersionBugs#v26) を参照
+
 ## v26.7.6 ([2022-10-31](https://github.com/cwtickle/danoniplus/releases/tag/v26.7.6))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.7.6/support/v26?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.7.6...support/v26#files_bucket) 
 - 🐞 **C)** 譜面データの値が極端に小さい場合、baseFrameの値がずれてしまう問題を修正 ( PR [#1348](https://github.com/cwtickle/danoniplus/pull/1348) ) <- :boom: [**v25.3.2**](Changelog-v25#v2532-2022-01-18)
