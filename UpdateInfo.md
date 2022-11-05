@@ -5,6 +5,7 @@
 
 ## ⭐ v29 ([Changelog](Changelog-latest))
 - フリーズアロー（始点）に対してFast/Slowを常時カウントするよう変更
+- フリーズアロー（始点）の判定範囲をマターリ、ショボーンへ拡大
 
 ### 💡 Feature Updates
 - [**v29.0.1**](https://github.com/cwtickle/danoniplus/releases/tag/v29.0.1)
