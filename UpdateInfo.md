@@ -10,6 +10,7 @@
 - [**v29.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v29.0.0)
 
 ### 📔 Documentation
+- [判定仕様](AboutJudgment)
 
 ## ⭐ v28 ([Changelog](Changelog-v28))
 - 譜面明細画面でカーソル移動用のショートカットを追加
