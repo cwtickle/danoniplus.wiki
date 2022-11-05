@@ -7,7 +7,7 @@
 - フリーズアロー（始点）に対してFast/Slowを常時カウントするよう変更
 
 ### 💡 Feature Updates
-- [**v29.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v29.0.0)
+- [**v29.0.1**](https://github.com/cwtickle/danoniplus/releases/tag/v29.0.1)
 
 ### 📔 Documentation
 - [判定仕様](AboutJudgment)
