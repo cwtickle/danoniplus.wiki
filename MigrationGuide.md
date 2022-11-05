@@ -19,6 +19,14 @@ ReleasesのFiles Changedの項目を参照してください。
 g_workObj.judgFrzHitCnt = [...Array(keyNum)].fill(1);
 ```
 
+### 2. id: diffFJ の利用開始
+- フリーズアロー始点のFast/Slowを実装したことで、これまで未使用になっていた diffFJ を使うようになりました。  
+矢印用のFast/Slow表記：diffJの表示・非表示を切り替えている場合、フリーズアロー始点用のFast/Slow表記である diffFJ も制御が必要になります。
+- なお、単にFast/Slowを初めから表示しない場合は、[Displayの譜面ヘッダー](https://github.com/cwtickle/danoniplus/wiki/dos-h0057-displayUse)から可能です。
+
+#### 🛠 修正事項
+- 作品中で動的にFast/Slow表記を切り替えたい場合、`diffFJ`(フリーズアロー始点のFast/Slow)についても変更対象にするようにしてください。
+
 ## ⭐ v27 -> v28
 ReleasesのFiles Changedの項目を参照してください。
 
