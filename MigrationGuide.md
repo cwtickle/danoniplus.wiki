@@ -2,6 +2,23 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases)をご覧ください。
 - 更新情報の概要については[更新情報(UpdateInfo)](UpdateInfo)もご覧ください。
 
+## ⭐ v28 -> v29
+ReleasesのFiles Changedの項目を参照してください。
+
+### 1. g_workObj.judgFrzHitCnt[] の利用必須化
+- ver29.0.0より、フリーズアロー(始点)のFast/Slowの取得開始に伴い、  
+フリーズアローの始点判定の有無によらず、g_workObj.judgFrzHitCnt[] の初期化が必須となりました。
+- プレイ画面前の getArrowSettings にて必要なキーレーン分の初期化は行っていますが、  
+途中で（キー変更などで）レーンを強制的に後で増やす場合、その分についても初期化が必要です。  
+（該当するケースは限定的と思われます）
+
+#### 🛠 修正事項
+- 実際のソースでは下記のように指定しています。  
+必要があれば、レーン追加分について1で初期化してください。
+```javascript
+g_workObj.judgFrzHitCnt = [...Array(keyNum)].fill(1);
+```
+
 ## ⭐ v27 -> v28
 ReleasesのFiles Changedの項目を参照してください。
 
