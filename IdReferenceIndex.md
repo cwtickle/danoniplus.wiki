@@ -343,7 +343,7 @@
   - diffJ - Fast/Slow表示エリア（矢印）
   - charaFJ - 判定キャラクタ（フリーズアロー）
   - comboFJ - コンボ数（フリーズアロー）
-  - diffFJ - Fast/Slow表示エリア（フリーズアロー）※未使用
+  - diffFJ - Fast/Slow表示エリア（フリーズアロー始点）
   - lbl*Judge* - 判定別数
   - finishView - 終了時演出
 - maskSprite - マスクモーション(メイン)
