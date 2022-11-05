@@ -365,7 +365,7 @@
 - **changeFailedFrz** (_j, _k)
 - checkJudgment (_difCnt)
 - **judgeArrow** (_j)
-- displayDiff (_difFrame, _justFrames)
+- displayDiff (_difFrame, _fjdg, _justFrames)
 - countFastSlow (_difFrame, _justFrames)
 - changeLifeColor (_state)
 - **lifeRecovery** ()
