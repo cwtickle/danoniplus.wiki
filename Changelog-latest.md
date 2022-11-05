@@ -2,7 +2,20 @@
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
 | **v29** | [**v28 ->**](Changelog-v28)  
-(**🔖 [1 Release](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av29)** )
+(**🔖 [2 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av29)** )
+
+## v29.1.0 ([2022-11-05](https://github.com/cwtickle/danoniplus/releases/tag/v29.1.0))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v29.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v29.1.0...master#files_bucket)
+- ⭐ 途中終了時でもクリア判定を行うよう変更 ( PR [#1357](https://github.com/cwtickle/danoniplus/pull/1357) )
+    - Changed to use clear judgment even at the end of the process.
+- ⭐ 楽曲クレジット表示の多言語対応 ( PR [#1358](https://github.com/cwtickle/danoniplus/pull/1358) )
+    - Multi-language support for music credit display.
+- 🛠️ 関数引数名の見直し ( PR [#1359](https://github.com/cwtickle/danoniplus/pull/1359) )
+    - Review function argument names.
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v29.1.0)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v29.0.1...v29.1.0#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v29.1.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v29.1.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v29.1.0/js/danoni_main.js)
 
 ## v29.0.1 ([2022-11-05](https://github.com/cwtickle/danoniplus/releases/tag/v29.0.1))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v29.0.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v29.0.1...master#files_bucket)
