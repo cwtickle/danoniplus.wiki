@@ -2,7 +2,18 @@
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
 | **v29** | [**v28 ->**](Changelog-v28)  
-(**🔖 [2 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av29)** )
+(**🔖 [3 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av29)** )
+
+## v29.2.0 ([2022-11-09](https://github.com/cwtickle/danoniplus/releases/tag/v29.2.0))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v29.2.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v29.2.0...master#files_bucket)
+- ⭐ ショボーンに対してFast/Slow表示するよう変更 ( PR [#1361](https://github.com/cwtickle/danoniplus/pull/1361) )
+    - Changed to display Fast and Slow for *Bad*.
+- ⭐ 制作者クレジットについて多言語表記に対応 ( PR [#1362](https://github.com/cwtickle/danoniplus/pull/1362) )
+    - Multi-language support for creators' credits.
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v29.2.0)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v29.1.0...v29.2.0#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v29.2.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v29.2.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v29.2.0/js/danoni_main.js)
 
 ## v29.1.0 ([2022-11-05](https://github.com/cwtickle/danoniplus/releases/tag/v29.1.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v29.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v29.1.0...master#files_bucket)
