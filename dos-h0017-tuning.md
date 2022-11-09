@@ -6,11 +6,16 @@
 
 ### 使い方
 ```
-|tuning=ティックル,http://cw7.sakura.ne.jp/|
+|tuning=ティックル,https://cw7.sakura.ne.jp/|
+|tuningEn=tickle,https://cw7.sakura.ne.jp/|
 ```
 ### 説明
 製作者名及び製作者のホームページを指定します。  
 ParaFla版では読込完了用の一変数でしたが、CW Editionではヘッダー扱いです。  
+
+ver29.2.0以降より、言語別に設定できるようになりました。  
+日本語指定の場合は`tuningJa`, 英語指定の場合は`tuningEn`で行います。  
+使い方は `tuning` と同じです。
 
 ### 補足
 「danoni_setting.js」に以下の記述を行うことでデフォルト値を指定できます。  
@@ -44,6 +49,7 @@ if (g_headerObj.creatorUrl === location.href) {
 
 |Version|変更内容|
 |----|----|
+|[v29.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v29.2.0)|・言語別の設定に対応|
 |[v1.0.0<br>(v0.40.0)](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|・初回実装|
 
 | [<- windowAlign](dos-h0091-windowAlign) | **tuning** | [makerView ->](dos-h0050-makerView) |
