@@ -35,4 +35,4 @@
 |----|----|
 |[v28.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.4.0)|・Motionの軌道加算分の計算式を変更<br>・Motionに「Hi-Boost」を追加|
 |[v23.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.1)|・Motion「Boost」の軌道計算式を変更|
-|[v1.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|・初期実装|
+|[v1.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.0)|・初期実装|
