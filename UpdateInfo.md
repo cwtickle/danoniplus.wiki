@@ -4,14 +4,19 @@
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
 ## ⭐ v29 ([Changelog](Changelog-latest))
-- フリーズアロー（始点）に対してFast/Slowを常時カウントするよう変更
+- **フリーズアロー（始点）**に対してFast/Slowを常時カウントするよう変更
 - フリーズアロー（始点）の判定範囲をマターリ、ショボーンへ拡大
+- 途中終了時でもクリア判定を行うよう変更
+- 楽曲クレジット、制作者クレジット表示の多言語対応
+- ショボーンに対してFast/Slow表示するよう変更
 
 ### 💡 Feature Updates
-- [**v29.0.1**](https://github.com/cwtickle/danoniplus/releases/tag/v29.0.1)
+- [v29.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v29.2.0) / [**v29.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v29.1.0) / [**v29.0.1**](https://github.com/cwtickle/danoniplus/releases/tag/v29.0.1)
 
 ### 📔 Documentation
 - [判定仕様](AboutJudgment)
+- 譜面ヘッダー仕様 ( [musicTitle](dos-h0001-musicTitle) / [tuning](dos-h0017-tuning) )
+- 共通設定ファイル仕様 ( [制作者クレジット・共通設定](dos-s0001-makerInfo) )
 
 ## ⭐ v28 ([Changelog](Changelog-v28))
 - 譜面明細画面でカーソル移動用のショートカットを追加
