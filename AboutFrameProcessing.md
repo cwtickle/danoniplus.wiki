@@ -46,3 +46,11 @@ setTimeoutの仕様で、処理が遅れていても4msはウェイトが入り�
 ## 関連項目
 - [**adjustment**](dos-h0009-adjustment) [:pencil:](dos-h0009-adjustment/_edit) 譜面位置の初期調整
 - [**playbackRate**](dos-h0010-playbackRate) [:pencil:](dos-h0010-playbackRate/_edit) 楽曲再生速度（主にテストプレイ用）
+
+## 更新履歴
+
+|Version|変更内容|
+|----|----|
+|[v23.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v23.0.1)|・譜面データが極端に小さいフレーム数のときにAdjustmentが一部利かない問題を修正（計算式を修正）|
+|[v23.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.0.0)|・音楽再生位置の調整により、疑似的に0.1フレーム単位のAdjustmentが使えるよう拡張|
+|[v1.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|・初期実装|
