@@ -3,6 +3,9 @@
 | [<- titleanimationclass](dos-h0079-titleanimationclass) || **autoSpread** | [windowWidth ->](dos-h0090-windowWidth) |
 
 ## autoSpread
+- 自動横幅拡張設定
+- 共通設定 ⇒ [g_presetObj.autoSpread](dos-s0001-makerInfo#自動横幅拡張設定-g_presetobjautospread)
+
 ### 使い方
 ```
 |autoSpread=false|

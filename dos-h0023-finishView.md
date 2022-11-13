@@ -3,6 +3,7 @@
 | [<- readyHtml](dos-h0080-readyHtml) | **finishView** | [keyRetry ->](dos-h0039-keyRetry) |
 
 ## finishView
+- フルコンボ演出の有無設定
 
 ### 使い方
 ```

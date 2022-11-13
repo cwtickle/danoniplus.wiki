@@ -3,6 +3,7 @@
 | [<- tuning](dos-h0017-tuning) | **makerView** | [hashTag ->](dos-h0018-hashTag) |
 
 ## makerView
+- 譜面別の制作者名表示設定
 
 ### 使い方
 ```

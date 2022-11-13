@@ -3,6 +3,9 @@
 | [<- autoSpread](dos-h0089-autoSpread) | **windowWidth** | [windowAlign ->](dos-h0091-windowAlign) |
 
 ## windowWidth
+- 画面ウィンドウの横幅設定
+- 共通設定 ⇒ [g_presetObj.autoMinWidth](dos-s0001-makerInfo#最小横幅設定-g_presetobjautominwidth)
+
 ### 使い方
 ```
 |windowWidth=700|

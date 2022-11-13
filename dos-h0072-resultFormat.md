@@ -3,6 +3,8 @@
 | [<- resultMotionSet](dos-h0048-resultMotionSet) | **resultFormat** || [customjs ->](dos-h0019-customjs) |
 
 ## resultFormat
+- リザルトデータのフォーマット設定
+- 共通設定 ⇒ [g_presetObj.resultFormat](dos-s0008-resultVals#リザルトデータのフォーマット設定-g_presetobjresultformat)
 
 ### 使い方
 ```

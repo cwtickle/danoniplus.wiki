@@ -3,7 +3,7 @@
 | [<- displayChainOFF](dos-h0064-displayChainOFF) | **transKeyUse** | [customFont ->](dos-h0020-customFont) |
 
 ## transKeyUse
-[ver4.8以降]
+- 別キーモードの利用有無設定
 
 ### 使い方
 ```

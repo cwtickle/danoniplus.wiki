@@ -3,6 +3,7 @@
 | [<- keyTitleBack](dos-h0040-keyTitleBack) || **commentVal** | [commentAutoBr ->](dos-h0067-commentAutoBr) |
 
 ## commentVal
+- タイトル画面で表示するコメントの設定
 
 ### 使い方
 ```

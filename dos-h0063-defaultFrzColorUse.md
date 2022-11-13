@@ -3,6 +3,8 @@
 | [<- defaultColorgrd](dos-h0061-defaultColorgrd) | **defaultFrzColorUse** | [frzScopeFromAC ->](dos-h0088-frzScopeFromAC) |
 
 ## defaultFrzColorUse
+- フリーズアロー初期色(frzColor)が未指定時の適用方法の設定
+- 共通設定 ⇒ [g_presetObj.frzColors](dos-s0004-frzArrow#フリーズアローのデフォルト色セットの利用有無-g_presetobjfrzcolors)
 
 ### 使い方
 ```

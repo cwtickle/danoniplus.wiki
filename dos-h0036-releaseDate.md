@@ -3,7 +3,7 @@
 | [<- hashTag](dos-h0018-hashTag) | **releaseDate** || [musicTitle ->](dos-h0001-musicTitle) |
 
 ## releaseDate
-[ver2.x以降]
+- 作品公開日の設定
 
 ### 使い方
 ```

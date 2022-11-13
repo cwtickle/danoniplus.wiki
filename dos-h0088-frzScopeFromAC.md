@@ -3,6 +3,8 @@
 | [<- defaultFrzColorUse](dos-h0063-defaultFrzColorUse) | **frzScopeFromAC** || [playingX ->](dos-h0070-playingX) |
 
 ## frzScopeFromAC
+- 矢印色変化をフリーズアロー色変化に自動適用する範囲の設定
+- 共通設定 ⇒ [g_presetObj.frzScopeFromAC](dos-s0004-frzArrow#矢印色変化に対応してフリーズアロー色を追随する範囲の設定-g_presetobjfrzscopefromac)
 
 ### 使い方
 ```

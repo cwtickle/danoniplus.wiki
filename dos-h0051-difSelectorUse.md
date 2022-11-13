@@ -3,6 +3,7 @@
 | [<- maxSpeed](dos-h0016-maxSpeed) | **difSelectorUse** | [scoreDetailUse ->](dos-h0060-scoreDetailUse) |
 
 ## difSelectorUse
+- 譜面選択セレクターの利用有無の設定
 
 ### 使い方
 ```

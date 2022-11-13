@@ -3,6 +3,7 @@
 | [<- stepY](dos-h0014-stepY) | **stepYR** | [jdgY ->](dos-h0058-jdgY) |
 
 ## stepYR
+- ステップゾーン(下)のY座標現位置からの差分設定
 
 ### 使い方
 ```

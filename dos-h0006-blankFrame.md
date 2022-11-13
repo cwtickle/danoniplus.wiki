@@ -3,6 +3,7 @@
 | [<- startFrame](dos-h0005-startFrame) | **blankFrame** | [endFrame ->](dos-h0007-endFrame) |
 
 ## blankFrame
+- 曲開始までの空白フレーム数の設定
 
 ### 使い方
 ```

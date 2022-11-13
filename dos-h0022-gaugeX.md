@@ -3,6 +3,7 @@
 | [<- customGauge](dos-h0053-customGauge) | **gaugeX** | [colorDataType ->](dos-h0046-colorDataType) |
 
 ## gaugeNormal / gaugeEasy / gaugeHard<br>(ノルマ制ゲージ)
+- 共通設定 ⇒ [g_presetObj.gaugeCustom](dos-s0003-initialGauge#デフォルト以外のゲージ値の初期設定-g_presetobjgaugecustom)
 
 ### 使い方
 ```
@@ -41,6 +42,7 @@ gaugeNormal, gaugeEasy, gaugeHardがそれぞれNormal, Easy, Hardゲージの�
 →ノルマ70%、ライフ増加2、ライフ減少7、初期ライフ25%
 
 ## gaugeOriginal / gaugeLight / gaugeHeavy / gaugeNoRecovery<br>(ライフ制ゲージ)
+- 共通設定 ⇒ [g_presetObj.gaugeCustom](dos-s0003-initialGauge#デフォルト以外のゲージ値の初期設定-g_presetobjgaugecustom)
 
 ### 使い方
 ```

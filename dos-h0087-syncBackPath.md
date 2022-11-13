@@ -3,6 +3,8 @@
 | [<- baseBright](dos-h0081-baseBright) | **syncBackPath** || [customTitleUse ->](dos-h0025-customTitleUse) |
 
 ## syncBackPath
+- 背景・マスクモーションで使う画像パスの基準フォルダ設定
+- 共通設定 ⇒ [g_presetObj.syncBackPath](dos-s0002-customFile#背景マスクモーションで使う画像パスの基準フォルダ設定-g_presetobjsyncbackpath)
 
 ### 使い方
 ```

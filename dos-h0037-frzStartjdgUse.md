@@ -3,6 +3,9 @@
 | [<- maxLifeVal](dos-h0045-maxLifeVal) | **frzStartjdgUse** | [frzAttempt ->](dos-h0038-frzAttempt) |
 
 ## frzStartjdgUse
+- フリーズアロー開始判定の有無設定
+- 共通設定 ⇒ [g_presetObj.frzStartjdgUse](dos-s0004-frzArrow#フリーズアローの始点判定設定-g_presetobjfrzstartjdguse)
+
 ### 使い方
 ```
 |frzStartjdgUse=true|

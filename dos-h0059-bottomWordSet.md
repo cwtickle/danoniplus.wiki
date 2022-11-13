@@ -3,6 +3,7 @@
 | [<- jdgPosReset](dos-h0065-jdgPosReset) | **bottomWordSet** | [wordAutoReverse ->](dos-h0069-wordAutoReverse) |
 
 ## bottomWordSet
+- 下側の歌詞表示位置をステップゾーン位置に連動させる設定
 
 ### 使い方
 ```

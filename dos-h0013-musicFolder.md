@@ -3,6 +3,7 @@
 | [<- musicNo](dos-h0012-musicNo) | **musicFolder** | [dummyId ->](dos-h0042-dummyId) |
 
 ## musicFolder
+- 楽曲ファイルの格納先の設定
 
 ### 使い方
 ```

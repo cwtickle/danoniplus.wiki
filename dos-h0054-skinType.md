@@ -3,6 +3,9 @@
 | [<- autoPreload](dos-h0055-autoPreload) | **skinType** | [settingType ->](dos-h0056-settingType) |
 
 ## skinType
+- 作品に適用するスキンの設定
+- 共通設定 ⇒ [g_presetObj.skinType](dos-s0002-customFile#デフォルトスキン-g_presetobjskintype)
+
 ### 使い方
 ```
 |skinType=skyblue|

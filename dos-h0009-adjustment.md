@@ -3,7 +3,7 @@
 | [<- endFrame](dos-h0008-fadeFrame) | **adjustment** | [playbackRate ->](dos-h0010-playbackRate) |
 
 ## adjustment
-[ver2.x以降]
+- 譜面開始位置の初期補正フレーム（譜面別）の設定
 
 ### 使い方
 ```

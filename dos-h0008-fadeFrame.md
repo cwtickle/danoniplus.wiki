@@ -3,6 +3,7 @@
 | [<- endFrame](dos-h0007-endFrame) | **fadeFrame** | [adjustment ->](dos-h0009-adjustment) |
 
 ## fadeFrame
+- フェードアウト開始フレーム数及びフェードアウト長（譜面別）の設定
 
 ### 使い方
 ```

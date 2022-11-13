@@ -3,6 +3,8 @@
 | [<- preloadImages](dos-h0021-preloadImages) | **autoPreload** | [skinType ->](dos-h0054-skinType) |
 
 ## autoPreload
+- 画像ファイルの自動読み込み設定
+
 ### 使い方
 ```
 |autoPreload=true|

@@ -3,6 +3,7 @@
 | [<- blankFrame](dos-h0006-blankFrame) | **endFrame** | [fadeFrame ->](dos-h0008-fadeFrame) |
 
 ## endFrame
+- プレイ終了フレーム数（譜面別）の設定
 
 ### 使い方
 ```

@@ -3,6 +3,8 @@
 | [<- readyDelayFrame](dos-h0052-readyDelayFrame) | **readyAnimationFrame** | [readyAnimationName ->](dos-h0074-readyAnimationName) |
 
 ## readyAnimationFrame
+- Ready?のアニメーションフレーム数の設定
+
 ### 使い方
 ```
 |readyAnimationFrame=150|

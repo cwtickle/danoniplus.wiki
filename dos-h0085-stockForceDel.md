@@ -3,6 +3,8 @@
 | [<- unStockCategory](dos-h0084-unStockCategory) | **stockForceDel** || [minSpeed ->](dos-h0015-minSpeed) |
 
 ## wordStockForceDel / backStockForceDel / maskStockForceDel
+- フェードイン前のデータを保持しないパターンの設定
+- 共通設定 ⇒ [g_presetObj.stockForceDelList](dos-s0007-viewControl#フェードイン前のデータを保持しないパターンの設定-g_presetobjstockforcedellist)
 
 ### 使い方
 ```

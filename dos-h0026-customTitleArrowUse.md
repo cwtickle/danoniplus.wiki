@@ -4,7 +4,8 @@
 | [<- customTitleUse](dos-h0025-customTitleUse) | **customTitleArrowUse** | [customTitleAnimationUse ->](dos-h0078-customTitleAnimationUse) |
 
 ## customTitleArrowUse
-[ver2.x以降]
+- タイトルの背景矢印の利用有無設定
+- 共通設定 ⇒ [g_presetObj.customDesignUse](dos-s0005-defaultDesign#デフォルトデザインの使用有無設定-g_presetobjcustomdesignuse)
 
 ### 使い方
 ```

@@ -4,7 +4,8 @@
 | [<- customBackUse](dos-h0027-customBackUse) | **customBackMainUse** | [customReadyUse ->](dos-h0029-customReadyUse) |
 
 ## customBackMainUse
-[ver2.x以降]
+- デフォルト背景(プレイ画面)の利用有無設定
+- 共通設定 ⇒ [g_presetObj.customDesignUse](dos-s0005-defaultDesign#デフォルトデザインの使用有無設定-g_presetobjcustomdesignuse)
 
 ### 使い方
 ```

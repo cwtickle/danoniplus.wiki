@@ -3,6 +3,7 @@
 | [<- transKeyUse](dos-h0024-transKeyUse) | **customFont** | [customGauge ->](dos-h0053-customGauge) |
 
 ## customFont
+- 画面全般のフォント設定
 
 ### 使い方
 ```

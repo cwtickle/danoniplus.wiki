@@ -3,6 +3,7 @@
 | [<- stepYR](dos-h0049-stepYR) | **arrowJdgY / frzJdgY** | [jdgPosReset ->](dos-h0065-jdgPosReset) |
 
 ## arrowJdgY, frzJdgY
+- 判定キャラクタのY座標位置の設定
 
 ### 使い方
 ```

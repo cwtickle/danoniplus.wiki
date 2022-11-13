@@ -3,6 +3,7 @@
 | [<- commentVal](dos-h0066-commentVal) | **commentAutoBr** | [commentExternal ->](dos-h0068-commentExternal) |
 
 ## commentAutoBr
+- コメント表示時に改行タグを自動挿入する設定
 
 ### 使い方
 ```

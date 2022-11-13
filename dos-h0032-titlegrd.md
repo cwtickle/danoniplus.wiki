@@ -3,6 +3,7 @@
 | [<- titlefont](dos-h0031-titlefont) | **titlegrd / titlearrowgrd** | [titlepos ->](dos-h0033-titlepos) |
 
 ## titlegrd / titlearrowgrd
+- タイトル文字、背景矢印のグラデーション設定
 
 ### 使い方
 ```

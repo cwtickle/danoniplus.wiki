@@ -3,6 +3,8 @@
 | [<- playbackRate](dos-h0010-playbackRate) | **unStockCategory** | [stockForceDel ->](dos-h0085-stockForceDel) |
 
 ## unStockCategory
+- フェードイン前のデータを保持しない種別のリスト設定
+- 共通設定 ⇒ [g_presetObj.unStockCategories](dos-s0007-viewControl#フェードイン前のデータを保持しない種別の設定-g_presetobjunstockcategories)
 
 ### 使い方
 ```

@@ -3,6 +3,8 @@
 | [<- masktitleButton](dos-h0043-masktitleButton) | **resultDelayFrame** | [maskresultButton ->](dos-h0044-maskresultButton) |
 
 ## resultDelayFrame
+- CLEARED/FAILEDが表示されるまでの遅延フレーム数の設定
+
 ### 使い方
 ```
 |resultDelayFrame=1000|

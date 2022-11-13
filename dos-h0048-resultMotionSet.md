@@ -3,6 +3,7 @@
 | [<- maskresultButton](dos-h0044-maskresultButton) | **resultMotionSet** | [resultFormat ->](dos-h0072-resultFormat) |
 
 ## resultMotionSet
+- リザルトモーションのON/OFF設定
 
 ### 使い方
 ```

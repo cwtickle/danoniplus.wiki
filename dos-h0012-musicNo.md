@@ -3,7 +3,7 @@
 | [<- musicUrl](dos-h0011-musicUrl) | **musicNo** | [musicFolder ->](dos-h0013-musicFolder) |
 
 ## musicNo
-[ver4.x以降]
+- 楽曲ファイルと譜面の対応付けの設定
 
 ### 使い方
 ```

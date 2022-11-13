@@ -3,6 +3,8 @@
 | [<- musicTitle](dos-h0001-musicTitle) | **difData** | [musicUrl ->](dos-h0011-musicUrl) |
 
 ## difData
+- 譜面情報の設定
+- 共通設定 ⇒ [g_presetObj.gauge](dos-s0003-initialGauge#デフォルトのゲージ設定-g_presetobjgauge)
 
 ### 使い方
 ```

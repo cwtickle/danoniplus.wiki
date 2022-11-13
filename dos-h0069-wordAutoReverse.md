@@ -3,6 +3,8 @@
 | [<- bottomWordSet](dos-h0059-bottomWordSet) | **wordAutoReverse** || [maxLifeVal ->](dos-h0045-maxLifeVal) |
 
 ## wordAutoReverse
+- Reverse時に歌詞表示を条件付きで反転させる設定
+- 共通設定 ⇒ [g_presetObj.wordAutoReverse](dos-s0007-viewControl#reverse時の歌詞の自動反転制御設定-g_presetobjwordautoreverse)
 
 ### 使い方
 ```

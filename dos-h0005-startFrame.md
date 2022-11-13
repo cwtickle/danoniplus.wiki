@@ -3,6 +3,7 @@
 | [<- dummyId](dos-h0042-dummyId) || **startFrame** | [blankFrame ->](dos-h0006-blankFrame) |
 
 ## startFrame
+- プレイ開始フレーム数（譜面別）の設定
 
 ### 使い方
 ```

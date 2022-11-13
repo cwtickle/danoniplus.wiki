@@ -4,7 +4,8 @@
 | [<- customTitleAnimationUse](dos-h0078-customTitleAnimationUse) | **customBackUse** | [customBackMainUse ->](dos-h0028-customBackMainUse) |
 
 ## customBackUse
-[ver2.x以降]
+- デフォルト背景(プレイ画面以外)の利用有無設定
+- 共通設定 ⇒ [g_presetObj.customDesignUse](dos-s0005-defaultDesign#デフォルトデザインの使用有無設定-g_presetobjcustomdesignuse)
 
 ### 使い方
 ```

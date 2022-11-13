@@ -3,6 +3,7 @@
 | [<- playingX](dos-h0070-playingX) | **playingWidth** | [customCreditWidth ->](dos-h0083-customCreditWidth) |
 
 ## playingWidth
+- ゲーム表示エリアの横幅設定
 
 ### 使い方
 ```

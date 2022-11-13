@@ -3,7 +3,7 @@
 | [<- titlefont](dos-h0032-titlegrd) | **titlepos** | [titlelineheight ->](dos-h0034-titlelineheight) |
 
 ## titlepos
-[ver3.x以降]
+- タイトル文字のX, Y座標位置の設定
 
 ### 使い方
 ```

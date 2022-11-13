@@ -3,6 +3,7 @@
 | [<- wordAutoReverse](dos-h0069-wordAutoReverse) || **maxLifeVal** | [frzStartjdgUse ->](dos-h0037-frzStartjdgUse) |
 
 ## maxLifeVal
+- ライフの上限値設定
 
 ### 使い方
 ```

@@ -4,6 +4,8 @@
 | [<- customTitleArrowUse](dos-h0026-customTitleArrowUse) | **customTitleAnimationUse** | [customBackUse ->](dos-h0027-customBackUse) |
 
 ## customTitleAnimationUse
+- タイトルのアニメーション設定の利用有無
+- 共通設定 ⇒ [g_presetObj.customDesignUse](dos-s0005-defaultDesign#デフォルトデザインの使用有無設定-g_presetobjcustomdesignuse)
 
 ### 使い方
 ```

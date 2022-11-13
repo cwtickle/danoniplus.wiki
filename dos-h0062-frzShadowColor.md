@@ -3,6 +3,8 @@
 | [<- setShadowColor](dos-h0041-setShadowColor) | **frzShadowColor** | [defaultColorgrd ->](dos-h0061-defaultColorgrd) |
 
 ## frzShadowColor
+- フリーズアローの矢印内側を塗りつぶす設定および色の設定
+
 ### 使い方
 ```
 |frzShadowColor=Default$Default$Default$Default$Default|

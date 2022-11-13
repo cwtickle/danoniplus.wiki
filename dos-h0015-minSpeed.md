@@ -3,7 +3,7 @@
 | [<- stockForceDel](dos-h0085-stockForceDel) || **minSpeed** | [maxSpeed ->](dos-h0016-maxSpeed) |
 
 ## minSpeed
-[Ver5.x以降]
+- 設定できる最低速度の設定
 
 ### 使い方
 ```

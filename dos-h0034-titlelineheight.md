@@ -3,7 +3,7 @@
 | [<- titlepos](dos-h0033-titlepos) | **titlelineheight** | [titleanimation ->](dos-h0077-titleanimation) |
 
 ## titlelineheight
-[ver3.x以降]
+- タイトル文字の複数行の際の行間サイズ
 
 ### 使い方
 ```

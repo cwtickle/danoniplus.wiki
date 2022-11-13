@@ -3,7 +3,7 @@
 | [<- customReadyUse](dos-h0029-customReadyUse) || **titlesize** | [titlefont ->](dos-h0031-titlefont) |
 
 ## titlesize
-[ver2.x以降]
+- タイトルの文字サイズ
 
 ### 使い方
 ```

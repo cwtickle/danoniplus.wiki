@@ -3,6 +3,8 @@
 | [<- skinType](dos-h0054-skinType) | **settingType** | [imgType ->](dos-h0082-imgType) |
 
 ## settingType
+- 作品で使用する共通設定ファイルのタイプ名
+
 ### 使い方
 ```
 |settingType=original|

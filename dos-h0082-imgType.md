@@ -3,6 +3,8 @@
 | [<- settingType](dos-h0056-settingType) | **imgType** | [baseBright ->](dos-h0081-baseBright) |
 
 ## imgType
+- 矢印・フリーズアロー等の基本画像セット名及び設定
+- 共通設定 ⇒ [g_presetObj.imageSets](dos-s0005-defaultDesign#デフォルト画像セットの設定-g_presetobjimagesets)
 
 ### 使い方
 ```

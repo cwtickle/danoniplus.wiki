@@ -3,6 +3,8 @@
 | [<- scoreDetailUse](dos-h0060-scoreDetailUse) | **settingUse** | [displayUse ->](dos-h0057-displayUse) |
 
 ## motionUse / scrollUse / shuffleUse / autoPlayUse / gaugeUse / appearanceUse
+- オプション有効化設定
+- 共通設定 ⇒ [g_presetObj.settingUse](dos-s0006-settingUse#オプション有効化設定-g_presetobjsettinguse)
 
 ### 使い方
 ```

@@ -3,6 +3,8 @@
 | [<- windowAlign](dos-h0091-windowAlign) | **tuning** | [makerView ->](dos-h0050-makerView) |
 
 ## tuning
+- 製作者クレジットの設定
+- 共通設定 ⇒ [g_presetObj.tuning](dos-s0001-makerInfo#譜面製作者名-g_presetobjtuning), [g_presetObj.tuningUrl](dos-s0001-makerInfo#譜面製作者url-g_presetobjtuningurl)
 
 ### 使い方
 ```

@@ -3,6 +3,7 @@
 | [<- customcss](dos-h0086-customcss) | **preloadImages** | [autoPreload ->](dos-h0055-autoPreload) |
 
 ## preloadImages
+- 画像ファイルの事前読み込み設定
 
 ### 使い方
 ```

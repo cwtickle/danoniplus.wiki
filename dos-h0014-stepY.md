@@ -3,6 +3,7 @@
 | [<- customCreditWidth](dos-h0083-customCreditWidth) | **stepY** | [stepYR ->](dos-h0049-stepYR) |
 
 ## stepY
+- ステップゾーンのY座標位置の設定
 
 ### 使い方
 ```

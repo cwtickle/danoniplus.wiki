@@ -3,6 +3,8 @@
 | [<- keyRetry](dos-h0039-keyRetry) | **keyTitleBack** || [commentVal ->](dos-h0066-commentVal) |
 
 ## keyTitleBack
+- タイトルバックを行うショートカットキーのキーコード設定
+
 ### 使い方
 ```
 |keyTitleBack=46|

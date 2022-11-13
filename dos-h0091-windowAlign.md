@@ -3,6 +3,9 @@
 | [<- windowWidth](dos-h0090-windowWidth) | **windowAlign** | [tuning -> ](dos-h0017-tuning) | 
 
 ## windowAlign
+- 画面ウィンドウの位置設定
+- 共通設定 ⇒ [g_presetObj.windowAlign](dos-s0001-makerInfo#ウィンドウ位置-g_presetobjwindowalign)
+
 ### 使い方
 ```
 |windowAlign=right|

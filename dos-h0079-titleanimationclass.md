@@ -3,6 +3,8 @@
 | [<- titleanimation](dos-h0077-titleanimation) | **titleanimationclass** || [autoSpread ->](dos-h0089-autoSpread) |
 
 ## titleanimationclass
+- タイトル文字のアニメーションクラス設定
+
 ### 使い方
 ```
 |titleanimationclass=title|

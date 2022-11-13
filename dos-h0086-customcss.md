@@ -3,6 +3,8 @@
 | [<- customjs](dos-h0019-customjs) | **customcss** | [preloadImages ->](dos-h0021-preloadImages) |
 
 ## customcss
+- カスタムcssファイルの指定
+- 共通設定 ⇒ [g_presetObj.customCss](dos-s0002-customFile#デフォルトカスタムcss-g_presetobjcustomcss)
 
 ### 使い方
 ```

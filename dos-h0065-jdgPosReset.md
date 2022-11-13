@@ -3,6 +3,7 @@
 | [<- jdgY](dos-h0058-jdgY) | **jdgPosReset** | [bottomWordSet ->](dos-h0059-bottomWordSet) |
 
 ## jdgPosReset
+- 判定キャラクタ位置のリセット設定(Background:OFF時)
 
 ### 使い方
 ```

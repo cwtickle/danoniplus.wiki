@@ -3,6 +3,8 @@
 | [<- readyAnimationFrame](dos-h0073-readyAnimationFrame) | **readyAnimationName** | [readyColor ->](dos-h0075-readyColor) |
 
 ## readyAnimationName
+- Ready?のアニメーション名の設定
+
 ### 使い方
 ```
 |readyAnimationName=upToDownFade|

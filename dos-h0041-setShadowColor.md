@@ -3,6 +3,8 @@
 | [<- frzColor](dos-h0004-frzColor) | **setShadowColor** | [frzShadowColor ->](dos-h0062-frzShadowColor) |
 
 ## setShadowColor
+- 矢印の内側を塗りつぶす設定および色の設定
+
 ### 使い方
 ```
 |setShadowColor=#000000|

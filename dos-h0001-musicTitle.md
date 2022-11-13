@@ -3,6 +3,7 @@
 | [<- releaseDate](dos-h0036-releaseDate) || **musicTitle** | [difData ->](dos-h0002-difData) |
 
 ## musicTitle
+- 楽曲／楽曲クレジットの設定
 
 ### 使い方
 ```

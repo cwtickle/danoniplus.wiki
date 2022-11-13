@@ -3,6 +3,8 @@
 | [<- readyColor](dos-h0075-readyColor) | **readyHtml** | [finishView ->](dos-h0023-finishView) |
 
 ## readyHtml
+- Ready?の文字設定
+
 ### 使い方
 ```
 |readyHtml=<span style="color:#ff9999">Start!</span>|

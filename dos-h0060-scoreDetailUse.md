@@ -3,6 +3,7 @@
 | [<- difSelectorUse](dos-h0051-difSelectorUse) | **scoreDetailUse** | [settingUse ->](dos-h0035-settingUse) |
 
 ## scoreDetailUse
+- 譜面明細表示の利用有無の設定
 
 ### 使い方
 ```

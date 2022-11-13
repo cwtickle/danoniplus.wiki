@@ -3,6 +3,7 @@
 | [<- makerView](dos-h0050-makerView) | **hashTag** | [releaseDate ->](dos-h0036-releaseDate) |
 
 ## hashTag
+- ハッシュタグの設定
 
 ### 使い方
 ```

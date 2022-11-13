@@ -3,7 +3,7 @@
 | [<- endFrame](dos-h0009-adjustment) | **playbackRate** | [unStockCategory ->](dos-h0084-unStockCategory) |
 
 ## playbackRate
-[ver2.x以降]
+- 楽曲再生速度（主にテストプレイ用）の設定
 
 ### 使い方
 ```

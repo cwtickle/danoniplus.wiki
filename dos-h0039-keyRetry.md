@@ -3,6 +3,8 @@
 | [<- frzStartjdgUse](dos-h0038-frzAttempt) | **keyRetry** | [keyTitleBack ->](dos-h0040-keyTitleBack) |
 
 ## keyRetry
+- リトライを行うショートカットキーのキーコード設定
+
 ### 使い方
 ```
 |keyRetry=9|

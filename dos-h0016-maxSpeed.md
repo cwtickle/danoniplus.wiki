@@ -3,7 +3,7 @@
 | [<- minSpeed](dos-h0015-minSpeed) | **maxSpeed** | [difSelectorUse ->](dos-h0051-difSelectorUse) |
 
 ## maxSpeed
-[Ver5.x以降]
+- 設定できる最高速度の設定
 
 ### 使い方
 ```

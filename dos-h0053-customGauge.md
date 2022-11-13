@@ -3,6 +3,9 @@
 | [<- customFont](dos-h0020-customFont) | **customGauge** | [gaugeX ->](dos-h0022-gaugeX) |
 
 ## customGauge
+- カスタムゲージリストの設定
+- 共通設定 ⇒ [g_presetObj.gaugeList](dos-s0003-initialGauge#カスタムゲージリスト-g_presetobjgaugelist)
+
 ### 使い方
 ```
 |customGauge=Original::F,Normal::V,Escape::V|

@@ -3,7 +3,7 @@
 | [<- customReadyUse](dos-h0030-titlesize) | **titlefont** | [titlegrd ->](dos-h0032-titlegrd) |
 
 ## titlefont
-[ver2.x以降]
+- タイトル文字のフォント設定
 
 ### 使い方
 ```

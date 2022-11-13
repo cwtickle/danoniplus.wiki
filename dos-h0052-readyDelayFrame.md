@@ -3,6 +3,8 @@
 | [<- frzAttempt](dos-h0038-frzAttempt) || **readyDelayFrame** | [readyAnimationFrame ->](dos-h0073-readyAnimationFrame) |
 
 ## readyDelayFrame
+- Ready?が表示されるまでの遅延フレーム数の設定
+
 ### 使い方
 ```
 |readyDelayFrame=60|

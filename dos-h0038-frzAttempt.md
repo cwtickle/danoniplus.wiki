@@ -3,6 +3,8 @@
 | [<- frzStartjdgUse](dos-h0037-frzStartjdgUse) | **frzAttempt** || [readyDelayFrame ->](dos-h0052-readyDelayFrame) |
 
 ## frzAttempt
+- フリーズアローヒット時の許容フレーム数の設定
+
 ### 使い方
 ```
 |frzAttempt=7|

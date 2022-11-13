@@ -3,6 +3,7 @@
 | [<- frzShadowColor](dos-h0062-frzShadowColor) | **defaultColorgrd** | [defaultFrzColorUse ->](dos-h0063-defaultFrzColorUse) |
 
 ## defaultColorgrd
+- 矢印・フリーズアロー色の自動グラデーション設定
 
 ### 使い方
 ```

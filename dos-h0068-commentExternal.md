@@ -3,6 +3,7 @@
 | [<- commentAutoBr](dos-h0067-commentAutoBr) | **commentExternal** | [masktitleButton ->](dos-h0043-masktitleButton) |
 
 ## commentExternal
+- コメントを本体の外部に置く設定
 
 ### 使い方
 ```

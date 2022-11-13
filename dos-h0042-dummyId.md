@@ -3,6 +3,7 @@
 | [<- musicFolder](dos-h0013-musicFolder) | **dummyId** || [startFrame ->](dos-h0005-startFrame) |
 
 ## dummyId
+- ダミー譜面に割り当てる譜面番号の設定
 
 ### 使い方
 ```

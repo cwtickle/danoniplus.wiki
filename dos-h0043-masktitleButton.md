@@ -3,6 +3,7 @@
 | [<- commentExternal](dos-h0068-commentExternal) | **masktitleButton** | [resultDelayFrame ->](dos-h0076-resultDelayFrame) |
 
 ## masktitleButton
+- タイトル画面上のボタン群の有効/無効設定
 
 ### 使い方
 ```

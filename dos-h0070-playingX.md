@@ -3,6 +3,7 @@
 | [<- frzScopeFromAC](dos-h0088-frzScopeFromAC) || **playingX** | [playingWidth ->](dos-h0071-playingWidth) |
 
 ## playingX
+- ゲーム表示エリアのX座標の設定
 
 ### 使い方
 ```

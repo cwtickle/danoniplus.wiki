@@ -3,6 +3,8 @@
 | [<- titlelineheight](dos-h0034-titlelineheight) | **titleanimation** | [titleanimationclass ->](dos-h0079-titleanimationclass) |
 
 ## titleanimation
+- タイトル文字のアニメーション設定
+
 ### 使い方
 ```
 |titleanimation=upToDown,120,0,linear$spinY,120,0|

@@ -3,6 +3,7 @@
 | [<- gaugeX](dos-h0022-gaugeX) | **colorDataType** | [colorCdPaddingUse ->](dos-h0047-colorCdPaddingUse) |
 
 ## colorDataType
+- 色変化の過去互換設定
 
 ### 使い方
 ```

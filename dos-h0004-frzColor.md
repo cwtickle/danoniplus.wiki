@@ -3,6 +3,7 @@
 | [<- setColor](dos-h0003-setColor) | **frzColor** | [setShadowColor ->](dos-h0041-setShadowColor) |
 
 ## frzColor
+- カラーグループ毎のフリーズアローの色設定
 
 ### 使い方
 ```

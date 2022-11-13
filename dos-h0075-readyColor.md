@@ -3,6 +3,8 @@
 | [<- readyAnimationName](dos-h0074-readyAnimationName) | **readyColor** | [readyHtml ->](dos-h0080-readyHtml) |
 
 ## readyColor
+- Ready?の先頭色設定
+
 ### 使い方
 ```
 |readyColor=#ffffcc|

@@ -3,6 +3,7 @@
 | [<- masktitleButton](dos-h0076-resultDelayFrame) | **maskresultButton** | [resultMotionSet ->](dos-h0048-resultMotionSet) |
 
 ## maskresultButton
+- リザルト画面上のボタン群の有効/無効設定
 
 ### 使い方
 ```

@@ -3,6 +3,7 @@
 | [<- playingWidth](dos-h0071-playingWidth) | **customCreditWidth** | [stepY ->](dos-h0014-stepY) |
 
 ## customCreditWidth
+- カスタムクレジットエリアの横幅設定
 
 ### 使い方
 ```

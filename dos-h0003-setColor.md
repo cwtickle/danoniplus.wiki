@@ -3,6 +3,7 @@
 | [<- colorCdPaddingUse](dos-h0047-colorCdPaddingUse) || **setColor** | [frzColor ->](dos-h0004-frzColor) |
 
 ## setColor
+- カラーグループ毎の矢印（枠）の色設定
 
 ### 使い方
 ```

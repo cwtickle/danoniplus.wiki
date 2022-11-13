@@ -3,6 +3,8 @@
 | [<- imgType](dos-h0082-imgType) | **baseBright** | [syncBackPath ->](dos-h0087-syncBackPath) |
 
 ## baseBright
+- 背景の明暗状態の設定
+
 ### 使い方
 ```
 |baseBright=true|  // 背景を明色扱いにする

@@ -3,6 +3,8 @@
 | [<- resultFormat](dos-h0072-resultFormat) || **customjs** | [customcss ->](dos-h0086-customcss) |
 
 ## customjs
+- カスタムjsファイルの指定
+- 共通設定 ⇒ [g_presetObj.customJs](dos-s0002-customFile#デフォルトカスタムjs-g_presetobjcustomjs)
 
 ### 使い方
 ```

@@ -4,7 +4,8 @@
 | [<- syncBackPath](dos-h0087-syncBackPath) || **customTitleUse** | [customTitleArrowUse ->](dos-h0026-customTitleArrowUse) |
 
 ## customTitleUse
-[ver2.x以降]
+- タイトルの曲名文字の利用有無設定
+- 共通設定 ⇒ [g_presetObj.customDesignUse](dos-s0005-defaultDesign#デフォルトデザインの使用有無設定-g_presetobjcustomdesignuse)
 
 ### 使い方
 ```
