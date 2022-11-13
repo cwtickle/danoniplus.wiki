@@ -20,6 +20,12 @@ ver17.3.0より、$区切りで2行目の位置を調整できるようになり
 1行目の中央位置を基準にx, y座標の順に指定します。  
 y座標についてはtitlelineheightとの同時適用が可能です。
 
+#### 言語別設定 (ver29.3.0以降)
+
+|通常設定|言語別設定(Ja)|言語別設定(En)|
+|----|----|----|
+|titlepos|titlepos**Ja**|titlepos**En**|
+
 ### タイトル曲名文字(デフォルトデザイン)の設定箇所について
 ![dos-h0030-01.png](./wiki/dos-h0030-01.png)
 
@@ -32,6 +38,7 @@ y座標についてはtitlelineheightとの同時適用が可能です。
 
 |Version|変更内容|
 |----|----|
+|[v29.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.0)|・言語別の設定に対応|
 |[v17.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v17.3.0)|・2行目の位置設定を追加|
 |[v3.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.2.0)|・初回実装|
 
