@@ -20,6 +20,12 @@ Webフォント以外のフォントが表示されます。
 
 ver17.3.0より、$区切りで2行目限定のフォントが指定できるようになりました。
 
+#### 言語別設定 (ver29.3.0以降)
+
+|通常設定|言語別設定(Ja)|言語別設定(En)|
+|----|----|----|
+|titlefont|titlefont**Ja**|titlefont**En**|
+
 ### タイトル曲名文字(デフォルトデザイン)の設定箇所について
 ![dos-h0030-01.png](./wiki/dos-h0030-01.png)
 
@@ -34,6 +40,7 @@ ver17.3.0より、$区切りで2行目限定のフォントが指定できるよ
 
 |Version|変更内容|
 |----|----|
+|[v29.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.0)|・言語別の設定に対応|
 |[v17.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v17.3.0)|・2行目のフォント設定を追加|
 |[v2.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v2.1.0)|・初回実装|
 
