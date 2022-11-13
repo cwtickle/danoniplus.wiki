@@ -13,7 +13,7 @@
 指定すると、バージョン名の右に表示。ページ更新日などの用途に利用できます。    
 
 ### 関連項目
-- [**tuning**](dos-h0017-tuning) (★) [:pencil:](dos-h0017-tuning/_edit) 製作者クレジット
+- [**tuning**](dos-h0017-tuning) [:pencil:](dos-h0017-tuning/_edit) 製作者クレジット
 
 ### 更新履歴
 

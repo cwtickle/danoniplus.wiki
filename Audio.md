@@ -36,6 +36,6 @@
 
 ## 関連項目
 - [疑似フレーム処理仕様](AboutFrameProcessing)
-- [**endFrame**](dos-h0007-endFrame) (◇) [:pencil:](dos-h0007-endFrame/_edit) プレイ終了フレーム数
-- [**fadeFrame**](dos-h0008-fadeFrame) (◇) [:pencil:](dos-h0008-fadeFrame/_edit) フェードアウト開始フレーム数
-- [**adjustment**](dos-h0009-adjustment) (◇) [:pencil:](dos-h0009-adjustment/_edit) 譜面位置の初期調整- 
+- [**endFrame**](dos-h0007-endFrame) [:pencil:](dos-h0007-endFrame/_edit) プレイ終了フレーム数
+- [**fadeFrame**](dos-h0008-fadeFrame) [:pencil:](dos-h0008-fadeFrame/_edit) フェードアウト開始フレーム数
+- [**adjustment**](dos-h0009-adjustment) [:pencil:](dos-h0009-adjustment/_edit) 譜面位置の初期調整- 

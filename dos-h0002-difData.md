@@ -36,11 +36,11 @@
 ![dos-h0002-01.png](./wiki/dos-h0002-01.png)
 
 ### 関連項目
-- [**musicTitle**](dos-h0001-musicTitle) (*, ★) [:pencil:](dos-h0001-musicTitle/_edit) 楽曲／楽曲クレジット
-- [**musicUrl**](dos-h0011-musicUrl) (*) [:pencil:](dos-h0011-musicUrl/_edit) 楽曲ファイル名
+- [**musicTitle**](dos-h0001-musicTitle) [:pencil:](dos-h0001-musicTitle/_edit) 楽曲／楽曲クレジット
+- [**musicUrl**](dos-h0011-musicUrl) [:pencil:](dos-h0011-musicUrl/_edit) 楽曲ファイル名
 - [musicNo](dos-h0012-musicNo) [:pencil:](dos-h0012-musicNo/_edit) 楽曲ファイルと譜面の対応付け
 - [dummyId](dos-h0042-dummyId) [:pencil:](dos-h0042-dummyId/_edit) ダミー譜面の指定
-- [startFrame](dos-h0005-startFrame) (★) [:pencil:](dos-h0005-startFrame/_edit) プレイ開始フレーム数
+- [startFrame](dos-h0005-startFrame) [:pencil:](dos-h0005-startFrame/_edit) プレイ開始フレーム数
 - [**endFrame**](dos-h0007-endFrame) [:pencil:](dos-h0007-endFrame/_edit) プレイ終了フレーム数
 - [**fadeFrame**](dos-h0008-fadeFrame) [:pencil:](dos-h0008-fadeFrame/_edit) フェードアウト開始フレーム数
 - [**adjustment**](dos-h0009-adjustment) [:pencil:](dos-h0009-adjustment/_edit) 譜面位置の初期調整

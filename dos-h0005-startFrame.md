@@ -22,7 +22,7 @@ ver13.6.0以降は疑似タイマー表記(`分:秒.差分フレーム数`)に�
 ```
 
 ### 関連項目
-- [**difData**](dos-h0002-difData) (*, ★) [:pencil:](dos-h0002-difData/_edit) 譜面情報 
+- [**difData**](dos-h0002-difData) [:pencil:](dos-h0002-difData/_edit) 譜面情報 
 - [blankFrame](dos-h0006-blankFrame) [:pencil:](dos-h0006-blankFrame/_edit) 曲開始までの空白フレーム数
 - [**endFrame**](dos-h0007-endFrame) [:pencil:](dos-h0007-endFrame/_edit) プレイ終了フレーム数
 - [**fadeFrame**](dos-h0008-fadeFrame) [:pencil:](dos-h0008-fadeFrame/_edit) フェードアウト開始フレーム数

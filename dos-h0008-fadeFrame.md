@@ -26,7 +26,7 @@ ver13.6.0以降は疑似タイマー表記(`分:秒.差分フレーム数`)に�
 ![dos-h0008-01.png](./wiki/dos-h0008-01.png)
 
 ### 関連項目
-- [**difData**](dos-h0002-difData) (*, ★) [:pencil:](dos-h0002-difData/_edit) 譜面情報 
+- [**difData**](dos-h0002-difData) [:pencil:](dos-h0002-difData/_edit) 譜面情報 
 - [**endFrame**](dos-h0007-endFrame) [:pencil:](dos-h0007-endFrame/_edit) プレイ終了フレーム数
 
 ### 更新履歴

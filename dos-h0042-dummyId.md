@@ -18,7 +18,7 @@
 ```
 
 ### 関連項目
-- [**difData**](dos-h0002-difData) (*, ★) [:pencil:](dos-h0002-difData/_edit) 譜面情報 
+- [**difData**](dos-h0002-difData) [:pencil:](dos-h0002-difData/_edit) 譜面情報 
 
 ### 更新履歴
 

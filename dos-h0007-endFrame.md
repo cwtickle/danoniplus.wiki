@@ -23,8 +23,8 @@ ver13.6.0以降は疑似タイマー表記(`分:秒.差分フレーム数`)に�
 ![dos-h0008-01.png](./wiki/dos-h0008-01.png)
 
 ### 関連項目
-- [**difData**](dos-h0002-difData) (*, ★) [:pencil:](dos-h0002-difData/_edit) 譜面情報 
-- [startFrame](dos-h0005-startFrame) (★) [:pencil:](dos-h0005-startFrame/_edit) プレイ開始フレーム数
+- [**difData**](dos-h0002-difData) [:pencil:](dos-h0002-difData/_edit) 譜面情報 
+- [startFrame](dos-h0005-startFrame) [:pencil:](dos-h0005-startFrame/_edit) プレイ開始フレーム数
 - [**fadeFrame**](dos-h0008-fadeFrame) [:pencil:](dos-h0008-fadeFrame/_edit) フェードアウト開始フレーム数
 
 ### 更新履歴

@@ -18,7 +18,7 @@
 |v6||過去バージョンの互換設定を有効にする|
 
 ### 関連項目
-- [色変化 (acolor_data, color_data)](dos-e0002-colorData)(★) [:pencil:](dos-e0002-colorData/_edit) 
+- [色変化 (acolor_data, color_data)](dos-e0002-colorData) [:pencil:](dos-e0002-colorData/_edit) 
 
 ### 更新履歴
 

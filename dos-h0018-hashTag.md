@@ -13,7 +13,7 @@
 指定すると、Tweet用のリザルトコピーに付与されます。通常は不要です。 
 
 ### 関連項目
-- [**tuning**](dos-h0017-tuning) (★) [:pencil:](dos-h0017-tuning/_edit) 製作者クレジット
+- [**tuning**](dos-h0017-tuning) [:pencil:](dos-h0017-tuning/_edit) 製作者クレジット
 - [releaseDate](dos-h0036-releaseDate) [:pencil:](dos-h0036-releaseDate/_edit) 作品公開日
 
 ### 更新履歴

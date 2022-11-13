@@ -18,7 +18,7 @@
 |true|*|譜面明細表示を使用する<br>（速度変化グラフ、譜面密度グラフなどを表示するボタンが追加される）|
 
 ### 関連項目
-- [startFrame](dos-h0005-startFrame) (★) [:pencil:](dos-h0005-startFrame/_edit) プレイ開始フレーム数 
+- [startFrame](dos-h0005-startFrame) [:pencil:](dos-h0005-startFrame/_edit) プレイ開始フレーム数 
 
 ### 更新履歴
 
