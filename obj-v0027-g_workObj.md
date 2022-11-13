@@ -35,6 +35,10 @@ g_workObj.mkArrow[frame] = [0, 1, 2];
 // 対象フレーム数のときに1, 2, 3番目の矢印の色を黄色に変更
 g_workObj.mkColor[frame] = [0, 1, 2];  // 対象矢印
 g_workObj.mkColorCd[frame] = [`#ffff99`, `#ffff99`, `#ffff99`]; // 変更するカラーコード
+
+// mkColorの値が1000以上の場合は全体色変化を表す（1000を引いた値が実際に変更する矢印の対象。今回の場合は1, 2, 3番目）
+g_workObj.mkColor[frame2] = [1000, 1001, 1002];  // 対象矢印(全体色変化モード)
+g_workObj.mkColorCd[frame2] = [`#ffff99`, `#ffff99`, `#ffff99`]; // 変更するカラーコード
 ```
 - mkFColorNormal (array2)
 - mkFColorNormalCd (array2)
