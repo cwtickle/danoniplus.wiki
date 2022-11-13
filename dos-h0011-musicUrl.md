@@ -2,7 +2,7 @@
 
 | [<- difData](dos-h0002-difData) | **musicUrl** | [musicNo ->](dos-h0012-musicNo) |
 
-## musicUrl (*)
+## musicUrl
 
 ### 使い方
 ```

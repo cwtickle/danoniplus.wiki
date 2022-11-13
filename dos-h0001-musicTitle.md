@@ -2,7 +2,7 @@
 
 | [<- releaseDate](dos-h0036-releaseDate) || **musicTitle** | [difData ->](dos-h0002-difData) |
 
-## musicTitle (*)
+## musicTitle
 
 ### 使い方
 ```

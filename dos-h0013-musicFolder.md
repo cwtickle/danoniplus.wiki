@@ -13,7 +13,7 @@
 楽曲を入れるフォルダ名を指定します。デフォルトは「music」フォルダ。 
 
 ### 関連項目
-- [**musicUrl**](dos-h0011-musicUrl) (*) [:pencil:](dos-h0011-musicUrl/_edit) 楽曲ファイル名
+- [**musicUrl**](dos-h0011-musicUrl) [:pencil:](dos-h0011-musicUrl/_edit) 楽曲ファイル名
 
 ### 更新履歴
 
