@@ -14,6 +14,12 @@
 デフォルトはタイトル1行目のフォントサイズ+10pxです。  
 customTitleUseがfalseに設定されているとき、この値は無視されます。
 
+#### 言語別設定 (ver29.3.0以降)
+
+|通常設定|言語別設定(Ja)|言語別設定(En)|
+|----|----|----|
+|titlelineheight|titlelineheight**Ja**|titlelineheight**En**|
+
 ### タイトル曲名文字(デフォルトデザイン)の設定箇所について
 ![dos-h0030-01.png](./wiki/dos-h0030-01.png)
 
@@ -26,6 +32,7 @@ customTitleUseがfalseに設定されているとき、この値は無視され�
 
 |Version|変更内容|
 |----|----|
+|[v29.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.0)|・言語別の設定に対応|
 |[v3.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.2.0)|・初回実装|
 
 | [<- titlepos](dos-h0033-titlepos) | **titlelineheight** | [titleanimation ->](dos-h0077-titleanimation) |
