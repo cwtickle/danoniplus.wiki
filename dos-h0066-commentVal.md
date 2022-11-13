@@ -22,10 +22,11 @@ htmlタグも使えますが、シングルクォートなどの特殊文字は[
 
 ver26.1.0からは定義済み変数が使えるようになりました。中括弧内の文字列が定義済み変数に置き換えられます。
 
-#### 言語別の設定
-ver24.2.1以降より、言語別に設定できるようになりました。  
-日本語指定の場合は`commentValJa`, 英語指定の場合は`commentValEn`で行います。  
-使い方は `commentVal` と同じです。
+#### 言語別設定 (ver24.2.1以降)
+
+|通常設定|言語別設定(Ja)|言語別設定(En)|
+|----|----|----|
+|commentVal|commentVal**Ja**|commentVal**En**|
 
 ### 関連項目
 - [commentAutoBr](dos-h0067-commentAutoBr) [:pencil:](dos-h0067-commentAutoBr/_edit) コメント表示時に改行タグを自動挿入する設定
@@ -36,7 +37,6 @@ ver24.2.1以降より、言語別に設定できるようになりました。
 
 |Version|変更内容|
 |----|----|
-|[v29.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.0)|・言語別の設定に対応|
 |[v26.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v26.1.0)|・定義済み変数を埋め込みできるように変更|
 |[v24.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v24.2.1)|・言語別の設定に対応|
 |[v15.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.2.0)|・初回実装|
