@@ -3,11 +3,11 @@ ParaFla版をベースとしているため、ほとんどの項目はそのま�
 また区切り文字として"|"を使用していますが、"&"も一応使えます。  
 注意点は[ParaFlaユーザ向け使い方](https://github.com/cwtickle/danoniplus/wiki/forParaFlaUser)もご覧ください。  
 
-(*)必須項目 / (★)ParaFlaソースとの共用項目 / (◇)譜面別設定可 / (◆)譜面別分割書式可  
+(*)必須項目 / (★)ParaFlaソースとの共用項目 / (◇)譜面別設定可 / (◆)譜面別分割書式可 / (🌎)多言語対応  
 また使用頻度が高かったり、要所で使う可能性のあるものは太字にしています。  
 
 ## 🎶 楽曲・譜面情報
-- [**musicTitle**](dos-h0001-musicTitle) (*, ★) [:pencil:](dos-h0001-musicTitle/_edit) 楽曲／楽曲クレジット
+- [**musicTitle**](dos-h0001-musicTitle) (*, ★, 🌎) [:pencil:](dos-h0001-musicTitle/_edit) 楽曲／楽曲クレジット
 - [**difData**](dos-h0002-difData) (★, ◇) [:pencil:](dos-h0002-difData/_edit) 譜面情報 
 - [**musicUrl**](dos-h0011-musicUrl) (*) [:pencil:](dos-h0011-musicUrl/_edit) 楽曲ファイル名
 - [musicNo](dos-h0012-musicNo) (◇) [:pencil:](dos-h0012-musicNo/_edit) 楽曲ファイルと譜面の対応付け
@@ -80,7 +80,7 @@ ParaFla版をベースとしているため、ほとんどの項目はそのま�
 - [keyTitleBack](dos-h0040-keyTitleBack) [:pencil:](dos-h0040-keyTitleBack/_edit) タイトルバックを行うショートカットキーのキーコード
 
 ## ⚓️ タイトル・結果画面の初期設定
-- [**commentVal**](dos-h0066-commentVal) [:pencil:](dos-h0066-commentVal/_edit) コメント表示
+- [**commentVal**](dos-h0066-commentVal) (🌎) [:pencil:](dos-h0066-commentVal/_edit) コメント表示
 - [commentAutoBr](dos-h0067-commentAutoBr) [:pencil:](dos-h0067-commentAutoBr/_edit) コメント表示時に改行タグを自動挿入する設定
 - [commentExternal](dos-h0068-commentExternal) [:pencil:](dos-h0068-commentExternal/_edit) コメントを本体の外部に置く設定
 - [masktitleButton](dos-h0043-masktitleButton) [:pencil:](dos-h0043-masktitleButton/_edit) タイトル画面上のボタン群の有効/無効設定
@@ -109,11 +109,11 @@ ParaFla版をベースとしているため、ほとんどの項目はそのま�
 - [customReadyUse](dos-h0029-customReadyUse) [:pencil:](dos-h0029-customReadyUse/_edit) プレイ開始時演出
 
 ## 🌟 タイトル曲名文字(デフォルトデザイン)のエフェクト
-- [**titlesize**](dos-h0030-titlesize) [:pencil:](dos-h0030-titlesize/_edit) 文字サイズ
-- [**titlefont**](dos-h0031-titlefont) [:pencil:](dos-h0031-titlefont/_edit) フォント
+- [**titlesize**](dos-h0030-titlesize) (🌎) [:pencil:](dos-h0030-titlesize/_edit) 文字サイズ
+- [**titlefont**](dos-h0031-titlefont) (🌎) [:pencil:](dos-h0031-titlefont/_edit) フォント
 - [titlegrd / titlearrowgrd](dos-h0032-titlegrd) [:pencil:](dos-h0032-titlegrd/_edit) グラデーション
-- [titlepos](dos-h0033-titlepos) [:pencil:](dos-h0033-titlepos/_edit) X, Y座標位置
-- [**titlelineheight**](dos-h0034-titlelineheight) [:pencil:](dos-h0034-titlelineheight/_edit) 複数行の際の行間
+- [titlepos](dos-h0033-titlepos) (🌎) [:pencil:](dos-h0033-titlepos/_edit) X, Y座標位置
+- [**titlelineheight**](dos-h0034-titlelineheight) (🌎) [:pencil:](dos-h0034-titlelineheight/_edit) 複数行の際の行間
 - [**titleanimation**](dos-h0077-titleanimation) [:pencil:](dos-h0077-titleanimation/_edit) アニメーション設定
 - [titleanimationclass](dos-h0079-titleanimationclass) [:pencil:](dos-h0079-titleanimation/_edit) アニメーションクラス設定
 
@@ -121,7 +121,7 @@ ParaFla版をベースとしているため、ほとんどの項目はそのま�
 - [**autoSpread**](dos-h0089-autoSpread) [:pencil:](dos-h0089-autoSpread/_edit) 自動横幅拡張設定
 - [**windowWidth**](dos-h0090-windowWidth) [:pencil:](dos-h0090-windowWidth/_edit) 画面ウィンドウの横幅
 - [**windowAlign**](dos-h0091-windowAlign) [:pencil:](dos-h0091-windowAlign/_edit) 画面ウィンドウの位置
-- [**tuning**](dos-h0017-tuning) (★) [:pencil:](dos-h0017-tuning/_edit) 製作者クレジット
+- [**tuning**](dos-h0017-tuning) (★, 🌎) [:pencil:](dos-h0017-tuning/_edit) 製作者クレジット
 - [**makerView**](dos-h0050-makerView) [:pencil:](dos-h0050-makerView/_edit) 譜面別の制作者名表示設定 
 - [**hashTag**](dos-h0018-hashTag) [:pencil:](dos-h0018-hashTag/_edit) ハッシュタグ
 - [releaseDate](dos-h0036-releaseDate) [:pencil:](dos-h0036-releaseDate/_edit) 作品公開日
