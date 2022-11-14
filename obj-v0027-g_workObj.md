@@ -59,6 +59,7 @@ g_workObj.mkColorCd[frame2] = [`#ffff99`, `#ffff99`, `#ffff99`]; // 変更する
 
 ### フレーム毎の矢印の移動距離
 - initY (array)
+- initBoostY (array)
 
 ### フレーム毎の矢印がステップゾーンに到達するまでのフレーム数
 - arrivalFrame (array)
@@ -83,7 +84,6 @@ g_workObj.mkColorCd[frame2] = [`#ffff99`, `#ffff99`, `#ffff99`]; // 変更する
 - keyCtrl (array2)
 - keyCtrlN (array2)
 - keyHitFlg (array2)
-- judgFrzHitCnt (array)
 
 ### 現在設定中の色情報（個別、全体色変化双方）
 - arrowColors (array)
@@ -128,6 +128,7 @@ g_workObj.mkColorCd[frame2] = [`#ffff99`, `#ffff99`, `#ffff99`]; // 変更する
 - judgDummyArrowCnt (array)
 - judgFrzCnt (array)
 - judgDummyFrzCnt (array)
+- judgFrzHitCnt (array) - フリーズアロー始点の判定完了数
 
 ### 現在表示している歌詞内容
 ※間の数字は歌詞表示の階層を表し、階層の数だけ存在
