@@ -12,7 +12,7 @@
     - Display message changed when shuffle setting is disabled or partially disabled.
 - 🛠️ 矢印・フリーズアロー処理部分のコード整理 ( PR [#1366](https://github.com/cwtickle/danoniplus/pull/1366) )
     - Refactoring of code for arrow and freeze arrow processing sections.
-- 🐞 **C)** Motionオプションを使用し、フリーズアローについてタイミングをずらして押したとき、そのズレの中にストップが含まれていると、処理が止まる可能性がある問題を修正 ( PR [#1343](https://github.com/cwtickle/danoniplus/pull/1366) ) <- :boom: [**v23.1.1**](Changelog-v23#v2311-2021-09-17)
+- 🐞 **C)** Motionオプションを使用し、フリーズアローについてタイミングをずらして押したとき、そのズレの中にストップが含まれていると、処理が止まる可能性がある問題を修正 ( PR [#1366](https://github.com/cwtickle/danoniplus/pull/1366) ) <- :boom: [**v23.1.1**](Changelog-v23#v2311-2021-09-17)
     - Fixed an issue where, when using the Motion option and pressing the Freeze Arrow button with staggered timing, the process could stop if the displacement included a stop.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v29.3.0)
