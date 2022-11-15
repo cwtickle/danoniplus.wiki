@@ -10,16 +10,20 @@ We will include the information so that you can deal with the situation even in 
 Earlier versions may still have other defects.
 
 ## v26
-- 現状なし
-    - Nothing
+- Motionオプションを使用し、フリーズアローについてタイミングをずらして押したとき、そのズレの中にストップが含まれていると、処理が止まる可能性がある ⇒ ( [v29.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1366) )
+    - When using the Motion option and pressing a staggered timing for the freeze arrow, the process could stop if the displacement included a stop.
 
 ## v25
+- Motionオプションを使用し、フリーズアローについてタイミングをずらして押したとき、そのズレの中にストップが含まれていると、処理が止まる可能性がある ⇒ ( [v29.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1366) )
+    - When using the Motion option and pressing a staggered timing for the freeze arrow, the process could stop if the displacement included a stop.
 - 譜面データの値が極端に小さい場合、baseFrameの値がずれてしまう ⇒ ( [v28.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.6.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1348) )
     - If the chart data value is extremely small, the baseFrame value will be out of sync.
 - フリーズアローを強制削除した場合の判定関数の引数が判定対象の差分フレーム数になっていない ⇒ ( [v28.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1343) )
     - The argument of the judgment function for forcibly deleting freeze-arrows is not the number of difference frames to be judged.
 
 ## v23
+- Motionオプションを使用し、フリーズアローについてタイミングをずらして押したとき、そのズレの中にストップが含まれていると、処理が止まる可能性がある ⇒ ( [v29.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1366) )
+    - When using the Motion option and pressing a staggered timing for the freeze arrow, the process could stop if the displacement included a stop.
 - フリーズアローを強制削除した場合の判定関数の引数が判定対象の差分フレーム数になっていない ⇒ ( [v28.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1343) )
     - The argument of the judgment function for forcibly deleting freeze-arrows is not the number of difference frames to be judged.
 - 重複するID名があり、デザインをカスタムjs側から変更することができない場合がある ⇒ ( [v27.8.1](https://github.com/cwtickle/danoniplus/releases/tag/v27.8.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1300) )
