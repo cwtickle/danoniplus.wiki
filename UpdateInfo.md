@@ -11,11 +11,11 @@
 - ショボーンに対してFast/Slow表示するよう変更
 
 ### 💡 Feature Updates
-- [v29.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v29.2.0) / [**v29.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v29.1.0) / [**v29.0.1**](https://github.com/cwtickle/danoniplus/releases/tag/v29.0.1)
+- [v29.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.0) / [v29.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v29.2.0) / [**v29.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v29.1.0) / [**v29.0.1**](https://github.com/cwtickle/danoniplus/releases/tag/v29.0.1)
 
 ### 📔 Documentation
 - [判定仕様](AboutJudgment)
-- 譜面ヘッダー仕様 ( [musicTitle](dos-h0001-musicTitle) / [tuning](dos-h0017-tuning) )
+- 譜面ヘッダー仕様 ( [musicTitle](dos-h0001-musicTitle) / [tuning](dos-h0017-tuning) / [titlesize](dos-h0030-titlesize) / [titlefont](dos-h0031-titlefont) / [titlepos](dos-h0033-titlepos) / [titlelineheight](dos-h0034-titlelineheight) )
 - 共通設定ファイル仕様 ( [制作者クレジット・共通設定](dos-s0001-makerInfo) )
 
 ## ⭐ v28 ([Changelog](Changelog-v28))
