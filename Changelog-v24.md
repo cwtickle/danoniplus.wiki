@@ -2,7 +2,16 @@
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
 [**<- v25**](Changelog-v25) | **v24** | [**v23 ->**](Changelog-v23)  
-(**🔖 [20 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av24)** )
+(**🔖 [21 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av24)** )
+
+## v24.6.11 ([2022-11-15](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.11))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.6.11/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.6.11...support/v24#files_bucket) 
+- 🐞 **C)** Motionオプションを使用し、フリーズアローについてタイミングをずらして押したとき、そのズレの中にストップが含まれていると、処理が止まる可能性がある問題を修正 ( PR [#1343](https://github.com/cwtickle/danoniplus/pull/1366) ) <- :boom: [**v23.1.1**](Changelog-v23#v2311-2021-09-17)
+    - Fixed an issue where, when using the Motion option and pressing the Freeze Arrow button with staggered timing, the process could stop if the displacement included a stop.
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.6.11)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.6.10...v24.6.11#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v24.6.11.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v24.6.11.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v24.6.11/js/danoni_main.js)
 
 ## v24.6.10 ([2022-10-29](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.10))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.6.10/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.6.10...support/v24#files_bucket) 
