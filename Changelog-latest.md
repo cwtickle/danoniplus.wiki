@@ -2,7 +2,22 @@
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
 | **v29** | [**v28 ->**](Changelog-v28)  
-(**🔖 [3 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av29)** )
+(**🔖 [4 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av29)** )
+
+## v29.3.0 ([2022-11-15](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.0))
+[![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v29.3.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v29.3.0...master#files_bucket)
+- ⭐ タイトル文字関連の多言語表示対応 ( PR [#1365](https://github.com/cwtickle/danoniplus/pull/1365) )
+    - Support for multilingual display of title text-related.
+- 🛠️ シャッフル設定が無効もしくは一部無効のとき、表示メッセージを変更
+    - Display message changed when shuffle setting is disabled or partially disabled.
+- 🛠️ 矢印・フリーズアロー処理部分のコード整理
+    - Refactoring of code for arrow and freeze arrow processing sections.
+- 🐞 **C)** Motionオプションを使用し、フリーズアローについてタイミングをずらして押したとき、そのズレの中にストップが含まれていると、処理が止まる可能性がある問題を修正 ( PR [#1343](https://github.com/cwtickle/danoniplus/pull/1366) ) <- :boom: [**v23.1.1**](Changelog-v23#v2311-2021-09-17)
+    - Fixed an issue where, when using the Motion option and pressing the Freeze Arrow button with staggered timing, the process could stop if the displacement included a stop.
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v29.3.0)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v29.2.0...v29.3.0#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v29.3.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v29.3.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v29.3.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v29.3.0/js/lib/danoni_constants.js)
 
 ## v29.2.0 ([2022-11-09](https://github.com/cwtickle/danoniplus/releases/tag/v29.2.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v29.2.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v29.2.0...master#files_bucket)
