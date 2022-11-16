@@ -1,6 +1,6 @@
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [プレイ時間制御・譜面位置調整](dos_header#-プレイ時間制御譜面位置調整)
 
-| [<- endFrame](dos-h0008-fadeFrame) | **adjustment** | [playbackRate ->](dos-h0010-playbackRate) |
+| [<- fadeFrame](dos-h0008-fadeFrame) | **adjustment** | [playbackRate ->](dos-h0010-playbackRate) |
 
 ## adjustment
 - 譜面開始位置の初期補正フレーム（譜面別）の設定
