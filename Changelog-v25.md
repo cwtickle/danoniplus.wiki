@@ -57,7 +57,7 @@
 ## v25.5.5 ([2022-02-16](https://github.com/cwtickle/danoniplus/releases/tag/v25.5.5))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v25.5.5/support/v25?style=social)](https://github.com/cwtickle/danoniplus/compare/v25.5.5...support/v25#files_bucket) 
 - 🛠️ npm環境用にディレクトリ構成を見直し ( PR [#1228](https://github.com/cwtickle/danoniplus/pull/1228) )
-    - Review directory structure for npm environment.
+    - Changed directory structure for npm environment.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v25.5.5)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v25.5.4...v25.5.5#files_bucket)
