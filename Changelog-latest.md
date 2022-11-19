@@ -37,7 +37,7 @@
 - ⭐ 楽曲クレジット表示の多言語対応 ( PR [#1358](https://github.com/cwtickle/danoniplus/pull/1358) )
     - Multi-language support for music credit display.
 - 🛠️ 関数引数名の見直し ( PR [#1359](https://github.com/cwtickle/danoniplus/pull/1359) )
-    - Review function argument names.
+    - Revised function argument names.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v29.1.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v29.0.1...v29.1.0#files_bucket)
