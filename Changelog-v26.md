@@ -111,7 +111,7 @@
 ## v26.4.0 ([2022-02-25](https://github.com/cwtickle/danoniplus/releases/tag/v26.4.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.4.0/support/v26?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.4.0...support/v26#files_bucket) 
 - 🛠️ 譜面ファイル読込部分のコード見直し ( PR [#1240](https://github.com/cwtickle/danoniplus/pull/1240), [#1241](https://github.com/cwtickle/danoniplus/pull/1241), [#1242](https://github.com/cwtickle/danoniplus/pull/1242) )
-    - Reviewed chords in chart file import section.
+    - Refactor the source code in chart file import section.
 - 🛠️ 必要以上に同じ譜面ファイルを読み込んでいる問題を改善 ( PR [#1241](https://github.com/cwtickle/danoniplus/pull/1241) )
     - Fixed an issue of loading the same chart file more than necessary.
 - 🛠️ 外部ファイル名末尾のランダム値を一部固定化 ( PR [#1242](https://github.com/cwtickle/danoniplus/pull/1242) )
@@ -130,7 +130,7 @@
 - 🛠️ 従来の danoni_setting.js の変数の互換用関数を作成 ( PR [#1235](https://github.com/cwtickle/danoniplus/pull/1235) )
     - Create functions for compatibility with existing *danoni_setting.js* variables.
 - 🛠️ ファイル読込部分のコード見直し ( PR [#1236](https://github.com/cwtickle/danoniplus/pull/1236), [#1238](https://github.com/cwtickle/danoniplus/pull/1238) )
-    - Reviewed the code of the file reading part.
+    - Refactor the source code for the file reading part.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v26.3.1)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v26.2.0...v26.3.1#files_bucket)
@@ -154,7 +154,7 @@
 ## v26.1.2 ([2022-02-16](https://github.com/cwtickle/danoniplus/releases/tag/v26.1.2))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.1.2/support/v26?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.1.2...support/v26#files_bucket) 
 - 🛠️ npm環境用にディレクトリ構成を見直し ( PR [#1228](https://github.com/cwtickle/danoniplus/pull/1228) )
-    - Review directory structure for npm environment.
+    - Changed directory structure for npm environment.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v26.1.2)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v26.1.1...v26.1.2#files_bucket)
