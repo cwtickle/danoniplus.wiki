@@ -61,7 +61,7 @@
 - ⭐ ローカル時に表示されるフレーム数を見かけ上のフレーム数に変更 ( PR [#1338](https://github.com/cwtickle/danoniplus/pull/1338) )
     - Changed the number of frames displayed at local to the apparent number of frames.
 - 🛠️ フェードイン中の個別加速の仕様見直し ( PR [#1339](https://github.com/cwtickle/danoniplus/pull/1339) )
-    - Review of individual acceleration specifications during fade-in.
+    - Refactor the source code of individual acceleration specifications during fade-in.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v28.4.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v28.3.1...v28.4.0#files_bucket)
@@ -85,7 +85,7 @@
 ## v28.3.0 ([2022-10-13](https://github.com/cwtickle/danoniplus/releases/tag/v28.3.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.3.0/support/v28?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.3.0...support/v28#files_bucket)
 - ⭐ 17key(KeyPattern: 1)のサイズ見直し ( PR [#1326](https://github.com/cwtickle/danoniplus/pull/1326) )
-    - Review size of 17key(KeyPattern: 1).
+    - Revised size of 17key(KeyPattern: 1).
 - ⭐ シャッフルグループのデフォルトからの差分に対して色付け ( PR [#1328](https://github.com/cwtickle/danoniplus/pull/1328), [#1329](https://github.com/cwtickle/danoniplus/pull/1329), Issue [#1327](https://github.com/cwtickle/danoniplus/pull/1327) )
     - Coloring for differences from default for shuffle groups.
 - 🛠️ 矢印色を変更するカラーピッカー関連の説明文を追加 ( PR [#1325](https://github.com/cwtickle/danoniplus/pull/1325) )
