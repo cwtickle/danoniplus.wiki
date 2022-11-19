@@ -80,7 +80,7 @@
 - 🛠️ タイトル・設定画面以外のデフォルトイベントを抑止 ( PR [#1292](https://github.com/cwtickle/danoniplus/pull/1292) )
     - Suppress default events other than title and settings screens.
 - 🛠️ currentScriptが取得できないときの処理を見直し ( PR [#1291](https://github.com/cwtickle/danoniplus/pull/1291) )
-    - Review process when currentScript cannot be obtained.
+    - Revised process when currentScript cannot be obtained.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v27.6.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v27.5.1...v27.6.0#files_bucket)
