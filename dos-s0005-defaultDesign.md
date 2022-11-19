@@ -9,8 +9,8 @@
 使用せず独自のものを使用する場合は`true`にします。デフォルトはいずれも`false`となっています。
 ```javascript
 g_presetObj.customDesignUse = {
-	title: `false`,           // Music title
-	titleArrow: `false`,      // 
+	title: `false`,           // タイトル曲名
+	titleArrow: `false`,      // タイトルの背景矢印
 	titleAnimation: `false`,  // タイトルのアニメーション
 	back: `false`,            // メイン画面以外の背景
 	backMain: `false`,        // メイン画面の背景
