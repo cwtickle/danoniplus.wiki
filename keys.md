@@ -224,7 +224,7 @@ ver27.6.0以降より、既存キーの設定を維持したまま、キーパ�
 |[v26.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v26.2.0)|・作品別のカスタムキー定義に限り、keyExtraList項目を任意化|
 |[v24.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v24.3.0)|・スクロール拡張、キーアシストの名称設定(scrollNameX, assistNameX)を廃止<br>・カスタムキー設定において別パターンの略記指定を追加|
 |[v23.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.4.0)|・キー数の名前設定(keyNameX)を追加|
-|[v15.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.2.0)|・キーアシスト設定(assistNameX, assistPosX_Y)を追加|
+|[v15.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.0.0)|・キーアシスト設定(assistNameX, assistPosX_Y)を追加|
 |[v12.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v12.1.0)|・矢印描画エリアを縮小する設定(scaleX_Y)を追加|
 |[v10.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v10.2.1)|・スクロール拡張設定(scrollNameX, scrollDirX_Y)を追加|
 |[v5.11.0](https://github.com/cwtickle/danoniplus/releases/tag/v5.11.0)|・タイトルバック、リトライ用ショートカットキー設定(keyRetryX_Y, keyTtitleBackX_Y)を追加|
