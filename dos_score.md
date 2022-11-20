@@ -15,7 +15,7 @@
 
 ## 複数譜面の場合の書式
 - 複数譜面（2譜面目以降）の場合、`_data`の前に数字を入れることで区別します。
-    - In the case of multiple scores, from the second chart onward, they are distinguished by putting a number in front of `_data`.
+    - In the case of multiple charts, from the second chart onward, they are distinguished by putting a number in front of `_data`.
 - left2_data, down2_data なら2譜面目、left3_data, down3_data なら3譜面目といった具合です。
     - If *left2_data*, *down2_data*, then it is the second chart, if *left3_data*, *down3_data*, then it is the third chart, and so on.
 
