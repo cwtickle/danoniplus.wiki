@@ -1,4 +1,5 @@
 # Dancing☆Onigiri (CW Edition)  
+-> English Version is [**HERE**](https://github.com/cwtickle/danoniplus-docs/wiki). * Some pages may have broken links.
 
 ## Dancing☆Onigiriとは？ / What's Dancing☆Onigiri?
 
@@ -25,12 +26,12 @@ Compared to the previous version, we have made various enhancements. Click [here
 詳細については右メニュー、[用途別アクセスマップ](AccessMap)もご覧ください。  
 See also the sidebars for details.
 
-- [ゲーム画面の説明 / About game system](AboutGameSystem)
-- [ゲーム内ショートカット / Shortcut](Shortcut)
-- [譜面の作成概要](HowtoMake) / [How to make chart overview](HowtoMake-En)
-- [作品データのWeb公開方法 / How to upload files](HowToFileUpload)
+- [ゲーム画面の説明](AboutGameSystem) / [About game system](https://github.com/cwtickle/danoniplus-docs/wiki/AboutGameSystem)
+- [ゲーム内ショートカット](Shortcut) / [Shortcuts](https://github.com/cwtickle/danoniplus-docs/wiki/Shortcut)
+- [譜面の作成概要](HowtoMake) / [How to make chart overview](https://github.com/cwtickle/danoniplus-docs/wiki/HowtoMake)
+- [作品データのWeb公開方法](HowToFileUpload) / [How to publish your work data on the Web](https://github.com/cwtickle/danoniplus-docs/wiki/HowToFileUpload)
 
-## Dancing☆Onigiriとその派生作品について
+## Dancing☆Onigiriとその派生作品について / Dancing Onigiri Works
 
 Dancing☆Onigiriでは5key/7keyを中心に、さまざまなスタイルのキー種（多鍵）があります。  
 キー種によりステップゾーンに対応するキーが異なり、多様な遊び方ができることが特徴です。
