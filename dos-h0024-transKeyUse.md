@@ -28,6 +28,7 @@
 ![dos-h0024-01.png](./wiki/dos-h0024-01.png)
 
 ### 関連項目
+- [別キーモード / Another Key Mode](AnotherKeysMode)
 - [**settingUse**](dos-h0035-settingUse) [:pencil:](dos-h0035-settingUse/_edit) 設定項目の利用有無
    - motionUse, scrollUse, shuffleUse, ... etc
 - [displayUse](dos-h0057-displayUse) [:pencil:](dos-h0057-displayUse/_edit) Display項目の利用有無, 初期値設定
