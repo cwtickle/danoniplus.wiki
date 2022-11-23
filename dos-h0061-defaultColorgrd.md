@@ -30,11 +30,6 @@ ver21.2.0より、自動グラデーションの中継色の既定値が [backBr
 |setColor=to right:#ffff99:#eeeeee:#ffff99@linear-gradient| // trueにするとこの効果と同じになる
 ```
 
-|値|既定|内容|
-|----|----|----|
-|false|*|指定なし|
-|true||単独カラーコード指定を線形グラデーションに自動変更する|
-
 ### 関連項目
 - [**setColor**](dos-h0003-setColor) [:pencil:](dos-h0003-setColor/_edit) 矢印色
 - [**frzColor**](dos-h0004-frzColor) [:pencil:](dos-h0004-frzColor/_edit) フリーズアロー色
