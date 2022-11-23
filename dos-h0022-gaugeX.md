@@ -38,9 +38,6 @@ gaugeNormal, gaugeEasy, gaugeHardがそれぞれNormal, Easy, Hardゲージの�
 |Easy|70%|4|7|25%|
 |Hard|0|1|50|100%|
 
-1譜面目の設定をgauge***で行っているが2譜面目の設定はない場合、一律以下の設定になります。  
-→ノルマ70%、ライフ増加2、ライフ減少7、初期ライフ25%
-
 ## gaugeOriginal / gaugeLight / gaugeHeavy / gaugeNoRecovery<br>(ライフ制ゲージ)
 - 共通設定 ⇒ [g_presetObj.gaugeCustom](dos-s0003-initialGauge#デフォルト以外のゲージ値の初期設定-g_presetobjgaugecustom)
 
