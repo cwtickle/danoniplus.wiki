@@ -1,3 +1,5 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/) | Japanese** 
+
 ## [Home](https://github.com/cwtickle/danoniplus/wiki/)
 
 * [用途別アクセスマップ](AccessMap) [:pencil:](AccessMap/_edit)
