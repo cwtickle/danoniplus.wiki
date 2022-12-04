@@ -1,3 +1,5 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/AboutGameSystem) | Japanese** 
+
 # ゲーム画面の説明 (About Game System)
 - [ゲーム内で使用できるショートカット](Shortcut)も合わせてご覧ください。  
 (See also [the shortcuts page](Shortcut).)
