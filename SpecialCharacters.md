@@ -1,3 +1,5 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/SpecialCharacters) | Japanese** 
+
 # 譜面データにおける特殊文字の取り扱い
 - 譜面データでは`|`や`&`,`,`を区切り文字として使用しているため、  
 そのままの状態で使用することはできません。

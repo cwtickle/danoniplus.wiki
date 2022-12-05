@@ -1,3 +1,5 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/HowToLocalPlay) | Japanese** 
+
 # ローカルでのプレイ方法
 - Chrome 79より、ローカル上での画像読込に制限が入り、  
 既定の状態(htmlファイルをダブルクリックで起動)ではプレイできなくなりました。  

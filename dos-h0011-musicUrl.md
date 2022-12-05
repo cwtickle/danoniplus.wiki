@@ -1,3 +1,6 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/dos-h0011-musicUrl) | Japanese** 
+---
+
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [楽曲・譜面情報](dos_header#-楽曲譜面情報)
 
 | [<- difData](dos-h0002-difData) | **musicUrl** | [musicNo ->](dos-h0012-musicNo) |

@@ -1,3 +1,5 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/AboutFrameProcessing) | Japanese** 
+
 # 擬似フレーム処理仕様
 - Dancing☆Onigiri (CW Edition)では旧Flashでのフレーム処理を再現するため、  
 [setTimeout](https://developer.mozilla.org/ja/docs/Web/API/setTimeout) を使って制御しています。そのイメージを下記に示します。  

@@ -1,3 +1,6 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/dos-s0008-resultVals) | Japanese** 
+---
+
 [↑ 共通設定ファイル仕様に戻る](dos_setting)
 
 [ <- プレイ画面制御 ](dos-s0007-viewControl) | リザルトデータ | [ラベルテキスト・メッセージ -> ](dos-s0009-labelUpdate)

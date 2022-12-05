@@ -1,3 +1,6 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/dos-h0036-releaseDate) | Japanese** 
+---
+
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [クレジット関連、共通設定](dos_header#-クレジット関連共通設定)
 
 | [<- hashTag](dos-h0018-hashTag) | **releaseDate** || [musicTitle ->](dos-h0001-musicTitle) |

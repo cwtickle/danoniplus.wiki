@@ -1,4 +1,6 @@
-# キー数仕様 / Keys' Specification
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/keys) | Japanese** 
+
+# キー数仕様 / Key type's Specification
 <img src="./wiki/keys1.png" width="400">
 
 Dancing☆Onigiri (CW Edition)における各キーは、キーとパターンの組み合わせから成っています。  

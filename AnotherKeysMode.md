@@ -1,3 +1,5 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/AnotherKeysMode) | Japanese** 
+
 # 別キーモード / Another Key Mode
 - Dancing☆Onigiri (CW Edition) では、対象のキーとは別のキーにコンバートして遊ぶことができるモードがあります。  
 *Dancing Onigiri "CW Edition"* has a function that you can play by converting to a different keys' style from the target keys' style.

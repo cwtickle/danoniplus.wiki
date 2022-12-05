@@ -1,3 +1,6 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/dos-h0047-colorCdPaddingUse) | Japanese** 
+---
+
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [設定時の初期設定](dos_header#-設定時の初期設定)
 
 | [<- colorDataType](dos-h0046-colorDataType) | **colorCdPaddingUse** || [setColor ->](dos-h0003-setColor) |

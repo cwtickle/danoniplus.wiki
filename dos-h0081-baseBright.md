@@ -1,3 +1,6 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/dos-h0081-baseBright) | Japanese** 
+---
+
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [カスタムデータの取込](dos_header#-カスタムデータの取込)
 
 | [<- imgType](dos-h0082-imgType) | **baseBright** | [syncBackPath ->](dos-h0087-syncBackPath) |

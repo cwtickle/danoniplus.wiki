@@ -1,3 +1,5 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/HowToUpdate) | Japanese** 
+
 # 本体のバージョンアップ方法
 - Dancing☆Onigiri (CW Edition)では、  
 基本的に更新ファイルを入れ替えることでバージョンアップができます。

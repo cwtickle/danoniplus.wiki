@@ -1,3 +1,5 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/dos-e0003-wordData) | Japanese** 
+
 [← 譜面エフェクト仕様に戻る](dos_effect)
 ## 歌詞表示 ( word_data )
 ### 使い方

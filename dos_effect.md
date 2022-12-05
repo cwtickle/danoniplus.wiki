@@ -1,3 +1,5 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/dos_effect) | Japanese** 
+
 # 譜面エフェクト仕様
 
 速度変化・色変化など、譜面データには画面内にさまざまな効果を与える機能があります。  

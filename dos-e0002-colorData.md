@@ -1,3 +1,5 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/dos-e0002-colorData) | Japanese** 
+
 [← 譜面エフェクト仕様に戻る](dos_effect)
 ## 色変化 ( acolor_data, color_data )
 ### 使い方

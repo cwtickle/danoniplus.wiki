@@ -1,3 +1,6 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/dos-s0001-makerInfo) | Japanese** 
+---
+
 [↑ 共通設定ファイル仕様に戻る](dos_setting)
 
 [ <- カスタムキー定義 ](dos-s0010-customKeys) || 制作者クレジット・基本設定 | [カスタムファイル設定 -> ](dos-s0002-customFile)

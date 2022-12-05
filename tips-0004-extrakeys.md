@@ -1,3 +1,5 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/tips-0004-extraKeys) | Japanese** 
+
 [← Tips Indexに戻る](tips-index)
 # カスタムキーテンプレート
 - 多鍵(カスタムキー)のテンプレートを明記します。

@@ -1,3 +1,6 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/dos-s0005-defaultDesign) | Japanese** 
+---
+
 [↑ 共通設定ファイル仕様に戻る](dos_setting)
 
 [ <- フリーズアロー設定 ](dos-s0004-frzArrow) | デフォルトデザイン・画像設定 | [オプション有効化 -> ](dos-s0006-settingUse)

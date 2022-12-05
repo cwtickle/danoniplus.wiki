@@ -1,3 +1,5 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/dos_setting) | Japanese** 
+
 # 共通設定ファイル仕様
 - 作品の共通設定については`danoni_setting.js`で設定することができます。
 - グループごとに共通設定を分けることが可能です。詳細は譜面ヘッダー：[settingType](dos-h0056-settingType)をご覧ください。

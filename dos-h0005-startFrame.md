@@ -1,3 +1,6 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/dos-h0005-startFrame) | Japanese** 
+---
+
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [プレイ時間制御・譜面位置調整](dos_header#-プレイ時間制御譜面位置調整)
 
 | [<- dummyId](dos-h0042-dummyId) || **startFrame** | [blankFrame ->](dos-h0006-blankFrame) |

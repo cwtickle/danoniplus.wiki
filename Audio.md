@@ -1,3 +1,5 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/Audio) | Japanese** 
+
 # オーディオ仕様 / Audio
 - Dancing☆Onigiri (CW Edition)における音源再生は、可能な限りWeb Audio APIを使うことで音源の再生遅延を抑えています。  
 しかし、Web Audio APIの仕様で利用できないケースがあり、  

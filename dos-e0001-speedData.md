@@ -1,3 +1,5 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/dos-e0001-speedData) | Japanese** 
+
 [← 譜面エフェクト仕様に戻る](dos_effect)
 ## 速度変化 ( speed_data/change, boost_data )
 ### 使い方

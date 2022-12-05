@@ -1,3 +1,6 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/dos-h0086-customcss) | Japanese** 
+---
+
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [カスタムデータの取込](dos_header#-カスタムデータの取込)
 
 | [<- customjs](dos-h0019-customjs) | **customcss** | [preloadImages ->](dos-h0021-preloadImages) |

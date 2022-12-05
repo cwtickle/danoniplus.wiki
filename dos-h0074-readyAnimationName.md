@@ -1,3 +1,6 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/dos-h0074-readyAnimationName) | Japanese** 
+---
+
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [プレイ時の初期設定](dos_header#-プレイ時の初期設定) &gt; [画面表示・キーコントロール](dos_header#画面表示キーコントロール)
 
 | [<- readyAnimationFrame](dos-h0073-readyAnimationFrame) | **readyAnimationName** | [readyColor ->](dos-h0075-readyColor) |

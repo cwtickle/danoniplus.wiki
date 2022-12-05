@@ -1,3 +1,6 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/dos-h0015-minSpeed) | Japanese** 
+---
+
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [設定時の初期設定](dos_header#-設定時の初期設定)
 
 | [<- stockForceDel](dos-h0085-stockForceDel) || **minSpeed** | [maxSpeed ->](dos-h0016-maxSpeed) |

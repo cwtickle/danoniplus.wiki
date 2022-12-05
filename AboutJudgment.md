@@ -1,3 +1,5 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/AboutJudgment) | Japanese** 
+
 # 判定仕様 / Judgment
 - Dancing☆Onigiri (CW Edition)における判定は（疑似）フレーム単位での判定です。
 - 疑似フレームについては「[疑似フレーム処理仕様](AboutFrameProcessing)」をご覧ください。

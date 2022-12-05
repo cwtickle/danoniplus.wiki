@@ -1,3 +1,5 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/IdReferenceIndex) | Japanese** 
+
 # IDリファレンス
 
 ## タイトル画面

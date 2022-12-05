@@ -1,3 +1,6 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/dos-h0063-defaultFrzColorUse) | Japanese** 
+---
+
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [プレイ時の初期設定](dos_header#-プレイ時の初期設定) &gt; [矢印・フリーズアロー色の設定](dos_header#矢印フリーズアロー色の設定)
 
 | [<- defaultColorgrd](dos-h0061-defaultColorgrd) | **defaultFrzColorUse** | [frzScopeFromAC ->](dos-h0088-frzScopeFromAC) |

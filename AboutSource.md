@@ -1,3 +1,5 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/AboutSource) | Japanese** 
+
 # ソースの構成
 Dancing☆Onigiri(CW Edition)ソースの各ファイルの詳細説明です。  
 譜面設定については下記をご覧ください。

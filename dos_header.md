@@ -1,3 +1,5 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/dos_header) | Japanese** 
+
 # 譜面ヘッダー仕様 (初期設定)
 ParaFla版をベースとしているため、ほとんどの項目はそのまま使えます。  
 また区切り文字として"|"を使用していますが、"&"も一応使えます。  

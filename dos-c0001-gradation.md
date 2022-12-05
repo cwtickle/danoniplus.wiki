@@ -1,3 +1,5 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/dos-c0001-gradation) | Japanese** 
+
 [← 譜面ヘッダー仕様に戻る](dos_header)  
 [← 譜面エフェクト仕様に戻る](dos_effect)  
 ## グラデーション仕様（共通）

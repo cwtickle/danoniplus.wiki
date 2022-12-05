@@ -1,3 +1,5 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/HowToFileUpload) | Japanese** 
+
 # 作品データのWeb公開方法
 - Dancing☆Onigiri (CW Edition) で制作したダンおに作品は  
 ネットワークに繋がなくても遊ぶことが可能です。  

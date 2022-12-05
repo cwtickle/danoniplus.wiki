@@ -1,3 +1,5 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/HowtoMake) | Japanese** 
+
 # 譜面の作成概要
 
 ## 準備するもの

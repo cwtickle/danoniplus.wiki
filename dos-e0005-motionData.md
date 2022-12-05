@@ -1,3 +1,5 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/dos-e0005-motionData) | Japanese** 
+
 [← 譜面エフェクト仕様に戻る](dos_effect)
 
 ## 矢印・フリーズアローモーション ( arrowMotion_data, frzMotion_data )

@@ -1,3 +1,5 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/tips-0006-keypattern-update) | Japanese** 
+
 [← Tips Indexに戻る](tips-index)
 # 既存キーのキーパターン上書き
 ## 注意

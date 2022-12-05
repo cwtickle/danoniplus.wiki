@@ -1,3 +1,6 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/dos-s0002-customFile) | Japanese** 
+---
+
 [↑ 共通設定ファイル仕様に戻る](dos_setting)
 
 [ <- 制作者クレジット・基本設定 ](dos-s0001-makerInfo) | カスタムファイル設定 | [ゲージ設定 -> ](dos-s0003-initialGauge)

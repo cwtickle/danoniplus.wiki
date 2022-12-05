@@ -1,3 +1,5 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/dos-e0004-animationData) | Japanese** 
+
 [← 譜面エフェクト仕様に戻る](dos_effect)
 
 ## 背景・マスクモーション (back_data, mask_data)

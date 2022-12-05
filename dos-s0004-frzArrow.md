@@ -1,3 +1,6 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/dos-s0004-frzArrow) | Japanese** 
+---
+
 [↑ 共通設定ファイル仕様に戻る](dos_setting)
 
 [ <- ゲージ設定 ](dos-s0003-initialGauge) | フリーズアロー設定 | [デフォルトデザイン・画像設定 -> ](dos-s0005-defaultDesign)
