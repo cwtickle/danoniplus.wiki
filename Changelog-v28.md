@@ -9,7 +9,6 @@
 ## v28.6.2 ([2022-11-15](https://github.com/cwtickle/danoniplus/releases/tag/v28.6.2))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.6.2/support/v28?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.6.2...support/v28#files_bucket)
 - 🐞 **C)** Motionオプションを使用し、フリーズアローについてタイミングをずらして押したとき、そのズレの中にストップが含まれていると、処理が止まる可能性がある問題を修正 ( PR [#1366](https://github.com/cwtickle/danoniplus/pull/1366) ) <- :boom: [**v23.1.1**](Changelog-v23#v2311-2021-09-17)
-    - Fixed an issue where, when using the Motion option and pressing the Freeze Arrow button with staggered timing, the process could stop if the displacement included a stop.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v28.6.2)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v28.6.1...v28.6.2#files_bucket)
@@ -18,7 +17,6 @@
 ## v28.6.1 ([2022-11-04](https://github.com/cwtickle/danoniplus/releases/tag/v28.6.1))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.6.1/support/v28?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.6.1...support/v28#files_bucket)
 - 🐞 **C)** クレジットリンク表示の折り返しが利かない問題を修正 ( PR [#1350](https://github.com/cwtickle/danoniplus/pull/1350) ) <- :boom: [**v28.2.1**](Changelog-v28#v2821-2022-10-05)
-    - Fixed an issue with long credit links not wrapping.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v28.6.1)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v28.6.0...v28.6.1#files_bucket)
@@ -29,9 +27,7 @@
 ## v28.6.0 ([2022-10-31](https://github.com/cwtickle/danoniplus/releases/tag/v28.6.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.6.0/support/v28?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.6.0...support/v28#files_bucket)
 - ⭐ プレイ画面左上のフレーム数、左下の経過時間表記を譜面データ基準(baseFrame)に変更 ( Issue [#1347](https://github.com/cwtickle/danoniplus/pull/1347), PR [#1345](https://github.com/cwtickle/danoniplus/pull/1345), [#1348](https://github.com/cwtickle/danoniplus/pull/1348) )
-    - Changed the number of frames in the upper left corner of the play screen and the elapsed time in the lower left corner to be based on the chart data (baseFrame).
 - 🐞 **C)** 譜面データの値が極端に小さい場合、baseFrameの値がずれてしまう問題を修正 ( PR [#1348](https://github.com/cwtickle/danoniplus/pull/1348) ) <- :boom: [**v25.3.2**](Changelog-v25#v2532-2022-01-18)
-    - Fixed an issue in which baseFrame values were out of alignment when score data values were extremely small.
 
 <img src="https://user-images.githubusercontent.com/44026291/199033833-6c079bfc-e320-4d27-8ddc-28143cce14a2.png" width="90%">
 
@@ -42,13 +38,9 @@
 ## v28.5.0 ([2022-10-29](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.5.0/support/v28?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.5.0...support/v28#files_bucket)
 - ⭐ 主に縦連打で前の矢印の判定が吸われそうなときに、強制的に矢印の判定を後の矢印に移す処理を追加 ( PR [#1342](https://github.com/cwtickle/danoniplus/pull/1342) )
-    - Added a process to force the judgment of the arrow to be shifted to the later arrow when the judgment of the previous arrow seems to take precedence, mainly in vertical strikes.
 - 🛠️ Motion加算部分のコード整理 ( PR [#1341](https://github.com/cwtickle/danoniplus/pull/1341) )
-    - Reorganization of the code for the Motion addition section.
 - 🛠️ 強制的に判定を移す場合のチェック対象をすぐ次の矢印／フリーズアローになるよう変更 ( PR [#1342](https://github.com/cwtickle/danoniplus/pull/1342) )
-    - Changed the check target to be the immediate next arrow/freeze arrow when forcibly transferring judgment.
 - 🐞 **C)** フリーズアローを強制削除した場合の判定関数の引数誤りを修正 ( PR [#1343](https://github.com/cwtickle/danoniplus/pull/1343) ) <- :boom: [**v5.12.1**](Changelog-v5#v5121-2019-06-17)
-    - Corrected an error in the judgment function argument when freeze-arrows are forcibly deleted.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v28.5.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v28.4.0...v28.5.0#files_bucket)
@@ -57,13 +49,9 @@
 ## v28.4.0 ([2022-10-20](https://github.com/cwtickle/danoniplus/releases/tag/v28.4.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.4.0/support/v28?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.4.0...support/v28#files_bucket)
 - ⭐ Motionの軌道加算部分が個別加速の影響を受けないよう変更 ( PR [#1337](https://github.com/cwtickle/danoniplus/pull/1337) )
-    - Changed so that the orbit-adding portion of Motion is not affected by individual acceleration. 
 - ⭐ MotionオプションにHi-Boostを追加 ( PR [#1336](https://github.com/cwtickle/danoniplus/pull/1336) )
-    - Added *Hi-Boost* to Motion options.
 - ⭐ ローカル時に表示されるフレーム数を見かけ上のフレーム数に変更 ( PR [#1338](https://github.com/cwtickle/danoniplus/pull/1338) )
-    - Changed the number of frames displayed at local to the apparent number of frames.
 - 🛠️ フェードイン中の個別加速の仕様見直し ( PR [#1339](https://github.com/cwtickle/danoniplus/pull/1339) )
-    - Refactor the source code of individual acceleration specifications during fade-in.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v28.4.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v28.3.1...v28.4.0#files_bucket)
@@ -72,13 +60,9 @@
 ## v28.3.1 ([2022-10-16](https://github.com/cwtickle/danoniplus/releases/tag/v28.3.1))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.3.1/support/v28?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.3.1...support/v28#files_bucket)
 - 🛠️ コメントエリアについて自然折り返しを有効化 ( PR [#1332](https://github.com/cwtickle/danoniplus/pull/1332) )
-    - Enable natural wrapping for comment area.
 - 🛠️ Display画面において特定項目未使用時に非表示化する設定を追加 ( PR [#1333](https://github.com/cwtickle/danoniplus/pull/1333), [#1334](https://github.com/cwtickle/danoniplus/pull/1334) )
-    - Added a setting to hide specific items on the Display screen when not in use.
 - 🛠️ CSSのベンダープレフィックス指定を一部削除 ( PR [#1331](https://github.com/cwtickle/danoniplus/pull/1331) )
-    - Removed some CSS vendor prefix specifications.
 - 🐞 **C)** 警告ウィンドウについて自然折り返しが利かないことにより、文字が見切れる問題を修正 ( PR [#1332](https://github.com/cwtickle/danoniplus/pull/1332) ) <- :boom: [**v28.2.1**](Changelog-v28#v2821-2022-10-05)
-    - Fixed an issue with the warning window that caused text to be cut off due to lack of natural wrapping.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v28.3.1)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v28.3.0...v28.3.1#files_bucket)
@@ -87,11 +71,8 @@
 ## v28.3.0 ([2022-10-13](https://github.com/cwtickle/danoniplus/releases/tag/v28.3.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.3.0/support/v28?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.3.0...support/v28#files_bucket)
 - ⭐ 17key(KeyPattern: 1)のサイズ見直し ( PR [#1326](https://github.com/cwtickle/danoniplus/pull/1326) )
-    - Revised size of 17key(KeyPattern: 1).
 - ⭐ シャッフルグループのデフォルトからの差分に対して色付け ( PR [#1328](https://github.com/cwtickle/danoniplus/pull/1328), [#1329](https://github.com/cwtickle/danoniplus/pull/1329), Issue [#1327](https://github.com/cwtickle/danoniplus/pull/1327) )
-    - Coloring for differences from default for shuffle groups.
 - 🛠️ 矢印色を変更するカラーピッカー関連の説明文を追加 ( PR [#1325](https://github.com/cwtickle/danoniplus/pull/1325) )
-    - Added description related to color picker to change arrow color.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v28.3.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v28.2.1...v28.3.0#files_bucket)
@@ -100,11 +81,8 @@
 ## v28.2.1 ([2022-10-05](https://github.com/cwtickle/danoniplus/releases/tag/v28.2.1))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.2.1/support/v28?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.2.1...support/v28#files_bucket)
 - 🛠️ 画面内の意図しない文字の折り返し設定を無効化 ( PR [#1322](https://github.com/cwtickle/danoniplus/pull/1322) )
-    - Disable setting of unintended text wrapping in the screen.
 - 🛠️ カラー・シャッフル用のローカルストレージキーを変更 ( PR [#1323](https://github.com/cwtickle/danoniplus/pull/1323) )
-    - Changed local storage key for color and shuffle.
 - 🛠️ ローカルストレージ（作品別）の保存対象からDisplay設定を対象外に変更 ( PR [#1323](https://github.com/cwtickle/danoniplus/pull/1323) )
-    - Display setting is changed from the storage target of local storage (by work) to not target.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v28.2.1)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v28.2.0...v28.2.1#files_bucket)
@@ -114,13 +92,9 @@
 ## v28.2.0 ([2022-10-04](https://github.com/cwtickle/danoniplus/releases/tag/v28.2.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.2.0/support/v28?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.2.0...support/v28#files_bucket)
 - ⭐ カスタムキーのカラー・シャッフルグループ実装 ( PR [#1318](https://github.com/cwtickle/danoniplus/pull/1318) )
-    - Implementation of color groups and shuffle groups for custom keys.
 - 🛠️ キーパターン変更ボタンの処理見直し ( PR [#1320](https://github.com/cwtickle/danoniplus/pull/1320) )
-    - Improved source code for key pattern change button.
 - 🐞 **C)** キーパターンがselfのとき、カラー・シャッフルグループが2種類のみになってしまう問題を修正 ( PR [#1317](https://github.com/cwtickle/danoniplus/pull/1317), [#1319](https://github.com/cwtickle/danoniplus/pull/1319) ) <- :boom: [**v28.1.0**](Changelog-v28#v2810-2022-10-02)
-    - Fixed an issue where only two color groups and shuffle groups were available when the key pattern was *self*.
 - 🐞 **C)** データセーブしない場合などにカラー・シャッフルグループの設定が引き継がれない問題を修正 ( PR [#1320](https://github.com/cwtickle/danoniplus/pull/1320) ) <- :boom: [**v28.1.0**](Changelog-v28#v2810-2022-10-02)
-    - Fixed an issue in which color group and shuffle group settings were not taken over when data was not saved.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v28.2.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v28.1.2...v28.2.0#files_bucket)
@@ -129,11 +103,8 @@
 ## v28.1.2 ([2022-10-02](https://github.com/cwtickle/danoniplus/releases/tag/v28.1.2))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.1.2/support/v28?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.1.2...support/v28#files_bucket)
 - 🛠️ シャッフル名の表示をグループ毎に区別しないよう変更 ( PR [#1314](https://github.com/cwtickle/danoniplus/pull/1314) )
-    - Changed display of shuffle names to not distinguish between shuffle groups.
 - 🐞 **C)** カラーグループを変更した際、個々の矢印のカラーグループが反映されない問題を修正 ( PR [#1313](https://github.com/cwtickle/danoniplus/pull/1313) ) <- :boom: [**v28.1.0**](Changelog-v28#v2810-2022-10-02)
-    - Fixed an issue where individual arrow color groups were not reflected when color groups were changed.
 - 🐞 **B)** キーパターン変更時、カラー・シャッフルグループが前の設定を引きずってしまう問題を修正 ( PR [#1315](https://github.com/cwtickle/danoniplus/pull/1315) ) <- :boom: [**v28.1.0**](Changelog-v28#v2810-2022-10-02)
-    - Fixed an issue with color groups and shuffle groups dragging previous settings when changing key patterns.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v28.1.2)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v28.1.1...v28.1.2#files_bucket)
@@ -142,7 +113,6 @@
 ## v28.1.1 ([2022-10-02](https://github.com/cwtickle/danoniplus/releases/tag/v28.1.1))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.1.1/support/v28?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.1.1...support/v28#files_bucket)
 - 🐞 **C)** ColorType: Type0が既定値にならない問題を修正 ( PR [#1311](https://github.com/cwtickle/danoniplus/pull/1311) ) <- :boom: [**v28.1.0**](Changelog-v28#v2810-2022-10-02)
-    - Fixed an issue with Type0 of ColorType not defaulting to the default value.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v28.1.1)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v28.1.0...v28.1.1#files_bucket)
@@ -151,7 +121,6 @@
 ## v28.1.0 ([2022-10-02](https://github.com/cwtickle/danoniplus/releases/tag/v28.1.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.1.0/support/v28?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.1.0...support/v28#files_bucket)
 - ⭐ カラーセット、カラーグループ、シャッフルグループのキー別一括保存に対応 ( PR [#1302](https://github.com/cwtickle/danoniplus/pull/1309) )
-    - Support for batch saving of color sets, color groups and shuffle groups by keys.
 
 <img src="https://user-images.githubusercontent.com/44026291/193415334-80a2e988-9576-4481-9eb0-4c3d2babdbca.png" width="50%">
 
@@ -163,9 +132,7 @@
 ## v28.0.1 ([2022-08-21](https://github.com/cwtickle/danoniplus/releases/tag/v28.0.1))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.0.1/support/v28?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.0.1...support/v28#files_bucket)
 - ⭐ 譜面明細画面でカーソル移動用のショートカットを追加 ( PR [#1302](https://github.com/cwtickle/danoniplus/pull/1302) )
-    - Added a shortcut for moving the cursor on the chart details screen.
 - 🛠️ 配列コピーの関数の一部をstructuredCloneを使ったものに変更 ( PR [#1304](https://github.com/cwtickle/danoniplus/pull/1304) )
-    - Changed some of the array copy functions to use structuredClone.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v28.0.1)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v27.8.1...v28.0.1#files_bucket)

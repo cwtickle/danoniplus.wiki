@@ -9,7 +9,6 @@
 ## v24.6.11 ([2022-11-15](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.11))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.6.11/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.6.11...support/v24#files_bucket) 
 - 🐞 **C)** Motionオプションを使用し、フリーズアローについてタイミングをずらして押したとき、そのズレの中にストップが含まれていると、処理が止まる可能性がある問題を修正 ( PR [#1366](https://github.com/cwtickle/danoniplus/pull/1366) ) <- :boom: [**v23.1.1**](Changelog-v23#v2311-2021-09-17)
-    - Fixed an issue where, when using the Motion option and pressing the Freeze Arrow button with staggered timing, the process could stop if the displacement included a stop.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.6.11)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.6.10...v24.6.11#files_bucket)
@@ -18,7 +17,6 @@
 ## v24.6.10 ([2022-10-29](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.10))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.6.10/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.6.10...support/v24#files_bucket) 
 - 🐞 **C)** フリーズアローを強制削除した場合の判定関数の引数誤りを修正 ( PR [#1343](https://github.com/cwtickle/danoniplus/pull/1343) ) <- :boom: [**v5.12.1**](Changelog-v5#v5121-2019-06-17)
-    - Corrected an error in the judgment function argument when freeze-arrows are forcibly deleted.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.6.10)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.6.9...v24.6.10#files_bucket)
@@ -27,9 +25,7 @@
 ## v24.6.9 ([2022-08-03](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.9))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.6.9/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.6.9...support/v24#files_bucket) 
 - 🐞 **C)** 重複するID名の解消 ( PR [#1300](https://github.com/cwtickle/danoniplus/pull/1300) ) <- :boom: [**v11.4.0**](Changelog-v11#v1140-2020-02-05)
-    - Eliminate duplicate ID names.
 - 🐞 **C)** 譜面明細画面でID名に英数以外が入りうる問題の修正 ( PR [#1300](https://github.com/cwtickle/danoniplus/pull/1300) ) <- :boom: [**v19.3.0**](Changelog-v19#v1930-2021-01-30)
-    - Fixed an issue where non-alphanumeric characters could be included in ID name on the chart details screen.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.6.9)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.6.8...v24.6.9#files_bucket)
@@ -38,7 +34,6 @@
 ## v24.6.8 ([2022-05-22](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.8))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.6.8/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.6.8...support/v24#files_bucket) 
 - 🐞 **B)** フォルダ名に半角スペースや全角文字が含まれている場合に起動できないことがある問題を修正 ( PR [#1289](https://github.com/cwtickle/danoniplus/pull/1289) ) <- :boom: [**v24.6.6**](Changelog-v24#v2466-2022-04-10)
-    - Fixed an issue that may not be able to start when a folder name contains single-byte spaces or double-byte characters.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.6.8)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.6.7...v24.6.8#files_bucket)
@@ -47,7 +42,6 @@
 ## v24.6.7 ([2022-04-16](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.7))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.6.7/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.6.7...support/v24#files_bucket) 
 - 🛠️ 11ikeyの別パターンのアシスト設定に対応 ( PR [#1282](https://github.com/cwtickle/danoniplus/pull/1282) )
-    - Support for another pattern of 11ikey assist settings.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.6.7)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.6.6...v24.6.7#files_bucket)
@@ -56,7 +50,6 @@
 ## v24.6.6 ([2022-04-10](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.6))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.6.6/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.6.6...support/v24#files_bucket) 
 - 🐞 **C)** カレントパス、譜面ファイル取得部分をエスケープするよう修正 ( PR [#1277](https://github.com/cwtickle/danoniplus/pull/1277) ) <- :boom: [**v19.4.1**](Changelog-v19#v1941-2021-02-06)
-    - Fixed escaping of current path and chart file acquisition part.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.6.6)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.6.5...v24.6.6#files_bucket)
@@ -65,7 +58,6 @@
 ## v24.6.5 ([2022-02-20](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.5))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.6.5/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.6.5...support/v24#files_bucket) 
 - 🐞**C)** g_lblRenames未定義時に各種名称の上書きができない問題を修正 ( PR [#1230](https://github.com/cwtickle/danoniplus/pull/1230) ) <- :boom: [**v20.3.1**](Changelog-v20#v2031-2021-02-24)
-    - Fixed an issue that various names cannot be overwritten when *g_lblRenames* is not defined.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.6.5)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.6.4...v24.6.5#files_bucket)
@@ -74,7 +66,6 @@
 ## v24.6.4 ([2022-02-16](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.4))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.6.4/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.6.4...support/v24#files_bucket) 
 - 🛠️ npm環境用にディレクトリ構成を見直し ( PR [#1228](https://github.com/cwtickle/danoniplus/pull/1228) )
-    - Changed directory structure for npm environment.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.6.4)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.6.3...v24.6.4#files_bucket)
@@ -83,7 +74,6 @@
 ## v24.6.3 ([2022-01-29](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.3))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.6.3/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.6.3...support/v24#files_bucket) 
 - 🐞**B)** シャッフル・カラーグループを変更した際にその内容が反映されない問題を修正 ( PR [#1215](https://github.com/cwtickle/danoniplus/pull/1215), Gitter [2022-01-29](https://gitter.im/danonicw/community?at=61f42696bfe2f54b2e3f0422) ) <- :boom: [**v24.5.1**](Changelog-v24#v2451-2021-12-13)
-    - Fixed an issue where changes to shuffle group and color group were not reflected.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.6.3)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.6.2...v24.6.3#files_bucket)
@@ -92,7 +82,6 @@
 ## v24.6.2 ([2022-01-26](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.2))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.6.2/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.6.2...support/v24#files_bucket) 
 - 🛠️ 二重定義箇所、定義コメントの誤りを修正 ( PR [#1209](https://github.com/cwtickle/danoniplus/pull/1209) )
-    - Fixed double definitions and errors in definition comments.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.6.2)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.6.1...v24.6.2#files_bucket)
@@ -102,7 +91,6 @@
 ## v24.6.1 ([2022-01-18](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.1))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.6.1/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.6.1...support/v24#files_bucket) 
 - 🛠️ 0フレーム指定の色変化、モーションデータに対応 ( PR [#1197](https://github.com/cwtickle/danoniplus/pull/1197) )
-    - Support for 0-frame specified color change and motion data.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.6.1)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.6.0...v24.6.1#files_bucket)
@@ -113,11 +101,8 @@
 ## v24.6.0 ([2022-01-02](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.6.0/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.6.0...support/v24#files_bucket) 
 - ⭐ フェードイン時にそれまでの色変化・モーションデータを保持するように変更 ( PR [#1181](https://github.com/cwtickle/danoniplus/pull/1181) )
-    - Changed to retain the color change and motion data up to that point when fading in.
 - ⭐ 13keyのスクロール拡張にCrossを追加 ( PR [#1180](https://github.com/cwtickle/danoniplus/pull/1180) )
-    - Added *Cross* to 13key scroll extension.
 - 🛠️ 色変化計算部分について計算スキップを廃止 ( PR [#1182](https://github.com/cwtickle/danoniplus/pull/1182) )
-    - Eliminated calculation skip for color change calculation part.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.6.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.5.1...v24.6.0#files_bucket)
@@ -126,13 +111,9 @@
 ## v24.5.1 ([2021-12-13](https://github.com/cwtickle/danoniplus/releases/tag/v24.5.1))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.5.1/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.5.1...support/v24#files_bucket) 
 - 🛠️ シャッフルグループ・カラーグループ周りの処理を見直し ( PR [#1176](https://github.com/cwtickle/danoniplus/pull/1176), [#1177](https://github.com/cwtickle/danoniplus/pull/1177), [#1178](https://github.com/cwtickle/danoniplus/pull/1178) )
-    - Refactor the source code around shuffle groups and color groups.
 - 🐞**B)** 9Akeyでキーパターン移動中に9Bkeyを通過すると9Akey(Pattern: 1)の配色がおかしくなる問題を修正 ( PR [#1174](https://github.com/cwtickle/danoniplus/pull/1174), [#1175](https://github.com/cwtickle/danoniplus/pull/1175) ), Gitter [2021-12-12](https://gitter.im/danonicw/community?at=61b5b044abdd6644e3d30f14) ) <- :boom: [**v22.4.1**](Changelog-v22#v2241-2021-05-16)
-    - Fixed an issue that the color scheme of 9Akey(Pattern: 1) becomes wrong when passing through 9Bkey while moving the key pattern with 9Akey.
 - 🐞**C)** データ保存有効時、シャッフルグループを変更してもタイトルに戻った後、元に戻ってしまう問題を修正 ( PR [#1174](https://github.com/cwtickle/danoniplus/pull/1174) ) <- :boom: [**v24.3.0**](Changelog-v24#v2430-2021-11-24)
-    - Fixed an issue that when data saving is enabled, changing the shuffle group will return to the title and then to the original.
 - 🐞**C)** キーコン画面で矢印色を一時的に変更した際、他のKeyPatternにも色変更が反映されることがある問題を修正 ( PR [#1174](https://github.com/cwtickle/danoniplus/pull/1174) ) <- :boom: [**v22.4.1**](Changelog-v22#v2241-2021-05-16)
-    - Fixed an issue where a temporary change of arrow color in the key configuration screen could be reflected in other key patterns.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.5.1)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.5.0...v24.5.1#files_bucket)
@@ -141,9 +122,7 @@
 ## v24.5.0 ([2021-12-11](https://github.com/cwtickle/danoniplus/releases/tag/v24.5.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.5.0/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.5.0...support/v24#files_bucket) 
 - ⭐ Hidden+/Sudden+/Hid&Sud+のレーンカバーの初期位置、ロックの設定を実装 ( PR [#1171](https://github.com/cwtickle/danoniplus/pull/1171), [#1172](https://github.com/cwtickle/danoniplus/pull/1172), Gitter [2021-12-10](https://gitter.im/danonicw/community?at=61b3598ecdb5c1081a57b0d1) )
-    - Implemented settings for initial position and lock of lane covers for *Hidden+*, *Sudden+*, and *Hid&Sud+*.
 - 🛠️ createGeneralSetting関数で真ん中のボタンに対してボタン拡張が行えるように変更 ( PR [#1171](https://github.com/cwtickle/danoniplus/pull/1171) )
-    - Changed the *createGeneralSetting* function to allow button expansion for the middle button.
 
 <img src="https://user-images.githubusercontent.com/44026291/145671821-4962fdde-30f7-4255-86f7-9798d33e6269.png" width="45%">
 
@@ -154,11 +133,8 @@
 ## v24.4.0 ([2021-12-03](https://github.com/cwtickle/danoniplus/releases/tag/v24.4.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.4.0/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.4.0...support/v24#files_bucket) 
 - ⭐ 9A/9B/9i/11ikeyにおいてTwist/Asymmetryを実装 ( PR [#1167](https://github.com/cwtickle/danoniplus/pull/1167) )
-    - Implemented Twist and Asymmetry in 9A, 9B, 9i and 11ikey.
 - 🛠️ キーコンフィグ画面のPlayボタンにショートカットを追加 ( PR [#1168](https://github.com/cwtickle/danoniplus/pull/1168) )
-    - Added a shortcut to the *Play* button on the key configuration screen.
 - 🛠️ autoPreload設定をデフォルト有効に変更 ( PR [#1169](https://github.com/cwtickle/danoniplus/pull/1169) )
-    - Change *autoPreload* setting to default enabled.
 
 <img src="https://user-images.githubusercontent.com/44026291/144327263-89a78d94-3e6d-4778-9ad4-eb46a70ed3fb.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/144327351-bbc0bb1e-aaaf-4917-9ddf-f2a68ac65a9a.png" width="45%">
 <img src="https://user-images.githubusercontent.com/44026291/144560729-8fcc304a-c84a-4898-bc5f-523ebf41ecf9.png" width="45%">
@@ -170,13 +146,9 @@
 ## v24.3.0 ([2021-11-24](https://github.com/cwtickle/danoniplus/releases/tag/v24.3.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.3.0/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.3.0...support/v24#files_bucket) 
 - ⭐ キーコンフィグパターン個別にスクロール拡張、アシスト設定が行える機能を実装 ( PR [#1163](https://github.com/cwtickle/danoniplus/pull/1163) )
-    - Implemented a function that allows scroll expansion and assist settings for individual key configuration patterns.
 - ⭐ 9ikey, 17keyに対して部分的にスクロール拡張を追加 ( PR [#1163](https://github.com/cwtickle/danoniplus/pull/1163) )
-    - Added partial scroll extension for 9ikey, 17key.
 - ⭐ カスタムキーパターン設定の略記指定に対応 ( PR [#1164](https://github.com/cwtickle/danoniplus/pull/1164) )
-    - Support abbreviation specification for custom key pattern settings.
 - 🛠️ カスタムキーでスクロール拡張、アシスト設定を行う際に同じ設定を二重に指定した場合、二重にリスト登録されないように変更 ( PR [#1163](https://github.com/cwtickle/danoniplus/pull/1163) )
-    - Changed so that when the same setting is specified twice when using custom keys for scroll expansion and assist settings, it will not be registered in the list twice.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.3.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.2.1...v24.3.0#files_bucket)
@@ -185,11 +157,8 @@
 ## v24.2.1 ([2021-11-19](https://github.com/cwtickle/danoniplus/releases/tag/v24.2.1))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.2.1/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.2.1...support/v24#files_bucket) 
 - ⭐ 歌詞表示、背景・マスクモーションについて多言語表示に対応 ( PR [#1157](https://github.com/cwtickle/danoniplus/pull/1157), [#1158](https://github.com/cwtickle/danoniplus/pull/1158) )
-    - Multi-language support for lyrics display, background and mask motion.
 - ⭐ コメント文の多言語表示に対応 ( PR [#1161](https://github.com/cwtickle/danoniplus/pull/1161) )
-    - Support for displaying comment text in multiple languages.
 - ⭐ playbackRate使用時に小数フレーム値が考慮されるよう変更 ( PR [#1159](https://github.com/cwtickle/danoniplus/pull/1159) )
-    - Changed so that fractional frame values are taken into account when using *playbackRate*.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.2.1)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.1.0...v24.2.1#files_bucket)
@@ -198,19 +167,12 @@
 ## v24.1.0 ([2021-11-10](https://github.com/cwtickle/danoniplus/releases/tag/v24.1.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.1.0/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.1.0...support/v24#files_bucket) 
 - 🛠️ 音楽ファイルが無いとき、Backボタンで復帰できるように変更 ( PR [#1151](https://github.com/cwtickle/danoniplus/pull/1151) )
-    - Changed so that the Back button can be used to return when there are no music files.
 - 🛠️ musicUrlが未指定で強制スタートした場合、nosound.mp3を見るように変更 ( PR [#1151](https://github.com/cwtickle/danoniplus/pull/1151) ) 
-    - Changed to look at *nosound.mp3* when *musicUrl* is unspecified and forced to start.
 - 🛠️ デフォルト音源利用時、無音であることをプレイ画面で表示するよう変更 ( PR [#1152](https://github.com/cwtickle/danoniplus/pull/1152) ) 
-    - Changed the play screen to indicate that it is silent when using the default sound source.
 - 🛠️ 判定キャラクタ位置（X座標）とコンボ位置の間を少し広げるよう変更 ( PR [#1153](https://github.com/cwtickle/danoniplus/pull/1153) ) 
-    - Changed to widen the space between the judgment character position (X coordinate) and the combo position.
 - 🛠️ 英語時の判定名を大文字のみから小文字混じりに変更 ( PR [#1153](https://github.com/cwtickle/danoniplus/pull/1153) ) 
-    - Changed English judgment names from uppercase only to mixed case.
 - 🛠️ 共通系部分のコード見直し ( PR [#1151](https://github.com/cwtickle/danoniplus/pull/1151), [#1154](https://github.com/cwtickle/danoniplus/pull/1154), [#1155](https://github.com/cwtickle/danoniplus/pull/1155) ) 
-    - Refactor the source code for common system parts.
 - 🐞**C)** musicUrlが未指定の場合にタイトル画面で止まることがある問題を修正 ( PR [#1151](https://github.com/cwtickle/danoniplus/pull/1151) ) <- :boom: [**v23.0.0**](Changelog-v23#v2300-2021-09-04)
-    - Fixed an issue where the game would stop at the title screen if the *musicUrl* was not specified.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.1.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.0.2...v24.1.0#files_bucket)
@@ -219,7 +181,6 @@
 ## v24.0.2 ([2021-10-30](https://github.com/cwtickle/danoniplus/releases/tag/v24.0.2))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.0.2/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.0.2...support/v24#files_bucket) 
 - 🐞**C)** Firefox時、警告ウィンドウの高さが最小化される問題を修正 ( PR [#1149](https://github.com/cwtickle/danoniplus/pull/1149) ) <- :boom: [**v24.0.0**](Changelog-v24#v2400-2021-10-24)
-    - Fixed an issue where the warning window height is minimized in Firefox.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.0.2)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.0.1...v24.0.2#files_bucket)
@@ -228,9 +189,7 @@
 ## v24.0.1 ([2021-10-27](https://github.com/cwtickle/danoniplus/releases/tag/v24.0.1))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.0.1/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.0.1...support/v24#files_bucket) 
 - 🛠️ 速度変化・色変化・矢印モーションデータのソート部分のコード見直し ( PR [#1147](https://github.com/cwtickle/danoniplus/pull/1147) )
-    - Refactor the source code for the sorting part of the speed change, color change, and arrow motion data.
 - 🐞**B)** Reverse時のarrowMotionDataが正しく反映されない問題を修正 ( PR [#1146](https://github.com/cwtickle/danoniplus/pull/1146) ) <- :boom: [**v23.4.1**](Changelog-v23#v2341-2021-10-04)
-    - Fixed an issue where *arrowMotionData* is not correctly reflected when reversing.
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.0.1)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.0.0...v24.0.1#files_bucket)
@@ -239,19 +198,12 @@
 ## v24.0.0 ([2021-10-24](https://github.com/cwtickle/danoniplus/releases/tag/v24.0.0))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.0.0/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.0.0...support/v24#files_bucket) 
 - ⭐ 各種メッセージの日本語・英語の切り替え機能を追加 ( PR [#1144](https://github.com/cwtickle/danoniplus/pull/1144) )
-    - Added the ability to switch between English and Japanese for various messages.
 - ⭐ プレイ画面の譜面名にシャッフル名称を追加 ( PR [#1141](https://github.com/cwtickle/danoniplus/pull/1141) )
-    - Added shuffle name to the name of the chart on the play screen.
 - ⭐ 他キー移動時でも該当の拡張スクロールがあれば設定を引き継ぐよう変更 ( PR [#1142](https://github.com/cwtickle/danoniplus/pull/1142) )
-    - Changed so that settings will be inherited even when moving to other keys if the corresponding expansion scroll is present.
 - ⭐ アシストプレイ時の設定名を変更できる機能を追加 ( PR [#1143](https://github.com/cwtickle/danoniplus/pull/1143) )
-    - Added the ability to change the name of the setting for assisted play.
 - 🛠️ 警告メッセージ枠の縦の長さについて、メッセージの折り返しに連動して決まるように変更 ( PR [#1144](https://github.com/cwtickle/danoniplus/pull/1144) )
-    - Changed the vertical length of the warning message frame to be determined in conjunction with the message wrapping.
 - 🛠️ 設定引き継ぎ関連のコードを一部見直し ( PR [#1142](https://github.com/cwtickle/danoniplus/pull/1142) )
-    - Refactor some source codes related to setting transfer.
 - 🛠️ 独自のラベルテキスト、オンマウステキストについて言語で振り分けできるよう変更 ( PR [#1144](https://github.com/cwtickle/danoniplus/pull/1144) )
-    - Changed to allow sorting of custom label text and on-mouse text by language. 
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.0.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v23.5.1...v24.0.0#files_bucket)
