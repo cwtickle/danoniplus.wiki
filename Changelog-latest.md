@@ -6,7 +6,7 @@
 | **v29** | [**v28 ->**](Changelog-v28)  
 (**🔖 [5 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av29)** )
 
-## v29.3.1 ([2022-12-09](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.1))
+## v29.3.1 ([2022-12-10](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.1))
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v29.3.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v29.3.1...master#files_bucket)
 - 🛠️ ヘルプのリンクを言語別に切替できるよう変更 ( PR [#1368](https://github.com/cwtickle/danoniplus/pull/1368) )
 - 🛠️ 不要引数削除、セミコロン抜け修正 ( PR [#1371](https://github.com/cwtickle/danoniplus/pull/1371) )
