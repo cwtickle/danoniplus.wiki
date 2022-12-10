@@ -1,73 +1,48 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/DeprecatedVersionBugs) | Japanese** 
+
 # 更新を終了したバージョンの不具合情報
 - 可能であれば、[アップグレードガイド](MigrationGuide)を参考にサポートバージョンへの更新を推奨しますが、  
 作品の変更状況によっては、それができない場合があります。  
 その場合でも対処ができるように、情報を記載しておきます。
-    - If possible, we recommend updating to the supported version with the help of [the upgrade guide](MigrationGuide), but this may not be possible depending on the status of changes in the work.
-We will include the information so that you can deal with the situation even in that case.
 - 更新終了時の最終バージョンでの不具合情報です。  
 それ以前のバージョンでは、別の不具合が残っている可能性があります。  
-    - This is information about defects in the last version at the end of the update.  
-Earlier versions may still have other defects.
 
 ## v26
 - Motionオプションを使用し、フリーズアローについてタイミングをずらして押したとき、そのズレの中にストップが含まれていると、処理が止まる可能性がある ⇒ ( [v29.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1366) )
-    - When using the Motion option and pressing a staggered timing for the freeze arrow, the process could stop if the displacement included a stop.
 
 ## v25
 - Motionオプションを使用し、フリーズアローについてタイミングをずらして押したとき、そのズレの中にストップが含まれていると、処理が止まる可能性がある ⇒ ( [v29.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1366) )
-    - When using the Motion option and pressing a staggered timing for the freeze arrow, the process could stop if the displacement included a stop.
 - 譜面データの値が極端に小さい場合、baseFrameの値がずれてしまう ⇒ ( [v28.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.6.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1348) )
-    - If the chart data value is extremely small, the baseFrame value will be out of sync.
 - フリーズアローを強制削除した場合の判定関数の引数が判定対象の差分フレーム数になっていない ⇒ ( [v28.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1343) )
-    - The argument of the judgment function for forcibly deleting freeze-arrows is not the number of difference frames to be judged.
 
 ## v23
 - Motionオプションを使用し、フリーズアローについてタイミングをずらして押したとき、そのズレの中にストップが含まれていると、処理が止まる可能性がある ⇒ ( [v29.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1366) )
-    - When using the Motion option and pressing a staggered timing for the freeze arrow, the process could stop if the displacement included a stop.
 - フリーズアローを強制削除した場合の判定関数の引数が判定対象の差分フレーム数になっていない ⇒ ( [v28.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1343) )
-    - The argument of the judgment function for forcibly deleting freeze-arrows is not the number of difference frames to be judged.
 - 重複するID名があり、デザインをカスタムjs側から変更することができない場合がある ⇒ ( [v27.8.1](https://github.com/cwtickle/danoniplus/releases/tag/v27.8.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1300) )
-    - Duplicate ID names may not be able to change the design from *the custom js* side.
 
 ## v22
 - フリーズアローを強制削除した場合の判定関数の引数が判定対象の差分フレーム数になっていない ⇒ ( [v28.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1343) )
-    - The argument of the judgment function for forcibly deleting freeze-arrows is not the number of difference frames to be judged.
 - 重複するID名があり、デザインをカスタムjs側から変更することができない場合がある ⇒ ( [v27.8.1](https://github.com/cwtickle/danoniplus/releases/tag/v27.8.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1300) )
-    - Duplicate ID names may not be able to change the design from *the custom js* side.
 - 9Akeyでキーパターン移動中に9Bkeyを通過すると9Akey(Pattern: 1)の配色がおかしくなる ⇒ ( [v24.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v24.5.1) ) ※実装方法が異なるため、同様の修正が困難
-    - When passing through *9Bkeys* while moving key pattern with *9Akeys*, the color scheme of *9Akeys (Pattern: 1)* becomes wrong.
 
 ## v21
 - フリーズアローを強制削除した場合の判定関数の引数が判定対象の差分フレーム数になっていない ⇒ ( [v28.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1343) )
-    - The argument of the judgment function for forcibly deleting freeze-arrows is not the number of difference frames to be judged.
 - 重複するID名があり、デザインをカスタムjs側から変更することができない場合がある ⇒ ( [v27.8.1](https://github.com/cwtickle/danoniplus/releases/tag/v27.8.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1300) )
-    - Duplicate ID names may not be able to change the design from *the custom js* side.
 
 ## v20
 - フリーズアローを強制削除した場合の判定関数の引数が判定対象の差分フレーム数になっていない ⇒ ( [v28.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1343) )
-    - The argument of the judgment function for forcibly deleting freeze-arrows is not the number of difference frames to be judged.
 - 重複するID名があり、デザインをカスタムjs側から変更することができない場合がある ⇒ ( [v27.8.1](https://github.com/cwtickle/danoniplus/releases/tag/v27.8.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1300) )
-    - Duplicate ID names may not be able to change the design from *the custom js* side.
 - Display画面から直接開始した場合、プレイ後キーコンフィグ画面に戻るとキーパターンがデータセーブ有効時、Selfにならない ⇒ ( [v23.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.5.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1136) )
-    - When starting directly from the *Display* screen, when returning to the *Key Configuration* screen after playing, the key pattern does not change to *Self* when data saving is enabled.
 - 矢印データが昇順で無いときに一部矢印が表示されないことがある ⇒ ( [v23.4.1](https://github.com/cwtickle/danoniplus/releases/tag/v23.4.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1134) )
-    - Some arrows may not be displayed when arrow data is not in ascending order.
 - Reverseのショートカットキー(Rキー)について、拡張スクロールがある場合でもバックグラウンドで動いてしまう ⇒ ( [v23.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v23.3.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1120) )
-    - Regarding the *reverse* shortcut key "R key", it works in the background even when there is extended scrolling.
 - Scroll無効時、Reverseの左キーとラベルボタンの一部が押せない ⇒ ( [v23.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v23.3.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1120) )
-    - When *Scroll* is disabled, the left key of *Reverse* and some of the label buttons cannot be pressed.
 - フリーズアローを押し直したとき終端の位置がずれる ⇒ ( [v23.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1110) )
-    - When the *freeze-arrow* is pressed again, the termination is misaligned.
 - フリーズアローを離したとき全体の位置がずれる ⇒ ( [v23.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1110) )
-    - When the *freeze-arrow* is released, the overall position shifts.
 - Motion: Boost, Brake時、早めにフリーズアローを押し始めると終端の位置がずれる ⇒ ( [v23.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1110) )
-    - When starting to press *freeze-arrow* early during *Boost* and *Brake*, the end position is shifted.
 - 遅めにフリーズアローを押し始めると、終端の直後に次のフリーズアローが存在する場合にのみ、最後まで押し切ってもイクナイ判定となってしまう ⇒ ( [v23.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1110) )
-    - If you start pressing *freeze-arrow* late, it will be judged *N.G.* even if you press all the way to the end, only if the next *freeze-arrow* exists immediately after the end.
 
 ## v19
 - フリーズアローを強制削除した場合の判定関数の引数が判定対象の差分フレーム数になっていない ⇒ ( [v28.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1343) )
-    - The argument of the judgment function for forcibly deleting freeze-arrows is not the number of difference frames to be judged.
 
 ## v18
 - フリーズアローを強制削除した場合の判定関数の引数が判定対象の差分フレーム数になっていない ⇒ ( [v28.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1343) )
