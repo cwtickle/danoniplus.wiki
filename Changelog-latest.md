@@ -10,7 +10,7 @@
 [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v29.3.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v29.3.1...master#files_bucket)
 - 🛠️ ヘルプのリンクを言語別に切替できるよう変更 ( PR [#1368](https://github.com/cwtickle/danoniplus/pull/1368) )
 - 🛠️ 不要引数削除、セミコロン抜け修正 ( PR [#1371](https://github.com/cwtickle/danoniplus/pull/1371) )
-- 🐞 **C)** 速度が激しく変化する場合にステップゾーン位置がずれることがある問題を修正 ( PR [#1372](https://github.com/cwtickle/danoniplus/pull/1372) ) <- :boom: **initial**
+- 🐞 **C)** 速度が激しく変化する場合にタイミングがステップゾーン位置からずれることがある問題を修正 ( PR [#1372](https://github.com/cwtickle/danoniplus/pull/1372) ) <- :boom: **initial**
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v29.3.1)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v29.3.0...v29.3.1#files_bucket)
