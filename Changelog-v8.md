@@ -15,6 +15,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v8.7.10)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v8.7.9...v8.7.10#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v8.7.10.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v8.7.10.tar.gz) )
+/ 🎣 [**v11.0.0**](./Changelog-v11#v1100-2019-12-14)
 
 ## v8.7.9 ([2019-11-11](https://github.com/cwtickle/danoniplus/releases/tag/v8.7.9))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v8.7.9/total)](https://github.com/cwtickle/danoniplus/archive/v8.7.9.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v8.7.9/support/v8?style=social)](https://github.com/cwtickle/danoniplus/compare/v8.7.9...support/v8#files_bucket) 
@@ -23,6 +24,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v8.7.9)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v8.7.7...v8.7.9#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v8.7.9.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v8.7.9.tar.gz) )
+/ 🎣 [**v10.1.1**](./Changelog-v10#v1011-2019-11-11)
 
 ## v8.7.7 ([2019-10-14](https://github.com/cwtickle/danoniplus/releases/tag/v8.7.7))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v8.7.7/total)](https://github.com/cwtickle/danoniplus/archive/v8.7.7.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v8.7.7/support/v8?style=social)](https://github.com/cwtickle/danoniplus/compare/v8.7.7...support/v8#files_bucket) 
@@ -31,6 +33,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v8.7.7)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v8.7.6...v8.7.7#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v8.7.7.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v8.7.7.tar.gz) )
+/ 🎣 [**v9.1.0**](./Changelog-v9#v910-2019-10-15)
 
 ## v8.7.6 ([2019-10-13](https://github.com/cwtickle/danoniplus/releases/tag/v8.7.6))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v8.7.6/total)](https://github.com/cwtickle/danoniplus/archive/v8.7.6.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v8.7.6/support/v8?style=social)](https://github.com/cwtickle/danoniplus/compare/v8.7.6...support/v8#files_bucket) 
@@ -40,6 +43,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v8.7.6)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v8.7.4...v8.7.6#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v8.7.6.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v8.7.6.tar.gz) )
+/ 🎣 [**v9.0.3**](./Changelog-v9#v903-2019-10-13)
 
 ## v8.7.4 ([2019-10-12](https://github.com/cwtickle/danoniplus/releases/tag/v8.7.4))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v8.7.4/total)](https://github.com/cwtickle/danoniplus/archive/v8.7.4.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v8.7.4/support/v8?style=social)](https://github.com/cwtickle/danoniplus/compare/v8.7.4...support/v8#files_bucket) 
@@ -48,6 +52,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v8.7.4)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v8.7.3...v8.7.4#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v8.7.4.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v8.7.4.tar.gz) )
+/ 🎣 [**v9.0.1**](./Changelog-v9#v901-2019-10-12)
 
 ----
 
