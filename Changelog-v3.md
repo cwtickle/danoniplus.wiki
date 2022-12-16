@@ -13,6 +13,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v3.13.9)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v3.13.5...v3.13.9#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v3.13.9.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v3.13.9.tar.gz) )
+/ 🎣 [**v5.6.6**](./Changelog-v5#v566-2019-05-31)
 
 ## v3.13.5 ([2019-05-26](https://github.com/cwtickle/danoniplus/releases/tag/v3.13.5))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v3.13.5/total)](https://github.com/cwtickle/danoniplus/archive/v3.13.5.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v3.13.5/support/v3?style=social)](https://github.com/cwtickle/danoniplus/compare/v3.13.5...support/v3#files_bucket)
@@ -21,6 +22,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v3.13.5)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v3.13.4...v3.13.5#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v3.13.5.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v3.13.5.tar.gz) )
+/ 🎣 [**v5.2.2**](./Changelog-v5#v522-2019-05-26)
 
 ## v3.13.4 ([2019-05-21](https://github.com/cwtickle/danoniplus/releases/tag/v3.13.4))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v3.13.4/total)](https://github.com/cwtickle/danoniplus/archive/v3.13.4.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v3.13.4/support/v3?style=social)](https://github.com/cwtickle/danoniplus/compare/v3.13.4...support/v3#files_bucket)
@@ -29,6 +31,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v3.13.4)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v3.13.3...v3.13.4#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v3.13.4.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v3.13.4.tar.gz) )
+/ 🎣 [**v5.2.1**](./Changelog-v5#v521-2019-05-21)
 
 ## v3.13.3 ([2019-05-11](https://github.com/cwtickle/danoniplus/releases/tag/v3.13.3))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v3.13.3/total)](https://github.com/cwtickle/danoniplus/archive/v3.13.3.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v3.13.3/support/v3?style=social)](https://github.com/cwtickle/danoniplus/compare/v3.13.3...support/v3#files_bucket)
@@ -37,6 +40,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v3.13.3)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v3.13.2...v3.13.3#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v3.13.3.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v3.13.3.tar.gz) )
+/ 🎣 [**v4.8.1**](./Changelog-v4#v481-2019-05-11)
 
 ## v3.13.2 ([2019-04-27](https://github.com/cwtickle/danoniplus/releases/tag/v3.13.2))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v3.13.2/total)](https://github.com/cwtickle/danoniplus/archive/v3.13.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v3.13.2/support/v3?style=social)](https://github.com/cwtickle/danoniplus/compare/v3.13.2...support/v3#files_bucket)
@@ -46,6 +50,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v3.13.2)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v3.13.1...v3.13.2#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v3.13.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v3.13.2.tar.gz) )
+/ 🎣 [**v4.0.1**](./Changelog-v4#v401-2019-04-27)
 
 ----
 

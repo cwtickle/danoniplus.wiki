@@ -13,10 +13,12 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v2.9.11)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v2.9.7...v2.9.11#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v2.9.11.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v2.9.11.tar.gz) )
+/ 🎣 [**v5.6.6**](./Changelog-v5#v566-2019-05-31)
 
 ## v2.9.7 ([2019-05-21](https://github.com/cwtickle/danoniplus/releases/tag/v2.9.7))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v2.9.7/total)](https://github.com/cwtickle/danoniplus/archive/v2.9.7.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v2.9.7/support/v2?style=social)](https://github.com/cwtickle/danoniplus/compare/v2.9.7...support/v2#files_bucket)
 - 🐞 back_dataのフレーム数が小さすぎる場合に画面が止まる問題を修正 ( PR [#305](https://github.com/cwtickle/danoniplus/pull/305) ) <- :boom: [**v2.4.0**](Changelog-v2#v240-2019-02-08) 
+/ 🎣 [**v5.2.1**](./Changelog-v5#v521-2019-05-21)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v2.9.7)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v2.9.6...v2.9.7#files_bucket)
@@ -29,6 +31,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v2.9.6)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v2.9.5...v2.9.6#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v2.9.6.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v2.9.6.tar.gz) )
+/ 🎣 [**v4.8.1**](./Changelog-v4#v481-2019-05-11)
 
 ## v2.9.5 ([2019-04-27](https://github.com/cwtickle/danoniplus/releases/tag/v2.9.5))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v2.9.5/total)](https://github.com/cwtickle/danoniplus/archive/v2.9.5.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v2.9.5/support/v2?style=social)](https://github.com/cwtickle/danoniplus/compare/v2.9.5...support/v2#files_bucket)
@@ -38,6 +41,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v2.9.5)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v2.9.4...v2.9.5#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v2.9.5.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v2.9.5.tar.gz) )
+/ 🎣 [**v4.0.1**](./Changelog-v4#v401-2019-04-27)
 
 ## v2.9.4 ([2019-04-21](https://github.com/cwtickle/danoniplus/releases/tag/v2.9.4))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v2.9.4/total)](https://github.com/cwtickle/danoniplus/archive/v2.9.4.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v2.9.4/support/v2?style=social)](https://github.com/cwtickle/danoniplus/compare/v2.9.4...support/v2#files_bucket)
@@ -47,6 +51,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v2.9.4)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v2.9.3...v2.9.4#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v2.9.4.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v2.9.4.tar.gz) )
+/ 🎣 [**v3.11.1**](./Changelog-v3#v3111-2019-04-17)
 
 ----
 
