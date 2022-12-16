@@ -17,12 +17,12 @@
 
 ## v2.9.7 ([2019-05-21](https://github.com/cwtickle/danoniplus/releases/tag/v2.9.7))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v2.9.7/total)](https://github.com/cwtickle/danoniplus/archive/v2.9.7.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v2.9.7/support/v2?style=social)](https://github.com/cwtickle/danoniplus/compare/v2.9.7...support/v2#files_bucket)
-- 🐞 back_dataのフレーム数が小さすぎる場合に画面が止まる問題を修正 ( PR [#305](https://github.com/cwtickle/danoniplus/pull/305) ) <- :boom: [**v2.4.0**](Changelog-v2#v240-2019-02-08) 
-/ 🎣 [**v5.2.1**](./Changelog-v5#v521-2019-05-21)
+- 🐞 back_dataのフレーム数が小さすぎる場合に画面が止まる問題を修正 ( PR [#305](https://github.com/cwtickle/danoniplus/pull/305) ) <- :boom: [**v2.4.0**](Changelog-v2#v240-2019-02-08)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v2.9.7)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v2.9.6...v2.9.7#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v2.9.7.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v2.9.7.tar.gz) )
+/ 🎣 [**v5.2.1**](./Changelog-v5#v521-2019-05-21)
 
 ## v2.9.6 ([2019-05-11](https://github.com/cwtickle/danoniplus/releases/tag/v2.9.6))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v2.9.6/total)](https://github.com/cwtickle/danoniplus/archive/v2.9.6.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v2.9.6/support/v2?style=social)](https://github.com/cwtickle/danoniplus/compare/v2.9.6...support/v2#files_bucket)
