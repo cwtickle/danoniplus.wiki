@@ -8,7 +8,7 @@
 
 ## v28.6.3 ([2022-12-10](https://github.com/cwtickle/danoniplus/releases/tag/v28.6.3))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v28.6.3/total)](https://github.com/cwtickle/danoniplus/archive/v28.6.3.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.6.3/support/v28?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.6.3...support/v28#files_bucket)
-- 🐞 **C)** 速度が激しく変化する場合にタイミングがステップゾーン位置からずれることがある問題を修正 ( PR [#1372](https://github.com/cwtickle/danoniplus/pull/1372) ) <- :boom: **initial**
+- 🐞 **B)** 速度が激しく変化する場合にタイミングがステップゾーン位置からずれることがある問題を修正 ( PR [#1372](https://github.com/cwtickle/danoniplus/pull/1372) ) <- :boom: **initial**
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v28.6.3)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v28.6.2...v28.6.3#files_bucket)
