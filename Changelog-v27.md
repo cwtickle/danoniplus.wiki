@@ -89,7 +89,7 @@
 
 ## v27.5.1 ([2022-05-22](https://github.com/cwtickle/danoniplus/releases/tag/v27.5.1))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v27.5.1/total)](https://github.com/cwtickle/danoniplus/archive/v27.5.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v27.5.1/support/v27?style=social)](https://github.com/cwtickle/danoniplus/compare/v27.5.1...support/v27#files_bucket) 
-- 🐞 **B)** フォルダ名に半角スペースや全角文字が含まれている場合に起動できないことがある問題を修正 ( PR [#1289](https://github.com/cwtickle/danoniplus/pull/1289) ) <- :boom: [**v27.3.1**](Changelog-v27#v2731-2022-04-10)
+- 🐞 **B)** フォルダ名に半角スペースや全角文字が含まれている場合に起動できないことがある問題を修正 ( PR [#1289](https://github.com/cwtickle/danoniplus/pull/1289), Gitter [2022-05-22](https://gitter.im/danonicw/community?at=628912bcdb6f627d25931313) ) <- :boom: [**v27.3.1**](Changelog-v27#v2731-2022-04-10)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v27.5.1)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v27.5.0...v27.5.1#files_bucket)
