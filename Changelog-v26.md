@@ -145,7 +145,7 @@
 
 ## v26.1.1 ([2022-02-10](https://github.com/cwtickle/danoniplus/releases/tag/v26.1.1))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v26.1.1/total)](https://github.com/cwtickle/danoniplus/archive/v26.1.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v26.1.1/support/v26?style=social)](https://github.com/cwtickle/danoniplus/compare/v26.1.1...support/v26#files_bucket) 
-- 🐞**C)** 推定Adjの計算式を修正 ( PR [#1226](https://github.com/cwtickle/danoniplus/pull/1226) ) <- :boom: [**v26.1.0**](Changelog-v26#v2610-2022-02-05)
+- 🐞**C)** 推定Adjの計算式を修正 ( PR [#1226](https://github.com/cwtickle/danoniplus/pull/1226), Gitter [2022-02-09](https://gitter.im/danonicw/community?at=6203b7a1708e9c3dd76da0d5) ) <- :boom: [**v26.1.0**](Changelog-v26#v2610-2022-02-05)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v26.1.1)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v26.1.0...v26.1.1#files_bucket)
