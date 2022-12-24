@@ -1,10 +1,27 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/Changelog-v19) | Japanese** 
 
-⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
-( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
-
 [**<- v20**](Changelog-v20) | **v19** | [**v18** ->](Changelog-v18)  
 (**🔖 [22 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av19)** )
+
+## 🔃 Files changed (v19)
+
+|Directory|FileName||Last Updated|
+|----|----|----|----|
+|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v19.5.17/danoni_main.js)|**v19.5.17**|
+|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v19.5.10/danoni_constants.js)|[v19.5.10](Changelog-v19#v19510-2021-09-24)|
+
+<details>
+<summary>Changed file list before v18</summary>
+
+|Directory|FileName||Last Updated|
+|----|----|----|----|
+|/js/lib|danoni_localbinary.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v15.1.0/danoni_localbinary.js)|[v15.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.0)|
+|/img|aaShadow.svg<br>arrow.svg<br>arrowShadow.svg<br>borderline.svg<br>c.svg<br>cursor.svg<br>giko.svg<br>iyo.svg<br>monar.svg<br>morara.svg<br>onigiri.svg|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v15.1.0/img.zip)|[v15.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.0)|
+
+</details>
+
+⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
+( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
 ## [Warning] 更新終了後の不具合情報
 - [更新を終了したバージョンの不具合情報#v19](DeprecatedVersionBugs#v19) を参照
