@@ -1,10 +1,29 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/Changelog-latest) | Japanese** 
 
-⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
-( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
-
 | **v29** | [**v28 ->**](Changelog-v28)  
 (**🔖 [6 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av29)** )
+
+## 🔃 Files changed (v29)
+
+|Directory|FileName||Last Updated|
+|----|----|----|----|
+|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v29.3.2/danoni_main.js)|**v29.3.2**|
+|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v29.3.1/danoni_constants.js)|[v29.3.1](Changelog-latest#v2931-2022-12-10)|
+
+<details>
+<summary>Changed file list before v28</summary>
+
+|Directory|FileName||Last Updated|
+|----|----|----|----|
+|/js/lib|danoni_localbinary.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v15.1.0/danoni_localbinary.js)|[v15.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.0)|
+|/css|danoni_main.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v28.3.1/danoni_main.css)|[v28.3.1](Changelog-v28#v2831-2022-10-16)|
+|/img|aaShadow.svg<br>arrow.svg<br>arrowShadow.svg<br>borderline.svg<br>c.svg<br>cursor.svg<br>giko.svg<br>iyo.svg<br>monar.svg<br>morara.svg<br>onigiri.svg|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v15.1.0/img.zip)|[v15.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.0)|
+|/skin|danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v21.4.2/danoni_skin_default.css)<br>[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v21.4.2/danoni_skin_light.css)<br>[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v21.4.2/danoni_skin_skyblue.css)|[v21.4.2](Changelog-v21#v2142-2021-04-07)|
+
+</details>
+
+⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
+( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
 ## v29.3.2 ([2022-12-21](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.2))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v29.3.2/total)](https://github.com/cwtickle/danoniplus/archive/v29.3.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v29.3.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v29.3.2...master#files_bucket)
