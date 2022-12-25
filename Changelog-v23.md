@@ -145,7 +145,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v23.2.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v23.1.1...v23.2.0#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v23.2.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v23.2.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v23.2.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v23.2.0/js/lib/danoni_constants.js)<br>❤️ aconite, izkdic, apoi, FUJI, ぷろろーぐ, すずめ (@suzme)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v23.2.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v23.2.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v23.2.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v23.2.0/js/lib/danoni_constants.js)<br>❤️ aconite, izkdic, apoi, FUJI, ぷろろーぐ (@prlg25), すずめ (@suzme)
 
 <img src="./wiki/changelog/v23_0004.png" alt="v23_0004" width="80%">
 
