@@ -74,7 +74,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v28.5.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v28.4.0...v28.5.0#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.5.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.5.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v28.5.0/js/danoni_main.js)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.5.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.5.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v28.5.0/js/danoni_main.js)<br>❤️ goe (@goe0)
 
 ## v28.4.0 ([2022-10-20](https://github.com/cwtickle/danoniplus/releases/tag/v28.4.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v28.4.0/total)](https://github.com/cwtickle/danoniplus/archive/v28.4.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v28.4.0/support/v28?style=social)](https://github.com/cwtickle/danoniplus/compare/v28.4.0...support/v28#files_bucket)
