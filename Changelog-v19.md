@@ -198,7 +198,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v19.5.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.4.1...v19.5.0#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.5.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v19.5.0/js/lib/danoni_constants.js)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.5.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.5.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v19.5.0/js/lib/danoni_constants.js)<br>❤️ apoi, aconite
 
 <img src="./wiki/changelog/v19_0001.png" alt="v19_0001" width="90%">
 
@@ -210,7 +210,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v19.4.1)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.3.0...v19.4.1#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.4.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.4.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.4.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v19.4.1/js/lib/danoni_constants.js)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.4.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.4.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.4.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v19.4.1/js/lib/danoni_constants.js)<br>❤️ apoi, izkdic
 
 <img src="./wiki/changelog/v19_0002.png" alt="v19_0002" width="80%">
 
@@ -240,7 +240,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v19.2.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.1.0...v19.2.0#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.2.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.2.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.2.0/js/danoni_main.js)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.2.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.2.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.2.0/js/danoni_main.js)<br>❤️ izkdic
 
 <img src="./wiki/changelog/v19_0005.png" alt="v19_0005" width="60%">
 
@@ -250,7 +250,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v19.1.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v19.0.0...v19.1.0#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.1.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.1.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.1.0/js/danoni_main.js)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.1.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v19.1.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v19.1.0/js/danoni_main.js)<br>❤️ MFV2 (@MFV2)
 
 ```javascript
 // カスタムゲージ設定(デフォルト)

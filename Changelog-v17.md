@@ -89,7 +89,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v17.5.1)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v17.5.0...v17.5.1#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.5.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.5.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v17.5.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v17.5.1/js/lib/danoni_constants.js)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.5.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.5.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v17.5.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v17.5.1/js/lib/danoni_constants.js)<br>❤️ izkdic
 
 ## v17.5.0 ([2020-10-17](https://github.com/cwtickle/danoniplus/releases/tag/v17.5.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v17.5.0/total)](https://github.com/cwtickle/danoniplus/archive/v17.5.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v17.5.0/support/v17?style=social)](https://github.com/cwtickle/danoniplus/compare/v17.5.0...support/v17#files_bucket) 
@@ -126,7 +126,7 @@ g_cxtAddFunc.btnStart = _ => {
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v17.4.2)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v17.4.0...v17.4.2#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.4.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.4.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v17.4.2/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v17.4.2/js/lib/danoni_constants.js)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.4.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.4.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v17.4.2/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v17.4.2/js/lib/danoni_constants.js)<br>❤️ apoi, izkdic
 
 ## v17.4.0 ([2020-10-09](https://github.com/cwtickle/danoniplus/releases/tag/v17.4.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v17.4.0/total)](https://github.com/cwtickle/danoniplus/archive/v17.4.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v17.4.0/support/v17?style=social)](https://github.com/cwtickle/danoniplus/compare/v17.4.0...support/v17#files_bucket) 
@@ -137,7 +137,7 @@ g_cxtAddFunc.btnStart = _ => {
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v17.4.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v17.3.0...v17.4.0#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.4.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.4.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v17.4.0/js/danoni_main.js)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.4.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.4.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v17.4.0/js/danoni_main.js)<br>❤️ goe (@goe0)
 
 ## v17.3.0 ([2020-10-08](https://github.com/cwtickle/danoniplus/releases/tag/v17.3.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v17.3.0/total)](https://github.com/cwtickle/danoniplus/archive/v17.3.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v17.3.0/support/v17?style=social)](https://github.com/cwtickle/danoniplus/compare/v17.3.0...support/v17#files_bucket) 
@@ -167,7 +167,7 @@ g_cxtAddFunc.btnStart = _ => {
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v17.1.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v17.0.1...v17.1.0#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.1.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.1.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v17.1.0/js/danoni_main.js)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.1.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.1.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v17.1.0/js/danoni_main.js)<br>❤️ goe (@goe0), ショウタ
 
 ```javascript
 g_btnDeleteFlg.btnStart = true;  // g_btnDeleteFlg.(ボタンID) = true でボタンIDが行っている処理をやめる

@@ -135,7 +135,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v6.5.1)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v6.5.0...v6.5.1#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v6.5.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v7.9.13.tar.gz) )
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v6.5.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v7.9.13.tar.gz) )<br>❤️ izkdic
 
 ## v6.5.0 ([2019-06-30](https://github.com/cwtickle/danoniplus/releases/tag/v6.5.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v6.5.0/total)](https://github.com/cwtickle/danoniplus/archive/v6.5.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v6.5.0/support/v6?style=social)](https://github.com/cwtickle/danoniplus/compare/v6.5.0...support/v6#files_bucket) 
@@ -163,7 +163,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v6.3.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v6.2.1...v6.3.0#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v6.3.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v6.3.0.tar.gz) )
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v6.3.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v6.3.0.tar.gz) )<br>❤️ izkdic
 
 ## v6.2.1 ([2019-06-26](https://github.com/cwtickle/danoniplus/releases/tag/v6.2.1))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v6.2.1/total)](https://github.com/cwtickle/danoniplus/archive/v6.2.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v6.2.1/support/v6?style=social)](https://github.com/cwtickle/danoniplus/compare/v6.2.1...support/v6#files_bucket) 
@@ -172,7 +172,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v6.2.1)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v6.2.0...v6.2.1#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v6.2.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v6.2.1.tar.gz) )
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v6.2.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v6.2.1.tar.gz) )<br>❤️ izkdic
 
 ## v6.2.0 ([2019-06-23](https://github.com/cwtickle/danoniplus/releases/tag/v6.2.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v6.2.0/total)](https://github.com/cwtickle/danoniplus/archive/v6.2.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v6.2.0/support/v6?style=social)](https://github.com/cwtickle/danoniplus/compare/v6.2.0...support/v6#files_bucket) 
@@ -181,7 +181,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v6.2.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v6.1.0...v6.2.0#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v6.2.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v6.2.0.tar.gz) )
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v6.2.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v6.2.0.tar.gz) )<br>❤️ すずめ (@suzme)
 
 ## v6.1.0 ([2019-06-22](https://github.com/cwtickle/danoniplus/releases/tag/v6.1.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v6.1.0/total)](https://github.com/cwtickle/danoniplus/archive/v6.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v6.1.0/support/v6?style=social)](https://github.com/cwtickle/danoniplus/compare/v6.1.0...support/v6#files_bucket) 
