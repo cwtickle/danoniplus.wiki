@@ -1,3 +1,5 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/AccessMap) | Japanese** 
+
 # 用途別アクセスマップ
 
 ## Dancing☆Onigiriを遊ぶ
