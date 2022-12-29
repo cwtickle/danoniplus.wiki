@@ -1,13 +1,13 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/Changelog-latest) | Japanese** 
 
 | **v29** | [**v28 ->**](Changelog-v28)  
-(**🔖 [6 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av29)** )
+(**🔖 [7 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av29)** )
 
 ## 🔃 Files changed (v29)
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v29.3.2/danoni_main.js)|**v29.3.2**|
+|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v29.3.3/danoni_main.js)|**v29.3.3**|
 |/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v29.3.1/danoni_constants.js)|[v29.3.1](Changelog-latest#v2931-2022-12-10)|
 
 <details>
@@ -24,6 +24,15 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v29.3.3 ([2022-12-30](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.3))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v29.3.3/total)](https://github.com/cwtickle/danoniplus/archive/v29.3.3.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v29.3.3/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v29.3.3...master#files_bucket)
+- 🐞 **B)** フリーズアローの始点判定が有効で遅ショボーンを出したときに二重判定することがある問題を修正 ( PR [#1376](https://github.com/cwtickle/danoniplus/pull/1376), Discord [2022-12-30](https://discord.com/channels/698460971231870977/944491021918683196/1058056741142671441) ) <- :boom: [**v29.0.1**](Changelog-latest#v2901-2022-11-05)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v29.3.3)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v29.3.2...v29.3.3#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v29.3.3.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v29.3.3.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v29.3.3/js/danoni_main.js)<br>❤️ MFV2 (@MFV2), すずめ (@suzme), SKB (@superkuppabros)
+
 
 ## v29.3.2 ([2022-12-21](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.2))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v29.3.2/total)](https://github.com/cwtickle/danoniplus/archive/v29.3.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v29.3.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v29.3.2...master#files_bucket)
