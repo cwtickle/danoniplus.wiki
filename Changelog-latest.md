@@ -27,7 +27,7 @@
 
 ## v29.3.3 ([2022-12-30](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.3))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v29.3.3/total)](https://github.com/cwtickle/danoniplus/archive/v29.3.3.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v29.3.3/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v29.3.3...master#files_bucket)
-- 🐞 **B)** Fixed an issue where the starting point judgment of Freeze Arrow was sometimes double judged when the starting point judgment was valid and a late Bad was issued. ( PR [#1376](https://github.com/cwtickle/danoniplus/pull/1376), Discord [2022-12-30](https://discord.com/channels/698460971231870977/944491021918683196/1058056741142671441) ) <- :boom: [**v29.0.1**](Changelog-latest#v2901-2022-11-05)
+- 🐞 **B)** フリーズアローの始点判定が有効で遅ショボーンを出したときに二重判定することがある問題を修正 ( PR [#1376](https://github.com/cwtickle/danoniplus/pull/1376), Discord [2022-12-30](https://discord.com/channels/698460971231870977/944491021918683196/1058056741142671441) ) <- :boom: [**v29.0.1**](Changelog-latest#v2901-2022-11-05)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v29.3.3)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v29.3.2...v29.3.3#files_bucket)
