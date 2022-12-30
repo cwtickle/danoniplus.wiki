@@ -191,6 +191,6 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v26.0.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v25.5.2...v26.0.0#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v26.0.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v26.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v26.0.0/js/danoni_main.js)<br>❤️ eintritt (decresc.)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v26.0.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v26.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v26.0.0/js/danoni_main.js)<br>❤️ eintritt. (decresc.)
 
 [**<- v27**](Changelog-v27) | **v26** | [**v25 ->**](Changelog-v25)  

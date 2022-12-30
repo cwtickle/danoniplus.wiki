@@ -291,7 +291,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v9.0.1)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v9.0.0...v9.0.1#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v9.0.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v9.0.1.tar.gz) )<br>❤️ eintritt (decresc.)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v9.0.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v9.0.1.tar.gz) )<br>❤️ eintritt. (decresc.)
 
 ## v9.0.0 ([2019-10-08](https://github.com/cwtickle/danoniplus/releases/tag/v9.0.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v9.0.0/total)](https://github.com/cwtickle/danoniplus/archive/v9.0.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v9.0.0/support/v9?style=social)](https://github.com/cwtickle/danoniplus/compare/v9.0.0...support/v9#files_bucket)
