@@ -31,7 +31,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v29.3.3)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v29.3.2...v29.3.3#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v29.3.3.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v29.3.3.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v29.3.3/js/danoni_main.js)<br>❤️ MFV2 (@Meintritt.め (@suzme), SKB (@superkuppabros)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v29.3.3.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v29.3.3.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v29.3.3/js/danoni_main.js)<br>❤️ MFV2 (@MFV2), すずめ (@suzme), SKB (@superkuppabros)
 
 
 ## v29.3.2 ([2022-12-21](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.2))
