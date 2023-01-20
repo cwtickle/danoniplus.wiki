@@ -1,14 +1,14 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/Changelog-v24) | Japanese** 
 
 [**<- v25**](Changelog-v25) | **v24** | [**v23 ->**](Changelog-v23)  
-(**🔖 [23 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av24)** )
+(**🔖 [24 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av24)** )
 
 ## 🔃 Files changed (v24)
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v24.6.13/danoni_main.js)|**v24.6.13**|
-|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v24.6.13/danoni_constants.js)|**v24.6.13**|
+|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v24.6.14/danoni_main.js)|**v24.6.14**|
+|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v24.6.14/danoni_constants.js)|**v24.6.14**|
 
 <details>
 <summary>Changed file list before v23</summary>
@@ -24,6 +24,15 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v24.6.14 ([2023-01-20](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.14))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v24.6.14/total)](https://github.com/cwtickle/danoniplus/archive/v24.6.14.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.6.14/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.6.14...support/v24#files_bucket) 
+- 🐞 **C)** カスタムキー定義におけるdivXの第2要素がposX末尾要素の最大値で無い場合、キーコンフィグ保存後にステップゾーン（下段）がずれる問題を修正 ( PR [#1385](https://github.com/cwtickle/danoniplus/pull/1385) ) <- :boom: **initial**
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.6.14)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.6.13...v24.6.14#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v24.6.14.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v24.6.14.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v24.6.14/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v24.6.14/js/lib/danoni_constants.js)
+/ 🎣 [**v29.3.5**](./Changelog-latest#v2935-2023-01-20)
 
 ## v24.6.13 ([2023-01-07](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.13))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v24.6.13/total)](https://github.com/cwtickle/danoniplus/archive/v24.6.13.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.6.13/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.6.13...support/v24#files_bucket) 
