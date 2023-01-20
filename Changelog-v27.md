@@ -1,14 +1,14 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/Changelog-v27) | Japanese** 
 
 [**<- v28**](Changelog-v28) | **v27** | [**v26 ->**](Changelog-v26)  
-(**🔖 [16 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av27)** )
+(**🔖 [17 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av27)** )
 
 ## 🔃 Files changed (v27)
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v27.8.6/danoni_main.js)|**v27.8.6**|
-|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v27.8.6/danoni_constants.js)|**v27.8.6**|
+|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v27.8.7/danoni_main.js)|**v27.8.7**|
+|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v27.8.7/danoni_constants.js)|**v27.8.7**|
 |/css|danoni_main.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v27.2.0/danoni_main.css)|[v27.2.0](Changelog-v27#v2720-2022-03-27)|
 
 <details>
@@ -24,6 +24,15 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v27.8.7 ([2023-01-20](https://github.com/cwtickle/danoniplus/releases/tag/v27.8.7))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v27.8.7/total)](https://github.com/cwtickle/danoniplus/archive/v27.8.7.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v27.8.7/support/v27?style=social)](https://github.com/cwtickle/danoniplus/compare/v27.8.7...support/v27#files_bucket) 
+- 🐞 **C)** カスタムキー定義におけるdivXの第2要素がposX末尾要素の最大値で無い場合、キーコンフィグ保存後にステップゾーン（下段）がずれる問題を修正 ( PR [#1385](https://github.com/cwtickle/danoniplus/pull/1385) ) <- :boom: **initial**
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v27.8.7)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v27.8.6...v27.8.7#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v27.8.7.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v27.8.7.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v27.8.7/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v27.8.7/js/lib/danoni_constants.js)
+/ 🎣 [**v29.3.5**](./Changelog-latest#v2935-2023-01-20)
 
 ## v27.8.6 ([2023-01-07](https://github.com/cwtickle/danoniplus/releases/tag/v27.8.6))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v27.8.6/total)](https://github.com/cwtickle/danoniplus/archive/v27.8.6.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v27.8.6/support/v27?style=social)](https://github.com/cwtickle/danoniplus/compare/v27.8.6...support/v27#files_bucket) 
