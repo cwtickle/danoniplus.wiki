@@ -9,9 +9,10 @@
 - 途中終了時でもクリア判定を行うよう変更
 - 楽曲クレジット、制作者クレジット表示の多言語対応
 - ショボーンに対してFast/Slow表示するよう変更
+- 拡張スクロール設定に「Reverse」を追加するとReverse設定を無効化するよう変更
 
 ### 💡 Feature Updates
-- [v29.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.0) / [v29.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v29.2.0) / [**v29.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v29.1.0) / [**v29.0.1**](https://github.com/cwtickle/danoniplus/releases/tag/v29.0.1)
+- [v29.4.1](https://github.com/cwtickle/danoniplus/releases/tag/v29.4.1) / [v29.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.0) / [v29.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v29.2.0) / [**v29.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v29.1.0) / [**v29.0.1**](https://github.com/cwtickle/danoniplus/releases/tag/v29.0.1)
 
 ### 📔 Documentation
 - [判定仕様](AboutJudgment)
