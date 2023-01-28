@@ -27,7 +27,7 @@
 
 ## v29.4.1 ([2023-01-28](https://github.com/cwtickle/danoniplus/releases/tag/v29.4.1))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v29.4.1/total)](https://github.com/cwtickle/danoniplus/archive/v29.4.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v29.4.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v29.4.1...master#files_bucket)
-- ⭐ 拡張スクロール設定に「Reverse」を追加するとReverse設定を無効化するよう変更 ( PR [#1388](https://github.com/cwtickle/danoniplus/pull/1388) )
+- ⭐ 拡張スクロール設定に「Reverse」を追加すると既存のReverse設定を無効化するよう変更 ( PR [#1388](https://github.com/cwtickle/danoniplus/pull/1388) )
 - 🛠️ ファイル読込で404エラー時に実際の絶対パスを表示するよう変更 ( PR [#1387](https://github.com/cwtickle/danoniplus/pull/1387) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v29.4.1)
