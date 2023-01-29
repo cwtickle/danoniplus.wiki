@@ -275,6 +275,7 @@
 - setSetting (_scrollNum, _settingName, _unitName)
 - makeDisabledLabel (_id, _heightPos, _defaultStr)
 - getKeyReverse (_localStorage, _extraKeyName)
+- setReverseDefault ()
 - **getKeyCtrl** (_localStorage, _extraKeyName)
 - makeSettingLblCssButton (_id, _name, _heightPos, _func, { x, y, w, h, siz, cxtFunc, ...rest })
 - makeDifLblCssButton (_id, _name, _heightPos, _func, { x, w, btnStyle })
