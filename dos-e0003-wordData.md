@@ -2,6 +2,11 @@
 
 [← 譜面エフェクト仕様に戻る](dos_effect)
 ## 歌詞表示 ( word_data )
+### 概要
+- ステップゾーンの上下に表示するテキスト（歌詞など）を設定します。
+
+<img src="https://user-images.githubusercontent.com/44026291/216037271-3668db67-3f62-4bd7-b297-a78bd39c5797.png" width="70%">
+
 ### 使い方
 ```
 |word_data=
