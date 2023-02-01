@@ -2,6 +2,11 @@
 
 [← 譜面エフェクト仕様に戻る](dos_effect)
 ## 色変化 ( acolor_data, color_data )
+### 概要
+- 画面上に表示する矢印・フリーズアローを色変化するタイミングと、変更先の色を設定します。
+
+<img src="https://user-images.githubusercontent.com/44026291/216042700-40f2361d-615f-4e10-8585-66396267d384.png" width="40%">
+
 ### 使い方
 ```
 |color_data=202,20,0xffffff,204,21,0xcccccc,206,23,0xccccff,1283,23,0xaa99ff|
