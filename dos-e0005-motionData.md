@@ -3,6 +3,11 @@
 [← 譜面エフェクト仕様に戻る](dos_effect)
 
 ## 矢印・フリーズアローモーション ( arrowMotion_data, frzMotion_data )
+### 概要
+- 矢印・フリーズアローに付加するアニメーションの設定を行います。
+
+<img src="https://user-images.githubusercontent.com/44026291/216049362-1b3c5004-c803-477f-bc03-44f75d78c096.png" width="25%">
+
 ### 使い方
 ```
 |arrowMotion_data=
