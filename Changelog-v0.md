@@ -106,6 +106,7 @@
 / 📃 [**Main source**](https://github.com/cwtickle/danoniplus/raw/2f6a0c465d262330886e79fac4b777e5e86dc7a9/js/danoni_main.js)
 
 ## v0.63.x (2018-11-13)
+- ⭐️ Readyモーションの実装
 - 🐞 フェードイン時の環境ズレを部分的に解消
 - 🐞 色変化＆キーパターンの組み合わせで色変化（矢印）の対象が異なる問題を修正
 
