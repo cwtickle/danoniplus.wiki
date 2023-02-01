@@ -42,6 +42,8 @@
 |
 ```
 
+<img src="https://user-images.githubusercontent.com/44026291/216012450-d4f35d03-4ee5-4e52-a83c-5d8e97ea0ebf.png" width="60%">
+
 ### データ名の種類
 設定を行う画面により、データ名が異なります。  
 back_data, mask_dataはメイン画面用のため、譜面別にデータを持たせることができます。  
