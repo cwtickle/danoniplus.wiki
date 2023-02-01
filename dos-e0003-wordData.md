@@ -1,6 +1,9 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/dos-e0003-wordData) | Japanese** 
 
-[← 譜面エフェクト仕様に戻る](dos_effect)
+[↑ 譜面エフェクト仕様に戻る](dos_effect)
+
+| [< 色変化](dos-e0002-colorData) | **歌詞表示** | [背景・マスクモーション >](https://github.com/cwtickle/danoniplus-docs/wiki/dos-e0004-animationData) |
+
 ## 歌詞表示 ( word_data )
 ### 概要
 - ステップゾーンの上下に表示するテキスト（歌詞など）を設定します。
