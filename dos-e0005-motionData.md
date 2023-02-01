@@ -1,6 +1,8 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/dos-e0005-motionData) | Japanese** 
 
-[← 譜面エフェクト仕様に戻る](dos_effect)
+[↑ 譜面エフェクト仕様に戻る](dos_effect)
+
+| [< 背景・マスクモーション](dos-e0004-animationData) | **矢印・フリーズアローモーション** || [速度変化 >](dos-e0001-speedData) |
 
 ## 矢印・フリーズアローモーション ( arrowMotion_data, frzMotion_data )
 ### 概要
