@@ -2,7 +2,7 @@
 
 [↑ 譜面エフェクト仕様に戻る](dos_effect)
 
-| [< 色変化](dos-e0002-colorData) | **歌詞表示** | [背景・マスクモーション >](https://github.com/cwtickle/danoniplus-docs/wiki/dos-e0004-animationData) |
+| [< 色変化](dos-e0002-colorData) | **歌詞表示** | [背景・マスクモーション >](dos-e0004-animationData) |
 
 ## 歌詞表示 ( word_data )
 ### 概要
