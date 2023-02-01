@@ -2,6 +2,11 @@
 
 [← 譜面エフェクト仕様に戻る](dos_effect)
 ## 速度変化 ( speed_data/change, boost_data )
+### 概要
+- 矢印・フリーズアローの流れる速度を変更するタイミングと変更後の速度を設定します。
+
+<img src="https://user-images.githubusercontent.com/44026291/216046996-6040f530-defd-43e8-ac2a-18ccc247d484.png" width="50%">
+
 ### 使い方
 ```
 |speed_change=5104,-0.50,5242,0.25,5408,0.50,5464,0.75,5491,1.00|
