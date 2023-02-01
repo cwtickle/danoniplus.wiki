@@ -1,6 +1,9 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/dos-e0002-colorData) | Japanese** 
 
-[← 譜面エフェクト仕様に戻る](dos_effect)
+[↑ 譜面エフェクト仕様に戻る](dos_effect)
+
+| [< 速度変化](./dos-e0001-speedData) | **色変化** | [歌詞表示 >](./dos-e0003-wordData) |
+
 ## 色変化 ( acolor_data, color_data )
 ### 概要
 - 画面上に表示する矢印・フリーズアローを色変化するタイミングと、変更先の色を設定します。
