@@ -1,6 +1,9 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/dos-e0001-speedData) | Japanese** 
 
-[← 譜面エフェクト仕様に戻る](dos_effect)
+[↑ 譜面エフェクト仕様に戻る](dos_effect)
+
+| [< 矢印・フリーズアローモーション](./dos-e0005-motionData) || **速度変化** | [色変化 >](./dos-e0002-colorData) |
+
 ## 速度変化 ( speed_data/change, boost_data )
 ### 概要
 - 矢印・フリーズアローの流れる速度を変更するタイミングと変更後の速度を設定します。
