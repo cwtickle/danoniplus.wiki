@@ -3,6 +3,11 @@
 [← 譜面エフェクト仕様に戻る](dos_effect)
 
 ## 背景・マスクモーション (back_data, mask_data)
+### 概要
+- 画面の背景・マスク部分に表示する画像やテキスト、アニメーションを定義します。
+
+<img src="https://user-images.githubusercontent.com/44026291/216012450-d4f35d03-4ee5-4e52-a83c-5d8e97ea0ebf.png" width="70%">
+
 ### 使い方
 ```
 |mask_data=
@@ -41,8 +46,6 @@
 1300,0
 |
 ```
-
-<img src="https://user-images.githubusercontent.com/44026291/216012450-d4f35d03-4ee5-4e52-a83c-5d8e97ea0ebf.png" width="70%">
 
 ### データ名の種類
 設定を行う画面により、データ名が異なります。  
