@@ -25,7 +25,7 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
-## v30.0.0 ([2023-01-28](https://github.com/cwtickle/danoniplus/releases/tag/v30.0.0))
+## v30.0.0 ([2023-02-10](https://github.com/cwtickle/danoniplus/releases/tag/v30.0.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v30.0.0/total)](https://github.com/cwtickle/danoniplus/archive/v30.0.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v30.0.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v30.0.0...master#files_bucket)
 - ⭐ カスタムキーの中に部分キーを定義する機能を追加 ( PR [#1390](https://github.com/cwtickle/danoniplus/pull/1390), [#1391](https://github.com/cwtickle/danoniplus/pull/1391), [#1392](https://github.com/cwtickle/danoniplus/pull/1394) )
 - ⭐ Reverse設定無効時、R-FlatをFlatと見做す設定を追加 ( PR [#1392](https://github.com/cwtickle/danoniplus/pull/1392) )
