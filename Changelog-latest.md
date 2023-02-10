@@ -31,10 +31,10 @@
 - ⭐ Reverse設定無効時、R-FlatをFlatと見做す設定を追加 ( PR [#1392](https://github.com/cwtickle/danoniplus/pull/1392) )
 - ⭐ 別キーモード用の歌詞表示・背景/マスクモーションを実装 ( PR [#1393](https://github.com/cwtickle/danoniplus/pull/1393) )
 
+<img src="https://user-images.githubusercontent.com/44026291/217821439-4dc8a7c1-459e-4fd9-9593-d139c183b994.png" width="50%"><img src="https://user-images.githubusercontent.com/44026291/217821591-9ea4b9ca-9dff-4c02-a52d-b77469fb49b7.png" width="50%">
+
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v30.0.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v29.4.1...v30.0.0#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.0.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v30.0.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v30.0.0/js/lib/danoni_constants.js)
-
-<img src="https://user-images.githubusercontent.com/44026291/217821439-4dc8a7c1-459e-4fd9-9593-d139c183b994.png" width="50%"><img src="https://user-images.githubusercontent.com/44026291/217821591-9ea4b9ca-9dff-4c02-a52d-b77469fb49b7.png" width="50%">
 
 | **v30** | [**v29 ->**](Changelog-v29)  
