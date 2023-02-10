@@ -74,7 +74,7 @@ ver24.2.0以降は背景・マスクモーションについて日本語・英�
 |画面|背景モーション<br>(言語未指定)|マスクモーション<br>(言語未指定)|マスクモーション<br>(英語)|
 |----|----|----|----|
 |メイン(通常)|back**A**_data, <br>back**A**2_data, <br>...|mask**A**_data, <br>mask**A**2_data, <br>...|mask**A**En_data, <br>mask**A**En2_data, <br>...|
-|メイン(リバース)|backRev**A**_data, <br>backRev**A**2_data, <br>...|maskRev**A**_data, <br>maskRev**A**2_data, <br>...|maskRev**A**En_data, <br>maskRevA**En**2_data, <br>...|
+|メイン(リバース)|backRev**A**_data, <br>backRev**A**2_data, <br>...|maskRev**A**_data, <br>maskRev**A**2_data, <br>...|maskRev**A**En_data, <br>maskRev**A**En2_data, <br>...|
 |メイン(Cross, Split 他)|backAlt**A**_data, <br>backAlt**A**2_data, <br>...|maskAlt**A**_data, <br>maskAlt**A**2_data, <br>...|maskAlt**A**En_data, <br>maskAlt**A**En2_data, <br>...|
 
 1行1セット。他と異なり、改行区切りです。  
