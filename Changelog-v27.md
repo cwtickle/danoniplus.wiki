@@ -25,6 +25,9 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
+## [Warning] 更新終了後の不具合情報
+- [更新を終了したバージョンの不具合情報#v27](DeprecatedVersionBugs#v27) を参照
+
 ## v27.8.7 ([2023-01-20](https://github.com/cwtickle/danoniplus/releases/tag/v27.8.7))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v27.8.7/total)](https://github.com/cwtickle/danoniplus/archive/v27.8.7.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v27.8.7/support/v27?style=social)](https://github.com/cwtickle/danoniplus/compare/v27.8.7...support/v27#files_bucket) 
 - 🐞 **C)** カスタムキー定義におけるdivXの第2要素がposX末尾要素の最大値で無い場合、キーコンフィグ保存後にステップゾーン（下段）がずれる問題を修正 ( PR [#1385](https://github.com/cwtickle/danoniplus/pull/1385) ) <- :boom: **initial**
