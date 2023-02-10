@@ -57,6 +57,8 @@ back_data, mask_dataはメイン画面用のため、譜面別にデータを持
 
 ver24.2.0以降は背景・マスクモーションについて日本語・英語で言語を切り替えた際に表示を変えることができます。
 
+#### 通常用
+
 |画面|背景モーション<br>(言語未指定)|マスクモーション<br>(言語未指定)|マスクモーション<br>(英語)|
 |----|----|----|----|
 |タイトル|backtitle_data|masktitle_data|masktitle**En**_data|
@@ -66,6 +68,14 @@ ver24.2.0以降は背景・マスクモーションについて日本語・英�
 |リザルト(クリア時)|backresult_data<br>backresult2_data<br>...|maskresult_data<br>maskresult2_data<br>...|maskresult**En**_data<br>maskresult**En**2_data<br>...|
 |リザルト(途中終了時)|backfailedS_data<br>backfailedS2_data<br>...|maskfailedS_data<br>maskfailedS2_data<br>...|maskfailedS**En**_data<br>maskfailedS**En**2_data<br>...|
 |リザルト(ノルマ失敗時)|backfailedB_data<br>backfailedB2_data<br>...|maskfailedB_data<br>maskfailedB2_data<br>...|maskfailedB**En**_data<br>maskfailedB**En**2_data<br>...|
+
+#### 別キーモード用
+
+|画面|背景モーション<br>(言語未指定)|マスクモーション<br>(言語未指定)|マスクモーション<br>(英語)|
+|----|----|----|----|
+|メイン(通常)|back**A**_data, <br>back**A**2_data, <br>...|mask**A**_data, <br>mask**A**2_data, <br>...|mask**A**En_data, <br>mask**A**En2_data, <br>...|
+|メイン(リバース)|backRev**A**_data, <br>backRev**A**2_data, <br>...|maskRev**A**_data, <br>maskRev**A**2_data, <br>...|maskRev**A**En_data, <br>maskRevA**En**2_data, <br>...|
+|メイン(Cross, Split 他)|backAlt**A**_data, <br>backAlt**A**2_data, <br>...|maskAlt**A**_data, <br>maskAlt**A**2_data, <br>...|maskAlt**A**En_data, <br>maskAlt**A**En2_data, <br>...|
 
 1行1セット。他と異なり、改行区切りです。  
 それぞれはカンマ区切りで、最初の2つ以外は省略が可能です。  
@@ -159,6 +169,7 @@ ver24.2.0以降は背景・マスクモーションについて日本語・英�
 
 |Version|変更内容|
 |----|----|
+|[v30.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v30.0.0)|・背景、マスクモーションの別キーモード用記述対応|
 |[v24.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v24.2.1)|・背景、マスクモーションの多言語対応|
 |[v18.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.4.0)|・&lt;span&gt;タグ版のDisplayにおいてHTMLタグが使えるように変更|
 |[v15.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.0)|・フレーム数、深度において数式記法に対応|
