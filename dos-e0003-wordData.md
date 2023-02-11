@@ -32,10 +32,11 @@ ParaFla版と比較して、フェードイン・アウトなどの機能が追�
 - 使う場面の違いだけで、使い方は同じです。  
 リバース用はReverse専用です。指定が無ければ、通常のものが使用されます。  
 Cross, Split 他についてはScrollが`---`以外が指定された場合（通常、ステップゾーンが上下両方にある場合）のものです。
+- wordA_data, wordRevA_dataのように`A`がついているものは[別キーモード](./AnotherKeysMode)用です。
 
 |画面|歌詞表示<br>(言語未指定)|歌詞表示<br>(日本語)|歌詞表示<br>(英語)|
 |----|----|----|----|
-|メイン(通常)|word_data, <br>word2_data, <br>...|word**Ja**_data, <br>word**Ja**2_data, <br>...|word**En**_data, <br>word**En**2_data, <br>...|
+|メイン(通常)|word_data, <br>word2_data, <br>word**A**_data,<br>word**A**2_data, <br>...|word**Ja**_data, <br>word**Ja**2_data, <br>word**A**Ja_data,<br>word**A**Ja2_data, <br>...|word**En**_data, <br>word**En**2_data, <br>word**A**En_data,<br>word**A**En2_data, <br>...|
 |メイン(リバース)|wordRev_data, <br>wordRev2_data, <br>...|wordRev**Ja**_data, <br>wordRev**Ja**2_data, <br>...|wordRev**En**_data, <br>wordRev**En**2_data, <br>...|
 |メイン(Cross, Split 他)|wordAlt_data, <br>wordAlt2_data, <br>...|wordAlt**Ja**_data, <br>wordAlt**Ja**2_data, <br>...|wordAlt**En**_data, <br>wordAlt**En**2_data, <br>...|
 
@@ -94,6 +95,7 @@ Cross, Split 他についてはScrollが`---`以外が指定された場合（�
 
 |Version|変更内容|
 |----|----|
+|[v30.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v30.0.0)|・歌詞表示の別キーモード用記述対応|
 |[v24.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v24.2.1)|・歌詞表示の多言語対応|
 |[v15.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.5.0)|・歌詞表示のフォントサイズ変更に対応|
 |[v15.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.3.0)|・Reverse時に条件付きで歌詞を上下逆の位置に表示するよう変更|
