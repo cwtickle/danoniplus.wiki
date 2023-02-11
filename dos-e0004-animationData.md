@@ -69,7 +69,7 @@ ver24.2.0以降は背景・マスクモーションについて日本語・英�
 |リザルト(途中終了時)|backfailedS_data<br>backfailedS2_data<br>...|maskfailedS_data<br>maskfailedS2_data<br>...|maskfailedS**En**_data<br>maskfailedS**En**2_data<br>...|
 |リザルト(ノルマ失敗時)|backfailedB_data<br>backfailedB2_data<br>...|maskfailedB_data<br>maskfailedB2_data<br>...|maskfailedB**En**_data<br>maskfailedB**En**2_data<br>...|
 
-#### 別キーモード用
+#### 別キーモード用（未設定時は通常用を適用）
 
 |画面|背景モーション<br>(言語未指定)|マスクモーション<br>(言語未指定)|マスクモーション<br>(英語)|
 |----|----|----|----|
