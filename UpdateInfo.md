@@ -3,7 +3,22 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
-## ⭐ v29 ([Changelog](Changelog-latest))
+## ⭐ v30 ([Changelog](Changelog-latest))
+- カスタムキーの中に**部分キーを定義**する機能を追加
+- Reverse設定無効時、R-FlatをFlatと見做す設定を追加
+- 別キーモード用の歌詞表示・背景/マスクモーションを実装
+
+### 💡 Feature Updates
+- [**v30.0.1**](https://github.com/cwtickle/danoniplus/releases/tag/v30.0.1)
+
+### 📔 Documentation
+- [キー数仕様](./keys)
+- [歌詞表示 (word_data)](./dos-e0003-wordData)
+- [背景・マスクモーション (back_data, mask_data)](./dos-e0004-animationData)
+- [キー数変化 (keych_data)](./dos-e0006-keychData)
+- 譜面ヘッダー仕様 ( [keyGroupOrder](./dos-h0092-keyGroupOrder) )
+
+## ⭐ v29 ([Changelog](Changelog-v29))
 - フリーズアロー（始点）に対して**Fast/Slowを常時カウント**するよう変更
 - フリーズアロー（始点）の判定範囲をマターリ、ショボーンへ拡大
 - 途中終了時でもクリア判定を行うよう変更
