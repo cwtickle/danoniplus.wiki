@@ -7,6 +7,9 @@
 - 更新終了時の最終バージョンでの不具合情報です。  
 それ以前のバージョンでは、別の不具合が残っている可能性があります。  
 
+## v27
+- (現状なし)
+
 ## v26
 - カスタムキー定義におけるdivXの第2要素がposX末尾要素の最大値で無い場合、キーコンフィグ保存後にステップゾーン（下段）がずれる ⇒ ( [v29.3.5](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.5) / [Fix](https://github.com/cwtickle/danoniplus/pull/1385) )
 - 速度が激しく変化する場合にタイミングがステップゾーン位置からずれることがある ⇒ ( [v29.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1372) )
