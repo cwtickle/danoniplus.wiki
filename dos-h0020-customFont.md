@@ -17,6 +17,8 @@
 表示できない文字は「Meiryo UI」「Sans-Serif」にて補完されます。    
 [Google Fonts](https://fonts.google.com/)などのWebフォントを指定することをおススメします。  
 
+<img src="https://user-images.githubusercontent.com/44026291/218242731-a8f5e3fd-4fb4-44ca-bece-1ba11cab5a5e.png" width="50%"><img src="https://user-images.githubusercontent.com/44026291/218242751-224c71bf-96de-4067-a63c-559fb8f5f830.png" width="50%">
+
 ### 関連項目
 - [**titlefont**](dos-h0031-titlefont) [:pencil:](dos-h0031-titlefont/_edit) タイトルフォント
 
