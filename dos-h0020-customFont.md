@@ -3,7 +3,7 @@
 
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [設定時の初期設定](dos_header#-設定時の初期設定)
 
-| [<- transKeyUse](dos-h0024-transKeyUse) | **customFont** | [customGauge ->](dos-h0053-customGauge) |
+| [<- keyGroupOrder](dos-h0092-keyGroupOrder) | **customFont** | [customGauge ->](dos-h0053-customGauge) |
 
 ## customFont
 - 画面全般のフォント設定
@@ -28,4 +28,4 @@
 |----|----|
 |[v1.12.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.12.0)|・初回実装|
 
-| [<- transKeyUse](dos-h0024-transKeyUse) | **customFont** | [customGauge ->](dos-h0053-customGauge) |
+| [<- keyGroupOrder](dos-h0092-keyGroupOrder) | **customFont** | [customGauge ->](dos-h0053-customGauge) |
