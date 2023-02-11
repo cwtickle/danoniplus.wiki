@@ -27,9 +27,10 @@
 
 ## v30.0.1 ([2023-02-11](https://github.com/cwtickle/danoniplus/releases/tag/v30.0.1))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v30.0.1/total)](https://github.com/cwtickle/danoniplus/archive/v30.0.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v30.0.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v30.0.1...master#files_bucket)
-- ⭐ カスタムキーの中に部分キーを定義する機能を追加 ( PR [#1390](https://github.com/cwtickle/danoniplus/pull/1390), [#1391](https://github.com/cwtickle/danoniplus/pull/1391), [#1394](https://github.com/cwtickle/danoniplus/pull/1394) )
+- ⭐ カスタムキーの中に部分キーを定義する機能を追加 ( PR [#1390](https://github.com/cwtickle/danoniplus/pull/1390), [#1391](https://github.com/cwtickle/danoniplus/pull/1391), [#1394](https://github.com/cwtickle/danoniplus/pull/1394), [#1396](https://github.com/cwtickle/danoniplus/pull/1396) )
 - ⭐ Reverse設定無効時、R-FlatをFlatと見做す設定を追加 ( PR [#1392](https://github.com/cwtickle/danoniplus/pull/1392) )
 - ⭐ 別キーモード用の歌詞表示・背景/マスクモーションを実装 ( PR [#1393](https://github.com/cwtickle/danoniplus/pull/1393) )
+- 🛠️ div要素のスタイル変更処理の記述を整理 ( PR [#1397](https://github.com/cwtickle/danoniplus/pull/1397) )
 
 <img src="https://user-images.githubusercontent.com/44026291/217821439-4dc8a7c1-459e-4fd9-9593-d139c183b994.png" width="50%"><img src="https://user-images.githubusercontent.com/44026291/217821591-9ea4b9ca-9dff-4c02-a52d-b77469fb49b7.png" width="50%">
 
