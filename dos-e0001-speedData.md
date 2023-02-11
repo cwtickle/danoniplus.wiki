@@ -2,7 +2,7 @@
 
 [↑ 譜面エフェクト仕様に戻る](dos_effect)
 
-| [< 矢印・フリーズアローモーション](./dos-e0005-motionData) || **速度変化** | [色変化 >](./dos-e0002-colorData) |
+| [< キー数変化](./dos-e0006-keychData) || **速度変化** | [色変化 >](./dos-e0002-colorData) |
 
 ## 速度変化 ( speed_data/change, boost_data )
 ### 概要
