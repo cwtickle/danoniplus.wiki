@@ -45,6 +45,7 @@ ParaFla版をベースとしているため、ほとんどの項目はそのま�
    - gaugeEasy, gaugeHard, gaugeLight, ... etc
 - [colorDataType](dos-h0046-colorDataType) [:pencil:](dos-h0046-colorDataType/_edit) 色変化の過去互換設定
 - [colorCdPaddingUse](dos-h0047-colorCdPaddingUse) [:pencil:](dos-h0047-colorCdPaddingUse/_edit) 初期矢印色/フリーズアロー色のゼロパディング有無設定
+- [keyGroupOrder](dos-h0092-keyGroupOrder) [:pencil:](dos-h0092-keyGroupOrder/_edit) キーコンフィグで設定可能な部分キーグループの設定
 
 ## ⏯ プレイ時の初期設定
 ### 矢印・フリーズアロー色の設定
