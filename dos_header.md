@@ -39,13 +39,13 @@ ParaFla版をベースとしているため、ほとんどの項目はそのま�
 - [displayChainOFF](dos-h0064-displayChainOFF) [:pencil:](dos-h0064-displayChainOFF/_edit) Display項目の連動OFF設定
    - backgroundChainOFF, arrowEffectChainOFF, specialChainOFF, ... etc
 - [transKeyUse](dos-h0024-transKeyUse) (◇) [:pencil:](dos-h0024-transKeyUse/_edit) 別キーモードの利用有無
+- [keyGroupOrder](dos-h0092-keyGroupOrder) (◇) [:pencil:](dos-h0092-keyGroupOrder/_edit) キーコンフィグで設定可能な部分キーグループの設定
 - [**customFont**](dos-h0020-customFont) [:pencil:](dos-h0020-customFont/_edit) 画面全般のフォント
 - [**customGauge**](dos-h0053-customGauge) ([🔧](dos-s0003-initialGauge#カスタムゲージリスト-g_presetobjgaugelist), ◆) [:pencil:](dos-h0053-customGauge/_edit) カスタムゲージ設定
 - [**gaugeX**](dos-h0022-gaugeX) ([🔧](dos-s0003-initialGauge#デフォルト以外のゲージ値の初期設定-g_presetobjgaugecustom), ◇, ◆) [:pencil:](dos-h0022-gaugeX/_edit) ゲージ設定の詳細
    - gaugeEasy, gaugeHard, gaugeLight, ... etc
 - [colorDataType](dos-h0046-colorDataType) [:pencil:](dos-h0046-colorDataType/_edit) 色変化の過去互換設定
 - [colorCdPaddingUse](dos-h0047-colorCdPaddingUse) [:pencil:](dos-h0047-colorCdPaddingUse/_edit) 初期矢印色/フリーズアロー色のゼロパディング有無設定
-- [keyGroupOrder](dos-h0092-keyGroupOrder) (◇) [:pencil:](dos-h0092-keyGroupOrder/_edit) キーコンフィグで設定可能な部分キーグループの設定
 
 ## ⏯ プレイ時の初期設定
 ### 矢印・フリーズアロー色の設定
