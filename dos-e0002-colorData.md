@@ -131,3 +131,5 @@
 |[v7.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.1.0)|・フリーズアローヒット時の個別色変化のタイミングを変更|
 |[v3.10.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.10.0)|・セット毎改行区切りに対応、改行区切り時は行末のカンマを任意に変更|
 |[v1.0.0<br>(v0.46.0)](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|初回実装|
+
+| [< 速度変化](./dos-e0001-speedData) | **色変化** | [歌詞表示 >](./dos-e0003-wordData) |
