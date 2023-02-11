@@ -101,7 +101,6 @@
 8. 結果画面表示
     - resultInit ()
       - resetCommonBtn (_id, _name, _posObj, _func, _cssClass)
-      - getShuffleName () ※v28.1.2廃止
       - withOptions (_flg, _defaultSet, _displayText)
     - flowResultTimeline ()
 
@@ -206,6 +205,7 @@
 
 ### 共通（汎用的で無いもの）
 - **current** ()
+- updateImgType (_imgType)
 - makeSpriteData (_data, _calcFrame)
     - makeSpriteImage (_obj)
     - makeSpriteText (_obj)
@@ -239,7 +239,6 @@
   - newKeyTripleParam (_key, _name, { errCd })
   - newKeySingleParam (_key, _name, _type)
   - newKeyPairParam(_key, _name, _pairName, _defaultName, _defaultVal)
-  - copyChildArray (_k, _header) ※v28.2.0廃止
 
 ### 設定画面
 - commonSettingBtn (_labelName)
@@ -291,28 +290,30 @@
 - interlockingButton (_headerObj, _name, _current, _next, _buttonFlg)
 
 ### キーコンフィグ画面
-- updateImgType (_imgType)
+- adjustScrollPoint (_targetX)
 - getKeyConfigColor (_j, _colorPos)
 - changeKeyConfigColor (_j, _k, _cssName)
 - changeTmpData (_type, _len, _j, _scrollNum)
 - changeTmpColor (_j, _scrollNum)
 - changeTmpShuffleNum (_j, _scrollNum)
+- viewGroup (_type)
+- setGroup (_type, _scrollNum)
 - makeKCButtonHeader (_id, _name, {x, y, w, h, siz, align, ...rest}, ..._classes)
 - makeKCButton (_id, _text, _func, {x, y, w, h, siz, borderStyle, cxtFunc, ...rest}, _mainClass, ..._classes)
 - makeMiniKCButton (_id, _directionFlg, _func, { x, y, w, h, siz })
-- viewShuffleGroup (_num)
 - setShuffleGroup (_scrollNum)
-- searchNextCursor (_pos)
+- makeGroupButton (_type, { baseX, cssName })
+- setKeyConfigCursor ()
+- changeConfigCursor (_nextj)
+- getNextNum (_scrollNum, _groupName)
 - setConfigType (_scrollNum)
+- appearConfigSteps (_num)
 - changeColorPicker (_j, _type, _color)
 - setColorType (_scrollNum)
 - setImgType (_scrollNum)
 - createColorPickWindow (_j, _type, _func, { x, y }
-- setKeyConfigCursor ()
-- resetCursor (_resetPos, _resetCursorFlg)
 - searchPattern (_tempPtn, _sign, _transKeyUse)
 - changePattern (_sign)
-- removeClassList (_j, _k) ※v21.4.0廃止
 
 ### ロード画面
 - setScoreIdHeader (_scoreId, _scoreLockFlg)
@@ -346,8 +347,6 @@
   - **calcNotes** (_j, _data, _header, _frzFlg)
   - **calcDataTiming** (_type, _header, _setFunc, { _term, _colorFlg, _calcFrameFlg } )
   - **calcAnimationData** (_type, _data)
-  - calcColorData (_header) ※ v24.6.0廃止 
-  - calcCssMotion (_header) ※ v24.6.0廃止
 - **getArrowStartFrame** (_frame, _speedOnFrame, _motionOnFrame)
 - isFrzHitColor (_val)
 - **getFrzLength** (_speedOnFrame, _startFrame, _endFrame)
