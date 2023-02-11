@@ -46,3 +46,5 @@
 |[v7.9.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.9.0)|・コメント行を実装|
 |[v3.10.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.10.0)|・セット毎改行区切りに対応、改行区切り時は行末のカンマを任意に変更|
 |[v1.0.0<br>(v0.39.0)](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|・初回実装|
+
+| [< キー数変化](./dos-e0006-keychData) || **速度変化** | [色変化 >](./dos-e0002-colorData) |
