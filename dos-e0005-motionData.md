@@ -2,7 +2,7 @@
 
 [↑ 譜面エフェクト仕様に戻る](dos_effect)
 
-| [< 背景・マスクモーション](./dos-e0004-animationData) | **矢印・フリーズアローモーション** || [速度変化 >](./dos-e0001-speedData) |
+| [< 背景・マスクモーション](./dos-e0004-animationData) | **矢印・フリーズアローモーション** | [キー数変化 >](./dos-e0006-keychData) |
 
 ## 矢印・フリーズアローモーション ( arrowMotion_data, frzMotion_data )
 ### 概要
