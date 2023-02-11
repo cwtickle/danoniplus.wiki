@@ -3,7 +3,7 @@
 
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [設定時の初期設定](dos_header#-設定時の初期設定)
 
-| [<- displayChainOFF](dos-h0064-displayChainOFF) | **transKeyUse** | [customFont ->](dos-h0020-customFont) |
+| [<- displayChainOFF](dos-h0064-displayChainOFF) | **transKeyUse** | [keyGroupOrder ->](dos-h0092-keyGroupOrder) |
 
 ## transKeyUse
 - 別キーモードの利用有無設定
