@@ -17,6 +17,7 @@ ReleasesのFiles Changedの項目を参照してください。
 ```
 |keyExtraList=Tr|
 |keyGroupTr=5/A,5/A,5/A,5/A,5/A,A,A,A,A,A,A,A,A,A,A,A,A,A,A,A|
+|keyGroupOrder=5| <- キーコンフィグ上はキーグループ「5」の矢印だけ表示するよう制御
 ```
 - キーの表示制御はcustomjsで行っている場合、次の設定を譜面に入れてください。  
 こうすれば、キーコンフィグは一部の矢印のみ表示され、プレイ画面では全ての矢印が見えた状態になります。
