@@ -12,3 +12,4 @@ ParaFlaソースとの共用項目には(★)をつけています。
 - [歌詞表示 (word_data)](dos-e0003-wordData)(★) [:pencil:](dos-e0003-wordData/_edit) 
 - [背景・マスクモーション (back_data, mask_data)](dos-e0004-animationData) [:pencil:](dos-e0004-animationData/_edit) 
 - [矢印・フリーズアローモーション (arrowMotion_data, frzMotion_data)](dos-e0005-motionData) [:pencil:](dos-e0005-motionData/_edit) 
+- [キー数変化 (keych_data)](dos-e0006-keychData) [:pencil:](dos-e0006-keychData/_edit)
