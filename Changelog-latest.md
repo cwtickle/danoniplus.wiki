@@ -7,8 +7,8 @@
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v30.0.0/danoni_main.js)|**v30.0.0**|
-|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v30.0.0/danoni_constants.js)|**v30.0.0**|
+|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v30.0.1/danoni_main.js)|**v30.0.1**|
+|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v30.0.1/danoni_constants.js)|**v30.0.1**|
 
 <details>
 <summary>Changed file list before v29</summary>
@@ -25,16 +25,16 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
-## v30.0.0 ([2023-02-10](https://github.com/cwtickle/danoniplus/releases/tag/v30.0.0))
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v30.0.0/total)](https://github.com/cwtickle/danoniplus/archive/v30.0.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v30.0.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v30.0.0...master#files_bucket)
+## v30.0.1 ([2023-02-11](https://github.com/cwtickle/danoniplus/releases/tag/v30.0.1))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v30.0.1/total)](https://github.com/cwtickle/danoniplus/archive/v30.0.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v30.0.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v30.0.1...master#files_bucket)
 - ⭐ カスタムキーの中に部分キーを定義する機能を追加 ( PR [#1390](https://github.com/cwtickle/danoniplus/pull/1390), [#1391](https://github.com/cwtickle/danoniplus/pull/1391), [#1394](https://github.com/cwtickle/danoniplus/pull/1394) )
 - ⭐ Reverse設定無効時、R-FlatをFlatと見做す設定を追加 ( PR [#1392](https://github.com/cwtickle/danoniplus/pull/1392) )
 - ⭐ 別キーモード用の歌詞表示・背景/マスクモーションを実装 ( PR [#1393](https://github.com/cwtickle/danoniplus/pull/1393) )
 
 <img src="https://user-images.githubusercontent.com/44026291/217821439-4dc8a7c1-459e-4fd9-9593-d139c183b994.png" width="50%"><img src="https://user-images.githubusercontent.com/44026291/217821591-9ea4b9ca-9dff-4c02-a52d-b77469fb49b7.png" width="50%">
 
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v30.0.0)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v29.4.1...v30.0.0#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.0.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v30.0.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v30.0.0/js/lib/danoni_constants.js)
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v30.0.1)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v29.4.1...v30.0.1#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.0.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.0.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v30.0.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v30.0.1/js/lib/danoni_constants.js)
 
 | **v30** | [**v29 ->**](Changelog-v29)  

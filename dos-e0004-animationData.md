@@ -169,7 +169,7 @@ ver24.2.0以降は背景・マスクモーションについて日本語・英�
 
 |Version|変更内容|
 |----|----|
-|[v30.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v30.0.0)|・背景、マスクモーションの別キーモード用記述対応|
+|[v30.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v30.0.1)|・背景、マスクモーションの別キーモード用記述対応|
 |[v24.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v24.2.1)|・背景、マスクモーションの多言語対応|
 |[v18.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.4.0)|・&lt;span&gt;タグ版のDisplayにおいてHTMLタグが使えるように変更|
 |[v15.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.0)|・フレーム数、深度において数式記法に対応|
