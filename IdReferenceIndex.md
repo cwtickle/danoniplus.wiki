@@ -287,6 +287,8 @@
   - pickarrowShadow*N*
   - pickfrz*N*
   - pickfrzBar*N*
+- lblKey
+- key*N*
 - btnBack
   - scBack
 - lblPattern [[lbl.KeyPattern](obj-v0015-g_lblNameObj#キーコンフィグ画面)]
