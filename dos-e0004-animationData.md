@@ -184,3 +184,5 @@ ver24.2.0以降は背景・マスクモーションについて日本語・英�
 |[v4.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v4.4.0)|・タイトルモーション(backtitle_data)を実装|
 |[v4.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v4.2.0)|・マスク表示(mask_data)を実装|
 |[v1.0.0<br>(v0.67.0)](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|・背景表示(back_data) 初回実装|
+
+| [< 歌詞表示](dos-e0003-wordData) | **背景・マスクモーション** | [矢印・フリーズアローモーション >](dos-e0005-motionData) |
