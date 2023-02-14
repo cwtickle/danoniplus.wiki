@@ -42,7 +42,7 @@
 g_presetObj.imageSets = [``, `classic,png`];
 ```
 
-## 色付きオブジェクトの追加方法
+## 色付きオブジェクトの追加方法（通常）
 - 色付きオブジェクトが追加できるのは、  
 現状矢印・おにぎりなどステップゾーンで利用している画像のみです。
 
@@ -103,6 +103,27 @@ function loadBinary() {
         g_imgObj.ballStepHit = `data:image/png;base64,/*ここにbase64変換したコード（ステップヒット時オブジェクト）を入れる*/`;
     }
 }
+```
+
+## 色付きオブジェクトの追加方法（カスタムJs利用）
+- 背景・マスクに一時的に使用したいなどの理由で、色付きオブジェクトが必要な場合があります。  
+この場合、customjs側で直接`g_imgObj`に対象画像のパスを設定することで使えるようになります。
+- なおこの方法ではカスタムキーの用途には使えません。
+- ローカルファイルでも使用できるようにしたい場合は、上記「2. ローカル・ファイル直接起動の場合」と同じ（エンコードデータを直接代入する）方法で指定が必要です。
+
+#### customjsでのカスタム画像指定例
+```javascript
+function addImages(){
+	g_imgObj.arrowSpecial = `../img/classic/arrow.png`;  // 対象の画像を直接指定
+}
+g_customJsObj.preTitle.push(addImages); // 挿入する場所はcustomJsのpreTitle（読込前）
+```
+#### 譜面側の定義（上で定義したarrowSpecialを指定）
+```
+|backtitle_data=
+330,3,[c]arrowSpecial/#ff9999:yellow,,5,200,200,200,0,spinY,120
+480,3
+|
 ```
 
 ## 更新履歴
