@@ -70,7 +70,7 @@ g_presetObj.customImageList = [`ball`, `square`];
 ⇒ 指定があった場合に優先される譜面ヘッダー：なし
 - cssスタイルの「animation-fill-mode」に対応した設定の初期値を設定します。
     - none      : 初期画像へ戻す
-    - forwards  : アニメーション100%の状態を維持（デフォルト）
+    - forwards  : アニメーション100%の状態を維持
     - backwards : アニメーション  0%の状態に戻す
 ```javascript
 g_presetObj.animationFillMode = `forwards`;
