@@ -14,7 +14,7 @@
 |[カスタムファイル設定](dos-s0002-customFile) [:pencil:](dos-s0002-customFile/_edit)|**skinType** (デフォルトスキン)<br>**customJs** (カスタムJS)<br>**customCss** (カスタムCss)<br>**syncBackPath** (背景・マスクモーションで使う画像パスの基準フォルダ設定)|
 |[ゲージ設定](dos-s0003-initialGauge) [:pencil:](dos-s0003-initialGauge/_edit)|**gauge** (デフォルトのゲージ設定)<br>**gaugeCustom** (デフォルト以外のゲージ値の初期設定)<br>**gaugeList** (カスタムゲージリスト)|
 |[フリーズアロー設定](dos-s0004-frzArrow) [:pencil:](dos-s0004-frzArrow/_edit)|**frzColors** (フリーズアローのデフォルト色セットの利用有無)<br>**frzScopeFromAC** (矢印色変化に対応してフリーズアロー色を追随する範囲の設定)<br>**frzStartjdgUse** (フリーズアローの始点判定設定)|
-|[デフォルトデザイン・画像設定](dos-s0005-defaultDesign) [:pencil:](dos-s0005-defaultDesign/_edit)|**customDesignUse** (デフォルトデザインの使用有無設定)<br>**imageSets** (デフォルト画像セットの設定)<br>**overrideExtension** (デフォルト画像の拡張子設定)<br>**customImageList** (追加指定する画像のリスト)|
+|[デフォルトデザイン・画像設定](dos-s0005-defaultDesign) [:pencil:](dos-s0005-defaultDesign/_edit)|**customDesignUse** (デフォルトデザインの使用有無設定)<br>**imageSets** (デフォルト画像セットの設定)<br>**overrideExtension** (デフォルト画像の拡張子設定)<br>**customImageList** (追加指定する画像のリスト)<br>**animationFillMode** (背景・マスクモーションで利用する「animationFillMode」のデフォルト値)|
 |[オプション有効化](dos-s0006-settingUse) [:pencil:](dos-s0006-settingUse/_edit)|**settingUse** (オプション有効化設定)|
 |[プレイ画面制御](dos-s0007-viewControl) [:pencil:](dos-s0007-viewControl/_edit)|**wordAutoReverse** (Reverse時の歌詞の自動反転制御設定)<br>**unStockCategories** (フェードイン前のデータを保持しない種別の設定)<br>**stockForceDelList** (フェードイン前のデータを保持しないパターンの設定)|
 |[リザルトデータ](dos-s0008-resultVals) [:pencil:](dos-s0008-resultVals/_edit)|**resultFormat** (リザルトデータのフォーマット設定)<br>**resultVals** (リザルトデータ用のカスタム変数群)|
