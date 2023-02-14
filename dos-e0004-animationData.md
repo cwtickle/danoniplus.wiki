@@ -212,6 +212,7 @@ back_data, mask_dataはメイン画面用のため、譜面別にデータを持
 - [**preloadImages**](dos-h0021-preloadImages) [:pencil:](dos-h0021-preloadImages/_edit) 画像ファイルの事前読み込み設定
 - [**autoPreload**](dos-h0055-autoPreload) [:pencil:](dos-h0055-autoPreload/_edit) 画像ファイルの自動読み込み設定
 - [歌詞表示 (word_data)](dos-e0003-wordData) [:pencil:](dos-e0003-wordData/_edit) 
+- [色付きオブジェクト仕様](AboutColorObject) [:pencil:](AboutColorObject/_edit) 
 
 ### 更新履歴
 
