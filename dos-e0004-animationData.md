@@ -196,6 +196,15 @@ ver24.2.0以降は背景・マスクモーションについて日本語・英�
 |7|backresult2_data|リザルト(クリア時)の２譜面目|
 |8|backresult_data|リザルト(クリア時)の１譜面目|
 
+### 変数埋め込み仕様
+- 背景・マスクモーションの座標系、サイズについて変数の埋め込みが可能です。  
+`{変数}`の形式で指定します。`{}`の中であれば数式も挿入可能です。
+```
+|mask_data=
+330,3,[c]arrowSpecial/red:#ffff6666,,{g_workObj.stepX[3]},200,50,50,0,leftToRightFade,120
+700,0
+|
+```
 
 ### 関連項目
 - [displayUse](dos-h0057-displayUse) [:pencil:](dos-h0035-displayUse/_edit) Display項目の利用有無
@@ -210,7 +219,7 @@ ver24.2.0以降は背景・マスクモーションについて日本語・英�
 
 |Version|変更内容|
 |----|----|
-|[v30.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v30.1.0)|・背景、マスクモーションに色付きオブジェクトを実装|
+|[v30.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v30.1.1)|・背景、マスクモーションに色付きオブジェクトを実装<br>・背景、マスクモーションの座標、サイズ部分に対して変数埋め込みに対応|
 |[v30.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v30.0.1)|・背景、マスクモーションの別キーモード用記述対応|
 |[v24.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v24.2.1)|・背景、マスクモーションの多言語対応|
 |[v18.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.4.0)|・&lt;span&gt;タグ版のDisplayにおいてHTMLタグが使えるように変更|
