@@ -66,10 +66,21 @@ stepRtnX_Yで設定する名前に使用することができる（＝キャラ�
 g_presetObj.customImageList = [`ball`, `square`];
 ```
 
+### 背景・マスクモーションで利用する「animationFillMode」のデフォルト値 (g_presetObj.animationFillMode)
+⇒ 指定があった場合に優先される譜面ヘッダー：なし
+- cssスタイルの「animation-fill-mode」に対応した設定の初期値を設定します。
+    - none      : 初期画像へ戻す
+    - forwards  : アニメーション100%の状態を維持（デフォルト）
+    - backwards : アニメーション  0%の状態に戻す
+```javascript
+g_presetObj.animationFillMode = `forwards`;
+```
+
 ## 更新履歴
 
 |Version|変更内容|
 |----|----|
+|[v30.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v30.1.1)|・背景、マスクモーションの"Animation-Fill-Mode"の初期値設定を追加|
 |[v27.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.4.0)|・追加指定する画像のリスト (g_presetCustomImageList)について回転に対応|
 |[v26.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1)|・変数名変更<br>　・g_presetCustomDesignUse -> g_presetObj.customDesignUse<br>　・g_presetImageSets -> g_presetObj.imageSets<br>　・g_presetOverrideExtension -> g_presetObj.overrideExtension<br>　・g_presetCustomImageList -> g_presetObj.customImageList|
 |[v23.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.0)|・デフォルト画像セットの設定(g_presetImageSets)に3つ目、4つ目の項目を追加|
