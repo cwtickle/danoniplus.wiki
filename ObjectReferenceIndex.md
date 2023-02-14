@@ -124,6 +124,7 @@
 - [**multiAppend** (_baseObj, ...rest)](fnc-c0042-multiAppend) [:pencil:](fnc-c0042-multiAppend/_edit)
 - setAttrs (_baseObj, { ...rest })
 - getNumAttr (_baseObj, _attrkey)
+- convertStrToVal (_str)
 
 #### 値や配列のチェック・変換
 - [**hasVal** (_data)](fnc-c0017-hasVal) [:pencil:](fnc-c0017-hasVal/_edit)
