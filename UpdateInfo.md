@@ -7,9 +7,12 @@
 - カスタムキーの中に**部分キーを定義**する機能を追加
 - Reverse設定無効時、R-FlatをFlatと見做す設定を追加
 - 別キーモード用の歌詞表示・背景/マスクモーションを実装
+- 背景・マスクモーションに**色付きオブジェクト**が使えるよう変更
+- 背景・マスクモーションの座標・サイズ部分に**埋め込み変数**が使えるよう変更
+- 背景・マスクモーションの項目に「animation-fill-mode」を追加
 
 ### 💡 Feature Updates
-- [**v30.0.1**](https://github.com/cwtickle/danoniplus/releases/tag/v30.0.1)
+- [**v30.1.1**](https://github.com/cwtickle/danoniplus/releases/tag/v30.1.1) / [**v30.0.1**](https://github.com/cwtickle/danoniplus/releases/tag/v30.0.1)
 
 ### 📔 Documentation
 - [キー数仕様](./keys)
@@ -17,6 +20,8 @@
 - [背景・マスクモーション (back_data, mask_data)](./dos-e0004-animationData)
 - [キー数変化 (keych_data)](./dos-e0006-keychData)
 - 譜面ヘッダー仕様 ( [keyGroupOrder](./dos-h0092-keyGroupOrder) )
+- 共通設定ファイル仕様 ( [デフォルトデザイン・画像設定](./dos-s0005-defaultDesign) )
+- [色付きオブジェクト仕様](./AboutColorObject)
 
 ## ⭐ v29 ([Changelog](Changelog-v29))
 - フリーズアロー（始点）に対して**Fast/Slowを常時カウント**するよう変更
