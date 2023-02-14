@@ -126,6 +126,9 @@ g_customJsObj.preTitle.push(addImages); // 挿入する場所はcustomJsのpreTi
 |
 ```
 
+## 関連項目
+- [背景・マスクモーション (back_data, mask_data)](./dos-e0004-animationData)
+
 ## 更新履歴
 
 |Version|変更内容|
