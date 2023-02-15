@@ -27,7 +27,7 @@
 
 ## v30.1.2 ([2023-02-15](https://github.com/cwtickle/danoniplus/releases/tag/v30.1.2))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v30.1.2/total)](https://github.com/cwtickle/danoniplus/archive/v30.1.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v30.1.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v30.1.2...master#files_bucket)
-- 🐞 ScrollがDefault以外のときに別キーモード用のword/back/maskデータが適用されない場合がある問題を修正 ( PR [#1403](https://github.com/cwtickle/danoniplus/pull/1403) ) <- :boom: [**v30.0.1**](Changelog-latest#v3001-2023-02-11)
+- 🐞 ScrollがDefault以外のときに別キーモード用のword/back/maskデータが適用されない場合がある問題を修正 ( PR [#1403](https://github.com/cwtickle/danoniplus/pull/1403) ) <- :boom: [**v30.0.1**](./Changelog-latest#v3001-2023-02-11)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v30.1.2)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.1.1...v30.1.2#files_bucket)
