@@ -168,7 +168,7 @@ back_data, mask_dataはメイン画面用のため、譜面別にデータを持
 |タイトル|backtitle_data|masktitle_data|masktitle**En**_data|
 |メイン(通常)|back_data, <br>back2_data, <br>...|mask_data, <br>mask2_data, <br>...|mask**En**_data, <br>mask**En**2_data, <br>...|
 |メイン(リバース)|backRev_data, <br>backRev2_data, <br>...|maskRev_data, <br>maskRev2_data, <br>...|maskRev**En**_data, <br>maskRev**En**2_data, <br>...|
-|メイン(Cross, Split 他)|backAlt_data, <br>backAlt2_data, <br>...|maskAlt_data, <br>maskAlt2_data, <br>...|maskAlt**En**_data, <br>maskAlt**En**2_data, <br>...|
+|メイン(Cross, Split 他)|backAlt_data, <br>backAlt2_data, <br>...<br>backCross_data, <br>backFlat_data, <br>...|maskAlt_data, <br>maskAlt2_data, <br>...<br>maskCross_data, <br>maskFlat_data, <br>...|maskAlt**En**_data, <br>maskAlt**En**2_data, <br>...<br>maskCross**En**_data, <br>maskFlat**En**_data, <br>...|
 |リザルト(クリア時)|backresult_data<br>backresult2_data<br>...|maskresult_data<br>maskresult2_data<br>...|maskresult**En**_data<br>maskresult**En**2_data<br>...|
 |リザルト(途中終了時)|backfailedS_data<br>backfailedS2_data<br>...|maskfailedS_data<br>maskfailedS2_data<br>...|maskfailedS**En**_data<br>maskfailedS**En**2_data<br>...|
 |リザルト(ノルマ失敗時)|backfailedB_data<br>backfailedB2_data<br>...|maskfailedB_data<br>maskfailedB2_data<br>...|maskfailedB**En**_data<br>maskfailedB**En**2_data<br>...|
@@ -179,7 +179,7 @@ back_data, mask_dataはメイン画面用のため、譜面別にデータを持
 |----|----|----|----|
 |メイン(通常)|back**A**_data, <br>back**A**2_data, <br>...|mask**A**_data, <br>mask**A**2_data, <br>...|mask**A**En_data, <br>mask**A**En2_data, <br>...|
 |メイン(リバース)|backRev**A**_data, <br>backRev**A**2_data, <br>...|maskRev**A**_data, <br>maskRev**A**2_data, <br>...|maskRev**A**En_data, <br>maskRev**A**En2_data, <br>...|
-|メイン(Cross, Split 他)|backAlt**A**_data, <br>backAlt**A**2_data, <br>...|maskAlt**A**_data, <br>maskAlt**A**2_data, <br>...|maskAlt**A**En_data, <br>maskAlt**A**En2_data, <br>...|
+|メイン(Cross, Split 他)|backAlt**A**_data, <br>backAlt**A**2_data, <br>...<br>backCross**A**_data, <br>backFlat**A**_data, <br>...|maskAlt**A**_data, <br>maskAlt**A**2_data, <br>...<br>maskCross**A**_data, <br>maskFlat**A**_data, <br>...|maskAlt**A**En_data, <br>maskAlt**A**En2_data, <br>...<br>maskCross**A**En_data, <br>maskFlat**A**En_data, <br>...|
 
 - タイトルモーション以外のモーションについては指定が無い場合、  
 例えば 2譜面目のリザルト(ノルマ失敗時) については以下の順で適用されます。
@@ -219,6 +219,7 @@ back_data, mask_dataはメイン画面用のため、譜面別にデータを持
 
 |Version|変更内容|
 |----|----|
+|[v30.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.0)|・スクロール別の背景、マスクモーションに対応 (backCross_data, backSplit_data など)|
 |[v30.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v30.1.1)|・背景、マスクモーションに色付きオブジェクトを実装<br>・背景、マスクモーションの座標、サイズ部分に対して変数埋め込みに対応<br>・背景、マスクモーションに対して"Animation-Fill-Mode"項目を追加|
 |[v30.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v30.0.1)|・背景、マスクモーションの別キーモード用記述対応|
 |[v24.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v24.2.1)|・背景、マスクモーションの多言語対応|
