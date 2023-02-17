@@ -10,9 +10,11 @@
 - 背景・マスクモーションに**色付きオブジェクト**が使えるよう変更
 - 背景・マスクモーションの座標・サイズ部分に**埋め込み変数**が使えるよう変更
 - 背景・マスクモーションの項目に「animation-fill-mode」を追加
+- 矢印・フリーズアローを**スクロール反転**する機能を実装
+- スクロール個別のword/back/maskデータを追加
 
 ### 💡 Feature Updates
-- [**v30.1.1**](https://github.com/cwtickle/danoniplus/releases/tag/v30.1.1) / [**v30.0.1**](https://github.com/cwtickle/danoniplus/releases/tag/v30.0.1)
+- [**v30.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.0) / [**v30.1.1**](https://github.com/cwtickle/danoniplus/releases/tag/v30.1.1) / [**v30.0.1**](https://github.com/cwtickle/danoniplus/releases/tag/v30.0.1)
 
 ### 📔 Documentation
 - [キー数仕様](./keys)
