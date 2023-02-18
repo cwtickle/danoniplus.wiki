@@ -35,6 +35,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v30.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.0)|・改行区切りに対応|
 |[v30.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v30.0.1)|・初回実装|
 
 | [< 矢印・フリーズアローモーション](./dos-e0005-motionData) | **キー数変化** || [速度変化 >](./dos-e0001-speedData) |
