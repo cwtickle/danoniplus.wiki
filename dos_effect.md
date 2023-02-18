@@ -13,3 +13,4 @@ ParaFlaソースとの共用項目には(★)をつけています。
 - [背景・マスクモーション (back_data, mask_data)](dos-e0004-animationData) [:pencil:](dos-e0004-animationData/_edit) 
 - [矢印・フリーズアローモーション (arrowMotion_data, frzMotion_data)](dos-e0005-motionData) [:pencil:](dos-e0005-motionData/_edit) 
 - [キー数変化 (keych_data)](dos-e0006-keychData) [:pencil:](dos-e0006-keychData/_edit)
+- [スクロール反転 (scrollch_data)](dos-e0007-scrollchData) [:pencil:](dos-e0007-scrollchData/_edit)
