@@ -2,7 +2,7 @@
 
 [↑ 譜面エフェクト仕様に戻る](dos_effect)
 
-| [< 矢印・フリーズアローモーション](./dos-e0005-motionData) | **キー数変化** || [速度変化 >](./dos-e0001-speedData) |
+| [< 矢印・フリーズアローモーション](./dos-e0005-motionData) | **キー数変化** | [スクロール反転 >](./dos-e00017-scrollchData) |
 
 ## キー数変化 ( keych_data )
 ### 概要
@@ -38,4 +38,4 @@
 |[v30.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.0)|・改行区切りに対応|
 |[v30.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v30.0.1)|・初回実装|
 
-| [< 矢印・フリーズアローモーション](./dos-e0005-motionData) | **キー数変化** || [速度変化 >](./dos-e0001-speedData) |
+| [< 矢印・フリーズアローモーション](./dos-e0005-motionData) | **キー数変化** | [スクロール反転 >](./dos-e00017-scrollchData) |
