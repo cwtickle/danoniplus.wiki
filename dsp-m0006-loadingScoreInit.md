@@ -52,7 +52,7 @@ subgraph loadingScoreInit
 end;
 
 subgraph X["矢印・フリーズアローデータの格納<br>pushArrows"]
-    x3([start])-->a3["矢印・フリーズアローの出現位置計算<br>calcNotes"]-->b3-->c3-->d3-->e3["歌詞表示、背景/マスク表示のフェードイン時調整処理<br>calcAnimationData"]-->f3["フレーム毎速度配列の作成"]-->y3([end]);
+    x3([start])-->a3["矢印・フリーズアローの出現位置計算<br>calcNotes"]-->b3-->c3-->d3-->e3-->f3["歌詞表示、背景/マスク表示のフェードイン時調整処理<br>calcAnimationData"]-->g3["フレーム毎速度配列の作成"]-->y3([end]);
 end;
 
 subgraph a3["矢印・フリーズアローの出現位置計算 / calcNotes"]
@@ -69,6 +69,10 @@ end;
 
 subgraph d3["モーションデータのタイミング更新・データ格納 / calcDataTiming"]
     a7["ステップゾーンから逆算して<br>初期位置と出現フレーム数を算出<br>getArrowStartFrame"]-->b7["矢印・フリーズアローモーションデータ格納<br>pushCssMotions"];
+end;
+
+subgraph e3["スクロール反転データのタイミング更新・データ格納 / calcDataTiming"]
+    a8["ステップゾーンから逆算して<br>初期位置と出現フレーム数を算出<br>getArrowStartFrame"]-->b8["スクロール反転データ格納<br>pushScrollchs"];
 end;
 
 style b1 fill:#00ffff;
