@@ -63,7 +63,7 @@ Cross, Split 他についてはScrollが`---`以外が指定された場合（�
 |----|----|----|----|
 |メイン(通常)|word_data, <br>word2_data, <br>word**A**_data,<br>word**A**2_data, <br>...|word**Ja**_data, <br>word**Ja**2_data, <br>word**A**Ja_data,<br>word**A**Ja2_data, <br>...|word**En**_data, <br>word**En**2_data, <br>word**A**En_data,<br>word**A**En2_data, <br>...|
 |メイン(リバース)|wordRev_data, <br>wordRev2_data, <br>...|wordRev**Ja**_data, <br>wordRev**Ja**2_data, <br>...|wordRev**En**_data, <br>wordRev**En**2_data, <br>...|
-|メイン(Cross, Split 他)|wordAlt_data, <br>wordAlt2_data, <br>...|wordAlt**Ja**_data, <br>wordAlt**Ja**2_data, <br>...|wordAlt**En**_data, <br>wordAlt**En**2_data, <br>...|
+|メイン(Cross, Split 他)|wordAlt_data, <br>wordAlt2_data, <br>...<br>wordCross_data, <br>wordFlat_data, <br>...|wordAlt**Ja**_data, <br>wordAlt**Ja**2_data, <br>...<br>wordCross**Ja**_data, <br>wordFlat**Ja**_data, <br>...|wordAlt**En**_data, <br>wordAlt**En**2_data, <br>...<br>wordCross**En**_data, <br>wordFlat**En**_data, <br>...|
 
 例えば 2譜面目リバース時については以下の順で適用されます。
 
@@ -95,6 +95,7 @@ Cross, Split 他についてはScrollが`---`以外が指定された場合（�
 
 |Version|変更内容|
 |----|----|
+|[v30.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.0)|・スクロール別の歌詞表示に対応 (wordCross_data, wordSplit_data など)|
 |[v30.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v30.0.1)|・歌詞表示の別キーモード用記述対応|
 |[v24.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v24.2.1)|・歌詞表示の多言語対応|
 |[v15.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.5.0)|・歌詞表示のフォントサイズ変更に対応|
