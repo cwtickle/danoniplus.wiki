@@ -21,6 +21,7 @@
 - [歌詞表示 (word_data)](./dos-e0003-wordData)
 - [背景・マスクモーション (back_data, mask_data)](./dos-e0004-animationData)
 - [キー数変化 (keych_data)](./dos-e0006-keychData)
+- [スクロール反転 (scrollch_data)](./dos-e0007-scrollchData)
 - 譜面ヘッダー仕様 ( [keyGroupOrder](./dos-h0092-keyGroupOrder) )
 - 共通設定ファイル仕様 ( [デフォルトデザイン・画像設定](./dos-s0005-defaultDesign) )
 - [色付きオブジェクト仕様](./AboutColorObject)
