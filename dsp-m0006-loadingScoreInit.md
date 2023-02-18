@@ -99,7 +99,8 @@ subgraph scoreConvert
     h1-->|Yes| y1([end]);
     h1-->|No| i1["全体/個別色変化のマージ処理<br>mergeColorData"];
     i1-->|"矢印・フリーズアローモーション"| j1["矢印・フリーズアローモーションデータの分解<br>setCssMotionData"];
-    j1-->|"歌詞データ"| k1["歌詞データの分解<br>makeWordData"];
+    j1-->|"スクロール反転データ"| j2["スクロール反転データの分解<br>setScrollchData"];
+    j2-->|"歌詞データ"| k1["歌詞データの分解<br>makeWordData"];
     k1-->|"背景/マスクデータ"| l1["背景/マスクデータ(プレイ画面用)の分解<br>makeBackgroundData"];
     l1-->m1["背景/マスクデータ(結果画面用)の分解<br>makeBackgroundResultData"]-->y1;
 end;
