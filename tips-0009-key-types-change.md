@@ -8,7 +8,7 @@
 - **divX**には下段の開始位置、終了位置+1を入れていきます。  
 この例の場合は`9`と`16`です。
 
-<img src="https://user-images.githubusercontent.com/44026291/219953589-c8dab174-7d84-4696-a312-70f9af9efdb8.png" width="90%">
+<img src="https://user-images.githubusercontent.com/44026291/219953589-c8dab174-7d84-4696-a312-70f9af9efdb8.png" width="100%">
 
 ```
 |keyExtraList=11D_2|
@@ -57,6 +57,9 @@
 ```
 |keyGroup11D_2=11L/11LL/11F,11L/11LL/11F,11L,11L,11,11,11/11F,11/11F,7/11/11L/11LL/11F,7/11/11L/11LL/11F,7/11/11L/11LL/11F,7/11/11L/11LL/11F,7/11/11L/11LL/11F,7/11/11L/11LL/11F,7/11/11L/11LL/11F,9C,9C,9C,9C,9C,9C,9C,9C,9C|
 ```
+<img src="https://user-images.githubusercontent.com/44026291/219977493-da70a936-17cb-4ee4-9089-9cff68a8dcc4.png" width="100%">
+
+
 - ただ、新たに追加したキーグループ: 7, 11LL, 11Fはキーコンフィグ上は重複するだけなので、キーコンフィグのリストから外します。この設定は、譜面側の **keyGroupOrder**を使用します。
 ```
 |keyGroupOrder=11,11L,9C| // 11key, 11Lkey, 9Ckey(11key, 11Lkeyの上段部分+おにぎり)モードのみ表示
