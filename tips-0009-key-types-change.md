@@ -8,7 +8,7 @@
 - **divX**には下段の開始位置、終了位置+1を入れていきます。  
 この例の場合は`9`と`16`です。
 
-<img src="https://user-images.githubusercontent.com/44026291/219953589-c8dab174-7d84-4696-a312-70f9af9efdb8.png" width="70%">
+<img src="https://user-images.githubusercontent.com/44026291/219953589-c8dab174-7d84-4696-a312-70f9af9efdb8.png" width="90%">
 
 ```
 |keyExtraList=11D_2|
