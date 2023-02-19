@@ -21,6 +21,7 @@
 - 上記で指定した対応付けに沿って、色番号(colorX)と割り当てる変数名(charaX)、  
 矢印の表示回転量(stepRtnX)、キー割当(keyCtrlX)を割り当てていきます。
 ```
+// 表示順の都合で、11Lkey(上段)→11key(上段)→7key(下段)→9Ckey(上段)の順に指定しています
 |color11D_2=3,3,3,3,4,4,4,4,0,1,0,2,0,1,0,3,3,3,3,2,4,4,4,4|
 |chara11D_2=sleft,sdown,sup,sright,tleft,tdown,tup,tright,left,leftdia,down,space,up,rightdia,right,aleft,adown,aup,aright,aspace,bleft,bdown,bup,bright|
 |stepRtn11D_2=0,-90,90,180,0,-90,90,180,0,-45,-90,onigiri,90,135,180,0,-90,90,180,onigiri,0,-90,90,180|
