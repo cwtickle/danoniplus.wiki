@@ -27,8 +27,7 @@
 |keyCtrl11D_2=87/0,69/0,51/52,82/0,37/0,40/0,38/0,39/0,83/0,68/0,70/0,32/0,74/0,75/0,76/0,87/0,69/0,51/52,82/0,32/0,37/0,40/0,38/0,39/0|
 ```
 
-## 譜面側の設定
-### キー変化データの入れ込み
+## キー変化データの入れ込み
 - キー変化するタイミングを譜面から読み取り、設定していきます。
 - このタイミングでキーの入れ替わりタイミングはアニメーションを予定しているため、一旦キー数を`X`にします。
 ```
@@ -64,3 +63,93 @@
 ```
 |keyGroupOrder=11,11L,9C| // 11key, 11Lkey, 9Ckey(11key, 11Lkeyの上段部分+おにぎり)モードのみ表示
 ```
+
+## アニメーションデータの追加
+- ベースとなる設定が終わったので、キー変化を繋ぐ部分を`mask_data`を使って作成します。
+- 最初の11keyから11Lkeyの変化では、次のような横移動があります。
+
+<img src="https://user-images.githubusercontent.com/44026291/219978128-26abfd52-a8b7-42df-875d-a30d607de4a8.png" width="50%">
+
+- cssアニメーションで、これらの4パターンのアニメーションを作成します。  
+矢印のオブジェクトはそれ自体に回転が掛かっているため、`translateX`で移動した後`rotate`で回転させます。
+- ここでは最初と最後で半周分の回転が掛かるため、移動した後回転が掛かるように設定しています。
+```css
+@keyframes slide1-0 {
+	0% {
+		transform: translateX(0) rotate(0deg);
+		background-color: #ccccff;
+	}
+	
+	100% {
+		transform: translateX(55px) rotate(180deg); /* 55px右へ移動し180度回転 */
+		background-color: #ffcccc;
+	}
+}
+@keyframes slide1-1 {
+	0% {
+		transform: translateX(0) rotate(-90deg);
+		background-color: #ccccff;
+	}
+
+	100% {
+		transform: translateX(-55px) rotate(90deg); /* 55px左へ移動し180度回転 */
+		background-color: #ffcccc;
+	}
+}
+@keyframes slide1-2 {
+	0% {
+		transform: translateX(0) rotate(90deg);
+		background-color: #ccccff;
+	}
+	
+	100% {
+		transform: translateX(-165px) rotate(270deg); /* 165px左へ移動し180度回転 */
+		background-color: #ffcccc;
+	}
+}
+@keyframes slide1-3 {
+	0% {
+		transform: translateX(0) rotate(180deg);
+		background-color: #ccccff;
+	}
+	
+	100% {
+		transform: translateX(-275px) rotate(360deg); /* 275px左へ移動し180度回転 */
+		background-color: #ffcccc;
+	}
+}
+```
+- 次に、このアニメーションを`mask_data`へ追加します。  
+矢印そのものを利用するため、色付きオブジェクトを使用します。
+- 座標部分について一部数式を利用しています。
+
+|種別|計算式|
+|----|----|
+|X座標|`{g_workObj.stepX[j]}`|
+|Y座標|`{g_posObj.stepY + g_posObj.reverseStepY * g_workObj.dividePos[j]}`|
+
+- `g_workObj.stepX[j]`がステップゾーンのX座標、`g_posObj.stepY`がステップゾーン(上段)のY座標、  
+`g_posObj.reverseStepY`がステップゾーン(上段/下段)間の距離を表しています。  
+`g_workObj.dividePos[j]`は通常時は`0`、リバース時は`1`が入ります。
+- `mask_data`の書式に沿って、上で定義したcssアニメーション「slide1-0」～「slide1-3」を反映すると次のように書けます。  
+ここでは20フレームで11Lkeyの上段にステップゾーンが来るように調整しました。
+- 7520フレームでアニメーションを出し、7540フレームで(11Lkeyのステップゾーンを表示するため)アニメーションを全て消去しています。
+```
+|mask_data=
+7520,-,■11⇒(7⇒)11L
+7520,-,□11key上段(4～7)を11Lkey上段(0～3)へ移動
+7520,0,[c]arrow/#ccccff,,{g_workObj.stepX[4]},{g_posObj.stepY + g_posObj.reverseStepY * g_workObj.dividePos[4]},50,50,1,slide1-0,20,forwards
+7520,1,[c]arrow:-90/#ccccff,,{g_workObj.stepX[5]},{g_posObj.stepY + g_posObj.reverseStepY * g_workObj.dividePos[5]},50,50,1,slide1-1,20,forwards
+7520,2,[c]arrow:90/#ccccff,,{g_workObj.stepX[6]},{g_posObj.stepY + g_posObj.reverseStepY * g_workObj.dividePos[6]},50,50,1,slide1-2,20,forwards
+7520,3,[c]arrow:180/#ccccff,,{g_workObj.stepX[7]},{g_posObj.stepY + g_posObj.reverseStepY * g_workObj.dividePos[7]},50,50,1,slide1-3,20,forwards
+7540,ALL
+|
+```
+- 後は同じようにアニメーションを作っていけばアニメーション部分が作成可能です。
+
+## 関連項目
+- 
+
+### ページ作成者
+- ティックル
+
