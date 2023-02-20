@@ -69,7 +69,7 @@
 
 ## アニメーションデータの追加
 - ベースとなる設定が終わったので、キー変化を繋ぐ部分を`mask_data`を使って作成します。
-- 最初の11keyから11Lkeyの変化では、次のような横移動があります。
+- 最初の11keyから11Lkeyの変化では、次のような横移動と回転があります。
 
 <img src="https://user-images.githubusercontent.com/44026291/219978128-26abfd52-a8b7-42df-875d-a30d607de4a8.png" width="50%">
 
