@@ -80,45 +80,37 @@
 @keyframes slide1-0 {
 	0% {
 		transform: translateX(0) rotate(0deg);
-		background-color: #ccccff;
 	}
 	
 	100% {
 		transform: translateX(55px) rotate(180deg); /* 55px右へ移動し180度回転 */
-		background-color: #ffcccc;
 	}
 }
 @keyframes slide1-1 {
 	0% {
 		transform: translateX(0) rotate(-90deg);
-		background-color: #ccccff;
 	}
 
 	100% {
 		transform: translateX(-55px) rotate(90deg); /* 55px左へ移動し180度回転 */
-		background-color: #ffcccc;
 	}
 }
 @keyframes slide1-2 {
 	0% {
 		transform: translateX(0) rotate(90deg);
-		background-color: #ccccff;
 	}
 	
 	100% {
 		transform: translateX(-165px) rotate(270deg); /* 165px左へ移動し180度回転 */
-		background-color: #ffcccc;
 	}
 }
 @keyframes slide1-3 {
 	0% {
 		transform: translateX(0) rotate(180deg);
-		background-color: #ccccff;
 	}
 	
 	100% {
 		transform: translateX(-275px) rotate(360deg); /* 275px左へ移動し180度回転 */
-		background-color: #ffcccc;
 	}
 }
 ```
