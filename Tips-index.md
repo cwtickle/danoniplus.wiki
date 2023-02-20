@@ -11,6 +11,7 @@
 - [作品ページを任意の場所に配置](tips-0007-works-folder) [:pencil:](tips-0007-works-folder/_edit)
 - [WordPressを使って作品を公開](tips-0008-wordpress) [:pencil:](tips-0008-wordpress/_edit)
 - [キー変化作品の実装例](tips-0009-key-types-change) [:pencil:](tips-0009-key-types-change/_edit)
+- [ステップゾーンや矢印全体を一時的に隠す](tips-0010-hide-objects) [:pencil:](tips-0010-hide-objects/_edit)
 
 ## テンプレート
 - [Tipsテンプレート](tips-XXXX-template) [:pencil:](tips-XXXX-template/_edit)
