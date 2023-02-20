@@ -18,6 +18,10 @@
 |scroll9v=---::1,1,-1,-1,-1,-1,-1,1,1/flat::1,1,1,1,1,1,1,1,1$9B_0|
 ```
 
+- この独自Reverseで独自のword/back/maskデータを作成したい場合、  
+`wordReverse_data`, `backReverse_data`などといった変数を使うことで区別が可能です。  
+※`wordRev_data`, `backRev_data`は使えません。
+
 ## ページ作成者
 - ティックル
 
