@@ -196,7 +196,7 @@ back_data, mask_dataはメイン画面用のため、譜面別にデータを持
 |8|backresult_data|リザルト(クリア時)の１譜面目|
 
 ### 変数埋め込み仕様
-- 背景・マスクモーションの座標系、サイズについて変数の埋め込みが可能です。  
+- 背景・マスクモーションの座標について変数の埋め込みが可能です。  
 `{変数}`の形式で指定します。`{}`の中であれば数式も挿入可能です。
 ```
 |mask_data=
@@ -220,7 +220,7 @@ back_data, mask_dataはメイン画面用のため、譜面別にデータを持
 |Version|変更内容|
 |----|----|
 |[v30.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.0)|・スクロール別の背景、マスクモーションに対応 (backCross_data, backSplit_data など)|
-|[v30.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v30.1.1)|・背景、マスクモーションに色付きオブジェクトを実装<br>・背景、マスクモーションの座標、サイズ部分に対して変数埋め込みに対応<br>・背景、マスクモーションに対して"Animation-Fill-Mode"項目を追加|
+|[v30.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v30.1.1)|・背景、マスクモーションに色付きオブジェクトを実装<br>・背景、マスクモーションの座標に対して変数埋め込みに対応<br>・背景、マスクモーションに対して"Animation-Fill-Mode"項目を追加|
 |[v30.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v30.0.1)|・背景、マスクモーションの別キーモード用記述対応|
 |[v24.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v24.2.1)|・背景、マスクモーションの多言語対応|
 |[v18.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.4.0)|・&lt;span&gt;タグ版のDisplayにおいてHTMLタグが使えるように変更|
