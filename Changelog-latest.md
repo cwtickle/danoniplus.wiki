@@ -65,7 +65,7 @@
 ## v30.1.1 ([2023-02-14](https://github.com/cwtickle/danoniplus/releases/tag/v30.1.1))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v30.1.1/total)](https://github.com/cwtickle/danoniplus/archive/v30.1.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v30.1.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v30.1.1...master#files_bucket)
 - ⭐ 背景・マスクモーションに色付きオブジェクトが使えるよう変更 ( PR [#1399](https://github.com/cwtickle/danoniplus/pull/1399), Issue [#900](https://github.com/cwtickle/danoniplus/pull/900) )
-- ⭐ 背景・マスクモーションの座標・サイズ部分に埋め込み変数が使えるよう変更 ( PR [#1401](https://github.com/cwtickle/danoniplus/pull/1401) )
+- ⭐ 背景・マスクモーションの座標部分に埋め込み変数が使えるよう変更 ( PR [#1401](https://github.com/cwtickle/danoniplus/pull/1401) )
 - ⭐ 背景・マスクモーションの項目に「animation-fill-mode」を追加 ( PR [#1399](https://github.com/cwtickle/danoniplus/pull/1399) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v30.1.1)
