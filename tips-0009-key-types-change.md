@@ -151,5 +151,5 @@
 ## 関連項目
 - [キー数仕様](./keys)
 - [背景・マスクモーション (back_data, mask_data)](./dos-e0004-animationData)
-- [キー数変化](./dos-e0005-keychData)
+- [キー数変化](./dos-e0006-keychData)
 - [keyGroupOrder](./dos-h0092-keyGroupOrder) (◇) - キーコンフィグで設定可能な部分キーグループの設定
