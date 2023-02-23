@@ -1,6 +1,8 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/MigrationGuide) | Japanese** 
+
 # アップグレードガイド / Migration Guide
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases)をご覧ください。
-- 更新情報の概要については[更新情報(UpdateInfo)](UpdateInfo)もご覧ください。
+- 更新情報の概要については[更新情報(UpdateInfo)](./UpdateInfo)もご覧ください。
 
 ## ⭐ v29 -> v30
 ReleasesのFiles Changedの項目を参照してください。
@@ -47,10 +49,11 @@ g_workObj.judgFrzHitCnt = [...Array(keyNum)].fill(1);
 ### 2. id: diffFJ の利用開始
 - フリーズアロー始点のFast/Slowを実装したことで、これまで未使用になっていた diffFJ を使うようになりました。  
 矢印用のFast/Slow表記：diffJの表示・非表示を切り替えている場合、フリーズアロー始点用のFast/Slow表記である diffFJ も制御が必要になります。
-- なお、単にFast/Slowを初めから表示しない場合は、[Displayの譜面ヘッダー](https://github.com/cwtickle/danoniplus/wiki/dos-h0057-displayUse)から可能です。
+- なお、単にFast/Slowを初めから表示しない場合は、[Displayの譜面ヘッダー](./dos-h0057-displayUse)から可能です。
 
 #### 🛠 修正事項
 - 作品中で動的にFast/Slow表記を切り替えたい場合、`diffFJ`(フリーズアロー始点のFast/Slow)についても変更対象にするようにしてください。
+
 
 ## ⭐ v27 -> v28
 ReleasesのFiles Changedの項目を参照してください。
@@ -60,9 +63,10 @@ ReleasesのFiles Changedの項目を参照してください。
 デザインを外部から変更している場合、id名の見直しが必要です。
 
 #### 🛠 修正事項
-- 下記及び[ID一覧](IdReferenceIndex)を参考に、id名を見直してください。
+- 下記及び[ID一覧](./IdReferenceIndex)を参考に、id名を見直してください。
     - 削除: lnkScoreDetail, lnkScoreDetailB (共通ボタン廃止のため)
     - 追加: lnkSpeedG, lnkDensityG, lnkToolDifG (個別ボタン追加のため) 
+
 
 ## ⭐ v26 -> v27
 ReleasesのFiles Changedの項目を参照してください。
@@ -72,7 +76,7 @@ ReleasesのFiles Changedの項目を参照してください。
 
 #### 🛠 修正事項
 - プレイ画面から結果画面へ移行するようなリザルトモーションを作成している場合、  
-endFrameで指定しているフレーム数や、リザルトモーションのフレーム数を見直してください。  
+リザルトモーションのフレーム数を見直してください。  
 (backresult_data, maskresult_data)
 
 ### 2. danoni_legacy_function.js へ移動した関数について
@@ -126,7 +130,7 @@ const g_presetStockForceDelList = {
 };
 ```
 
-- 作品別の指定も可能です。[こちら](dos-h0085-stockForceDel)を参考にしてください。
+- 作品別の指定も可能です。[こちら](./dos-h0085-stockForceDel)を参考にしてください。
 
 #### 🛠 修正事項 (方法2)
 - danoni_setting.jsに以下の記述を行うことで、従来の設定を維持できます。  
@@ -199,7 +203,7 @@ const g_lblRenames = {
 #### 🛠 修正事項
 - `g_msgObj`, `g_lblNameObj`の直接修正を止め、  
 別の`danoni_setting.js`を作成することを検討してください。
-- [settingType](dos-h0056-settingType)を使えば、別グループの共通設定を作成することができます。  
+- [settingType](./dos-h0056-settingType)を使えば、別グループの共通設定を作成することができます。  
 |settingType=works|と指定した場合、`danoni_setting_works.js` をその作品の共通設定にできます。
 - その上で、`g_local_msgObj.(lang)`, `g_local_lblNameObj.(lang)`を`g_msgObj`, `g_lblNameObj`の代わりに使用すれば、
 メッセージの上書きが可能になります。
@@ -427,7 +431,7 @@ ReleasesのFiles Changedの項目を参照してください。
 カスタムjsで使用している場合、修正が必要です。
 
 #### 🛠 修正事項
-- [主要オブジェクトのプロパティ](objectMainRef)に記載の変数を使用している場合、修正が必要です。
+- [主要オブジェクトのプロパティ](./objectMainRef)に記載の変数を使用している場合、修正が必要です。
 
 変更前
 ```javascript
@@ -440,7 +444,7 @@ const boostSpd = g_attrObj[`arrow${_j}_${_k}`].boostSpd;
 ```
 
 ### 2. タイトルアニメーションの仕様変更 (ver18.5.0以降)  
-- タイトル文字のアニメーションを譜面ヘッダー：[titleanimation](dos-h0077-titleanimation) にて設定できるようになりました。
+- タイトル文字のアニメーションを譜面ヘッダー：[titleanimation](./dos-h0077-titleanimation) にて設定できるようになりました。
 
 #### 🛠 修正事項
 - 今後、`#lblmusicTitle` にてCSSを直接変更した場合、両方の設定が反映されます。ご注意ください。
@@ -618,7 +622,7 @@ Cross/Split等の実行時は演出OFFにするといった対応が必要です
 
 ## ⭐️ v9 -> v10
 ### 1. スキンファイル追加・画像ファイル名変更
-- [更新情報(UpdateInfo-v10)](UpdateInfo-v10)にも追記していますが、  
+- [更新情報(UpdateInfo-v10)](./UpdateInfo-v10)にも追記していますが、  
 スキン実装によりファイルが追加・変更されています。
 
 #### 🛠 修正事項 (必須)
@@ -742,7 +746,7 @@ const g_presetGaugeCustom = {
 
 ## ⭐️ v6 -> v7
 ### 1. 個別色変化(フリーズアローヒット時)のタイミング変更
-- [個別色変化(color_data)](dos-e0002-colorData)においてフリーズアローヒット時の色のタイミングが変わりました。  
+- [個別色変化(color_data)](./dos-e0002-colorData)においてフリーズアローヒット時の色のタイミングが変わりました。  
 
 |B/A|概要|
 |----|----|
@@ -804,7 +808,7 @@ const g_presetGaugeCustom = {
 
 ## ⭐️ v3 -> v4
 - 特にありません。
-- v4.x以降、[ローカルストレージ保存](LocalStorage)機能が有効となり、  
+- v4.x以降、[ローカルストレージ保存](./LocalStorage)機能が有効となり、  
 ハイスコア等のデータが保存されるようになります。
 
 ## ⭐️ v2 -> v3
@@ -845,4 +849,4 @@ const g_presetGaugeCustom = {
 - 従来のcustomファイルより、共通部分がdanoni_main.jsへ移動しました。
 
 #### 🛠 修正事項（必須）
-- [ver2.1.0への移行について](for_ver2.1.0)をご覧ください。
+- [ver2.1.0への移行について](./for_ver2.1.0)をご覧ください。
