@@ -1,3 +1,5 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/UpdateInfo) | Japanese** 
+
 # 更新情報 / UpdateInfo
 - 新機能を中心にまとめています。
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
