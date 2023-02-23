@@ -1,3 +1,5 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/tips-0009-key-types-change) | Japanese** 
+
 [← Tips Indexに戻る](tips-index)
 # キー変化作品の実装例
 - ver30より、キー変化作品がcustomjsを使わなくても作成できるようになりました。  
