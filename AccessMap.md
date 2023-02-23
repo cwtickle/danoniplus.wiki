@@ -69,7 +69,8 @@
 |[クレジット](dos_header#-クレジット関連)|[tuning](dos-h0017-tuning) (制作者情報) / [makerView](dos-h0050-makerView) (譜面別の制作者表示) / <br>[hashTag](dos-h0018-hashTag) (ハッシュタグ) / [releaseDate](dos-h0036-releaseDate) (更新日)|
 
 ### 自分でカスタムキーを作成したい
-- [キー数仕様](keys) ／ [カスタムキーテンプレート](tips-0004-extrakeys) ／ [色付きオブジェクト仕様](AboutColorObject) ／ [キー数変化](./dos-e0006-keychData)
+- [キー数仕様](keys) ／ [カスタムキーテンプレート](tips-0004-extrakeys) ／ [色付きオブジェクト仕様](AboutColorObject)
+- [キー数変化](./dos-e0006-keychData) ／ [キー変化作品の実装例](./tips-0009-key-types-change)
 
 ### 通常の設定でできないような仕掛けを作りたい (上級者向け、考え方のみ)
 - [カスタムjs(スキンjs)による処理割込み](AboutCustomJs) ／ [カスタム関数の定義](AboutCustomFunction)
