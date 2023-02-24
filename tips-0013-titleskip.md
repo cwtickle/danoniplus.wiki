@@ -46,7 +46,7 @@ function customTitleEnterFrame2() {
                 // マスクへボタンを登録
                 maskTitleSprite.appendChild(lnkSkip);
 		
-        } else if (g_scoreObj.titleFrameNum === 500){
+        } else if (g_scoreObj.titleFrameNum === skipFrameTo){
                 // マスク上のボタン制御を元に戻す（無効化）
                 maskTitleSprite.style.pointerEvents = `none`;
 
