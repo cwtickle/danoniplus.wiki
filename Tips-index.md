@@ -8,7 +8,7 @@
 - [作品ページを任意の場所に配置](tips-0007-works-folder) [:pencil:](tips-0007-works-folder/_edit)
 - [WordPressを使って作品を公開](tips-0008-wordpress) [:pencil:](tips-0008-wordpress/_edit)
 
-## プレイ画面操作
+## プレイ画面のカスタマイズ
 - [背景の表示方法](tips-0002-background) [:pencil:](tips-0002-background/_edit)
 - [画面の位置調整方法](tips-0003-position-adjustment) [:pencil:](tips-0003-position-adjustment/_edit)
 
