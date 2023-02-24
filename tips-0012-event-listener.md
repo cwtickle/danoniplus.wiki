@@ -1,0 +1,50 @@
+[← Tips Indexに戻る](./tips-index)
+
+# イベントリスナーの追加・削除
+- イベントリスナーはキーを押す(keyDown)、クリックする(click)といったイベントが発生したときに実行する処理を紐づけます。
+- 通常は問題ないのですが、カスタムjsで割込み処理を挿入した場合、  
+ページの行き来によってイベントリスナーが二重に発生してしまうことがあります。  
+- Dancing☆Onigiri (CW Edition)では、こういったことを避けるため、イベントリスナー用の関数を別に用意しています。
+
+## 関数概要
+
+|関数名|引数|用途|
+|----|----|----|
+|g_handler.addListener|_target<br>_type<br>_listener<br>_capture|イベントリスナー追加用関数。イベント識別キーを返却する。|
+|g_handler.removeListener|_key|引数に指定したイベント識別キーに対応するイベントリスナーを削除する。|
+
+## 使い方
+### div要素
+```javascript
+const div = document.getElementById(`divTest`);
+
+// リスナー作成時のキーを取得
+const lsnrKey = g_handler.addListener(div, `keydown`, _ => executeFunction());
+
+// リスナーキーを参照できるように、divのプロパティとして追加
+div.setAttribute(`lsnrKey`, lsnrKey);
+
+//---------------------------------------------------
+
+// リスナーキーの削除
+g_handler.removeListener(div.getAttribute(`lsnrKey`));
+```
+
+### window関数（リスナー重複起動対策）
+```javascript
+// 初期化
+g_stateObj.currentListenerKey = ``:
+
+//---------------------------------------------------
+
+// すでにリスナー作成済みの場合は、該当のリスナーキーを削除
+if (g_stateObj.currentListenerKey !== ``) {
+    g_handler.removeListener(g_stateObj.currentListenerKey);
+}
+
+// リスナー作成時のキーを変数に格納
+g_stateObj.currentListenerKey = g_handler.addListener(div, `keydown`, _ => executeFunction());
+```
+
+## ページ作成者
+- ティックル
