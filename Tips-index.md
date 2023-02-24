@@ -17,6 +17,7 @@
 - [WordPressを使って作品を公開](tips-0008-wordpress) [:pencil:](tips-0008-wordpress/_edit)
 
 ## プレイ画面のカスタマイズ
+- [スキップボタンの作成方法(タイトル画面)](tips-0013-titleskip) [:pencil:](tips-0013-titleskip/_edit)
 - [背景の表示方法](tips-0002-background) [:pencil:](tips-0002-background/_edit)
 - [画面の位置調整方法](tips-0003-position-adjustment) [:pencil:](tips-0003-position-adjustment/_edit)
 - [ステップゾーンや矢印全体を一時的に隠す](tips-0010-hide-objects) [:pencil:](tips-0010-hide-objects/_edit)
