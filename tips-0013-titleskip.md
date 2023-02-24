@@ -57,4 +57,4 @@ function customTitleEnterFrame2() {
 ```
 
 ## ページ作成者
--　ティックル
+- ティックル
