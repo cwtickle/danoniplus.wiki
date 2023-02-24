@@ -11,6 +11,7 @@
 ## プレイ画面のカスタマイズ
 - [背景の表示方法](tips-0002-background) [:pencil:](tips-0002-background/_edit)
 - [画面の位置調整方法](tips-0003-position-adjustment) [:pencil:](tips-0003-position-adjustment/_edit)
+- [ステップゾーンや矢印全体を一時的に隠す](tips-0010-hide-objects) [:pencil:](tips-0010-hide-objects/_edit)
 
 ## カスタムJs関連
 - [ボタン処理の拡張・上書き](tips-0005-button-expansion) [:pencil:](tips-0005-button-expansion/_edit)
@@ -20,7 +21,6 @@
 - [カスタムキーテンプレート](tips-0004-extrakeys) [:pencil:](tips-0004-extrakeys/_edit)
 - [既存キーのキーパターン上書き](tips-0006-keypattern-update) [:pencil:](tips-0006-keypattern-update/_edit)
 - [キー変化作品の実装例](tips-0009-key-types-change) [:pencil:](tips-0009-key-types-change/_edit)
-- [ステップゾーンや矢印全体を一時的に隠す](tips-0010-hide-objects) [:pencil:](tips-0010-hide-objects/_edit)
 - [カスタムキーで独自のReverseを設定](tips-0011-original-reverse) [:pencil:](tips-0011-original-reverse/_edit)
 
 ## テンプレート
