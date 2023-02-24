@@ -10,7 +10,7 @@
 
 |関数名|引数|用途|
 |----|----|----|
-|g_handler.addListener|_target<br>_type<br>_listener<br>_capture|イベントリスナー追加用関数。イベント識別キーを返却する。|
+|g_handler.addListener|_target<br>_type<br>_listener<br>_capture|イベントリスナー追加用関数。イベント識別キーを返却する。<br>`_target`: リスナーを追加する対象(div要素, windowなど)<br>`_type`, `_listener`, `_capture`: [EventTarget.addEventListener](https://developer.mozilla.org/ja/docs/Web/API/EventTarget/addEventListener)の引数と同じです。|
 |g_handler.removeListener|_key|引数に指定したイベント識別キーに対応するイベントリスナーを削除する。|
 
 ## 使い方
