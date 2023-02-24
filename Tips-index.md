@@ -13,6 +13,7 @@
 - [キー変化作品の実装例](tips-0009-key-types-change) [:pencil:](tips-0009-key-types-change/_edit)
 - [ステップゾーンや矢印全体を一時的に隠す](tips-0010-hide-objects) [:pencil:](tips-0010-hide-objects/_edit)
 - [カスタムキーで独自のReverseを設定](tips-0011-original-reverse) [:pencil:](tips-0011-original-reverse/_edit)
+- [イベントリスナーの追加・削除](tips-0012-event-listener) [:pencil:](tips-0012-event-listener/_edit)
 
 ## テンプレート
 - [Tipsテンプレート](tips-XXXX-template) [:pencil:](tips-XXXX-template/_edit)
