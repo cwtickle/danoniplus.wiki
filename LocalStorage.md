@@ -22,7 +22,7 @@
 |adjustment|0|作品別のAdjustmentの初期値|
 |volume|75|作品別のVolume(音量)の初期値|
 |highscores|7k-Normal:<br>{ii:700, shakin:20, matari:3, ...}<br>11k-Hard:<br>{ii:1100, shakin:15, matari:2, ...}|譜面別のハイスコア情報を判定数別とスコアに分けて格納。<br>キー数＋譜面名(＋制作者名※)で区別しているため、<br>この組み合わせで重複が起こらないよう譜面名を決める必要がある<br>※譜面ヘッダー：[makerView](dos-h0050-makerView)=trueを指定した場合のみ|
-|reverseX|ON|keyExtraList指定キー(Xkey)におけるReverseの初期値|
+|reverseX|ON|カスタムキー(Xkey)におけるReverseの初期値|
 |keyCtrlX|37, 40, (38,0), 39, 83, 68, 70, 32, 74, 75, 76|カスタムキー(Xkey)におけるキーコンフィグの初期値|
 |keyCtrlPtnX|0|カスタムキー(Xkey)におけるベースとするキーコンフィグパターン|
 |colorX|[3, 3, 3, 3, 0, 1, 0, 2, 0, 1, 0]|カスタムキー(Xkey)におけるレーンごとの色番号指定用配列|
