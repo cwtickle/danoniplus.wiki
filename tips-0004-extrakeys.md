@@ -237,7 +237,7 @@ https://github.com/suzme/danoni-9t
 ```
 
 ## 20key
-<img src="https://user-images.githubusercontent.com/44026291/221349992-ae02b4e5-1b4a-48e2-ad76-503223b0716c.png" width="80%">
+<img src="https://user-images.githubusercontent.com/44026291/221358365-0cc27707-f5f5-40f2-976a-3b59d0cefa71.png" width="75%">
 
 ### 譜面データ本体
 ```
