@@ -12,7 +12,7 @@
 ## 共通（譜面データ本体）
 - 下記で定義するキーを全て適用する場合、次の`keyExtraList`を使ってください。
 ```
-|keyExtraList=6,8i,9v,10,10p,11j,11f,11g,12i,20|
+|keyExtraList=6,8i,9v,10,10p,11j,11f,11g,12i,20,21i|
 ```
 
 ## 6key
@@ -293,7 +293,7 @@ map=11110121212133331111
 ```
 </details>
 
-## 21key
+## 21ikey
 <img src="https://user-images.githubusercontent.com/44026291/221351254-50ac979d-345f-4bc5-b15e-9c313bef2617.png" width="80%">
 
 ### 譜面データ本体
