@@ -43,6 +43,10 @@
 |transKey8i=$$8$8$12$12$12$12|
 ```
 
+## 9tkey
+- 9tkeyはカスタムキー定義だけで完結しません。下記のページをご覧ください。
+https://github.com/suzme/danoni-9t
+
 ## 9vkey
 <img src="https://user-images.githubusercontent.com/44026291/221349811-b692ccbf-9581-4332-9f52-10b016029a24.png" width="70%">
 
