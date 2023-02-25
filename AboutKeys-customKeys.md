@@ -82,7 +82,7 @@
 真ん中の4つのキーを左右で取り合いながらプレイします。
 
 ## 13ikey
-[ 多鍵DB : [14ekey](https://apoi108.sakura.ne.jp/danoni/ta/?keys=13i) ]
+[ 多鍵DB : [13ikey](https://apoi108.sakura.ne.jp/danoni/ta/?keys=13i) ]
 
 <img src="./wiki/keyimg/key13i_01.png" width="40%">
 
