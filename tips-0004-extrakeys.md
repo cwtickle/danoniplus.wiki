@@ -296,24 +296,8 @@ https://github.com/suzme/danoni-9t
 |scale20=1$1| 
 |shuffle20=3,3,3,3,0,0,0,0,4,4,4,4,1,2,2,2,2,2,2,2$20_0|
 ```
-### Dancing☆Onigiriエディター (CW Edition対応)
-- 矢印部分`← ↓ ↑ →`は`Z X C V`キーで代用します。
-- id の値は20以上の値を指定します。他ですでにカスタムキーを追加している場合、被らない数字にしてください。
-```json
-{
-	"20": {
-		"id": 21,
-		"num": 20,
-		"keys": ["KeyW", "KeyE", "Digit3", "KeyR", "KeyG", "KeyN", "KeyJ", "KeyM", "KeyK", "Comma", "KeyL", "Period", "KeyU", "KeyI", "Digit8", "KeyO", "KeyZ", "KeyX", "KeyC", "KeyV"],
-		"alternativeKeys": ["", "", "Digit4", "", "KeyH", "", "", "", "", "", "", "", "", "", "Digit9", "", "", "", "", "" ],
-		"noteNames": ["aleft_data", "adown_data", "aup_data", "aright_data", "oni_data", "left_data", "leftdia_data", "down_data", "space_data", "up_data", "rightdia_data", "right_data", "sleft_data", "sdown_data","sup_data", "sright_data", "bleft_data", "bdown_data","bup_data", "bright_data"],
-		"freezeNames": ["afrzLeft_data", "afrzDown_data", "afrzUp_data", "afrzRight_data", "foni_data", "frzLeft_data", "frzLdia_data", "frzDown_data", "frzSpace_data", "frzUp_data", "frzRdia_data", "frzRight_data", "sfrzLeft_data", "sfrzDown_data","sfrzUp_data", "sfrzRight_data", "bfrzLeft_data", "bfrzDown_data","bfrzUp_data", "bfrzRight_data"],
-		"colorGroup": [3, 3, 3, 3, 2, 0, 1, 0, 1, 0, 1, 0, 2, 2, 2 ,2, 3, 3, 3, 3]
-	}
-}
-```
 
-### 「気分転換にRPG」のエディター
+### 「気分転換にRPG」のエディター(Nkey版)
 
 <details>
 <summary>ここをクリックして表示</summary>
