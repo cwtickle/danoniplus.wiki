@@ -292,6 +292,7 @@ ver27.6.0以降より、既存キーの設定を維持したまま、キーパ�
 |[v27.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.6.0)|・キーパターンの追記設定(appendX)を追加|
 |[v27.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.5.0)|・カスタムキー定義の一部(colorX, charaX, stepRtnX, keyCtrlX, posX, shuffleX, scrollX, assistX)について$区切りの代替として改行区切りに対応|
 |[v27.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.1.0)|・キー別の最小横幅(minWidthX)を追加|
+|[v26.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v26.5.0)|・カスタムキー定義のステップゾーン位置(posX)について小数点に対応|
 |[v26.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v26.2.0)|・作品別のカスタムキー定義に限り、keyExtraList項目を任意化|
 |[v24.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v24.3.0)|・スクロール拡張、キーアシストの名称設定(scrollNameX, assistNameX)を廃止<br>・カスタムキー設定において別パターンの略記指定を追加|
 |[v23.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.4.0)|・キー数の名前設定(keyNameX)を追加|
