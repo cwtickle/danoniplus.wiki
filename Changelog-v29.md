@@ -27,12 +27,14 @@
 
 ## v29.4.2 ([2023-02-26](https://github.com/cwtickle/danoniplus/releases/tag/v29.4.2))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v29.4.2/total)](https://github.com/cwtickle/danoniplus/archive/v29.4.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v29.4.2/support/v29?style=social)](https://github.com/cwtickle/danoniplus/compare/v29.4.2...support/v29#files_bucket)
-- 🐞 カスタムキーのdivXが未定義のとき、ステップゾーンが並ばない問題を修正 ( PR [#1414](https://github.com/cwtickle/danoniplus/pull/1414) ) <- :boom: **initial**
-- 🐞 カスタムキーのshuffleXが未定義のとき、エラーで止まる問題を修正 ( PR [#1414](https://github.com/cwtickle/danoniplus/pull/1414) ) <- :boom: **initial**
+- 🐞 **C)** カスタムキーのdivXが未定義のとき、ステップゾーンが並ばない問題を修正 ( PR [#1414](https://github.com/cwtickle/danoniplus/pull/1414) ) <- :boom: **initial**
+- 🐞 **C)** カスタムキーのshuffleXが未定義のとき、エラーで止まる問題を修正 ( PR [#1414](https://github.com/cwtickle/danoniplus/pull/1414) ) <- :boom: **initial**
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v29.4.2)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v29.4.1...v29.4.2#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v29.4.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v29.4.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v29.4.2/js/danoni_main.js)
+
+---
 
 ## v29.4.1 ([2023-01-28](https://github.com/cwtickle/danoniplus/releases/tag/v29.4.1))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v29.4.1/total)](https://github.com/cwtickle/danoniplus/archive/v29.4.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v29.4.1/support/v29?style=social)](https://github.com/cwtickle/danoniplus/compare/v29.4.1...support/v29#files_bucket)
