@@ -12,7 +12,19 @@
 ## 共通（譜面データ本体）
 - 下記で定義するキーを全て適用する場合、次の`keyExtraList`を使ってください。
 ```
-|keyExtraList=5g,5p,6,7e,8i,9j,9g,9v,10,10p,11j,11f,11g,12i,14e,20,21i|
+|keyExtraList=1,5g,5p,6,7e,8i,9j,9g,9v,10,10p,11j,11f,11g,12i,14e,20,21i|
+```
+## 1key
+<img src="https://user-images.githubusercontent.com/44026291/221399529-b7f00fb5-d53f-45a5-a8f1-857b07ed1086.png" width="50%">
+
+### 譜面データ本体
+```
+|color1=2|
+|chara1=space|
+|div1=1|
+|stepRtn1=onigiri|
+|keyCtrl1=32/0|
+|shuffle1=0|
 ```
 
 ## 5gkey
@@ -26,9 +38,9 @@
 |stepRtn5g=0,45,135,180,giko$5g_0$5_0$5_1$5_2|
 |keyCtrl5g=112/0,113/0,114/0,115/0,13/16$49/0,50/0,51/0,52/0,13/16$5_0$5_1$5_2|
 |blank5g=57.5$57.5$57.5$57.5$57.5|
-|shuffle5g=5_0$5_0$5_0$5_1$5_2|
-|scroll5g=5_0$5_0$5_0$5_1$5_2|
-|transKey5p=$$5$5$5|
+|shuffle5g=5_0$5g_0$5_0$5_1$5_2|
+|scroll5g=5_0$5g_0$5_0$5_1$5_2|
+|transKey5g=$$5$5$5|
 ```
 
 ## 5pkey
