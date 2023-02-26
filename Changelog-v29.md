@@ -27,7 +27,6 @@
 
 ## v29.4.2 ([2023-02-26](https://github.com/cwtickle/danoniplus/releases/tag/v29.4.2))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v29.4.2/total)](https://github.com/cwtickle/danoniplus/archive/v29.4.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v29.4.2/support/v29?style=social)](https://github.com/cwtickle/danoniplus/compare/v29.4.2...support/v29#files_bucket)
-- 🐞 カスタムキーのdivMax値がposXの最大値を取得していないことがある問題を修正 ( PR [#1413](https://github.com/cwtickle/danoniplus/pull/1413) ) <- :boom: [**v30.2.2**](./Changelog-latest#v3022-2023-02-20)
 - 🐞 カスタムキーのdivXが未定義のとき、ステップゾーンが並ばない問題を修正 ( PR [#1414](https://github.com/cwtickle/danoniplus/pull/1414) ) <- **initial**
 - 🐞 カスタムキーのshuffleXが未定義のとき、エラーで止まる問題を修正 ( PR [#1414](https://github.com/cwtickle/danoniplus/pull/1414) ) <- **initial**
 
