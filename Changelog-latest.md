@@ -1,13 +1,13 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/Changelog-latest) | Japanese** 
 
 | **v30** | [**v29 ->**](Changelog-v29)  
-(**🔖 [6 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av30)** )
+(**🔖 [7 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av30)** )
 
 ## 🔃 Files changed (v30)
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v30.2.2/danoni_main.js)|**v30.2.2**|
+|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v30.2.3/danoni_main.js)|**v30.2.3**|
 |/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v30.2.0/danoni_constants.js)|[v30.2.0](./Changelog-latest#v3020-2023-02-17)|
 
 <details>
@@ -24,6 +24,16 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v30.2.3 ([2023-02-26](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v30.2.3/total)](https://github.com/cwtickle/danoniplus/archive/v30.2.3.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v30.2.3/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v30.2.3...master#files_bucket)
+- 🐞 カスタムキーのdivMax値がposXの最大値を取得していないことがある問題を修正 ( PR [#1413](https://github.com/cwtickle/danoniplus/pull/1413) ) <- :boom: [**v30.2.2**](./Changelog-latest#v3022-2023-02-20)
+- 🐞 カスタムキーのdivXが未定義のとき、ステップゾーンが並ばない問題を修正 ( PR [#1414](https://github.com/cwtickle/danoniplus/pull/1414) ) <- **initial**
+- 🐞 カスタムキーのshuffleXが未定義のとき、エラーで止まる問題を修正 ( PR [#1414](https://github.com/cwtickle/danoniplus/pull/1414) ) <- **initial**
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v30.2.3)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.2.2...v30.2.3#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.2.3.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.2.3.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v30.2.3/js/danoni_main.js)
 
 ## v30.2.2 ([2023-02-20](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.2))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v30.2.2/total)](https://github.com/cwtickle/danoniplus/archive/v30.2.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v30.2.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v30.2.2...master#files_bucket)
