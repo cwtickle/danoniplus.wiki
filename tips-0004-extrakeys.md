@@ -21,10 +21,8 @@
 ```
 |color1=2|
 |chara1=space|
-|div1=1|
 |stepRtn1=onigiri|
 |keyCtrl1=32/0|
-|shuffle1=0|
 ```
 
 ## 5gkey
@@ -34,7 +32,6 @@
 ```
 |color5g=5_0$5g_0$5_0$5_1$5_2|
 |chara5g=5_0$5g_0$5_0$5_1$5_2|
-|div5g=5$5$5$5$5|
 |stepRtn5g=0,45,135,180,giko$5g_0$5_0$5_1$5_2|
 |keyCtrl5g=112/0,113/0,114/0,115/0,13/16$49/0,50/0,51/0,52/0,13/16$5_0$5_1$5_2|
 |blank5g=57.5$57.5$57.5$57.5$57.5|
@@ -50,7 +47,6 @@
 ```
 |color5p=0,1,2,1,0$5p_0$5_0$5_1$5_2|
 |chara5p=5_2$5p_0$5_0$5_1$5_2|
-|div5p=5$5$5$5$5|
 |stepRtn5p=-45,45,onigiri,135,-135$5p_0$5_0$5_1$5_2|
 |keyCtrl5p=88/90,69/87,68/70/83,84/82,86/67$66/78,89/85,72/74/75,73/79,77/188$5_0$5_1$5_2|
 |shuffle5p=0,0,0,0,0$5p_0$5_0$5_1$5_2|
@@ -66,7 +62,6 @@
 ```
 |color6=0,1,0,1,0,2$2,0,1,0,1,0|
 |chara6=left,leftdia,down,rightdia,right,space$space,left,leftdia,down,rightdia,right|
-|div6=6$6|
 |stepRtn6=0,45,-90,135,180,onigiri$onigiri,0,45,-90,135,180|
 |keyCtrl6=75/0,79/0,76/0,80/0,187/0,32/0$32/0,75/0,79/0,76/0,80/0,187/0|
 |shuffle6=1,1,1,1,1,0$0,1,1,1,1,1|
@@ -79,7 +74,6 @@
 ```
 |color7e=2,0,1,0,1,0,2,3,3$3,3,2,0,1,0,1,0,2|
 |chara7e=oni,left,down,gor,up,right,space,sleft,sright$sright,sleft,space,right,up,gor,down,left,oni|
-|div7e=9$9|
 |stepRtn7e=onigiri,0,45,-90,135,180,onigiri,iyo,giko$giko,iyo,onigiri,0,45,-90,135,180,onigiri|
 |keyCtrl7e=9/0,83/0,69/0,68/0,82/0,70/0,78/0,54/0,55/0$55/0,56/0,78/0,76/0,80/0,187/0,192/0,186/0,13/0|
 |blank7e=52.5$52.5|
@@ -95,7 +89,6 @@
 |color8i=1,1,1,2,0,0,0,0$8i_0$8_0$8_1$8_2$8_3$8_4$8_5|
 |chara8i=left,leftdia,down,space,up,rightdia,right,sleft$8i_0$left,leftdia,down,up,rightdia,right,sleft,space$space,left,leftdia,down,up,rightdia,right,sleft$8i_3$8i_3$8i_3$8i_3|
 |pos8i=0,1,2,3,4,5,6,7$8i_0$8_0$8_1$8_2$8_3$8_4$8_5|
-|div8i=8$8$8$8$8$8$8$8|
 |stepRtn8i=0,-90,180,onigiri,0,-90,90,180$giko,morara,iyo,onigiri,0,-90,90,180$8_0$8_1$8_2$8_3$8_4$8_5|
 |keyCtrl8i=65/90,83/88,68/67,32/0,37/0,40/0,38/0,39/0$8i_0$8_0$8_1$8_2$8_3$8_4$8_5|
 |shuffle8i=0,0,0,2,1,1,1,1$8i_0$8_0$8_1$8_2$8_3$8_4$8_5|
@@ -109,7 +102,6 @@
 ```
 |color9j=2,0,1,0,2,0,1,0,2$9A_0$9A_1$9A_2|
 |chara9j=9A_0$9A_0$9A_1$9A_2|
-|div9j=9$9$9$9|
 |stepRtn9j=giko,0,-45,-90,onigiri,90,135,180,iyo$9A_0$9A_1$9A_2|
 |keyCtrl9j=9/0,83/0,68/0,70/0,32/0,74/0,75/0,76/0,13/0$9A_0$9A_1$9A_2|
 |shuffle9j=1,0,0,0,1,0,0,0,1$9A_0$9A_1$9A_2|
@@ -124,7 +116,6 @@
 ```
 |color9g=0,0,0,0,1,1,1,1,2$9g_0|
 |chara9g=left,down,up,right,sleft,sdown,sup,sright,space$9g_0|
-|div9g=9$9|
 |stepRtn9g=0,45,135,180,0,45,135,180,giko$9g_0|
 |keyCtrl9g=112/0,113/0,114/0,115/0,116/0,117/0,118/0,119/0,13/16$49/0,50/0,51/0,52/0,53/0,54/0,55/0,56/0,13/16|
 |blank9g=52.5$52.5|
@@ -142,7 +133,6 @@ https://github.com/suzme/danoni-9t
 ```
 |chara9v=9B_0$9B_0|
 |color9v=1,0,1,0,2,0,1,0,1$9B_0|
-|div9v=9$9|
 |keyCtrl9v=52/0,82/0,70/0,86/0,32/0,78/0,74/0,73/0,57/0$9B_0|
 |pos9v=0,1,2,3,4,5,6,7,8$0,1,2,3,4,5,6,7,8|
 |scroll9v=---::1,1,-1,-1,-1,-1,-1,1,1/flat::1,1,1,1,1,1,1,1,1$9B_0|
@@ -159,7 +149,6 @@ https://github.com/suzme/danoni-9t
 |minWidth10=650|
 |color10=0,0,0,0,2,1,1,1,1,2|
 |chara10=left,down,up,right,space,sleft,sdown,sup,sright,sspace|
-|div10=10|
 |stepRtn10=0,-90,90,180,onigiri,0,-90,90,180,onigiri|
 |keyCtrl10=83/0,68/0,69/82,70/0,32/0,74/0,75/0,73/79,76/0,13/0|
 |blank10=52.5|
@@ -193,7 +182,6 @@ https://github.com/suzme/danoni-9t
 |color11j=2,0,0,0,0,2,3,3,3,3,2|
 |chara11j=gor,left,down,up,right,space,sleft,sdown,sup,sright,siyo|
 |stepRtn11j=giko,0,-90,90,180,onigiri,0,-90,90,180,iyo|
-|div11j=11|
 |keyCtrl11j=9/0,83/0,68/0,69/82,70/0,32/0,74/0,75/0,73/79,76/0,13/0|
 |blank11j=50|
 |shuffle11j=0,1,1,1,1,2,3,3,3,3,4|
@@ -247,7 +235,6 @@ https://github.com/suzme/danoni-9t
 |color12i=1,0,1,0,3,3,3,3,0,1,0,1$12i_0|
 |chara12i=oni,left,leftdia,down,sleft,sdown,sup,sright,space,up,rightdia,right$12i_0|
 |pos12i=0,1,2,3,4,5,6,7,8,9,10,11$12i_0|
-|div12i=12$12|
 |stepRtn12i=45,0,-45,-90,giko,onigiri,iyo,c,90,135,180,225$12i_0|
 |keyCtrl12i=112/0,113/0,114/0,115/0,116/0,117/0,118/0,119/0,120/0,121/0,122/0,123/0$81/0,87/0,69/0,82/0,84/0,89/0,85/0,73/0,79/0,80/0,192/0,219/0|
 |shuffle12i=0,0,0,0,1,1,1,1,2,2,2,2$12i_0|
@@ -397,7 +384,7 @@ map=11110121212133331111
 ```
 
 ## 動作確認バージョン
-- ver24.3.0以降
+- ver30.2.3, ver29.4.2, ver28.6.6, ver24.6.15以降
 
 ## ページ作成者
 - ティックル
