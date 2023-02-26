@@ -232,7 +232,6 @@ https://github.com/suzme/danoni-9t
 |minWidth12i=675|
 |color12i=1,0,1,0,3,3,3,3,0,1,0,1$12i_0|
 |chara12i=oni,left,leftdia,down,sleft,sdown,sup,sright,space,up,rightdia,right$12i_0|
-|pos12i=0,1,2,3,4,5,6,7,8,9,10,11$12i_0|
 |stepRtn12i=45,0,-45,-90,giko,onigiri,iyo,c,90,135,180,225$12i_0|
 |keyCtrl12i=112/0,113/0,114/0,115/0,116/0,117/0,118/0,119/0,120/0,121/0,122/0,123/0$81/0,87/0,69/0,82/0,84/0,89/0,85/0,73/0,79/0,80/0,192/0,219/0|
 |shuffle12i=0,0,0,0,1,1,1,1,2,2,2,2$12i_0|
