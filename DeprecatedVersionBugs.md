@@ -8,14 +8,16 @@
 それ以前のバージョンでは、別の不具合が残っている可能性があります。  
 
 ## v27
-- (現状なし)
+- カスタムキー定義におけるdivXが未定義のとき、ステップゾーンが横に並ばない ⇒ ( [v30.2.3](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3) / [fix](https://github.com/cwtickle/danoniplus/pull/1414) )
 
 ## v26
+- カスタムキー定義におけるdivXが未定義のとき、ステップゾーンが横に並ばない ⇒ ( [v30.2.3](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3) / [fix](https://github.com/cwtickle/danoniplus/pull/1414) )
 - カスタムキー定義におけるdivXの第2要素がposX末尾要素の最大値で無い場合、キーコンフィグ保存後にステップゾーン（下段）がずれる ⇒ ( [v29.3.5](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.5) / [Fix](https://github.com/cwtickle/danoniplus/pull/1385) )
 - 速度が激しく変化する場合にタイミングがステップゾーン位置からずれることがある ⇒ ( [v29.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1372) )
 - Motionオプションを使用し、フリーズアローについてタイミングをずらして押したとき、そのズレの中にストップが含まれていると、処理が止まる可能性がある ⇒ ( [v29.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1366) )
 
 ## v25
+- カスタムキー定義におけるdivXが未定義のとき、ステップゾーンが横に並ばない ⇒ ( [v30.2.3](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3) / [fix](https://github.com/cwtickle/danoniplus/pull/1414) )
 - カスタムキー定義におけるdivXの第2要素がposX末尾要素の最大値で無い場合、キーコンフィグ保存後にステップゾーン（下段）がずれる ⇒ ( [v29.3.5](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.5) / [Fix](https://github.com/cwtickle/danoniplus/pull/1385) )
 - 速度が激しく変化する場合にタイミングがステップゾーン位置からずれることがある ⇒ ( [v29.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1372) )
 - Motionオプションを使用し、フリーズアローについてタイミングをずらして押したとき、そのズレの中にストップが含まれていると、処理が止まる可能性がある ⇒ ( [v29.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1366) )
@@ -23,6 +25,7 @@
 - フリーズアローを強制削除した場合の判定関数の引数が判定対象の差分フレーム数になっていない ⇒ ( [v28.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1343) )
 
 ## v23
+- カスタムキー定義におけるdivXが未定義のとき、ステップゾーンが横に並ばない ⇒ ( [v30.2.3](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3) / [fix](https://github.com/cwtickle/danoniplus/pull/1414) )
 - カスタムキー定義におけるdivXの第2要素がposX末尾要素の最大値で無い場合、キーコンフィグ保存後にステップゾーン（下段）がずれる ⇒ ( [v29.3.5](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.5) / [Fix](https://github.com/cwtickle/danoniplus/pull/1385) )
 - 速度が激しく変化する場合にタイミングがステップゾーン位置からずれることがある ⇒ ( [v29.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1372) )
 - Motionオプションを使用し、フリーズアローについてタイミングをずらして押したとき、そのズレの中にストップが含まれていると、処理が止まる可能性がある ⇒ ( [v29.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1366) )
@@ -30,6 +33,7 @@
 - 重複するID名があり、デザインをカスタムjs側から変更することができない場合がある ⇒ ( [v27.8.1](https://github.com/cwtickle/danoniplus/releases/tag/v27.8.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1300) )
 
 ## v22
+- カスタムキー定義におけるdivXが未定義のとき、ステップゾーンが横に並ばない ⇒ ( [v30.2.3](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3) / [fix](https://github.com/cwtickle/danoniplus/pull/1414) )
 - カスタムキー定義におけるdivXの第2要素がposX末尾要素の最大値で無い場合、キーコンフィグ保存後にステップゾーン（下段）がずれる ⇒ ( [v29.3.5](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.5) / [Fix](https://github.com/cwtickle/danoniplus/pull/1385) )
 - 速度が激しく変化する場合にタイミングがステップゾーン位置からずれることがある ⇒ ( [v29.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1372) )
 - フリーズアローを強制削除した場合の判定関数の引数が判定対象の差分フレーム数になっていない ⇒ ( [v28.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1343) )
@@ -37,12 +41,14 @@
 - 9Akeyでキーパターン移動中に9Bkeyを通過すると9Akey(Pattern: 1)の配色がおかしくなる ⇒ ( [v24.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v24.5.1) ) ※実装方法が異なるため、同様の修正が困難
 
 ## v21
+- カスタムキー定義におけるdivXが未定義のとき、ステップゾーンが横に並ばない ⇒ ( [v30.2.3](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3) / [fix](https://github.com/cwtickle/danoniplus/pull/1414) )
 - カスタムキー定義におけるdivXの第2要素がposX末尾要素の最大値で無い場合、キーコンフィグ保存後にステップゾーン（下段）がずれる ⇒ ( [v29.3.5](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.5) / [Fix](https://github.com/cwtickle/danoniplus/pull/1385) )
 - 速度が激しく変化する場合にタイミングがステップゾーン位置からずれることがある ⇒ ( [v29.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1372) )
 - フリーズアローを強制削除した場合の判定関数の引数が判定対象の差分フレーム数になっていない ⇒ ( [v28.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1343) )
 - 重複するID名があり、デザインをカスタムjs側から変更することができない場合がある ⇒ ( [v27.8.1](https://github.com/cwtickle/danoniplus/releases/tag/v27.8.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1300) )
 
 ## v20
+- カスタムキー定義におけるdivXが未定義のとき、ステップゾーンが横に並ばない ⇒ ( [v30.2.3](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3) / [fix](https://github.com/cwtickle/danoniplus/pull/1414) )
 - カスタムキー定義におけるdivXの第2要素がposX末尾要素の最大値で無い場合、キーコンフィグ保存後にステップゾーン（下段）がずれる ⇒ ( [v29.3.5](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.5) / [Fix](https://github.com/cwtickle/danoniplus/pull/1385) )
 - 速度が激しく変化する場合にタイミングがステップゾーン位置からずれることがある ⇒ ( [v29.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1372) )
 - フリーズアローを強制削除した場合の判定関数の引数が判定対象の差分フレーム数になっていない ⇒ ( [v28.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1343) )
@@ -57,11 +63,13 @@
 - 遅めにフリーズアローを押し始めると、終端の直後に次のフリーズアローが存在する場合にのみ、最後まで押し切ってもイクナイ判定となってしまう ⇒ ( [v23.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1110) )
 
 ## v19
+- カスタムキー定義におけるdivXが未定義のとき、ステップゾーンが横に並ばない ⇒ ( [v30.2.3](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3) / [fix](https://github.com/cwtickle/danoniplus/pull/1414) )
 - カスタムキー定義におけるdivXの第2要素がposX末尾要素の最大値で無い場合、キーコンフィグ保存後にステップゾーン（下段）がずれる ⇒ ( [v29.3.5](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.5) / [Fix](https://github.com/cwtickle/danoniplus/pull/1385) )
 - 速度が激しく変化する場合にタイミングがステップゾーン位置からずれることがある ⇒ ( [v29.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1372) )
 - フリーズアローを強制削除した場合の判定関数の引数が判定対象の差分フレーム数になっていない ⇒ ( [v28.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1343) )
 
 ## v18
+- カスタムキー定義におけるdivXが未定義のとき、ステップゾーンが横に並ばない ⇒ ( [v30.2.3](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3) / [fix](https://github.com/cwtickle/danoniplus/pull/1414) )
 - カスタムキー定義におけるdivXの第2要素がposX末尾要素の最大値で無い場合、キーコンフィグ保存後にステップゾーン（下段）がずれる ⇒ ( [v29.3.5](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.5) / [Fix](https://github.com/cwtickle/danoniplus/pull/1385) )
 - 速度が激しく変化する場合にタイミングがステップゾーン位置からずれることがある ⇒ ( [v29.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1372) )
 - フリーズアローを強制削除した場合の判定関数の引数が判定対象の差分フレーム数になっていない ⇒ ( [v28.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1343) )
@@ -76,6 +84,7 @@
 - 空の矢印データを含む譜面にS-Randomをかけるとフルコン演出が早まって表示される ⇒ ( [v21.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1044) )
 
 ## v17
+- カスタムキー定義におけるdivXが未定義のとき、ステップゾーンが横に並ばない ⇒ ( [v30.2.3](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3) / [fix](https://github.com/cwtickle/danoniplus/pull/1414) )
 - カスタムキー定義におけるdivXの第2要素がposX末尾要素の最大値で無い場合、キーコンフィグ保存後にステップゾーン（下段）がずれる ⇒ ( [v29.3.5](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.5) / [Fix](https://github.com/cwtickle/danoniplus/pull/1385) )
 - 速度が激しく変化する場合にタイミングがステップゾーン位置からずれることがある ⇒ ( [v29.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1372) )
 - フリーズアローを強制削除した場合の判定関数の引数が判定対象の差分フレーム数になっていない ⇒ ( [v28.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1343) )
@@ -90,6 +99,7 @@
 - 空の矢印データを含む譜面にS-Randomをかけるとフルコン演出が早まって表示される ⇒ ( [v21.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1044) )
 
 ## v16
+- カスタムキー定義におけるdivXが未定義のとき、ステップゾーンが横に並ばない ⇒ ( [v30.2.3](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3) / [fix](https://github.com/cwtickle/danoniplus/pull/1414) )
 - カスタムキー定義におけるdivXの第2要素がposX末尾要素の最大値で無い場合、キーコンフィグ保存後にステップゾーン（下段）がずれる ⇒ ( [v29.3.5](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.5) / [Fix](https://github.com/cwtickle/danoniplus/pull/1385) )
 - 速度が激しく変化する場合にタイミングがステップゾーン位置からずれることがある ⇒ ( [v29.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1372) )
 - フリーズアローを強制削除した場合の判定関数の引数が判定対象の差分フレーム数になっていない ⇒ ( [v28.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1343) )
@@ -104,6 +114,7 @@
 - 空の矢印データを含む譜面にS-Randomをかけるとフルコン演出が早まって表示される ⇒ ( [v21.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1044) )
 
 ## v15
+- カスタムキー定義におけるdivXが未定義のとき、ステップゾーンが横に並ばない ⇒ ( [v30.2.3](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3) / [fix](https://github.com/cwtickle/danoniplus/pull/1414) )
 - カスタムキー定義におけるdivXの第2要素がposX末尾要素の最大値で無い場合、キーコンフィグ保存後にステップゾーン（下段）がずれる ⇒ ( [v29.3.5](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.5) / [Fix](https://github.com/cwtickle/danoniplus/pull/1385) )
 - 速度が激しく変化する場合にタイミングがステップゾーン位置からずれることがある ⇒ ( [v29.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1372) )
 - フリーズアローを強制削除した場合の判定関数の引数が判定対象の差分フレーム数になっていない ⇒ ( [v28.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1343) )
@@ -126,6 +137,7 @@ ColorTypeの挙動により、Display:Colorの切り替えができてしまう 
 speed_changeが優先されてしまう ⇒ ( [v18.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.1.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/884) )
 
 ## v14
+- カスタムキー定義におけるdivXが未定義のとき、ステップゾーンが横に並ばない ⇒ ( [v30.2.3](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3) / [fix](https://github.com/cwtickle/danoniplus/pull/1414) )
 - カスタムキー定義におけるdivXの第2要素がposX末尾要素の最大値で無い場合、キーコンフィグ保存後にステップゾーン（下段）がずれる ⇒ ( [v29.3.5](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.5) / [Fix](https://github.com/cwtickle/danoniplus/pull/1385) )
 - 速度が激しく変化する場合にタイミングがステップゾーン位置からずれることがある ⇒ ( [v29.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1372) )
 - フリーズアローを強制削除した場合の判定関数の引数が判定対象の差分フレーム数になっていない ⇒ ( [v28.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1343) )
@@ -139,6 +151,7 @@ speed_changeが優先されてしまう ⇒ ( [v18.1.0](https://github.com/cwtic
 - 遅めにフリーズアローを押し始めると、終端の直後に次のフリーズアローが存在する場合にのみ、最後まで押し切ってもイクナイ判定となってしまう ⇒ ( [v23.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1110) )
 
 ## v13
+- カスタムキー定義におけるdivXが未定義のとき、ステップゾーンが横に並ばない ⇒ ( [v30.2.3](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3) / [fix](https://github.com/cwtickle/danoniplus/pull/1414) )
 - カスタムキー定義におけるdivXの第2要素がposX末尾要素の最大値で無い場合、キーコンフィグ保存後にステップゾーン（下段）がずれる ⇒ ( [v29.3.5](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.5) / [Fix](https://github.com/cwtickle/danoniplus/pull/1385) )
 - 速度が激しく変化する場合にタイミングがステップゾーン位置からずれることがある ⇒ ( [v29.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1372) )
 - フリーズアローを強制削除した場合の判定関数の引数が判定対象の差分フレーム数になっていない ⇒ ( [v28.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1343) )
@@ -164,6 +177,7 @@ speed_changeが優先されてしまう ⇒ ( [v18.1.0](https://github.com/cwtic
 - リトライ時に稀に早回しになる ⇒ ( [v16.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v16.2.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/810) )
 
 ## v12
+- カスタムキー定義におけるdivXが未定義のとき、ステップゾーンが横に並ばない ⇒ ( [v30.2.3](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3) / [fix](https://github.com/cwtickle/danoniplus/pull/1414) )
 - カスタムキー定義におけるdivXの第2要素がposX末尾要素の最大値で無い場合、キーコンフィグ保存後にステップゾーン（下段）がずれる ⇒ ( [v29.3.5](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.5) / [Fix](https://github.com/cwtickle/danoniplus/pull/1385) )
 - 速度が激しく変化する場合にタイミングがステップゾーン位置からずれることがある ⇒ ( [v29.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1372) )
 - フリーズアローを強制削除した場合の判定関数の引数が判定対象の差分フレーム数になっていない ⇒ ( [v28.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1343) )
@@ -194,6 +208,7 @@ speed_changeが優先されてしまう ⇒ ( [v18.1.0](https://github.com/cwtic
 - 特殊キーの後に通常キーの譜面があると譜面選択ができなくなる ⇒ ( [v15.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/729) )
 
 ## v11
+- カスタムキー定義におけるdivXが未定義のとき、ステップゾーンが横に並ばない ⇒ ( [v30.2.3](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3) / [fix](https://github.com/cwtickle/danoniplus/pull/1414) )
 - カスタムキー定義におけるdivXの第2要素がposX末尾要素の最大値で無い場合、キーコンフィグ保存後にステップゾーン（下段）がずれる ⇒ ( [v29.3.5](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.5) / [Fix](https://github.com/cwtickle/danoniplus/pull/1385) )
 - 速度が激しく変化する場合にタイミングがステップゾーン位置からずれることがある ⇒ ( [v29.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1372) )
 - フリーズアローを強制削除した場合の判定関数の引数が判定対象の差分フレーム数になっていない ⇒ ( [v28.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1343) )
@@ -224,6 +239,7 @@ speed_changeが優先されてしまう ⇒ ( [v18.1.0](https://github.com/cwtic
 差分フレーム数としてマイナス値が渡せていない ⇒ ( [v14.3.4](https://github.com/cwtickle/danoniplus/releases/tag/v14.3.4) / [Fix](https://github.com/cwtickle/danoniplus/pull/684) )
 
 ## v10
+- カスタムキー定義におけるdivXが未定義のとき、ステップゾーンが横に並ばない ⇒ ( [v30.2.3](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3) / [fix](https://github.com/cwtickle/danoniplus/pull/1414) )
 - カスタムキー定義におけるdivXの第2要素がposX末尾要素の最大値で無い場合、キーコンフィグ保存後にステップゾーン（下段）がずれる ⇒ ( [v29.3.5](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.5) / [Fix](https://github.com/cwtickle/danoniplus/pull/1385) )
 - 速度が激しく変化する場合にタイミングがステップゾーン位置からずれることがある ⇒ ( [v29.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1372) )
 - フリーズアローを強制削除した場合の判定関数の引数が判定対象の差分フレーム数になっていない ⇒ ( [v28.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1343) )
@@ -258,6 +274,7 @@ speed_changeが優先されてしまう ⇒ ( [v18.1.0](https://github.com/cwtic
 - スコアを独自計算している場合、ハイスコア差分が計算されない ⇒ ( [v12.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v12.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/616) )
 
 ## v9
+- カスタムキー定義におけるdivXが未定義のとき、ステップゾーンが横に並ばない ⇒ ( [v30.2.3](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3) / [fix](https://github.com/cwtickle/danoniplus/pull/1414) )
 - カスタムキー定義におけるdivXの第2要素がposX末尾要素の最大値で無い場合、キーコンフィグ保存後にステップゾーン（下段）がずれる ⇒ ( [v29.3.5](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.5) / [Fix](https://github.com/cwtickle/danoniplus/pull/1385) )
 - 速度が激しく変化する場合にタイミングがステップゾーン位置からずれることがある ⇒ ( [v29.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1372) )
 - フリーズアローを強制削除した場合の判定関数の引数が判定対象の差分フレーム数になっていない ⇒ ( [v28.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1343) )
@@ -270,6 +287,7 @@ speed_changeが優先されてしまう ⇒ ( [v18.1.0](https://github.com/cwtic
 - 空の矢印データを含む譜面にS-Randomをかけるとフルコン演出が早まって表示される ⇒ ( [v21.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1044) )
 
 ## v8
+- カスタムキー定義におけるdivXが未定義のとき、ステップゾーンが横に並ばない ⇒ ( [v30.2.3](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3) / [fix](https://github.com/cwtickle/danoniplus/pull/1414) )
 - カスタムキー定義におけるdivXの第2要素がposX末尾要素の最大値で無い場合、キーコンフィグ保存後にステップゾーン（下段）がずれる ⇒ ( [v29.3.5](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.5) / [Fix](https://github.com/cwtickle/danoniplus/pull/1385) )
 - 速度が激しく変化する場合にタイミングがステップゾーン位置からずれることがある ⇒ ( [v29.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1372) )
 - フリーズアローを強制削除した場合の判定関数の引数が判定対象の差分フレーム数になっていない ⇒ ( [v28.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1343) )
@@ -301,6 +319,7 @@ speed_changeが優先されてしまう ⇒ ( [v18.1.0](https://github.com/cwtic
 - MacOS, iOS (Safari)においてエンコードした音楽データが再生できない ⇒ ( [v9.4.15](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.15) / [Fix](https://github.com/cwtickle/danoniplus/compare/v9.4.14...v9.4.15) )
 
 ## v7
+- カスタムキー定義におけるdivXが未定義のとき、ステップゾーンが横に並ばない ⇒ ( [v30.2.3](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3) / [fix](https://github.com/cwtickle/danoniplus/pull/1414) )
 - カスタムキー定義におけるdivXの第2要素がposX末尾要素の最大値で無い場合、キーコンフィグ保存後にステップゾーン（下段）がずれる ⇒ ( [v29.3.5](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.5) / [Fix](https://github.com/cwtickle/danoniplus/pull/1385) )
 - 速度が激しく変化する場合にタイミングがステップゾーン位置からずれることがある ⇒ ( [v29.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1372) )
 - フリーズアローを強制削除した場合の判定関数の引数が判定対象の差分フレーム数になっていない ⇒ ( [v28.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1343) )
@@ -328,6 +347,7 @@ speed_changeが優先されてしまう ⇒ ( [v18.1.0](https://github.com/cwtic
 - MacOS, iOS (Safari)においてWeb Audio APIが動作しない ⇒ ( [v10.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v10.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/527) )
 
 ## v6
+- カスタムキー定義におけるdivXが未定義のとき、ステップゾーンが横に並ばない ⇒ ( [v30.2.3](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3) / [fix](https://github.com/cwtickle/danoniplus/pull/1414) )
 - カスタムキー定義におけるdivXの第2要素がposX末尾要素の最大値で無い場合、キーコンフィグ保存後にステップゾーン（下段）がずれる ⇒ ( [v29.3.5](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.5) / [Fix](https://github.com/cwtickle/danoniplus/pull/1385) )
 - 速度が激しく変化する場合にタイミングがステップゾーン位置からずれることがある ⇒ ( [v29.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1372) )
 - フリーズアローを強制削除した場合の判定関数の引数が判定対象の差分フレーム数になっていない ⇒ ( [v28.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1343) )
@@ -354,6 +374,7 @@ speed_changeが優先されてしまう ⇒ ( [v18.1.0](https://github.com/cwtic
 - MacOS, iOS (Safari)においてWeb Audio APIが動作しない ⇒ ( [v10.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v10.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/527) )
 
 ## v5
+- カスタムキー定義におけるdivXが未定義のとき、ステップゾーンが横に並ばない ⇒ ( [v30.2.3](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3) / [fix](https://github.com/cwtickle/danoniplus/pull/1414) )
 - カスタムキー定義におけるdivXの第2要素がposX末尾要素の最大値で無い場合、キーコンフィグ保存後にステップゾーン（下段）がずれる ⇒ ( [v29.3.5](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.5) / [Fix](https://github.com/cwtickle/danoniplus/pull/1385) )
 - 速度が激しく変化する場合にタイミングがステップゾーン位置からずれることがある ⇒ ( [v29.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1372) )
 - フリーズアローを強制削除した場合の判定関数の引数が判定対象の差分フレーム数になっていない ⇒ ( [v28.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1343) )
@@ -378,6 +399,7 @@ speed_changeが優先されてしまう ⇒ ( [v18.1.0](https://github.com/cwtic
 - MacOS, iOS (Safari)においてエンコードした音楽データが再生できない ⇒ ( [v9.4.15](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.15) / [Fix](https://github.com/cwtickle/danoniplus/compare/v9.4.14...v9.4.15) )
 
 ## v4
+- カスタムキー定義におけるdivXが未定義のとき、ステップゾーンが横に並ばない ⇒ ( [v30.2.3](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3) / [fix](https://github.com/cwtickle/danoniplus/pull/1414) )
 - カスタムキー定義におけるdivXの第2要素がposX末尾要素の最大値で無い場合、キーコンフィグ保存後にステップゾーン（下段）がずれる ⇒ ( [v29.3.5](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.5) / [Fix](https://github.com/cwtickle/danoniplus/pull/1385) )
 - 速度が激しく変化する場合にタイミングがステップゾーン位置からずれることがある ⇒ ( [v29.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1372) )
 - Display画面から直接開始した場合、プレイ後キーコンフィグ画面に戻るとキーパターンがデータセーブ有効時、Selfにならない ⇒ ( [v23.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.5.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1136) )
@@ -397,6 +419,7 @@ speed_changeが優先されてしまう ⇒ ( [v18.1.0](https://github.com/cwtic
 - MacOS, iOS (Safari)においてWeb Audio APIが動作しない ⇒ ( [v10.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v10.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/527) )
 
 ## v3
+- カスタムキー定義におけるdivXが未定義のとき、ステップゾーンが横に並ばない ⇒ ( [v30.2.3](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3) / [fix](https://github.com/cwtickle/danoniplus/pull/1414) )
 - カスタムキー定義におけるdivXの第2要素がposX末尾要素の最大値で無い場合、キーコンフィグ保存後にステップゾーン（下段）がずれる ⇒ ( [v29.3.5](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.5) / [Fix](https://github.com/cwtickle/danoniplus/pull/1385) )
 - 速度が激しく変化する場合にタイミングがステップゾーン位置からずれることがある ⇒ ( [v29.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1372) )
 - 矢印データが昇順で無いときに一部矢印が表示されないことがある ⇒ ( [v23.4.1](https://github.com/cwtickle/danoniplus/releases/tag/v23.4.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1134) )
@@ -424,6 +447,7 @@ speed_changeが優先されてしまう ⇒ ( [v18.1.0](https://github.com/cwtic
 - フリーズアローのみの譜面が再生できない ⇒ ( [v5.12.2](https://github.com/cwtickle/danoniplus/releases/tag/v5.12.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/343) )
 
 ## v2
+- カスタムキー定義におけるdivXが未定義のとき、ステップゾーンが横に並ばない ⇒ ( [v30.2.3](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3) / [fix](https://github.com/cwtickle/danoniplus/pull/1414) )
 - カスタムキー定義におけるdivXの第2要素がposX末尾要素の最大値で無い場合、キーコンフィグ保存後にステップゾーン（下段）がずれる ⇒ ( [v29.3.5](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.5) / [Fix](https://github.com/cwtickle/danoniplus/pull/1385) )
 - 速度が激しく変化する場合にタイミングがステップゾーン位置からずれることがある ⇒ ( [v29.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1372) )
 - 矢印データが昇順で無いときに一部矢印が表示されないことがある ⇒ ( [v23.4.1](https://github.com/cwtickle/danoniplus/releases/tag/v23.4.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1134) )
@@ -449,6 +473,7 @@ speed_changeが優先されてしまう ⇒ ( [v18.1.0](https://github.com/cwtic
 - フリーズアローのみの譜面が再生できない ⇒ ( [v5.12.2](https://github.com/cwtickle/danoniplus/releases/tag/v5.12.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/343) )
 
 ## v1
+- カスタムキー定義におけるdivXが未定義のとき、ステップゾーンが横に並ばない ⇒ ( [v30.2.3](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3) / [fix](https://github.com/cwtickle/danoniplus/pull/1414) )
 - カスタムキー定義におけるdivXの第2要素がposX末尾要素の最大値で無い場合、キーコンフィグ保存後にステップゾーン（下段）がずれる ⇒ ( [v29.3.5](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.5) / [Fix](https://github.com/cwtickle/danoniplus/pull/1385) )
 - 速度が激しく変化する場合にタイミングがステップゾーン位置からずれることがある ⇒ ( [v29.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1372) )
 - 矢印データが昇順で無いときに一部矢印が表示されないことがある ⇒ ( [v23.4.1](https://github.com/cwtickle/danoniplus/releases/tag/v23.4.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1134) )
