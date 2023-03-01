@@ -287,6 +287,7 @@ ver27.6.0以降より、既存キーの設定を維持したまま、キーパ�
 
 |Version|変更内容|
 |----|----|
+|[v30.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v30.3.0)|・カスタムキー定義(divX,shuffleX)について部分省略指定に対応|
 |[v30.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v30.0.1)|・矢印毎の部分キー割当設定(keyGroupX)を追加|
 |[v28.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.2.0)|・カスタムキー定義(colorX,shuffleX)について同一キーパターンの複数化に対応|
 |[v27.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.6.0)|・キーパターンの追記設定(appendX)を追加|
