@@ -31,7 +31,8 @@
 
 <img src="https://user-images.githubusercontent.com/44026291/222411025-87d35414-b62e-4680-983d-5390ab5f97b5.png" width="60%">
 
-- ここでは表記していないが、`danoni_main.css`など他ファイルを更新した場合も日付・バージョン名を更新する。
+- ここでは表記していないが、`danoni_main.css`など他ファイルを更新した場合も  
+日付・バージョン名を更新する。
 
 ## 2. developブランチからmasterブランチへPull Requestを送り、マージする
 - Pull Request名は `[バージョン名] 変更内容の概要`の形式にする。
@@ -59,11 +60,21 @@
 
 - Chrome拡張: [Find & Replace for Text Editing](https://chrome.google.com/webstore/detail/find-replace-for-text-edi/jajhdmnpiocpbpnlpejbgmpijgmoknnl) を使ってバージョン名を一斉置換する。  
 Changelogのリンクはバージョン名で置換できないため、手動で修正する。
+```
+Changelog-latest#v3030-2023-03-01  // バージョン名のドットを取って、更新日を付与する
+Changelog-v29#v2941-2023-01-28
+```
 <img src="https://user-images.githubusercontent.com/44026291/222431521-530486a5-6d8b-4ca3-b01d-9305e7b252bc.png" width="80%">
 
 - File changedについて、今回変更したファイルに合わせてリンクを修正する。  
-`danoni_setting.js`の場合は、前回変更した`danoni_setting.js`のバージョン名を控え、compareリンクを作成する。
-```
+変更しない場合は、最終更新したバージョンのReleaseリンクを張る。
+```md
+**v30.3.0** <- 最新バージョンで変更するファイル
+[v30.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v30.1.1) <- 今回更新しないファイル（最終で更新したバージョンとリンクをつける）
+``` 
+- `danoni_setting.js`の場合は、前回変更したファイルのバージョン名を控え、compareリンクを作成する。  
+下記は、前回変更したバージョンがv27.1.0で、変更先がv30.1.1である例。
+```md
 |/js/template|[danoni_setting(-template).js](https://github.com/cwtickle/danoniplus/compare/v27.1.0...v30.1.1#files_bucket)|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v30.1.1/danoni_setting-template.js)|[v30.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v30.1.1)|
 ```
 
