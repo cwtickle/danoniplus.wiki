@@ -3,8 +3,9 @@
 ## 0. 準備するもの
 - テキストエディター ( [Visual Source Code](https://azure.microsoft.com/ja-jp/products/visual-studio-code) など )
 - gitクライアント ( [fork](https://git-fork.com/), [GitKraken](https://www.gitkraken.com/) )
+- Web上のテキスト置換ツール ( Chrome拡張: [Find &amp; Replace for Text Editing](https://chrome.google.com/webstore/detail/find-replace-for-text-edi/jajhdmnpiocpbpnlpejbgmpijgmoknnl) )
 
-## 1. 変更ファイルに対してバージョン名と日付を更新し、developブランチにcommitする。
+## 1. 変更ファイルに対してバージョン名と日付を更新し、developブランチにcommit
 - /js/danoni_main.js
   - `Revised`, `g_version`, `g_revisedDate`の3か所を更新する。
 
@@ -52,3 +53,47 @@
 - その後、masterへのマージコミットに対して「New Tag」でタグを生成し、名前をバージョン名 (例: v30.3.0など) にして「Push」する。
 <img src="https://user-images.githubusercontent.com/44026291/222414650-f4c6dc46-0444-48e2-8761-e4e3d0505627.png" width="50%">
 
+## 4. リリースノートの作成
+- リリースノートを1から作るのは手間のため、前回のリリースノートを編集してコピーする。
+<img src="https://user-images.githubusercontent.com/44026291/222430618-8f763030-ae2e-46c8-bf4f-69dd85d31a8c.png" width="60%">
+
+- Chrome拡張: [Find & Replace for Text Editing](https://chrome.google.com/webstore/detail/find-replace-for-text-edi/jajhdmnpiocpbpnlpejbgmpijgmoknnl) を使ってバージョン名を一斉置換する。  
+Changelogのリンクはバージョン名で置換できないため、手動で修正する。
+<img src="https://user-images.githubusercontent.com/44026291/222431521-530486a5-6d8b-4ca3-b01d-9305e7b252bc.png" width="80%">
+
+- File changedについて、今回変更したファイルに合わせてリンクを修正する。  
+`danoni_setting.js`の場合は、前回変更した`danoni_setting.js`のバージョン名を控え、compareリンクを作成する。
+```
+|/js/template|[danoni_setting(-template).js](https://github.com/cwtickle/danoniplus/compare/v27.1.0...v30.1.1#files_bucket)|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v30.1.1/danoni_setting-template.js)|[v30.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v30.1.1)|
+```
+
+- マージされた内容を New Features, Improvements, Bug Fixes に振り分ける。
+参照先の Pull Request の番号をリンクさせる。
+<img src="https://user-images.githubusercontent.com/44026291/222433483-6bc95de6-72a4-4ecb-b13d-51ac554bbc69.png" width="60%">
+
+- 更新時の注意点として、「Remarks」に詳細を記載する。  
+あらかじめ元となるPull Requestに仕様や変更理由を記入しておくと、そのまま利用しやすい。
+
+<img src="https://user-images.githubusercontent.com/44026291/222434151-8f066244-6c2c-47fe-9f39-9d18e16ba1b2.png" width="60%">
+
+- 直近のバージョンリンクを「Recent Changes」に追加する。
+- バグフィックス系の場合は過去バージョンも修正するので、過去バージョンのリリースノート及び影響元のリリースノートへのリンクを付与する。
+<img src="https://user-images.githubusercontent.com/44026291/222434728-96966f67-ca0f-4d7f-a48b-7bb7f0821f4a.png" width="50%">
+
+- 変更ファイルを「Download asset」としてファイルアップロードする。  
+「danoni_setting.js」が変更する場合は、データを上書きしてしまうと問題になるため、  
+「danoni_setting-template.js」に名前を変更してアップロードする。
+
+## 5. Changelogの作成
+- リリースノートのうち、「File changed」「New Features」「Improvements」「Bug Fixes」と  
+コード一覧、前回バージョンとのDiff、ダウンロードリンクを含んだ情報をChangelogに反映する。
+<img src="https://user-images.githubusercontent.com/44026291/222436294-c00f581b-d616-408b-8638-21e416bf6dd1.png" width="50%">
+
+- Changelogは英語版もあるため、「[DeepL](https://www.deepl.com/ja/translator)」を使って翻訳する。  
+ダンおにや音ゲー特有の用語はそのままではうまく変換できない場合があるため、下記のページを参考に修正する。  
+https://github.com/cwtickle/danoniplus-docs/issues/1
+<img src="https://user-images.githubusercontent.com/44026291/222437487-8d9f1b70-4bd3-45f2-920f-b61d9753bd31.png" width="50%">
+
+## 6. 更新情報概要、関連ページの作成・修正
+- 機能更新を伴う場合は、「更新情報概要」や関連Wikiのページを修正する。
+<img src="https://user-images.githubusercontent.com/44026291/222440127-0ce8e40c-72be-4902-8b77-add21be6de67.png" width="50%">
