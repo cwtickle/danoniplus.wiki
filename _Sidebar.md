@@ -57,7 +57,7 @@
 * [ブランチポリシー](BranchesPolicy) [:pencil:](BranchesPolicy/_edit)
 * [バージョン管理ポリシー](VersioningPolicy) [:pencil:](VersioningPolicy/_edit)
 * [ライフサイクルポリシー](LifecyclePolicy) [:pencil:](LifecyclePolicy/_edit)
-* [リリース手順](Release-Procedures) [:pencil:](Release-Procedures/_edit)
+* [リリースまでの流れ](Release-Procedures) [:pencil:](Release-Procedures/_edit)
 
 ## Others<br>(その他)
 * [Ruffleの使い方](Ruffle) [:pencil:](Ruffle/_edit)
