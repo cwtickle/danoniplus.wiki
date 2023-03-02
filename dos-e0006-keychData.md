@@ -29,6 +29,7 @@
 
 ### 関連項目
 - [キー数仕様](./keys)
+- [キー変化作品の実装例](./tips-0009-key-types-change)
 - [keyGroupOrder](dos-h0092-keyGroupOrder) (◇) [:pencil:](dos-h0092-keyGroupOrder/_edit) キーコンフィグで設定可能な部分キーグループの設定
 
 ### 更新履歴
