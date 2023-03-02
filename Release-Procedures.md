@@ -87,13 +87,13 @@ Changelogのリンクはバージョン名で置換できないため、手動�
 ## 5. Changelogの作成
 - リリースノートのうち、「File changed」「New Features」「Improvements」「Bug Fixes」と  
 コード一覧、前回バージョンとのDiff、ダウンロードリンクを含んだ情報をChangelogに反映する。
-<img src="https://user-images.githubusercontent.com/44026291/222436294-c00f581b-d616-408b-8638-21e416bf6dd1.png" width="50%">
+<img src="https://user-images.githubusercontent.com/44026291/222436294-c00f581b-d616-408b-8638-21e416bf6dd1.png" width="70%">
 
 - Changelogは英語版もあるため、「[DeepL](https://www.deepl.com/ja/translator)」を使って翻訳する。  
 ダンおにや音ゲー特有の用語はそのままではうまく変換できない場合があるため、下記のページを参考に修正する。  
 https://github.com/cwtickle/danoniplus-docs/issues/1
-<img src="https://user-images.githubusercontent.com/44026291/222437487-8d9f1b70-4bd3-45f2-920f-b61d9753bd31.png" width="50%">
+<img src="https://user-images.githubusercontent.com/44026291/222437487-8d9f1b70-4bd3-45f2-920f-b61d9753bd31.png" width="70%">
 
 ## 6. 更新情報概要、関連ページの作成・修正
 - 機能更新を伴う場合は、「更新情報概要」や関連Wikiのページを修正する。
-<img src="https://user-images.githubusercontent.com/44026291/222440127-0ce8e40c-72be-4902-8b77-add21be6de67.png" width="50%">
+<img src="https://user-images.githubusercontent.com/44026291/222440127-0ce8e40c-72be-4902-8b77-add21be6de67.png" width="70%">
