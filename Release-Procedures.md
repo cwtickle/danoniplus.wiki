@@ -1,4 +1,4 @@
-# リリース手順 / Release Procedures
+# リリースまでの流れ / Release Procedures
 
 ## 0. 準備するもの
 - テキストエディター ( [Visual Source Code](https://azure.microsoft.com/ja-jp/products/visual-studio-code) など )
