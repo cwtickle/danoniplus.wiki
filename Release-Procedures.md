@@ -82,7 +82,7 @@ Changelog-v29#v2941-2023-01-28
 参照先の Pull Request の番号をリンクさせる。
 <img src="https://user-images.githubusercontent.com/44026291/222433483-6bc95de6-72a4-4ecb-b13d-51ac554bbc69.png" width="60%">
 
-- 更新時の注意点として、「Remarks」に詳細を記載する。  
+- 今回の更新で留意が必要な点を「Remarks」として記載する。  
 あらかじめ元となるPull Requestに仕様や変更理由を記入しておくと、そのまま利用しやすい。
 
 <img src="https://user-images.githubusercontent.com/44026291/222434151-8f066244-6c2c-47fe-9f39-9d18e16ba1b2.png" width="60%">
@@ -92,7 +92,8 @@ Changelog-v29#v2941-2023-01-28
 <img src="https://user-images.githubusercontent.com/44026291/222434728-96966f67-ca0f-4d7f-a48b-7bb7f0821f4a.png" width="50%">
 
 - 変更ファイルを「Download asset」としてファイルアップロードする。  
-「danoni_setting.js」が変更する場合は、データを上書きしてしまうと問題になるため、  
+「danoni_setting.js」が変更対象の場合は、ファイルを上書きしてしまうと  
+既存の設定が上書きされ問題になるため、  
 「danoni_setting-template.js」に名前を変更してアップロードする。
 
 ## 5. Changelogの作成
