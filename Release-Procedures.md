@@ -134,4 +134,5 @@ https://github.com/cwtickle/danoniplus-docs/issues/1
 
 ## 6. 更新情報概要、関連ページの作成・修正
 - 機能更新を伴う場合は、「更新情報概要」や関連Wikiのページを修正する。
+- リリースノートで「New Features」に記載した内容及びその際に更新したwikiのページへのリンクを張る。
 <img src="https://user-images.githubusercontent.com/44026291/222440127-0ce8e40c-72be-4902-8b77-add21be6de67.png" width="70%">
