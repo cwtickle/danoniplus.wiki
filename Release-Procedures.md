@@ -9,6 +9,7 @@
 - Web上のテキスト置換ツール ( Chrome拡張: [Find &amp; Replace for Text Editing](https://chrome.google.com/webstore/detail/find-replace-for-text-edi/jajhdmnpiocpbpnlpejbgmpijgmoknnl) )
 
 ## 1. 変更ファイルに対してバージョン名と日付を更新し、developブランチにcommit
+### 1-1. 現行バージョンの場合
 - /js/danoni_main.js
   - `Revised`, `g_version`, `g_revisedDate`の3か所を更新する。
 
@@ -37,7 +38,12 @@
 - ここでは表記していないが、`danoni_main.css`など他ファイルを更新した場合も  
 日付・バージョン名を更新する。
 
+### 1-2. 過去バージョン（サポートバージョン）の場合
+- バージョン別のsupportブランチ（例: support/v29）に対して直接commitする。
+- バージョン名が異なるだけで、変更対象は同じ。
+
 ## 2. developブランチからmasterブランチへPull Requestを送り、マージする
+### 2-1. 現行バージョンの場合
 - Pull Request名は `[バージョン名] 変更内容の概要`の形式にする。
 - このバージョンまでにマージされたPull Requestをリストにして記載する。  
 ここでリスト化しておくと、リスト化したPull Request側でどのバージョンで反映したかが後で追えるので便利。
@@ -49,6 +55,9 @@
 ```
 <img src="https://user-images.githubusercontent.com/44026291/222412563-74a2b2f4-44bc-46ff-8e5c-c1e656b6d6d7.png" width="60%">
 
+### 2-2. 過去バージョン（サポートバージョン）の場合
+- supportブランチは独立したブランチのため、他のブランチへのPull Requestやマージは**絶対に行わない**こと。  
+
 ## 3. masterとdevelopブランチを同期化し、masterへのマージコミットに対してタグを生成
 - masterブランチだけマージコミット分が増えているので、developブランチにmasterブランチを逆マージする。
 - Gitクライアントで`fork`を使っている場合、一度Fetchした上でマージコミットに対して「Merge into 'develop'」する。
@@ -58,6 +67,7 @@
 <img src="https://user-images.githubusercontent.com/44026291/222414650-f4c6dc46-0444-48e2-8761-e4e3d0505627.png" width="50%">
 
 ## 4. リリースノートの作成
+### 4-1. 現行バージョンの場合
 - リリースノートを1から作るのは手間のため、前回のリリースノートを編集してコピーする。
 <img src="https://user-images.githubusercontent.com/44026291/222430618-8f763030-ae2e-46c8-bf4f-69dd85d31a8c.png" width="60%">
 
@@ -98,6 +108,18 @@ Changelog-v29#v2941-2023-01-28
 「danoni_setting.js」が変更対象の場合は、ファイルを上書きしてしまうと  
 既存の設定が上書きされ問題になるため、  
 「danoni_setting-template.js」に名前を変更してアップロードする。
+
+### 4-2. 過去バージョン（サポートバージョン）の場合
+- 基本的な流れは 4-1.と同じだが、参照するリリースノートは過去バージョンのものを使用すること。
+- リンク形式や仕様が他と異なっているため。
+
+<img src="https://user-images.githubusercontent.com/44026291/222676957-9f7c154d-80e0-4717-8b95-3f879b33fe90.png" width="50%"><img src="https://user-images.githubusercontent.com/44026291/222677082-a1796ad6-2dc2-439b-9e0a-953260b9f0c2.png" width="50%">
+
+- バージョン比較対象は、現行バージョンの場合は`master`ブランチだが、過去バージョンの場合は`support`ブランチになる。  
+v29の場合、`support/v29`が比較対象となる。
+```md
+[vs. latest v29](https://github.com/cwtickle/danoniplus/compare/v29.4.2...support/v29#files_bucket)
+```
 
 ## 5. Changelogの作成
 - リリースノートのうち、「File changed」「New Features」「Improvements」「Bug Fixes」と  
