@@ -115,7 +115,7 @@ Changelog-v29#v2941-2023-01-28
 
 <img src="https://user-images.githubusercontent.com/44026291/222676957-9f7c154d-80e0-4717-8b95-3f879b33fe90.png" width="50%"><img src="https://user-images.githubusercontent.com/44026291/222677082-a1796ad6-2dc2-439b-9e0a-953260b9f0c2.png" width="50%">
 
-- バージョン比較対象は、現行バージョンの場合は`master`ブランチだが、過去バージョンの場合は`support`ブランチになる。  
+- バージョン比較対象は、現行バージョンの場合は`master`ブランチだが、過去バージョンの場合は`support`ブランチになる。
 v29の場合、`support/v29`が比較対象となる。
 ```md
 [vs. latest v29](https://github.com/cwtickle/danoniplus/compare/v29.4.2...support/v29#files_bucket)
