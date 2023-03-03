@@ -1,4 +1,7 @@
 # リリースまでの流れ / Release Procedures
+- Dancing☆Onigiri (CW Edition)では、作品別に独自のカスタム(利用者定義)が入ることがあるため、  
+「直近の変化点」「最近追加・変更された機能」「更新時の留意事項」といった情報が必要。  
+このため単にリリースするだけではなく、変更経緯が辿れるように各種リンクも合わせて更新している。
 
 ## 0. 準備するもの
 - テキストエディター ( [Visual Source Code](https://azure.microsoft.com/ja-jp/products/visual-studio-code) など )
@@ -102,7 +105,8 @@ Changelog-v29#v2941-2023-01-28
 <img src="https://user-images.githubusercontent.com/44026291/222436294-c00f581b-d616-408b-8638-21e416bf6dd1.png" width="70%">
 
 - Changelogは英語版もあるため、「[DeepL](https://www.deepl.com/ja/translator)」を使って翻訳する。  
-ダンおにや音ゲー特有の用語はそのままではうまく変換できない場合があるため、下記のページを参考に修正する。  
+ダンおにや音ゲー特有の用語はそのままではうまく変換できない場合があるため、  
+下記のページを参考に修正する。  
 https://github.com/cwtickle/danoniplus-docs/issues/1
 <img src="https://user-images.githubusercontent.com/44026291/222437487-8d9f1b70-4bd3-45f2-920f-b61d9753bd31.png" width="70%">
 
