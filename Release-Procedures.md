@@ -1,7 +1,7 @@
 # リリースまでの流れ / Release Procedures
 - Dancing☆Onigiri (CW Edition)では、作品別に独自のカスタム(利用者定義)が入ることがあるため、  
 「直近の変化点」「最近追加・変更された機能」「更新時の留意事項」といった情報が必要。  
-このため単にリリースするだけではなく、変更経緯が辿れるように各種リンクも合わせて更新している。
+単にリリースするだけではなく、変更経緯が辿れるように各種リンクも合わせて更新している。
 
 ## 0. 準備するもの
 - テキストエディター ( [Visual Source Code](https://azure.microsoft.com/ja-jp/products/visual-studio-code) など )
