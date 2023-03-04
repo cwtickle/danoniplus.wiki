@@ -61,7 +61,7 @@
 ## 3. masterとdevelopブランチを同期化し、masterへのマージコミットに対してタグを生成
 - masterブランチだけマージコミット分が増えているので、developブランチにmasterブランチを逆マージする。
 - Gitクライアントで`fork`を使っている場合、一度Fetchした上でマージコミットに対して「Merge into 'develop'」する。
-<img src="https://user-images.githubusercontent.com/44026291/222414128-c6ed466f-5b25-4c6b-9ea7-5295cd392023.png" width="90%">
+<img src="https://user-images.githubusercontent.com/44026291/222902860-f5116337-69eb-4dda-b98b-0c245f1e680c.png" width="90%">
 
 - その後、masterへのマージコミットに対して「New Tag」でタグを生成し、名前をバージョン名 (例: v30.3.0など) にして「Push」する。
 <img src="https://user-images.githubusercontent.com/44026291/222414650-f4c6dc46-0444-48e2-8761-e4e3d0505627.png" width="50%">
