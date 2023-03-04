@@ -30,7 +30,7 @@
 - 🐞 **C)** 11, 11Lkeyの別キーモードでFlatにしたときの設定誤りを修正 <- :boom: [**v10.2.1**](Changelog-v19#v1021-2019-11-20)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v28.6.7)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v28.6.5...v28.6.7#files_bucket)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v28.6.6...v28.6.7#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.6.7.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v28.6.7.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v28.6.7/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v28.6.7/js/lib/danoni_constants.js)
 / 🎣 [**v29.4.3**](./Changelog-v29#v2943-2023-03-04)
 
