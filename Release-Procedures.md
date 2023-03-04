@@ -65,6 +65,7 @@
 
 - その後、masterへのマージコミットに対して「New Tag」でタグを生成し、名前をバージョン名 (例: v30.3.0など) にして「Push」する。
 <img src="https://user-images.githubusercontent.com/44026291/222414650-f4c6dc46-0444-48e2-8761-e4e3d0505627.png" width="50%">
+<img src="https://user-images.githubusercontent.com/44026291/222903192-fc565efc-38b1-4b27-a0db-23a0d9ace086.png" width="90%">
 
 ## 4. リリースノートの作成
 ### 4-1. 現行バージョンの場合
