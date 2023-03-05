@@ -27,7 +27,7 @@
 
 ## v24.6.16 ([2023-03-04](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.16))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v24.6.16/total)](https://github.com/cwtickle/danoniplus/archive/v24.6.16.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.6.16/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.6.16...support/v24#files_bucket) 
-- 🐞 **C)** 11, 11Lkeyの別キーモードでFlatにしたときの設定誤りを修正 <- :boom: [**v10.2.1**](./Changelog-v10#v1021-2019-11-20)
+- 🐞 **C)** 11, 11Lkeyの別キーモードでFlatにしたときにスクロールが想定と逆になる問題を修正 <- :boom: [**v10.2.1**](./Changelog-v10#v1021-2019-11-20)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.6.16)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.6.15...v24.6.16#files_bucket)
