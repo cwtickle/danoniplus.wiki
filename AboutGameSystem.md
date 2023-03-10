@@ -76,7 +76,7 @@ If the timing of the score shifts, try moving the Adjustment setting up or down.
 |Cross|:heavy_check_mark:|:heavy_check_mark:||:heavy_check_mark:||:heavy_check_mark:|
 |Split|:heavy_check_mark:|:heavy_check_mark:|||||
 |Alternate|:heavy_check_mark:|:heavy_check_mark:|||||
-|Twist||:heavy_check_mark:|:heavy_check_mark:||||:heavy_check_mark:|
+|Twist||:heavy_check_mark:|:heavy_check_mark:|||:heavy_check_mark:|
 |Asymmetry||:heavy_check_mark:||||:heavy_check_mark:|
 |Flat|||:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 
