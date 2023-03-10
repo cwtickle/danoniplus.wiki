@@ -70,15 +70,15 @@ If the timing of the score shifts, try moving the Adjustment setting up or down.
 
 #### キー別のスクロール機能利用可否 / Availability of scroll function by keys
 
-|種類<br>Parameter|5, 17*key|7, 7i, 8, 9A, 9B, 9i*, 11ikey|13key|11, 11L, 11W, 12, 14, 14i, 15A, 15B, 16i, 23key|
-|----|----|----|----|----|
-|Reverse|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
-|Cross|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:||
-|Split|:heavy_check_mark:|:heavy_check_mark:|||
-|Alternate|:heavy_check_mark:|:heavy_check_mark:|||
-|Twist||:heavy_check_mark:|||
-|Asymmetry||:heavy_check_mark:|||
-|Flat|||:heavy_check_mark:|:heavy_check_mark:|
+|種類<br>Parameter|5, 17*key|7, 7i, 8, 9A, 9B, 9i*, 11ikey|12key|13key|11, 11L, 11W, 12, 14, 14i, 15A, 15B, 16ikey|23key|
+|----|----|----|----|----|----|----|
+|Reverse|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|Cross|:heavy_check_mark:|:heavy_check_mark:||:heavy_check_mark:||:heavy_check_mark:|
+|Split|:heavy_check_mark:|:heavy_check_mark:|||||
+|Alternate|:heavy_check_mark:|:heavy_check_mark:|||||
+|Twist||:heavy_check_mark:|:heavy_check_mark:||||:heavy_check_mark:|
+|Asymmetry||:heavy_check_mark:||||:heavy_check_mark:|
+|Flat|||:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 
 - 17keyは**KeyPattern: 1**のみCross/Split/Alternateが使用可能です。  
 (17key can use Cross, Split and Alternate for **KeyPattern: 1** only.)
