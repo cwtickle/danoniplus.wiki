@@ -135,6 +135,22 @@ ver28.2.0以降は、スラッシュ(/)区切りで同一キーパターンで�
 |shuffle10p=$$11i_0$11i_1| <- 1, 2番目は全て同一シャッフルグループの指定、3, 4番目は11ikeyの設定を継承
 ```
 
+ver30.4.0以降は、以下のような部分略記指定も可能です。
+```
+|shuffle8i=8_0/0,0,0,2,0,0,0,3|
+// シャッフルグループ1:  8keyのグループ1から参照
+// シャッフルグループ2:  指定パターン(0,0,0,2,0,0,0,3)を適用
+
+|color11j=2,0,0,0,0,2,3,3,3,3,2/11_0/11W_0$11j_0/11L_0|
+// キーパターン1:
+//      カラーグループ1: 指定パターン(2,0,0,0,0,2,3,3,3,3,2)を適用
+//      カラーグループ2: 11keyのグループ1から参照
+//      カラーグループ3: 11Wkeyのグループ1から参照
+// キーパターン2:
+//      カラーグループ1～3: 先ほど定義した11jkeyのグループ1から参照
+//      カラーグループ4: 11Lkeyのグループ1から参照
+```
+
 ### divX
 divX_Y, divMaxX_Yを1セットで指定する形式です。  
 カンマ区切りでdivX_Y, divMaxX_Yの順に指定します。  
@@ -293,7 +309,8 @@ ver27.6.0以降より、既存キーの設定を維持したまま、キーパ�
 
 |Version|変更内容|
 |----|----|
-|[v30.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v30.3.0)|・カスタムキー定義(divX,shuffleX)について部分省略指定に対応|
+|[v30.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v30.4.0)|・カスタムキー定義(colorX,shuffleX)について部分省略指定に対応|
+|[v30.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v30.3.0)|・カスタムキー定義(divX,shuffleX)について空指定に対応|
 |[v30.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v30.0.1)|・矢印毎の部分キー割当設定(keyGroupX)を追加|
 |[v28.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.2.0)|・カスタムキー定義(colorX,shuffleX)について同一キーパターンの複数化に対応|
 |[v27.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.6.0)|・キーパターンの追記設定(appendX)を追加|
