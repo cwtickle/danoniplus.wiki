@@ -21,6 +21,7 @@
 - [v30.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v30.4.0) / [v30.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v30.3.0) / [**v30.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.0) / [**v30.1.1**](https://github.com/cwtickle/danoniplus/releases/tag/v30.1.1) / [**v30.0.1**](https://github.com/cwtickle/danoniplus/releases/tag/v30.0.1)
 
 ### 📔 Documentation
+- [ゲーム画面の説明](./AboutGameSystem)
 - [キー数仕様](./keys)
 - [歌詞表示 (word_data)](./dos-e0003-wordData)
 - [背景・マスクモーション (back_data, mask_data)](./dos-e0004-animationData)
