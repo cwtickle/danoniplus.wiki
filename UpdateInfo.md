@@ -14,11 +14,13 @@
 - 背景・マスクモーションの項目に「animation-fill-mode」を追加
 - 矢印・フリーズアローを**スクロール反転**する機能を実装
 - スクロール個別のword/back/maskデータを追加
-- カスタムキー定義においてdivX, colorX, shuffleXの部分省略指定に対応
+- カスタムキー定義においてdivX, colorX, shuffleX, scrollX, assistXの部分省略指定に対応
 - 12key, 23keyについてスクロール拡張設定を追加
+- 既存キー上書き時に相対パターン番号を略記で指定できるよう変更
+- キーコンフィグ画面においてキーパターンのスキップボタンを追加
 
 ### 💡 Feature Updates
-- [v30.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v30.4.0) / [v30.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v30.3.0) / [**v30.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.0) / [**v30.1.1**](https://github.com/cwtickle/danoniplus/releases/tag/v30.1.1) / [**v30.0.1**](https://github.com/cwtickle/danoniplus/releases/tag/v30.0.1)
+- [v30.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v30.5.0) / [v30.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v30.4.0) / [v30.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v30.3.0) / [**v30.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.0) / [**v30.1.1**](https://github.com/cwtickle/danoniplus/releases/tag/v30.1.1) / [**v30.0.1**](https://github.com/cwtickle/danoniplus/releases/tag/v30.0.1)
 
 ### 📔 Documentation
 - [ゲーム画面の説明](./AboutGameSystem)
