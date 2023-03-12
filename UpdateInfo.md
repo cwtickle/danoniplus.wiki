@@ -32,6 +32,7 @@
 - 譜面ヘッダー仕様 ( [keyGroupOrder](./dos-h0092-keyGroupOrder) )
 - 共通設定ファイル仕様 ( [デフォルトデザイン・画像設定](./dos-s0005-defaultDesign) )
 - [色付きオブジェクト仕様](./AboutColorObject)
+- [既存キーのキーパターン上書き](./tips-0006-keypattern-update)
 
 ## ⭐ v29 ([Changelog](Changelog-v29))
 - フリーズアロー（始点）に対して**Fast/Slowを常時カウント**するよう変更
