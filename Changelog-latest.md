@@ -27,7 +27,7 @@
 
 ## v30.5.0 ([2023-03-12](https://github.com/cwtickle/danoniplus/releases/tag/v30.5.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v30.5.0/total)](https://github.com/cwtickle/danoniplus/archive/v30.5.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v30.5.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v30.5.0...master#files_bucket)
-- ⭐ 既存キー上書き時に相対パターン番号を略記で指定できるよう変更 ( PR [#1428](https://github.com/cwtickle/danoniplus/pull/1428) )
+- ⭐ 既存キーへのキーパターン追記時に相対パターン番号を略記で指定できるよう変更 ( PR [#1428](https://github.com/cwtickle/danoniplus/pull/1428) )
 - ⭐ カスタムキーのスクロール拡張、アシスト設定に対して部分参照に対応 ( PR [#1428](https://github.com/cwtickle/danoniplus/pull/1428) )
 - ⭐ キーコンフィグ画面においてキーパターンのスキップボタンを追加 ( PR [#1431](https://github.com/cwtickle/danoniplus/pull/1431) )
 - 🛠️ 1つのキーにつき常時2キー以上割り当てできるよう処理を自動化 ( PR [#1429](https://github.com/cwtickle/danoniplus/pull/1429) )
