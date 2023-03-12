@@ -12,19 +12,20 @@
 
 ### 対応方法1: キーパターンを追加
 - v27.6.0より採用している、|appendX=true|(Xはキー数)を使用して既存のキーパターンに追加します。
+- v30.5.0からは追加したキーパターン定義の参照指定(`12_(0)`)ができるようになりました。
 ```
 |keyExtraList=12|
 |minWidth12=675|
 |append12=true|
-|chara12=oni,left,leftdia,down,sleft,sdown,sup,sright,space,up,rightdia,right$12_4|
-|color12=1,0,1,0,3,3,3,3,0,1,0,1$12_4|
-|pos12=0,1,2,3,4,5,6,7,8,9,10,11$12_4|
+|chara12=oni,left,leftdia,down,sleft,sdown,sup,sright,space,up,rightdia,right$12_(0)|
+|color12=1,0,1,0,3,3,3,3,0,1,0,1$12_(0)|
+|pos12=0,1,2,3,4,5,6,7,8,9,10,11$12_(0)|
 |div12=12$12|
-|stepRtn12=45,0,-45,-90,giko,onigiri,iyo,c,90,135,180,225$12_4|
+|stepRtn12=45,0,-45,-90,giko,onigiri,iyo,c,90,135,180,225$12_(0)|
 |keyCtrl12=112/0,113/0,114/0,115/0,116/0,117/0,118/0,119/0,120/0,121/0,122/0,123/0$81/0,87/0,69/0,82/0,84/0,89/0,85/0,73/0,79/0,80/0,192/0,219/0|
-|shuffle12=0,0,0,0,1,1,1,1,2,2,2,2$12_4|
+|shuffle12=0,0,0,0,1,1,1,1,2,2,2,2$12_(0)|
 |blank12=50$50|
-|scroll12=Cross::1,1,1,1,-1,-1,-1,-1,1,1,1,1/Split::1,1,1,1,1,1,-1,-1,-1,-1,-1,-1$12_4|
+|scroll12=Cross::1,1,1,1,-1,-1,-1,-1,1,1,1,1/Split::1,1,1,1,1,1,-1,-1,-1,-1,-1,-1$12_(0)|
 |transKey12=12i$12i|
 ```
 
@@ -65,7 +66,8 @@ g_presetObj.keysData = `
 ```
 
 ## 動作確認バージョン
-- [v27.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.0)以降で利用可能です。
+- [v27.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.0)以降  
+※キーパターン定義の参照指定(`12_(0)`)を使う場合は [v30.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v30.5.0) 以降
 
 ## ページ作成者
 - ティックル
