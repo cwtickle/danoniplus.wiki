@@ -34,10 +34,26 @@ g_presetObj.keysData = `
 `;
 ```
 
+### ライブラリ用カスタムキー定義 (g_presetObj.keysDataLib)
+- ライブラリ用で設定するカスタムキー定義を設定します。  
+`g_presetObj.keysDataLib`は配列で定義されているため、  
+カスタム定義方法は同じですがカスタム定義自体を`push`する必要があります。
+```javascript
+const customLibData = `
+
+|keyExtraList=27k|
+|chara27k=...|
+|color27k=...|
+
+`;
+g_presetObj.keysDataLib.push(customLibData);
+```
+
 ## 更新履歴
 
 |Version|変更内容|
 |----|----|
+|[v30.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v30.6.0)|・ライブラリ用カスタムキー定義 (g_presetObj.keysDataLib)を追加|
 |[v26.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1)|・変数名変更<br>　・g_presetKeysData -> g_presetObj.keysData|
 |[v26.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v26.2.0)|・共通カスタムキー定義(g_presetKeysData)を追加|
 
