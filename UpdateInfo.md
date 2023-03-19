@@ -31,7 +31,7 @@
 - [キー数変化 (keych_data)](./dos-e0006-keychData)
 - [スクロール反転 (scrollch_data)](./dos-e0007-scrollchData)
 - 譜面ヘッダー仕様 ( [keyGroupOrder](./dos-h0092-keyGroupOrder) )
-- 共通設定ファイル仕様 ( [デフォルトデザイン・画像設定](./dos-s0005-defaultDesign) )
+- 共通設定ファイル仕様 ( [デフォルトデザイン・画像設定](./dos-s0005-defaultDesign) / [カスタムキー定義](./dos-s0010-customKeys) )
 - [色付きオブジェクト仕様](./AboutColorObject)
 - [既存キーのキーパターン上書き](./tips-0006-keypattern-update)
 
