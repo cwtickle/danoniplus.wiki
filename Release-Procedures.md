@@ -133,7 +133,26 @@ v29の場合、`support/v29`が比較対象となる。
 https://github.com/cwtickle/danoniplus-docs/issues/1
 <img src="https://user-images.githubusercontent.com/44026291/222437487-8d9f1b70-4bd3-45f2-920f-b61d9753bd31.png" width="70%">
 
-## 6. 更新情報概要、関連ページの作成・修正
-- 機能更新を伴う場合は、「更新情報概要」や関連Wikiのページを修正する。
-- リリースノートで「New Features」に記載した内容及びその際に更新したwikiのページへのリンクを張る。
+## 6. 関連ページの作成・修正（機能更新時）
+- 機能更新を伴う場合は、関連ページを作成・修正する。
+- 修正後、更新履歴があるページの場合は「対象のバージョン」と更新内容を記載する。
+
+<img src="https://user-images.githubusercontent.com/44026291/226215139-bf313d40-7117-4dd7-acb9-c22a635053bd.png" width="70%">
+
+- バージョン番号には履歴をつけており、日本語の場合はリリースノート、英語の場合はChangelogのリンクをつけている。  
+（現状、リリースノートは日本語のみの対応のため）
+```
+|[v30.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v30.6.0)|・ライブラリ用カスタムキー定義 (g_presetObj.keysDataLib)を追加|
+|[v30.6.0](Changelog-latest#v3060-2023-03-18)|- Added custom key definitions for libraries (g_presetKeysData).|
+```
+
+## 7. 更新情報概要の修正（機能更新時）
+- リリースノートで「New Features」に記載した内容及び6. で更新したwikiのページへのリンクを張る。
 <img src="https://user-images.githubusercontent.com/44026291/222440127-0ce8e40c-72be-4902-8b77-add21be6de67.png" width="70%">
+
+## 8. リリースノートに更新したページのリンクを追加（機能更新時）
+- 4. で作成したリリースノートのDocumentationに、6.で追加したページのリンクを張る。
+<img src="https://user-images.githubusercontent.com/44026291/226215404-1a32240e-7bec-40cb-8856-e435c7550a5b.png" width="70%">
+
+
+
