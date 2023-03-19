@@ -3,13 +3,13 @@
 「直近の変化点」「最近追加・変更された機能」「更新時の留意事項」といった情報が必要。  
 単にリリースするだけではなく、変更経緯が辿れるように各種リンクも合わせて更新している。
 
-## 0. 準備するもの
+### 0. 準備するもの
 - テキストエディター ( [Visual Source Code](https://azure.microsoft.com/ja-jp/products/visual-studio-code) など )
 - gitクライアント ( [fork](https://git-fork.com/), [GitKraken](https://www.gitkraken.com/) )
 - Web上のテキスト置換ツール ( Chrome拡張: [Find &amp; Replace for Text Editing](https://chrome.google.com/webstore/detail/find-replace-for-text-edi/jajhdmnpiocpbpnlpejbgmpijgmoknnl) )
 
-## 1. 変更ファイルに対してバージョン名と日付を更新し、developブランチにcommit
-### 1-1. 現行バージョンの場合
+### 1. 変更ファイルに対してバージョン名と日付を更新し、developブランチにcommit
+#### 1-1. 現行バージョンの場合
 - /js/danoni_main.js
   - `Revised`, `g_version`, `g_revisedDate`の3か所を更新する。
 
@@ -38,12 +38,12 @@
 - ここでは表記していないが、`danoni_main.css`など他ファイルを更新した場合も  
 日付・バージョン名を更新する。
 
-### 1-2. 過去バージョン（サポートバージョン）の場合
+#### 1-2. 過去バージョン（サポートバージョン）の場合
 - バージョン別のsupportブランチ（例: support/v29）に対して直接commitする。
 - バージョン名が異なるだけで、変更対象は同じ。
 
-## 2. developブランチからmasterブランチへPull Requestを送り、マージする
-### 2-1. 現行バージョンの場合
+### 2. developブランチからmasterブランチへPull Requestを送り、マージする
+#### 2-1. 現行バージョンの場合
 - Pull Request名は `[バージョン名] 変更内容の概要`の形式にする。
 - このバージョンまでにマージされたPull Requestをリストにして記載する。  
 ここでリスト化しておくと、リスト化したPull Request側でどのバージョンで反映したかが後で追えるので便利。
@@ -55,10 +55,10 @@
 ```
 <img src="https://user-images.githubusercontent.com/44026291/222412563-74a2b2f4-44bc-46ff-8e5c-c1e656b6d6d7.png" width="60%">
 
-### 2-2. 過去バージョン（サポートバージョン）の場合
+#### 2-2. 過去バージョン（サポートバージョン）の場合
 - supportブランチは独立したブランチのため、他のブランチへのPull Requestやマージは**絶対に行わない**こと。  
 
-## 3. masterとdevelopブランチを同期化し、masterへのマージコミットに対してタグを生成
+### 3. masterとdevelopブランチを同期化し、masterへのマージコミットに対してタグを生成
 - masterブランチだけマージコミット分が増えているので、developブランチにmasterブランチを逆マージする。
 - Gitクライアントで`fork`を使っている場合、一度Fetchした上でマージコミットに対して「Merge into 'develop'」する。
 <img src="https://user-images.githubusercontent.com/44026291/222902860-f5116337-69eb-4dda-b98b-0c245f1e680c.png" width="90%">
@@ -67,8 +67,8 @@
 <img src="https://user-images.githubusercontent.com/44026291/222414650-f4c6dc46-0444-48e2-8761-e4e3d0505627.png" width="50%">
 <img src="https://user-images.githubusercontent.com/44026291/222903192-fc565efc-38b1-4b27-a0db-23a0d9ace086.png" width="90%">
 
-## 4. リリースノートの作成
-### 4-1. 現行バージョンの場合
+### 4. リリースノートの作成
+#### 4-1. 現行バージョンの場合
 - リリースノートを1から作るのは手間のため、前回のリリースノートを編集してコピーする。
 <img src="https://user-images.githubusercontent.com/44026291/222430618-8f763030-ae2e-46c8-bf4f-69dd85d31a8c.png" width="60%">
 
@@ -110,7 +110,7 @@ Changelog-v29#v2941-2023-01-28
 既存の設定が上書きされ問題になるため、  
 「danoni_setting-template.js」に名前を変更してアップロードする。
 
-### 4-2. 過去バージョン（サポートバージョン）の場合
+#### 4-2. 過去バージョン（サポートバージョン）の場合
 - 基本的な流れは 4-1.と同じだが、参照するリリースノートは過去バージョンのものを使用すること。
 - リンク形式や仕様が他と異なっているため。
 
@@ -122,7 +122,7 @@ v29の場合、`support/v29`が比較対象となる。
 [vs. latest v29](https://github.com/cwtickle/danoniplus/compare/v29.4.2...support/v29#files_bucket)
 ```
 
-## 5. Changelogの作成
+### 5. Changelogの作成
 - リリースノートのうち、「File changed」「New Features」「Improvements」「Bug Fixes」と  
 コード一覧、前回バージョンとのDiff、ダウンロードリンクを含んだ情報をChangelogに反映する。
 <img src="https://user-images.githubusercontent.com/44026291/222436294-c00f581b-d616-408b-8638-21e416bf6dd1.png" width="70%">
@@ -133,7 +133,7 @@ v29の場合、`support/v29`が比較対象となる。
 https://github.com/cwtickle/danoniplus-docs/issues/1
 <img src="https://user-images.githubusercontent.com/44026291/222437487-8d9f1b70-4bd3-45f2-920f-b61d9753bd31.png" width="70%">
 
-## 6. 関連ページの作成・修正（機能更新時）
+### 6. 関連ページの作成・修正（機能更新時）
 - 機能更新を伴う場合は、関連ページを作成・修正する。
 - 修正後、更新履歴があるページの場合は「対象のバージョン」と更新内容を記載する。
 
@@ -146,12 +146,12 @@ https://github.com/cwtickle/danoniplus-docs/issues/1
 |[v30.6.0](Changelog-latest#v3060-2023-03-18)|- Added custom key definitions for libraries (g_presetKeysData).|
 ```
 
-## 7. 更新情報概要の修正（機能更新時）
+### 7. 更新情報概要の修正（機能更新時）
 - リリースノートで「New Features」に記載した内容及び6. で更新したwikiのページへのリンクを張る。
 <img src="https://user-images.githubusercontent.com/44026291/222440127-0ce8e40c-72be-4902-8b77-add21be6de67.png" width="70%">
 
-## 8. リリースノートに更新したページのリンクを追加（機能更新時）
-- 4. で作成したリリースノートのDocumentationに、6.で追加したページのリンクを張る。
+### 8. リリースノートに更新したページのリンクを追加（機能更新時）
+- 4.で作成したリリースノートのDocumentationに、6.で追加したページのリンクを張る。
 <img src="https://user-images.githubusercontent.com/44026291/226215404-1a32240e-7bec-40cb-8856-e435c7550a5b.png" width="70%">
 
 
