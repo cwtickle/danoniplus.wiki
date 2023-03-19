@@ -42,7 +42,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.6.15)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.6.14...v24.6.15#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v24.6.15.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v24.6.15.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v24.6.15/js/danoni_main.js)
-/ 🎣 [**v30.2.3**](./Changelog-latest#v3023-2023-02-26)
+/ 🎣 [**v30.2.3**](./Changelog-v30#v3023-2023-02-26)
 
 ## v24.6.14 ([2023-01-20](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.14))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v24.6.14/total)](https://github.com/cwtickle/danoniplus/archive/v24.6.14.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.6.14/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.6.14...support/v24#files_bucket) 

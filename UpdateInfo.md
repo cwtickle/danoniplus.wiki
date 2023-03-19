@@ -5,7 +5,7 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
-## ⭐ v30 ([Changelog](Changelog-latest))
+## ⭐ v30 ([Changelog](Changelog-v30))
 - カスタムキーの中に**部分キーを定義**する機能を追加
 - Reverse設定無効時、R-FlatをFlatと見做す設定を追加
 - 別キーモード用の歌詞表示・背景/マスクモーションを実装
