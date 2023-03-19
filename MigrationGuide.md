@@ -4,6 +4,55 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases)をご覧ください。
 - 更新情報の概要については[更新情報(UpdateInfo)](./UpdateInfo)もご覧ください。
 
+## ⭐ v30 -> v31
+ReleasesのFiles Changedの項目を参照してください。
+
+### 1. 設定項目追加によるスキンファイルの変更項目について
+- ver31.0.0より、設定項目「HitPosition」が追加になりました。  
+この変更で、スキンファイルを独自定義している場合に設定の追加が必要となります。
+
+#### 🛠 修正事項
+- 以下を参考に、「HitPosition」用の色を定義し「danoni_skin_XXX.css」に追記してください。  
+※`XXX`はスキン名
+```css
+.settings_HitPosition::first-letter {
+	color: #ff99ff;
+}
+```
+- また「Opacity」設定についても色変更しているため、必要であれば色を変更してください。
+```css
+.settings_Opacity::first-letter {
+	color: #ee99ff;
+}
+```
+
+### 2. 設定画面（Display設定含む）の設定用ボタンの縦サイズ変更
+- 設定用ボタンの縦サイズが「23px」から「22px」に変更になりました。  
+独自デザインを採用している場合、設定項目間の縦間隔が狭くなるため調整が必要になる場合があります。
+- 変更前が左側、変更後が右側です。
+
+<img src="https://user-images.githubusercontent.com/44026291/226182004-8c0abcbf-9ad9-4e3d-9327-8045a91fb93d.png" width="50%"><img src="https://user-images.githubusercontent.com/44026291/226181963-30faddfd-36a8-4d19-8861-c6a01bbd99e1.png" width="50%">
+
+#### 🛠 修正事項
+- 独自デザインの場合、設定項目の縦サイズが`22px`に収まるように調整してください。
+
+### 3. ShapeGroup追加による、11ikeyのパターン2廃止
+- ver31よりShapeGroupが追加になり、それにより11ikeyのパターン2が廃止されました。
+- カスタムキー定義で11ikeyのパターン2(`11i_1`)を略記指定している場合、今後は使用できません。
+- 今後は11ikeyのパターン1の中でShapeGroupを変更することでパターン2が再現できます。
+<img src="https://user-images.githubusercontent.com/44026291/226166916-ff173fbc-b1a4-43ad-960a-b11d1fef179f.png" width="70%">
+
+#### 🛠 修正事項
+- カスタムキー定義で11ikeyのパターン2(`11i_1`)を略記指定している場合、指定を削除してください。
+
+### 4. キーパターンのスキップボタン追加 (ver30.5.0以降)
+- ver30.5.0より、キーコンフィグ画面においてキーパターンのスキップボタンを実装しました。  
+これによりボタンが増えているため、デザインをカスタムしている場合、追加ボタンへの対応が必要です。
+- スキップボタンに対応するIDは「btnPtnChangeRR」「btnPtnChangeLL」です。
+
+#### 🛠 修正事項
+- デザインを個別に座標指定している場合、上記も合わせて修正してください。
+
 ## ⭐ v29 -> v30
 ReleasesのFiles Changedの項目を参照してください。
 
