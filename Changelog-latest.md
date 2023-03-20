@@ -1,6 +1,6 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/Changelog-latest) | Japanese** 
 
-| **v31** | [**v30 ->**](Changelog-v30)
+| **v31** | [**v30 ->**](Changelog-v30)  
 (**🔖 [1 Release](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av30)** )
 
 ## 🔃 Files changed (v31)
