@@ -116,7 +116,7 @@ keyCtrl11_0: [[37, 0], [40, 0], [38, 0], [39, 0], [83, 0], [68, 0], [70, 0], [32
 カスタムキーの場合には通常使用しません。  
 下記の「既存キーのパターン追加設定について」もご覧ください。
 
-### colorX, charaX, stepRtnX, keyCtrlX, blankX, shuffleX, keyGroupX
+### colorX, charaX, keyCtrlX, blankX, shuffleX, keyGroupX
 それぞれ、colorX_Y, charaX_Y, stepRtnX_Y, keyCtrlX_Y, blankX_Y, shuffleX_Y, keyGroupX_Yに相当します。
 キーパターンが複数ある場合は"$"で区切ります。  
 keyCtrlの場合、代替キー指定はスラッシュ(/)で区切ります。  
@@ -126,8 +126,9 @@ keyGroupで指定した部分キー（キーグループ）で使用した名前
 |keyGroupTr=5,5,5,5,5,7i,7i,7i,7i,7i,7i,7i,11,11,11,11,11L,11L,11L,11L,11W,11W,11W,11W,12,12,12,12,11/11L/11W,11/11L/11W,11/11L/11W,11/11L/11W,11/11L/11W,11/11L/11W,11/11L/11W,12,12,12,12,12,12,12,12|
 ```
 
-#### colorX, shuffleX の複数パターン指定
-ver28.2.0以降は、スラッシュ(/)区切りで同一キーパターンで複数のパターンを作成できます。
+#### colorX, shuffleX, stepRtnX の複数パターン指定
+ver28.2.0以降は、スラッシュ(/)区切りで同一キーパターンで複数のパターンを作成できます。  
+ver31.0.0以降は stepRtnX にも対応しました。
 ```
 |shuffle8i=1,1,1,2,0,0,0,0/1,1,1,1,0,0,0,0|  <- スラッシュで複数化
 |shuffle8i=1,1,1,2,0,0,0,0/1,1,1,1,0,0,0,0$1,1,1,2,0,0,0,0/1,1,1,1,0,0,0,0| <- 複数化＆キーパターン毎に指定($区切り)
@@ -310,6 +311,7 @@ ver30.5.0以降は`12_(0)`と括弧付きで指定すれば他のカスタム定
 
 |Version|変更内容|
 |----|----|
+|[v31.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.0)|・カスタムキー定義(stepRtnX)について同一キーパターンの複数化に対応|
 |[v30.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v30.5.0)|・既存キーへのキーパターン追記時に相対パターン番号を略記で指定できるよう変更<br>・カスタムキー定義(scrollX,assistX)について部分省略指定に対応|
 |[v30.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v30.4.0)|・カスタムキー定義(colorX,shuffleX)について部分省略指定に対応|
 |[v30.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v30.3.0)|・カスタムキー定義(divX,shuffleX)について空指定に対応|
