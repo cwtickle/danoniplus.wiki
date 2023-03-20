@@ -15,6 +15,8 @@
 
 ### 📔 Documentation
 - [ゲーム画面の説明](./AboutGameSystem)
+- [ゲーム内で使用できるショートカット](./Shortcut)
+- [キー数仕様](./keys)
 
 ## ⭐ v30 ([Changelog](Changelog-v30))
 - カスタムキーの中に**部分キーを定義**する機能を追加
