@@ -116,7 +116,7 @@ keyCtrl11_0: [[37, 0], [40, 0], [38, 0], [39, 0], [83, 0], [68, 0], [70, 0], [32
 カスタムキーの場合には通常使用しません。  
 下記の「既存キーのパターン追加設定について」もご覧ください。
 
-### colorX, charaX, keyCtrlX, blankX, shuffleX, keyGroupX
+### colorX, charaX, stepRtnX, keyCtrlX, blankX, shuffleX, keyGroupX
 それぞれ、colorX_Y, charaX_Y, stepRtnX_Y, keyCtrlX_Y, blankX_Y, shuffleX_Y, keyGroupX_Yに相当します。
 キーパターンが複数ある場合は"$"で区切ります。  
 keyCtrlの場合、代替キー指定はスラッシュ(/)で区切ります。  
