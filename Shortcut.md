@@ -85,7 +85,7 @@
 |<kbd>Tab</kbd>|設定画面（Display）へ<br>Go to display setting screen|
 
 ## Display Settings / 画面の見え方
-<img src="https://user-images.githubusercontent.com/44026291/107326981-b61cc980-6aef-11eb-9371-2e8330523e4e.png" width="70%">
+<img src="https://user-images.githubusercontent.com/44026291/226278720-e0a28ebb-40d2-4e24-94b5-87f017da2ff1.png" width="70%">
 
 |対応キー|操作|
 |----|----|
@@ -106,6 +106,10 @@
 |<kbd>Shift</kbd>+<kbd>A</kbd>|Appearance (左回り / Previous item)|
 |<kbd>O</kbd>|Opacity (右回り / Next item)|
 |<kbd>Shift</kbd>+<kbd>O</kbd>|Opacity (左回り / Previous item)|
+|<kbd>B</kbd> or <kbd>Num+</kbd>|HitPosition (右回り、1刻み / Next item, every 1frame)|
+|<kbd>T</kbd> or <kbd>Num-</kbd>|HitPosition (左回り、1刻み / Previous item, every 1frame)|
+|<kbd>Shift</kbd>+<kbd>B</kbd>|HitPosition (右回り、5刻み / Next item, every 5frame)|
+|<kbd>Shift</kbd>+<kbd>T</kbd>|HitPosition (左回り、5刻み / Previous item, every 5frame)|
 |<kbd>Escape</kbd>|前の画面へ(もしくは<kbd>Shift</kbd>+<kbd>Tab</kbd>)<br>Go to the previous screen (can also use <kbd>Shift</kbd>+<kbd>Tab</kbd>)|
 |<kbd>Space</kbd>|キーコンフィグ画面へ<br>Go to the key config screen|
 |<kbd>Enter</kbd> or <kbd>NumEnter</kbd>|次の画面へ<br>Go to next screen|
@@ -157,6 +161,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v31.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.0)|・HitPosition追加に伴い、ショートカットキーを割り当て|
 |[v28.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v28.0.1)|・譜面明細画面の速度変化／譜面密度グラフ、譜面レベル表示を切替するショートカットキーを復活（画面の非表示を兼ねる）|
 |[v27.8.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.8.0)|・譜面明細画面の速度変化グラフ、譜面密度グラフ、譜面レベル表示に移動するショートカットキーを割り当て<br>・譜面明細画面のページ切替に関するショートカットを廃止|
 |[v24.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v24.4.0)|・キーコンフィグ画面のPlayボタンにショートカットキーを割り当て|
