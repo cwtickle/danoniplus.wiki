@@ -183,7 +183,7 @@ Dancing☆Onigiri (CW Edition)の場合、
 判定キャラクタ、コンボ数、Fast/Slow、Hidden+/Sudden+の境界線表示の透明度を設定します。
 
 ### HitPosition (矢印・フリーズアローのヒット位置調整)
-- 矢印・フリーズアローを押すとき、早押し・遅押し傾向にある場合にこの数値を変更すると判定位置を変更することができます。  
+矢印・フリーズアローを押すとき、早押し・遅押し傾向にある場合にこの数値を変更すると判定位置を変更することができます。  
 プラスで手前側、マイナスで奥側になるよう変更します。
 
 ## KeyConfig / キーコンフィグ（矢印に対応するキーの割り当て）
@@ -203,20 +203,20 @@ Dan★Oniでは、1つの矢印に2つ以上のキーを割り当てることが
 矢印、おにぎりなどのノーツスキンを変更できます。  
 サイトによっては、設定できない場合があります。
 
-<img src="https://user-images.githubusercontent.com/44026291/193057740-8968cf40-bf88-4e01-8e93-f7e0de61f86d.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/193057878-0f4a2c42-5c60-4733-8c74-b11f5e3bddb6.png" width="45%">
+<img src="https://user-images.githubusercontent.com/44026291/226272111-6329f0fa-e2e5-491d-907d-36e73db95a58.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/226272230-32cd000d-5874-4ce3-87b7-158d0773e3e7.png" width="45%">
 
 ### ColorType
 矢印色の配色パターンを変更できます。  
 Type1～4では、左側のカラーパレットを使用することでグループ別に好きな色を一時的に設定可能です。  
 またこのとき、[↓]ボタンを押すことで矢印色とフリーズアロー色を同色にすることが可能です。
 
-<img src="https://user-images.githubusercontent.com/44026291/193058182-9c650be9-66b5-4d3c-8f9c-01c846f7ec08.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/193058317-e9be7c26-5713-448f-88eb-8f453c7807e1.png" width="45%">
+<img src="https://user-images.githubusercontent.com/44026291/226272384-d7ea01cf-5ad3-475d-86fa-dce720464047.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/226272450-a855bec6-6138-4dd3-9fbe-d32bd705bafa.png" width="45%">
 
 ### ShuffleGr. / ColorGr. / ShapeGr.
-一部のキーでシャッフル、色グループのパターンを変更できます。  
+一部のキーでシャッフル、色、形状グループのパターンを変更できます。  
 この変更は、それぞれShuffle設定や色変化に影響します。
 
-<img src="https://user-images.githubusercontent.com/44026291/193059585-cef784d4-ebbf-4a04-8e96-b258844ef392.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/193059780-8aed2aa3-11df-4e6c-b50f-795bccaa0dcf.png" width="45%">
+<img src="https://user-images.githubusercontent.com/44026291/226272761-246f90d7-98fc-41b4-83b2-0c7ffcc4c14e.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/226272868-6a2a40a4-8824-4f3f-9dc0-526397f02669.png" width="45%">
 
 #### キー別のShuffleGr., ColorGr., ShapeGr. 利用可否
 
@@ -231,14 +231,14 @@ Type1～4では、左側のカラーパレットを使用することでグル�
 「前回のキーコンフィグパターン」→「パターン1」(→「パターン2」→・・・)  
 の順に切り替わります。
 
-<img src="https://user-images.githubusercontent.com/44026291/193061429-c5bea01c-99d3-4e56-a5eb-fce55bf69681.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/193061590-4b48f9b9-8799-4b3d-bd19-741de598031a.png" width="45%">
+<img src="https://user-images.githubusercontent.com/44026291/226273343-f774a3e8-2f17-4f4f-b08d-96c834800121.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/226273432-e1ccd84a-54f2-4522-bcfc-ba80dd7b3bd6.png" width="45%">
 
 #### 別キーモード (Another Key Mode)
 キーによっては、形状の似ている別のキーで遊ぶことができます。  
 ただし、正規の譜面では無い遊び方のため、キーコンフィグやハイスコアは保存されません。  
 詳細は[こちらのページ](AnotherKeysMode)をご覧ください。
 
-<img src="https://user-images.githubusercontent.com/44026291/193061901-cbc42b0c-8b96-4c19-a35b-584d203c84d8.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/193062032-6f472daa-c266-44b8-a10d-19adf4ea7b71.png" width="45%">
+<img src="https://user-images.githubusercontent.com/44026291/226273587-7804ca76-c1a5-490b-9f29-d8f370217d08.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/226273658-7afdc349-4e0c-4ae8-9d70-2f30eb80ab5f.png" width="45%">
 
 |キー数<br>Keys|対応している別キー<br>Another Keys|
 |----|----|
@@ -249,6 +249,11 @@ Type1～4では、左側のカラーパレットを使用することでグル�
 |11key|11Lkey, 12key|
 |11Lkey|11key, 12key|
 |11Wkey|12key|
+
+### KeySwitch (コンフィグキーの切り替え、トランスキー限定)
+キー変化する作品限定で、右側にそれぞれのキーの切り替えが可能です。
+
+<img src="https://user-images.githubusercontent.com/44026291/226274137-89f87f01-f1e3-48db-a862-b20adc92df9f.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/226274215-ff43be88-0529-44a8-b953-242ea3165f93.png" width="45%">
 
 ### Reset (KeyConfigのリセット)
 キーコンフィグのキー配列をデフォルトのキーパターンに戻します。
