@@ -147,16 +147,20 @@ https://github.com/cwtickle/danoniplus-docs/issues/1
 |[v30.6.0](Changelog-latest#v3060-2023-03-18)|- Added custom key definitions for libraries (g_presetKeysData).|
 ```
 
-### 7. 更新情報概要の修正（機能更新時）
+### 7. ID一覧の修正（レイアウト変更時）
+- レイアウトの変更やIDの追加/変更があった場合、IDリファレンスを更新する。
+<img src="https://user-images.githubusercontent.com/44026291/226305170-ae507cce-e81e-4515-bad1-0a08430f19ef.png" width="70%">
+
+### 8. 更新情報概要の修正（機能更新時）
 - リリースノートで「New Features」に記載した内容及び6. で更新したwikiのページへのリンクを張る。
 <img src="https://user-images.githubusercontent.com/44026291/222440127-0ce8e40c-72be-4902-8b77-add21be6de67.png" width="70%">
 
-### 8. リリースノートに更新したページのリンクを追加（機能更新時）
+### 9. リリースノートに更新したページのリンクを追加（機能更新時）
 - 4.で作成したリリースノートのDocumentationに、6.で追加したページのリンクを張る。
 <img src="https://user-images.githubusercontent.com/44026291/226215404-1a32240e-7bec-40cb-8856-e435c7550a5b.png" width="70%">
 
 ## メジャーバージョンアップ時の対応事項
-### 9. アップグレードガイドの作成
+### 10. アップグレードガイドの作成
 - 過去バージョンからの非互換内容をアップグレードガイドへ記載する。
 - 通常、留意事項はあらかじめPull Requestなどで草案を書いておき、文書化する。
 - 「変更点」「変更時の対応事項」の順にリスト化して書く。
@@ -167,7 +171,7 @@ https://github.com/cwtickle/danoniplus-docs/issues/1
 
 <img src="https://user-images.githubusercontent.com/44026291/226215973-ce8210b1-1ed4-4cb2-9738-89b71735d5ba.png" width="70%">
 
-### 10. リリースノート(現行バージョン)のリンク先修正
+### 11. リリースノート(現行バージョン)のリンク先修正
 - リリースノート(現行バージョン)にはmasterブランチとの比較用にリンクが張られているが、メジャーバージョンが上がると過去バージョンになるため、比較対象がsupportブランチに変わる。
 - Chrome拡張: [Find & Replace for Text Editing](https://chrome.google.com/webstore/detail/find-replace-for-text-edi/jajhdmnpiocpbpnlpejbgmpijgmoknnl) を使って`master`を`support/v30`(ver30の場合)へ一斉置換する。
 - 同じく、Changelogのリンクも変わるため`latest`を`v30`(ver30の場合)に置換する。
@@ -175,14 +179,14 @@ https://github.com/cwtickle/danoniplus-docs/issues/1
 
 <img src="https://user-images.githubusercontent.com/44026291/226216379-ec45661c-c2d4-40d9-834b-7300803f94d7.png" width="70%">
 
-### 11. Changelog-latest のデータ移動
+### 12. Changelog-latest のデータ移動
 - 最新のChangelogが古くなるため、(ver30の場合)`Changelog-v30`を作成し`Changelog-latest`から引っ越しを行う。
 - Chrome拡張: [Find & Replace for Text Editing](https://chrome.google.com/webstore/detail/find-replace-for-text-edi/jajhdmnpiocpbpnlpejbgmpijgmoknnl) を使って`master`を`support/v30`(ver30の場合)へ一斉置換する。
 - 同じく、Changelogのリンクも変わるため`latest`を`v30`(ver30の場合)に置換する。
 
 <img src="https://user-images.githubusercontent.com/44026291/226216817-76b7d33d-2ec6-4a56-afcc-b3f24f30ad6d.png" width="100%">
 
-### 12. Changelog-latest関連のリンク変更
+### 13. Changelog-latest関連のリンク変更
 - `Changelog-latest`から`Changelog-v30`にリンク変更したため、他のwikiの**全ページ**に対してリンク置換を行う。
 - なお、1つ1つに対してリンク変更するのは非常に手間のため、あらかじめwikiを`git clone`し、「Visual Studio Code」の「検索」から複数ファイルをまとめて置換する。
 
@@ -196,7 +200,7 @@ https://github.com/cwtickle/danoniplus-docs/issues/1
 - 英語版も同様に修正する。こちらはChangelogの最新版をトップページとしてリンクしていることが多いため、注意が必要。
 <img src="https://user-images.githubusercontent.com/44026291/226217448-cee3483d-b46c-422d-9e07-ce5921d01849.png" width="70%">
 
-### 13. 更新終了バージョンの情報反映（Changelog）
+### 14. 更新終了バージョンの情報反映（Changelog）
 - 更新終了バージョンのChangelogに、更新が終了した旨の記載を追記する。
 
 #### 日本語
@@ -214,7 +218,7 @@ https://github.com/cwtickle/danoniplus-docs/issues/1
 <img src="https://user-images.githubusercontent.com/44026291/226219163-7ab9026a-e273-4974-9d74-373ae2fa8994.png" width="70%">
 
 
-### 14. 更新終了バージョンの情報反映（リリースノート）
+### 15. 更新終了バージョンの情報反映（リリースノート）
 - 更新終了バージョンのリリースノートに、更新が終了した旨の記載を追記する。
 - 下記はver28の更新終了を表すアナウンス。
 ```md
@@ -233,7 +237,7 @@ https://github.com/cwtickle/danoniplus-docs/issues/1
 
 <img src="https://user-images.githubusercontent.com/44026291/226218739-b1bbb1e1-8c9b-4785-8891-5f61a289820c.png" width="70%">
 
-### 15. 更新終了したバージョンの情報反映（更新終了バージョンの不具合情報）
+### 16. 更新終了したバージョンの情報反映（更新終了バージョンの不具合情報）
 - [更新終了バージョンの不具合情報](./DeprecatedVersionBugs)へフォーマットのみ追記する。
 
 #### 日本語
