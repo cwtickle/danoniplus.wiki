@@ -35,6 +35,6 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v31.0.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.6.0...v31.0.0#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v31.0.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v31.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v31.0.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v31.0.0/js/lib/danoni_constants.js)🔴
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v31.0.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v31.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v31.0.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v31.0.0/js/lib/danoni_constants.js)🔴<br>❤️ apoi, izkdic, すずめ (@suzme)
 
 | **v31** | [**v30 ->**](Changelog-v30)  
