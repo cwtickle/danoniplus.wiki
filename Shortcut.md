@@ -106,10 +106,10 @@
 |<kbd>Shift</kbd>+<kbd>A</kbd>|Appearance (左回り / Previous item)|
 |<kbd>O</kbd>|Opacity (右回り / Next item)|
 |<kbd>Shift</kbd>+<kbd>O</kbd>|Opacity (左回り / Previous item)|
-|<kbd>B</kbd> or <kbd>Num+</kbd>|HitPosition (右回り、1刻み / Next item, every 1frame)|
-|<kbd>T</kbd> or <kbd>Num-</kbd>|HitPosition (左回り、1刻み / Previous item, every 1frame)|
-|<kbd>Shift</kbd>+<kbd>B</kbd>|HitPosition (右回り、5刻み / Next item, every 5frame)|
-|<kbd>Shift</kbd>+<kbd>T</kbd>|HitPosition (左回り、5刻み / Previous item, every 5frame)|
+|<kbd>B</kbd> or <kbd>Num+</kbd>|HitPosition (右回り、1刻み / Next item, every 1px)|
+|<kbd>T</kbd> or <kbd>Num-</kbd>|HitPosition (左回り、1刻み / Previous item, every 1px)|
+|<kbd>Shift</kbd>+<kbd>B</kbd>|HitPosition (右回り、5刻み / Next item, every 5px)|
+|<kbd>Shift</kbd>+<kbd>T</kbd>|HitPosition (左回り、5刻み / Previous item, every 5px)|
 |<kbd>Escape</kbd>|前の画面へ(もしくは<kbd>Shift</kbd>+<kbd>Tab</kbd>)<br>Go to the previous screen (can also use <kbd>Shift</kbd>+<kbd>Tab</kbd>)|
 |<kbd>Space</kbd>|キーコンフィグ画面へ<br>Go to the key config screen|
 |<kbd>Enter</kbd> or <kbd>NumEnter</kbd>|次の画面へ<br>Go to next screen|
