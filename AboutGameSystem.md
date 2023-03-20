@@ -196,11 +196,6 @@ Dancing☆Onigiri (CW Edition)の場合、
 
 <img src="./wiki/21game-keyconfig1-1_v23.png" width="90%">
 
-### ConfigType
-キーコンフィグ対象の矢印群を切り替えます。  
-Dan★Oniでは、1つの矢印に2つ以上のキーを割り当てることが可能な場合があり、  
-この場合は左上の「ConfigType」を「Replaced」「ALL」にすることで変更が可能です。
-
 ### ImgType
 矢印、おにぎりなどのノーツスキンを変更できます。  
 サイトによっては、設定できない場合があります。
