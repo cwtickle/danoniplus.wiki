@@ -7,6 +7,9 @@
 - 更新終了時の最終バージョンでの不具合情報です。  
 それ以前のバージョンでは、別の不具合が残っている可能性があります。  
 
+## v28
+- (現状なし)
+
 ## v27
 - 11, 11Lkeyの別キーモードでFlatにしたときにスクロールが想定と逆に流れる ⇒ ( [v29.4.3](https://github.com/cwtickle/danoniplus/releases/tag/v29.4.3) / [fix](https://github.com/cwtickle/danoniplus/compare/v29.4.2...v29.4.3) )
 - カスタムキー定義におけるdivXが未定義のとき、ステップゾーンが横に並ばない ⇒ ( [v30.2.3](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3) / [fix](https://github.com/cwtickle/danoniplus/pull/1414) )
