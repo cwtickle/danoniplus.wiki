@@ -196,18 +196,18 @@ Dancing☆Onigiri (CW Edition)の場合、
 
 <img src="./wiki/21game-keyconfig1-1_v23.png" width="90%">
 
-### ImgType
-矢印、おにぎりなどのノーツスキンを変更できます。  
-サイトによっては、設定できない場合があります。
-
-<img src="https://user-images.githubusercontent.com/44026291/226272111-6329f0fa-e2e5-491d-907d-36e73db95a58.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/226272230-32cd000d-5874-4ce3-87b7-158d0773e3e7.png" width="45%">
-
 ### ColorType
 矢印色の配色パターンを変更できます。  
 Type1～4では、左側のカラーパレットを使用することでグループ別に好きな色を一時的に設定可能です。  
 またこのとき、[↓]ボタンを押すことで矢印色とフリーズアロー色を同色にすることが可能です。
 
 <img src="https://user-images.githubusercontent.com/44026291/226272384-d7ea01cf-5ad3-475d-86fa-dce720464047.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/226272450-a855bec6-6138-4dd3-9fbe-d32bd705bafa.png" width="45%">
+
+### ImgType
+矢印、おにぎりなどのノーツスキンを変更できます。  
+サイトによっては、設定できない場合があります。
+
+<img src="https://user-images.githubusercontent.com/44026291/226272111-6329f0fa-e2e5-491d-907d-36e73db95a58.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/226272230-32cd000d-5874-4ce3-87b7-158d0773e3e7.png" width="45%">
 
 ### ShuffleGr. / ColorGr. / ShapeGr.
 一部のキーでシャッフル、色、形状グループのパターンを変更できます。  
