@@ -26,7 +26,8 @@
 <img src="https://user-images.githubusercontent.com/44026291/222408633-eaf346ef-19b7-44e7-8b40-31f9c3c84e0c.png" width="60%">
 
 - SECURITY.md
-  - バージョン変更に合わせ、リンク先のバージョン名を更新する。
+  - バージョン変更に合わせ、リンク先のバージョン名を更新する。  
+メジャーバージョンアップ時は更新終了バージョンの変更・反映も行う。
 
 <img src="https://user-images.githubusercontent.com/44026291/222410769-e5c68c36-f353-48c4-a5de-64bf4429b1e9.png" width="90%">
 
@@ -194,3 +195,55 @@ https://github.com/cwtickle/danoniplus-docs/issues/1
 - 英語版も同様に修正する。こちらはChangelogの最新版をトップページとしてリンクしていることが多いため、注意が必要。
 <img src="https://user-images.githubusercontent.com/44026291/226217448-cee3483d-b46c-422d-9e07-ce5921d01849.png" width="70%">
 
+### 13. 更新終了バージョンの情報反映（Changelog）
+- 更新終了バージョンのChangelogに、更新が終了した旨の記載を追記する。
+
+#### 日本語
+```md
+## [Warning] 更新終了後の不具合情報
+- [更新を終了したバージョンの不具合情報#v28](DeprecatedVersionBugs#v28) を参照
+```
+
+#### 英語
+```md
+## [Warning] Defect information for unsupported versions
+- See [Defect information for unsupported versions#v28](DeprecatedVersionBugs#v28).
+```
+
+<img src="https://user-images.githubusercontent.com/44026291/226219163-7ab9026a-e273-4974-9d74-373ae2fa8994.png" width="70%">
+
+
+### 14. 更新終了バージョンの情報反映（リリースノート）
+- 更新終了バージョンのリリースノートに、更新が終了した旨の記載を追記する。
+- 下記はver28の更新終了を表すアナウンス。
+```md
+## ⚠️ Warning
+- ver28の最終バージョンです。以後、不具合が発生しても修正は行われません。
+後継バージョンの利用を推奨します。
+⇒ [Security Policy (セキュリティポリシー)](https://github.com/cwtickle/danoniplus/security/policy)
+⇒ [サポートを終了したバージョンの不具合情報](https://github.com/cwtickle/danoniplus/wiki/DeprecatedVersionBugs#v28)
+```
+
+- 通常、同一バージョンの最終版との比較リンクがついているが、不要のため外す。
+```md
+( [vs. latest v28](https://github.com/cwtickle/danoniplus/compare/v28.6.7...master#files_bucket) )
+( latest v28 )
+```
+
+<img src="https://user-images.githubusercontent.com/44026291/226218739-b1bbb1e1-8c9b-4785-8891-5f61a289820c.png" width="70%">
+
+### 15. 更新終了したバージョンの情報反映（更新終了バージョンの不具合情報）
+- [更新終了バージョンの不具合情報](./DeprecatedVersionBugs)へフォーマットのみ追記する。
+
+#### 日本語
+```md
+## v28
+- (現状なし)
+```
+
+#### 英語
+```md
+## v28
+- (Nothing)
+```
+<img src="https://user-images.githubusercontent.com/44026291/226219288-9a312f9e-eb43-4fbb-931d-3bd05d44a1bd.png" width="70%">
