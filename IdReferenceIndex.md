@@ -245,8 +245,8 @@
   - scSave
 
 ## キーコンフィグ画面
-<img src="./wiki/id04_keyconfig.png" width="70%">  
-<img src="./wiki/id04_keyconfig02.png" width="70%">  
+<img src="https://user-images.githubusercontent.com/44026291/226300303-dc94b7fa-37ce-4740-8c94-8eb38d1f7738.png" width="70%">  
+<img src="https://user-images.githubusercontent.com/44026291/226300458-69eab142-a16a-49f6-b505-07d7b5111bdc.png" width="70%">  
 
 - divBack
 - lblTitle
@@ -261,8 +261,6 @@
   - cursor
 - scMsg - ショートカットキーの説明エリア
 - kcMsg - 別キーモードの説明エリア
-- lblKcType [[lbl.ConfigType](obj-v0015-g_lblNameObj#キーコンフィグ画面)]
-- lnkKcType
 - lblcolorType [[lbl.ColorType](obj-v0015-g_lblNameObj#キーコンフィグ画面)]
 - lnkColorType
 - lnkColorTypeL
@@ -279,6 +277,10 @@
 - lnkShuffleGroup
 - lnkShuffleGroupL
 - lnkShuffleGroupR
+- lblstepRtnGroup [[lbl.StepRtnGroup](obj-v0015-g_lblNameObj#キーコンフィグ画面)]
+- lnkStepRtnGroup
+- lnkStepRtnGroupL
+- lnkStepRtnGroupR
 - colorPickSprite
   - lblPickArrow
   - lblPickFrz
