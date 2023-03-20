@@ -5,6 +5,17 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
+## ⭐ v31 ([Changelog](./Changelog-latest))
+- 矢印・フリーズアローの**ヒット位置をステップゾーンからずらす**機能を実装
+- 矢印の**回転、キャラクタ**に関するグループ（ShapeGroup）を実装
+- 17keyにおいてシャッフル、カラー、シェイプグループを追加
+
+### 💡 Feature Updates
+- [**v31.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.0)
+
+### 📔 Documentation
+- [ゲーム画面の説明](./AboutGameSystem)
+
 ## ⭐ v30 ([Changelog](Changelog-v30))
 - カスタムキーの中に**部分キーを定義**する機能を追加
 - Reverse設定無効時、R-FlatをFlatと見做す設定を追加
