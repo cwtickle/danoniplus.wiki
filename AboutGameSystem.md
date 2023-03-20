@@ -248,7 +248,7 @@ Type1～4では、左側のカラーパレットを使用することでグル�
 |11Wkey|12key|
 
 ### KeySwitch (コンフィグキーの切り替え、トランスキー限定)
-キー変化する作品限定で、右側にそれぞれのキーの切り替えが可能です。
+キー変化する作品限定で、右側のボタンでそれぞれのキーの切り替えが可能です。
 
 <img src="https://user-images.githubusercontent.com/44026291/226274137-89f87f01-f1e3-48db-a862-b20adc92df9f.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/226274215-ff43be88-0529-44a8-b953-242ea3165f93.png" width="45%">
 
