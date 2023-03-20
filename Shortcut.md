@@ -79,6 +79,7 @@
 |<kbd>1</kbd> or <kbd>Num1</kbd>|速度変化グラフ(Speed)を表示<br>View speed graph|
 |<kbd>2</kbd> or <kbd>Num2</kbd>|譜面密度グラフ(Density)を表示<br>View density graph|
 |<kbd>3</kbd> or <kbd>Num3</kbd>|譜面レベル、矢印数情報(ToolDif)を表示<br>View difficulty calculated value|
+|<kbd>Q</kbd>|譜面詳細データ切替 (速度 -> 密度 -> ツール値 -> 画面非表示)<br>Next charts detail data (Speed graph -> Density graph -> Difficulty calculated value -> screen non-display)|
 |<kbd>P</kbd>|譜面詳細データ出力<br>Output charts detail data|
 |<kbd>Escape</kbd>|前の画面へ(もしくは<kbd>Shift</kbd>+<kbd>Tab</kbd>)<br>Go to the previous screen (can also use <kbd>Shift</kbd>+<kbd>Tab</kbd>)|
 |<kbd>Space</kbd>|キーコンフィグ画面へ<br>Go to the key config screen|
@@ -106,8 +107,8 @@
 |<kbd>Shift</kbd>+<kbd>A</kbd>|Appearance (左回り / Previous item)|
 |<kbd>O</kbd>|Opacity (右回り / Next item)|
 |<kbd>Shift</kbd>+<kbd>O</kbd>|Opacity (左回り / Previous item)|
-|<kbd>B</kbd> or <kbd>Num+</kbd>|HitPosition (右回り、1刻み / Next item, every 1px)|
-|<kbd>T</kbd> or <kbd>Num-</kbd>|HitPosition (左回り、1刻み / Previous item, every 1px)|
+|<kbd>B</kbd>|HitPosition (右回り、1刻み / Next item, every 1px)|
+|<kbd>T</kbd>|HitPosition (左回り、1刻み / Previous item, every 1px)|
 |<kbd>Shift</kbd>+<kbd>B</kbd>|HitPosition (右回り、5刻み / Next item, every 5px)|
 |<kbd>Shift</kbd>+<kbd>T</kbd>|HitPosition (左回り、5刻み / Previous item, every 5px)|
 |<kbd>Escape</kbd>|前の画面へ(もしくは<kbd>Shift</kbd>+<kbd>Tab</kbd>)<br>Go to the previous screen (can also use <kbd>Shift</kbd>+<kbd>Tab</kbd>)|
