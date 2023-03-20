@@ -204,6 +204,14 @@
     - lnkOpacityR
     - lnkOpacityL
     - scOpacity
+  - hitPositionSprite
+    - lblHitPosition [[lbl.Opacity](obj-v0015-g_lblNameObj#設定画面display画面)]
+    - lnkHitPosition
+    - lnkHitPositionR
+    - lnkHitPositionL
+    - lnkHitPositionRR
+    - lnkHitPositionLL
+    - scHitPosition
   - displaySprite
     - lnkstepZone [[lbl.d_StepZone](obj-v0015-g_lblNameObj#設定画面display画面)]
       - scstepZone
