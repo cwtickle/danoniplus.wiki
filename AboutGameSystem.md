@@ -132,7 +132,7 @@ Dancing☆Onigiri (CW Edition)の場合、
 |Hard|ゲージが最初からMAXの状態で開始しますが、回復量が微小でダメージ量が大きいモードです。<br>最後までゲージが残っていればクリアです。|
 |SuddenDeath|1ミス(ウワァン/イクナイ)で終了するモードです。|
 
-### Adjustment (タイミング調整)
+### Adjustment (譜面のタイミング調整)
 タイミングにズレを感じる場合、数値を変えることでズレを直すことができます。  
 
 ### Fadein (フェードイン)
@@ -196,14 +196,14 @@ Dancing☆Onigiri (CW Edition)の場合、
 
 <img src="./wiki/21game-keyconfig1-1_v23.png" width="90%">
 
-### ColorType
-矢印色の配色パターンを変更できます。  
+### ColorType (矢印・フリーズアローの配色設定)
+あらかじめ定義された矢印・フリーズアローの配色セットを変更できます。  
 Type1～4では、左側のカラーパレットを使用することでグループ別に好きな色を一時的に設定可能です。  
 またこのとき、[↓]ボタンを押すことで矢印色とフリーズアロー色を同色にすることが可能です。
 
 <img src="https://user-images.githubusercontent.com/44026291/226272384-d7ea01cf-5ad3-475d-86fa-dce720464047.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/226272450-a855bec6-6138-4dd3-9fbe-d32bd705bafa.png" width="45%">
 
-### ImgType
+### ImgType (ノーツスキン設定)
 矢印、おにぎりなどのノーツスキンを変更できます。  
 サイトによっては、設定できない場合があります。
 
@@ -223,7 +223,7 @@ Type1～4では、左側のカラーパレットを使用することでグル�
 |ColorGr.||:heavy_check_mark:||:heavy_check_mark:||
 |ShapeGr.|||:heavy_check_mark:|:heavy_check_mark:||
 
-### KeyConfigパターン変更 (<< >> ボタン)
+### KeyConfigパターン変更 (< > ボタン)
 キーコンフィグの配列パターンを変更します。  
 「前回のキーコンフィグパターン」→「パターン1」(→「パターン2」→・・・)  
 の順に切り替わります。
