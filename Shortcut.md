@@ -76,6 +76,7 @@
 |<kbd>↓</kbd>|次の譜面へ<br>Next chart|
 |<kbd>R</kbd>|譜面ランダム選択<br>Select chart randomly|
 |<kbd>Enter</kbd> or <kbd>NumEnter</kbd>|譜面セレクターを閉じる<br>Close the charts list|
+|<kbd>I</kbd>|譜面詳細データ開閉 (速度グラフ、密度グラフ、ツール値)<br>View charts detail data (speed graph, density graph and difficulty calculated value)|
 |<kbd>1</kbd> or <kbd>Num1</kbd>|速度変化グラフ(Speed)を表示<br>View speed graph|
 |<kbd>2</kbd> or <kbd>Num2</kbd>|譜面密度グラフ(Density)を表示<br>View density graph|
 |<kbd>3</kbd> or <kbd>Num3</kbd>|譜面レベル、矢印数情報(ToolDif)を表示<br>View difficulty calculated value|
