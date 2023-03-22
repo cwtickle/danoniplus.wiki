@@ -13,7 +13,8 @@
 |<kbd>Enter</kbd> or <kbd>NumEnter</kbd>|次の画面へ<br>Transition to the next screen|
 
 ## Settings / 設定画面
-<img src="./wiki/shortcut_settings.png" width="70%">
+<img src="https://user-images.githubusercontent.com/44026291/226867988-1f4af0e8-f4b6-4c18-a470-8a53be9d8c2a.png" width="70%">
+<img src="https://user-images.githubusercontent.com/44026291/226868190-969b750c-762b-4ff0-a253-4ff4439cc0f8.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/226868377-abdbd21b-ee2a-4002-b7b6-837fc52c129d.png" width="45%">
 
 |対応キー|操作|
 |----|----|
@@ -66,7 +67,7 @@
 |<kbd>Shift</kbd>+<kbd>Q</kbd>|譜面詳細データ切替 (ツール値 -> 密度 -> 速度)<br>Previous charts detail data (Difficulty calculated value -> Density graph -> Speed graph)|
 
 ### 設定 - 譜面セレクター
-<img src="https://user-images.githubusercontent.com/44026291/110326834-887a6000-805c-11eb-807e-96d5e8f4eba7.png" width="70%">
+<img src="https://user-images.githubusercontent.com/44026291/226868515-57ebaa6d-a7d9-49df-aa0d-b229540e2c4b.png" width="70%">
 
 |対応キー|操作|
 |----|----|
