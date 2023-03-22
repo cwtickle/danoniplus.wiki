@@ -8,8 +8,8 @@
 |Directory|FileName||Last Updated|
 |----|----|----|----|
 |/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v31.0.1/danoni_main.js)|**v31.0.1**|
-|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v31.0.0/danoni_constants.js)|[v31.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.0)|
-|/skin|danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v31.0.0/skin_css.zip)|[v31.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.0)|
+|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v31.0.0/danoni_constants.js)|[v31.0.0](./Changelog-latest#v3100-2023-03-20)|
+|/skin|danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v31.0.0/skin_css.zip)|[v31.0.0](./Changelog-latest#v3100-2023-03-20)|
 
 <details>
 <summary>Changed file list before v30</summary>
