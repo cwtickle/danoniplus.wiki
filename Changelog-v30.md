@@ -32,6 +32,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v30.6.1)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.6.0...v30.6.1#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.6.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.6.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v30.6.1/js/danoni_main.js)
+/ 🎣 [**v31.0.1**](./Changelog-latest#v3101-2023-03-22)
 
 ---
 
