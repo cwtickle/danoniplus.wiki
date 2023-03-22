@@ -8,7 +8,7 @@
 |Directory|FileName||Last Updated|
 |----|----|----|----|
 |/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v24.6.17/danoni_main.js)|**v24.6.17**|
-|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v24.6.16/danoni_constants.js)|[v24.6.16](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.16)|
+|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v24.6.16/danoni_constants.js)|[v24.6.16](./Changelog-v24#v24616-2023-03-04)|
 
 <details>
 <summary>Changed file list before v23</summary>
