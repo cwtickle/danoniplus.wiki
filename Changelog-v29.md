@@ -1,14 +1,14 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/Changelog-v29) | Japanese** 
 
 [**<- v30**](Changelog-v30) | **v29** | [**v28 ->**](Changelog-v28)  
-(**🔖 [12 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av29)** )
+(**🔖 [13 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av29)** )
 
 ## 🔃 Files changed (v29)
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v29.4.3/danoni_main.js)|**v29.4.3**|
-|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v29.4.3/danoni_constants.js)|**v29.4.3**|
+|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v29.4.4/danoni_main.js)|**v29.4.4**|
+|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v29.4.3/danoni_constants.js)|[v29.4.3](./Changelog-v29#v2943-2023-03-04)|
 
 <details>
 <summary>Changed file list before v28</summary>
@@ -24,6 +24,14 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v29.4.4 ([2023-03-22](https://github.com/cwtickle/danoniplus/releases/tag/v29.4.4))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v29.4.4/total)](https://github.com/cwtickle/danoniplus/archive/v29.4.4.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v29.4.4/support/v29?style=social)](https://github.com/cwtickle/danoniplus/compare/v29.4.4...support/v29#files_bucket)
+- 🐞 **C)** 譜面リストで、上下キーを使って選択した譜面がキー数違いのときにキーコンフィグ画面へ移動すると画面が止まる問題を修正 ( PR [#1446](https://github.com/cwtickle/danoniplus/pull/1446) ) <- :boom: [**v24.5.1**](./Changelog-v24#v2451-2021-12-13)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v29.4.4)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v29.4.3...v29.4.4#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v29.4.4.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v29.4.4.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v29.4.4/js/danoni_main.js)
 
 ## v29.4.3 ([2023-03-04](https://github.com/cwtickle/danoniplus/releases/tag/v29.4.3))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v29.4.3/total)](https://github.com/cwtickle/danoniplus/archive/v29.4.3.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v29.4.3/support/v29?style=social)](https://github.com/cwtickle/danoniplus/compare/v29.4.3...support/v29#files_bucket)
