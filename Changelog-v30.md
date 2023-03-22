@@ -1,13 +1,13 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/Changelog-v30) | Japanese** 
 
 [**<- v31**](Changelog-latest) | **v30** | [**v29 ->**](Changelog-v29)  
-(**🔖 [12 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av30)** )
+(**🔖 [13 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av30)** )
 
 ## 🔃 Files changed (v30)
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v30.6.0/danoni_main.js)|**v30.6.0**|
+|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v30.6.1/danoni_main.js)|**v30.6.1**|
 |/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v30.5.0/danoni_constants.js)|[v30.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v30.5.0)|
 
 <details>
@@ -24,6 +24,14 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v30.6.1 ([2023-03-22](https://github.com/cwtickle/danoniplus/releases/tag/v30.6.1))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v30.6.1/total)](https://github.com/cwtickle/danoniplus/archive/v30.6.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v30.6.1/support/v30?style=social)](https://github.com/cwtickle/danoniplus/compare/v30.6.1...support/v30#files_bucket)
+- 🐞 譜面リストで、上下キーを使って選択した譜面がキー数違いのときにキーコンフィグ画面へ移動すると画面が止まる問題を修正 ( PR [#1446](https://github.com/cwtickle/danoniplus/pull/1446) ) <- :boom: [**v24.5.1**](./Changelog-v24#v2451-2021-12-13)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v30.6.1)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.6.0...v30.6.1#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.6.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.6.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v30.6.1/js/danoni_main.js)
 
 ## v30.6.0 ([2023-03-18](https://github.com/cwtickle/danoniplus/releases/tag/v30.6.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v30.6.0/total)](https://github.com/cwtickle/danoniplus/archive/v30.6.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v30.6.0/support/v30?style=social)](https://github.com/cwtickle/danoniplus/compare/v30.6.0...support/v30#files_bucket)
