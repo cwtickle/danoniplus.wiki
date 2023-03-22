@@ -33,6 +33,8 @@
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.6.0...v30.6.1#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.6.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.6.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v30.6.1/js/danoni_main.js)
 
+---
+
 ## v30.6.0 ([2023-03-18](https://github.com/cwtickle/danoniplus/releases/tag/v30.6.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v30.6.0/total)](https://github.com/cwtickle/danoniplus/archive/v30.6.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v30.6.0/support/v30?style=social)](https://github.com/cwtickle/danoniplus/compare/v30.6.0...support/v30#files_bucket)
 - ⭐ ユーザ定義とは別のカスタムキー定義ができるよう対応 ( PR [#1433](https://github.com/cwtickle/danoniplus/pull/1433) )
