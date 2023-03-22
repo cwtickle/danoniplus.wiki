@@ -143,6 +143,8 @@
 |----|----|
 |<kbd>Delete</kbd>|タイトルバック(MacOS/iPadでは<kbd>Shift</kbd>+<kbd>Delete</kbd>)<br>Return to title (<kbd>Shift</kbd>+<kbd>Delete</kbd> in MacOS, iPad)|
 |<kbd>Backspace</kbd>|リトライ(MacOS/iPadでは<kbd>Delete</kbd>)<br>Play again (<kbd>Delete</kbd> in MacOS, iPad)|
+|<kbd>PageUp</kbd>|Hidden+, Sudden+時、レーンカバーを奥側へ移動<br>When "Hidden+" or "Sudden+" is selected, the lane cover is moved to the far side.|
+|<kbd>PageUp</kbd>|Hidden+, Sudden+時、レーンカバーを手前側へ移動<br>When "Hidden+" or "Sudden+" is selected, the lane cover is moved to the front side.|
 
 ## Result / 結果画面
 <img src="./wiki/shortcut_result.png" width="70%">
