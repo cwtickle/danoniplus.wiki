@@ -126,10 +126,18 @@ v29の場合、`support/v29`が比較対象となる。
 
 #### 4-3. 更新終了バージョンに対して情報追記
 - 過去バージョンに影響のある不具合の場合、[更新終了バージョンの不具合情報](./DeprecatedVersionBugs)に関係リンクを追記する。  
-その不具合を修正したバージョンと、対応するPull Request（無い場合は、前回バージョンとの差分）を記載する。
+その不具合を修正したバージョンと対応するPull Request（無い場合は、前回バージョンとの差分）を記載する。
 - **影響するバージョン全て**に対して同じ内容を記載する。英語版もv19以降について対応する。
 
 <img src="https://user-images.githubusercontent.com/44026291/227493831-b7ed23f8-04c4-45f3-8db0-9f596f8653f8.png" width="70%">
+
+```md
+<!-- 通常例 -->
+- 譜面リストで、上下キーを使って選択した譜面がキー数違いのときにキーコンフィグ画面へ移動すると画面が止まる ⇒ ( [v31.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.1) / [fix](https://github.com/cwtickle/danoniplus/pull/1446) )
+
+<!-- Pull Requestが存在しない例 -->
+- 11, 11Lkeyの別キーモードでFlatにしたときにスクロールが想定と逆に流れる ⇒ ( [v29.4.3](https://github.com/cwtickle/danoniplus/releases/tag/v29.4.3) / [fix](https://github.com/cwtickle/danoniplus/compare/v29.4.2...v29.4.3) )
+```
 
 ### 5. Changelogの作成
 - リリースノートのうち、「File changed」「New Features」「Improvements」「Bug Fixes」と  
