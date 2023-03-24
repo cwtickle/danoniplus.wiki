@@ -33,6 +33,7 @@
 |frzShadowColorX|ー|カスタムキー(Xkey)における色番号毎のフリーズアロー色（影矢印）※枠だけあるが現状未使用|
 |appearance|Visible|Appearanceの初期値|
 |opacity|100|Opacityの初期値|
+|hitPosition|0|hitPositionの初期値|
 |colorType|Default|ColorTypeの初期値|
 
 ### ハイスコア(highscores)詳細
@@ -83,6 +84,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v31.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.0)|・作品別にHitPositionを自動保存する機能を実装|
 |[v28.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v28.2.1)|・作品別からDisplay設定の保存を取り止め|
 |[v28.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.1.0)|・キー別に矢印色、フリーズアロー色のセットを保存する機能を追加|
 |[v24.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v24.0.0)|・ロケール設定を追加|
