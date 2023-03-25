@@ -141,6 +141,8 @@
 - makeDedupliArray (_array1, ..._arrays)
 - **copyArray2d** (_array2d)
 - **sumData** (_array)
+- makeBaseArray (_array, _minLength, _defaultVal)
+- getMaxValIdxs (_array, _num)
 - [**listMatching** (_str, _list, { prefix, suffix })](fnc-c0006-listMatching) [:pencil:](fnc-c0006-listMatching/_edit)
 - [**fuzzyListMatching** (_str, _headerList, _footerList)](fnc-c0039-fuzzyListMatching) [:pencil:](fnc-c0039-fuzzyMatching/_edit)
 - [**replaceStr (_str, _pairs)**](fnc-c0046-replaceStr) [:pencil:](fnc-c0046-replaceStr/_edit)
