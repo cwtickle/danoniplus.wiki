@@ -9,9 +9,10 @@
 - 矢印・フリーズアローの**ヒット位置をステップゾーンからずらす**機能を実装
 - 矢印の**回転、キャラクタ**に関するグループ（ShapeGroup）を実装
 - 17keyにおいてシャッフル、カラー、シェイプグループを追加
+- 譜面密度グラフについて、上位3番目まで色付けするよう変更
 
 ### 💡 Feature Updates
-- [**v31.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.0)
+- [**v31.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v31.1.0) / [**v31.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.0)
 
 ### 📔 Documentation
 - [ゲーム画面の説明](./AboutGameSystem)
