@@ -223,7 +223,7 @@ Type1～4では、左側のカラーパレットを使用することでグル�
 
 |種類<br>Parameter|9A, 11, 11L, 15A, 15Bkey|9Bkey|11ikey|17key|Others|
 |----|----|----|----|----|----|
-|ShuffleGr.|:heavy_check_mark:|||:heavy_check_mark:||
+|ShuffleGr.|:heavy_check_mark:||:heavy_check_mark:|:heavy_check_mark:||
 |ColorGr.||:heavy_check_mark:||:heavy_check_mark:||
 |ShapeGr.|||:heavy_check_mark:|:heavy_check_mark:||
 
