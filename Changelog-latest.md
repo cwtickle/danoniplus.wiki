@@ -55,5 +55,7 @@
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v31.0.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v31.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v31.0.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v31.0.0/js/lib/danoni_constants.js)🔴<br>❤️ apoi, izkdic, すずめ (@suzme)
 
 <img src="https://user-images.githubusercontent.com/44026291/226108006-0fe47d5c-8d20-4394-b1f6-7e0801309a05.png" width="70%">
+<img src="https://user-images.githubusercontent.com/44026291/227749927-b1757ba9-dd28-4eb7-a235-0ac676a6cec3.png" width="70%">
+<img src="https://user-images.githubusercontent.com/44026291/227749942-4b905cbe-6e10-4cd0-966d-8b0f4e9460a3.png" width="70%">
 
 | **v31** | [**v30 ->**](Changelog-v30)  
