@@ -217,7 +217,7 @@ Type1～4では、左側のカラーパレットを使用することでグル�
 
 <img src="https://user-images.githubusercontent.com/44026291/227833515-bd9f7d70-02bd-4f31-86bf-88521170a0a3.png" width="95%">
 
-<img src="https://user-images.githubusercontent.com/44026291/227833562-615f8ed8-8141-410f-9256-0c2e6d8821fd.png" width="95%">
+<img src="https://user-images.githubusercontent.com/44026291/227973719-2ede6220-08fb-48db-ba74-6edbf6d29f14.png" width="95%">
 
 #### キー別のShuffleGr., ColorGr., ShapeGr. 利用可否
 
