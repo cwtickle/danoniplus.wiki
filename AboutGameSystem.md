@@ -194,7 +194,7 @@ Dancing☆Onigiri (CW Edition)の場合、
 次回以降、設定したキーコンフィグをパターンとして丸ごと保存します。  
 保存したキーは青色で表示されます。
 
-<img src="./wiki/21game-keyconfig1-1_v23.png" width="90%">
+<img src="https://user-images.githubusercontent.com/44026291/227969646-aa6ed068-914e-4b4d-b2bd-1adc67d82ff4.png" width="70%">
 
 ### ColorType (矢印・フリーズアローの配色設定)
 あらかじめ定義された矢印・フリーズアローの配色セットを変更できます。  
