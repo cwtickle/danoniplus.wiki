@@ -213,11 +213,11 @@ Type1～4では、左側のカラーパレットを使用することでグル�
 一部のキーでシャッフル、色、形状グループのパターンを変更できます。  
 この変更は、それぞれShuffle設定や色変化に影響します。
 
-<img src="https://user-images.githubusercontent.com/44026291/227780141-55ae6f29-3277-4e5a-a043-6d314714b800.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/227780166-fa8bf233-82cb-45ed-bf57-8c9b12877552.png" width="45%">
+<img src="https://user-images.githubusercontent.com/44026291/227833459-6df12e1d-7f67-4969-9843-4867c4fc96ab.png" width="95%">
 
-<img src="https://user-images.githubusercontent.com/44026291/226272761-246f90d7-98fc-41b4-83b2-0c7ffcc4c14e.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/226272868-6a2a40a4-8824-4f3f-9dc0-526397f02669.png" width="45%">
+<img src="https://user-images.githubusercontent.com/44026291/227833515-bd9f7d70-02bd-4f31-86bf-88521170a0a3.png" width="95%">
 
-<img src="https://user-images.githubusercontent.com/44026291/227780236-596fafd6-95ce-49df-b72f-6556803ff120.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/227780267-9a1d1668-6a4b-4221-a12b-d6682800f742.png" width="45%">
+<img src="https://user-images.githubusercontent.com/44026291/227833562-615f8ed8-8141-410f-9256-0c2e6d8821fd.png" width="95%">
 
 #### キー別のShuffleGr., ColorGr., ShapeGr. 利用可否
 
