@@ -201,6 +201,8 @@ Dancing☆Onigiri (CW Edition)の場合、
 Type1～4では、左側のカラーパレットを使用することでグループ別に好きな色を一時的に設定可能です。  
 またこのとき、[↓]ボタンを押すことで矢印色とフリーズアロー色を同色にすることが可能です。
 
+<img src="https://user-images.githubusercontent.com/44026291/228386969-a38056fd-f92c-40dc-b22f-0cbb3acb71e2.png" width="95%">
+
 <img src="https://user-images.githubusercontent.com/44026291/227938765-ec9f658e-f8ab-4148-80f6-6aaae4ab0fa6.png" width="95%">
 
 ### ImgType (ノーツスキン設定)
