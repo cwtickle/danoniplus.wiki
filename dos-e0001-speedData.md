@@ -41,6 +41,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v31.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.2.0)|・他譜面の`speed_data`, `boost_data`名を指定することで他譜面のデータを参照する機能を追加|
 |[v15.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.0)|・フレーム数、速度変化において数式指定方法を追加|
 |[v8.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v8.0.0)|・キー種によるspeed_data, speed_changeの区別を撤廃|
 |[v7.9.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.9.0)|・コメント行を実装|
