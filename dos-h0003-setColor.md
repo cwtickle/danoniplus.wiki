@@ -14,6 +14,8 @@
 |setColor=#ffcccc:#ffffff@radial-gradient,#ff9999:#ffff99@conic-gradient,#ffffff,#ffff99,#ff9966|
 |setColor2=#ff9999,#ccffff,#ffffff,#ffff99,#ff9966| // 2譜面目
 |setColor3=#ff9999,#ccffff,#ffffff,#ffff99,#ff9966| // 3譜面目
+
+|setColor4=setColor2|  // 4譜面目は2譜面目のデータをコピー
 ```
 ### 説明
 矢印色を指定します。指定の仕方は、「#ffffff」もしくは「0xffffff」の形式です。  
@@ -55,6 +57,7 @@ setColor2, setColor3, ... のように指定します。使い方はsetColorと�
 
 |Version|変更内容|
 |----|----|
+|[v31.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.2.0)|・他譜面の`setColor`名を指定することで他譜面のデータを参照する機能を追加|
 |[v21.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.1.0)|・2譜面目以降の個別設定に対応（譜面分割＆譜面番号可変時）|
 |[v21.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.0.0)|・2譜面目以降の個別設定に対応|
 |[v13.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v13.0.0)|・省略時の色補完仕様を変更|
