@@ -10,9 +10,9 @@
 
 ### 使い方
 ```
-|frzShadowColor=Default$Default$Default$Default$Default|
+|frzShadowColor=Default|
 |frzShadowColor=#ffcccc:#ffffff@radial-gradient,#9999ff$...|
-|frzShadowColor2=#666666|
+|frzShadowColor2=#666666$#333333$#000000$#333333$#333333|
 
 |frzShadowColor3=frzShadowColor2|  // 3譜面目は2譜面目のデータをコピー
 ```
@@ -32,6 +32,7 @@
 - [**setColor**](dos-h0003-setColor) [:pencil:](dos-h0003-setColor/_edit) 矢印色
 - [**frzColor**](dos-h0004-frzColor) [:pencil:](dos-h0004-frzColor/_edit) フリーズアロー色
 - [setShadowColor](dos-h0041-setShadowColor) [:pencil:](dos-h0041-setShadowColor/_edit) 矢印の内側を塗りつぶす設定および色の設定
+- [defaultFrzColorUse](dos-h0063-defaultFrzColorUse) [:pencil:](dos-h0063-defaultFrzColorUse/_edit) フリーズアロー初期色(frzColor)が未指定時の適用方法
 - [グラデーション仕様](dos-c0001-gradation) [:pencil:](dos-c0001-gradation/_edit)
 
 ### 更新履歴
@@ -41,6 +42,7 @@
 |[v31.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.2.0)|・他譜面の`frzShadowColor`名を指定することで他譜面のデータを参照する機能を追加|
 |[v21.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.1.0)|・2譜面目以降の個別設定に対応（譜面分割＆譜面番号可変時）|
 |[v21.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.0.0)|・2譜面目以降の個別設定に対応|
+|[v13.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v13.1.1)|・矢印レーンの一部記述省略に対応 (defaultFrzColorUse実装に伴い)|
 |[v13.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v13.0.0)|・初回実装|
 
 | [<- setShadowColor](dos-h0041-setShadowColor) | **frzShadowColor** | [defaultColorgrd ->](dos-h0061-defaultColorgrd) |
