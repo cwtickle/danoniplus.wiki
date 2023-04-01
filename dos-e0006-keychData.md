@@ -36,6 +36,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v31.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.2.0)|・他譜面の`keych_data`名を指定することで他譜面のデータを参照する機能を追加|
 |[v30.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.0)|・改行区切りに対応|
 |[v30.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v30.0.1)|・初回実装|
 
