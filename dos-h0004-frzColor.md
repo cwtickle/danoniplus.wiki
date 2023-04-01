@@ -13,6 +13,8 @@
 |frzColor=#00ffff,#6600ff,#ffff66,#ffff66$#ff00ff,#ff6600,#ffff66,#ffff66|
 |frzColor=#00ffff:#00ff00,#6600ff:#9900ff,#ffff66:#ffff99,#ffff66$#ff00ff,#ff6600,#ffff66,#ffff66|
 |frzColor2=#00ffff,#6666ff,#ffffcc,#ffffcc$#ff00ff,#ff6600,#ffff66,#ffff66|
+
+|frzColor3=frzColor2|  // 3譜面目は2譜面目のデータをコピー
 ```
 ### 説明
 フリーズアロー色を指定します。指定の仕方は、「#ffffff」もしくは「0xffffff」の形式です。  
@@ -60,6 +62,7 @@ frzColor2, frzColor3, ... のように指定します。使い方はfrzColorと�
 
 |Version|変更内容|
 |----|----|
+|[v31.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.2.0)|・他譜面の`frzColor`名を指定することで他譜面のデータを参照する機能を追加|
 |[v27.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.5.0)|・$区切りの代替として改行区切りに対応|
 |[v21.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.1.0)|・2譜面目以降の個別設定に対応（譜面分割＆譜面番号可変時）|
 |[v21.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.0.0)|・2譜面目以降の個別設定に対応|
