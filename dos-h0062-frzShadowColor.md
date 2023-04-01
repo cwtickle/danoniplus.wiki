@@ -13,6 +13,8 @@
 |frzShadowColor=Default$Default$Default$Default$Default|
 |frzShadowColor=#ffcccc:#ffffff@radial-gradient,#9999ff$...|
 |frzShadowColor2=#666666|
+
+|frzShadowColor3=frzShadowColor2|  // 3譜面目は2譜面目のデータをコピー
 ```
 ### 説明
 フリーズアローの矢印内側の塗りつぶし色に関する設定です。  
