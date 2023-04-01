@@ -154,6 +154,16 @@
 |4|gotoAndPlay|1200|移動先のフレームを指定します。<br>コロン（：）指定で、どのフレームに飛ぶかを確率で分岐できます。<br>例）300:1500 → 1/2の確率で300フレーム、1/2の確率で1500フレーム<br>例）300:300:1200 → 2/3の確率で300フレーム、1/3の確率で1200フレーム|
 |5|LoopCondition|2|[jump]のみ指定。<br>ここで指定した回数分のループが終わっていれば、4で指定したフレームへ移動します。|
 
+#### 7. 他設定の流用 (タイトルモーション以外)
+```
+|backCross_data=backRev_data|
+```
+
+|番号|論理名|設定例|内容|
+|----|----|----|----|
+|1|Data Name|backRev_data|コピー元の背景・マスクモーションのデータ名を指定します。|
+
+
 ### データ名の種類
 - 設定を行う画面により、データ名が異なります。  
 back_data, mask_dataはメイン画面用のため、譜面別にデータを持たせることができます。  
@@ -219,7 +229,7 @@ back_data, mask_dataはメイン画面用のため、譜面別にデータを持
 
 |Version|変更内容|
 |----|----|
-|[v31.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.2.0)|・他譜面の背景、マスクモーション名を指定することで他譜面のデータを参照する機能を追加|
+|[v31.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.2.0)|・他の背景、マスクモーションのデータ名を指定することでそのデータ名の設定を参照する機能を追加|
 |[v30.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.0)|・スクロール別の背景、マスクモーションに対応 (backCross_data, backSplit_data など)|
 |[v30.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v30.1.1)|・背景、マスクモーションに色付きオブジェクトを実装<br>・背景、マスクモーションの座標に対して変数埋め込みに対応<br>・背景、マスクモーションに対して"Animation-Fill-Mode"項目を追加|
 |[v30.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v30.0.1)|・背景、マスクモーションの別キーモード用記述対応|
