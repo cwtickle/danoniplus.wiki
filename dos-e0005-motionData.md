@@ -21,7 +21,8 @@
 900,20,
 |
 
-|arrowMotion2_data=arrowMotion_data|  // 2譜面目は1譜面目のデータをコピー
+|arrowMotion2_data=...|
+|arrowMotion3_data=arrowMotion2_data|  // 3譜面目は2譜面目のデータをコピー
 ```
 4つで1セット。"arrowMotion_data"が矢印用、"frzMotion_data"がフリーズアロー用です。     
 どちらも名前が異なるだけで、使い方は同じです。  
