@@ -123,6 +123,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v31.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.2.0)|・他譜面の`acolor_data`, `color_data`名を指定することで他譜面のデータを参照する機能を追加|
 |[v26.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v26.0.0)|・ダミー矢印／フリーズアローの色変化に対応（使い方は通常と同じ）|
 |[v16.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v16.2.1)|・矢印番号1000以上を定義（20個以上のキー数への対応）|
 |[v15.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.0)|・フレーム数、矢印番号において数式記法に対応|
