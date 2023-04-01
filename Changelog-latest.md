@@ -1,14 +1,14 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/Changelog-latest) | Japanese** 
 
 | **v31** | [**v30 ->**](Changelog-v30)  
-(**🔖 [3 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av31)** )
+(**🔖 [4 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av31)** )
 
 ## 🔃 Files changed (v31)
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v31.1.0/danoni_main.js)|**v31.1.0**|
-|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v31.1.0/danoni_constants.js)|**v31.1.0**|
+|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v31.2.0/danoni_main.js)|**v31.2.0**|
+|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v31.1.0/danoni_constants.js)|[v31.1.0](./Changelog-latest#v3110-2023-03-25)|
 |/skin|danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v31.0.0/skin_css.zip)|[v31.0.0](./Changelog-latest#v3100-2023-03-20)|
 
 <details>
@@ -24,6 +24,14 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v31.2.0 ([2023-04-01](https://github.com/cwtickle/danoniplus/releases/tag/v31.2.0))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v31.2.0/total)](https://github.com/cwtickle/danoniplus/archive/v31.2.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v31.2.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v31.2.0...master#files_bucket)
+- ⭐ 譜面エフェクトデータ及び初期矢印色データに別の変数が入っていた場合、その変数を参照するよう変更 ( PR [#1451](https://github.com/cwtickle/danoniplus/pull/1451) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v31.2.0)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v31.1.0...v31.2.0#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v31.2.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v31.2.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v31.2.0/js/danoni_main.js)
 
 ## v31.1.0 ([2023-03-25](https://github.com/cwtickle/danoniplus/releases/tag/v31.1.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v31.1.0/total)](https://github.com/cwtickle/danoniplus/archive/v31.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v31.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v31.1.0...master#files_bucket)
