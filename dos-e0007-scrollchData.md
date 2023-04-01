@@ -49,6 +49,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v31.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.2.0)|・他譜面の`scrollch_data`名を指定することで他譜面のデータを参照する機能を追加|
 |[v30.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.0)|・初回実装|
 
 | [< キー数変化](./dos-e0006-keychData) | **スクロール反転** || [速度変化 >](./dos-e0001-speedData) |
