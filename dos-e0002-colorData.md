@@ -20,6 +20,8 @@
 206,23,45deg:#ccccff:#ccfffff
 1283,23,#aa99ff
 |
+
+|color2_data=color_data|  // 2譜面目は1譜面目のデータをコピー
 ```
 3つで1セット。"acolor_data"が画面全体の矢印色変化(全体即時適用)、  
 "color_data"が指定フレーム以降の矢印色変化です。  
