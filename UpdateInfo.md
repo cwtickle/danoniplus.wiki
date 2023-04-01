@@ -21,6 +21,8 @@
 - [キー数仕様](./keys)
 - [ID一覧](./IdReferenceIndex)
 - [ローカルストレージ仕様](./LocalStorage)
+- 譜面ヘッダー仕様 ( [setColor](./dos-h0003-setColor) / [frzColor](./dos-h0004-frzColor) / [setShadowColor](./dos-h0041-setShadowColor) / [frzShadowColor](./dos-h0062-frzShadowColor) )
+- [譜面エフェクト仕様](./dos_effect)
 
 ## ⭐ v30 ([Changelog](Changelog-v30))
 - カスタムキーの中に**部分キーを定義**する機能を追加
