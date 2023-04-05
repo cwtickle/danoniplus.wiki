@@ -1,14 +1,14 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/Changelog-latest) | Japanese** 
 
 | **v31** | [**v30 ->**](Changelog-v30)  
-(**🔖 [4 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av31)** )
+(**🔖 [5 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av31)** )
 
 ## 🔃 Files changed (v31)
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v31.2.0/danoni_main.js)|**v31.2.0**|
-|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v31.1.0/danoni_constants.js)|[v31.1.0](./Changelog-latest#v3110-2023-03-25)|
+|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v31.3.1/danoni_main.js)|**v31.3.1**|
+|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v31.3.1/danoni_constants.js)|**v31.3.1**|
 |/skin|danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v31.0.0/skin_css.zip)|[v31.0.0](./Changelog-latest#v3100-2023-03-20)|
 
 <details>
@@ -24,6 +24,16 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v31.3.1 ([2023-04-05](https://github.com/cwtickle/danoniplus/releases/tag/v31.3.1))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v31.3.1/total)](https://github.com/cwtickle/danoniplus/archive/v31.3.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v31.3.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v31.3.1...master#files_bucket)
+- 🛠️ カスタムキー定義で **keyExtraList** の指定を原則不要化 ( PR [#1455](https://github.com/cwtickle/danoniplus/pull/1455) )
+- 🛠️ カスタムキー定義で **charaX** の指定を任意に変更 ( PR [#1456](https://github.com/cwtickle/danoniplus/pull/1456), [#1458](https://github.com/cwtickle/danoniplus/pull/1458) )
+- 🛠️ 設定画面の位置調整用の定数を g_limitObj, g_graphColor, g_settingPosへ移行 ( PR [#1454](https://github.com/cwtickle/danoniplus/pull/1454), Issue [#1453](https://github.com/cwtickle/danoniplus/pull/1453) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v31.3.1)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v31.2.0...v31.3.1#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v31.3.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v31.3.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v31.3.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v31.3.1/js/lib/danoni_constants.js)
 
 ## v31.2.0 ([2023-04-01](https://github.com/cwtickle/danoniplus/releases/tag/v31.2.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v31.2.0/total)](https://github.com/cwtickle/danoniplus/archive/v31.2.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v31.2.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v31.2.0...master#files_bucket)
