@@ -104,6 +104,7 @@ keyCtrl11_0: [[37, 0], [40, 0], [38, 0], [39, 0], [83, 0], [68, 0], [70, 0], [32
 ### keyExtraList
 追加するキーのリストです。カンマ区切りでいくつでも追加できます。  
 ※ver26.2.0以降は、作品別の設定に限り任意項目になりました。
+※ver31.3.1以降は意図的に指定したい場合を除き、原則不要になりました。
 <pre>
 |keyExtraList=6|
 </pre>
@@ -202,7 +203,6 @@ ver30.3.0以降はパターン別に部分的な省略指定が可能です。
 - posX（ここでは`posTr`）の記述は複数の部分キーを重ね合わせるため、同じ数字が入ることがあります。  
 charaXとposX、keyGroupXをセットで比較するとどの位置にどのキーグループが対応するかがわかります。
 ```
-|keyExtraList=Tr|
 |minWidthTr=800|
 
 |charaTr=
@@ -311,6 +311,7 @@ ver30.5.0以降は`12_(0)`と括弧付きで指定すれば他のカスタム定
 
 |Version|変更内容|
 |----|----|
+|[v31.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v31.3.1)|・カスタムキーリスト(keyExtraList)の指定を原則不要化<br>・読込変数の接頭辞(charaX)を任意化|
 |[v31.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.0)|・カスタムキー定義(stepRtnX)について同一キーパターンの複数化に対応|
 |[v30.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v30.5.0)|・既存キーへのキーパターン追記時に相対パターン番号を略記で指定できるよう変更<br>・カスタムキー定義(scrollX,assistX)について部分省略指定に対応|
 |[v30.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v30.4.0)|・カスタムキー定義(colorX,shuffleX)について部分省略指定に対応|
