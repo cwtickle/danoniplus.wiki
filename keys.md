@@ -303,6 +303,7 @@ ver30.5.0以降は`12_(0)`と括弧付きで指定すれば他のカスタム定
 ```
 
 ## 関連項目
+- [KeyCtrl属性で使用するキーコード](KeyCtrlCodeList)
 - [カスタムキーテンプレート](tips-0004-extrakeys)
 - [既存キーのキーパターン上書き](tips-0006-keypattern-update)
 - [キー変化作品の実装例](tips-0009-key-types-change)
