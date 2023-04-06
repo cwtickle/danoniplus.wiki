@@ -1,3 +1,5 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/KeyCtrlCodeList) | Japanese** 
+
 # KeyCtrl属性で使用するキーコード
 - [キー数仕様](./keys)のカスタムキー定義の **keyCtrlX** で使用する  
 キーコード(KeyCode)と[KeyboardEvent.code](https://developer.mozilla.org/ja/docs/Web/API/KeyboardEvent/code)、日本語キーボードでの対応キーの対応表です。
