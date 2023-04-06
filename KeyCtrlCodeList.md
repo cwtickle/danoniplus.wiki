@@ -12,9 +12,9 @@
 |9|Tab|`Tab`|
 |12|Clear|`Clear`|
 |13|Enter|`Enter`|
-|16|ShiftLeft, ShiftRight|左`Shift`, 右`Shift`|
-|17|ControlLeft, ControlRight|左`Ctrl`、右`Ctrl`|
-|18|AltLeft, AltRight|左`Alt`, 右`Alt`|
+|16|ShiftLeft (, ShiftRight)|左`Shift`, 右`Shift`|
+|17|ControlLeft (, ControlRight)|左`Ctrl`、右`Ctrl`|
+|18|AltLeft (, AltRight)|左`Alt`, 右`Alt`|
 |19|Pause|`Pause`|
 |27|Escape|`Esc`|
 |28|Convert|`変換`|
