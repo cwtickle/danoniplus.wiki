@@ -32,6 +32,7 @@
 * [作品URLのクエリパラメーター仕様](QueryParameter) [:pencil:](QueryParameter/_edit)  
 * [譜面データ中の特殊文字の取り扱い](SpecialCharacters) [:pencil:](SpecialCharacters/_edit)
 * [キーの仕様について](keys) [:pencil:](keys/_edit)  
+* [KeyCtrl属性で使用するキーコード](KeyCtrlCodeList) [:pencil:](KeyCtrlCodeList/_edit)  
 * [実行時エラー一覧](ErrorList) [:pencil:](ErrorList/_edit)
 
 ## Specification (for developers)<br>(仕様・開発者向け)
