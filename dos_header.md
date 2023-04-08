@@ -80,8 +80,8 @@ ParaFla版をベースとしているため、ほとんどの項目はそのま�
 - [readyColor](dos-h0075-readyColor) [:pencil:](dos-h0075-readyColor/_edit) Ready?の先頭色設定
 - [readyHtml](dos-h0080-readyHtml) [:pencil:](dos-h0080-readyHtml/_edit) Ready?の文字設定
 - [finishView](dos-h0023-finishView) [:pencil:](dos-h0023-finishView/_edit) フルコンボ演出の有無
-- [keyRetry](dos-h0039-keyRetry) [:pencil:](dos-h0039-keyRetry/_edit) リトライを行うショートカットキーのキーコード
-- [keyTitleBack](dos-h0040-keyTitleBack) [:pencil:](dos-h0040-keyTitleBack/_edit) タイトルバックを行うショートカットキーのキーコード
+- [keyRetry](dos-h0039-keyRetry) [:pencil:](dos-h0039-keyRetry/_edit) リトライを行うショートカットキーの設定
+- [keyTitleBack](dos-h0040-keyTitleBack) [:pencil:](dos-h0040-keyTitleBack/_edit) タイトルバックを行うショートカットキーの設定
 
 ## ⚓️ タイトル・結果画面の初期設定
 - [**commentVal**](dos-h0066-commentVal) (🌎) [:pencil:](dos-h0066-commentVal/_edit) コメント表示
