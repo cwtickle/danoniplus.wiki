@@ -68,7 +68,7 @@
 |88|X|KeyX|`X`|
 |89|Y|KeyY|`Y`|
 |90|Z|KeyZ|`Z`|
-|91|-|MataLeft|`Windows` ※割り当て不可|
+|91|-|(MataLeft)|`Windows` ※割り当て不可|
 |93|ContextMenu|ContextMenu|`Application`|
 |96|N0|Numpad0|テンキー`0`|
 |97|N1|Numpad1|テンキー`1`|
@@ -116,8 +116,8 @@
 |221|Backslash|Backslash|`] }`|
 |222|Equal|Equal|`^ ~`|
 |226|IntlRo|IntlRo|`\ _`|
-|229|-|Backquote|`IME` ※割り当て不可|
-|240|-|CapsLock|`CapsLock` ※割り当て不可|
+|229|-|(Backquote)|`IME` ※割り当て不可|
+|240|-|(CapsLock)|`CapsLock` ※割り当て不可|
 
 ### 関連項目
 - [キー数仕様](./keys)
