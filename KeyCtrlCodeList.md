@@ -8,7 +8,7 @@
 |----|----|----|----|
 |0|-|-|(キー無効)|
 |1|-|-|Unknown ※割り当て不可|
-|8|-|Backspace|`Backspace` (Macでは`Delete`)|
+|8|Backspace|Backspace|`Backspace` (Macでは`Delete`)|
 |9|Tab|Tab|`Tab`|
 |12|Clear|Clear|`Clear`|
 |13|Enter|Enter|`Enter`|
@@ -30,7 +30,7 @@
 |40|Down|ArrowDown|`↓`|
 |44|PrintScreen|PrintScreen|`PrintScreen`|
 |45|Insert|Insert|`Insert`|
-|46|-|Delete|`Delete` (Macでは未使用)|
+|46|Delete|Delete|`Delete` (Macでは未使用)|
 |47|Help|Help|`Help`|
 |48|D0|Digit0|`0`|
 |49|D1|Digit1|`1`|
