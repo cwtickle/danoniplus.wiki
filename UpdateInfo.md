@@ -11,8 +11,8 @@
 - 17keyにおいてシャッフル、カラー、シェイプグループを追加
 - 譜面密度グラフについて、上位3番目まで色付けするよう変更
 - 譜面エフェクトデータ及び初期矢印色データに別譜面の変数名が入っていた場合、別譜面のデータを参照するよう変更
-- キー割当設定について KeyboardEvent.code の値及び略名が使えるよう変更
-- リトライ、タイトルバックのショートカットキー設定について KeyboardEvent.code の値及び略名が使えるよう変更
+- キー割当設定について **KeyboardEvent.code** の値及び略名が使えるよう変更
+- リトライ、タイトルバックのショートカットキー設定について **KeyboardEvent.code** の値及び略名が使えるよう変更
 
 ### 💡 Feature Updates
 - [**v31.4.0**](https://github.com/cwtickle/danoniplus/releases/tag/v31.4.0) / [v31.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v31.3.1) / [v31.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.2.0) / [**v31.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v31.1.0) / [**v31.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.0)
