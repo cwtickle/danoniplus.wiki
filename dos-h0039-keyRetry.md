@@ -6,11 +6,12 @@
 | [<- frzStartjdgUse](dos-h0038-frzAttempt) | **keyRetry** | [keyTitleBack ->](dos-h0040-keyTitleBack) |
 
 ## keyRetry
-- リトライを行うショートカットキーのキーコード設定
+- リトライを行うショートカットキーのキーコード・キー名設定
 
 ### 使い方
 ```
 |keyRetry=9|
+|keyRetry=Tab|
 ```
 ### 説明
 プレイ中ショートカットで、リトライに割り当てるキーのキーコードを指定します。  
@@ -25,6 +26,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v31.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.4.0)|・[KeyboardEvent.code](https://developer.mozilla.org/ja/docs/Web/API/KeyboardEvent/code)及び略記での指定に対応|
 |[v5.10.0](https://github.com/cwtickle/danoniplus/releases/tag/v5.10.0)|・初回実装|
 
 | [<- frzStartjdgUse](dos-h0038-frzAttempt) | **keyRetry** | [keyTitleBack ->](dos-h0040-keyTitleBack) |
