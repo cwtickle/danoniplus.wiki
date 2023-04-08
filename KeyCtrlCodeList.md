@@ -103,7 +103,7 @@
 |126|F15|F15|`F15`|
 |134|FN|FN|`FN`|
 |144|NumLock|NumLock|`NumLock`|
-|145|scrollLock|scrollLock|`ScrollLock`|
+|145|ScrollLock|ScrollLock|`ScrollLock`|
 |186|Quote|Quote|`: *`|
 |187|;|Semicolon|`; +`|
 |188|Comma|Comma|`, <`|
