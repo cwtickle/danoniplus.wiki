@@ -6,7 +6,7 @@
 | [<- frzStartjdgUse](dos-h0038-frzAttempt) | **keyRetry** | [keyTitleBack ->](dos-h0040-keyTitleBack) |
 
 ## keyRetry
-- リトライを行うショートカットキーのキーコード・キー名設定
+- リトライを行うショートカットキーの設定
 
 ### 使い方
 ```
@@ -19,8 +19,9 @@
 キー毎の設定である、[keyRetryX_Y](keys)よりも優先されます。  
 
 ### 関連項目
-- [keyTitleBack](dos-h0040-keyTitleBack) [:pencil:](dos-h0040-keyTitleBack/_edit) タイトルバックを行うショートカットキーのキーコード
-- [キーの仕様について](keys) [:pencil:](keys/_edit)
+- [keyTitleBack](./dos-h0040-keyTitleBack) [:pencil:](./dos-h0040-keyTitleBack/_edit) タイトルバックを行うショートカットキーの設定
+- [キー数仕様](./keys)
+- [KeyCtrl属性で使用するキーコード](./KeyCtrlCodeList)
 
 ### 更新履歴
 
