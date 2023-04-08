@@ -14,9 +14,9 @@
 |keyRetry=Tab|
 ```
 ### 説明
-プレイ中ショートカットで、リトライに割り当てるキーのキーコードを指定します。  
+プレイ中ショートカットで、リトライに割り当てるキーのキーコードもしくはキー名を指定します。  
 デフォルトは8(BackSpace)。  
-キー毎の設定である、[keyRetryX_Y](keys)よりも優先されます。  
+キー毎の設定である、[keyRetryX_Y](./keys)よりも優先されます。  
 
 ### 関連項目
 - [keyTitleBack](./dos-h0040-keyTitleBack) [:pencil:](./dos-h0040-keyTitleBack/_edit) タイトルバックを行うショートカットキーの設定
