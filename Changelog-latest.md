@@ -33,7 +33,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v31.5.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v31.4.1...v31.5.0#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v31.5.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v31.5.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v31.5.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v31.5.0/js/lib/danoni_constants.js)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v31.5.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v31.5.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v31.5.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v31.5.0/js/lib/danoni_constants.js)<br>❤️ ★ぞろり★
 
 ## v31.4.1 ([2023-04-15](https://github.com/cwtickle/danoniplus/releases/tag/v31.4.1))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v31.4.1/total)](https://github.com/cwtickle/danoniplus/archive/v31.4.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v31.4.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v31.4.1...master#files_bucket)
