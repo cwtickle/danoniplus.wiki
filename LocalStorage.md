@@ -37,6 +37,8 @@
 |colorType|Default|ColorTypeの初期値|
 
 ### ハイスコア(highscores)詳細
+- ハイスコアの管理キー: "キー数(別キーモード時のキー数)-譜面名-アシスト情報-Mirror利用可否-制作者名"  
+※制作者名は譜面ヘッダー: makerView の指定があった場合のみ。
 
 |キー|設定値の例|補足|
 |----|----|----|
@@ -84,6 +86,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v31.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.5.0)|・highscoresの管理キーに別キーモード時のキーとMirror可否の設定を追加|
 |[v31.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.0)|・作品別にHitPositionを自動保存する機能を実装|
 |[v28.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v28.2.1)|・作品別からDisplay設定の保存を取り止め|
 |[v28.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.1.0)|・キー別に矢印色、フリーズアロー色のセットを保存する機能を追加|
