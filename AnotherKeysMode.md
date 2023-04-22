@@ -1,10 +1,8 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/AnotherKeysMode) | Japanese** 
 
 # 別キーモード / Another Key Mode
-- Dancing☆Onigiri (CW Edition) では、対象のキーとは別のキーにコンバートして遊ぶことができるモードがあります。  
-*Dancing Onigiri "CW Edition"* has a function that you can play by converting to a different keys' style from the target keys' style.
-- 別キーモード中はハイスコア等を保存することはできません。  
-High scores etc. cannot be saved during another key mode.
+- Dancing☆Onigiri (CW Edition) では、対象のキーとは別のキーにコンバートして遊ぶことができるモードがあります。 
+- 別キーモード中はキーコンフィグやColorType等を保存することはできません。  
 
 ## 対応キーの一覧 / Another Keys Mode List
 
@@ -20,7 +18,6 @@ High scores etc. cannot be saved during another key mode.
 
 ## 設定方法 / How to set
 - キーコンフィグ画面にて KeyPattern を変更すると設定できます。  
-It can be set by changing KeyPattern on the key config screen.
 
 <img src="./wiki/21game-keyconfig1-1_v23.png" width="90%">
 
@@ -30,8 +27,9 @@ It can be set by changing KeyPattern on the key config screen.
 
 ### 更新履歴 / History
 
-|Version|変更内容 / What is changed|
+|Version|変更内容|
 |----|----|
+|[v31.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.5.0)|・別キーモードにおいてハイスコア保存に対応|
 |[v23.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.0)|・7keyにおいて7ikeyを別キーとして遊べるよう変更|
 |[v19.4.1](https://github.com/cwtickle/danoniplus/releases/tag/v19.4.1)|・8keyにおいて12keyを別キーとして遊べるよう変更|
 |[v18.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.5.0)|・9A/9Bkeyの別キーモード時の配色を一部変更|
