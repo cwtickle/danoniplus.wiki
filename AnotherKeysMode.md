@@ -29,6 +29,8 @@
 |HitPosition|:heavy_check_mark:|:heavy_check_mark:|
 |ハイスコア|:heavy_check_mark:|:heavy_check_mark:|
 |キーコンフィグ配列|:heavy_check_mark:||
+|矢印・フリーズアロー色配列|:heavy_check_mark:||
+|シャッフルグループ配列|:heavy_check_mark:||
 |ColorType|:heavy_check_mark:||
 |ShuffleGr.|:heavy_check_mark:||
 |ColorGr.|:heavy_check_mark:||
@@ -40,8 +42,9 @@
 <img src="./wiki/21game-keyconfig1-1_v23.png" width="90%">
 
 ### 関連項目 / Related Pages
-- [キーの仕様について](keys)
-- [ゲーム画面の説明 (About Game System)](AboutGameSystem)
+- [キーの仕様について](./keys)
+- [ゲーム画面の説明 (About Game System)](./AboutGameSystem)
+- [ローカルストレージ仕様](./LocalStorage)
 
 ### 更新履歴 / History
 
