@@ -16,6 +16,24 @@
 |11Lkey|11key, 12key|
 |11Wkey|12key|
 
+## 別キーモード中の保存項目
+- 本来のキーの設定を上書きしないよう、一部の設定に制限が掛かります。
+
+|保存項目|別キーモードでの保存可否|
+|----|----|
+|Reverse|:x:|
+|Adjustment|:heavy_check_mark:|
+|Volume|:heavy_check_mark:|
+|Appearance|:heavy_check_mark:|
+|Opacity|:heavy_check_mark:|
+|HitPosition|:heavy_check_mark:|
+|High score|:heavy_check_mark:|
+|キーコンフィグ配列|:x:|
+|ColorType|:x:|
+|ShuffleGr.|:x:|
+|ColorGr.|:x:|
+|ShapeGr.|:x:|
+
 ## 設定方法 / How to set
 - キーコンフィグ画面にて KeyPattern を変更すると設定できます。  
 
