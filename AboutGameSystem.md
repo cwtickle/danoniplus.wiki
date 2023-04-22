@@ -148,6 +148,30 @@ Dancing☆Onigiri (CW Edition)の場合、
 ### Volume (音量)
 ゲーム内の音量を設定します。  
 
+### Chart Details / 譜面明細表示
+- 譜面情報の詳細を表示します。
+
+#### Speed Graph / 速度変化グラフ
+- 時間経過に合わせた速度変化傾向を表示します。  
+赤色が「あるフレームでの全体的な加速量」、黄色が「矢印個別の加速量」を表します。
+
+<img src="https://user-images.githubusercontent.com/44026291/233783566-9e5ff6d6-35e3-42a2-a8eb-a8d90a511204.png" width="45%">
+
+#### Density Graph / 譜面密度グラフ
+- 譜面を時間で分割した場合に、密度にどのくらいのばらつきがあるかを表示します。  
+この棒グラフのバーが高いほど、ノーツの密度が高くなることを表します。
+- Single: 単押し、Chord: 同時押し、Triad+: 3つ以上の同時押し　を表します。
+
+<img src="https://user-images.githubusercontent.com/44026291/233783670-4fad6d40-0b65-4b22-aa17-4ba6b12e6bf1.png" width="45%">
+
+#### Difficulty Level / 譜面難易度表示
+- 譜面情報から譜面の難しさ（レベル）を数字で表示します。  
+「*」は3つ以上の同時押しがあることを表します。
+- 「データ表示」より、全譜面の難易度状況をクリップボードへコピーすることができます。
+
+<img src="https://user-images.githubusercontent.com/44026291/233783751-6eaf9010-60e6-44a8-a061-a335593a2085.png" width="45%">
+
+
 ## Display Settings / 画面の見え方
 <img src="https://user-images.githubusercontent.com/44026291/226270273-379250a7-c325-4cb9-9fc4-4f992a824025.png" width="70%">
 
