@@ -39,7 +39,7 @@
 ## 設定方法 / How to set
 - キーコンフィグ画面にて KeyPattern を変更すると設定できます。  
 
-<img src="./wiki/21game-keyconfig1-1_v23.png" width="90%">
+<img src="https://user-images.githubusercontent.com/44026291/226273587-7804ca76-c1a5-490b-9f29-d8f370217d08.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/226273658-7afdc349-4e0c-4ae8-9d70-2f30eb80ab5f.png" width="45%">
 
 ### 関連項目 / Related Pages
 - [キーの仕様について](./keys)
