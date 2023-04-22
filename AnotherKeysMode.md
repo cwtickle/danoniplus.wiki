@@ -21,18 +21,18 @@
 
 |保存項目|別キーモードでの保存可否|
 |----|----|
-|Reverse|:x:|
+|Reverse||
 |Adjustment|:heavy_check_mark:|
 |Volume|:heavy_check_mark:|
 |Appearance|:heavy_check_mark:|
 |Opacity|:heavy_check_mark:|
 |HitPosition|:heavy_check_mark:|
-|High score|:heavy_check_mark:|
-|キーコンフィグ配列|:x:|
-|ColorType|:x:|
-|ShuffleGr.|:x:|
-|ColorGr.|:x:|
-|ShapeGr.|:x:|
+|ハイスコア|:heavy_check_mark:|
+|キーコンフィグ配列||
+|ColorType||
+|ShuffleGr.||
+|ColorGr.||
+|ShapeGr.||
 
 ## 設定方法 / How to set
 - キーコンフィグ画面にて KeyPattern を変更すると設定できます。  
@@ -47,7 +47,7 @@
 
 |Version|変更内容|
 |----|----|
-|[v31.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.5.0)|・別キーモードにおいてハイスコア保存に対応|
+|[v31.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.5.0)|・別キーモードにおいてハイスコア及び一部の設定保存に対応|
 |[v23.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.0)|・7keyにおいて7ikeyを別キーとして遊べるよう変更|
 |[v19.4.1](https://github.com/cwtickle/danoniplus/releases/tag/v19.4.1)|・8keyにおいて12keyを別キーとして遊べるよう変更|
 |[v18.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.5.0)|・9A/9Bkeyの別キーモード時の配色を一部変更|
