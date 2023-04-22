@@ -19,20 +19,20 @@
 ## 別キーモード中の保存項目
 - 本来のキーの設定を上書きしないよう、一部の設定に制限が掛かります。
 
-|保存項目|別キーモードでの保存可否|
-|----|----|
-|Reverse||
-|Adjustment|:heavy_check_mark:|
-|Volume|:heavy_check_mark:|
-|Appearance|:heavy_check_mark:|
-|Opacity|:heavy_check_mark:|
-|HitPosition|:heavy_check_mark:|
-|ハイスコア|:heavy_check_mark:|
-|キーコンフィグ配列||
-|ColorType||
-|ShuffleGr.||
-|ColorGr.||
-|ShapeGr.||
+|保存項目|本来のキー|別キーモード|
+|----|----|----|
+|Reverse|:heavy_check_mark:||
+|Adjustment|:heavy_check_mark:|:heavy_check_mark:|
+|Volume|:heavy_check_mark:|:heavy_check_mark:|
+|Appearance|:heavy_check_mark:|:heavy_check_mark:|
+|Opacity|:heavy_check_mark:|:heavy_check_mark:|
+|HitPosition|:heavy_check_mark:|:heavy_check_mark:|
+|ハイスコア|:heavy_check_mark:|:heavy_check_mark:|
+|キーコンフィグ配列|:heavy_check_mark:||
+|ColorType|:heavy_check_mark:||
+|ShuffleGr.|:heavy_check_mark:||
+|ColorGr.|:heavy_check_mark:||
+|ShapeGr.|:heavy_check_mark:||
 
 ## 設定方法 / How to set
 - キーコンフィグ画面にて KeyPattern を変更すると設定できます。  
