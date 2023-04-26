@@ -8,15 +8,15 @@
 それ以前のバージョンでは、別の不具合が残っている可能性があります。  
 
 ## v28
-- 譜面リストで、上下キーを使って選択した譜面がキー数違いのときにキーコンフィグ画面へ移動すると画面が止まる ⇒ ( [v31.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.1) / [fix](https://github.com/cwtickle/danoniplus/pull/1446) )
+- 譜面リストで、上下キーを使って選択した譜面がキー数違いのときにキーコンフィグ画面へ移動すると画面が止まる ⇒ ( [v31.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.1), [v31.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.6.0) / [fix1](https://github.com/cwtickle/danoniplus/pull/1446), [fix2](https://github.com/cwtickle/danoniplus/pull/1470) )
 
 ## v27
-- 譜面リストで、上下キーを使って選択した譜面がキー数違いのときにキーコンフィグ画面へ移動すると画面が止まる ⇒ ( [v31.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.1) / [fix](https://github.com/cwtickle/danoniplus/pull/1446) )
+- 譜面リストで、上下キーを使って選択した譜面がキー数違いのときにキーコンフィグ画面へ移動すると画面が止まる ⇒ ( [v31.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.1), [v31.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.6.0) / [fix1](https://github.com/cwtickle/danoniplus/pull/1446), [fix2](https://github.com/cwtickle/danoniplus/pull/1470) )
 - 11, 11Lkeyの別キーモードでFlatにしたときにスクロールが想定と逆に流れる ⇒ ( [v29.4.3](https://github.com/cwtickle/danoniplus/releases/tag/v29.4.3) / [fix](https://github.com/cwtickle/danoniplus/compare/v29.4.2...v29.4.3) )
 - カスタムキー定義におけるdivXが未定義のとき、ステップゾーンが横に並ばない ⇒ ( [v30.2.3](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3) / [fix](https://github.com/cwtickle/danoniplus/pull/1414) )
 
 ## v26
-- 譜面リストで、上下キーを使って選択した譜面がキー数違いのときにキーコンフィグ画面へ移動すると画面が止まる ⇒ ( [v31.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.1) / [fix](https://github.com/cwtickle/danoniplus/pull/1446) )
+- 譜面リストで、上下キーを使って選択した譜面がキー数違いのときにキーコンフィグ画面へ移動すると画面が止まる ⇒ ( [v31.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.1), [v31.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.6.0) / [fix1](https://github.com/cwtickle/danoniplus/pull/1446), [fix2](https://github.com/cwtickle/danoniplus/pull/1470) )
 - 11, 11Lkeyの別キーモードでFlatにしたときにスクロールが想定と逆に流れる ⇒ ( [v29.4.3](https://github.com/cwtickle/danoniplus/releases/tag/v29.4.3) / [fix](https://github.com/cwtickle/danoniplus/compare/v29.4.2...v29.4.3) )
 - カスタムキー定義におけるdivXが未定義のとき、ステップゾーンが横に並ばない ⇒ ( [v30.2.3](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3) / [fix](https://github.com/cwtickle/danoniplus/pull/1414) )
 - カスタムキー定義におけるdivXの第2要素がposX末尾要素の最大値で無い場合、キーコンフィグ保存後にステップゾーン（下段）がずれる ⇒ ( [v29.3.5](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.5) / [Fix](https://github.com/cwtickle/danoniplus/pull/1385) )
@@ -24,7 +24,7 @@
 - Motionオプションを使用し、フリーズアローについてタイミングをずらして押したとき、そのズレの中にストップが含まれていると、処理が止まる可能性がある ⇒ ( [v29.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1366) )
 
 ## v25
-- 譜面リストで、上下キーを使って選択した譜面がキー数違いのときにキーコンフィグ画面へ移動すると画面が止まる ⇒ ( [v31.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.1) / [fix](https://github.com/cwtickle/danoniplus/pull/1446) )
+- 譜面リストで、上下キーを使って選択した譜面がキー数違いのときにキーコンフィグ画面へ移動すると画面が止まる ⇒ ( [v31.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.1), [v31.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.6.0) / [fix1](https://github.com/cwtickle/danoniplus/pull/1446), [fix2](https://github.com/cwtickle/danoniplus/pull/1470) )
 - 11, 11Lkeyの別キーモードでFlatにしたときにスクロールが想定と逆に流れる ⇒ ( [v29.4.3](https://github.com/cwtickle/danoniplus/releases/tag/v29.4.3) / [fix](https://github.com/cwtickle/danoniplus/compare/v29.4.2...v29.4.3) )
 - カスタムキー定義におけるdivXが未定義のとき、ステップゾーンが横に並ばない ⇒ ( [v30.2.3](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3) / [fix](https://github.com/cwtickle/danoniplus/pull/1414) )
 - カスタムキー定義におけるdivXの第2要素がposX末尾要素の最大値で無い場合、キーコンフィグ保存後にステップゾーン（下段）がずれる ⇒ ( [v29.3.5](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.5) / [Fix](https://github.com/cwtickle/danoniplus/pull/1385) )
