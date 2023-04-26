@@ -1,14 +1,14 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/Changelog-latest) | Japanese** 
 
 | **v31** | [**v30 ->**](Changelog-v30)  
-(**🔖 [8 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av31)** )
+(**🔖 [9 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av31)** )
 
 ## 🔃 Files changed (v31)
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v31.5.0/danoni_main.js)|**v31.5.0**|
-|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v31.5.0/danoni_constants.js)|**v31.5.0**|
+|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v31.6.0/danoni_main.js)|**v31.6.0**|
+|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v31.6.0/danoni_constants.js)|**v31.6.0**|
 |/skin|danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v31.0.0/skin_css.zip)|[v31.0.0](./Changelog-latest#v3100-2023-03-20)|
 
 <details>
@@ -24,6 +24,18 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v31.6.0 ([2023-04-26](https://github.com/cwtickle/danoniplus/releases/tag/v31.6.0))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v31.6.0/total)](https://github.com/cwtickle/danoniplus/archive/v31.6.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v31.6.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v31.6.0...master#files_bucket)
+- ⭐ 7ikeyに7key, 12keyモードを追加 ( PR [#1467](https://github.com/cwtickle/danoniplus/pull/1467) )
+- ⭐ 23keyにシャッフルグループを追加 ( PR [#1467](https://github.com/cwtickle/danoniplus/pull/1467) )
+- 🛠️ 設定系のサブ関数をグローバル関数に変更 ( PR [#1466](https://github.com/cwtickle/danoniplus/pull/1466), [#1471](https://github.com/cwtickle/danoniplus/pull/1471) )
+- 🛠️ キー数名称（key）を変更した場合に、その名前が譜面リストのキー数フィルタ名にも反映されるよう変更 ( PR [#1468](https://github.com/cwtickle/danoniplus/pull/1468) )
+- 🐞 **C)** 譜面リスト選択時にキーコンフィグ画面で止まることがある問題を修正 ( PR [#1470](https://github.com/cwtickle/danoniplus/pull/1470) ) <- :boom: [**v24.5.1**](./Changelog-v24#v2451-2021-12-13)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v31.6.0)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v31.5.0...v31.6.0#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v31.6.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v31.6.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v31.6.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v31.6.0/js/lib/danoni_constants.js)
 
 ## v31.5.0 ([2023-04-16](https://github.com/cwtickle/danoniplus/releases/tag/v31.5.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v31.5.0/total)](https://github.com/cwtickle/danoniplus/archive/v31.5.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v31.5.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v31.5.0...master#files_bucket)
