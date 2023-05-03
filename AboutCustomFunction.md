@@ -31,9 +31,9 @@ ver25.3.0より導入され、既存の関数もここで定義される形式�
 |title|タイトル画面（初期）表示後|customTitleInit||
 |titleEnterFrame|タイトル画面（フレーム毎）|customTitleInitEnterFrame||
 |option|主要設定画面（初期）|customOptionInit||
-|difficulty|主要設定画面（難易度選択時）|customSetDifficulty||
+|difficulty|主要設定画面（難易度選択時）|customSetDifficulty|_initFlg, _canLoadDifInfoFlg|
 |settingsDisplay|Display設定画面（初期）|customSettingsDisplayInit||
-|keyconfig|キーコンフィグ画面（初期）|customKeyconfigInit||
+|keyconfig|キーコンフィグ画面（初期）|customKeyConfigInit||
 |preloading|ロード開始時|customPreloadingInit||
 |loading|ロード画面|customLoadingInit||
 |progress|音源読込中の動作|customLoadingProgress|_event|
