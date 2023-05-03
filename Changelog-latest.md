@@ -28,7 +28,7 @@
 ## v31.7.0 ([2023-05-03](https://github.com/cwtickle/danoniplus/releases/tag/v31.7.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v31.7.0/total)](https://github.com/cwtickle/danoniplus/archive/v31.7.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v31.7.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v31.7.0...master#files_bucket)
 - ⭐ フリーズアローヒット時の割込み処理を実装 ( PR [#1473](https://github.com/cwtickle/danoniplus/pull/1473) )
-- 🛠️ 譜面選択部分について、表示範囲を制限できる配列を追加 ( PR [#1475](https://github.com/cwtickle/danoniplus/pull/1475)
+- 🛠️ 譜面選択部分について、表示範囲を制限できる配列を追加 ( PR [#1475](https://github.com/cwtickle/danoniplus/pull/1475) )
 - 🛠️ コードの整理 ( PR [#1474](https://github.com/cwtickle/danoniplus/pull/1474) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v31.7.0)
