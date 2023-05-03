@@ -17,9 +17,10 @@
 - 別キーモード、ミラー（Mirror, Asym-Mirror）時のハイスコア保存に対応
 - 7ikeyに別キーモード追加、23keyにシャッフルグループを追加
 - 設定系のサブ関数をグローバル関数に変更
+- フリーズアローヒット時の割込み処理を実装
 
 ### 💡 Feature Updates
-- [v31.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.6.0) / [**v31.5.0**](https://github.com/cwtickle/danoniplus/releases/tag/v31.5.0) / [**v31.4.0**](https://github.com/cwtickle/danoniplus/releases/tag/v31.4.0) / [v31.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v31.3.1) / [v31.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.2.0) / [**v31.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v31.1.0) / [**v31.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.0)
+- [v31.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.7.0) / [v31.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.6.0) / [**v31.5.0**](https://github.com/cwtickle/danoniplus/releases/tag/v31.5.0) / [**v31.4.0**](https://github.com/cwtickle/danoniplus/releases/tag/v31.4.0) / [v31.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v31.3.1) / [v31.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.2.0) / [**v31.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v31.1.0) / [**v31.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.0)
 
 ### 📔 Documentation
 - [ゲーム画面の説明](./AboutGameSystem)
