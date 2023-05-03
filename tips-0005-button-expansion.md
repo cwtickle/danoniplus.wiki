@@ -46,7 +46,7 @@
 ```javascript
     g_btnDeleteFlg.btnStart = true;  // g_btnDeleteFlg.(ボタンID) = true でボタンIDが行っている処理をやめる
     g_btnAddFunc.btnStart = (_evt, _func, _resetFunc) => {
-        commentInit(); // g_btnAddFunc.(ボタンID) に関数を定義することでその処理を後から挿入
+        commentInit();    // g_btnAddFunc.(ボタンID) に関数を定義することでその処理を後から挿入
         _func(_evt);      // 本来実行するボタン処理を実行
         _resetFunc(_evt); // 本来実行するボタン処理(画面遷移系)を実行
     };
