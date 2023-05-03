@@ -40,6 +40,31 @@
     };
 ```
 
+### 処理を上書きした上で、本来の処理を任意の場所で実行する（通常ボタン版）
+- 「処理を上書きする」ときと同様、`g_btnDeleteFlg.` の後に上書きしたいボタンのID名を指定し、`true`を指定します。
+- 本来のボタン処理は「_func」「_resetFunc」にて定義されているため、それを関数内に入れることで実現できます。  
+単純な後挿入だけではうまく行かない場合に有用です。
+```javascript
+    g_btnDeleteFlg.btnStart = true;  // g_btnDeleteFlg.(ボタンID) = true でボタンIDが行っている処理をやめる
+    g_btnAddFunc.btnStart = (_evt, _func, _resetFunc) => {
+        commentInit(); // g_btnAddFunc.(ボタンID) に関数を定義することでその処理を後から挿入
+        _func(_evt);      // 本来実行するボタン処理を実行
+        _resetFunc(_evt); // 本来実行するボタン処理(画面遷移系)を実行
+    };
+```
+
+### 処理を上書きした上で、本来の処理を任意の場所で実行する（右クリック版）
+- 上記とほぼ同じですが、右クリック版の場合、`g_cxtDeleteFlg.` の後に上書きしたいボタンのID名を指定し、`true`を指定します。
+- 本来のボタン処理は「_func」にて定義されているため、それを関数内に入れることで実現できます。  
+単純な後挿入だけではうまく行かない場合に有用です。
+```javascript
+    g_cxtDeleteFlg.btnStart = true;  // g_btnDeleteFlg.(ボタンID) = true でボタンIDが行っている処理をやめる
+    g_cxtAddFunc.btnStart = (_evt, _func) => {
+        commentInit();    // g_cxtAddFunc.(ボタンID) に関数を定義することでその処理を後から挿入
+        _func(_evt);      // 本来実行するボタン処理（右クリック版）を実行
+    };
+```
+
 ## 動作確認バージョン
 - [v17.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v17.1.0)以降で利用可能です。
 
@@ -47,5 +72,8 @@
 - ティックル
 
 ## 関連項目
-- [ID一覧](IdReferenceIndex)
-- [カスタム関数の定義](AboutCustomFunction)
+- [ID一覧](./IdReferenceIndex)
+- [カスタム関数の定義](./AboutCustomFunction)
+- [createCss2Button](./fnc-c0004-createCss2Button)
+- [**g_btnAddFunc** / **g_cxtAddFunc**](./obj-v0018-g_btnAddFunc)
+- [**g_btnDeleteFlg** / **g_cxtDeleteFlg**](./obj-v0019-g_btnDeleteFlg)
