@@ -62,7 +62,7 @@ ver25.3.0より導入され、既存の関数もここで定義される形式�
 |title|タイトル画面（初期）|skinTitleInit|
 |option|主要設定画面（初期）|skinOptionInit|
 |settingsDisplay|Display設定画面（初期）|skinSettingsDisplayInit|
-|keyconfig|キーコンフィグ画面（初期）|skinKeyconfigInit|
+|keyconfig|キーコンフィグ画面（初期）|skinKeyConfigInit|
 |preloading|ロード開始時|skinPreloadingInit|
 |loading|ロード画面|skinLoadingInit|
 |main|プレイ画面（初期）|skinMainInit|
