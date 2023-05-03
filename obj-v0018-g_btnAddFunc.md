@@ -25,11 +25,20 @@ function customTitleInit() {
 ### 引数仕様
 - _func, _resetFuncはv20からの仕様。
 
+#### g_btnAddFunc
+
 |引数|型|必須|指定内容|
 |----|----|----|----|
 |_evt|object||イベントオブジェクト。<br>`_evt.target`でボタン本体を指定できる。|
-|_func|function||ボタン本体の処理。<br>処理中に`_func(_evt);`と指定することで<br>任意の箇所でボタン本体処理が実行できる。<br>g_btnDeleteFlg / g_cxtDeleteFlg でボタン処理を無効にした上での利用を想定。<br>主にボタン本体の処理より前にカスタム処理を挟みたい場合に利用。|
-|_resetFunc|function||ボタン本体の処理のうち、画面移動を伴う処理。<br>処理中に`_resetFunc(_evt);`と指定することで<br>ボタン本体処理が実行できる。<br>g_btnDeleteFlg / g_cxtDeleteFlg でボタン処理を無効にした上での利用を想定。<br>通常は一番最後に指定する。|
+|_func|function||ボタン本体の処理。<br>処理中に`_func(_evt);`と指定することで<br>任意の箇所でボタン本体処理が実行できる。<br>g_btnDeleteFlg でボタン処理を無効にした上での利用を想定。<br>主にボタン本体の処理より前にカスタム処理を挟みたい場合に利用。|
+|_resetFunc|function||ボタン本体の処理のうち、画面移動を伴う処理。<br>処理中に`_resetFunc(_evt);`と指定することで<br>ボタン本体処理が実行できる。<br>g_btnDeleteFlg でボタン処理を無効にした上での利用を想定。<br>通常は一番最後に指定する。|
+
+#### g_cxtAddFunc
+
+|引数|型|必須|指定内容|
+|----|----|----|----|
+|_evt|object||イベントオブジェクト。<br>`_evt.target`でボタン本体を指定できる。|
+|_resetFunc|function||ボタン本体の処理のうち、画面移動を伴う処理。<br>処理中に`_resetFunc(_evt);`と指定することで<br>ボタン本体処理が実行できる。<br>g_cxtDeleteFlg でボタン処理を無効にした上での利用を想定。<br>通常は一番最後に指定する。|
 
 ### 生成タイミング
 - 初回起動時
