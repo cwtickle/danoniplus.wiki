@@ -16,7 +16,7 @@ function customTitleInit() {
         commentInit(); // g_btnAddFunc.(ボタンID) に関数を定義することでその処理を後から挿入
     };
 
-    g_cxtAddFunc.btnStart = (_evt, _cxtFunc) => {
+    g_cxtAddFunc.btnStart = (_evt, _func) => {
         commentInit(); // g_cxtAddFunc.(ボタンID) に関数を定義することでその処理を後から挿入
     };
 }
@@ -38,7 +38,7 @@ function customTitleInit() {
 |引数|型|必須|指定内容|
 |----|----|----|----|
 |_evt|object||イベントオブジェクト。<br>`_evt.target`でボタン本体を指定できる。|
-|_cxtFunc|function||ボタン本体の処理のうち、画面移動を伴う処理。<br>処理中に`_cxtFunc(_evt);`と指定することで<br>ボタン本体処理が実行できる。<br>g_cxtDeleteFlg でボタン処理を無効にした上での利用を想定。<br>通常は一番最後に指定する。|
+|_func|function||ボタン本体の処理のうち、画面移動を伴う処理。<br>処理中に`_func(_evt);`と指定することで<br>ボタン本体処理が実行できる。<br>g_cxtDeleteFlg でボタン処理を無効にした上での利用を想定。<br>通常は一番最後に指定する。|
 
 ### 生成タイミング
 - 初回起動時
