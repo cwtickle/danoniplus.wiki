@@ -25,31 +25,33 @@ g_customJsObj.title.forEach(func => func());
 - カスタムjsで定義した関数を格納しているオブジェクトです。  
 ver25.3.0より導入され、既存の関数もここで定義される形式に変わっています。　　
 
-|プロパティ名|内容|従来関数|
-|----|----|----|
-|preTitle|タイトル画面（初期）表示前|-|
-|title|タイトル画面（初期）表示後|customTitleInit|
-|titleEnterFrame|タイトル画面（フレーム毎）|customTitleInitEnterFrame|
-|option|主要設定画面（初期）|customOptionInit|
-|difficulty|主要設定画面（難易度選択時）|customSetDifficulty|
-|settingsDisplay|Display設定画面（初期）|customSettingsDisplayInit|
-|keyconfig|キーコンフィグ画面（初期）|customKeyconfigInit|
-|preloading|ロード開始時|customPreloadingInit|
-|loading|ロード画面|customLoadingInit|
-|progress|音源読込中の動作|customLoadingProgress|
-|main|プレイ画面（初期）|customMainInit|
-|dummyArrow|ダミー矢印判定時|customJudgeDummyArrow|
-|dummyFrz|ダミーフリーズアロー判定時|customJudgeDummyFrz|
-|judg_ii|判定時（イイ）|customJudgeIi|
-|judg_shakin|判定時（シャキン）|customJudgeShakin|
-|judg_matari|判定時（マターリ）|customJudgeMatari|
-|judg_shobon|判定時（ショボーン）|customJudgeShobon|
-|judg_uwan|判定時（ウワァン）|customJudgeUwan|
-|judg_kita|判定時（キター）|customJudgeKita|
-|judg_iknai|判定時（イクナイ）|customJudgeIknai|
-|mainEnterFrame|プレイ画面（フレーム毎）|customMainEnterFrame|
-|result|結果画面（初期）|customResultInit|
-|resultEnterFrame|結果画面（フレーム毎）|customResultEnterFrame|
+|プロパティ名|内容|従来関数|指定可能引数|
+|----|----|----|----|
+|preTitle|タイトル画面（初期）表示前|-||
+|title|タイトル画面（初期）表示後|customTitleInit||
+|titleEnterFrame|タイトル画面（フレーム毎）|customTitleInitEnterFrame||
+|option|主要設定画面（初期）|customOptionInit||
+|difficulty|主要設定画面（難易度選択時）|customSetDifficulty||
+|settingsDisplay|Display設定画面（初期）|customSettingsDisplayInit||
+|keyconfig|キーコンフィグ画面（初期）|customKeyconfigInit||
+|preloading|ロード開始時|customPreloadingInit||
+|loading|ロード画面|customLoadingInit||
+|progress|音源読込中の動作|customLoadingProgress|_event|
+|main|プレイ画面（初期）|customMainInit||
+|dummyArrow|ダミー矢印判定時|customJudgeDummyArrow||
+|dummyFrz|ダミーフリーズアロー判定時|customJudgeDummyFrz||
+|judg_ii|判定時（イイ）|customJudgeIi|_difFrame|
+|judg_shakin|判定時（シャキン）|customJudgeShakin|_difFrame|
+|judg_matari|判定時（マターリ）|customJudgeMatari|_difFrame|
+|judg_shobon|判定時（ショボーン）|customJudgeShobon|_difFrame|
+|judg_uwan|判定時（ウワァン）|customJudgeUwan|_difFrame|
+|judg_kita|判定時（キター）|customJudgeKita|_difFrame|
+|judg_iknai|判定時（イクナイ）|customJudgeIknai|_difFrame|
+|judg_frzHit|通常フリーズアローヒット時|-|_difFrame|
+|judg_dummyFrzHit|ダミーフリーズアローヒット時|-|_difFrame|
+|mainEnterFrame|プレイ画面（フレーム毎）|customMainEnterFrame||
+|result|結果画面（初期）|customResultInit||
+|resultEnterFrame|結果画面（フレーム毎）|customResultEnterFrame||
 
 ## g_skinJsObj
 - スキンjsで定義した関数を格納しているオブジェクトです。  
@@ -70,5 +72,6 @@ ver25.3.0より導入され、既存の関数もここで定義される形式�
 
 |Version|変更内容|
 |----|----|
+|[v31.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.7.0)|・フリーズアローヒット時の割込み処理を追加<br>　(g_customJsObj.judg_frzHit, judg_dummyFrzHit)|
 |[v26.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1)|・タイトル画面表示前にカスタム関数を挿入できるよう変更<br>　(g_customJsObj.preTitle)|
 |[v25.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.3.0)|・カスタム関数の定義見直し|
