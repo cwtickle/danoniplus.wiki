@@ -30,6 +30,7 @@
 - [ローカルストレージ仕様](./LocalStorage)
 - 譜面ヘッダー仕様 ( [setColor](./dos-h0003-setColor) / [frzColor](./dos-h0004-frzColor) / [setShadowColor](./dos-h0041-setShadowColor) / [frzShadowColor](./dos-h0062-frzShadowColor) / [keyRetry](./dos-h0039-keyRetry) / [keyTitleBack](./dos-h0040-keyTitleBack) )
 - [譜面エフェクト仕様](./dos_effect)
+- [カスタム関数の定義](./AboutCustomFunction)
 
 ## ⭐ v30 ([Changelog](Changelog-v30))
 - カスタムキーの中に**部分キーを定義**する機能を追加
