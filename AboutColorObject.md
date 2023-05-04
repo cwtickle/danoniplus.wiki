@@ -29,7 +29,7 @@
 |onigiri.svg(png)|AA(おにぎり)|
 |aaShadow.svg(png)|AAキャラクタの裏側描画用。フリーズアローで使う。|
 
-- ファイル一式を揃えた後、[danoni_setting.js](dos_setting#デフォルト画像セットの設定-g_presetimagesets) (作品共通) もしくは [imgType](dos-h0082-imgType) (作品個別) にて  
+- ファイル一式を揃えた後、[danoni_setting.js](./dos-s0005-defaultDesign#デフォルト画像セットの設定-g_presetobjimagesets) (作品共通) もしくは [imgType](dos-h0082-imgType) (作品個別) にて  
 上記サブフォルダの画像を使用するよう、設定を変更します。
 
 ### 譜面ヘッダーで設定する場合
