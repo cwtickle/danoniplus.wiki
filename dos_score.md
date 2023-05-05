@@ -3,13 +3,10 @@
 # 譜面本体仕様
 - 譜面データは、譜面ヘッダーと譜面本体、画面効果データ(フッター)の3つから構成されます。  
 譜面本体の仕様はParaFlaソースのものとほぼ同一です。  
-    - Chart data consists of three parts: chart header, chart body, and screen effect data (footer).
 
 ## データ書式
 - 数字のデータは、矢印・フリーズアローがステップゾーンに到達したフレーム数を順に記載します。
-    - The numerical data is the number of frames in which the arrow or freeze-arrow reached the step zone in sequence.
 - フリーズアローの場合は、開始と終了の2つで1セットです。下記の例では2つのフリーズアローが流れます。
-    - In the case of freeze-arrows, one set consists of a start and an end. In the example below, two freeze-arrows are played.
 ```
 |left_data=200,220,240,260|
 |frzLeft_data=300,320,360,380|
@@ -17,16 +14,12 @@
 
 ## 複数譜面の場合の書式
 - 複数譜面（2譜面目以降）の場合、`_data`の前に数字を入れることで区別します。
-    - In the case of multiple charts, from the second chart onward, they are distinguished by putting a number in front of `_data`.
 - left2_data, down2_data なら2譜面目、left3_data, down3_data なら3譜面目といった具合です。
-    - If *left2_data*, *down2_data*, then it is the second chart, if *left3_data*, *down3_data*, then it is the third chart, and so on.
 
 ## キー別のデータ名（標準搭載キー）
 - ここでは譜面本体の仕様を記述しています。  
 Noは上から下、左から右になるように割り振っています。パターン1基準。  
-    - This section describes the specifications of the score itself. No. is assigned from top to bottom and left to right. Pattern 1 Standard.
 - キーコンフィグ画面上のシャッフルグループ番号は、わかりやすいように1, 2, 3, ...の順に割り振っていますが、この表では実際に指定する0, 1, 2, ...の順で明記しています。
-    - The shuffle group numbers on the key configuration screen are assigned in the order *1, 2, 3, ...* for clarity, but in this table they are specified in the order *0, 1, 2, ...*.
 
 
 ### 5key
