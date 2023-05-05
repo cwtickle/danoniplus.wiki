@@ -41,6 +41,7 @@ ReleasesのFiles Changedの項目を参照してください。
 - カスタムキー定義で11ikeyのパターン2(`11i_1`)を略記指定している場合、今後は使用できません。
 - 今後は11ikeyのパターン1の中でShapeGroupを変更することでパターン2が再現できます。
 <img src="https://user-images.githubusercontent.com/44026291/226166916-ff173fbc-b1a4-43ad-960a-b11d1fef179f.png" width="70%">
+
 - また、これに合わせてConfigTypeの関連ボタンの廃止、ColorType, ColorGr., ShuffleGr.のボタンの配置変更を行っています。
 
 #### 🛠 修正事項
