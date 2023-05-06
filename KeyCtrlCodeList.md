@@ -12,9 +12,9 @@
 |9|Tab|Tab|`Tab`|
 |12|Clear|Clear|`Clear`|
 |13|Enter|Enter|`Enter`|
-|16|Shift|ShiftLeft (, ShiftRight)|左`Shift`, 右`Shift`|
-|17|Control|ControlLeft (, ControlRight)|左`Ctrl`、右`Ctrl`|
-|18|Alt|AltLeft (, AltRight)|左`Alt`, 右`Alt`|
+|16|Shift|ShiftLeft|左`Shift`|
+|17|Control|ControlLeft|左`Ctrl`|
+|18|Alt|AltLeft|左`Alt`|
 |19|Pause|Pause|`Pause`|
 |27|Escape|Escape|`Esc`|
 |28|Convert|Convert|`変換`|
@@ -118,6 +118,9 @@
 |226|IntlRo|IntlRo|`\ _`|
 |229|-|(Backquote)|`IME` ※割り当て不可|
 |240|-|(CapsLock)|`CapsLock` ※割り当て不可|
+|256|ShiftRight|ShiftRight|右`Shift`|
+|257|ControlRight|ControlRight|右`Ctrl`|
+|258|AltRight|AltRight|右`Alt`|
 
 ### 関連項目
 - [キー数仕様](./keys)
