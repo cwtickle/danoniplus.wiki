@@ -110,11 +110,11 @@
 |189|Minus|Minus|`- =`|
 |190|Period|Period|`. >`|
 |191|Slash|Slash|`/ ?`|
-|192|BracketLeft|BracketLeft|`` @ ` ``|
-|219|BracketRight|BracketRight|`[ {`|
+|192|BracketLeft<br>Ja-@|BracketLeft|`` @ ` ``|
+|219|BracketRight<br>Ja-[|BracketRight|`[ {`|
 |220|IntlYen|IntlYen|`\ \|`|
-|221|Backslash|Backslash|`] }`|
-|222|Equal|Equal|`^ ~`|
+|221|Backslash<br>Ja-]|Backslash|`] }`|
+|222|Equal<br>Ja-^|Equal|`^ ~`|
 |226|IntlRo|IntlRo|`\ _`|
 |229|-|(Backquote)|`IME` ※割り当て不可|
 |240|-|(CapsLock)|`CapsLock` ※割り当て不可|
