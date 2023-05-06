@@ -32,7 +32,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.6.18)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.6.17...v24.6.18#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v24.6.18.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v24.6.18.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v24.6.18/js/danoni_main.js)
-/ 🎣 [**v31.6.0**](./Changelog-latest#v3160-2023-04-26)
+/ 🎣 [**v31.6.0**](./Changelog-v31#v3160-2023-04-26)
 
 ## v24.6.17 ([2023-03-22](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.17))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v24.6.17/total)](https://github.com/cwtickle/danoniplus/archive/v24.6.17.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.6.17/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.6.17...support/v24#files_bucket) 
@@ -41,7 +41,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.6.17)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.6.16...v24.6.17#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v24.6.17.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v24.6.17.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v24.6.17/js/danoni_main.js)
-/ 🎣 [**v31.0.1**](./Changelog-latest#v3101-2023-03-22)
+/ 🎣 [**v31.0.1**](./Changelog-v31#v3101-2023-03-22)
 
 ## v24.6.16 ([2023-03-04](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.16))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v24.6.16/total)](https://github.com/cwtickle/danoniplus/archive/v24.6.16.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.6.16/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.6.16...support/v24#files_bucket) 
