@@ -26,7 +26,7 @@
 |chara5g=5_0$5g_0$5_0$5_1$5_2|
 |color5g=5_0$5g_0$5_0$5_1$5_2|
 |stepRtn5g=0,45,135,180,giko$5g_0$5_0$5_1$5_2|
-|blank5g=57.5$57.5$57.5$57.5$57.5|
+|blank5g=57.5|
 |shuffle5g=5_0$5g_0$5_0$5_1$5_2|
 |scroll5g=5_0$5g_0$5_0$5_1$5_2|
 |transKey5g=$$5$5$5|
@@ -41,7 +41,7 @@
 |chara5p=5_2$5p_0$5_0$5_1$5_2|
 |color5p=0,1,2,1,0$5p_0$5_0$5_1$5_2|
 |stepRtn5p=-45,45,onigiri,135,-135$5p_0$5_0$5_1$5_2|
-|blank5p=57.5$57.5$57.5$57.5$57.5|
+|blank5p=57.5|
 |shuffle5p=0,0,0,0,0$5p_0$5_0$5_1$5_2|
 |scroll5p=5_2$5p_0$5_0$5_1$5_2|
 |transKey5p=$$5$5$5|
@@ -68,7 +68,7 @@
 |chara7e=oni,left,down,gor,up,right,space,sleft,sright$sright,sleft,space,right,up,gor,down,left,oni|
 |color7e=2,0,1,0,1,0,2,3,3$3,3,2,0,1,0,1,0,2|
 |stepRtn7e=onigiri,0,45,-90,135,180,onigiri,iyo,giko$giko,iyo,onigiri,0,45,-90,135,180,onigiri|
-|blank7e=52.5$52.5|
+|blank7e=52.5|
 |shuffle7e=2,0,0,0,0,0,1,0,0$0,0,1,0,0,0,0,0,2|
 |scroll7e=Cross::1,-,-,-,-,-,-,1,1$Cross::1,1,-,-,-,-,-,-,1|
 ```
@@ -109,7 +109,7 @@
 |chara9g=left,down,up,right,sleft,sdown,sup,sright,space$9g_0|
 |color9g=0,0,0,0,1,1,1,1,2$9g_0|
 |stepRtn9g=0,45,135,180,0,45,135,180,giko$9g_0|
-|blank9g=52.5$52.5|
+|blank9g=52.5|
 |shuffle9g=0,0,0,0,1,1,1,1,2$9g_0|
 |scroll9g=Cross::1,1,-,-,-,-,1,1,1/Split::1,1,1,1,-,-,-,-,-/Alternate::1,-,1,-,1,-,1,-,1$9g_0|
 ```
@@ -157,7 +157,7 @@ https://github.com/suzme/danoni-9t
 |chara10p=left,down,gor,up,right,sleft,sdown,siyo,sup,sright$10p_0$11i_0|
 |color10p=0,1,2,1,0,0,1,2,1,0$10p_0$11i_0|
 |stepRtn10p=-45,45,onigiri,135,-135,-45,45,onigiri,135,-135$10p_0$11i_0|
-|blank10p=50$50$50|
+|blank10p=50|
 |shuffle10p=0,0,0,0,0,0,0,0,0,0$10p_0$11i_0|
 |scroll10p=Cross::1,1,1,-,-,-,-,1,1,1/Split::1,1,1,1,1,-,-,-,-,-/Alternate::1,-,1,-,1,1,-,1,-,1$10p_0$11i_0|
 |transKey10p=$$11i|
@@ -190,7 +190,7 @@ https://github.com/suzme/danoni-9t
 |stepRtn11f=0,45,-90,135,180,onigiri,0,45,-90,135,180$11f_0$11_0$11i_0|
 |pos11f=$$0,1,4,5,6,7,8,9,10,11,12$|
 |div11f=$$6$|
-|blank11f=50$50$55$50|
+|blank11f=50$11f_0$55$11f_0|
 |shuffle11f=0,0,0,0,0,1,2,2,2,2,2$11f_0$11_0$11i_0|
 |scroll11f=11i_0$11f_0$Split::1,1,-,-,1,1,1,-,-,-,-$11f_0|
 |assist11f=Left::1,1,1,1,1,0,0,0,0,0,0/Right::0,0,0,0,0,0,1,1,1,1,1$11f_0$$11f_0|
@@ -209,7 +209,7 @@ https://github.com/suzme/danoni-9t
 |stepRtn11g=0,-30,-60,-90,-120,onigiri,60,90,120,150,180$0,-45,-90,-135,180,onigiri,0,45,90,135,180$11_0$11i_0|
 |pos11g=$$0,1,4,5,6,7,8,9,10,11,12$|
 |div11g=$$6$|
-|blank11g=50$50$55$50|
+|blank11g=50$11g_0$55$11g_0|
 |shuffle11g=0,0,0,0,0,1,2,2,2,2,2$11g_0$11_0$11i_0|
 |scroll11g=11i_0$11g_0$Split::1,1,-,-,1,1,1,-,-,-,-$11g_0|
 |assist11g=Left::1,1,1,1,1,0,0,0,0,0,0/Right::0,0,0,0,0,0,1,1,1,1,1$11g_0$$11g_0|
@@ -226,7 +226,7 @@ https://github.com/suzme/danoni-9t
 |chara12i=oni,left,leftdia,down,sleft,sdown,sup,sright,space,up,rightdia,right$12i_0|
 |color12i=1,0,1,0,3,3,3,3,0,1,0,1$12i_0|
 |stepRtn12i=45,0,-45,-90,giko,onigiri,iyo,c,90,135,180,225$12i_0|
-|blank12i=50$50|
+|blank12i=50|
 |shuffle12i=0,0,0,0,1,1,1,1,2,2,2,2$12i_0|
 |scroll12i=Cross::1,1,1,1,-,-,-,-,1,1,1,1/Split::1,1,1,1,1,1,-,-,-,-,-,-$12i_0|
 ```
@@ -240,7 +240,7 @@ https://github.com/suzme/danoni-9t
 |chara12=oni,left,leftdia,down,sleft,sdown,sup,sright,space,up,rightdia,right$12_(0)|
 |color12=1,0,1,0,3,3,3,3,0,1,0,1$12_(0)|
 |stepRtn12=45,0,-45,-90,giko,onigiri,iyo,c,90,135,180,225$12_(0)|
-|blank12=50$50|
+|blank12=50$12_(0)|
 |shuffle12=0,0,0,0,1,1,1,1,2,2,2,2$12_(0)|
 |scroll12=Cross::1,1,1,1,-,-,-,-,1,1,1,1/Split::1,1,1,1,1,1,-,-,-,-,-,-$12_(0)|
 |transKey12=12i$12i|
@@ -274,7 +274,7 @@ https://github.com/suzme/danoni-9t
 |stepRtn20=0,-90,90,180,0,-90,90,180,0,-90,90,180,8_2_0$20_0|
 |pos20=0,1,2,3,5,6,7,8,10,11,12,13,14,15,16,17,18,19,20,21$0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19|
 |div20=14,23$12,21|
-|blank20=50$50|
+|blank20=50|
 |shuffle20=3,3,3,3,0,0,0,0,4,4,4,4,1,2,2,2,2,2,2,2$20_0|
 ```
 
