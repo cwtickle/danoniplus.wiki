@@ -13,7 +13,7 @@
 |12|Clear|Clear|`Clear`|
 |13|Enter|Enter|`Enter`|
 |16|Shift<br>ShiftLeft|ShiftLeft|左`Shift`|
-|17|Control<br>|ControlLeft|左`Ctrl`|
+|17|Control<br>ControlLeft|ControlLeft|左`Ctrl`|
 |18|Alt<br>AltLeft|AltLeft|左`Alt`|
 |19|Pause|Pause|`Pause`|
 |27|Escape|Escape|`Esc`|
