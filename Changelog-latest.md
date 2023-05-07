@@ -34,4 +34,6 @@
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v31.7.1...v32.0.0#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v32.0.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v32.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v32.0.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v32.0.0/js/lib/danoni_constants.js)
 
+<img src="https://user-images.githubusercontent.com/44026291/236628807-ee7a8696-0829-4c0f-a8f1-cf4b845cbd59.png" width="70%">
+
 | **v32** | [**v31 ->**](./Changelog-v31)  
