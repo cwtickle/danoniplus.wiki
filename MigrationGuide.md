@@ -4,6 +4,26 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases)をご覧ください。
 - 更新情報の概要については[更新情報(UpdateInfo)](./UpdateInfo)もご覧ください。
 
+## ⭐ v31 -> v32
+ReleasesのFiles Changedの項目を参照してください。
+
+### 1. Shift, Ctrl, Altキーの左右キーの割り当て分離によるカスタムキー定義の変更
+- ver32.0.0より、Shift, Ctrl, Altキーの左右キーが区別されるようになりました。  
+これにより、従来のShift, Ctrl, Altキーは左側のみに割り当てされます。  
+右側のキーに割り当てたい場合、カスタムキー定義の`keyCtrlX`の値の見直しが必要です。
+
+|KeyCode|KeyboardEvent.code|
+|----|----|
+|16|ShiftLeft|
+|17|ControlLeft|
+|18|AltLeft|
+|256|ShiftRight|
+|257|ControlRight|
+|258|AltRight|
+
+#### 🛠 修正事項
+- カスタムキー定義の`keyCtrlX`について、右側のキーに割り当てる場合は上記の表に従って見直してください。
+
 ## ⭐ v30 -> v31
 ReleasesのFiles Changedの項目を参照してください。
 
