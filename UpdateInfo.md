@@ -5,6 +5,17 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
+## ⭐ v32 ([Changelog](./Changelog-latest))
+- Shift, Ctrl, Altキーの左右キーの割り当てを分離
+- カスタムキー定義の略記指定を強化
+
+### 💡 Feature Updates
+- [**v32.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v32.0.0)
+
+### 📔 Documentation
+- [カスタムキーテンプレート](./tips-0004-extrakeys)
+- [KeyCtrl属性で使用するキーコード](./KeyCtrlCodeList)
+
 ## ⭐ v31 ([Changelog](./Changelog-v31))
 - 矢印・フリーズアローの**ヒット位置をステップゾーンからずらす**機能を実装
 - 矢印の**回転、キャラクタ**に関するグループ（ShapeGroup）を実装
