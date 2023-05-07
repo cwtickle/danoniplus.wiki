@@ -104,7 +104,7 @@
 |134|FN|FN|`FN`|
 |144|NumLock|NumLock|`NumLock`|
 |145|ScrollLock|ScrollLock|`ScrollLock`|
-|186|Quote|Quote|`: *`|
+|186|Quote<br>Ja-Colon|Quote|`: *`|
 |187|;<br>Semicolon|Semicolon|`; +`|
 |188|Comma|Comma|`, <`|
 |189|Minus|Minus|`- =`|
@@ -124,3 +124,11 @@
 
 ### 関連項目
 - [キー数仕様](./keys)
+
+### 更新履歴
+
+|Version|変更内容|
+|----|----|
+|[v32.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.0.0)|・Shift, Ctrl, Altキーの左右キーの割り当てを分離<br>・日本語キーボードと対応キーが異なるキー(Quote, BracketLeft, BracketRight, Backslash, Equal)について別名を追加|
+|[v31.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.4.0)|・キー割当設定について KeyboardEvent.code の値及び略名が使えるよう変更|
+|[v16.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v16.0.0)|・KeyBoardEvent.keyCode から KeyBoardEvent.code へ移行<br>(この時点で指定可能な値は従来のキーコードのみ)|
