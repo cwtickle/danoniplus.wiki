@@ -6,7 +6,7 @@
 
 ## 0. メールアドレスの準備
 - イベントでは、作品のやり取りにメールアドレスを使用します。
-- メールアドレスが未取得の方は、[GMail](https://www.google.co.jp/mail/)や[Yahoo!メール](https://mail.yahoo.co.jp/)などより取得してください。
+- メールアドレスが未取得の方は、[Gmail](https://www.google.co.jp/mail/)や[Yahoo!メール](https://mail.yahoo.co.jp/)などより取得してください。
 
 ## 1. 参加表明
 - 作品を提出する前に、イベントへの参加意思を表明するものです。  
