@@ -67,8 +67,8 @@
 
 ||期間|作品追加|作品修正|譜面追加|譜面修正|
 |----|----|----|----|----|----|
-|1|～作品提出締切|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
-|2|作品提出締切後～作品修正締切|:x:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|1|～作品提出締切まで|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|2|作品提出締切後～作品修正締切まで|:x:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |3|作品修正締切以後|:x:|:x:|:x:|:x:|
 
 ### 1. 作品提出締切まで
