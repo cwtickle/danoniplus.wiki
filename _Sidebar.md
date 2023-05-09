@@ -15,6 +15,7 @@
 * [ParaFla!ユーザ向け移行概要](forParaFlaUser) [:pencil:](forParaFlaUser/_edit)
 * [作品データのWeb公開方法](HowToFileUpload) [:pencil:](HowToFileUpload/_edit)
 * [ソースの構成](AboutSource) [:pencil:](AboutSource/_edit)
+* [オンラインイベント(祭り)への参加ガイドライン](HowToJoinEvents) [:pencil:](HowToJoinEvents/_edit)
 
 ## How To Upgrade? / What's New?<br>(本体の更新方法、更新情報)
 * [本体のバージョンアップ](HowToUpdate) [:pencil:](HowToUpdate/_edit)
