@@ -8,11 +8,14 @@
 ## ⭐ v32 ([Changelog](./Changelog-latest))
 - Shift, Ctrl, Altキーの左右キーの割り当てを分離
 - カスタムキー定義の略記指定を強化
+- ボタンのデフォルト処理を参照する機能を追加
+- 曲開始までの空白フレーム数設定(blankFrame)の譜面別設定に対応
 
 ### 💡 Feature Updates
-- [**v32.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v32.0.0)
+- [v32.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.1.0) / [**v32.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v32.0.0)
 
 ### 📔 Documentation
+- 譜面ヘッダー仕様 ( [blankFrame](./dos-h0006-blankFrame) )
 - [カスタムキーテンプレート](./tips-0004-extrakeys)
 - [KeyCtrl属性で使用するキーコード](./KeyCtrlCodeList)
 
