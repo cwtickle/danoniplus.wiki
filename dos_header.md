@@ -19,7 +19,7 @@ ParaFla版をベースとしているため、ほとんどの項目はそのま�
 
 ## ⏳ プレイ時間制御・譜面位置調整
 - [startFrame](dos-h0005-startFrame) (◇, ★) [:pencil:](dos-h0005-startFrame/_edit) プレイ開始フレーム数
-- [blankFrame](dos-h0006-blankFrame) [:pencil:](dos-h0006-blankFrame/_edit) 曲開始までの空白フレーム数
+- [blankFrame](dos-h0006-blankFrame) (◇) [:pencil:](dos-h0006-blankFrame/_edit) 曲開始までの空白フレーム数
 - [**endFrame**](dos-h0007-endFrame) (◇) [:pencil:](dos-h0007-endFrame/_edit) プレイ終了フレーム数
 - [**fadeFrame**](dos-h0008-fadeFrame) (◇) [:pencil:](dos-h0008-fadeFrame/_edit) フェードアウト開始フレーム数
 - [**adjustment**](dos-h0009-adjustment) (◇) [:pencil:](dos-h0009-adjustment/_edit) 譜面位置の初期調整
