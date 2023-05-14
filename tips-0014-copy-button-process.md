@@ -30,11 +30,11 @@ const newId2 = createCss2Button(`newId2`, `newName`,
     {
         x: 10, y: 10, w: 100, h: 20, siz: 16,
         resetFunc: evt => {
-            g_btnFunc.reset.lnkDifficulty;
+            g_btnFunc.reset.lnkDifficulty(evt);
             // 追加する処理を記述
         },
         cxtFunc: evt => {
-            g_btnFunc.cxt.lnkDifficulty;
+            g_btnFunc.cxt.lnkDifficulty(evt);
             // 追加する処理を記述
         },
     });
