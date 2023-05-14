@@ -4,6 +4,7 @@
 ## 汎用系
 - [タイトルや歌詞表示に半角コンマ(,)を使う](tips-0001-comma) [:pencil:](tips-0001-comma/_edit)
 - [ボタン処理の拡張・上書き](tips-0005-button-expansion) [:pencil:](tips-0005-button-expansion/_edit)
+- [ボタン処理のコピー](tips-0014-copy-button-process) [:pencil:](tips-0014-copy-button-process/_edit)
 - [イベントリスナーの追加・削除](tips-0012-event-listener) [:pencil:](tips-0012-event-listener/_edit)
 
 ## カスタムキー関連
