@@ -137,10 +137,16 @@
       - scToolDifG
     - detailSpeed - 速度変化グラフ描画エリア
       - graphSpeed
-      - lblSpeedS [[lbl.s_speed](obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
-      - dataSpeedS
-      - lblBoostS [[lbl.s_boost](obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
-      - dataBoostS
+      - lblspeedS [[lbl.s_speed](obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
+      - dataspeedS
+      - lblboostS [[lbl.s_boost](obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
+      - databoostS
+      - lblavgS [[lbl.s_avg](obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
+      - dataavgS
+      - lblavgDspeed [[lbl.s_avgDspeed](obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
+      - dataavgDspeed
+      - lblavgDboost [[lbl.s_avgDboost](obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
+      - dataavgDboost
     - detailDensity - 譜面密度グラフ描画エリア
       - graphDensity
       - lblAPM [[lbl.s_apm](obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
