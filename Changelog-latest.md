@@ -1,14 +1,14 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/Changelog-latest) | Japanese** 
 
 | **v32** | [**v31 ->**](./Changelog-v31)  
-(**🔖 [2 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av32)** )
+(**🔖 [3 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av32)** )
 
 ## 🔃 Files changed (v32)
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v32.10.0/danoni_main.js)|**v32.1.0**|
-|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v32.0.0/danoni_constants.js)|[v32.0.0](./Changelog-latest#v3200-2023-05-07)|
+|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v32.2.0/danoni_main.js)|**v32.2.0**|
+|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v32.2.0/danoni_constants.js)|**v32.2.0**|
 
 <details>
 <summary>Changed file list before v31</summary>
@@ -24,6 +24,18 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v32.2.0 ([2023-05-21](https://github.com/cwtickle/danoniplus/releases/tag/v32.2.0))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v32.2.0/total)](https://github.com/cwtickle/danoniplus/archive/v32.2.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v32.2.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v32.2.0...master#files_bucket)
+- ⭐ 速度変化グラフにおいて速度変化の平均値表示を追加 ( PR [#1489](https://github.com/cwtickle/danoniplus/pull/1489) )
+- ⭐ 譜面明細画面の部分表示に対応 ( PR [#1487](https://github.com/cwtickle/danoniplus/pull/1487) )
+- ⭐ Shuffleオプションの「Asym-Mirror」を拡張し「X-Mirror」に名称変更 ( PR [#1488](https://github.com/cwtickle/danoniplus/pull/1488) )
+- 🛠️ 「Mirror」と「X-Mirror」のハイスコア保存先を分離 ( PR [#1488](https://github.com/cwtickle/danoniplus/pull/1488) )
+- 🛠️ 14keyのシャッフル配列を以前のものに修正 ( PR [#1488](https://github.com/cwtickle/danoniplus/pull/1488) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v32.2.0)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v32.1.0...v32.2.0#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v32.2.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v32.2.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v32.2.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v32.2.0/js/lib/danoni_constants.js)
 
 ## v32.1.0 ([2023-05-13](https://github.com/cwtickle/danoniplus/releases/tag/v32.1.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v32.1.0/total)](https://github.com/cwtickle/danoniplus/archive/v32.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v32.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v32.1.0...master#files_bucket)
