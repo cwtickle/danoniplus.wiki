@@ -95,6 +95,7 @@
     multi: `x`,
     frame: `f`,
     percent: `%`,
+    pixel: `px`,
     filterLock: `Lock`,
 }
 ```
@@ -105,6 +106,7 @@
     sc_speed: `←→`,
     sc_scroll: `R/↑↓`,
     sc_adjustment: `- +`,
+    sc_hitPosition: `T B`,
     sc_keyConfigPlay: g_isMac ? `Del+Enter` : `BS+Enter`,
 }
 ```
@@ -164,6 +166,7 @@
 
     Appearance: `Appearance`,
     Opacity: `Opacity`,
+    HitPosition: `HitPosition`,
 }
 ```
 
@@ -306,6 +309,7 @@
 |Version|変更内容|
 |----|----|
 |[v32.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.2.0)|・速度変化グラフの速度変化平均値を表示するラベル(s_avg, s_avgDspeed, s_avgDboost)を追加|
+|[v31.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.0)|・HitPosition設定追加に伴いラベル(pixel, sc_hitPosition, HitPosition)を追加|
 |[v25.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v25.5.1)|・推定Adjustment値のラベル(j_adj)を追加|
 |[v25.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.4.0)|・キー名部分(u_key, u_k-)を追加|
 |[v24.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v24.5.0)|・設定画面（ラベル）にfilterLock(Hidden+, Sudden+のレーンカバーロック用)を追加|
