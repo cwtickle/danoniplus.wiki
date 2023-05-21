@@ -10,12 +10,16 @@
 - カスタムキー定義の略記指定を強化
 - ボタンのデフォルト処理を参照する機能を追加
 - 曲開始までの空白フレーム数設定(blankFrame)の譜面別設定に対応
+- 速度変化グラフにおいて速度変化の平均値表示を追加
+- 譜面明細画面の部分表示に対応
+- Shuffleオプションの「Asym-Mirror」を拡張し「X-Mirror」に名称変更
 
 ### 💡 Feature Updates
-- [v32.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.1.0) / [**v32.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v32.0.0)
+- [**v32.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v32.2.0) / [v32.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.1.0) / [**v32.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v32.0.0)
 
 ### 📔 Documentation
-- 譜面ヘッダー仕様 ( [blankFrame](./dos-h0006-blankFrame) )
+- [ゲーム画面の説明](./AboutGameSystem)
+- 譜面ヘッダー仕様 ( [blankFrame](./dos-h0006-blankFrame) / [scoreDetailUse](./dos-h0060-scoreDetailUse) )
 - [カスタムキーテンプレート](./tips-0004-extrakeys)
 - [KeyCtrl属性で使用するキーコード](./KeyCtrlCodeList)
 
