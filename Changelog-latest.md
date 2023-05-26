@@ -31,7 +31,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v32.2.2)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v32.2.1...v32.2.2#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v32.2.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v32.2.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v32.2.2/js/danoni_main.js)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v32.2.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v32.2.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v32.2.2/js/danoni_main.js)<br>❤️ MFV2 (@MFV2)
 
 ## v32.2.1 ([2023-05-25](https://github.com/cwtickle/danoniplus/releases/tag/v32.2.1))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v32.2.1/total)](https://github.com/cwtickle/danoniplus/archive/v32.2.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v32.2.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v32.2.1...master#files_bucket)
