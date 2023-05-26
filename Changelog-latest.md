@@ -1,14 +1,14 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/Changelog-latest) | Japanese** 
 
 | **v32** | [**v31 ->**](./Changelog-v31)  
-(**🔖 [4 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av32)** )
+(**🔖 [5 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av32)** )
 
 ## 🔃 Files changed (v32)
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v32.2.1/danoni_main.js)|**v32.2.1**|
-|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v32.2.1/danoni_constants.js)|**v32.2.1**|
+|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v32.2.2/danoni_main.js)|**v32.2.2**|
+|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v32.2.1/danoni_constants.js)|[v32.2.1](./Changelog-latest#v3221-2023-05-25)|
 
 <details>
 <summary>Changed file list before v31</summary>
@@ -24,6 +24,14 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v32.2.2 ([2023-05-26](https://github.com/cwtickle/danoniplus/releases/tag/v32.2.2))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v32.2.2/total)](https://github.com/cwtickle/danoniplus/archive/v32.2.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v32.2.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v32.2.2...master#files_bucket)
+- 🐞 **B)** blankFrameが未指定のときにblankFrameが正しく反映されない問題を修正 ( PR [#1494](https://github.com/cwtickle/danoniplus/pull/1494) ) <- :boom: [**v32.1.0**](./Changelog-latest#v3210-2023-05-13)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v32.2.2)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v32.2.1...v32.2.2#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v32.2.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v32.2.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v32.2.2/js/danoni_main.js)
 
 ## v32.2.1 ([2023-05-25](https://github.com/cwtickle/danoniplus/releases/tag/v32.2.1))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v32.2.1/total)](https://github.com/cwtickle/danoniplus/archive/v32.2.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v32.2.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v32.2.1...master#files_bucket)
