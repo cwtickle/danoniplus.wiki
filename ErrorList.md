@@ -1,3 +1,5 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/ErrorList) | Japanese**
+
 # 実行時エラー一覧
 - Dancing☆Onigiri (CW Edition)でダンおにを作成し、  
 起動したときに表示されるエラーの一覧と、対処方法について記載します。
