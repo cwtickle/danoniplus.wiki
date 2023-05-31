@@ -1,3 +1,5 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/tips-0002-background) | Japanese** 
+
 [← Tips Indexに戻る](tips-index)
 # 背景の表示方法
 - 背景の表示方法はいくつかあります。
