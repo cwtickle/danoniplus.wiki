@@ -30,7 +30,7 @@
 - 🐞 **C)** customCreditWidthが使用できない問題を修正 ( PR [#1496](https://github.com/cwtickle/danoniplus/pull/1496) ) <- :boom: [**v23.4.0**](./Changelog-v23#v2340-2021-10-02)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v29.4.6)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v29.4.4...v29.4.6#files_bucket)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v29.4.5...v29.4.6#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v29.4.6.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v29.4.6.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v29.4.6/js/danoni_main.js)
 / 🎣 [**v32.2.3**](./Changelog-latest#v3223-2023-05-31)
 
