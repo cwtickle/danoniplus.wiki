@@ -1,13 +1,13 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/Changelog-v24) | Japanese** 
 
 [**<- v25**](Changelog-v25) | **v24** | [**v23 ->**](Changelog-v23)  
-(**🔖 [28 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av24)** )
+(**🔖 [29 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av24)** )
 
 ## 🔃 Files changed (v24)
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v24.6.18/danoni_main.js)|**v24.6.18**|
+|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v24.6.19/danoni_main.js)|**v24.6.19**|
 |/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v24.6.16/danoni_constants.js)|[v24.6.16](./Changelog-v24#v24616-2023-03-04)|
 
 <details>
@@ -24,6 +24,15 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v24.6.19 ([2023-05-31](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.19))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v24.6.19/total)](https://github.com/cwtickle/danoniplus/archive/v24.6.19.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.6.19/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.6.19...support/v24#files_bucket) 
+- 🐞 **C)** customCreditWidthが使用できない問題を修正 ( PR [#1496](https://github.com/cwtickle/danoniplus/pull/1496) ) <- :boom: [**v23.4.0**](./Changelog-v23#v2340-2021-10-02)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v24.6.19)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v24.6.18...v24.6.19#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v24.6.19.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v24.6.19.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v24.6.19/js/danoni_main.js)
+/ 🎣 [**v32.2.3**](./Changelog-latest#v3223-2023-05-31)
 
 ## v24.6.18 ([2023-04-26](https://github.com/cwtickle/danoniplus/releases/tag/v24.6.18))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v24.6.18/total)](https://github.com/cwtickle/danoniplus/archive/v24.6.18.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v24.6.18/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v24.6.18...support/v24#files_bucket) 
