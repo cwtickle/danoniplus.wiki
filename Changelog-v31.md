@@ -26,7 +26,7 @@
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
 ## v31.7.2 ([2023-05-31](https://github.com/cwtickle/danoniplus/releases/tag/v31.7.2))
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v31.7.2/total)](https://github.com/cwtickle/danoniplus/archive/v31.7.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v31.7.2/support/v24?style=social)](https://github.com/cwtickle/danoniplus/compare/v31.7.2...support/v24#files_bucket) 
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v31.7.2/total)](https://github.com/cwtickle/danoniplus/archive/v31.7.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v31.7.2/support/v31?style=social)](https://github.com/cwtickle/danoniplus/compare/v31.7.2...support/v24#files_bucket) 
 - 🐞 **C)** customCreditWidthが使用できない問題を修正 ( PR [#1496](https://github.com/cwtickle/danoniplus/pull/1496) ) <- :boom: [**v23.4.0**](./Changelog-v23#v2340-2021-10-02)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v31.7.2)
