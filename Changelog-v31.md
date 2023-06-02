@@ -30,7 +30,7 @@
 - 🐞 **C)** 矢印数がゼロの場合にツール値がNaNになる問題を修正 ( PR [#1498](https://github.com/cwtickle/danoniplus/pull/1498) ) <- :boom: [**v31.7.0**](./Changelog-v31#v3170-2023-05-03)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v31.7.3)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v31.7.1...v31.7.3#files_bucket)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v31.7.2...v31.7.3#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v31.7.3.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v31.7.3.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v31.7.3/js/danoni_main.js)
 / 🎣 [**v32.3.0**](./Changelog-latest#v3230-2023-06-02)
 
