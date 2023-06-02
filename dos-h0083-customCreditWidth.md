@@ -5,7 +5,7 @@
 
 | [<- playingWidth](dos-h0071-playingWidth) | **customCreditWidth** | [stepY ->](dos-h0014-stepY) |
 
-## customCreditWidth
+## customCreditWidth (customViewWidth)
 - カスタムクレジットエリアの横幅設定
 
 ### 使い方
@@ -13,9 +13,8 @@
 |customCreditWidth=150|
 ```
 ### 説明
-プレイ画面のクレジット表示のうち、スコアや速度変化表示などカスタムを行っている理由で、クレジット表示を**被せたくない幅**をpx単位で指定できます。
-
-デフォルトは0pxです。
+プレイ画面のクレジット表示のうち、スコアや速度変化表示などカスタムを行っている理由で、クレジット表示を**被せたくない幅**をpx単位で指定できます。  
+デフォルトは0pxです。ver32.2.2以前は設定ミスのため「customViewWidth」として設定してください。
 
 <img src="./wiki/dos-h0083-01.png" width="80%">
 
