@@ -22,7 +22,7 @@
 ### 📔 Documentation
 - [ゲーム画面の説明](./AboutGameSystem)
 - [ID一覧](./IdReferenceIndex)
-- 譜面ヘッダー仕様 ( [blankFrame](./dos-h0006-blankFrame) / [scoreDetailUse](./dos-h0060-scoreDetailUse) )
+- 譜面ヘッダー仕様 ( [blankFrame](./dos-h0006-blankFrame) / [scoreDetailUse](./dos-h0060-scoreDetailUse) / [customCreditWidth](./dos-h0083-customCreditWidth) )
 - [カスタムキーテンプレート](./tips-0004-extrakeys)
 - [KeyCtrl属性で使用するキーコード](./KeyCtrlCodeList)
 
