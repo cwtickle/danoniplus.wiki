@@ -13,9 +13,11 @@
 - 速度変化グラフにおいて速度変化の平均値表示を追加
 - 譜面明細画面の部分表示に対応
 - Shuffleオプションの「Asym-Mirror」を拡張し「X-Mirror」に名称変更
+- 9Akey, 11ikey, 17keyのデフォルトシャッフルグループを変更
+- 17keyのデフォルトカラーグループを変更
 
 ### 💡 Feature Updates
-- [**v32.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v32.2.0) / [v32.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.1.0) / [**v32.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v32.0.0)
+- [v32.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.3.0) / [**v32.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v32.2.0) / [v32.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.1.0) / [**v32.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v32.0.0)
 
 ### 📔 Documentation
 - [ゲーム画面の説明](./AboutGameSystem)
