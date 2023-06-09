@@ -274,6 +274,7 @@
   - setLifeCategory (_baseObj, { _magInit = 1, _magRcv = 1, _magDmg = 1 }
   - changeLifeMode (_baseObj)
 - gaugeFormat (_mode, _border, _rcv, _dmg, _init, _lifeValFlg)
+- getAccuracy (_border, _rcv, _dmg, _init, _allCnt)
 - **setDifficulty** (_initFlg)
 - **createGeneralSetting** (_obj, _settingName, { unitName, skipTerms, hiddenBtn, addRFunc, addLFunc, settingLabel, displayName, scLabel, roundNum })
 - createLblSetting (_settingName, _adjY, _settingLabel)
