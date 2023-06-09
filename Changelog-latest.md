@@ -1,14 +1,15 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/Changelog-latest) | Japanese** 
 
 | **v32** | [**v31 ->**](./Changelog-v31)  
-(**🔖 [6 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av32)** )
+(**🔖 [7 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av32)** )
 
 ## 🔃 Files changed (v32)
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v32.3.0/danoni_main.js)|**v32.3.0**|
-|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v32.3.0/danoni_constants.js)|**v32.3.0**|
+|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v32.4.0/danoni_main.js)|**v32.4.0**|
+|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v32.4.0/danoni_constants.js)|**v32.4.0**|
+|/css|danoni_main.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v32.4.0/danoni_main.css)|**v32.4.0**|
 
 <details>
 <summary>Changed file list before v31</summary>
@@ -16,7 +17,6 @@
 |Directory|FileName||Last Updated|
 |----|----|----|----|
 |/js/lib|danoni_localbinary.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v15.1.0/danoni_localbinary.js)|[v15.1.0](./Changelog-v15#v1510-2020-05-21)|
-|/css|danoni_main.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v28.3.1/danoni_main.css)|[v28.3.1](Changelog-v28#v2831-2022-10-16)|
 |/img|aaShadow.svg<br>arrow.svg<br>arrowShadow.svg<br>borderline.svg<br>c.svg<br>cursor.svg<br>giko.svg<br>iyo.svg<br>monar.svg<br>morara.svg<br>onigiri.svg|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v15.1.0/img.zip)|[v15.1.0](./Changelog-v15#v1510-2020-05-21)|
 |/skin|danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v31.0.0/skin_css.zip)|[v31.0.0](./Changelog-latest#v3100-2023-03-20)|
 
@@ -24,6 +24,15 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v32.4.0 ([2023-06-09](https://github.com/cwtickle/danoniplus/releases/tag/v32.4.0))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v32.4.0/total)](https://github.com/cwtickle/danoniplus/archive/v32.4.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v32.4.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v32.4.0...master#files_bucket)
+- ⭐ 設定画面のゲージ詳細に必要達成率（Accuracy）を追加 ( PR [#1500](https://github.com/cwtickle/danoniplus/pull/1500), [#1502](https://github.com/cwtickle/danoniplus/pull/1502), Issue [#744](https://github.com/cwtickle/danoniplus/pull/744) )
+- ⭐ 設定画面のゲージ詳細で表示する回復・ダメージ量について、常に実数値を表示するように変更 ( PR [#1500](https://github.com/cwtickle/danoniplus/pull/1500) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v32.4.0)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v32.3.0...v32.4.0#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v32.4.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v32.4.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v32.4.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v32.4.0/js/lib/danoni_constants.js)[🔴](https://github.com/cwtickle/danoniplus/blob/v32.4.0/css/danoni_main.css)
 
 ## v32.3.0 ([2023-06-02](https://github.com/cwtickle/danoniplus/releases/tag/v32.3.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v32.3.0/total)](https://github.com/cwtickle/danoniplus/archive/v32.3.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v32.3.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v32.3.0...master#files_bucket)
