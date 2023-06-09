@@ -34,6 +34,8 @@
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v32.3.0...v32.4.0#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v32.4.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v32.4.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v32.4.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v32.4.0/js/lib/danoni_constants.js)[🔴](https://github.com/cwtickle/danoniplus/blob/v32.4.0/css/danoni_main.css)
 
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/d923f11c-9f60-457d-98fb-73f25d8a9923" width="60%">
+
 ## v32.3.0 ([2023-06-02](https://github.com/cwtickle/danoniplus/releases/tag/v32.3.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v32.3.0/total)](https://github.com/cwtickle/danoniplus/archive/v32.3.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v32.3.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v32.3.0...master#files_bucket)
 - ⭐ 9Akey, 11ikey, 17keyのデフォルトシャッフルグループを変更 ( PR [#1497](https://github.com/cwtickle/danoniplus/pull/1497) )
