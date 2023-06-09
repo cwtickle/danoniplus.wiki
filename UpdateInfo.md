@@ -15,9 +15,11 @@
 - Shuffleオプションの「Asym-Mirror」を拡張し「X-Mirror」に名称変更
 - 9Akey, 11ikey, 17keyのデフォルトシャッフルグループを変更
 - 17keyのデフォルトカラーグループを変更
+- 設定画面のゲージ詳細に**必要達成率（Accuracy）**を追加
+- 設定画面のゲージ詳細で表示する回復・ダメージ量について、常に実数値を表示するように変更
 
 ### 💡 Feature Updates
-- [v32.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.3.0) / [**v32.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v32.2.0) / [v32.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.1.0) / [**v32.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v32.0.0)
+- [**v32.4.0**](https://github.com/cwtickle/danoniplus/releases/tag/v32.4.0) / [v32.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.3.0) / [**v32.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v32.2.0) / [v32.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.1.0) / [**v32.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v32.0.0)
 
 ### 📔 Documentation
 - [ゲーム画面の説明](./AboutGameSystem)
