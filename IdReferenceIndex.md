@@ -94,11 +94,13 @@
            - lblGaugeBorder [[lbl.g_border](obj-v0015-g_lblNameObj#設定画面ゲージ詳細表示)]
            - lblGaugeRecovery [[lbl.g_recovery](obj-v0015-g_lblNameObj#設定画面ゲージ詳細表示)]
            - lblGaugeDamage [[lbl.g_damage](obj-v0015-g_lblNameObj#設定画面ゲージ詳細表示)]
+           - lblGaugeRate [[lbl.g_rate](obj-v0015-g_lblNameObj#設定画面ゲージ詳細表示)]
          - dataGaugeDivTable - ゲージ詳細画面数値部分
            - dataGaugeStart
            - dataGaugeBorder
            - dataGaugeRecovery
            - dataGaugeDamage
+           - dataGaugeRate
     - lnkGauge
     - lnkGaugeR
     - lnkGaugeL
