@@ -309,6 +309,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v32.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.4.0)|・ゲージ詳細部分のAccuracyを表示するラベル(g_rate)を追加|
 |[v32.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.2.0)|・速度変化グラフの速度変化平均値を表示するラベル(s_avg, s_avgDspeed, s_avgDboost)を追加|
 |[v31.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.0)|・HitPosition設定追加に伴いラベル(pixel, sc_hitPosition, HitPosition)を追加|
 |[v25.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v25.5.1)|・推定Adjustment値のラベル(j_adj)を追加|
