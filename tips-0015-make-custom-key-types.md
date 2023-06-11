@@ -90,7 +90,13 @@
 |shuffle11x=0,0,0,0,1,1,1,2,1,1,1|
 |chara11x=sleftdia,sleft,sright,srightdia,left,leftdia,down,space,up,rightidia,right|
 ```
+- 上記の例の場合、譜面データとしては下記となります。  
+`=`と`|`の間に数字を入れると、矢印が流れてくることが確認できます。
+```
+|sleftdia_data=|sleft_data=|sright_data=|srightdia_data=|left_data=|leftdia_data=|down_data=|space_data=|up_data=|rightdia_data=|right_data=|
+```
 
+### 9. 追加の設定など
 - 基本的にここまでの設定が終われば、一通りの設定は完了です。  
 残りの細かい設定については関連項目をご覧ください。
 
