@@ -97,3 +97,4 @@
 ## 関連項目
 - [キー数仕様](./keys)
 - [KeyCtrl属性で使用するキーコード](./KeyCtrlCodeList)
+- [共通設定ファイル仕様](./dos_setting) &gt; [カスタムキー定義](./dos-s0010-customKeys)
