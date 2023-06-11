@@ -96,3 +96,4 @@
 
 ## 関連項目
 - [キー数仕様](./keys)
+- [KeyCtrl属性で使用するキーコード](./KeyCtrlCodeList)
