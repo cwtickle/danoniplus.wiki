@@ -38,3 +38,19 @@
 - 「upstream」にブランチが増え、右半分の画面に「upstream/master」などが表示されれば、リポジトリ情報が取れています。
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/ea091638-394e-48be-94d1-7902b7635caa" width="100%">
 
+## 5. ブランチを切り替える
+- 他のブランチに切り替える場合は、「Remotes」配下にあるブランチを右クリックして「checkout」します。
+
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/d227dbe9-e30a-495d-a266-e0f315c963b9" width="60%">
+
+- 「Track」を押せばブランチを切り替え、参照先のソースを変更することができます。
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/48fa767e-0ffd-48f6-9049-74997c21ffba" width="50%">
+
+- 左側の「Branches」に「develop」が追加され、チェックされた状態になっていれば切替完了です。
+- 次回以降は「Branches」にあるブランチのリストを右クリックして「checkout」することでブランチの切り替えが可能です。
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/209c47ab-e0ba-4f98-bb19-ccb124cdc2ca" width="80%">
+
+- upstream配下にあるブランチも同様に切り替えが可能ですが、同じ名前のブランチ名は定義できないため、
+「upstream/develop」のように名前を変える必要があります。
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/f95ca7d5-1eab-42c3-85d5-79480d76b875" width="50%">
+
