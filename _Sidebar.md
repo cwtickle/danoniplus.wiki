@@ -50,6 +50,7 @@
 * [判定仕様](AboutJudgment) [:pencil:](AboutJudgment/_edit)
 * [主要オブジェクトのプロパティ](objectMainRef) [:pencil:](objectMainRef/_edit)
 * [オブジェクトリファレンス](varReference) [:pencil:](varReference/_edit)
+* [Gitクライアントを使ったFork、Pull Requestの方法](fork-pull-request) [:pencil:](fork-pull-request/_edit)
 
 ## Tips<br>(用途別対処方法)
 * [Tips一覧](tips-index) [:pencil:](tips-index/_edit)
