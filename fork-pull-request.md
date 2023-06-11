@@ -1,4 +1,4 @@
-# Gitクライアントを使ったForkの方法
+# Gitクライアントを使ったFork、Pull Requestの方法
 - ここではGitクライアント「[fork](https://git-fork.com/)」を使った場合の例です。
 
 ## 1. Forkを作成
@@ -75,3 +75,9 @@
 
 - 下記は別リポジトリの例ですが、今回の場合でも同じように設定します。
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/033bbf2d-8275-4169-8f33-9e3974c2c5b2" width="100%">
+
+- Pull Requestのテンプレートに沿って記入し、「Create pull request」を押します。
+- 未完成の場合は、「Create draft pull request」を押すと作成中としてリクエストされます。
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/7933f3ef-80fa-4662-a5f3-804a50dbe85c" width="80%">
+
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/d071a145-b110-4833-aba2-445a20d2a676" width="80%">
