@@ -51,6 +51,7 @@
 * [主要オブジェクトのプロパティ](objectMainRef) [:pencil:](objectMainRef/_edit)
 * [オブジェクトリファレンス](varReference) [:pencil:](varReference/_edit)
 * [Gitクライアントを使ったFork、Pull Requestの方法](fork-pull-request) [:pencil:](fork-pull-request/_edit)
+* [Pull Requestに上がっているソースの取得方法](fetch-source) [:pencil:](fetch-source/_edit)
 
 ## Tips<br>(用途別対処方法)
 * [Tips一覧](tips-index) [:pencil:](tips-index/_edit)
