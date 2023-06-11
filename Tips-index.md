@@ -9,6 +9,7 @@
 
 ## カスタムキー関連
 - [カスタムキーテンプレート](tips-0004-extrakeys) [:pencil:](tips-0004-extrakeys/_edit)
+- [カスタムキーの作成方法](tips-0015-make-custom-key-types) [:pencil:](tips-0015-make-custom-key-types/_edit)
 - [既存キーのキーパターン上書き](tips-0006-keypattern-update) [:pencil:](tips-0006-keypattern-update/_edit)
 - [キー変化作品の実装例](tips-0009-key-types-change) [:pencil:](tips-0009-key-types-change/_edit)
 - [カスタムキーで独自のReverseを設定](tips-0011-original-reverse) [:pencil:](tips-0011-original-reverse/_edit)
