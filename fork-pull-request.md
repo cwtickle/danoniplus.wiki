@@ -68,6 +68,8 @@
 ## 8. ブランチを作成し、機能を実装してcommit
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/af435494-6b69-4705-bdea-b7d47bef7a31" width="70%">
 
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/03052a40-bad9-42ea-905b-43e26bd58297" width="100%">
+
 ## 9. commitが完了したら、GitHubへ移動し「Pull Request」を押して「cwtickle/danoniplus」のdevelopへ変更内容をリクエスト
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/6e60f333-e152-4a3c-a4eb-925e7507c1c8" width="100%">
 
