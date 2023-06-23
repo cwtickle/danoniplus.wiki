@@ -36,3 +36,9 @@ https://desktop.github.com/
 
 - 3.で指定したフォルダに移動すると、フォルダ一式があることが確認できます。
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/fd0e444f-dac1-46cf-8bab-a11763b10879" width="60%">
+
+## 補足: Pull Requestに変化があった場合
+- 変化があった場合、「Fetch ↓2」のようなマークが出ます。青いボタンを押せば、最新化されます。
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/30e1f00b-f017-4403-96d6-16ec4b7ac9f3" width="60%">
+
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/ee3e911f-904f-4ffe-80bb-84e731609395" width="60%">
