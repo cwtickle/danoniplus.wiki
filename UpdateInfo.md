@@ -17,16 +17,20 @@
 - 17keyのデフォルトカラーグループを変更
 - 設定画面のゲージ詳細に**必要達成率**（Accuracy）を追加
 - 設定画面のゲージ詳細で表示する回復・ダメージ量について、常に実数値を表示するように変更
+- **空押し判定**を実装
+- 譜面明細表示の順番、名称を変更
 
 ### 💡 Feature Updates
-- [**v32.4.0**](https://github.com/cwtickle/danoniplus/releases/tag/v32.4.0) / [v32.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.3.0) / [**v32.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v32.2.0) / [v32.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.1.0) / [**v32.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v32.0.0)
+- [**v32.5.0**](https://github.com/cwtickle/danoniplus/releases/tag/v32.5.0) / [**v32.4.0**](https://github.com/cwtickle/danoniplus/releases/tag/v32.4.0) / [v32.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.3.0) / [**v32.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v32.2.0) / [v32.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.1.0) / [**v32.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v32.0.0)
 
 ### 📔 Documentation
 - [ゲーム画面の説明](./AboutGameSystem)
 - [ID一覧](./IdReferenceIndex)
-- 譜面ヘッダー仕様 ( [blankFrame](./dos-h0006-blankFrame) / [scoreDetailUse](./dos-h0060-scoreDetailUse) / [customCreditWidth](./dos-h0083-customCreditWidth) )
+- 譜面ヘッダー仕様 ( [blankFrame](./dos-h0006-blankFrame) / [scoreDetailUse](./dos-h0060-scoreDetailUse) / [customCreditWidth](./dos-h0083-customCreditWidth) / [excessiveJdgUse](./dos-h0093-excessiveJdgUse) / [settingUse](./dos-h0035-settingUse) )
+- 共通設定ファイル仕様 ( [ゲージ設定](./dos-s0003-initialGauge) / [オプション有効化](./dos-s0006-settingUse) )
 - [カスタムキーテンプレート](./tips-0004-extrakeys)
 - [KeyCtrl属性で使用するキーコード](./KeyCtrlCodeList)
+- [判定仕様](./AboutJudgment)
 
 ## ⭐ v31 ([Changelog](./Changelog-v31))
 - 矢印・フリーズアローの**ヒット位置をステップゾーンからずらす**機能を実装
