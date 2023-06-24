@@ -74,10 +74,25 @@ g_presetObj.gaugeList = {
 };
 ```
 
+### 空押し判定のデフォルト設定 (g_presetObj.excessiveJdgUse)
+⇒ 指定があった場合に優先される譜面ヘッダー：[excessiveJdgUse](dos-h0093-excessiveJdgUse)
+- 空押し判定をデフォルトで適用するかどうかを設定します。デフォルトは「適用しない」設定です。
+- この設定を"true"にしたとしても、Excessive設定を画面から行うことは可能です。  
+（あくまでデフォルト値の設定のみ）
+
+```javascript
+/**
+  空押し判定を行うか
+  判定させる場合は `true` を指定
+*/
+g_presetObj.excessiveJdgUse = `false`;
+```
+
 ## 更新履歴
 
 |Version|変更内容|
 |----|----|
+|[v32.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.5.0)|・空押し判定の設定 (g_presetObj.excessiveJdgUse)を実装|
 |[v26.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1)|・変数名変更<br>　・g_presetGauge -> g_presetObj.gauge<br>　・g_presetGaugeCustom -> g_presetObj.gaugeCustom<br>　・g_presetGaugeList -> g_presetObj.gaugeList|
 |[v19.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.1.0)|・カスタムゲージリスト (g_presetGaugeList)を実装|
 |[v9.4.2](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.2)|・デフォルト以外のゲージ値の初期設定 (g_presetGaugeCustom)の内容更新<br>　(カスタムゲージ実装によるライフ上限値可変に伴い)|

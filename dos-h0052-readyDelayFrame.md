@@ -3,7 +3,7 @@
 
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [プレイ時の初期設定](dos_header#-プレイ時の初期設定) &gt; [画面表示・キーコントロール](dos_header#画面表示キーコントロール)
 
-| [<- frzAttempt](dos-h0038-frzAttempt) || **readyDelayFrame** | [readyAnimationFrame ->](dos-h0073-readyAnimationFrame) |
+| [<- excessiveJdgUse](dos-h0093-excessiveJdgUse) || **readyDelayFrame** | [readyAnimationFrame ->](dos-h0073-readyAnimationFrame) |
 
 ## readyDelayFrame
 - Ready?が表示されるまでの遅延フレーム数の設定
@@ -29,4 +29,4 @@ Ready表示を遅延させるフレーム数を指定します。デフォルト
 |----|----|
 |[v9.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v9.3.0)|・初回実装|
 
-| [<- frzAttempt](dos-h0038-frzAttempt) || **readyDelayFrame** | [readyAnimationFrame ->](dos-h0073-readyAnimationFrame) |
+| [<- excessiveJdgUse](dos-h0093-excessiveJdgUse) || **readyDelayFrame** | [readyAnimationFrame ->](dos-h0073-readyAnimationFrame) |

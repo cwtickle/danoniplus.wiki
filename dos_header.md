@@ -72,6 +72,7 @@ ParaFla版をベースとしているため、ほとんどの項目はそのま�
 - [maxLifeVal](dos-h0045-maxLifeVal) [:pencil:](dos-h0045-maxLifeVal/_edit) ライフの上限値
 - [frzStartjdgUse](dos-h0037-frzStartjdgUse) ([🔧](dos-s0004-frzArrow#フリーズアローの始点判定設定-g_presetobjfrzstartjdguse)) [:pencil:](dos-h0037-frzStartjdgUse/_edit) フリーズアロー開始判定の設定有無
 - [frzAttempt](dos-h0038-frzAttempt) [:pencil:](dos-h0038-frzAttempt/_edit) フリーズアローヒット時の許容フレーム数
+- [excessiveJdgUse](dos-h0093-excessiveJdgUse) ([🔧](dos-s0003-initialGauge#空押し判定のデフォルト設定-g_presetobjexcessivejdguse)) [:pencil:](dos-h0093-excessiveJdgUse/_edit) 空押し判定のデフォルト設定
 
 ### 画面表示・キーコントロール
 - [readyDelayFrame](dos-h0052-readyDelayFrame) [:pencil:](dos-h0052-readyDelayFrame/_edit) Ready?が表示されるまでの遅延フレーム数

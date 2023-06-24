@@ -105,6 +105,7 @@
     - lnkGaugeR
     - lnkGaugeL
     - scGauge
+    - lnkExcessive - 空押し判定の有効/無効設定
   - adjustmentSprite
     - lblAdjustment [[lbl.Adjustment](obj-v0015-g_lblNameObj#設定画面ラベル)]
     - lnkAdjustment
@@ -402,6 +403,8 @@
   - lblSlowS - Slow値
   - lblAdj [[lbl.j_adj](obj-v0015-g_lblNameObj#判定キャラクタパーフェクト演出)] - 推定Adj値（ラベル）
   - lblAdjS - 推定Adj値
+  - lblExcessive [[lbl.j_excessive](obj-v0015-g_lblNameObj#判定キャラクタパーフェクト演出)] - 空押し数（ラベル）
+  - lblExcessiveS - 空押し数
   - lblRank - ランク
   - lbl*Judge*L1 - ハイスコア差分（左括弧）
   - lbl*Judge*LS - ハイスコア差分値

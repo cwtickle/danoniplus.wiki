@@ -3,7 +3,7 @@
 
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [プレイ時の初期設定](dos_header#-プレイ時の初期設定) &gt; [ライフゲージ・判定関連の設定](dos_header#ライフゲージ判定関連の設定)
 
-| [<- frzStartjdgUse](dos-h0037-frzStartjdgUse) | **frzAttempt** || [readyDelayFrame ->](dos-h0052-readyDelayFrame) |
+| [<- frzStartjdgUse](dos-h0037-frzStartjdgUse) | **frzAttempt** | [excessiveJdgUse ->](dos-h0093-excessiveJdgUse) |
 
 ## frzAttempt
 - フリーズアローヒット時の許容フレーム数の設定
@@ -28,4 +28,4 @@
 |----|----|
 |[v5.10.0](https://github.com/cwtickle/danoniplus/releases/tag/v5.10.0)|・初回実装|
 
-| [<- frzStartjdgUse](dos-h0037-frzStartjdgUse) | **frzAttempt** || [readyDelayFrame ->](dos-h0052-readyDelayFrame) |
+| [<- frzStartjdgUse](dos-h0037-frzStartjdgUse) | **frzAttempt** | [excessiveJdgUse ->](dos-h0093-excessiveJdgUse) |
