@@ -26,7 +26,7 @@
 |Velocity (Speed)||速度変化グラフを表示|
 |DifLevel (ToolDif)||譜面情報を表示|
 
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/b2a1bd72-eee1-4ab3-9864-36e946894825" width="60%">
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/d2cd2d6b-a031-4590-bbb3-d055ddefa8b9" width="60%">
 
 ### 関連項目
 - [startFrame](dos-h0005-startFrame) [:pencil:](dos-h0005-startFrame/_edit) プレイ開始フレーム数 
