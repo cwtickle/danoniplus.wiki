@@ -15,7 +15,8 @@
 - PLAYボタンを押すとゲームがスタートします。  
 譜面のタイミングがずれるときは、Adjustmentの設定を上下させてみてください。  
 
-<img src="./wiki/11game-setting1-1_v28.png" width="90%">
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/b4f2030d-258f-403c-81d1-b2b85d277562" width="90%">
+
 
 ### Difficulty (譜面)
 譜面が複数あれば、変更することができます。  
