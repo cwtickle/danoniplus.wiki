@@ -29,8 +29,8 @@
   - maskTitleSprite*N*
 
 ## 設定画面
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/86a610b5-a97f-4b7c-aa1a-c8afef81d95f" width="100%">
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/9051b6c6-be8d-49f3-9eb9-2378c578376c" width="100%">
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/86a610b5-a97f-4b7c-aa1a-c8afef81d95f" width="100%">  
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/3ce1cb51-b823-4fe6-adde-6a4447415fe5" width="100%">
 
 - divBack
 - lblTitle
