@@ -34,6 +34,8 @@
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v32.4.0...v32.5.0#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v32.5.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v32.5.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v32.5.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v32.5.0/js/lib/danoni_constants.js)🔴
 
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/49dcfddd-29b5-4280-9cd3-fe5be17b0693" width="60%">
+
 ## v32.4.0 ([2023-06-09](https://github.com/cwtickle/danoniplus/releases/tag/v32.4.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v32.4.0/total)](https://github.com/cwtickle/danoniplus/archive/v32.4.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v32.4.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v32.4.0...master#files_bucket)
 - ⭐ 設定画面のゲージ詳細に必要達成率（Accuracy）を追加 ( PR [#1500](https://github.com/cwtickle/danoniplus/pull/1500), [#1502](https://github.com/cwtickle/danoniplus/pull/1502), Issue [#744](https://github.com/cwtickle/danoniplus/pull/744) )
