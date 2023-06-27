@@ -32,7 +32,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v32.5.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v32.4.0...v32.5.0#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v32.5.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v32.5.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v32.5.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v32.5.0/js/lib/danoni_constants.js)🔴
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v32.5.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v32.5.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v32.5.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v32.5.0/js/lib/danoni_constants.js)🔴<br>❤️ goe (@goe0)
 
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/49dcfddd-29b5-4280-9cd3-fe5be17b0693" width="60%">
 
