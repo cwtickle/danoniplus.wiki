@@ -26,7 +26,7 @@
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
 ## v32.6.0 ([2023-06-30](https://github.com/cwtickle/danoniplus/releases/tag/v32.6.0))
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v32.6.0/total)](https://github.com/cwtickle/danoniplus/archive/v32.6.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v32.5.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v32.6.0...master#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v32.6.0/total)](https://github.com/cwtickle/danoniplus/archive/v32.6.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v32.6.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v32.6.0...master#files_bucket)
 - ⭐ フリーズアローの始点判定有効時、譜面明細画面のVelocity, DifLevelの表示が変わるよう変更 ( PR [#1508](https://github.com/cwtickle/danoniplus/pull/1508) )
 - ⭐ ゲージ設定について、Difficultyを変更しても同じゲージ設定があれば初期化しないよう変更 ( PR [#1509](https://github.com/cwtickle/danoniplus/pull/1509) )
 
