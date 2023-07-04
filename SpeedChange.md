@@ -1,3 +1,5 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/SpeedChange) | Japanese** 
+
 # 速度変化・Motionオプション仕様<br> / Speed change &amp; Motions
 - Dancing☆Onigiri (CW Edition)における矢印の速度変化は、大きく3種類あります。
 
