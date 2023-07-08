@@ -38,6 +38,7 @@
 |<kbd>Shift</kbd>+<kbd>A</kbd>|AutoPlay (左回り / Previous item)|
 |<kbd>G</kbd>|Gauge (右回り / Next item)|
 |<kbd>Shift</kbd>+<kbd>G</kbd>|Gauge (左回り / Previous item)|
+|<kbd>E</kbd>|Excessive|
 |<kbd>+</kbd> or <kbd>Num+</kbd>|Adjustment (右回り、1刻み / Next item, every 1frame)|
 |<kbd>-</kbd> or <kbd>Num-</kbd>|Adjustment (左回り、1刻み / Previous item, every 1frame)|
 |<kbd>Shift</kbd>+<kbd>+</kbd>|Adjustment (右回り、5刻み / Next item, every 5frame)|
@@ -166,6 +167,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v32.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v32.6.1)|・Excessive追加に伴い、ショートカットキーを割り当て|
 |[v31.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.0)|・HitPosition追加に伴い、ショートカットキーを割り当て|
 |[v28.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v28.0.1)|・譜面明細画面の速度変化／譜面密度グラフ、譜面レベル表示を切替するショートカットキーを復活（画面の非表示を兼ねる）|
 |[v27.8.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.8.0)|・譜面明細画面の速度変化グラフ、譜面密度グラフ、譜面レベル表示に移動するショートカットキーを割り当て<br>・譜面明細画面のページ切替に関するショートカットを廃止|
