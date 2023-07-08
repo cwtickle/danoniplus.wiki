@@ -1,15 +1,15 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/Changelog-latest) | Japanese** 
 
 | **v32** | [**v31 ->**](./Changelog-v31)  
-(**🔖 [9 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av32)** )
+(**🔖 [10 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av32)** )
 
 ## 🔃 Files changed (v32)
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v32.6.0/danoni_main.js)|**v32.6.0**|
-|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v32.5.0/danoni_constants.js)|[v32.5.0](./Changelog-latest#v3250-2023-06-24)|
-|/css|danoni_main.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v32.6.0/danoni_main.css)|**v32.6.0**|
+|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v32.6.1/danoni_main.js)|**v32.6.1**|
+|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v32.6.1/danoni_constants.js)|**v32.6.1**|
+|/css|danoni_main.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v32.6.0/danoni_main.css)|[v32.6.0](./Changelog-latest#v3260-2023-06-30)|
 |/skin|danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v32.5.0/skin_css.zip)|[v32.5.0](./Changelog-latest#v3250-2023-06-24)|
 
 <details>
@@ -24,6 +24,16 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v32.6.1 ([2023-07-08](https://github.com/cwtickle/danoniplus/releases/tag/v32.6.1))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v32.6.1/total)](https://github.com/cwtickle/danoniplus/archive/v32.6.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v32.6.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v32.6.1...master#files_bucket)
+- 🛠️ Excessive設定にショートカットキーを割り当て ( PR [#1512](https://github.com/cwtickle/danoniplus/pull/1512) )
+- 🛠️ 矢印・フリーズアローが削除されたとき、それに付属するg_attrObjの値を動的に削除する処理を追加 ( PR [#1514](https://github.com/cwtickle/danoniplus/pull/1514) )
+- 🛠️ コードの整理 ( PR [#1514](https://github.com/cwtickle/danoniplus/pull/1514) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v32.6.1)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v32.6.0...v32.6.1#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v32.6.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v32.6.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v32.6.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v32.6.1/js/lib/danoni_constants.js)
 
 ## v32.6.0 ([2023-06-30](https://github.com/cwtickle/danoniplus/releases/tag/v32.6.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v32.6.0/total)](https://github.com/cwtickle/danoniplus/archive/v32.6.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v32.6.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v32.6.0...master#files_bucket)
