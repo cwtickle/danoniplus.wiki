@@ -79,9 +79,9 @@
 |<kbd>R</kbd>|譜面ランダム選択<br>Select chart randomly|
 |<kbd>Enter</kbd> or <kbd>NumEnter</kbd>|譜面セレクターを閉じる<br>Close the charts list|
 |<kbd>I</kbd>|譜面詳細データ開閉 (速度グラフ、密度グラフ、ツール値)<br>View charts detail data (speed graph, density graph and difficulty calculated value)|
-|<kbd>1</kbd> or <kbd>Num1</kbd>|速度変化グラフ(Speed)を表示<br>View speed graph|
-|<kbd>2</kbd> or <kbd>Num2</kbd>|譜面密度グラフ(Density)を表示<br>View density graph|
-|<kbd>3</kbd> or <kbd>Num3</kbd>|譜面レベル、矢印数情報(ToolDif)を表示<br>View difficulty calculated value|
+|<kbd>1</kbd> or <kbd>Num1</kbd>|譜面密度グラフ(Density)を表示<br>View chart density graph|
+|<kbd>2</kbd> or <kbd>Num2</kbd>|速度変化グラフ(Velocity)を表示<br>View velocity change graph|
+|<kbd>3</kbd> or <kbd>Num3</kbd>|譜面レベル、矢印数情報(DifLevel)を表示<br>View difficulty calculated value|
 |<kbd>Q</kbd>|譜面詳細データ切替 (速度 -> 密度 -> ツール値 -> 画面非表示)<br>Next charts detail data (Speed graph -> Density graph -> Difficulty calculated value -> screen non-display)|
 |<kbd>P</kbd>|譜面詳細データ出力<br>Output charts detail data|
 |<kbd>Escape</kbd>|前の画面へ(もしくは<kbd>Shift</kbd>+<kbd>Tab</kbd>)<br>Go to the previous screen (can also use <kbd>Shift</kbd>+<kbd>Tab</kbd>)|
@@ -168,6 +168,7 @@
 |Version|変更内容|
 |----|----|
 |[v32.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v32.6.1)|・Excessive追加に伴い、ショートカットキーを割り当て|
+|[v32.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.5.0)|・譜面明細表示の順番変更に伴い、ショートカットキーを入れ替え|
 |[v31.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.0)|・HitPosition追加に伴い、ショートカットキーを割り当て|
 |[v28.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v28.0.1)|・譜面明細画面の速度変化／譜面密度グラフ、譜面レベル表示を切替するショートカットキーを復活（画面の非表示を兼ねる）|
 |[v27.8.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.8.0)|・譜面明細画面の速度変化グラフ、譜面密度グラフ、譜面レベル表示に移動するショートカットキーを割り当て<br>・譜面明細画面のページ切替に関するショートカットを廃止|
