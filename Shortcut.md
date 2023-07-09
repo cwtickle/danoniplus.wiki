@@ -49,11 +49,11 @@
 |<kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>-</kbd>|Adjustment (左回り、0.1刻み / Previous item, every 0.1frame)|
 |<kbd>V</kbd>|Volume (右回り / Next item)|
 |<kbd>Shift</kbd>+<kbd>V</kbd>|Volume (左回り / Previous item)|
-|<kbd>I</kbd>|譜面詳細データ開閉 (速度グラフ、密度グラフ、ツール値)<br>View charts detail data (speed graph, density graph and difficulty calculated value)|
+|<kbd>I</kbd>|譜面詳細データ開閉 (密度グラフ、速度グラフ、ツール値)<br>View charts detail data (chart density graph, velocity change graph and difficulty calculated value)|
 |<kbd>1</kbd> or <kbd>Num1</kbd>|譜面密度グラフ(Density)を表示<br>View chart density graph|
 |<kbd>2</kbd> or <kbd>Num2</kbd>|速度変化グラフ(Velocity)を表示<br>View velocity change graph|
 |<kbd>3</kbd> or <kbd>Num3</kbd>|譜面レベル、矢印数情報(DifLevel)を表示<br>View difficulty calculated value|
-|<kbd>Q</kbd>|譜面詳細データ切替 (速度 -> 密度 -> ツール値 -> 画面非表示)<br>Next charts detail data (Speed graph -> Density graph -> Difficulty calculated value -> screen non-display)|
+|<kbd>Q</kbd>|譜面詳細データ切替 (密度 -> 速度 -> ツール値 -> 画面非表示)<br>Next charts detail data (Chart density graph -> Velocity change graph -> Difficulty calculated value -> screen non-display)|
 |<kbd>P</kbd>|譜面詳細データ出力<br>Output charts detail data|
 |<kbd>Z</kbd>|セーブ有無切替<br>Switch with or without save|
 |<kbd>Escape</kbd>|前の画面へ(もしくは<kbd>Shift</kbd>+<kbd>Tab</kbd>)<br>Go to the previous screen (can also use <kbd>Shift</kbd>+<kbd>Tab</kbd>)|
