@@ -78,11 +78,11 @@
 |<kbd>↓</kbd>|次の譜面へ<br>Next chart|
 |<kbd>R</kbd>|譜面ランダム選択<br>Select chart randomly|
 |<kbd>Enter</kbd> or <kbd>NumEnter</kbd>|譜面セレクターを閉じる<br>Close the charts list|
-|<kbd>I</kbd>|譜面詳細データ開閉 (速度グラフ、密度グラフ、ツール値)<br>View charts detail data (speed graph, density graph and difficulty calculated value)|
+|<kbd>I</kbd>|譜面詳細データ開閉 (密度グラフ、速度グラフ、ツール値)<br>View charts detail data (chart density graph, velocity change graph and difficulty calculated value)|
 |<kbd>1</kbd> or <kbd>Num1</kbd>|譜面密度グラフ(Density)を表示<br>View chart density graph|
 |<kbd>2</kbd> or <kbd>Num2</kbd>|速度変化グラフ(Velocity)を表示<br>View velocity change graph|
 |<kbd>3</kbd> or <kbd>Num3</kbd>|譜面レベル、矢印数情報(DifLevel)を表示<br>View difficulty calculated value|
-|<kbd>Q</kbd>|譜面詳細データ切替 (速度 -> 密度 -> ツール値 -> 画面非表示)<br>Next charts detail data (Speed graph -> Density graph -> Difficulty calculated value -> screen non-display)|
+|<kbd>Q</kbd>|譜面詳細データ切替 (密度 -> 速度 -> ツール値 -> 画面非表示)<br>Next charts detail data (Chart density graph -> Velocity change graph -> Difficulty calculated value -> screen non-display)|
 |<kbd>P</kbd>|譜面詳細データ出力<br>Output charts detail data|
 |<kbd>Escape</kbd>|前の画面へ(もしくは<kbd>Shift</kbd>+<kbd>Tab</kbd>)<br>Go to the previous screen (can also use <kbd>Shift</kbd>+<kbd>Tab</kbd>)|
 |<kbd>Space</kbd>|キーコンフィグ画面へ<br>Go to the key config screen|
