@@ -13,8 +13,8 @@
 |<kbd>Enter</kbd> or <kbd>NumEnter</kbd>|次の画面へ<br>Transition to the next screen|
 
 ## Settings / 設定画面
-<img src="https://user-images.githubusercontent.com/44026291/226867988-1f4af0e8-f4b6-4c18-a470-8a53be9d8c2a.png" width="70%">
-<img src="https://user-images.githubusercontent.com/44026291/226868190-969b750c-762b-4ff0-a253-4ff4439cc0f8.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/226868377-abdbd21b-ee2a-4002-b7b6-837fc52c129d.png" width="45%">
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/6495b8cf-5c55-4e75-98ce-c3e5106ce6c5" width="70%">
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/f685887a-e020-4783-8a09-2d7d586ccf3d" width="45%"><img src="https://github.com/cwtickle/danoniplus/assets/44026291/84f8551d-6968-4df1-8173-d05e7eaa4f1f" width="45%">
 
 |対応キー|操作|
 |----|----|
