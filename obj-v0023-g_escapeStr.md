@@ -39,6 +39,13 @@ const g_escapeStr = {
         [`left`, `frzLeft`], [`down`, `frzDown`], [`up`, `frzUp`], [`right`, `frzRight`],
         [`space`, `frzSpace`], [`iyo`, `frzIyo`], [`gor`, `frzGor`], [`oni`, `foni`],
     ],
+    keyCtrlName: [
+        [`ShiftLeft`, `Shift`], [`ControlLeft`, `Control`], [`AltLeft`, `Alt`],
+        [`Digit`, `D`], [`Numpad`, `N`], [`Semicolon`, `;`],
+        [`Multiply`, `*`], [`Add`, `+`], [`Subtract`, `-`], [`Decimal`, `.`], [`Divide`, `Div`],
+        [`Quote`, `Ja-Colon`], [`BracketLeft`, `Ja-@`], [`BracketRight`, `Ja-[`],
+        [`Backslash`, `Ja-]`], [`Equal`, `Ja-^`],
+    ],
 };
 ```
 
