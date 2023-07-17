@@ -3,9 +3,9 @@
 
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [タイトル曲名文字(デフォルトデザイン)のエフェクト](dos_header#-タイトル曲名文字デフォルトデザインのエフェクト)
 
-| [<- titlefont](dos-h0031-titlefont) | **titlegrd / titlearrowgrd** | [titlepos ->](dos-h0033-titlepos) |
+| [<- titleFont](dos-h0031-titlefont) | **titlegrd / titleArrowgrd** | [titlePos ->](dos-h0033-titlepos) |
 
-## titlegrd / titlearrowgrd
+## titlegrd / titleArrowgrd (titlearrowgrd)
 - タイトル文字、背景矢印のグラデーション設定
 
 ### 使い方
@@ -47,20 +47,21 @@ customTitleUseがfalseに設定されているとき、この値は無視され�
 ### 関連項目
 - [**musicTitle**](dos-h0001-musicTitle) [:pencil:](dos-h0001-musicTitle/_edit) 楽曲／楽曲クレジット
 - [defaultColorgrd](dos-h0061-defaultColorgrd) [:pencil:](dos-h0061-defaultColorgrd/_edit) 自動グラデーション設定
-- [**titlesize**](dos-h0030-titlesize) [:pencil:](dos-h0030-titlesize/_edit) 文字サイズ
-- [**titlefont**](dos-h0031-titlefont) [:pencil:](dos-h0031-titlefont/_edit) フォント
-- [titlepos](dos-h0033-titlepos) [:pencil:](dos-h0033-titlepos/_edit) X, Y座標位置
-- [**titlelineheight**](dos-h0034-titlelineheight) [:pencil:](dos-h0034-titlelineheight/_edit) 複数行の際の行間
-- [titleanimation](dos-h0077-titleanimation) [:pencil:](dos-h0077-titleanimation/_edit) アニメーション設定
+- [**titleSize**](dos-h0030-titlesize) [:pencil:](dos-h0030-titlesize/_edit) 文字サイズ
+- [**titleFont**](dos-h0031-titlefont) [:pencil:](dos-h0031-titlefont/_edit) フォント
+- [titlePos](dos-h0033-titlepos) [:pencil:](dos-h0033-titlepos/_edit) X, Y座標位置
+- [**titleLineHeight**](dos-h0034-titlelineheight) [:pencil:](dos-h0034-titlelineheight/_edit) 複数行の際の行間
+- [titleAnimation](dos-h0077-titleanimation) [:pencil:](dos-h0077-titleanimation/_edit) アニメーション設定
 - [グラデーション仕様](dos-c0001-gradation) [:pencil:](dos-c0001-gradation/_edit)
 
 ### 更新履歴
 
 |Version|変更内容|
 |----|----|
+|[v32.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.7.0)|・キャメル表記での指定に対応|
 |[v19.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.2.0)|・titlearrowgrdについてRGBAのカラーコードに対応|
 |[v12.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v12.0.0)|・グラデーション記述に対応|
 |[v5.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v5.1.0)|・曲名表示の2行対応。<br>　"$"区切りでそれぞれのグラデーションを指定できるように変更|
 |[v3.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.2.0)|・初回実装|
 
-| [<- titlefont](dos-h0031-titlefont) | **titlegrd / titlearrowgrd** | [titlepos ->](dos-h0033-titlepos) |
+| [<- titleFont](dos-h0031-titlefont) | **titlegrd / titleArrowgrd** | [titlePos ->](dos-h0033-titlepos) |

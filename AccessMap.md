@@ -65,7 +65,7 @@
 |(判定関連)|[frzStartjdgUse](dos-h0037-frzStartjdgUse) (フリーズアロー開始判定ON) /<br>[frzAttempt](dos-h0038-frzAttempt) (フリーズアローを離したときの許容フレーム数)|
 |(画面表示)|[readyDelayFrame](dos-h0052-readyDelayFrame) / [readyAnimationFrame](dos-h0073-readyAnimationFrame) / [readyAnimationName](dos-h0074-readyAnimationName) / <br>[readyColor](dos-h0075-readyColor) / [readyHtml](dos-h0080-readyHtml) (プレイ開始時文字の各種設定) / <br>[finishView](dos-h0023-finishView) (フルコンボ演出OFF)|
 |[タイトル・<br>結果画面の設定](dos_header#%EF%B8%8F-タイトル結果画面の初期設定)|[commentVal / commentValJa / commentValEn](dos-h0066-commentVal) (制作者コメント) /<br>[commentExternal](dos-h0068-commentExternal) (コメントを作品本体の外部に配置) /<br>[resultDelayFrame](dos-h0076-resultDelayFrame) (CLEARED/FAILEDが表示されるまでの遅延フレーム数) / <br>[resultFormat](dos-h0072-resultFormat) (リザルトテキストのフォーマット)|
-|[タイトル文字の<br>設定](dos_header#-タイトル曲名文字デフォルトデザインのエフェクト)|[titlesize](dos-h0030-titlesize) (文字サイズ) / [titlefont](dos-h0031-titlefont) (フォント) /<br> [titlegrd / titlearrowgrd](dos-h0032-titlegrd) (グラデーション) / [titlepos](dos-h0033-titlepos) (文字位置調整) / <br>[titleanimation](dos-h0077-titleanimation) (アニメーション設定)|
+|[タイトル文字の<br>設定](dos_header#-タイトル曲名文字デフォルトデザインのエフェクト)|[titleSize](dos-h0030-titlesize) (文字サイズ) / [titleFont](dos-h0031-titlefont) (フォント) /<br> [titlegrd / titleArrowgrd](dos-h0032-titlegrd) (グラデーション) / [titlePos](dos-h0033-titlepos) (文字位置調整) / <br>[titleAnimation](dos-h0077-titleanimation) (アニメーション設定)|
 |[クレジット](dos_header#-クレジット関連)|[tuning](dos-h0017-tuning) (制作者情報) / [makerView](dos-h0050-makerView) (譜面別の制作者表示) / <br>[hashTag](dos-h0018-hashTag) (ハッシュタグ) / [releaseDate](dos-h0036-releaseDate) (更新日)|
 
 ### 自分でカスタムキーを作成したい

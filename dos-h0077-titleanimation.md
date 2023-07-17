@@ -3,9 +3,9 @@
 
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [タイトル曲名文字(デフォルトデザイン)のエフェクト](dos_header#-タイトル曲名文字デフォルトデザインのエフェクト)
 
-| [<- titlelineheight](dos-h0034-titlelineheight) | **titleanimation** | [titleanimationclass ->](dos-h0079-titleanimationclass) |
+| [<- titleLineHeight](dos-h0034-titlelineheight) | **titleAnimation** | [titleAnimationclass ->](dos-h0079-titleanimationclass) |
 
-## titleanimation
+## titleAnimation (titleanimation)
 - タイトル文字のアニメーション設定
 
 ### 使い方
@@ -27,15 +27,16 @@
 
 ### 関連項目
 - [customTitleAnimationUse](dos-h0078-customTitleAnimationUse) [:pencil:](dos-h0078-customTitleAnimationUse/_edit) タイトル文字のアニメーション有無設定
-- [titlegrd / titlearrowgrd](dos-h0032-titlegrd) [:pencil:](dos-h0032-titlegrd/_edit) グラデーション
-- [titleanimationclass](dos-h0079-titleanimationclass) [:pencil:](dos-h0079-titleanimation/_edit) タイトル文字のアニメーションクラス設定
+- [titlegrd / titleArrowgrd](dos-h0032-titlegrd) [:pencil:](dos-h0032-titlegrd/_edit) グラデーション
+- [titleAnimationclass](dos-h0079-titleanimationclass) [:pencil:](dos-h0079-titleanimationclass/_edit) タイトル文字のアニメーションクラス設定
 
 
 ### 更新履歴
 
 |Version|変更内容|
 |----|----|
+|[v32.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.7.0)|・キャメル表記での指定に対応|
 |[v18.9.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.9.0)|・4番目の要素（アニメーション方法）を追加|
 |[v18.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.5.0)|・初回実装|
 
-| [<- titlelineheight](dos-h0034-titlelineheight) | **titleanimation** | [titleanimationclass ->](dos-h0079-titleanimationclass) |
+| [<- titleLineHeight](dos-h0034-titlelineheight) | **titleAnimation** | [titleAnimationclass ->](dos-h0079-titleanimationclass) |

@@ -3,9 +3,9 @@
 
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [カスタムデータの取込](dos_header#-カスタムデータの取込)
 
-| [<- customjs](dos-h0019-customjs) | **customcss** | [preloadImages ->](dos-h0021-preloadImages) |
+| [<- customJs](dos-h0019-customjs) | **customCss** | [preloadImages ->](dos-h0021-preloadImages) |
 
-## customcss
+## customCss (customcss)
 - カスタムcssファイルの指定
 - 共通設定 ⇒ [g_presetObj.customCss](dos-s0002-customFile#デフォルトカスタムcss-g_presetobjcustomcss)
 
@@ -16,7 +16,7 @@
 ```
 ### 説明
 既存のcssファイルとは別に読み込むcssファイルを指定します。  
-指定の仕方は「customjs」と同じです。  
+指定の仕方は「customJs」と同じです。  
 デフォルトは「css」フォルダの中のcssファイルを参照します。  
 他の譜面ヘッダーと同様、相対パスや同一パス指定(..)に対応しています。
 
@@ -35,7 +35,7 @@ g_presetObj.customCss = `init.css`;
 ```
 
 ### 関連項目
-- [**customjs**](dos-h0019-customjs) [:pencil:](dos-h0019-customjs/_edit) カスタムjsファイルの指定
+- [**customJs**](dos-h0019-customjs) [:pencil:](dos-h0019-customjs/_edit) カスタムjsファイルの指定
 - [共通設定ファイル](dos_setting) &gt; [カスタムファイル設定](dos-s0002-customFile)
 
 ### 更新履歴
@@ -45,4 +45,4 @@ g_presetObj.customCss = `init.css`;
 |[v27.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.1.0)|・共通設定ファイルで指定した内容を略記指定できる機能を実装|
 |[v25.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.3.0)|・初回実装|
 
-| [<- customjs](dos-h0019-customjs) | **customcss** | [preloadImages ->](dos-h0021-preloadImages) |
+| [<- customJs](dos-h0019-customjs) | **customCss** | [preloadImages ->](dos-h0021-preloadImages) |

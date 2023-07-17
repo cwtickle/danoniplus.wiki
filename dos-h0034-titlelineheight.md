@@ -3,9 +3,9 @@
 
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [タイトル曲名文字(デフォルトデザイン)のエフェクト](dos_header#-タイトル曲名文字デフォルトデザインのエフェクト)
 
-| [<- titlepos](dos-h0033-titlepos) | **titlelineheight** | [titleanimation ->](dos-h0077-titleanimation) |
+| [<- titlePos](dos-h0033-titlepos) | **titleLineHeight** | [titleAnimation ->](dos-h0077-titleanimation) |
 
-## titlelineheight
+## titleLineHeight (titlelineheight)
 - タイトル文字の複数行の際の行間サイズ
 
 ### 使い方
@@ -27,15 +27,16 @@ customTitleUseがfalseに設定されているとき、この値は無視され�
 ![dos-h0030-01.png](./wiki/dos-h0030-01.png)
 
 ### 関連項目
-- [**titlesize**](dos-h0030-titlesize) [:pencil:](dos-h0030-titlesize/_edit) 文字サイズ
-- [**titlefont**](dos-h0031-titlefont) [:pencil:](dos-h0031-titlefont/_edit) フォント
-- [titlepos](dos-h0033-titlepos) [:pencil:](dos-h0033-titlepos/_edit) X, Y座標位置
+- [**titleSize**](dos-h0030-titlesize) [:pencil:](dos-h0030-titlesize/_edit) 文字サイズ
+- [**titleFont**](dos-h0031-titlefont) [:pencil:](dos-h0031-titlefont/_edit) フォント
+- [titlePos](dos-h0033-titlepos) [:pencil:](dos-h0033-titlepos/_edit) X, Y座標位置
 
 ### 更新履歴
 
 |Version|変更内容|
 |----|----|
+|[v32.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.7.0)|・キャメル表記での指定に対応|
 |[v29.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.0)|・言語別の設定に対応|
 |[v3.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.2.0)|・初回実装|
 
-| [<- titlepos](dos-h0033-titlepos) | **titlelineheight** | [titleanimation ->](dos-h0077-titleanimation) |
+| [<- titlePos](dos-h0033-titlepos) | **titleLineHeight** | [titleAnimation ->](dos-h0077-titleanimation) |

@@ -4,7 +4,7 @@
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [デフォルトデザインの利用有無
 ](dos_header#-デフォルトデザインの利用有無)
 
-| [<- customBackMainUse](dos-h0028-customBackMainUse) | **customReadyUse** || [titlesize ->](dos-h0030-titlesize) |
+| [<- customBackMainUse](dos-h0028-customBackMainUse) | **customReadyUse** || [titleSize ->](dos-h0030-titlesize) |
 
 ## customReadyUse
 - プレイ開始時演出の利用有無
@@ -33,4 +33,4 @@
 |[v3.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.6.0)|・デフォルト値変更 (true -> false)|
 |[v2.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v2.1.0)|・初回実装|
 
-| [<- customBackMainUse](dos-h0028-customBackMainUse) | **customReadyUse** || [titlesize ->](dos-h0030-titlesize) |
+| [<- customBackMainUse](dos-h0028-customBackMainUse) | **customReadyUse** || [titleSize ->](dos-h0030-titlesize) |

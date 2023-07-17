@@ -5,7 +5,7 @@
 - タイトル画面で背景・マスクモーションを使っている場合、下記の方法でスキップボタンを作成できます。
 
 ## 使い方
-- customjsを利用します。
+- customJsを利用します。
 ```javascript
 function customTitleEnterFrame2() {
         // スキップ開始元

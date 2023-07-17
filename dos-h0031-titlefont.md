@@ -3,9 +3,9 @@
 
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [タイトル曲名文字(デフォルトデザイン)のエフェクト](dos_header#-タイトル曲名文字デフォルトデザインのエフェクト)
 
-| [<- titlesize](dos-h0030-titlesize) | **titlefont** | [titlegrd ->](dos-h0032-titlegrd) |
+| [<- titleSize](dos-h0030-titlesize) | **titleFont** | [titlegrd ->](dos-h0032-titlegrd) |
 
-## titlefont
+## titleFont (titlefont)
 - タイトル文字のフォント設定
 
 ### 使い方
@@ -36,15 +36,16 @@ ver17.3.0より、$区切りで2行目限定のフォントが指定できるよ
 - [**customFont**](dos-h0020-customFont) [:pencil:](dos-h0020-customFont/_edit) 画面全般のフォント
 - [**titlesize**](dos-h0030-titlesize) [:pencil:](dos-h0030-titlesize/_edit) 文字サイズ
 - [titlegrd](dos-h0032-titlegrd) [:pencil:](dos-h0032-titlegrd/_edit) グラデーション
-- [titlepos](dos-h0033-titlepos) [:pencil:](dos-h0033-titlepos/_edit) X, Y座標位置
-- [**titlelineheight**](dos-h0034-titlelineheight) [:pencil:](dos-h0034-titlelineheight/_edit) 複数行の際の行間
+- [titlePos](dos-h0033-titlepos) [:pencil:](dos-h0033-titlepos/_edit) X, Y座標位置
+- [**titleLineHeight**](dos-h0034-titlelineheight) [:pencil:](dos-h0034-titlelineheight/_edit) 複数行の際の行間
 
 ### 更新履歴
 
 |Version|変更内容|
 |----|----|
+|[v32.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.7.0)|・キャメル表記での指定に対応|
 |[v29.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.0)|・言語別の設定に対応|
 |[v17.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v17.3.0)|・2行目のフォント設定を追加|
 |[v2.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v2.1.0)|・初回実装|
 
-| [<- titlesize](dos-h0030-titlesize) | **titlefont** | [titlegrd ->](dos-h0032-titlegrd) |
+| [<- titleSize](dos-h0030-titlesize) | **titleFont** | [titlegrd ->](dos-h0032-titlegrd) |

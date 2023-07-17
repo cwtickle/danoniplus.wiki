@@ -30,7 +30,7 @@ g_presetObj.resultVals = {
 };
 ```
 
-- customjs上の定義
+- customJs上の定義
 ```javascript
 g_resultObj.exScores = 300;  // [exScore]は`300`に置き換えられる
 ```

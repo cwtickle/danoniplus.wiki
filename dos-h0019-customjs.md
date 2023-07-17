@@ -3,9 +3,9 @@
 
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [カスタムデータの取込](dos_header#-カスタムデータの取込)
 
-| [<- resultFormat](dos-h0072-resultFormat) || **customjs** | [customcss ->](dos-h0086-customcss) |
+| [<- resultFormat](dos-h0072-resultFormat) || **customJs** | [customCss ->](dos-h0086-customcss) |
 
-## customjs
+## customJs (customjs)
 - カスタムjsファイルの指定
 - 共通設定 ⇒ [g_presetObj.customJs](dos-s0002-customFile#デフォルトカスタムjs-g_presetobjcustomjs)
 
@@ -40,7 +40,7 @@ g_presetObj.customJs = `init.js,initX.js`;
 - [maskresultButton](dos-h0044-maskresultButton) [:pencil:](dos-h0044-maskresultButton/_edit) リザルト画面上のボタン群の有効/無効設定
 - [**skinType**](dos-h0054-skinType) [:pencil:](dos-h0054-skinType/_edit) スキン設定
 - [**settingType**](dos-h0056-settingType) [:pencil:](dos-h0056-settingType/_edit) 共通設定名
-- [customcss](dos-h0086-customcss) [:pencil:](dos-h0086-customcss/_edit) カスタムcssファイルの指定
+- [customCss](dos-h0086-customcss) [:pencil:](dos-h0086-customcss/_edit) カスタムcssファイルの指定
 - [共通設定ファイル](dos_setting) &gt; [カスタムファイル設定](dos-s0002-customFile)
 
 ### 更新履歴
@@ -53,4 +53,4 @@ g_presetObj.customJs = `init.js,initX.js`;
 |[v10.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v10.0.0)|・`(..)`を先頭に指定することで作品ページと同じフォルダを参照するように変更|
 |[v1.0.0<br>(v0.40.0)](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|・初回実装|
 
-| [<- resultFormat](dos-h0072-resultFormat) || **customjs** | [customcss ->](dos-h0086-customcss) |
+| [<- resultFormat](dos-h0072-resultFormat) || **customJs** | [customCss ->](dos-h0086-customcss) |

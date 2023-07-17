@@ -24,7 +24,7 @@
 |none||フルコンボ演出なし|
 
 ### 関連項目
-- [**customjs**](dos-h0019-customjs) [:pencil:](dos-h0019-customjs/_edit) カスタムjsファイルの指定
+- [**customJs**](dos-h0019-customjs) [:pencil:](dos-h0019-customjs/_edit) カスタムjsファイルの指定
 
 ### 更新履歴
 

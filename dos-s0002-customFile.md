@@ -15,7 +15,7 @@ g_presetObj.skinType = `light`;
 ```
 
 ### デフォルトカスタムJs (g_presetObj.customJs)
-⇒ 指定があった場合に優先される譜面ヘッダー：[customjs](dos-h0019-customjs)
+⇒ 指定があった場合に優先される譜面ヘッダー：[customJs](dos-h0019-customjs)
 - デフォルトのカスタムJsをカンマ区切りで複数設定できます。譜面ヘッダーが指定された場合は上書きされます。  
 カレントディレクトリ指定などの方法は譜面ヘッダーと同じです。
 ```javascript
@@ -23,7 +23,7 @@ g_presetObj.customJs = `mainCustom.js,groupCustom.js`;
 ```
 
 ### デフォルトカスタムCss (g_presetObj.customCss)
-⇒ 指定があった場合に優先される譜面ヘッダー：[customcss](dos-h0086-customcss)
+⇒ 指定があった場合に優先される譜面ヘッダー：[customCss](dos-h0086-customcss)
 - デフォルトのカスタムCssをカンマ区切りで複数設定できます。譜面ヘッダーが指定された場合は上書きされます。  
 カレントディレクトリ指定などの方法は譜面ヘッダーと同じです。
 ```javascript
@@ -33,7 +33,7 @@ g_presetObj.customCss = `danoni_custom.css`;
 ### 背景・マスクモーションで使う画像パスの基準フォルダ設定 (g_presetObj.syncBackPath)
 ⇒ 指定があった場合に優先される譜面ヘッダー：[syncBackPath](dos-h0087-syncBackPath)
 - 背景／マスクモーションで使用する画像パスの指定方法を  
-customjsやskinTypeのようなカレントディレクトリ指定に合わせる設定です。`true`で有効化します。
+customJsやskinTypeのようなカレントディレクトリ指定に合わせる設定です。`true`で有効化します。
 
 ```javascript
 g_presetObj.syncBackPath = true;

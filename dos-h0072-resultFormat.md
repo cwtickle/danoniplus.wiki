@@ -3,7 +3,7 @@
 
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [タイトル・結果画面の初期設定](dos_header#%EF%B8%8F-タイトル結果画面の初期設定)
 
-| [<- resultMotionSet](dos-h0048-resultMotionSet) | **resultFormat** || [customjs ->](dos-h0019-customjs) |
+| [<- resultMotionSet](dos-h0048-resultMotionSet) | **resultFormat** || [customJs ->](dos-h0019-customjs) |
 
 ## resultFormat
 - リザルトデータのフォーマット設定
@@ -48,4 +48,4 @@
 |----|----|
 |[v16.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v16.2.1)|・初回実装|
 
-| [<- resultMotionSet](dos-h0048-resultMotionSet) | **resultFormat** || [customjs ->](dos-h0019-customjs) |
+| [<- resultMotionSet](dos-h0048-resultMotionSet) | **resultFormat** || [customJs ->](dos-h0019-customjs) |

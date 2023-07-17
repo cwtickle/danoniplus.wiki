@@ -15,7 +15,7 @@
 |customTitleAnimationUse=false|
 ```
 ### 説明
-タイトル文字のアニメーション用譜面ヘッダー`titleanimation`, `titleanimationclass`を  
+タイトル文字のアニメーション用譜面ヘッダー`titleAnimation`, `titleAnimationclass`を  
 利用するかどうかを設定します。  
 
 |値|既定|内容|
@@ -24,13 +24,14 @@
 |true||個別設定（直接CSSにて指定）|
 
 ### 関連項目
-- [titleanimation](dos-h0077-titleanimation) [:pencil:](dos-h0077-titleanimation/_edit) タイトル文字のアニメーション設定
-- [titleanimationclass](dos-h0079-titleanimationclass) [:pencil:](dos-h0079-titleanimation/_edit) タイトル文字のアニメーションクラス設定
+- [titleAnimation](dos-h0077-titleanimation) [:pencil:](dos-h0077-titleanimation/_edit) タイトル文字のアニメーション設定
+- [titleAnimationclass](dos-h0079-titleanimationclass) [:pencil:](dos-h0079-titleanimationclass/_edit) タイトル文字のアニメーションクラス設定
 
 ### 更新履歴
 
 |Version|変更内容|
 |----|----|
+|[v32.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.7.0)|・キャメル表記での指定に対応|
 |[v18.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.5.0)|・初回実装|
 
 | [<- customTitleArrowUse](dos-h0026-customTitleArrowUse) | **customTitleAnimationUse** | [customBackUse ->](dos-h0027-customBackUse) |

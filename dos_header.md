@@ -31,7 +31,7 @@ ParaFla版をベースとしているため、ほとんどの項目はそのま�
 - [minSpeed](dos-h0015-minSpeed) [:pencil:](dos-h0015-minSpeed/_edit) 設定できる最低速度
 - [maxSpeed](dos-h0016-maxSpeed) [:pencil:](dos-h0016-maxSpeed/_edit) 設定できる最高速度
 - [difSelectorUse](dos-h0051-difSelectorUse) [:pencil:](dos-h0051-difSelectorUse/_edit) 譜面選択セレクターの利用有無
-- [scoreDetailUse](dos-h0060-scoreDetailUse) [:pencil:](dos-h0060-scoreDetailUse/_edit) 譜面明細表示の利用有無
+- [scoreDetailUse (chartDetailUse)](dos-h0060-scoreDetailUse) (🌎) [:pencil:](dos-h0060-scoreDetailUse/_edit) 譜面明細表示の利用有無
 - [**settingUse**](dos-h0035-settingUse) ([🔧](dos-s0006-settingUse#オプション有効化設定-g_presetobjsettinguse)) [:pencil:](dos-h0035-settingUse/_edit) 設定項目の利用有無
    - motionUse, scrollUse, shuffleUse, ... etc
 - [displayUse](dos-h0057-displayUse) ([🔧](dos-s0006-settingUse#オプション有効化設定-g_presetobjsettinguse)) [:pencil:](dos-h0057-displayUse/_edit) Display項目の利用有無, 初期値設定
@@ -95,8 +95,8 @@ ParaFla版をベースとしているため、ほとんどの項目はそのま�
 - [**resultFormat**](dos-h0072-resultFormat) ([🔧](dos-s0008-resultVals#リザルトデータのフォーマット設定-g_presetobjresultformat)) [:pencil:](dos-h0072-resultFormat/_edit) リザルトデータのフォーマット設定
 
 ## 🏙 カスタムデータの取込
-- [**customjs**](dos-h0019-customjs) ([🔧](dos-s0002-customFile#デフォルトカスタムjs-g_presetobjcustomjs)) [:pencil:](dos-h0019-customjs/_edit) カスタムjsファイルの指定
-- [customcss](dos-h0086-customcss) ([🔧](dos-s0002-customFile#デフォルトカスタムcss-g_presetobjcustomcss)) [:pencil:](dos-h0086-customcss/_edit) カスタムcssファイルの指定
+- [**customJs**](dos-h0019-customjs) (🌎) ([🔧](dos-s0002-customFile#デフォルトカスタムjs-g_presetobjcustomjs)) [:pencil:](dos-h0019-customjs/_edit) カスタムjsファイルの指定
+- [customCss](dos-h0086-customcss) (🌎) ([🔧](dos-s0002-customFile#デフォルトカスタムcss-g_presetobjcustomcss)) [:pencil:](dos-h0086-customcss/_edit) カスタムcssファイルの指定
 - [**preloadImages**](dos-h0021-preloadImages) [:pencil:](dos-h0021-preloadImages/_edit) 画像ファイルの事前読み込み設定
 - [**autoPreload**](dos-h0055-autoPreload) [:pencil:](dos-h0055-autoPreload/_edit) 画像ファイルの自動読み込み設定
 - [**skinType**](dos-h0054-skinType) ([🔧](dos-s0002-customFile#デフォルトスキン-g_presetobjskintype)) [:pencil:](dos-h0054-skinType/_edit) スキン設定
@@ -114,13 +114,13 @@ ParaFla版をベースとしているため、ほとんどの項目はそのま�
 - [customReadyUse](dos-h0029-customReadyUse) ([🔧](dos-s0005-defaultDesign#デフォルトデザインの使用有無設定-g_presetobjcustomdesignuse)) [:pencil:](dos-h0029-customReadyUse/_edit) プレイ開始時演出
 
 ## 🌟 タイトル曲名文字(デフォルトデザイン)のエフェクト
-- [**titlesize**](dos-h0030-titlesize) (🌎) [:pencil:](dos-h0030-titlesize/_edit) 文字サイズ
-- [**titlefont**](dos-h0031-titlefont) (🌎) [:pencil:](dos-h0031-titlefont/_edit) フォント
-- [titlegrd / titlearrowgrd](dos-h0032-titlegrd) [:pencil:](dos-h0032-titlegrd/_edit) グラデーション
-- [titlepos](dos-h0033-titlepos) (🌎) [:pencil:](dos-h0033-titlepos/_edit) X, Y座標位置
-- [**titlelineheight**](dos-h0034-titlelineheight) (🌎) [:pencil:](dos-h0034-titlelineheight/_edit) 複数行の際の行間
-- [**titleanimation**](dos-h0077-titleanimation) [:pencil:](dos-h0077-titleanimation/_edit) アニメーション設定
-- [titleanimationclass](dos-h0079-titleanimationclass) [:pencil:](dos-h0079-titleanimation/_edit) アニメーションクラス設定
+- [**titleSize**](dos-h0030-titlesize) (🌎) [:pencil:](dos-h0030-titlesize/_edit) 文字サイズ
+- [**titleFont**](dos-h0031-titlefont) (🌎) [:pencil:](dos-h0031-titlefont/_edit) フォント
+- [titlegrd / titleArrowgrd](dos-h0032-titlegrd) (🌎) [:pencil:](dos-h0032-titlegrd/_edit) グラデーション
+- [titlePos](dos-h0033-titlepos) (🌎) [:pencil:](dos-h0033-titlepos/_edit) X, Y座標位置
+- [**titleLineHeight**](dos-h0034-titlelineheight) (🌎) [:pencil:](dos-h0034-titlelineheight/_edit) 複数行の際の行間
+- [**titleAnimation**](dos-h0077-titleanimation) (🌎) [:pencil:](dos-h0077-titleanimation/_edit) アニメーション設定
+- [titleAnimationclass](dos-h0079-titleanimationclass) (🌎) [:pencil:](dos-h0079-titleanimation/_edit) アニメーションクラス設定
 
 ## 📋 クレジット関連、共通設定
 - [**autoSpread**](dos-h0089-autoSpread) ([🔧](dos-s0001-makerInfo#自動横幅拡張設定-g_presetobjautospread)) [:pencil:](dos-h0089-autoSpread/_edit) 自動横幅拡張設定

@@ -15,7 +15,7 @@
 ```
 
 ### 説明
-背景・マスクモーションで指定する画像パスを、customjsやskinTypeで指定しているようなカレントディレクトリ指定にするかどうかを指定します。  
+背景・マスクモーションで指定する画像パスを、customJsやskinTypeで指定しているようなカレントディレクトリ指定にするかどうかを指定します。  
 指定すると、カレントディレクトリの基準が常に /danoniplus/js/ になるため、フォルダを移動してもdanoni_main.jsのパスを正しく設定しておけば背景・マスクモーションで指定する画像パスを見直す必要が無くなります。  
 自身の作品のパスを指定したい場合、カレント指定`(..)`が使えます。
 
@@ -36,7 +36,7 @@
 
 ### 関連項目
 - [共通設定ファイル仕様](dos_setting)
-- [**customjs**](dos-h0019-customjs) [:pencil:](dos-h0019-customjs/_edit) カスタムjsファイルの指定
+- [**customJs**](dos-h0019-customjs) [:pencil:](dos-h0019-customjs/_edit) カスタムjsファイルの指定
 - [**skinType**](dos-h0054-skinType) [:pencil:](dos-h0054-skinType/_edit) スキン設定
 
 ### 更新履歴

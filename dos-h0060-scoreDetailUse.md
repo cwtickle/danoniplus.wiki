@@ -5,7 +5,7 @@
 
 | [<- difSelectorUse](dos-h0051-difSelectorUse) | **scoreDetailUse** | [settingUse ->](dos-h0035-settingUse) |
 
-## scoreDetailUse
+## scoreDetailUse (chartDetailUse)
 - 譜面明細表示の利用有無の設定
 
 ### 使い方
@@ -35,6 +35,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v32.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.7.0)|・"chartDetailUse"での指定に対応（利用方法は同じ）|
 |[v32.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.5.0)|・速度変化グラフ、譜面情報の設定名(Velocity, DifLevel)を追加|
 |[v32.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.2.0)|・譜面明細子画面別の表示／非表示設定を追加|
 |[v11.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v11.3.0)|・初回実装|

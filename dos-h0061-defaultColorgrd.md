@@ -16,7 +16,7 @@
 ### 説明
 譜面ヘッダー：setColor, frzColor 及び color_data, acolor_dataで指定するカラーコードについて、  
 単独のカラーコードを指定した場合に自動で線形グラデーションにするかどうかを設定します。  
-※titlegrd, titlearrowgrdは対象外です。
+※titlegrd, titleArrowgrdは対象外です。
 
 ver18.2.0より、自動グラデーションの中継色を設定できるようになりました。  
 ver21.2.0より、自動グラデーションの中継色の既定値が [backBright](dos-h0081-backBright) や 背景状況により変わるようになりました。  
