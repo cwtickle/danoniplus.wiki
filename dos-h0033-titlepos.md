@@ -3,7 +3,7 @@
 
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [タイトル曲名文字(デフォルトデザイン)のエフェクト](dos_header#-タイトル曲名文字デフォルトデザインのエフェクト)
 
-| [<- titleFont](dos-h0032-titlegrd) | **titlePos** | [titleLineHeight ->](dos-h0034-titlelineheight) |
+| [<- titlegrd / titleArrowgrd](dos-h0032-titlegrd) | **titlePos** | [titleLineHeight ->](dos-h0034-titlelineheight) |
 
 ## titlePos (titlepos)
 - タイトル文字のX, Y座標位置の設定
@@ -46,4 +46,4 @@ y座標についてはtitleLineHeightとの同時適用が可能です。
 |[v17.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v17.3.0)|・2行目の位置設定を追加|
 |[v3.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.2.0)|・初回実装|
 
-| [<- titleFont](dos-h0032-titlegrd) | **titlePos** | [titleLineHeight ->](dos-h0034-titlelineheight) |
+| [<- titlegrd / titleArrowgrd](dos-h0032-titlegrd) | **titlePos** | [titleLineHeight ->](dos-h0034-titlelineheight) |
