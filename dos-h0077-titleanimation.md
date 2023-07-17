@@ -25,6 +25,13 @@
 |3|0|アニメーション開始遅延フレーム数（既定：0フレーム）|
 |4|linear|アニメーション方法（既定：ease）|
 
+#### 言語別設定 (ver32.7.0以降)
+
+|通常設定|言語別設定(Ja)|言語別設定(En)|
+|----|----|----|
+|titleAnimation|titleAnimation**Ja**|titleAnimation**En**|
+|titleanimation|titleanimation**Ja**|titleanimation**En**|
+
 ### 関連項目
 - [customTitleAnimationUse](dos-h0078-customTitleAnimationUse) [:pencil:](dos-h0078-customTitleAnimationUse/_edit) タイトル文字のアニメーション有無設定
 - [titlegrd / titleArrowgrd](dos-h0032-titlegrd) [:pencil:](dos-h0032-titlegrd/_edit) グラデーション
@@ -35,7 +42,7 @@
 
 |Version|変更内容|
 |----|----|
-|[v32.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.7.0)|・キャメル表記での指定に対応|
+|[v32.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.7.0)|・キャメル表記での指定に対応<br>・言語別の設定に対応|
 |[v18.9.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.9.0)|・4番目の要素（アニメーション方法）を追加|
 |[v18.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.5.0)|・初回実装|
 

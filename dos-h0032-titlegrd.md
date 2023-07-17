@@ -41,6 +41,13 @@ ver12以降、[コロン(:)区切りによるグラデーション](dos-c0001-gr
 
 customTitleUseがfalseに設定されているとき、この値は無視されます。  
 
+#### 言語別設定 (ver32.7.0以降)
+
+|通常設定|言語別設定(Ja)|言語別設定(En)|
+|----|----|----|
+|titlegrd|titlegrd**Ja**|titlegrd**En**|
+|titleArrowgrd|titleArrowgrd**Ja**|titleArrowgrd**En**|
+
 ### タイトル曲名文字(デフォルトデザイン)の設定箇所について
 ![dos-h0030-01.png](./wiki/dos-h0030-01.png)
 
@@ -58,7 +65,7 @@ customTitleUseがfalseに設定されているとき、この値は無視され�
 
 |Version|変更内容|
 |----|----|
-|[v32.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.7.0)|・キャメル表記での指定に対応|
+|[v32.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.7.0)|・キャメル表記での指定に対応<br>・言語別の設定に対応|
 |[v19.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.2.0)|・titlearrowgrdについてRGBAのカラーコードに対応|
 |[v12.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v12.0.0)|・グラデーション記述に対応|
 |[v5.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v5.1.0)|・曲名表示の2行対応。<br>　"$"区切りでそれぞれのグラデーションを指定できるように変更|
