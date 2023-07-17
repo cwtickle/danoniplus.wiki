@@ -15,7 +15,7 @@
 |customTitleAnimationUse=false|
 ```
 ### 説明
-タイトル文字のアニメーション用譜面ヘッダー`titleAnimation`, `titleAnimationclass`を  
+タイトル文字のアニメーション用譜面ヘッダー`titleAnimation`, `titleAnimationClass`を  
 利用するかどうかを設定します。  
 
 |値|既定|内容|
@@ -25,7 +25,7 @@
 
 ### 関連項目
 - [titleAnimation](dos-h0077-titleanimation) [:pencil:](dos-h0077-titleanimation/_edit) タイトル文字のアニメーション設定
-- [titleAnimationclass](dos-h0079-titleanimationclass) [:pencil:](dos-h0079-titleanimationclass/_edit) タイトル文字のアニメーションクラス設定
+- [titleAnimationClass](dos-h0079-titleanimationclass) [:pencil:](dos-h0079-titleanimationclass/_edit) タイトル文字のアニメーションクラス設定
 
 ### 更新履歴
 

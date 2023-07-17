@@ -120,7 +120,7 @@ ParaFla版をベースとしているため、ほとんどの項目はそのま�
 - [titlePos](dos-h0033-titlepos) (🌎) [:pencil:](dos-h0033-titlepos/_edit) X, Y座標位置
 - [**titleLineHeight**](dos-h0034-titlelineheight) (🌎) [:pencil:](dos-h0034-titlelineheight/_edit) 複数行の際の行間
 - [**titleAnimation**](dos-h0077-titleanimation) (🌎) [:pencil:](dos-h0077-titleanimation/_edit) アニメーション設定
-- [titleAnimationclass](dos-h0079-titleanimationclass) (🌎) [:pencil:](dos-h0079-titleanimation/_edit) アニメーションクラス設定
+- [titleAnimationClass](dos-h0079-titleanimationclass) (🌎) [:pencil:](dos-h0079-titleanimationclass/_edit) アニメーションクラス設定
 
 ## 📋 クレジット関連、共通設定
 - [**autoSpread**](dos-h0089-autoSpread) ([🔧](dos-s0001-makerInfo#自動横幅拡張設定-g_presetobjautospread)) [:pencil:](dos-h0089-autoSpread/_edit) 自動横幅拡張設定
