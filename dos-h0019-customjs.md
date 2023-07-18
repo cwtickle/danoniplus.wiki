@@ -11,9 +11,9 @@
 
 ### 使い方
 ```
-|customjs=danoni_custom.js,danoni_custom-0190.js|
-|customjs=danoni_custom.js,(..)special.js|  // 2つ目は作品ページと同じフォルダを参照
-|customjs=*,special.js|  // 1つ目は g_presetObj.customJs で指定したファイルを適用
+|customJs=danoni_custom.js,danoni_custom-0190.js|
+|customJs=danoni_custom.js,(..)special.js|  // 2つ目は作品ページと同じフォルダを参照
+|customJs=*,special.js|  // 1つ目は g_presetObj.customJs で指定したファイルを適用
 ```
 ### 説明
 作品別の割り込み処理が行えるcustomのjsファイルを指定します。  
@@ -28,11 +28,11 @@ g_presetObj.customJs = `init.js,initX.js`;
 ```
 譜面ヘッダーで下記を指定した場合、
 ```
-|customjs=*,special.js|
+|customJs=*,special.js|
 ```
 次の定義と同じ意味になります。
 ```
-|customjs=init.js,initX.js,special.js|
+|customJs=init.js,initX.js,special.js|
 ```
 
 #### 言語別設定 (ver32.7.0以降)
