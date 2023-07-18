@@ -240,7 +240,7 @@ back_data, mask_dataはメイン画面用のため、譜面別にデータを持
 |[v9.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v9.1.0)|・背景／マスクモーションの適用順序設定を追加<br>（リザルトモーションと同様の設定）|
 |[v8.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v8.0.0)|・リザルトモーションの譜面別設定を実装|
 |[v7.9.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.9.0)|・クリア失敗時のリザルトモーション実装<br>・コメント行を実装|
-|[v7.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.7.0)|・表示の消去において深度「ALL」（全消去）を実装|
+|[v7.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.7.0)|・同一フレームの複数同時描画に対応<br>・表示の消去において深度「ALL」（全消去）を実装|
 |[v7.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.6.0)|・タイトル／リザルトモーションのループ・フレームジャンプを拡張|
 |[v6.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v6.3.0)|・タイトルモーション(masktitle_data), <br>　リザルトモーション(backresult_data, maskresult_data)を実装<br>・リバース用背景・マスクモーション(backRev_data, maskRev_data)の実装|
 |[v4.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v4.7.0)|・タイトルモーション(backtitle_data)に対して<br>　ループ・フレームジャンプを実装|
