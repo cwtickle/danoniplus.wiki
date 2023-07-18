@@ -99,6 +99,7 @@ Cross, Split 他についてはScrollが`---`以外が指定された場合（�
 ### 関連項目
 - [displayUse](dos-h0057-displayUse) [:pencil:](dos-h0035-displayUse/_edit) Display項目の利用有無
 - [wordAutoReverse](dos-h0069-wordAutoReverse) [:pencil:](dos-h0069-wordAutoReverse/_edit) Reverse時に歌詞表示を条件付きで反転させる設定
+- [bottomWordSet](dos-h0059-bottomWordSet) [:pencil:](dos-h0059-bottomWordSet/_edit) 下側の歌詞表示位置をステップゾーン位置に連動させる設定
 - [背景・マスクモーション (back_data, mask_data)](dos-e0004-animationData) [:pencil:](dos-e0004-animationData/_edit) 
 
 ### 更新履歴
@@ -112,6 +113,7 @@ Cross, Split 他についてはScrollが`---`以外が指定された場合（�
 |[v15.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.5.0)|・歌詞表示のフォントサイズ変更に対応|
 |[v15.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.3.0)|・Reverse時に条件付きで歌詞を上下逆の位置に表示するよう変更|
 |[v15.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.0)|・フレーム数、深度において数式記法に対応|
+|[v11.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v11.1.2)|・下側の歌詞表示位置をステップゾーン位置に追随させる設定を追加|
 |[v10.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v10.2.1)|・スクロール拡張設定用歌詞表示(wordAlt_data)の実装|
 |[v9.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v9.3.0)|・リバース用歌詞表示(wordRev_data)の実装|
 |[v7.9.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.9.0)|・コメント行を実装|
