@@ -115,7 +115,9 @@ Cross, Split 他についてはScrollが`---`以外が指定された場合（�
 |[v10.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v10.2.1)|・スクロール拡張設定用歌詞表示(wordAlt_data)の実装|
 |[v9.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v9.3.0)|・リバース用歌詞表示(wordRev_data)の実装|
 |[v7.9.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.9.0)|・コメント行を実装|
+|[v7.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.7.0)|・同一フレームの複数同時描画に対応|
 |[v5.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v5.6.0)|・セット毎改行区切りに限り、歌詞フェードイン・アウトするフレーム数を<br>指定できるように変更（歌詞変化の4番目の項目を追加）|
+|[v5.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v5.4.0)|・複数階層化に対応|
 |[v3.10.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.10.0)|・セット毎改行区切りに対応、改行区切り時は行末のカンマを任意に変更|
 |[v1.9.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.9.0)|・左揃え/中央揃え/右揃えの設定に対応<br>・歌詞表示種類を2から4へ拡大|
 |[v1.0.0<br>(v0.46.0)](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|初回実装|
