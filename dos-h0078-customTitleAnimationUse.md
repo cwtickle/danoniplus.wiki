@@ -27,18 +27,10 @@
 - [titleAnimation](dos-h0077-titleanimation) [:pencil:](dos-h0077-titleanimation/_edit) タイトル文字のアニメーション設定
 - [titleAnimationClass](dos-h0079-titleanimationclass) [:pencil:](dos-h0079-titleanimationclass/_edit) タイトル文字のアニメーションクラス設定
 
-#### 言語別設定 (ver32.7.0以降)
-
-|通常設定|言語別設定(Ja)|言語別設定(En)|
-|----|----|----|
-|titleAnimation|titleAnimation**Ja**|titleAnimation**En**|
-|titleanimation|titleanimation**Ja**|titleanimation**En**|
-
 ### 更新履歴
 
 |Version|変更内容|
 |----|----|
-|[v32.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.7.0)|・キャメル表記での指定に対応<br>・言語別の設定に対応|
 |[v18.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.5.0)|・初回実装|
 
 | [<- customTitleArrowUse](dos-h0026-customTitleArrowUse) | **customTitleAnimationUse** | [customBackUse ->](dos-h0027-customBackUse) |
