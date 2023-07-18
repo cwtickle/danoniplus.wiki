@@ -10,7 +10,7 @@
 
 ### 使い方
 ```
-|titlelineheight=50|
+|titleLineHeight=50|
 ```
 ### 説明
 デフォルトの曲名表示を使用した場合で曲名が2行になる場合、行間を指定します。  
@@ -21,6 +21,7 @@ customTitleUseがfalseに設定されているとき、この値は無視され�
 
 |通常設定|言語別設定(Ja)|言語別設定(En)|
 |----|----|----|
+|titleLineHeight|titleLineHeight**Ja**|titleLineHeight**En**|
 |titlelineheight|titlelineheight**Ja**|titlelineheight**En**|
 
 ### タイトル曲名文字(デフォルトデザイン)の設定箇所について

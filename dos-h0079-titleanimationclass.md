@@ -10,7 +10,7 @@
 
 ### 使い方
 ```
-|titleanimationclass=title|
+|titleAnimationClass=title|
 ```
 ### 説明
 タイトル文字のアニメーション等で指定するクラスを指定します。  

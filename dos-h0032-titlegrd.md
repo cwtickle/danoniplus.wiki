@@ -16,7 +16,7 @@
 |titlegrd=0xffff99,0xffffff|
 |titlegrd=180deg,#9999ff,#ffffff$180deg,#ffff66,#888888,#ff9999|
 |titlegrd=90deg:#ffff99:#ffffff|
-|titlearrowgrd=#ffff99:#ffffff@radial-gradient|
+|titleArrowgrd=#ffff99:#ffffff@radial-gradient|
 ```
 ### 説明
 
@@ -47,6 +47,7 @@ customTitleUseがfalseに設定されているとき、この値は無視され�
 |----|----|----|
 |titlegrd|titlegrd**Ja**|titlegrd**En**|
 |titleArrowgrd|titleArrowgrd**Ja**|titleArrowgrd**En**|
+|titlearrowgrd|titlearrowgrd**Ja**|titlearrowgrd**En**|
 
 ### タイトル曲名文字(デフォルトデザイン)の設定箇所について
 ![dos-h0030-01.png](./wiki/dos-h0030-01.png)

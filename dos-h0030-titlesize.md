@@ -10,9 +10,9 @@
 
 ### 使い方
 ```
-|titlesize=40|
-|titlesize=40,20|
-|titlesize=40$20|
+|titleSize=40|
+|titleSize=40,20|
+|titleSize=40$20|
 ```
 ### 説明
 デフォルトの曲名表示を使用した場合に、曲名のフォントサイズを指定します。  
@@ -23,6 +23,7 @@ ver3.5.0より曲名表示が最大2行となり、カンマ区切り(もしく�
 
 |通常設定|言語別設定(Ja)|言語別設定(En)|
 |----|----|----|
+|titleSize|titleSize**Ja**|titleSize**En**|
 |titlesize|titlesize**Ja**|titlesize**En**|
 
 ### タイトル曲名文字(デフォルトデザイン)の設定箇所について

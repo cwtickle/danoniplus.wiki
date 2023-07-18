@@ -10,8 +10,8 @@
 
 ### 使い方
 ```
-|titlepos=-5,10|
-|titlepos=5,10$30,0|
+|titlePos=-5,10|
+|titlePos=5,10$30,0|
 ```
 ### 説明
 デフォルトの曲名表示を使用した場合に、  
@@ -27,6 +27,7 @@ y座標についてはtitleLineHeightとの同時適用が可能です。
 
 |通常設定|言語別設定(Ja)|言語別設定(En)|
 |----|----|----|
+|titlePos|titlePos**Ja**|titlePos**En**|
 |titlepos|titlepos**Ja**|titlepos**En**|
 
 ### タイトル曲名文字(デフォルトデザイン)の設定箇所について

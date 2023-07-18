@@ -10,8 +10,8 @@
 
 ### 使い方
 ```
-|titlefont=Century,Meiryo UI|
-|titlefont=Century,Meiryo UI$Century Gothic,Meiryo UI|
+|titleFont=Century,Meiryo UI|
+|titleFont=Century,Meiryo UI$Century Gothic,Meiryo UI|
 ```
 ### 説明
 デフォルトの曲名表示を使用した場合に、曲名のフォントを指定します。  
@@ -27,6 +27,7 @@ ver17.3.0より、$区切りで2行目限定のフォントが指定できるよ
 
 |通常設定|言語別設定(Ja)|言語別設定(En)|
 |----|----|----|
+|titleFont|titleFont**Ja**|titleFont**En**|
 |titlefont|titlefont**Ja**|titlefont**En**|
 
 ### タイトル曲名文字(デフォルトデザイン)の設定箇所について

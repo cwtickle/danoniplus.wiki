@@ -10,7 +10,7 @@
 
 ### 使い方
 ```
-|titleanimation=upToDown,120,0,linear$spinY,120,0|
+|titleAnimation=upToDown,120,0,linear$spinY,120,0|
 ```
 ### 説明
 タイトル文字のアニメーション方法を設定します。$区切りで2行目の設定を行えます。  
