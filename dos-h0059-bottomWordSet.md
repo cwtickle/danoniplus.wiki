@@ -34,6 +34,6 @@
 
 |Version|変更内容|
 |----|----|
-|[v11.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v11.1.1)|・初回実装|
+|[v11.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v11.1.2)|・初回実装|
 
 | [<- jdgPosReset](dos-h0065-jdgPosReset) | **bottomWordSet** | [wordAutoReverse ->](dos-h0069-wordAutoReverse) |
