@@ -95,8 +95,8 @@ ParaFla版をベースとしているため、ほとんどの項目はそのま�
 - [**resultFormat**](dos-h0072-resultFormat) ([🔧](dos-s0008-resultVals#リザルトデータのフォーマット設定-g_presetobjresultformat)) [:pencil:](dos-h0072-resultFormat/_edit) リザルトデータのフォーマット設定
 
 ## 🏙 カスタムデータの取込
-- [**customJs**](dos-h0019-customjs) (🌎) ([🔧](dos-s0002-customFile#デフォルトカスタムjs-g_presetobjcustomjs)) [:pencil:](dos-h0019-customjs/_edit) カスタムjsファイルの指定
-- [customCss](dos-h0086-customcss) (🌎) ([🔧](dos-s0002-customFile#デフォルトカスタムcss-g_presetobjcustomcss)) [:pencil:](dos-h0086-customcss/_edit) カスタムcssファイルの指定
+- [**customJs**](dos-h0019-customjs) ([🔧](dos-s0002-customFile#デフォルトカスタムjs-g_presetobjcustomjs), 🌎) [:pencil:](dos-h0019-customjs/_edit) カスタムjsファイルの指定
+- [customCss](dos-h0086-customcss) ([🔧](dos-s0002-customFile#デフォルトカスタムcss-g_presetobjcustomcss), 🌎) [:pencil:](dos-h0086-customcss/_edit) カスタムcssファイルの指定
 - [**preloadImages**](dos-h0021-preloadImages) [:pencil:](dos-h0021-preloadImages/_edit) 画像ファイルの事前読み込み設定
 - [**autoPreload**](dos-h0055-autoPreload) [:pencil:](dos-h0055-autoPreload/_edit) 画像ファイルの自動読み込み設定
 - [**skinType**](dos-h0054-skinType) ([🔧](dos-s0002-customFile#デフォルトスキン-g_presetobjskintype)) [:pencil:](dos-h0054-skinType/_edit) スキン設定
