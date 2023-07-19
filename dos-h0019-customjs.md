@@ -40,6 +40,7 @@ g_presetObj.customJs = `init.js,initX.js`;
 |通常設定|言語別設定(Ja)|言語別設定(En)|
 |----|----|----|
 |customJs|customJs**Ja**|customJs**En**|
+|customjs|customjs**Ja**|customjs**En**|
 
 ### 関連項目
 - [masktitleButton](dos-h0043-masktitleButton) [:pencil:](dos-h0043-masktitleButton/_edit) タイトル画面上のボタン群の有効/無効設定
