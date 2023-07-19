@@ -39,6 +39,7 @@ g_presetObj.customCss = `init.css`;
 |通常設定|言語別設定(Ja)|言語別設定(En)|
 |----|----|----|
 |customCss|customCss**Ja**|customCss**En**|
+|customcss|customcss**Ja**|customcss**En**|
 
 ### 関連項目
 - [**customJs**](dos-h0019-customjs) [:pencil:](dos-h0019-customjs/_edit) カスタムjsファイルの指定
