@@ -25,6 +25,9 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
+## [Warning] 更新終了後の不具合情報
+- [更新を終了したバージョンの不具合情報#v30](DeprecatedVersionBugs#v30) を参照
+
 ## v30.6.3 ([2023-05-31](https://github.com/cwtickle/danoniplus/releases/tag/v30.6.3))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v30.6.3/total)](https://github.com/cwtickle/danoniplus/archive/v30.6.3.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v30.6.3/support/v30?style=social)](https://github.com/cwtickle/danoniplus/compare/v30.6.3...support/v30#files_bucket)
 - 🐞 **C)** customCreditWidthが使用できない問題を修正 ( PR [#1496](https://github.com/cwtickle/danoniplus/pull/1496) ) <- :boom: [**v23.4.0**](./Changelog-v23#v2340-2021-10-02)
