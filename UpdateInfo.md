@@ -5,7 +5,7 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
-## ⭐ v32 ([Changelog](./Changelog-latest))
+## ⭐ v32 ([Changelog](./Changelog-v32))
 - Shift, Ctrl, Altキーの左右キーの割り当てを分離
 - カスタムキー定義の略記指定を強化
 - ボタンのデフォルト処理を参照する機能を追加
