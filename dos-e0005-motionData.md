@@ -2,7 +2,7 @@
 
 [↑ 譜面エフェクト仕様に戻る](dos_effect)
 
-| [< 背景・マスクモーション](./dos-e0004-animationData) | **矢印・フリーズアローモーション** | [キー数変化 >](./dos-e0006-keychData) |
+| [< スキン変更](./dos-e0008-styleData) | **矢印・フリーズアローモーション** | [キー数変化 >](./dos-e0006-keychData) |
 
 ## 矢印・フリーズアローモーション ( arrowMotion_data, frzMotion_data )
 ### 概要
@@ -83,4 +83,4 @@ ver21以降は20個以上のキーに対応しました。
 |[v21.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.0.0)|・20個以上のキーに対応|
 |[v7.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.0.0)|・初回実装|
 
-| [< 背景・マスクモーション](./dos-e0004-animationData) | **矢印・フリーズアローモーション** | [キー数変化 >](./dos-e0006-keychData) |
+| [< スキン変更](./dos-e0008-styleData) | **矢印・フリーズアローモーション** | [キー数変化 >](./dos-e0006-keychData) |
