@@ -1,4 +1,4 @@
-**[English](https://github.com/cwtickle/danoniplus-docs/wiki/dos-e0004-animationData) | Japanese** 
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/dos-e0008-styleData) | Japanese** 
 
 [↑ 譜面エフェクト仕様に戻る](./dos_effect)
 
