@@ -81,7 +81,7 @@
 |メイン(リバース)|styleRev**A**_data, <br>styleRev**A**2_data, <br>...|styleRev**A**Ja_data, <br>styleRev**A**Ja2_data, <br>...|styleRev**A**En_data, <br>styleRev**A**En2_data, <br>...|
 |メイン(Cross, Split 他)|styleAlt**A**_data, <br>styleAlt**A**2_data, <br>...<br>styleCross**A**_data, <br>styleFlat**A**_data, <br>...|styleAlt**A**Ja_data, <br>styleAlt**A**Ja2_data, <br>...<br>styleCross**A**Ja_data, <br>styleFlat**A**Ja_data, <br>...|styleAlt**A**En_data, <br>styleAlt**A**En2_data, <br>...<br>styleCross**A**En_data, <br>styleFlat**A**En_data, <br>...|
 
-- タイトル以外のモーションについては指定が無い場合、  
+- タイトル以外のスキン変更については指定が無い場合、  
 例えば 2譜面目のリザルト(ノルマ失敗時) については以下の順で適用されます。
 
 |適用順|適用モーション|意味|
