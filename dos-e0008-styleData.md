@@ -1,8 +1,8 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/dos-e0004-animationData) | Japanese** 
 
-[↑ 譜面エフェクト仕様に戻る](dos_effect)
+[↑ 譜面エフェクト仕様に戻る](./dos_effect)
 
-| [< 背景・マスクモーション](dos-e0004-animationData) | **スキン変更** | [矢印・フリーズアローモーション >](dos-e0005-motionData) |
+| [< 背景・マスクモーション](./dos-e0004-animationData) | **スキン変更** | [矢印・フリーズアローモーション >](./dos-e0005-motionData) |
 
 ## スキン変更 (style_data)
 ### 概要
@@ -95,10 +95,13 @@
 |7|styleresult2_data|リザルト(クリア時)の２譜面目|
 |8|styleresult_data|リザルト(クリア時)の１譜面目|
 
+### 関連項目
+- [グラデーション仕様](./dos-c0001-gradation)
+
 ### 更新履歴
 
 |Version|変更内容|
 |----|----|
 |[v33.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.0.0)|・初回実装|
 
-| [< 背景・マスクモーション](dos-e0004-animationData) | **スキン変更** | [矢印・フリーズアローモーション >](dos-e0005-motionData) |
+| [< 背景・マスクモーション](./dos-e0004-animationData) | **スキン変更** | [矢印・フリーズアローモーション >](./dos-e0005-motionData) |
