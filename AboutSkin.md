@@ -21,6 +21,9 @@
 |カスタムプロパティ名|スタイル適用先|設定属性|備考|
 |----|----|----|----|
 |--background|#divBack|background||
+|--back-chartDetail|#chartDetail|background|譜面明細子画面<br>既定は#divBackと同じ色|
+|--back-difCover|#difCover|background|譜面選択子画面(左半分)<br>既定は#divBackと同じ色|
+|--back-difList|#difList|background|譜面選択子画面(右半分)<br>既定は#divBackと同じ色|
 |--title-base|.title_base|color||
 |--title-dancing|.settings_Title::first-letter|**background**|v32以前はcolor|
 |--title-onigiri|.settings_Title2::first-letter|**background**|v32以前はcolor|
