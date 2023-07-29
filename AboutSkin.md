@@ -21,10 +21,10 @@
 |----|----|----|----|
 |--background|#divBack|background||
 |--title-base|.title_base|color||
-|--title-dancing-x|.settings_Title::first-letter|color||
-|--title-onigiri-x|.settings_Title2::first-letter|color||
-|--title-star-x|.settings_TitleStar::first-letter|color||
-|--title-display-x|.settings_Display::first-letter|color||
+|--title-dancing|.settings_Title::first-letter|**background**|v32以前はcolor|
+|--title-onigiri|.settings_Title2::first-letter|**background**|v32以前はcolor|
+|--title-star|.settings_TitleStar::first-letter|**background**|v32以前はcolor|
+|--title-display|.settings_Display::first-letter|**background**|v32以前はcolor|
 |--title-siz-x|.settings_Title::first-letter<br>.settings_Title2::first-letter<br>.settings_TitleStar::first-letter<br>.settings_Display::first-letter|font-size||
 
 ### 設定画面
@@ -117,14 +117,14 @@
 |----|----|----|----|
 |--result-lbl-x|.result_lbl|color||
 |--result-style-x|.result_style|color||
-|--common-ii-x|.common_ii|color|結果画面の判定表示|
-|--common-shakin-x|.common_shakin|color||
-|--common-matari-x|.common_matari|color||
-|--common-shobon-x|.common_shobon|color||
-|--common-uwan-x|.common_uwan|color||
-|--common-kita-x|.common_kita|color||
-|--common-iknai-x|.common_iknai|color||
-|--common-combo-x|.common_combo|color||
+|--common-ii|.common_ii|**background**|結果画面の判定表示<br>v32以前はcolor|
+|--common-shakin|.common_shakin|**background**|v32以前はcolor|
+|--common-matari|.common_matari|**background**|v32以前はcolor|
+|--common-shobon|.common_shobon|**background**|v32以前はcolor|
+|--common-uwan|.common_uwan|**background**|v32以前はcolor|
+|--common-kita|.common_kita|**background**|v32以前はcolor|
+|--common-iknai|.common_iknai|**background**|v32以前はcolor|
+|--common-combo|.common_combo|**background**|v32以前はcolor|
 |--common-score-x|.common_score|color||
 |--result-bc-playwindow|.result_PlayDataWindow|border-image|結果画面のプレイ設定表示枠色(グラデーション可)|
 |--result-slice-playwindow-x|.result_PlayDataWindow|border-image|結果画面のプレイ設定表示枠の使用範囲(border-image-slice)|
@@ -133,11 +133,11 @@
 |--result-scoreHiBracket-x|.result_scoreHiBlanket|color|ハイスコア差分(括弧)|
 |--result-scoreHi-x|.result_scoreHi|color|ハイスコア差分|
 |--result-scoreHiPlus-x|.result_scoreHiPlus|color|ハイスコア差分(更新時)|
-|--result-allPerfect-x|.result_AllPerfect|color||
-|--result-perfect-x|.result_Perfect|color||
-|--result-fullCombo-x|.result_FullCombo|color||
-|--result-cleared-x|.result_Cleared|color||
-|--result-failed-x|.result_Failed|color||
+|--result-allPerfect|.result_AllPerfect|**background**|v32以前はcolor|
+|--result-perfect|.result_Perfect|**background**|v32以前はcolor|
+|--result-fullCombo|.result_FullCombo|**background**|v32以前はcolor|
+|--result-cleared|.result_Cleared|**background**|v32以前はcolor|
+|--result-failed|.result_Failed|**background**|v32以前はcolor|
 |--result-siz-window-x|.result_Window::first-letter|color||
 
 ### ボタン (Click Here用)
