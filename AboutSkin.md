@@ -243,10 +243,10 @@
 
 |カスタムプロパティ名|スタイル適用先|設定属性|備考|
 |----|----|----|----|
-|--button-color-tweet-x|.button_Tweet|color||
-|--button-bg-tweet|.button_Tweet|background||
-|--button-colorHover-tweet-x|.button_Tweet:hover|color|オンマウス用|
-|--button-bgHover-tweet|.button_Tweet:hover|background|オンマウス用|
+|--button-color-sns-x|.button_Tweet|color||
+|--button-bg-sns|.button_Tweet|background||
+|--button-colorHover-sns-x|.button_Tweet:hover|color|オンマウス用|
+|--button-bgHover-sns|.button_Tweet:hover|background|オンマウス用|
 
 ### ボタン (ON/OFFボタン)
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/6f6b6135-b863-4ba4-89bd-3024bdcae8fa" width="50%">
