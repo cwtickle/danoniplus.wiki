@@ -45,7 +45,9 @@
 |--settings-disabled-x|.settings_Disabled|color||
 |--settings-fadeinBar-x|.settings_FadeinBar|color|フェードインの設定文字|
 |--settings-lifeVal-x|.settings_lifeVal|color|ゲージ詳細の可変部分|
-|--settings-gaugeTable-x|.settings_gaugeDivCover|border|ゲージ詳細の枠(線種指定可)|
+|--settings-bc-gaugeTable|.settings_gaugeDivCover|border-image|ゲージ詳細の枠色(グラデーション可)|
+|--settings-slice-gaugeTable|.settings_gaugeDivCover|border-image|ゲージ詳細の枠の使用範囲(border-image-slice)|
+|--settings-border-gaugeTable-x|.settings_gaugeDivCover|border-image|ゲージ詳細の枠色、slice以外の設定|
 
 ### キーコンフィグ画面
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/8edc546a-3fc2-42c7-8e33-689e0a0e1297" width="50%">
@@ -102,7 +104,9 @@
 |--common-iknai-x|.common_iknai|color||
 |--common-combo-x|.common_combo|color||
 |--common-score-x|.common_score|color||
-|--result-playwindow-x|.result_PlayDataWindow|color|結果画面で表示する枠|
+|--result-bc-playwindow|.result_PlayDataWindow|border-image|結果画面のプレイ設定表示枠色(グラデーション可)|
+|--result-slice-playwindow-x|.result_PlayDataWindow|border-image|結果画面のプレイ設定表示枠の使用範囲(border-image-slice)|
+|--result-border-playwindow-x|.result_PlayDataWindow|border-image|結果画面のプレイ設定表示枠色、slice以外の設定|
 |--result-score-x|.result_score|color||
 |--result-scoreHiBracket-x|.result_scoreHiBlanket|color|ハイスコア差分(括弧)|
 |--result-scoreHi-x|.result_scoreHi|color|ハイスコア差分|
@@ -219,5 +223,3 @@
 |--button-border-offDisabled-x|.button_DisabledOFF|border-color||
 |--button-color-onDisabled-x|.button_DisabledON|color||
 |--button-border-onDisabled-x|.button_DisabledON|border-color||
-
-
