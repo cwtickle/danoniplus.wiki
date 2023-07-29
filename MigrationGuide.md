@@ -4,6 +4,39 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases)をご覧ください。
 - 更新情報の概要については[更新情報(UpdateInfo)](./UpdateInfo)もご覧ください。
 
+## ⭐ v32 -> v33
+ReleasesのFiles Changedの項目を参照してください。
+
+### 1. スキンファイル仕様変更
+- ver33.0.0よりスキンファイルの位置づけが変わり、カスタムプロパティを設定するファイルに変わりました。
+- 独自のスキンファイルを作っている場合、新しい方法に変更するか  
+従来のものを利用するかのどちらかを選択し変更する必要があります。
+
+#### 🛠 修正事項
+- 従来のものを利用する場合、以下の記述の追加が必要となります。
+```css
+.settings_Title::first-letter,
+.settings_Title2::first-letter,
+.settings_TitleStar,
+.settings_Display::first-letter,
+.common_ii,
+.common_shakin,
+.common_matari,
+.common_shobon,
+.common_uwan,
+.common_kita,
+.common_iknai,
+.common_combo,
+.result_AllPerfect,
+.result_Perfect,
+.result_FullCombo,
+.result_Cleared,
+.result_Failed {
+    background-clip: inherit;
+    -webkit-background-clip: inherit;
+}
+```
+
 ## ⭐ v31 -> v32
 ReleasesのFiles Changedの項目を参照してください。
 
