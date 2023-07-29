@@ -7,7 +7,8 @@
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/b2e01d41-9bca-4766-a7b4-f8bb078318ce" width="50%"><img src="https://github.com/cwtickle/danoniplus/assets/44026291/78b896f9-2108-4652-8dd9-e3c3d7b74391" width="50%">
 
 ## 設定可能項目一覧
-- ver33からはカスタムプロパティ名を直接指定することで変更が可能です。
+- ver33からはカスタムプロパティ名を直接指定することで変更が可能です。  
+スキンcssファイルで指定する他に、譜面ヘッダーにカスタムプロパティ名を指定することで直接変更も可能です。
 - 設定属性が「background」の場合は、色指定にグラデーションや画像ファイルが利用できます。
 
 ### 背景、タイトル画面
