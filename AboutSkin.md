@@ -13,6 +13,10 @@
 ### 背景、タイトル画面
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/27e41b6c-9df8-40dc-a0de-51d7ec513469" width="50%">
 
+```
+|--background=45deg:#333399:#000000:#993333|
+```
+
 |カスタムプロパティ名|スタイル適用先|設定属性|備考|
 |----|----|----|----|
 |--background|#divBack|background||
@@ -25,6 +29,12 @@
 
 ### 設定画面
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/64cd7cfc-e7f3-42bf-9468-0abb4f801106" width="70%">
+
+```
+|--settings-lifeVal-x=#ff6666|
+|--settings-fadeinBar-x=#9999ff|
+|--settings-bc-gaugeTable=#ffff99:#ff9999 #ffff99:#ff9999|
+```
 
 |カスタムプロパティ名|スタイル適用先|設定属性|備考|
 |----|----|----|----|
@@ -52,6 +62,9 @@
 ### キーコンフィグ画面
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/8edc546a-3fc2-42c7-8e33-689e0a0e1297" width="50%">
 
+```
+|--keyconfig-defaultkey-x=#ff99cc|
+```
 |カスタムプロパティ名|スタイル適用先|設定属性|備考|
 |----|----|----|----|
 |--keyconfig-warning-x|.keyconfig_warning|color||
@@ -62,6 +75,10 @@
 
 ### ステップゾーン
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/0549c266-e0e5-4832-a4b0-a36e4fe88bcf" width="50%">
+
+```
+|--main-stepKeyDown=#ff9999:#ffff99:#99ffff|
+```
 
 |カスタムプロパティ名|スタイル適用先|設定属性|備考|
 |----|----|----|----|
@@ -79,6 +96,9 @@
 
 ### ライフゲージ
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/aff58f0b-cfb5-4991-9a0c-3008e3dbcb4b" width="50%">
+```
+|--life-failed=#333333:#ff9999|
+```
 
 |カスタムプロパティ名|スタイル適用先|設定属性|備考|
 |----|----|----|----|
