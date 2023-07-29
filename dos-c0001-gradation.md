@@ -8,6 +8,7 @@
 <pre>
 |setColor=<b>#99ff66:#66ff99</b>,#9999ff,#ffffff,#ff9999,#ffff99|
 |titlegrd=<b>#ffff99:#ff9999@radial-gradient</b>|
+|--background=url("(..)backImage001.png")|
 |color_data=
 300,20,<b>45deg:#ffff99:#ffffff:#9999ff</b>
 400,20,<b>#ffff99:#ffffff:#9999ff@radial-gradient</b>
@@ -19,12 +20,13 @@
 
 ### 記述仕様
 ```
-グラデーション記述(コロン区切りで記述)@グラデーションの種類
+グラデーション記述(コロン区切りで記述)@グラデーションの種類;他の設定1;他の設定2;...
 ```
 - グラデーション種類を省略した場合：linear-gradient が指定されます。
 - linear-gradient でグラデーション方向を省略した場合：to rightが指定されます。
 - 矢印色1種類を指定した場合：グラデーションのない単色になります。
 （実際はlinear-gradientで開始色と終了色が同じ）
+- セミコロン(;)以後の設定にはグラデーション記法は**適用されません**。そのままの値が入ります。
 
 ### 使用できるグラデーションの種類
 
@@ -59,11 +61,13 @@ https://developer.mozilla.org/ja/docs/Web/CSS/CSS_Images/Using_CSS_gradients
 - [**frzColor**](dos-h0004-frzColor) [:pencil:](dos-h0004-frzColor/_edit) フリーズアロー色
 - [titlegrd / titleArrowgrd](dos-h0032-titlegrd) [:pencil:](dos-h0032-titlegrd/_edit) グラデーション
 - [色変化 (acolor_data, color_data)](dos-e0002-colorData) [:pencil:](dos-e0002-colorData/_edit) 
+- [スキン変更 (style_data)](dos-e0008-styleData) [:pencil:](dos-e0008-styleData/_edit) 
 
 ### 更新履歴
 
 |Version|変更内容|
 |----|----|
+|[v33.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.0.0)|・グラデーション以外の記述ができるように拡張|
 |[v19.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.2.0)|・色名指定時、透明度を指定できるように変更|
 |[v14.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v14.1.0)|・色名指定に対応|
 |[v12.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v12.0.0)|・初期実装|
