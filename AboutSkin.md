@@ -24,7 +24,7 @@
 |--title-siz-x|.settings_Title::first-letter<br>.settings_Title2::first-letter<br>.settings_TitleStar::first-letter<br>.settings_Display::first-letter|font-size||
 
 ### 設定画面
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/01462dc9-2dac-422e-9830-d56efdf242f0" width="70%">
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/64cd7cfc-e7f3-42bf-9468-0abb4f801106" width="70%">
 
 |カスタムプロパティ名|スタイル適用先|設定属性|備考|
 |----|----|----|----|
