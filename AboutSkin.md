@@ -115,7 +115,7 @@
 |--life-bg-border|.life_BorderColor|background||
 |--life-color-border-x|.life_BorderColor|color||
 
-### 結果画面
+### 判定・結果画面
 ```
 |--common-ii=pink|
 |--result-bc-playwindow=#666666:#ffff99:#6666ff|
@@ -137,6 +137,12 @@
 |--common-iknai|.common_iknai|**background**|v32以前はcolor|
 |--common-combo|.common_combo|**background**|v32以前はcolor|
 |--common-score-x|.common_score|color||
+|--common-comboJ|.common_comboJ|background|既定は`--common-kita`|
+|--common-comboFJ|.common_comboFJ|background|既定は`--common-ii`|
+|--common-diffFast|.common_diffFast|background|既定は`--common-matari`|
+|--common-diffSlow|.common_diffSlow|background|既定は`--common-shobon`|
+|--common-estAdj|.common_estAdj|background|既定は`--common-shakin`|
+|--common-excessive|.common_excessive|background|既定は`--common-kita`|
 |--result-bc-playwindow|.result_PlayDataWindow|border-image|結果画面のプレイ設定表示枠色(グラデーション可)|
 |--result-slice-playwindow-x|.result_PlayDataWindow|border-image|結果画面のプレイ設定表示枠の使用範囲(border-image-slice)|
 |--result-border-playwindow-x|.result_PlayDataWindow|border-image|結果画面のプレイ設定表示枠色、slice以外の設定|
