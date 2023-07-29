@@ -158,7 +158,7 @@
 |--button-bgHover-start|.button_Start:hover|background|オンマウス用|
 
 ### ボタン (汎用)
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/3f9c99e5-4c71-4a07-b63e-ba4e9e94fef6" width="50%">
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/3f9c99e5-4c71-4a07-b63e-ba4e9e94fef6" width="70%">
 
 |カスタムプロパティ名|スタイル適用先|設定属性|備考|
 |----|----|----|----|
@@ -168,7 +168,7 @@
 |--button-bgHover-default|.button_Default:hover|background|オンマウス用|
 
 ### ボタン (汎用：色指定なし)
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/25b0f2a9-4e9a-4212-8c37-5b317ad56500" width="30%">
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/25b0f2a9-4e9a-4212-8c37-5b317ad56500" width="50%">
 
 |カスタムプロパティ名|スタイル適用先|設定属性|備考|
 |----|----|----|----|
