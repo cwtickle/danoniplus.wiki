@@ -5,6 +5,19 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
+## ⭐ v33 ([Changelog](./Changelog-latest))
+- **スキンを一時変更**できる機能を実装
+- グラデーション指定について、グラデーション以外のものも追加できるよう拡張
+- コンボ表示、Fast/Slow、推定Adj、Excessive表示、譜面明細画面子画面背景、譜面選択子画面背景についてCSSクラスを分離
+
+### 💡 Feature Updates
+- [**v33.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v33.0.0)
+
+### 📔 Documentation
+- [スキンファイル仕様](./AboutSkin)
+- [スキン変更 (style_data)](./dos-e0008-styleData)
+- [グラデーション仕様](./dos-c0001-gradation)
+
 ## ⭐ v32 ([Changelog](./Changelog-v32))
 - Shift, Ctrl, Altキーの左右キーの割り当てを分離
 - カスタムキー定義の略記指定を強化
