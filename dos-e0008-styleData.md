@@ -111,10 +111,15 @@
 |8|styleresult_data|リザルト(クリア時)の１譜面目|
 
 ### 設定できるCSSカスタムプロパティの一覧とデフォルト値
+- コメントアウトしている変数も利用可能です。
+- 初期値は別の設定値で上書きされるよう、コメントアウトしています。
 ```css
 :root {
 	/* 背景 */
 	--background: linear-gradient(#000000, #222222);
+	/* --back-chartDetail: var(--background); */
+	/* --back-difListL: var(--background); */
+	/* --back-difListR: var(--back-difListL, var(--background)); */
 
 	/* タイトル共通色 */
 	--title-base: #cccccc;
@@ -177,15 +182,21 @@
 	--common-iknai: #99ff66;
 	--common-combo: #ffffff;
 	--common-score-x: #ffffff;
+	/* --common-comboJ: var(--common-kita); */
+	/* --common-comboFJ: var(--common-ii); */
+	/* --common-diffFast: var(--common-matari); */
+	/* --common-diffSlow: var(--common-shobon); */
+	/* --common-estAdj: var(--common-shakin); */
+	/* --common-excessive: var(--common-kita); */
 
 	/* ステップゾーン */
 	--main-stepKeyDown: #66ffff;
 	--main-stepDefault: #999999;
 	--main-stepDummy: #777777;
-	--main-stepIi: var(--common-ii-x);
-	--main-stepShakin: var(--common-shakin-x);
-	--main-stepMatari: var(--common-matari-x);
-	--main-stepShobon: var(--common-shobon-x);
+	--main-stepIi: var(--common-ii);
+	--main-stepShakin: var(--common-shakin);
+	--main-stepMatari: var(--common-matari);
+	--main-stepShobon: var(--common-shobon);
 	--main-stepExcessive: #ffff99;
 	--main-objStepShadow: #000000;
 	--main-objFrzShadow: #000000;
