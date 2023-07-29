@@ -269,3 +269,13 @@
 |--button-border-offDisabled-x|.button_DisabledOFF|border-color||
 |--button-color-onDisabled-x|.button_DisabledON|color||
 |--button-border-onDisabled-x|.button_DisabledON|border-color||
+
+## 関連項目
+- [スキン変更](./dos-e0008-styleData)
+
+## 更新履歴
+
+|Version|変更内容|
+|----|----|
+|[v33.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.0.0)|・カスタムプロパティ名の設定を実装|
+|[v10.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v10.0.0)|・初期実装|
