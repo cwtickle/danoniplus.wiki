@@ -11,11 +11,11 @@
 - 設定属性が「background」の場合は、色指定にグラデーションや画像ファイルが利用できます。
 
 ### 背景、タイトル画面
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/27e41b6c-9df8-40dc-a0de-51d7ec513469" width="50%">
-
 ```
 |--background=45deg:#333399:#000000:#993333|
 ```
+
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/27e41b6c-9df8-40dc-a0de-51d7ec513469" width="50%">
 
 |カスタムプロパティ名|スタイル適用先|設定属性|備考|
 |----|----|----|----|
@@ -28,13 +28,13 @@
 |--title-siz-x|.settings_Title::first-letter<br>.settings_Title2::first-letter<br>.settings_TitleStar::first-letter<br>.settings_Display::first-letter|font-size||
 
 ### 設定画面
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/64cd7cfc-e7f3-42bf-9468-0abb4f801106" width="70%">
-
 ```
 |--settings-lifeVal-x=#ff6666|
 |--settings-fadeinBar-x=#9999ff|
 |--settings-bc-gaugeTable=#ffff99:#ff9999 #ffff99:#ff9999|
 ```
+
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/64cd7cfc-e7f3-42bf-9468-0abb4f801106" width="70%">
 
 |カスタムプロパティ名|スタイル適用先|設定属性|備考|
 |----|----|----|----|
@@ -60,11 +60,12 @@
 |--settings-border-gaugeTable-x|.settings_gaugeDivCover|border-image|ゲージ詳細の枠色、slice以外の設定|
 
 ### キーコンフィグ画面
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/8edc546a-3fc2-42c7-8e33-689e0a0e1297" width="50%">
-
 ```
 |--keyconfig-defaultkey-x=#ff99cc|
 ```
+
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/8edc546a-3fc2-42c7-8e33-689e0a0e1297" width="50%">
+
 |カスタムプロパティ名|スタイル適用先|設定属性|備考|
 |----|----|----|----|
 |--keyconfig-warning-x|.keyconfig_warning|color||
@@ -74,11 +75,11 @@
 |--keyconfig-defaultkey-x|.keyconfig_Defaultkey|color||
 
 ### ステップゾーン
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/0549c266-e0e5-4832-a4b0-a36e4fe88bcf" width="50%">
-
 ```
 |--main-stepKeyDown=#ff9999:#ffff99:#99ffff|
 ```
+
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/0549c266-e0e5-4832-a4b0-a36e4fe88bcf" width="50%">
 
 |カスタムプロパティ名|スタイル適用先|設定属性|備考|
 |----|----|----|----|
@@ -95,10 +96,11 @@
 |--main-frzHitTop|.main_frzHitTop|background||
 
 ### ライフゲージ
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/aff58f0b-cfb5-4991-9a0c-3008e3dbcb4b" width="50%">
 ```
 |--life-failed=#333333:#ff9999|
 ```
+
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/aff58f0b-cfb5-4991-9a0c-3008e3dbcb4b" width="50%">
 
 |カスタムプロパティ名|スタイル適用先|設定属性|備考|
 |----|----|----|----|
