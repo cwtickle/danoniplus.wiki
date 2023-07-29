@@ -13,29 +13,9 @@ ReleasesのFiles Changedの項目を参照してください。
 従来のものを利用するかのどちらかを選択し変更する必要があります。
 
 #### 🛠 修正事項
-- 従来のものを利用する場合、以下の記述の追加が必要となります。
-```css
-.settings_Title::first-letter,
-.settings_Title2::first-letter,
-.settings_TitleStar,
-.settings_Display::first-letter,
-.common_ii,
-.common_shakin,
-.common_matari,
-.common_shobon,
-.common_uwan,
-.common_kita,
-.common_iknai,
-.common_combo,
-.result_AllPerfect,
-.result_Perfect,
-.result_FullCombo,
-.result_Cleared,
-.result_Failed {
-    background-clip: inherit;
-    -webkit-background-clip: inherit;
-}
-```
+- 新しい方法に変更する場合は、スキンファイルの作り変えが必要です。
+- 背景画像を利用する場合は、基準パスがCSS直指定時(./css)と譜面ヘッダー時(./js)で異なるため注意が必要です。
+- 参考：[スキンファイル仕様](./AboutSkin), [スキン変更](./dos-e0008-styleData)
 
 ## ⭐ v31 -> v32
 ReleasesのFiles Changedの項目を参照してください。
