@@ -219,7 +219,7 @@
 |--button-bgHover-next|.button_Next:hover|background|オンマウス用|
 
 ### ボタン (リセットボタン)
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/b6ac51bc-69b8-4ebe-82ab-81b20a3864a7" width="15%"><img src="https://github.com/cwtickle/danoniplus/assets/44026291/bfeca1bf-f0a4-4141-94d5-9daadb0767dd" width="15%">
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/b6ac51bc-69b8-4ebe-82ab-81b20a3864a7" width="20%"><img src="https://github.com/cwtickle/danoniplus/assets/44026291/bfeca1bf-f0a4-4141-94d5-9daadb0767dd" width="20%">
 
 |カスタムプロパティ名|スタイル適用先|設定属性|備考|
 |----|----|----|----|
@@ -229,7 +229,7 @@
 |--button-bgHover-reset|.button_Reset:hover|background|オンマウス用|
 
 ### ボタン (SNSボタン)
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/540586b7-c918-4f9e-b9e8-883a16280295" width="15%"><img src="https://github.com/cwtickle/danoniplus/assets/44026291/0959b929-223c-46ca-bc5a-ca71b1279583" width="15%">
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/540586b7-c918-4f9e-b9e8-883a16280295" width="20%"><img src="https://github.com/cwtickle/danoniplus/assets/44026291/0959b929-223c-46ca-bc5a-ca71b1279583" width="20%">
 
 |カスタムプロパティ名|スタイル適用先|設定属性|備考|
 |----|----|----|----|
@@ -239,7 +239,7 @@
 |--button-bgHover-tweet|.button_Tweet:hover|background|オンマウス用|
 
 ### ボタン (ON/OFFボタン)
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/6f6b6135-b863-4ba4-89bd-3024bdcae8fa" width="30%">
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/6f6b6135-b863-4ba4-89bd-3024bdcae8fa" width="50%">
 
 |カスタムプロパティ名|スタイル適用先|設定属性|備考|
 |----|----|----|----|
@@ -249,8 +249,8 @@
 |--button-border-on-x|.button_ON|border-color||
 
 ### ボタン (ON/OFFボタン リバース用)
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/f33e966d-8efc-48a4-8464-bf807482b929" width="10%">
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/ec7f31dd-8b8e-43ec-a451-191b35fedcab" width="10%">
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/f33e966d-8efc-48a4-8464-bf807482b929" width="20%">
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/ec7f31dd-8b8e-43ec-a451-191b35fedcab" width="20%">
 
 |カスタムプロパティ名|スタイル適用先|設定属性|備考|
 |----|----|----|----|
@@ -260,7 +260,7 @@
 |--button-border-onRev-x|.button_RevON|border-color||
 
 ### ボタン (ON/OFFボタン 無効化ボタン用)
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/c56ce773-c9e6-4cca-86f6-d6e53b05a20b" width="30%">
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/c56ce773-c9e6-4cca-86f6-d6e53b05a20b" width="50%">
 
 |カスタムプロパティ名|スタイル適用先|設定属性|備考|
 |----|----|----|----|
