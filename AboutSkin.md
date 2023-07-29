@@ -11,7 +11,7 @@
 - 設定属性が「background」の場合は、色指定にグラデーションや画像ファイルが利用できます。
 
 ### 背景、タイトル画面
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/27e41b6c-9df8-40dc-a0de-51d7ec513469" width="70%">
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/27e41b6c-9df8-40dc-a0de-51d7ec513469" width="50%">
 
 |カスタムプロパティ名|スタイル適用先|設定属性|備考|
 |----|----|----|----|
@@ -24,7 +24,7 @@
 |--title-siz-x|.settings_Title::first-letter<br>.settings_Title2::first-letter<br>.settings_TitleStar::first-letter<br>.settings_Display::first-letter|font-size||
 
 ### 設定画面
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/01462dc9-2dac-422e-9830-d56efdf242f0" width="50%">
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/01462dc9-2dac-422e-9830-d56efdf242f0" width="70%">
 
 |カスタムプロパティ名|スタイル適用先|設定属性|備考|
 |----|----|----|----|
