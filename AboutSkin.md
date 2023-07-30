@@ -22,9 +22,9 @@
 |カスタムプロパティ名|スタイル適用先|設定属性|備考|
 |----|----|----|----|
 |--background|#divBack|background||
-|--back-chartDetail|#scoreDetail|background|譜面明細子画面<br>既定は#divBackと同じ色|
-|--back-difListL|#difCover|background|譜面選択子画面(左半分)<br>既定は#divBackと同じ色|
-|--back-difListR|#difList|background|譜面選択子画面(右半分)<br>既定は#divCoverと同じ色|
+|--back-chartDetail|#scoreDetail|background|譜面明細子画面<br>既定は`--background`|
+|--back-difListL|#difCover|background|譜面選択子画面(左半分)<br>既定は`--background`|
+|--back-difListR|#difList|background|譜面選択子画面(右半分)<br>既定は`--back-difListL`|
 |--title-base|.title_base|color||
 |--title-dancing|.settings_Title::first-letter|**background**|v32以前はcolor|
 |--title-onigiri|.settings_Title2::first-letter|**background**|v32以前はcolor|
