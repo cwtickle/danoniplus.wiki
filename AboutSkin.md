@@ -281,7 +281,7 @@
 |--button-border-onDisabled-x|.button_DisabledON|border-color||
 
 ## 関連項目
-- [スキン変更](./dos-e0008-styleData)
+- [スキン変更 (style_data)](./dos-e0008-styleData)
 
 ## 更新履歴
 
