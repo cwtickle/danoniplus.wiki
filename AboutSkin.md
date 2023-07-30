@@ -36,7 +36,7 @@
 ```
 |--settings-lifeVal-x=#ff6666|
 |--settings-fadeinBar-x=#9999ff|
-|--settings-bc-gaugeTable=#ffff99:#ff9999 #ffff99:#ff9999|
+|--settings-bc-gaugeTable=#ffff99:#ff9999|
 ```
 
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/64cd7cfc-e7f3-42bf-9468-0abb4f801106" width="70%">
