@@ -282,6 +282,7 @@
 
 ## 関連項目
 - [スキン変更 (style_data)](./dos-e0008-styleData)
+- [グラデーション仕様](./dos-c0001-gradation)
 - [CSS カスタムプロパティ（変数）の使用 [MDN]🔗](https://developer.mozilla.org/ja/docs/Web/CSS/Using_CSS_custom_properties)
 - [border-image [MDN]🔗](https://developer.mozilla.org/ja/docs/Web/CSS/border-image)
 
