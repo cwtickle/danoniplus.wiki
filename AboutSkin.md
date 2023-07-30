@@ -56,7 +56,7 @@
 |--settings-appearance-x|.settings_Appearance::first-letter|color||
 |--settings-opacity-x|.settings_Opacity::first-letter|color||
 |--settings-hitPosition-x|.settings_HitPosition::first-letter|color||
-|--settings-difSelector|.settings_DifSelector|background||
+|--settings-difSelector|.settings_DifSelector|background|(現在利用不可)|
 |--settings-disabled-x|.settings_Disabled|color||
 |--settings-fadeinBar-x|.settings_FadeinBar|color|フェードインの設定文字|
 |--settings-lifeVal-x|.settings_lifeVal|color|ゲージ詳細の可変部分|
