@@ -1,15 +1,15 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/Changelog-latest) | Japanese** 
 
 | **v33** | [**v32 ->**](./Changelog-v32)  
-(**🔖 [2 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av33)** )
+(**🔖 [3 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av33)** )
 
 ## 🔃 Files changed (v33)
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v33.1.0/danoni_main.js)|**v33.1.0**|
-|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v33.1.0/danoni_constants.js)|**v33.1.0**|
-|/css|danoni_main.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v33.0.0/danoni_main.css)|[v33.0.0](./Changelog-latest#v3300-2023-07-29)|
+|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v33.1.1/danoni_main.js)|**v33.1.1**|
+|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v33.1.0/danoni_constants.js)|[v33.1.0](./Changelog-latest#v3300-2023-08-03)|
+|/css|danoni_main.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v33.1.1/danoni_main.css)|**v33.1.1**|
 |/skin|danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v33.0.0/skin_css.zip)|[v33.0.0](./Changelog-latest#v3300-2023-07-29)|
 
 <details>
@@ -25,10 +25,19 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
+## v33.1.1 ([2023-08-03](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.1))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v33.1.1/total)](https://github.com/cwtickle/danoniplus/archive/v33.1.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v33.1.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v33.1.1...master#files_bucket)
+- 🛠️ 判定周りの表示部分においてグラデーション指定を取り止め ( PR [#1526](https://github.com/cwtickle/danoniplus/pull/1526) )
+- 🐞 **B)** 背景・マスクモーション、スキン変更においてフレーム計算誤りを修正 ( PR [#1527](https://github.com/cwtickle/danoniplus/pull/1527) ) <- :boom: [**v33.0.0**](./Changelog-latest#v3300-2023-07-29)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v33.1.1)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v33.1.0...v33.1.1#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v33.1.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v33.1.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v33.1.1/js/danoni_main.js)[🔴](https://github.com/cwtickle/danoniplus/blob/v33.1.1/css/danoni_main.css)
+
 ## v33.1.0 ([2023-08-03](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v33.1.0/total)](https://github.com/cwtickle/danoniplus/archive/v33.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v33.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v33.1.0...master#files_bucket)
 - ⭐ 結果画面のSNS投稿用画像コピー機能を実装 ( PR [#1521](https://github.com/cwtickle/danoniplus/pull/1521), [#1524](https://github.com/cwtickle/danoniplus/pull/1524) )
-- 🐞 Firefoxでドメイン外のCSSファイルを読み込んだ場合に起動できない問題を修正 ( PR [#1522](https://github.com/cwtickle/danoniplus/pull/1522) ) <- :boom: [**v33.1.0**](./Changelog-latest#v3300-2023-07-29)
+- 🐞 **B)** Firefoxでドメイン外のCSSファイルを読み込んだ場合に起動できない問題を修正 ( PR [#1522](https://github.com/cwtickle/danoniplus/pull/1522) ) <- :boom: [**v33.0.0**](./Changelog-latest#v3300-2023-07-29)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v33.1.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v33.0.0...v33.1.0#files_bucket)
