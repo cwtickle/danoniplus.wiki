@@ -9,9 +9,10 @@
 - **スキンを一時変更**できる機能を実装
 - グラデーション指定について、グラデーション以外のものも追加できるよう拡張
 - コンボ表示、Fast/Slow、推定Adj、Excessive表示、譜面明細画面子画面背景、譜面選択子画面背景についてCSSクラスを分離
+- 結果画面のSNS投稿用画像コピー機能を実装
 
 ### 💡 Feature Updates
-- [**v33.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v33.0.0)
+- [**v33.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.0) / [**v33.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v33.0.0)
 
 ### 📔 Documentation
 - [スキンファイル仕様](./AboutSkin)
