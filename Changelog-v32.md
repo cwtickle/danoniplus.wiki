@@ -27,7 +27,7 @@
 
 ## v32.7.1 ([2023-08-14](https://github.com/cwtickle/danoniplus/releases/tag/v32.7.1))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v32.7.1/total)](https://github.com/cwtickle/danoniplus/archive/v32.7.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v32.7.1/support/v32?style=social)](https://github.com/cwtickle/danoniplus/compare/v32.7.1...support/v32#files_bucket)
-- 🐞 **C)** フリーズアローの終点と次のフリーズアローの始点が近い場合の判定不具合を修正 ( PR [#1530](https://github.com/cwtickle/danoniplus/pull/1530) ) <- :boom: [**v29.0.1**](./Changelog-latest#v2901-2022-11-05)
+- 🐞 **C)** フリーズアローの終点と次のフリーズアローの始点が近い場合の判定不具合を修正 ( PR [#1530](https://github.com/cwtickle/danoniplus/pull/1530) ) <- :boom: [**v29.0.1**](./Changelog-v29#v2901-2022-11-05)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v32.7.1)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v32.7.0...v32.7.1#files_bucket)
