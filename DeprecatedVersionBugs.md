@@ -8,7 +8,7 @@
 それ以前のバージョンでは、別の不具合が残っている可能性があります。  
 
 ## v30
-- (現状なし)
+- フリーズアローの終点と次のフリーズアローの始点が近い場合に、後のフリーズアローが利かなくなる場合がある ⇒ ( [v33.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.2), [fix](https://github.com/cwtickle/danoniplus/pull/1530) )
 
 ## v28
 - 譜面リストで、上下キーを使って選択した譜面がキー数違いのときにキーコンフィグ画面へ移動すると画面が止まる ⇒ ( [v31.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.1), [v31.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.6.0) / [fix1](https://github.com/cwtickle/danoniplus/pull/1446), [fix2](https://github.com/cwtickle/danoniplus/pull/1470) )
