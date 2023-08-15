@@ -31,7 +31,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v33.1.2)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v33.1.1...v33.1.2#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v33.1.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v33.1.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v33.1.2/js/danoni_main.js)<br>❤️ ぷろろーぐ ( @prlg25 ), SKB ( @superkuppabros )
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v33.1.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v33.1.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v33.1.2/js/danoni_main.js)<br>❤️ ぷろろーぐ ( @prlg25 ), SKB ( @superkuppabros ), 長月
 
 ## v33.1.1 ([2023-08-04](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.1))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v33.1.1/total)](https://github.com/cwtickle/danoniplus/archive/v33.1.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v33.1.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v33.1.1...master#files_bucket)
