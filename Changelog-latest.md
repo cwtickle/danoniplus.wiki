@@ -1,14 +1,14 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/Changelog-latest) | Japanese** 
 
 | **v33** | [**v32 ->**](./Changelog-v32)  
-(**🔖 [4 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av33)** )
+(**🔖 [5 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av33)** )
 
 ## 🔃 Files changed (v33)
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v33.1.2/danoni_main.js)|**v33.1.2**|
-|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v33.1.0/danoni_constants.js)|[v33.1.0](./Changelog-latest#v3300-2023-08-03)|
+|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v33.1.3/danoni_main.js)|**v33.1.3**|
+|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v33.1.0/danoni_constants.js)|[v33.1.0](./Changelog-latest#v3310-2023-08-03)|
 |/css|danoni_main.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v33.1.1/danoni_main.css)|[v33.1.1](./Changelog-latest#v3300-2023-08-04)|
 |/skin|danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v33.0.0/skin_css.zip)|[v33.0.0](./Changelog-latest#v3300-2023-07-29)|
 
@@ -24,6 +24,14 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v33.1.3 ([2023-08-15](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.3))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v33.1.3/total)](https://github.com/cwtickle/danoniplus/archive/v33.1.3.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v33.1.3/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v33.1.3...master#files_bucket)
+- 🐞 **C)** リザルト画像コピー用のテキストのエスケープ文字が戻されていない問題を修正 ( PR [#1532](https://github.com/cwtickle/danoniplus/pull/1532) ) <- :boom: [**v33.1.0**](./Changelog-latest#v3310-2023-08-03)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v33.1.3)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v33.1.2...v33.1.3#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v33.1.3.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v33.1.3.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v33.1.3/js/danoni_main.js)<br>❤️ izkdic
 
 ## v33.1.2 ([2023-08-14](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.2))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v33.1.2/total)](https://github.com/cwtickle/danoniplus/archive/v33.1.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v33.1.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v33.1.2...master#files_bucket)
