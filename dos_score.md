@@ -275,14 +275,14 @@ Noは上から下、左から右になるように割り振っています。パ
 |6|上-6|aright_data|afrzRight_data|F|0 (1)|0|
 |7|上-7|bright_data|bfrzRight_data|V|1 (0)|0|
 |8|上-8|space_data|frzSpace_data|Space|2|1|
-|9|上-9|cleft_data|cfrzLeft_data|N|3 (0)|2 (0)|
-|10|上-10|dleft_data|dfrzLeft_data|J|4 (1)|2 (0)|
-|11|上-11|cdown_data|cfrzDown_data|M|3 (0)|2 (0)|
-|12|上-12|ddown_data|dfrzDown_data|K|4 (1)|2 (0)|
-|13|上-13|cup_data|cfrzUp_data|&lt;|3 (0)|2 (0)|
-|14|上-14|dup_data|dfrzUp_data|L|4 (1)|2 (0)|
-|15|上-15|cright_data|cfrzRight_data|&gt;|3 (0)|2 (0)|
-|16|上-16|dright_data|dfrzRight_data|+|4 (1)|2 (0)|
+|9|上-9|cleft_data|cfrzLeft_data|N|3 (0)|0 (2)|
+|10|上-10|dleft_data|dfrzLeft_data|J|4 (1)|0 (2)|
+|11|上-11|cdown_data|cfrzDown_data|M|3 (0)|0 (2)|
+|12|上-12|ddown_data|dfrzDown_data|K|4 (1)|0 (2)|
+|13|上-13|cup_data|cfrzUp_data|&lt;|3 (0)|20 (2)|
+|14|上-14|dup_data|dfrzUp_data|L|4 (1)|0 (2)|
+|15|上-15|cright_data|cfrzRight_data|&gt;|3 (0)|0 (2)|
+|16|上-16|dright_data|dfrzRight_data|+|4 (1)|0 (2)|
 
 ### 23key
 |No|位置<br>Position|矢印<br>データ名<br>Arrow<br>name|フリーズアロー<br>データ名<br>Freeze-arrow<br>name|キー割当<br>Key<br>assignment|色<br>グループ<br>Color<br>group|シャッフル<br>グループ<br>Shuffle<br>group|
