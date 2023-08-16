@@ -291,10 +291,10 @@ Noは上から下、左から右になるように割り振っています。パ
 |1|上-1|adown_data|afrzDown_data|E|3|0|
 |2|上-2|aup_data|afrzUp_data|3 (4)|3|0|
 |3|上-3|aright_data|afrzRight_data|R|3|0|
-|4|上-8|bleft_data|bfrzLeft_data|U|4|1|
-|5|上-9|bdown_data|bfrzDown_data|I|4|1|
-|6|上-10|bup_data|bfrzUp_data|8 (9)|4|1|
-|7|上-11|bright_data|bfrzRight_data|O|4|1|
+|4|上-8|bleft_data|bfrzLeft_data|U|4|1 (0)|
+|5|上-9|bdown_data|bfrzDown_data|I|4|1 (0)|
+|6|上-10|bup_data|bfrzUp_data|8 (9)|4|1 (0)|
+|7|上-11|bright_data|bfrzRight_data|O|4|1 (0)|
 |8|下-12|left_data|frzLeft_data|Z|0|2|
 |9|下-13|leftdia_data|frzLdia_data|S|1|2|
 |10|下-14|down_data|frzDown_data|X|0|2|
@@ -303,10 +303,10 @@ Noは上から下、左から右になるように割り振っています。パ
 |13|下-17|rightdia_data|frzRdia_data|F|1|2|
 |14|下-18|right_data|frzRight_data|V|0|2|
 |15|下-19|oni_data|foni_data|Space|2|3|
-|16|下-20|sleft_data|sfrzLeft_data|N|0|4|
-|17|下-21|sleftdia_data|sfrzLdia_data|J|1|4|
-|18|下-22|sdown_data|sfrzDown_data|M|0|4|
-|19|下-23|sspace_data|sfrzSpace_data|K|1|4|
-|20|下-24|sup_data|sfrzUp_data|&lt;|0|4|
-|21|下-25|srightdia_data|sfrzRdia_data|L|1|4|
-|22|下-26|sright_data|sfrzRight_data|&gt;|0|4|
+|16|下-20|sleft_data|sfrzLeft_data|N|0|4 (2)|
+|17|下-21|sleftdia_data|sfrzLdia_data|J|1|4 (2)|
+|18|下-22|sdown_data|sfrzDown_data|M|0|4 (2)|
+|19|下-23|sspace_data|sfrzSpace_data|K|1|4 (2)|
+|20|下-24|sup_data|sfrzUp_data|&lt;|0|4 (2)|
+|21|下-25|srightdia_data|sfrzRdia_data|L|1|4 (2)|
+|22|下-26|sright_data|sfrzRight_data|&gt;|0|4 (2)|
