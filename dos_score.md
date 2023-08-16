@@ -75,10 +75,10 @@ Noは上から下、左から右になるように割り振っています。パ
 |2|上-2|up_data|frzUp_data|E (R)|0|0|
 |3|上-3|right_data|frzRight_data|F|0|0|
 |4|上-4|space_data|frzSpace_data|Space|2|1|
-|5|上-5|sleft_data|sfrzLeft_data|J|3|2 (0)|
-|6|上-6|sdown_data|sfrzDown_data|K|3|2 (0)|
-|7|上-7|sup_data|sfrzUp_data|I|3|2 (0)|
-|8|上-8|sright_data|sfrzRight_data|L|3|2 (0)|
+|5|上-5|sleft_data|sfrzLeft_data|J|3|0 (2)|
+|6|上-6|sdown_data|sfrzDown_data|K|3|0 (2)|
+|7|上-7|sup_data|sfrzUp_data|I|3|0 (2)|
+|8|上-8|sright_data|sfrzRight_data|L|3|0 (2)|
 
 ### 9Bkey
 |No|位置<br>Position|矢印<br>データ名<br>Arrow<br>name|フリーズアロー<br>データ名<br>Freeze-arrow<br>name|キー割当<br>Key<br>assignment|色<br>グループ<br>Color<br>group|シャッフル<br>グループ<br>Shuffle<br>group|
@@ -149,11 +149,11 @@ Noは上から下、左から右になるように割り振っています。パ
 |3|上-3|up_data|frzUp_data|E (R)|0|0|
 |4|上-4|right_data|frzRight_data|F|0|0|
 |5|上-5|space_data|frzSpace_data|Space|2|2|
-|6|上-6|sleft_data|sfrzLeft_data|J|3|3 (0)|
-|7|上-7|sdown_data|sfrzDown_data|M (&lt;)|3|3 (0)|
-|8|上-8|siyo_data|sfrzIyo_data|K|2|4 (1)|
-|9|上-9|sup_data|sfrzUp_data|I (O)|3|3 (0)|
-|10|上-10|sright_data|sfrzRight_data|L|3|3 (0)|
+|6|上-6|sleft_data|sfrzLeft_data|J|3|0 (3)|
+|7|上-7|sdown_data|sfrzDown_data|M (&lt;)|3|0 (3)|
+|8|上-8|siyo_data|sfrzIyo_data|K|2|1 (4)|
+|9|上-9|sup_data|sfrzUp_data|I (O)|3|0 (3)|
+|10|上-10|sright_data|sfrzRight_data|L|3|0 (3)|
 
 ### 12key
 |No|位置<br>Position|矢印<br>データ名<br>Arrow<br>name|フリーズアロー<br>データ名<br>Freeze-arrow<br>name|キー割当<br>Key<br>assignment|色<br>グループ<br>Color<br>group|シャッフル<br>グループ<br>Shuffle<br>group|
