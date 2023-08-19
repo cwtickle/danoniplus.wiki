@@ -8,6 +8,7 @@
 それ以前のバージョンでは、別の不具合が残っている可能性があります。  
 
 ## v30
+- キー変化でadjustmentやplaybackRateが反映されない ⇒ ( [v33.1.4](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.4), [fix](https://github.com/cwtickle/danoniplus/pull/1534) )
 - フリーズアローの終点と次のフリーズアローの始点が近い場合に先のフリーズアローで枠内NG判定を出すと、後のフリーズアローが反応しなくなる場合がある ⇒ ( [v33.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.2), [fix](https://github.com/cwtickle/danoniplus/pull/1530) )
 
 ## v28
