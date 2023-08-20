@@ -25,7 +25,7 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
-## v32.7.3 ([2023-08-19](https://github.com/cwtickle/danoniplus/releases/tag/v32.7.3))
+## v32.7.3 ([2023-08-20](https://github.com/cwtickle/danoniplus/releases/tag/v32.7.3))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v32.7.3/total)](https://github.com/cwtickle/danoniplus/archive/v32.7.3.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v32.7.3/support/v32?style=social)](https://github.com/cwtickle/danoniplus/compare/v32.7.3...support/v32#files_bucket)
 - 🐞 **C)** stockForceDel使用中に除外する検索対象が未定義の場合、エラーになる問題を修正 ( PR [#1536](https://github.com/cwtickle/danoniplus/pull/1536) ) <- :boom: [**v25.0.0**](./Changelog-v25#v2500-2022-01-04)
 
