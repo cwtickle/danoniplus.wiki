@@ -25,7 +25,7 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
-## v33.2.0 ([2023-08-19](https://github.com/cwtickle/danoniplus/releases/tag/v33.2.0))
+## v33.2.0 ([2023-08-20](https://github.com/cwtickle/danoniplus/releases/tag/v33.2.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v33.2.0/total)](https://github.com/cwtickle/danoniplus/archive/v33.2.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v33.2.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v33.2.0...master#files_bucket)
 - 🛠️ 画面の上下に共通の枠線を一律追加 ( PR [#1537](https://github.com/cwtickle/danoniplus/pull/1537) )
 - 🐞 **C)** stockForceDel使用中に除外する検索対象が未定義の場合、エラーになる問題を修正 ( PR [#1536](https://github.com/cwtickle/danoniplus/pull/1536) ) <- :boom: [**v25.0.0**](./Changelog-v25#v2500-2022-01-04)
