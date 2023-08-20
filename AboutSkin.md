@@ -21,6 +21,7 @@
 
 |カスタムプロパティ名|スタイル適用先|設定属性|備考|
 |----|----|----|----|
+|--back-border-x|#canvas-frame|border-color|既定は`#666666`|
 |--background|#divBack|background||
 |--back-chartDetail|#scoreDetail|background|譜面明細子画面<br>既定は`--background`|
 |--back-difListL|#difCover|background|譜面選択子画面(左半分)<br>既定は`--background`|
@@ -290,6 +291,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v33.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.2.0)|・全体の画面枠の設定(`--back-border-x`)を追加|
 |[v33.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.1)|・判定系の表記においてグラデーション指定を取り止め|
 |[v33.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.0.0)|・カスタムプロパティ名の設定を実装|
 |[v10.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v10.0.0)|・初期実装|
