@@ -22,7 +22,7 @@
 #### 補足1: layer0のcanvasタグがhtmlページ内にある場合
 - 2.にもあるように、`<div id="canvas-frame">`の配下に`<canvas id="layer0" ...>`がある場合は動作しません。
 - 共通化の影響で外せない場合は、デフォルトスキンを変更することで対処します。
-- `/skin`フォルダの下にある、「danoni_skin_default.css」をコピーして、「danoni_skin_gray.css」を作成してください。  
+- `/skin`フォルダの下にある、「danoni_skin_default.css」をコピーして、「danoni_skin_gray.css」を作成してください。
 その上で、作品ページ内の譜面の中に`|skinType=gray|`を指定すれば反映されるようになります。
 
 #### 補足2: 補足1で、スキンを変更することで対処できる理由
