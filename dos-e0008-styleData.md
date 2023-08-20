@@ -310,6 +310,20 @@
 }
 ```
 
+### 補足
+- デフォルトスキンでこの機能を使用するには、下記のように`canvas`タグが含まれない形にする必要があります。
+- ver10以降のhtmlテンプレートでは`canvas`タグが含まれない形になっているため問題は起こりませんが、  
+v9以前のテンプレートを流用している場合はご注意ください。
+```html
+<div id="canvas-frame">
+   <!-- <canvas id="layer0" width="600" height="500"></canvas> コメントアウト -->
+   <!-- <canvas id="layer1" width="600" height="500"></canvas> コメントアウト -->
+</div>
+```
+- 共通化の関係で`canvas`タグが外せない場合は、別のスキンを適用してください。
+- `/skin`フォルダの下にある、「danoni_skin_default.css」をコピーして、「danoni_skin_gray.css」を作成してください。
+その上で、作品ページ内の譜面の中に`|skinType=gray|`を指定すれば反映されるようになります。
+
 ### 関連項目
 - [スキンファイル仕様](./AboutSkin)
 - [グラデーション仕様](./dos-c0001-gradation)
