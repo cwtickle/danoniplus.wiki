@@ -14,6 +14,13 @@
 g_presetObj.skinType = `light`;
 ```
 
+### デフォルトスキン時のCanvas有効化設定 (g_presetObj.bgCanvasUse)
+⇒ 指定があった場合に優先される譜面ヘッダー：[bgCanvasUse](dos-h0094-bgCanvasUse)
+- デフォルトスキン時、ダンおにのメインdiv(canvas-frame)に対してCanvasタグがあるとき、そのCanvasデータを背景として使用するかどうかを設定します。ver9以前の互換用。詳細は譜面ヘッダーの同名のページをご覧ください。
+```javascript
+g_presetObj.bgCanvasUse = false;
+```
+
 ### デフォルトカスタムJs (g_presetObj.customJs)
 ⇒ 指定があった場合に優先される譜面ヘッダー：[customJs](dos-h0019-customjs)
 - デフォルトのカスタムJsをカンマ区切りで複数設定できます。譜面ヘッダーが指定された場合は上書きされます。  
@@ -43,6 +50,7 @@ g_presetObj.syncBackPath = true;
 
 |Version|変更内容|
 |----|----|
+|[v33.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.3.0)|・デフォルトスキン時のCanvas有効化設定(g_presetObj.bgCanvasUse)を追加|
 |[v26.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1)|・変数名変更<br>　・g_presetSkinType -> g_presetObj.skinType<br>　・g_presetCustomJs -> g_presetObj.customJs<br>　・g_presetCustomCss -> g_presetObj.customCss|
 |[v25.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.4.0)|・背景・マスクモーションで使う画像パスの基準フォルダ設定(g_presetSyncBackPath)を追加|
 |[v25.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.3.0)|・カスタムCss (g_presetCustomCss)を実装|
