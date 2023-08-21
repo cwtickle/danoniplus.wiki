@@ -7,7 +7,7 @@
 
 ## bgCanvasUse
 - デフォルトスキン時、背景としてCanvasデータを使用するかどうかの設定（ver9以前互換）
-- 共通設定 ⇒ [g_presetObj.bgCanvasUse](dos-s0002-customFile#デフォルトスキン時のCanvas有効化設定-g_presetobjbgCanvasUse)
+- 共通設定 ⇒ [g_presetObj.bgCanvasUse](dos-s0002-customFile#デフォルトスキン時のcanvas有効化設定-g_presetobjbgCanvasUse)
 
 ### 使い方
 ```
