@@ -3,7 +3,7 @@
 
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [カスタムデータの取込](dos_header#-カスタムデータの取込)
 
-| [<- skinType](dos-h0054-skinType) | **settingType** | [imgType ->](dos-h0082-imgType) |
+| [<- bgCanvasUse](dos-h0094-bgCanvasUse) | **settingType** | [imgType ->](dos-h0082-imgType) |
 
 ## settingType
 - 作品で使用する共通設定ファイルのタイプ名
@@ -58,4 +58,4 @@
 |[v19.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.3.0)|・カレント＋サブディレクトリ指定に対応|
 |[v10.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v10.0.0)|・初回実装|
 
-| [<- skinType](dos-h0054-skinType) | **settingType** | [imgType ->](dos-h0082-imgType) |
+| [<- bgCanvasUse](dos-h0094-bgCanvasUse) | **settingType** | [imgType ->](dos-h0082-imgType) |
