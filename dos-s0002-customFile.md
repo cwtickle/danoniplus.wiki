@@ -16,7 +16,7 @@ g_presetObj.skinType = `light`;
 
 ### デフォルトスキン時のCanvas有効化設定 (g_presetObj.bgCanvasUse)
 ⇒ 指定があった場合に優先される譜面ヘッダー：[bgCanvasUse](dos-h0094-bgCanvasUse)
-- デフォルトスキン時、ダンおにのメインdiv(canvas-frame)に対してCanvasタグがあるとき、そのCanvasデータを背景として使用するかどうかを設定します。ver9以前の互換用。詳細は譜面ヘッダーの同名のページをご覧ください。
+- デフォルトスキン時、ダンおにのメインdiv(canvas-frame)に対してCanvasタグがあるとき、そのCanvasデータを背景として使用するかどうかを設定します。詳細は譜面ヘッダーの同名のページをご覧ください。
 ```javascript
 g_presetObj.bgCanvasUse = false;
 ```
