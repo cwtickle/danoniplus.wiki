@@ -320,13 +320,11 @@ ver9以前のテンプレートを流用している場合はご注意くださ�
    <!-- <canvas id="layer1" width="600" height="500"></canvas> コメントアウト -->
 </div>
 ```
-- 共通化の関係で`canvas`タグが外せない場合は、別のスキンを適用してください。
-- `/skin`フォルダの下に「danoni_skin_default_add.css」を作成し、下記1文を入れて保存してください。  
+- 共通化の影響で外せない場合、ver33.3.0以降の場合は [bgCanvasUse](./dos-h0094-bgCanvasUse) を `false`に設定すれば対処可能です。
+- それ以前のバージョンの場合、デフォルトスキンを変更することで対処します。
+`/skin`フォルダにある「danoni_skin_default.css」をコピーして「danoni_skin_default_add.css」を作成してください。  
 その上で、作品ページ内の譜面の中に`|skinType=default_add|`を指定すれば反映されるようになります。  
-※下記は、`danoni_skin_default.css`をインポートするのでデフォルトスキンの設定が変わっても追随されます。
-```css
-@import url("danoni_skin_default.css");
-```
+
 
 ### 関連項目
 - [スキンファイル仕様](./AboutSkin)
