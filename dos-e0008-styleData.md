@@ -321,8 +321,11 @@ ver9以前のテンプレートを流用している場合はご注意くださ�
 </div>
 ```
 - 共通化の関係で`canvas`タグが外せない場合は、別のスキンを適用してください。
-- `/skin`フォルダの下にある、「danoni_skin_default.css」をコピーして、「danoni_skin_gray.css」を作成してください。
-その上で、作品ページ内の譜面の中に`|skinType=gray|`を指定すれば反映されるようになります。
+- `/skin`フォルダの下に「danoni_skin_default_add.css」を作成し、下記1文を入れて保存してください。  
+その上で、作品ページ内の譜面の中に`|skinType=default_add|`を指定すれば反映されるようになります。
+```css
+@import url("danoni_skin_default.css"); // defaultスキンと同じ設定をインポート
+```
 
 ### 関連項目
 - [スキンファイル仕様](./AboutSkin)
