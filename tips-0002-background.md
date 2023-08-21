@@ -23,9 +23,10 @@
 - 2.にもあるように、`<div id="canvas-frame">`の配下に`<canvas id="layer0" ...>`がある場合は動作しません。
 - 共通化の影響で外せない場合は、デフォルトスキンを変更することで対処します。
 - `/skin`フォルダの下に「danoni_skin_default_add.css」を作成し、下記1文を入れて保存してください。  
-その上で、作品ページ内の譜面の中に`|skinType=default_add|`を指定すれば反映されるようになります。
+その上で、作品ページ内の譜面の中に`|skinType=default_add|`を指定すれば反映されるようになります。  
+※下記は、`danoni_skin_default.css`をインポートするのでデフォルトスキンの設定が変わっても追随されます。
 ```css
-@import url("danoni_skin_default.css"); // defaultスキンと同じ設定をインポート
+@import url("danoni_skin_default.css");
 ```
 
 #### 補足2: 補足1で、スキンを変更することで対処できる理由
