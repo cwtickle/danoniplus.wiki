@@ -3,7 +3,7 @@
 
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [カスタムデータの取込](dos_header#-カスタムデータの取込)
 
-| [<- autoPreload](dos-h0055-autoPreload) | **skinType** | [settingType ->](dos-h0056-settingType) |
+| [<- autoPreload](dos-h0055-autoPreload) | **skinType** | [bgCanvasUse ->](dos-h0094-bgCanvasUse) |
 
 ## skinType
 - 作品に適用するスキンの設定
@@ -45,4 +45,4 @@ ver25.3.0以降は最大2つの制限が無くなり、3つ以上も指定でき
 |[v19.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.3.0)|・カレント＋サブディレクトリ指定に対応|
 |[v10.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v10.0.0)|・初回実装|
 
-| [<- autoPreload](dos-h0055-autoPreload) | **skinType** | [settingType ->](dos-h0056-settingType) |
+| [<- autoPreload](dos-h0055-autoPreload) | **skinType** | [bgCanvasUse ->](dos-h0094-bgCanvasUse) |
