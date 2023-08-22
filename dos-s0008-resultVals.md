@@ -35,10 +35,20 @@ g_presetObj.resultVals = {
 g_resultObj.exScores = 300;  // [exScore]は`300`に置き換えられる
 ```
 
+### リザルトデータ用のカスタム変数の画像表示設定 (g_presetObj.resultValsView)
+⇒ 指定があった場合に優先される譜面ヘッダー：[resultValsView](dos-h0095-resultValsView)
+- リザルト画像に表示するカスタム変数を `g_presetObj.resultVals` の項目から配列形式で指定します。 
+
+```javascript
+g_presetObj.resultValsView = [`exScore`, `extra`];
+```
+
+
 ## 更新履歴
 
 |Version|変更内容|
 |----|----|
+|[v33.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.3.0)|・リザルトデータ用のカスタム変数の画像表示設定(g_presetObj.resultValsView)を追加|
 |[v26.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1)|・変数名変更<br>　・g_presetResultFormat -> g_presetObj.resultFormat<br>　・g_presetResultVals -> g_presetObj.resultVals|
 |[v16.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v16.2.1)|・リザルトデータのフォーマット設定 (g_presetResultFormat, g_presetResultVals)を実装|
 
