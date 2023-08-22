@@ -93,6 +93,7 @@ ParaFla版をベースとしているため、ほとんどの項目はそのま�
 - [maskresultButton](dos-h0044-maskresultButton) [:pencil:](dos-h0044-maskresultButton/_edit) リザルト画面上のボタン群の有効/無効設定
 - [resultMotionSet](dos-h0048-resultMotionSet) [:pencil:](dos-h0048-resultMotionSet/_edit) リザルトモーションのON/OFF設定
 - [**resultFormat**](dos-h0072-resultFormat) ([🔧](dos-s0008-resultVals#リザルトデータのフォーマット設定-g_presetobjresultformat)) [:pencil:](dos-h0072-resultFormat/_edit) リザルトデータのフォーマット設定
+- [resultValsView](dos-h0095-resultValsView) ([🔧](dos-s0008-resultVals#リザルトデータ用のカスタム変数の画像表示設定-g_presetobjresultvalsview)) [:pencil:](dos-h0095-resultValsView/_edit) リザルトデータ用のカスタム変数の画像表示設定
 
 ## 🏙 カスタムデータの取込
 - [**customJs**](dos-h0019-customjs) ([🔧](dos-s0002-customFile#デフォルトカスタムjs-g_presetobjcustomjs), 🌎) [:pencil:](dos-h0019-customjs/_edit) カスタムjsファイルの指定
