@@ -5,7 +5,7 @@
 
 | [<- resultFormat](dos-h0072-resultFormat) | **resultValsView** || [customJs ->](dos-h0019-customjs) |
 
-## resultFormat
+## resultValsView
 - リザルトデータ用のカスタム変数の画像表示設定
 - 共通設定 ⇒ [g_presetObj.resultValsView](dos-s0008-resultVals#リザルトデータ用のカスタム変数の画像表示設定-g_presetobjresultvalsview)
 
@@ -25,6 +25,7 @@ g_presetObj.resultVals = {
     exScore: `exScores`;     // g_resultObj.exScores が対応
 };
 ```
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/2ba43b21-1782-4f8c-bd3f-46868aa96917" width="50%">
 
 ### 関連項目
 - [共通設定ファイル仕様](dos_setting) &gt; [リザルトデータ](dos-s0008-resultVals)
