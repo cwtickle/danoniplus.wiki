@@ -15,7 +15,16 @@
 ```
 
 ### 説明
-リザルト画像に表示するカスタム変数を `g_presetObj.resultVals` の項目から配列形式で指定します。
+リザルト画像に表示するカスタム変数を `g_presetObj.resultVals` の項目から配列形式で指定します。  
+カンマ区切りで複数選択することが可能です。
+
+#### g_presetObj.resultVals の実装例
+- resultValsViewでは、下記の項目(コロンより前の値)を指定します。
+```javascript
+g_presetObj.resultVals = {
+    exScore: `exScores`;     // g_resultObj.exScores が対応
+};
+```
 
 ### 関連項目
 - [共通設定ファイル仕様](dos_setting) &gt; [リザルトデータ](dos-s0008-resultVals)
