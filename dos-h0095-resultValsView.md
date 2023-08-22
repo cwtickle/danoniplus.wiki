@@ -18,6 +18,8 @@
 リザルト画像に表示するカスタム変数を `g_presetObj.resultVals` の項目から配列形式で指定します。  
 カンマ区切りで複数選択することが可能です。
 
+設定がない場合は、`g_presetObj.resultVals`で定義した項目すべてを出力します。
+
 #### g_presetObj.resultVals の実装例
 - resultValsViewでは、下記の項目(コロンより前の値)を指定します。
 ```javascript
