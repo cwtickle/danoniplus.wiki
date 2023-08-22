@@ -48,7 +48,7 @@ g_presetObj.resultValsView = [`exScore`, `extra`];
 
 |Version|変更内容|
 |----|----|
-|[v33.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.3.0)|・リザルトデータ用のカスタム変数の画像表示設定(g_presetObj.resultValsView)を追加|
+|[v33.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.3.0)|・リザルトデータ用のカスタム変数の画像表示設定 (g_presetObj.resultValsView)を追加|
 |[v26.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1)|・変数名変更<br>　・g_presetResultFormat -> g_presetObj.resultFormat<br>　・g_presetResultVals -> g_presetObj.resultVals|
 |[v16.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v16.2.1)|・リザルトデータのフォーマット設定 (g_presetResultFormat, g_presetResultVals)を実装|
 
