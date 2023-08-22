@@ -3,7 +3,7 @@
 
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [カスタムデータの取込](dos_header#-カスタムデータの取込)
 
-| [<- resultFormat](dos-h0072-resultFormat) || **customJs** | [customCss ->](dos-h0086-customcss) |
+| [<- resultValsView](dos-h0095-resultValsView) || **customJs** | [customCss ->](dos-h0086-customcss) |
 
 ## customJs (customjs)
 - カスタムjsファイルの指定
@@ -61,4 +61,4 @@ g_presetObj.customJs = `init.js,initX.js`;
 |[v10.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v10.0.0)|・`(..)`を先頭に指定することで作品ページと同じフォルダを参照するように変更|
 |[v1.0.0<br>(v0.40.0)](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|・初回実装|
 
-| [<- resultFormat](dos-h0072-resultFormat) || **customJs** | [customCss ->](dos-h0086-customcss) |
+| [<- resultValsView](dos-h0095-resultValsView) || **customJs** | [customCss ->](dos-h0086-customcss) |
