@@ -3,7 +3,7 @@
 
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [タイトル・結果画面の初期設定](dos_header#%EF%B8%8F-タイトル結果画面の初期設定)
 
-| [<- resultMotionSet](dos-h0072-resultFormat) | **resultValsView** || [customJs ->](dos-h0019-customjs) |
+| [<- resultFormat](dos-h0072-resultFormat) | **resultValsView** || [customJs ->](dos-h0019-customjs) |
 
 ## resultFormat
 - リザルトデータ用のカスタム変数の画像表示設定
@@ -26,4 +26,4 @@
 |----|----|
 |[v33.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.3.0)|・初回実装|
 
-| [<- resultMotionSet](dos-h0072-resultFormat) | **resultValsView** || [customJs ->](dos-h0019-customjs) |
+| [<- resultFormat](dos-h0072-resultFormat) | **resultValsView** || [customJs ->](dos-h0019-customjs) |
