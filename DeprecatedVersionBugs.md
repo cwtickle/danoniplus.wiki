@@ -8,18 +8,23 @@
 それ以前のバージョンでは、別の不具合が残っている可能性があります。  
 
 ## v30
+- エラー時に表示される音楽ファイルの参照先URLが実際と異なる ⇒ ( [v33.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.3.0), [fix](https://github.com/cwtickle/danoniplus/pull/1540) )
+- stockForceDel使用中に除外する検索対象が未定義の場合、エラーになる ⇒ ( [v33.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.2.0), [fix](https://github.com/cwtickle/danoniplus/pull/1536) )
 - キー変化でadjustmentやplaybackRateが反映されない ⇒ ( [v33.1.4](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.4), [fix](https://github.com/cwtickle/danoniplus/pull/1534) )
 - フリーズアローの終点と次のフリーズアローの始点が近い場合に先のフリーズアローで枠内NG判定を出すと、後のフリーズアローが反応しなくなる場合がある ⇒ ( [v33.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.2), [fix](https://github.com/cwtickle/danoniplus/pull/1530) )
 
 ## v28
+- stockForceDel使用中に除外する検索対象が未定義の場合、エラーになる ⇒ ( [v33.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.2.0), [fix](https://github.com/cwtickle/danoniplus/pull/1536) )
 - 譜面リストで、上下キーを使って選択した譜面がキー数違いのときにキーコンフィグ画面へ移動すると画面が止まる ⇒ ( [v31.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.1), [v31.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.6.0) / [fix1](https://github.com/cwtickle/danoniplus/pull/1446), [fix2](https://github.com/cwtickle/danoniplus/pull/1470) )
 
 ## v27
+- stockForceDel使用中に除外する検索対象が未定義の場合、エラーになる ⇒ ( [v33.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.2.0), [fix](https://github.com/cwtickle/danoniplus/pull/1536) )
 - 譜面リストで、上下キーを使って選択した譜面がキー数違いのときにキーコンフィグ画面へ移動すると画面が止まる ⇒ ( [v31.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.1), [v31.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.6.0) / [fix1](https://github.com/cwtickle/danoniplus/pull/1446), [fix2](https://github.com/cwtickle/danoniplus/pull/1470) )
 - 11, 11Lkeyの別キーモードでFlatにしたときにスクロールが想定と逆に流れる ⇒ ( [v29.4.3](https://github.com/cwtickle/danoniplus/releases/tag/v29.4.3) / [fix](https://github.com/cwtickle/danoniplus/compare/v29.4.2...v29.4.3) )
 - カスタムキー定義におけるdivXが未定義のとき、ステップゾーンが横に並ばない ⇒ ( [v30.2.3](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3) / [fix](https://github.com/cwtickle/danoniplus/pull/1414) )
 
 ## v26
+- stockForceDel使用中に除外する検索対象が未定義の場合、エラーになる ⇒ ( [v33.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.2.0), [fix](https://github.com/cwtickle/danoniplus/pull/1536) )
 - 譜面リストで、上下キーを使って選択した譜面がキー数違いのときにキーコンフィグ画面へ移動すると画面が止まる ⇒ ( [v31.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.1), [v31.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.6.0) / [fix1](https://github.com/cwtickle/danoniplus/pull/1446), [fix2](https://github.com/cwtickle/danoniplus/pull/1470) )
 - 11, 11Lkeyの別キーモードでFlatにしたときにスクロールが想定と逆に流れる ⇒ ( [v29.4.3](https://github.com/cwtickle/danoniplus/releases/tag/v29.4.3) / [fix](https://github.com/cwtickle/danoniplus/compare/v29.4.2...v29.4.3) )
 - カスタムキー定義におけるdivXが未定義のとき、ステップゾーンが横に並ばない ⇒ ( [v30.2.3](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3) / [fix](https://github.com/cwtickle/danoniplus/pull/1414) )
@@ -28,6 +33,7 @@
 - Motionオプションを使用し、フリーズアローについてタイミングをずらして押したとき、そのズレの中にストップが含まれていると、処理が止まる可能性がある ⇒ ( [v29.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1366) )
 
 ## v25
+- stockForceDel使用中に除外する検索対象が未定義の場合、エラーになる ⇒ ( [v33.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.2.0), [fix](https://github.com/cwtickle/danoniplus/pull/1536) )
 - 譜面リストで、上下キーを使って選択した譜面がキー数違いのときにキーコンフィグ画面へ移動すると画面が止まる ⇒ ( [v31.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.1), [v31.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.6.0) / [fix1](https://github.com/cwtickle/danoniplus/pull/1446), [fix2](https://github.com/cwtickle/danoniplus/pull/1470) )
 - 11, 11Lkeyの別キーモードでFlatにしたときにスクロールが想定と逆に流れる ⇒ ( [v29.4.3](https://github.com/cwtickle/danoniplus/releases/tag/v29.4.3) / [fix](https://github.com/cwtickle/danoniplus/compare/v29.4.2...v29.4.3) )
 - カスタムキー定義におけるdivXが未定義のとき、ステップゾーンが横に並ばない ⇒ ( [v30.2.3](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3) / [fix](https://github.com/cwtickle/danoniplus/pull/1414) )
