@@ -11,14 +11,18 @@
 - コンボ表示、Fast/Slow、推定Adj、Excessive表示、譜面明細画面子画面背景、譜面選択子画面背景についてCSSクラスを分離
 - 結果画面のSNS投稿用画像コピー機能を実装
 - 画面の上下に共通の枠線を一律追加
+- デフォルトスキン時、Canvas背景を有効化するかどうかの設定を追加
+- リザルト画像用にカスタム変数を表示する設定を追加
 
 ### 💡 Feature Updates
-- [v33.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.2.0) / [**v33.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.0) / [**v33.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v33.0.0)
+- [v33.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.3.0) / [v33.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.2.0) / [**v33.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.0) / [**v33.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v33.0.0)
 
 ### 📔 Documentation
 - [スキンファイル仕様](./AboutSkin)
 - [スキン変更 (style_data)](./dos-e0008-styleData)
 - [グラデーション仕様](./dos-c0001-gradation)
+- 譜面ヘッダー仕様 ( [bgCanvasUse](./dos-h0094-bgCanvasUse) / [resultValsView](./dos-h0095-resultValsView) )
+- [共通設定ファイル仕様](./dos_setting) &gt; [カスタムファイル設定](./dos-s0002-customFile) /  [リザルトデータ](./dos-s0008-resultVals)
 
 ## ⭐ v32 ([Changelog](./Changelog-v32))
 - Shift, Ctrl, Altキーの左右キーの割り当てを分離
