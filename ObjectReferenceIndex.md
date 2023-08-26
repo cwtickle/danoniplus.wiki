@@ -101,9 +101,11 @@
     - flowTimeline ()
 8. 結果画面表示
     - resultInit ()
-      - resetCommonBtn (_id, _name, _posObj, _func, _cssClass)
       - withOptions (_flg, _defaultSet, _displayText)
-    - flowResultTimeline ()
+      - copyResultImageData (_msg)
+      - resetCommonBtn (_id, _name, _posObj, _func, _cssClass)
+      - makeLinkButton (_div = divRoot, _param = ``)
+      - flowResultTimeline ()
 
 ## 画面定義関数（補助）
 - [**loadChartFile** (_scoreId)](fnc-c0011-loadChartFile) [:pencil:](fnc-c0011-loadChartFile/_edit)
@@ -163,7 +165,9 @@
 - [**loadScript2** (_url, _requiredFlg, _charset)](fnc-c0010-loadScript) [:pencil:](fnc-c0010-loadScript/_edit)
 - [importCssFile2 (_href)](fnc-c0020-importCssFile) [:pencil:](fnc-c0020-importCssFile/_edit)
 - [**getFilePath** (_fileName, _directory)](fnc-c0037-getFilePath) [:pencil:](fnc-c0037-getFilePath/_edit)
-    - **getFolderAndType** (_path, _pos, _directory)
+- preloadImgFile (_imgPath, { directory = ``, syncBackPath = true }
+- getImageUrlPath (_str)
+- reviseCssText (_str)
 
 #### 色・グラデーション設定
 - [**checkLightOrDark** (_colorStr)](fnc-c0041-checkLightOrDark) [:pencil:](fnc-c0041-checkLightOrDark/_edit)
@@ -199,6 +203,10 @@
   - [drawDefaultBackImage (_key)](fnc-c0024-drawDefaultBackImage) [:pencil:](fnc-c0024-drawDefaultBackImage/_edit)
 - [checkDuplicatedObjects (_obj)](fnc-c0038-checkDuplicatedObjects) [:pencil:](fnc-c0038-checkDuplicatedObjects/_edit)
 
+#### CSSの初期設定
+- getCssCustomProperty (_prop, _propData)
+- getCssCustomProperties ()
+
 #### その他の設定
 - [**copyTextToClipboard** (_textVal, _msg)](fnc-c0028-copyTextToClipboard) [:pencil:](fnc-c0028-copyTextToClipboard/_edit)
 - [**getQueryParamVal** (_name)](fnc-c0025-getQueryParamVal) [:pencil:](fnc-c0025-getQueryParamVal/_edit)
@@ -213,9 +221,12 @@
 - makeSpriteData (_data, _calcFrame)
     - makeSpriteImage (_obj)
     - makeSpriteText (_obj)
+- makeStyleData (_data, _calcFrame)
 - makePlayButton(_func)
 - drawSpriteData (_frame, _spriteName, _depthName)
 - drawMainSpriteData (_frame, _depthName)
+- drawStyleData (_frame, _displayName)
+- drawMainStyleData (_frame)
 - getSpriteJumpFrame (_frames)
 - drawTitleResultMotion (_spriteName)
 - getShadowColor (_colorPos, _arrowColor)
@@ -338,11 +349,10 @@
   - setScrollchData (_scoreNo)
   - getRefData (_header, _dataName)
   - getPriorityList (_header, _type, _scoreNo)
-  - getPriorityHeader ()
+  - getPriorityHeader (_defaultHeaders = [])
   - makeWordData (_scoreNo)
   - makeSpriteWordData (_data, _reverseFlg)
-  - makeBackgroundData (_header, _scoreNo)
-  - makeBackgroundResultData (_header, _resultType, _scoreNo, _defaultType)
+  - makeBackgroundData (_header, _scoreNo, { resultTypes = [] } = {})
 - calcLifeVals (_allArrows)
 - calcLifeVal (_val, _allArrows)
 - getLastFrame (_dataObj, _keyCtrlPtn)
