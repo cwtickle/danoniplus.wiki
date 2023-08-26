@@ -422,5 +422,6 @@
   - scGitter
 - btnRetry [[lbl.b_retry](obj-v0015-g_lblNameObj#画面移動系ボタン)] - リトライボタン
   - scRetry
+- btnCopyImage - リザルト画像コピー用ボタン
 - maskResultSprite - マスクモーション(メイン)
   - maskResultSprite*N*
