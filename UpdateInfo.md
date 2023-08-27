@@ -13,16 +13,18 @@
 - 画面の上下に共通の枠線を一律追加
 - デフォルトスキン時、Canvas背景を有効化するかどうかの設定を追加
 - リザルト画像用にカスタム変数を表示する設定を追加
+- ショートカットキーが通常と異なる場合の表示とその表示エリアの設定を追加
+- カスタムキー位置の下段略記に対応
 
 ### 💡 Feature Updates
-- [v33.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.3.0) / [v33.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.2.0) / [**v33.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.0) / [**v33.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v33.0.0)
+- [**v33.4.0**](https://github.com/cwtickle/danoniplus/releases/tag/v33.4.0) / [v33.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.3.0) / [v33.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.2.0) / [**v33.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.0) / [**v33.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v33.0.0)
 
 ### 📔 Documentation
 - [スキンファイル仕様](./AboutSkin)
 - [スキン変更 (style_data)](./dos-e0008-styleData)
 - [グラデーション仕様](./dos-c0001-gradation)
-- 譜面ヘッダー仕様 ( [bgCanvasUse](./dos-h0094-bgCanvasUse) / [resultValsView](./dos-h0095-resultValsView) )
-- [共通設定ファイル仕様](./dos_setting) ( [カスタムファイル設定](./dos-s0002-customFile) /  [リザルトデータ](./dos-s0008-resultVals) )
+- 譜面ヘッダー仕様 ( [bgCanvasUse](./dos-h0094-bgCanvasUse) / [resultValsView](./dos-h0095-resultValsView) / [scArea](./dos-h0096-scArea) )
+- [共通設定ファイル仕様](./dos_setting) ( [カスタムファイル設定](./dos-s0002-customFile) / [プレイ画面制御](./dos-s0007-viewControl) /  [リザルトデータ](./dos-s0008-resultVals) )
 
 ## ⭐ v32 ([Changelog](./Changelog-v32))
 - Shift, Ctrl, Altキーの左右キーの割り当てを分離
