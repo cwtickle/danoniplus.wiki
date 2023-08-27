@@ -32,7 +32,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v33.4.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v33.3.0...v33.4.0#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v33.4.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v33.4.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v33.4.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v33.4.0/js/lib/danoni_constants.js)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v33.4.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v33.4.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v33.4.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v33.4.0/js/lib/danoni_constants.js)<br>❤️ izkdic
 
 ## v33.3.0 ([2023-08-22](https://github.com/cwtickle/danoniplus/releases/tag/v33.3.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v33.3.0/total)](https://github.com/cwtickle/danoniplus/archive/v33.3.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v33.3.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v33.3.0...master#files_bucket)
