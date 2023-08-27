@@ -363,6 +363,10 @@
   - lblDifName - 譜面名（一部楽曲クレジット）
   - lblTime1 - 現在の経過時間
   - lblTime2 - 総時間
+  - lblRetry ※
+  - lblRetrySc ※
+  - lblTitleBack ※
+  - lblTitleBackSc ※
   - charaJ - 判定キャラクタ（矢印）
   - comboJ - コンボ数（矢印）
   - diffJ - Fast/Slow表示エリア（矢印）
@@ -375,6 +379,8 @@
   - maskSprite*N*
 - lblFrame - 現在のフレーム数
 - lblReady - Ready表示
+
+※プレイ時ショートカットキーが既定と異なる場合のみ表示
 
 ## 結果画面
 <img src="./wiki/id07_result.png" width="100%">
