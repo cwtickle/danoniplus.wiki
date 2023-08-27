@@ -32,6 +32,10 @@
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/c24c3c77-20a2-4069-b59e-2806a3ad5fb4" width="60%">
 
 - 左右拡張時の歌詞表示サンプル
+    - この例では、`|scArea=40|`を指定して左右に40px拡張させています。
+    - なお、拡張するのはプレイ画面のみで、他の画面には影響を与えません。
+    - プレイ画面についても、ライフゲージや歌詞表示・背景・マスクなどの位置は判定数の位置と背景色設定(`--background`)を除き、拡張前の横幅から変わりません。
+
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/8bf2e98d-854f-4052-b51e-0882ba817e8e" width="50%">
 
 ### 関連項目
