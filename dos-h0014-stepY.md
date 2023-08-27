@@ -3,7 +3,7 @@
 
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [プレイ時の初期設定](dos_header#-プレイ時の初期設定) &gt; [プレイ画面位置の設定](dos_header#プレイ画面位置の設定)
 
-| [<- customCreditWidth](dos-h0083-customCreditWidth) | **stepY** | [stepYR ->](dos-h0049-stepYR) |
+| [<- scArea](dos-h0096-scArea) | **stepY** | [stepYR ->](dos-h0049-stepYR) |
 
 ## stepY
 - ステップゾーンのY座標位置の設定
@@ -31,4 +31,4 @@ Reverseの場合は下からstepYを差し引いた位置に配置します。
 |----|----|
 |[v1.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|・初回実装|
 
-| [<- customCreditWidth](dos-h0083-customCreditWidth) | **stepY** | [stepYR ->](dos-h0049-stepYR) |
+| [<- scArea](dos-h0096-scArea) | **stepY** | [stepYR ->](dos-h0049-stepYR) |
