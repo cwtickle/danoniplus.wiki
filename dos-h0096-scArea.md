@@ -7,6 +7,7 @@
 
 ## scArea
 - ショートカットキー表示の横幅拡張設定
+- 共通設定 ⇒ [g_presetObj.scAreaWidth](./dos-s0007-viewControl#ショートカットキーエリアの横幅拡張設定-g_presetobjscareawidth), [g_presetObj.playingLayout](./dos-s0007-viewControl#プレイ画面の表示レイアウト-g_presetobjplayinglayout)
 
 ### 使い方
 ```
