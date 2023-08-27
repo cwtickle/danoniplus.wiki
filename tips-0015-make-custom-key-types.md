@@ -32,6 +32,11 @@
 |pos11x=0,1,8,9,10,11,12,13,14,15,16|
 |div11x=10|
 ```
+- ver33.4.0以降は、posXについては下記のように下段相対指定(`b`+下段左端からの番号)も可能です。
+```
+|pos11x=0,1,8,9,b0,b1,b2,b3,b4,b5,b6|
+```
+
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/4ad9a09c-8054-4e83-93fb-f3f5257ba508" width="60%">
 
 ### 4. 矢印の種類を変更（stepRtnX）
