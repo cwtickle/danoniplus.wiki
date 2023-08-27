@@ -63,10 +63,33 @@ g_presetObj.stockForceDelList = {
 ※英字は小文字で指定する必要があります。  
 ※譜面ヘッダーと同時に指定した場合、両方の設定が反映されます。
 
+### ショートカットキーエリアの横幅拡張設定 (g_presetObj.scAreaWidth)
+⇒ 指定があった場合に優先される譜面ヘッダー：[scArea](dos-h0096-scArea)
+- プレイ画面でショートカットキー表示を行うために拡張する幅をpx単位で指定できます。  
+デフォルトは0pxです。ショートカットキー表示は既定（リトライ: BackSpace, タイトルバック: Delete）と異なる場合に表示します。
+
+```javascript
+g_presetObj.scAreaWidth = 80;
+```
+
+### プレイ画面の表示レイアウト (g_presetObj.playingLayout)
+⇒ 指定があった場合に優先される譜面ヘッダー：[scArea](dos-h0096-scArea)
+- プレイ画面でショートカットキー表示を行う際、拡張先を左右に拡げるか右側だけ拡げるかを設定します。
+
+```javascript
+g_presetObj.playingLayout = `left`;
+```
+
+|設定例|既定|内容|
+|----|----|----|
+|left||左寄せ (右側のみ拡張)|
+|center|*|中央寄せ (左右両方に拡張)|
+
 ## 更新履歴
 
 |Version|変更内容|
 |----|----|
+|[v33.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.4.0)|・ショートカットキーエリアの横幅拡張設定(g_presetObj.scAreaWidth), プレイ画面の表示レイアウト設定(g_presetObj.playingLayout)を追加|
 |[v26.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1)|・変数名変更<br>　・g_presetWordAutoReverse -> g_presetObj.wordAutoReverse<br>　・g_presetUnStockCategories -> g_presetObj.unStockCategories<br>　・g_presetStockForceDelList -> g_presetObj.stockForceDelList|
 |[v25.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.0.0)|・フェードイン前のデータを保持しない設定(g_presetUnStockCategories, g_presetStockForceDelList)を追加|
 |[v15.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.4.0)|・Reverse時の歌詞の自動反転制御設定 (g_presetWordAutoReverse)を実装|
