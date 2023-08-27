@@ -26,9 +26,15 @@
 |2|left<br>(center)|プレイ画面レイアウト<br>　left: 左寄せ (右側のみ拡張)<br>　center: 中央寄せ (左右両方に拡張)|
 
 #### 中央表示での拡張レイアウト（左右に拡張）
+```
+|scArea=80|
+```
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/81dff85c-1c74-488b-b670-6ccc26c429b1" width="70%">
 
 #### 左寄せ時の拡張レイアウト（右のみ拡張）
+```
+|scArea=80,left|
+```
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/c24c3c77-20a2-4069-b59e-2806a3ad5fb4" width="60%">
 
 #### 左右拡張時の歌詞表示サンプル
