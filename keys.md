@@ -312,6 +312,7 @@ ver30.5.0以降は`12_(0)`と括弧付きで指定すれば他のカスタム定
 
 |Version|変更内容|
 |----|----|
+|[v33.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.4.0)|・折り返し位置設定(divX), 表示位置設定(posX)について下段の相対位置表記での指定に対応|
 |[v31.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.4.0)|・キー割当設定(keyCtrlX)について[KeyboardEvent.code](https://developer.mozilla.org/ja/docs/Web/API/KeyboardEvent/code)及び略記での指定に対応|
 |[v31.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v31.3.1)|・カスタムキーリスト(keyExtraList)の指定を原則不要化<br>・読込変数の接頭辞(charaX)を任意化|
 |[v31.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.0)|・カスタムキー定義(stepRtnX)について同一キーパターンの複数化に対応|
