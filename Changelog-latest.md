@@ -27,7 +27,7 @@
 
 ## v33.4.0 ([2023-08-27](https://github.com/cwtickle/danoniplus/releases/tag/v33.4.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v33.4.0/total)](https://github.com/cwtickle/danoniplus/archive/v33.4.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v33.4.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v33.4.0...master#files_bucket)
-- ⭐ ショートカットキーが通常と異なる場合の表示とその表示エリアの設定を追加 ( PR [#1544](https://github.com/cwtickle/danoniplus/pull/1544) )
+- ⭐ プレイ画面のショートカットキーが通常と異なる場合の表示とその表示エリアの設定を追加 ( PR [#1544](https://github.com/cwtickle/danoniplus/pull/1544) )
 - ⭐ カスタムキー位置の下段略記に対応 ( PR [#1546](https://github.com/cwtickle/danoniplus/pull/1546), Issue [#1545](https://github.com/cwtickle/danoniplus/pull/1545) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v33.4.0)
