@@ -15,7 +15,6 @@
 - リザルト画像用にカスタム変数を表示する設定を追加
 - ショートカットキーが通常と異なる場合の表示とその表示エリアの設定を追加
 - カスタムキー位置の下段略記に対応
-- SNS投稿用リザルト画像のプレビュー機能を追加
 
 ### 💡 Feature Updates
 - [v33.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.5.0) / [**v33.4.0**](https://github.com/cwtickle/danoniplus/releases/tag/v33.4.0) / [v33.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.3.0) / [v33.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.2.0) / [**v33.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.0) / [**v33.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v33.0.0)
