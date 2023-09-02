@@ -158,6 +158,8 @@
 |<kbd>C</kbd>|結果をクリップボードへコピー(<kbd>Ctrl</kbd>+<kbd>C</kbd>)時は無効)<br>Copy the result to the clipboard (Invalid when <kbd>Ctrl</kbd>+<kbd>C</kbd>)|
 |<kbd>T</kbd>|結果をTwitterへ投稿<br>Post the results to Twitter|
 |<kbd>G</kbd>|結果をGitterへ投稿（リンクのみ）<br>Post the results to Gitter (link only)|
+|<kbd>P</kbd>|結果をSNS投稿用の画像として作成しクリップボードへコピー<br>Create the result as an image for SNS posting and copy it to the clipboard|
+|<kbd>Shift</kbd>+<kbd>P</kbd>|SNS投稿用の画像を表示（コピー可能）<br>Display images for SNS posting (can be copied)|
 |<kbd>Backspace</kbd>|リトライ(MacOS/iPadでは<kbd>Delete</kbd>)<br>Play again (<kbd>Delete</kbd> in MacOS, iPad)|
 
 ### 関連項目
@@ -167,6 +169,8 @@
 
 |Version|変更内容|
 |----|----|
+|[v33.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.5.0)|・SNS投稿用の画像を表示する機能を実装|
+|[v33.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.0)|・結果をSNS投稿用の画像として作成しクリップボードへコピーする機能を実装<br>(クリップボードコピーに対応しない場合はSNS投稿用の画像を表示)|
 |[v32.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v32.6.1)|・Excessive追加に伴い、ショートカットキーを割り当て|
 |[v32.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.5.0)|・譜面明細表示の順番変更に伴い、ショートカットキーを入れ替え|
 |[v31.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.0)|・HitPosition追加に伴い、ショートカットキーを割り当て|
