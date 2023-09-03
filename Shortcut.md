@@ -136,9 +136,7 @@
 |<kbd>Enter</kbd> or <kbd>NumEnter</kbd>|次の画面へ(iOS限定)<br>Go to the next screen (iOS only)|
 
 ## Main / プレイ画面
-- プレイ画面におけるショートカットキーは一般的な場合。  
-作品によっては割り当て先が異なる場合がある。  
-キーコンフィグ画面にて確認できる。
+- プレイ画面におけるショートカットキーは一般的な場合を表示している。  
 
 |対応キー|操作|
 |----|----|
@@ -146,6 +144,11 @@
 |<kbd>Backspace</kbd>|リトライ(MacOS/iPadでは<kbd>Delete</kbd>)<br>Play again (<kbd>Delete</kbd> in MacOS, iPad)|
 |<kbd>PageUp</kbd>|Hidden+, Sudden+時、レーンカバーを奥側へ移動<br>When "Hidden+" or "Sudden+" is selected, the lane cover is moved to the far side.|
 |<kbd>PageDown</kbd>|Hidden+, Sudden+時、レーンカバーを手前側へ移動<br>When "Hidden+" or "Sudden+" is selected, the lane cover is moved to the front side.|
+
+### プレイ画面ショートカットの特殊割り当て
+- リトライ・タイトルバックについては作品によっては割り当て先が異なる場合がある。
+- キーコンフィグ画面で確認できるほか、ver33.4.0以降は通常と異なる場合のみ右下に対応するショートカットキーが表示される。  
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/ef172c31-bf10-4b11-8e23-1cec6a5d1ee9" width="70%">
 
 ## Result / 結果画面
 <img src="./wiki/shortcut_result.png" width="70%">
