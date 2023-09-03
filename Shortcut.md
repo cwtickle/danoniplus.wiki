@@ -151,9 +151,8 @@
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/ef172c31-bf10-4b11-8e23-1cec6a5d1ee9" width="70%">
 
 ## Result / 結果画面
-<img src="./wiki/shortcut_result.png" width="70%">
-
-- 結果画面のみ、2秒の待ち時間を設けてから有効化する
+- 結果画面のみ、2秒の待ち時間を設けてから有効化する。  
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/11f31cab-6a28-4aac-bf93-87cfa37bf884" width="70%">
 
 |対応キー|操作|
 |----|----|
