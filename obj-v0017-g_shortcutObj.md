@@ -33,57 +33,90 @@ const g_shortcutObj = {
     },
     option: {
         ShiftLeft_KeyD: { id: `lnkDifficultyL` },
+        ShiftRight_KeyD: { id: `lnkDifficultyL` },
         KeyD: { id: `lnkDifficultyR` },
+
         ShiftLeft_ArrowRight: { id: `lnkSpeedR` },
+        ShiftRight_ArrowRight: { id: `lnkSpeedR` },
         AltLeft_ArrowRight: { id: `lnkSpeedHR` },
+        AltRight_ArrowRight: { id: `lnkSpeedHR` },
         ArrowRight: { id: `lnkSpeedRR` },
         ShiftLeft_ArrowLeft: { id: `lnkSpeedL` },
+        ShiftRight_ArrowLeft: { id: `lnkSpeedL` },
         AltLeft_ArrowLeft: { id: `lnkSpeedHL` },
+        AltRight_ArrowLeft: { id: `lnkSpeedHL` },
         ArrowLeft: { id: `lnkSpeedLL` },
+
         KeyL: { id: `lnkDifficulty` },
 
         ShiftLeft_KeyM: { id: `lnkMotionL` },
+        ShiftRight_KeyM: { id: `lnkMotionL` },
         KeyM: { id: `lnkMotionR` },
         ArrowUp: { id: `lnkScrollL` },
         ArrowDown: { id: `lnkScrollR` },
         KeyR: { id: `lnkReverseR`, dfId: `lnkReverseR`, exId: `btnReverse` },
 
         ShiftLeft_KeyS: { id: `lnkShuffleL` },
+        ShiftRight_KeyS: { id: `lnkShuffleL` },
         KeyS: { id: `lnkShuffleR` },
         ShiftLeft_KeyA: { id: `lnkAutoPlayL` },
+        ShiftRight_KeyA: { id: `lnkAutoPlayL` },
         KeyA: { id: `lnkAutoPlayR` },
         ShiftLeft_KeyG: { id: `lnkGaugeL` },
+        ShiftRight_KeyG: { id: `lnkGaugeL` },
         KeyG: { id: `lnkGaugeR` },
+        KeyE: { id: `lnkExcessive` },
 
         AltLeft_ShiftLeft_Semicolon: { id: `lnkAdjustmentHR` },
+        AltLeft_ShiftRight_Semicolon: { id: `lnkAdjustmentHR` },
+        AltRight_ShiftLeft_Semicolon: { id: `lnkAdjustmentHR` },
+        AltRight_ShiftRight_Semicolon: { id: `lnkAdjustmentHR` },
         ShiftLeft_Semicolon: { id: `lnkAdjustmentR` },
+        ShiftRight_Semicolon: { id: `lnkAdjustmentR` },
         AltLeft_Semicolon: { id: `lnkAdjustmentRRR` },
+        AltRight_Semicolon: { id: `lnkAdjustmentRRR` },
         Semicolon: { id: `lnkAdjustmentRR` },
         AltLeft_ShiftLeft_Minus: { id: `lnkAdjustmentHL` },
+        AltLeft_ShiftRight_Minus: { id: `lnkAdjustmentHL` },
+        AltRight_ShiftLeft_Minus: { id: `lnkAdjustmentHL` },
+        AltRight_ShiftRight_Minus: { id: `lnkAdjustmentHL` },
         ShiftLeft_Minus: { id: `lnkAdjustmentL` },
+        ShiftRight_Minus: { id: `lnkAdjustmentL` },
         AltLeft_Minus: { id: `lnkAdjustmentLLL` },
+        AltRight_Minus: { id: `lnkAdjustmentLLL` },
         Minus: { id: `lnkAdjustmentLL` },
 
         AltLeft_ShiftLeft_NumpadAdd: { id: `lnkAdjustmentHR` },
+        AltLeft_ShiftRight_NumpadAdd: { id: `lnkAdjustmentHR` },
+        AltRight_ShiftLeft_NumpadAdd: { id: `lnkAdjustmentHR` },
+        AltRight_ShiftRight_NumpadAdd: { id: `lnkAdjustmentHR` },
         ShiftLeft_NumpadAdd: { id: `lnkAdjustmentR` },
+        ShiftRight_NumpadAdd: { id: `lnkAdjustmentR` },
         AltLeft_NumpadAdd: { id: `lnkAdjustmentRRR` },
+        AltRight_NumpadAdd: { id: `lnkAdjustmentRRR` },
         NumpadAdd: { id: `lnkAdjustmentRR` },
         AltLeft_ShiftLeft_NumpadSubtract: { id: `lnkAdjustmentHL` },
+        AltLeft_ShiftRight_NumpadSubtract: { id: `lnkAdjustmentHL` },
+        AltRight_ShiftLeft_NumpadSubtract: { id: `lnkAdjustmentHL` },
+        AltRight_ShiftRight_NumpadSubtract: { id: `lnkAdjustmentHL` },
         ShiftLeft_NumpadSubtract: { id: `lnkAdjustmentL` },
+        ShiftRight_NumpadSubtract: { id: `lnkAdjustmentL` },
         AltLeft_NumpadSubtract: { id: `lnkAdjustmentLLL` },
+        ShiftRight_NumpadSubtract: { id: `lnkAdjustmentL` },
         NumpadSubtract: { id: `lnkAdjustmentLL` },
 
         ShiftLeft_KeyV: { id: `lnkVolumeL` },
+        ShiftRight_KeyV: { id: `lnkVolumeL` },
         KeyV: { id: `lnkVolumeR` },
 
         KeyI: { id: `btnGraph` },
-        Digit1: { id: `lnkSpeedG` },
-        Digit2: { id: `lnkDensityG` },
+        Digit1: { id: `lnkDensityG` },
+        Digit2: { id: `lnkSpeedG` },
         Digit3: { id: `lnkToolDifG` },
-        Numpad1: { id: `lnkSpeedG` },
-        Numpad2: { id: `lnkDensityG` },
+        Numpad1: { id: `lnkDensityG` },
+        Numpad2: { id: `lnkSpeedG` },
         Numpad3: { id: `lnkToolDifG` },
-        KeyQ: { id: `lnkSpeedG` },
+        KeyQ: { id: `lnkDensityG` },
         KeyP: { id: `lnkDifInfo` },
         KeyZ: { id: `btnSave` },
 
@@ -92,10 +125,12 @@ const g_shortcutObj = {
         Enter: { id: `btnPlay` },
         NumpadEnter: { id: `btnPlay` },
         ShiftLeft_Tab: { id: `btnBack` },
+        ShiftRight_Tab: { id: `btnBack` },
         Tab: { id: `btnDisplay` },
     },
     difSelector: {
         ShiftLeft_KeyD: { id: `lnkDifficultyL` },
+        ShiftRight_KeyD: { id: `lnkDifficultyL` },
         KeyD: { id: `lnkDifficultyR` },
         KeyR: { id: `difRandom` },
         KeyL: { id: `lnkDifficulty` },
@@ -103,13 +138,13 @@ const g_shortcutObj = {
         ArrowUp: { id: `btnDifU` },
 
         KeyI: { id: `btnGraph` },
-        Digit1: { id: `lnkSpeedG` },
-        Digit2: { id: `lnkDensityG` },
+        Digit1: { id: `lnkDensityG` },
+        Digit2: { id: `lnkSpeedG` },
         Digit3: { id: `lnkToolDifG` },
-        Numpad1: { id: `lnkSpeedG` },
-        Numpad2: { id: `lnkDensityG` },
+        Numpad1: { id: `lnkDensityG` },
+        Numpad2: { id: `lnkSpeedG` },
         Numpad3: { id: `lnkToolDifG` },
-        KeyQ: { id: `lnkSpeedG` },
+        KeyQ: { id: `lnkDensityG` },
         KeyP: { id: `lnkDifInfo` },
 
         Escape: { id: `btnBack` },
@@ -117,17 +152,22 @@ const g_shortcutObj = {
         Enter: { id: `lnkDifficulty` },
         NumpadEnter: { id: `lnkDifficulty` },
         ShiftLeft_Tab: { id: `btnBack` },
+        ShiftRight_Tab: { id: `btnBack` },
         Tab: { id: `btnDisplay` },
     },
     settingsDisplay: {
         ShiftLeft_KeyA: { id: `lnkAppearanceL` },
+        ShiftRight_KeyA: { id: `lnkAppearanceL` },
         KeyA: { id: `lnkAppearanceR` },
         ShiftLeft_KeyO: { id: `lnkOpacityL` },
+        ShiftRight_KeyO: { id: `lnkOpacityL` },
         KeyO: { id: `lnkOpacityR` },
 
         ShiftLeft_KeyB: { id: `lnkHitPositionR` },
+        ShiftRight_KeyB: { id: `lnkHitPositionR` },
         KeyB: { id: `lnkHitPositionRR` },
         ShiftLeft_KeyT: { id: `lnkHitPositionL` },
+        ShiftRight_KeyT: { id: `lnkHitPositionL` },
         KeyT: { id: `lnkHitPositionLL` },
 
         Digit1: { id: `lnkstepZone` },
@@ -164,6 +204,7 @@ const g_shortcutObj = {
         Enter: { id: `btnPlay` },
         NumpadEnter: { id: `btnPlay` },
         ShiftLeft_Tab: { id: `btnBack` },
+        ShiftRight_Tab: { id: `btnBack` },
         Tab: { id: `btnSettings` },
     },
     keyConfig: {
@@ -178,10 +219,13 @@ const g_shortcutObj = {
     result: {
         Escape: { id: `btnBack` },
         ShiftLeft_Tab: { id: `btnBack` },
+        ShiftRight_Tab: { id: `btnBack` },
         ControlLeft_KeyC: { id: `` },
+        ControlRight_KeyC: { id: `` },
         KeyC: { id: `btnCopy`, reset: true },
         KeyT: { id: `btnTweet`, reset: true },
         KeyG: { id: `btnGitter`, reset: true },
+        KeyP: { id: `btnCopyImage` },
         Backspace: { id: `btnRetry` },
     },
 };
@@ -195,6 +239,10 @@ const g_shortcutObj = {
 
 |Version|変更内容|
 |----|----|
+|[v33.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.5.0)|・SNS投稿用の画像を表示する機能を実装|
+|[v33.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.0)|・結果をSNS投稿用の画像として作成しクリップボードへコピーする機能を実装<br>(クリップボードコピーに対応しない場合はSNS投稿用の画像を表示)|
+|[v32.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v32.6.1)|・Excessive追加に伴い、ショートカットキーを割り当て|
+|[v32.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.5.0)|・譜面明細表示の順番変更に伴い、ショートカットキーを入れ替え|
 |[v31.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.0)|・HitPosition追加に伴い、ショートカットキーを割り当て|
 |[v28.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v28.0.1)|・譜面明細画面の速度変化／譜面密度グラフ、譜面レベル表示を切替するショートカットキーを復活（画面の非表示を兼ねる）|
 |[v27.8.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.8.0)|・譜面明細画面の速度変化グラフ、譜面密度グラフ、譜面レベル表示に移動するショートカットキーを割り当て<br>・譜面明細画面のページ切替に関するショートカットを廃止|
