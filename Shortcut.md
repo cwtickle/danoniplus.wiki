@@ -166,12 +166,14 @@
 
 ### 関連項目
 - オブジェクト一覧 &gt; [g_shortcutObj](obj-v0017-g_shortcutObj)
+- 譜面ヘッダー仕様 ( [scArea](./dos-h0096-scArea) )
 
 ### 更新履歴
 
 |Version|変更内容|
 |----|----|
 |[v33.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.5.0)|・SNS投稿用の画像を表示する機能を実装|
+|[v33.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.4.0)|・プレイ画面のショートカットキーが通常と異なる場合に、プレイ画面右下に表示するよう変更|
 |[v33.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.0)|・結果をSNS投稿用の画像として作成しクリップボードへコピーする機能を実装<br>(クリップボードコピーに対応しない場合はSNS投稿用の画像を表示)|
 |[v32.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v32.6.1)|・Excessive追加に伴い、ショートカットキーを割り当て|
 |[v32.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.5.0)|・譜面明細表示の順番変更に伴い、ショートカットキーを入れ替え|
