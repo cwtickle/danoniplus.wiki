@@ -311,7 +311,9 @@ Type1～4では、左側のカラーパレットを使用することでグル�
 最終的な判定やランク、ハイスコア差分やFast/Slowが画面に表示されます。  
 「Tweet」ボタンを押すことでTwitterへ投稿が可能です。
 
-<img src="./wiki/41game-resultView1_v24.png" width="70%">
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/236c1e8f-7a1b-4677-a96a-0ad873e8a87f" width="70%">
+
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/07e6cf4c-bbf0-43f3-9c38-5e03efc4b7ea" width="70%">
 
 ### Rank / ランク
 - ランクは下記の基準で決定します。  
