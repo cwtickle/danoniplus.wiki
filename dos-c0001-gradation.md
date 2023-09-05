@@ -20,7 +20,7 @@
 
 ### 記述仕様
 ```
-グラデーション記述(コロン区切りで記述)@グラデーションの種類;他の設定1;他の設定2;...
+グラデーション記述(コロン区切りで記述)@グラデーションの種類;;他の設定1;;他の設定2;;...
 ```
 - グラデーション種類を省略した場合：linear-gradient が指定されます。
 - linear-gradient でグラデーション方向を省略した場合：to rightが指定されます。
@@ -67,6 +67,7 @@ https://developer.mozilla.org/ja/docs/Web/CSS/CSS_Images/Using_CSS_gradients
 
 |Version|変更内容|
 |----|----|
+|[v33.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v33.5.1)|・グラデーション以外の記述のセパレート文字を`;`から`;;`に変更|
 |[v33.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.0.0)|・グラデーション以外の記述ができるように拡張|
 |[v19.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.2.0)|・色名指定時、透明度を指定できるように変更|
 |[v14.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v14.1.0)|・色名指定に対応|
