@@ -1,13 +1,13 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/Changelog-latest) | Japanese** 
 
 | **v33** | [**v32 ->**](./Changelog-v32)  
-(**🔖 [11 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av33)** )
+(**🔖 [12 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av33)** )
 
 ## 🔃 Files changed (v33)
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v33.5.0/danoni_main.js)|**v33.5.0**|
+|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v33.5.1/danoni_main.js)|**v33.5.1**|
 |/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v33.4.0/danoni_constants.js)|[v33.4.0](./Changelog-latest#v3340-2023-08-27)|
 |/css|danoni_main.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v33.2.0/danoni_main.css)|[v33.2.0](./Changelog-latest#v3320-2023-08-20)|
 |/skin|danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v33.0.0/skin_css.zip)|[v33.0.0](./Changelog-latest#v3300-2023-07-29)|
@@ -24,6 +24,16 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v33.5.1 ([2023-09-05](https://github.com/cwtickle/danoniplus/releases/tag/v33.5.1))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v33.5.1/total)](https://github.com/cwtickle/danoniplus/archive/v33.5.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v33.5.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v33.5.1...master#files_bucket)
+- ⭐ グラデーション記法において、グラデーション外を指定する場合のセパレート文字を `;` から `;;` に変更 ( PR [#1554](https://github.com/cwtickle/danoniplus/pull/1554) )
+- 🐞 **C)** グラデーション記法の仕様矛盾により、色名＋透明度の指定ができない問題を修正 ( PR [#1554](https://github.com/cwtickle/danoniplus/pull/1554) ) 
+<- :boom: [**v33.0.0**](./Changelog-latest#v3300-2023-07-29)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v33.5.1)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v33.5.0...v33.5.1#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v33.5.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v33.5.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v33.5.1/js/danoni_main.js)
 
 ## v33.5.0 ([2023-09-02](https://github.com/cwtickle/danoniplus/releases/tag/v33.5.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v33.5.0/total)](https://github.com/cwtickle/danoniplus/archive/v33.5.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v33.5.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v33.5.0...master#files_bucket)
