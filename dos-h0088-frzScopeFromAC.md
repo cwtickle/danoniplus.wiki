@@ -3,7 +3,7 @@
 
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [プレイ時の初期設定](dos_header#-プレイ時の初期設定) &gt; [矢印・フリーズアロー色の設定](dos_header#矢印フリーズアロー色の設定)
 
-| [<- defaultFrzColorUse](dos-h0063-defaultFrzColorUse) | **frzScopeFromAC** || [playingX ->](dos-h0070-playingX) |
+| [<- defaultFrzColorUse](dos-h0063-defaultFrzColorUse) | **frzScopeFromAC** || [playingX / playingY ->](dos-h0070-playingX) |
 
 ## frzScopeFromAC
 - 矢印色変化をフリーズアロー色変化に自動適用する範囲の設定
@@ -45,4 +45,4 @@ g_presetObj.frzScopeFromAC = [`Normal`]; // 通常時のみ追随
 |----|----|
 |[v25.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v25.5.1)|・初回実装|
 
-| [<- defaultFrzColorUse](dos-h0063-defaultFrzColorUse) | **frzScopeFromAC** || [playingX ->](dos-h0070-playingX) |
+| [<- defaultFrzColorUse](dos-h0063-defaultFrzColorUse) | **frzScopeFromAC** || [playingX / playingY ->](dos-h0070-playingX) |
