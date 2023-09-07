@@ -3,7 +3,7 @@
 
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [クレジット関連、共通設定](dos_header#-クレジット関連共通設定)
 
-| [<- autoSpread](dos-h0089-autoSpread) | **windowWidth** | [windowAlign ->](dos-h0091-windowAlign) |
+| [<- autoSpread](dos-h0089-autoSpread) | **windowWidth** | [windowHeight ->](dos-h0097-windowHeight) |
 
 ## windowWidth
 - 画面ウィンドウの横幅設定
@@ -27,4 +27,4 @@
 |----|----|
 |[v27.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.1.0)|・初回実装|
 
-| [<- autoSpread](dos-h0089-autoSpread) | **windowWidth** | [windowAlign ->](dos-h0091-windowAlign) |
+| [<- autoSpread](dos-h0089-autoSpread) | **windowWidth** | [windowHeight ->](dos-h0097-windowHeight) |
