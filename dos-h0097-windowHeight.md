@@ -5,7 +5,7 @@
 
 | [<- windowWidth](dos-h0090-windowWidth) | **windowHeight** | [windowAlign ->](dos-h0091-windowAlign) |
 
-## windowWidth
+## windowHeight
 - 画面ウィンドウの高さ設定
 
 ### 使い方
