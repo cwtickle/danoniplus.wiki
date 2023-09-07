@@ -14,7 +14,8 @@
 |playingY=20|
 ```
 ### 説明
-プレイ画面のうち、ゲーム表示エリアのX座標(playingX), Y座標(playingY)を設定します。デフォルトはどちらも0pxです。
+プレイ画面のうち、ゲーム表示エリアのX座標(playingX), Y座標(playingY)を設定します。  
+デフォルトはどちらも0pxです。
 
 #### playingXを変更した場合
 <img src="https://user-images.githubusercontent.com/44026291/199850377-f4516af7-d8c4-452e-8561-4f6f4eade429.png" width="100%">
