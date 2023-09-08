@@ -96,7 +96,8 @@ g_presetObj.playingY = 20;
 
 ### ゲーム表示エリアの横幅、高さ (g_presetObj.playingWidth, g_presetObj.playingHeight)
 ⇒ 指定があった場合に優先される譜面ヘッダー：[playingWidth, playingHeight](dos-h0071-playingWidth)
-- プレイ画面のうち、ゲーム表示エリアの横幅、高さを指定します。デフォルトはプレイ画面の横幅／高さです。
+- プレイ画面のうち、ゲーム表示エリアの横幅、高さを指定します。  
+デフォルトはプレイ画面の横幅／高さです。
 ```javascript
 g_presetObj.playingWidth = 600;
 g_presetObj.playingHeight = 570;
