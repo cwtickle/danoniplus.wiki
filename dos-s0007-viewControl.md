@@ -110,7 +110,7 @@ g_presetObj.playingHeight = 570;
 
 |Version|変更内容|
 |----|----|
-|[v33.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.7.0)|・ゲーム表示エリアのX, Y座標(g_presetObj.playingX, g_presetObj.playingY), 横幅、高さ(g_presetObj.playingWidth, g_presetObj.playingHeight)を追加|
+|[v33.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.7.0)|・ゲーム表示エリアのX, Y座標位置設定(g_presetObj.playingX, g_presetObj.playingY), 横幅、高さ設定(g_presetObj.playingWidth, g_presetObj.playingHeight)を追加|
 |[v33.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.4.0)|・ショートカットキーエリアの横幅拡張設定(g_presetObj.scAreaWidth), プレイ画面の表示レイアウト設定(g_presetObj.playingLayout)を追加|
 |[v26.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1)|・変数名変更<br>　・g_presetWordAutoReverse -> g_presetObj.wordAutoReverse<br>　・g_presetUnStockCategories -> g_presetObj.unStockCategories<br>　・g_presetStockForceDelList -> g_presetObj.stockForceDelList|
 |[v25.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.0.0)|・フェードイン前のデータを保持しない設定(g_presetUnStockCategories, g_presetStockForceDelList)を追加|
