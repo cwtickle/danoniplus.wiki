@@ -42,6 +42,8 @@
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v33.5.1...v33.6.0#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v33.6.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v33.6.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v33.6.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v33.6.0/js/lib/danoni_constants.js)<br>❤️ LaV ( @lvenier )
 
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/2c9eb38a-2f9d-46b4-937a-9522eb6b30d6" width="50%"><img src="https://github.com/cwtickle/danoniplus/assets/44026291/9fb21a72-ea58-4055-a4e0-6836e7cb1f1e" width="50%">
+
 ## v33.5.1 ([2023-09-05](https://github.com/cwtickle/danoniplus/releases/tag/v33.5.1))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v33.5.1/total)](https://github.com/cwtickle/danoniplus/archive/v33.5.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v33.5.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v33.5.1...master#files_bucket)
 - ⭐ グラデーション記法において、グラデーション外を指定する場合のセパレート文字を `;` から `;;` に変更 ( PR [#1554](https://github.com/cwtickle/danoniplus/pull/1554) )
