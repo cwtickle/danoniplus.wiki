@@ -7,6 +7,7 @@
 
 ## windowHeight
 - 画面ウィンドウの高さ設定
+- 共通設定 ⇒ [g_presetObj.autoMinHeight](dos-s0001-makerInfo#最小高さ設定-g_presetobjautominheight)
 
 ### 使い方
 ```
