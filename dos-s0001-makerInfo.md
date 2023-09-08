@@ -40,6 +40,13 @@ g_presetObj.autoSpread = false;
 g_presetObj.autoMinWidth = 600;
 ```
 
+### 最小高さ設定 (g_presetObj.autoMinHeight)
+⇒ 指定があった場合に優先される譜面ヘッダー：[windowHeight](dos-h0097-windowHeight)
+- 作品共通の最小の高さを設定します。デフォルト値は`500px`です。  
+```javascript
+g_presetObj.autoMinHeight = 500;
+```
+
 ### ウィンドウ位置 (g_presetObj.windowAlign)
 ⇒ 指定があった場合に優先される譜面ヘッダー：[windowAlign](dos-h0091-windowAlign)
 - 作品部分のウィンドウ位置を左寄せ(left)/中央(center)/右寄せ(right)から選択します。  
@@ -52,6 +59,7 @@ g_presetObj.windowAlign = `left`;
 
 |Version|変更内容|
 |----|----|
+|[v33.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.7.0)|・最小高さ設定 (g_presetObj.autoMinHeight)を追加|
 |[v29.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v29.2.0)|・譜面製作者名 (g_presetObj.tuning)に対して言語別の設定を追加|
 |[v27.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.1.0)|・自動横幅拡張設定 (g_presetObj.autoSpread)、最小横幅設定 (g_presetObj.autoMinWidth)、<br>　ウィンドウ位置 (g_presetObj.windowAlign)を追加|
 |[v26.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1)|・変数名変更<br>　・g_presetTuning -> g_presetObj.tuning<br>　・g_presetTuningUrl -> g_presetObj.tuningUrl|
