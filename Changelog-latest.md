@@ -1,14 +1,14 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/Changelog-latest) | Japanese** 
 
 | **v33** | [**v32 ->**](./Changelog-v32)  
-(**🔖 [13 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av33)** )
+(**🔖 [14 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av33)** )
 
 ## 🔃 Files changed (v33)
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v33.6.0/danoni_main.js)|**v33.6.0**|
-|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v33.6.0/danoni_constants.js)|**v33.6.0**|
+|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v33.7.0/danoni_main.js)|**v33.7.0**|
+|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v33.6.0/danoni_constants.js)|[v33.6.0](./Changelog-latest#v3360-2023-09-07)|
 |/css|danoni_main.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v33.2.0/danoni_main.css)|[v33.2.0](./Changelog-latest#v3320-2023-08-20)|
 |/skin|danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v33.0.0/skin_css.zip)|[v33.0.0](./Changelog-latest#v3300-2023-07-29)|
 
@@ -25,6 +25,15 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
+## v33.7.0 ([2023-09-08](https://github.com/cwtickle/danoniplus/releases/tag/v33.7.0))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v33.7.0/total)](https://github.com/cwtickle/danoniplus/archive/v33.7.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v33.7.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v33.7.0...master#files_bucket)
+- ⭐ 共通設定ファイルに画面位置調整を行う設定を追加 ( PR [#1559](https://github.com/cwtickle/danoniplus/pull/1559) )
+- 🐞 **B)** 空のレーンが存在するときに、preblankframeが正しく計算されない問題を修正 ( PR [#1558](https://github.com/cwtickle/danoniplus/pull/1558) ) <- :boom: [**v33.5.0**](./Changelog-latest#v3350-2023-09-02)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v33.7.0)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v33.6.0...v33.7.0#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v33.7.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v33.7.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v33.7.0/js/danoni_main.js)
+
 ## v33.6.0 ([2023-09-07](https://github.com/cwtickle/danoniplus/releases/tag/v33.6.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v33.6.0/total)](https://github.com/cwtickle/danoniplus/archive/v33.6.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v33.6.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v33.6.0...master#files_bucket)
 - ⭐ ウィンドウの高さやY座標調整ができる機能を実装 ( PR [#1556](https://github.com/cwtickle/danoniplus/pull/1556) )
@@ -36,8 +45,7 @@
 ## v33.5.1 ([2023-09-05](https://github.com/cwtickle/danoniplus/releases/tag/v33.5.1))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v33.5.1/total)](https://github.com/cwtickle/danoniplus/archive/v33.5.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v33.5.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v33.5.1...master#files_bucket)
 - ⭐ グラデーション記法において、グラデーション外を指定する場合のセパレート文字を `;` から `;;` に変更 ( PR [#1554](https://github.com/cwtickle/danoniplus/pull/1554) )
-- 🐞 **C)** グラデーション記法の仕様矛盾により、色名＋透明度の指定ができない問題を修正 ( PR [#1554](https://github.com/cwtickle/danoniplus/pull/1554) ) 
-<- :boom: [**v33.0.0**](./Changelog-latest#v3300-2023-07-29)
+- 🐞 **C)** グラデーション記法の仕様矛盾により、色名＋透明度の指定ができない問題を修正 ( PR [#1554](https://github.com/cwtickle/danoniplus/pull/1554) ) <- :boom: [**v33.0.0**](./Changelog-latest#v3300-2023-07-29)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v33.5.1)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v33.5.0...v33.5.1#files_bucket)
