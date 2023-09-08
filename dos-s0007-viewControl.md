@@ -85,10 +85,31 @@ g_presetObj.playingLayout = `left`;
 |left||左寄せ (右側のみ拡張)|
 |center|*|中央寄せ (左右両方に拡張)|
 
+### ゲーム表示エリアのX, Y座標 (g_presetObj.playingX, g_presetObj.playingY)
+⇒ 指定があった場合に優先される譜面ヘッダー：[playingX, playingY](dos-h0070-playingX)
+- プレイ画面のうち、ゲーム表示エリアのX座標(playingX), Y座標(playingY)を設定します。  
+デフォルトはどちらも0pxです。
+```javascript
+g_presetObj.playingX = 50;
+g_presetObj.playingY = 20;
+```
+
+### ゲーム表示エリアの横幅、高さ (g_presetObj.playingWidth, g_presetObj.playingHeight)
+⇒ 指定があった場合に優先される譜面ヘッダー：[playingWidth, playingHeight](dos-h0071-playingWidth)
+- プレイ画面のうち、ゲーム表示エリアの横幅、高さを指定します。デフォルトはプレイ画面の横幅／高さです。
+```javascript
+g_presetObj.playingWidth = 600;
+g_presetObj.playingHeight = 570;
+```
+
+<img src="https://user-images.githubusercontent.com/44026291/199850377-f4516af7-d8c4-452e-8561-4f6f4eade429.png" width="100%">
+
+
 ## 更新履歴
 
 |Version|変更内容|
 |----|----|
+|[v33.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.7.0)|・ゲーム表示エリアのX, Y座標(g_presetObj.playingX, g_presetObj.playingY), 横幅、高さ(g_presetObj.playingWidth, g_presetObj.playingHeight)を追加|
 |[v33.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.4.0)|・ショートカットキーエリアの横幅拡張設定(g_presetObj.scAreaWidth), プレイ画面の表示レイアウト設定(g_presetObj.playingLayout)を追加|
 |[v26.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1)|・変数名変更<br>　・g_presetWordAutoReverse -> g_presetObj.wordAutoReverse<br>　・g_presetUnStockCategories -> g_presetObj.unStockCategories<br>　・g_presetStockForceDelList -> g_presetObj.stockForceDelList|
 |[v25.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.0.0)|・フェードイン前のデータを保持しない設定(g_presetUnStockCategories, g_presetStockForceDelList)を追加|
