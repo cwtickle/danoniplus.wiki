@@ -7,6 +7,7 @@
 
 ## playingWidth / playingHeight
 - ゲーム表示エリアの横幅／高さ設定
+- 共通設定 ⇒ [g_presetObj.playingWidth, playingHeight](dos-s0007-viewControl#ゲーム表示エリアの横幅高さ-g_presetobjplayingwidth-g_presetobjplayingheight)
 
 ### 使い方
 ```
