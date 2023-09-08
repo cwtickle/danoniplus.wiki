@@ -7,6 +7,7 @@
 
 ## playingX / playingY
 - ゲーム表示エリアのX座標, Y座標の設定
+- 共通設定 ⇒ [g_presetObj.playingX, playingY](dos-s0007-viewControl#ゲーム表示エリアのx-y座標-g_presetobjplayingx-g_presetobjplayingy)
 
 ### 使い方
 ```
