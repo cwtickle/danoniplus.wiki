@@ -3,7 +3,7 @@
 
 [↑ 共通設定ファイル仕様に戻る](dos_setting)
 
-[ <- リザルトデータ ](dos-s0008-resultVals) | ラベルテキスト・メッセージ | [カスタムキー定義 -> ](dos-s0010-customKeys)
+[ <- リザルトデータ ](dos-s0008-resultVals) | **ラベルテキスト・メッセージ** | [カスタムキー定義 -> ](dos-s0010-customKeys)
 
 ## ラベルテキスト・メッセージ
 ### ラベルテキスト設定 (g_presetObj.lblName)
@@ -222,4 +222,4 @@ g_presetObj.lblRenames = {
 |[v20.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v20.3.1)|・設定名の上書き可否設定 (g_lblRenames)を実装|
 |[v19.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.3.0)|・ラベルテキスト、オンマウステキスト、確認メッセージ定義設定<br>　 (g_local_lblNameObj, g_local_msgObj)を実装|
 
-[ <- リザルトデータ ](dos-s0008-resultVals) | ラベルテキスト・メッセージ | [カスタムキー定義 -> ](dos-s0010-customKeys)
+[ <- リザルトデータ ](dos-s0008-resultVals) | **ラベルテキスト・メッセージ** | [カスタムキー定義 -> ](dos-s0010-customKeys)
