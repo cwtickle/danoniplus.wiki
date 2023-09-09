@@ -58,8 +58,8 @@ ParaFla版をベースとしているため、ほとんどの項目はそのま�
 - [frzScopeFromAC](dos-h0088-frzScopeFromAC) ([🔧](dos-s0004-frzArrow#矢印色変化に対応してフリーズアロー色を追随する範囲の設定-g_presetobjfrzscopefromac)) [:pencil:](dos-h0088-frzScopeFromAC/_edit) 矢印色変化をフリーズアロー色変化に自動適用する範囲の設定
 
 ### プレイ画面位置の設定
-- [playingX / playingY](dos-h0070-playingX) [:pencil:](dos-h0070-playingX/_edit) ゲーム表示エリアのX, Y座標
-- [playingWidth / playingHeight](dos-h0071-playingWidth) [:pencil:](dos-h0071-playingWidth/_edit) ゲーム表示エリアの横幅、高さ
+- [playingX / playingY](dos-h0070-playingX) ([🔧](dos-s0007-viewControl#ゲーム表示エリアのx-y座標-g_presetobjplayingx-g_presetobjplayingy)) [:pencil:](dos-h0070-playingX/_edit) ゲーム表示エリアのX, Y座標
+- [playingWidth / playingHeight](dos-h0071-playingWidth) ([🔧](dos-s0007-viewControl#ゲーム表示エリアの横幅高さ-g_presetobjplayingwidth-g_presetobjplayingheight)) [:pencil:](dos-h0071-playingWidth/_edit) ゲーム表示エリアの横幅、高さ
 - [customCreditWidth](dos-h0083-customCreditWidth) [:pencil:](dos-h0071-playingWidth/_edit) カスタムクレジットエリアの横幅
 - [scArea](dos-h0096-scArea) [:pencil:](dos-h0096-scArea/_edit) ショートカットキー表示の横幅拡張設定
 - [stepY](dos-h0014-stepY) [:pencil:](dos-h0014-stepY/_edit) ステップゾーンのY座標位置
@@ -128,7 +128,7 @@ ParaFla版をベースとしているため、ほとんどの項目はそのま�
 ## 📋 クレジット関連、共通設定
 - [**autoSpread**](dos-h0089-autoSpread) ([🔧](dos-s0001-makerInfo#自動横幅拡張設定-g_presetobjautospread)) [:pencil:](dos-h0089-autoSpread/_edit) 自動横幅拡張設定
 - [**windowWidth**](dos-h0090-windowWidth) ([🔧](dos-s0001-makerInfo#最小横幅設定-g_presetobjautominwidth)) [:pencil:](dos-h0090-windowWidth/_edit) 画面ウィンドウの横幅
-- [windowHeight](dos-h0097-windowHeight) [:pencil:](dos-h0097-windowHeight/_edit) 画面ウィンドウの高さ
+- [windowHeight](dos-h0097-windowHeight) ([🔧](dos-s0001-makerInfo#最小高さ設定-g_presetobjautominheight)) [:pencil:](dos-h0097-windowHeight/_edit) 画面ウィンドウの高さ
 - [**windowAlign**](dos-h0091-windowAlign) ([🔧](dos-s0001-makerInfo#ウィンドウ位置-g_presetobjwindowalign)) [:pencil:](dos-h0091-windowAlign/_edit) 画面ウィンドウの位置
 - [**tuning**](dos-h0017-tuning) ([🔧](dos-s0001-makerInfo#譜面製作者名-g_presetobjtuning)[🔧](dos-s0001-makerInfo#譜面製作者url-g_presetobjtuningurl), 🌎, ★) [:pencil:](dos-h0017-tuning/_edit) 製作者クレジット
 - [**makerView**](dos-h0050-makerView) [:pencil:](dos-h0050-makerView/_edit) 譜面別の制作者名表示設定 
