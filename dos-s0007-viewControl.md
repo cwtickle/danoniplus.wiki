@@ -3,7 +3,7 @@
 
 [↑ 共通設定ファイル仕様に戻る](dos_setting)
 
-[ <- オプション有効化 ](dos-s0006-settingUse) | プレイ画面制御 | [リザルトデータ -> ](dos-s0008-resultVals)
+[ <- オプション有効化 ](dos-s0006-settingUse) | **プレイ画面制御** | [リザルトデータ -> ](dos-s0008-resultVals)
 
 ## プレイ画面制御
 ### Reverse時の歌詞の自動反転制御設定 (g_presetObj.wordAutoReverse)
@@ -116,4 +116,4 @@ g_presetObj.playingHeight = 570;
 |[v25.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.0.0)|・フェードイン前のデータを保持しない設定(g_presetUnStockCategories, g_presetStockForceDelList)を追加|
 |[v15.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.4.0)|・Reverse時の歌詞の自動反転制御設定 (g_presetWordAutoReverse)を実装|
 
-[ <- オプション有効化 ](dos-s0006-settingUse) | プレイ画面制御 | [リザルトデータ -> ](dos-s0008-resultVals)
+[ <- オプション有効化 ](dos-s0006-settingUse) | **プレイ画面制御** | [リザルトデータ -> ](dos-s0008-resultVals)
