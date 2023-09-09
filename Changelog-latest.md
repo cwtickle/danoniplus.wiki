@@ -79,6 +79,8 @@
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v33.3.0...v33.4.0#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v33.4.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v33.4.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v33.4.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v33.4.0/js/lib/danoni_constants.js)<br>❤️ izkdic
 
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/8bf2e98d-854f-4052-b51e-0882ba817e8e" width="50%">
+
 ## v33.3.0 ([2023-08-22](https://github.com/cwtickle/danoniplus/releases/tag/v33.3.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v33.3.0/total)](https://github.com/cwtickle/danoniplus/archive/v33.3.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v33.3.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v33.3.0...master#files_bucket)
 - ⭐ デフォルトスキン時、Canvas背景を有効化するかどうかの設定を追加 ( PR [#1539](https://github.com/cwtickle/danoniplus/pull/1539) )
