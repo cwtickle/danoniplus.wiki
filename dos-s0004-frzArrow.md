@@ -3,7 +3,7 @@
 
 [↑ 共通設定ファイル仕様に戻る](dos_setting)
 
-[ <- ゲージ設定 ](dos-s0003-initialGauge) | フリーズアロー設定 | [デフォルトデザイン・画像設定 -> ](dos-s0005-defaultDesign)
+[ <- ゲージ設定 ](dos-s0003-initialGauge) | **フリーズアロー設定** | [デフォルトデザイン・画像設定 -> ](dos-s0005-defaultDesign)
 
 ## フリーズアロー設定
 ### フリーズアローのデフォルト色セットの利用有無 (g_presetObj.frzColors)
@@ -42,4 +42,4 @@ g_presetObj.frzStartjdgUse = `false`;
 |[v13.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v13.3.1)|・フリーズアローのデフォルト色セットの利用有無 (g_presetFrzColors)を実装|
 |[v5.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v5.7.0)|・フリーズアローの始点判定設定 (g_presetFrzStartjdgUse)を実装|
 
-[ <- ゲージ設定 ](dos-s0003-initialGauge) | フリーズアロー設定 | [デフォルトデザイン・画像設定 -> ](dos-s0005-defaultDesign)
+[ <- ゲージ設定 ](dos-s0003-initialGauge) | **フリーズアロー設定** | [デフォルトデザイン・画像設定 -> ](dos-s0005-defaultDesign)
