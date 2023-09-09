@@ -3,7 +3,7 @@
 
 [↑ 共通設定ファイル仕様に戻る](dos_setting)
 
-[ <- フリーズアロー設定 ](dos-s0004-frzArrow) | デフォルトデザイン・画像設定 | [オプション有効化 -> ](dos-s0006-settingUse)
+[ <- フリーズアロー設定 ](dos-s0004-frzArrow) | **デフォルトデザイン・画像設定** | [オプション有効化 -> ](dos-s0006-settingUse)
 
 ## デフォルトデザイン・画像設定
 ### デフォルトデザインの使用有無設定 (g_presetObj.customDesignUse)
@@ -90,4 +90,4 @@ g_presetObj.animationFillMode = `forwards`;
 |[v15.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.0)|・デフォルト画像の拡張子設定 (g_presetOverrideExtension)を実装|
 |[v3.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.6.0)|・デフォルトデザインの使用有無設定 (g_presetCustomDesignUse)を実装|
 
-[ <- フリーズアロー設定 ](dos-s0004-frzArrow) | デフォルトデザイン・画像設定 | [オプション有効化 -> ](dos-s0006-settingUse)
+[ <- フリーズアロー設定 ](dos-s0004-frzArrow) | **デフォルトデザイン・画像設定** | [オプション有効化 -> ](dos-s0006-settingUse)
