@@ -3,7 +3,7 @@
 
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [タイトル曲名文字(デフォルトデザイン)のエフェクト](dos_header#-タイトル曲名文字デフォルトデザインのエフェクト)
 
-| [<- titleSize](dos-h0030-titlesize) | **titleFont** | [titlegrd ->](dos-h0032-titlegrd) |
+| [<- titleSize](dos-h0030-titlesize) | **titleFont** | [titlegrd / titleArrowgrd ->](dos-h0032-titlegrd) |
 
 ## titleFont (titlefont)
 - タイトル文字のフォント設定
@@ -49,4 +49,4 @@ ver17.3.0より、$区切りで2行目限定のフォントが指定できるよ
 |[v17.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v17.3.0)|・2行目のフォント設定を追加|
 |[v2.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v2.1.0)|・初回実装|
 
-| [<- titleSize](dos-h0030-titlesize) | **titleFont** | [titlegrd ->](dos-h0032-titlegrd) |
+| [<- titleSize](dos-h0030-titlesize) | **titleFont** | [titlegrd / titleArrowgrd ->](dos-h0032-titlegrd) |
