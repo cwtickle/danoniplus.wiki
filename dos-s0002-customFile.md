@@ -3,7 +3,7 @@
 
 [↑ 共通設定ファイル仕様に戻る](dos_setting)
 
-[ <- 制作者クレジット・基本設定 ](dos-s0001-makerInfo) | カスタムファイル設定 | [ゲージ設定 -> ](dos-s0003-initialGauge)
+[ <- 制作者クレジット・基本設定 ](dos-s0001-makerInfo) | **カスタムファイル設定** | [ゲージ設定 -> ](dos-s0003-initialGauge)
 
 ## カスタムファイル設定
 ### デフォルトスキン (g_presetObj.skinType)
@@ -56,4 +56,4 @@ g_presetObj.syncBackPath = true;
 |[v25.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.3.0)|・カスタムCss (g_presetCustomCss)を実装|
 |[v19.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.3.0)|・デフォルトスキン／カスタムJs (g_presetSkinType, g_presetCustomJs)を実装|
 
-[ <- 制作者クレジット・基本設定 ](dos-s0001-makerInfo) | カスタムファイル設定 | [ゲージ設定 -> ](dos-s0003-initialGauge)
+[ <- 制作者クレジット・基本設定 ](dos-s0001-makerInfo) | **カスタムファイル設定** | [ゲージ設定 -> ](dos-s0003-initialGauge)
