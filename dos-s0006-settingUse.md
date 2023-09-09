@@ -3,7 +3,7 @@
 
 [↑ 共通設定ファイル仕様に戻る](dos_setting)
 
-[ <- デフォルトデザイン・画像設定 ](dos-s0005-defaultDesign) | オプション有効化 | [プレイ画面制御 -> ](dos-s0007-viewControl)
+[ <- デフォルトデザイン・画像設定 ](dos-s0005-defaultDesign) | **オプション有効化** | [プレイ画面制御 -> ](dos-s0007-viewControl)
 
 ## オプション有効化
 ### オプション有効化設定 (g_presetObj.settingUse)
@@ -50,4 +50,4 @@ g_presetObj.settingUse = {
 |[v3.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v3.1.1)|・オプション有効化設定 (g_presetSettingUse)についてGaugeの設定有無を追加|
 |[v3.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.1.0)|・オプション有効化設定 (g_presetSettingUse)を実装|
 
-[ <- デフォルトデザイン・画像設定 ](dos-s0005-defaultDesign) | オプション有効化 | [プレイ画面制御 -> ](dos-s0007-viewControl)
+[ <- デフォルトデザイン・画像設定 ](dos-s0005-defaultDesign) | **オプション有効化** | [プレイ画面制御 -> ](dos-s0007-viewControl)
