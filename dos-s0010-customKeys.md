@@ -3,7 +3,7 @@
 
 [↑ 共通設定ファイル仕様に戻る](dos_setting)
 
-[ <- ラベルテキスト・メッセージ ](dos-s0009-labelUpdate) | カスタムキー定義 || [制作者クレジット・基本設定 -> ](dos-s0001-makerInfo)
+[ <- ラベルテキスト・メッセージ ](dos-s0009-labelUpdate) | **カスタムキー定義** || [制作者クレジット・基本設定 -> ](dos-s0001-makerInfo)
 
 ## カスタムキー定義
 ### 共通カスタムキー定義 (g_presetObj.keysData)
@@ -57,4 +57,4 @@ g_presetObj.keysDataLib.push(customLibData);
 |[v26.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1)|・変数名変更<br>　・g_presetKeysData -> g_presetObj.keysData|
 |[v26.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v26.2.0)|・共通カスタムキー定義(g_presetKeysData)を追加|
 
-[ <- ラベルテキスト・メッセージ ](dos-s0009-labelUpdate) | カスタムキー定義 || [制作者クレジット・基本設定 -> ](dos-s0001-makerInfo)
+[ <- ラベルテキスト・メッセージ ](dos-s0009-labelUpdate) | **カスタムキー定義** || [制作者クレジット・基本設定 -> ](dos-s0001-makerInfo)
