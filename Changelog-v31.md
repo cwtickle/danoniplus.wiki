@@ -26,7 +26,7 @@
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
 ## [Warning] 更新終了後の不具合情報
-- [更新を終了したバージョンの不具合情報#v30](DeprecatedVersionBugs#v31) を参照
+- [更新を終了したバージョンの不具合情報#v31](DeprecatedVersionBugs#v31) を参照
 
 ## v31.7.7 ([2023-09-02](https://github.com/cwtickle/danoniplus/releases/tag/v31.7.7))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v31.7.7/total)](https://github.com/cwtickle/danoniplus/archive/v31.7.7.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v31.7.7/support/v31?style=social)](https://github.com/cwtickle/danoniplus/compare/v31.7.7...support/v24#files_bucket) 
