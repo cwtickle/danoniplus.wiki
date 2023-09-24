@@ -32,7 +32,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v29.4.9)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v29.4.8...v29.4.9#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v29.4.9.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v29.4.9.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v29.4.9/js/danoni_main.js)
-/ 🎣 [**v33.3.0**](./Changelog-latest#v3330-2023-08-22)
+/ 🎣 [**v33.3.0**](./Changelog-v33#v3330-2023-08-22)
 
 ## v29.4.8 ([2023-08-20](https://github.com/cwtickle/danoniplus/releases/tag/v29.4.8))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v29.4.8/total)](https://github.com/cwtickle/danoniplus/archive/v29.4.8.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v29.4.8/support/v29?style=social)](https://github.com/cwtickle/danoniplus/compare/v29.4.8...support/v29#files_bucket)
@@ -41,7 +41,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v29.4.8)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v29.4.7...v29.4.8#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v29.4.8.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v29.4.8.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v29.4.8/js/danoni_main.js)
-/ 🎣 [**v33.2.0**](./Changelog-latest#v3320-2023-08-20)
+/ 🎣 [**v33.2.0**](./Changelog-v33#v3320-2023-08-20)
 
 ## v29.4.7 ([2023-08-14](https://github.com/cwtickle/danoniplus/releases/tag/v29.4.7))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v29.4.7/total)](https://github.com/cwtickle/danoniplus/archive/v29.4.7.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v29.4.7/support/v29?style=social)](https://github.com/cwtickle/danoniplus/compare/v29.4.7...support/v29#files_bucket)
@@ -50,7 +50,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v29.4.7)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v29.4.6...v29.4.7#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v29.4.7.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v29.4.7.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v29.4.7/js/danoni_main.js)
-/ 🎣 [**v33.1.2**](./Changelog-latest#v3312-2023-08-14)
+/ 🎣 [**v33.1.2**](./Changelog-v33#v3312-2023-08-14)
 
 ## v29.4.6 ([2023-05-31](https://github.com/cwtickle/danoniplus/releases/tag/v29.4.6))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v29.4.6/total)](https://github.com/cwtickle/danoniplus/archive/v29.4.6.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v29.4.6/support/v29?style=social)](https://github.com/cwtickle/danoniplus/compare/v29.4.6...support/v29#files_bucket)
