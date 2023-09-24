@@ -5,7 +5,17 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
-## ⭐ v33 ([Changelog](./Changelog-latest))
+## ⭐ v34 ([Changelog](./Changelog-latest))
+- 歌詞表示、背景・マスク・スタイルデータについてキー名・キーパターン毎に設定する機能を追加
+- 譜面エフェクトデータについて、既存の他データが存在していればその設定を引用する機能を追加
+
+### 💡 Feature Updates
+- [**v34.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v34.0.0)
+
+### 📔 Documentation
+- 
+
+## ⭐ v33 ([Changelog](./Changelog-v33))
 - **スキンを一時変更**できる機能を実装
 - グラデーション指定について、グラデーション以外のものも追加できるよう拡張
 - コンボ表示、Fast/Slow、推定Adj、Excessive表示、譜面明細画面子画面背景、譜面選択子画面背景についてCSSクラスを分離
