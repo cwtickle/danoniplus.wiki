@@ -78,6 +78,7 @@ ver21以降は20個以上のキーに対応しました。
 
 |Version|変更内容|
 |----|----|
+|[v34.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v34.0.0)|・他譜面のデータを参照しつつ、個別の矢印・フリーズアローモーションを組み合わせる機能を追加|
 |[v31.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.2.0)|・他の矢印、フリーズアローモーションのデータ名を指定することでそのデータ名の設定を参照する機能を追加|
 |[v26.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v26.0.0)|・ダミー矢印／フリーズアローのモーション変化に対応（使い方は通常と同じ）|
 |[v21.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.0.0)|・20個以上のキーに対応|

@@ -334,6 +334,7 @@ ver9以前のテンプレートを流用している場合はご注意くださ�
 
 |Version|変更内容|
 |----|----|
+|[v34.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v34.0.0)|・他譜面のデータを参照しつつ、個別のスキン設定を組み合わせる機能を追加<br>・キー別、キーパターン別のスキン設定を実装|
 |[v33.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.0.0)|・初回実装|
 
 | [< 背景・マスクモーション](./dos-e0004-animationData) | **スキン変更** | [矢印・フリーズアローモーション >](./dos-e0005-motionData) |

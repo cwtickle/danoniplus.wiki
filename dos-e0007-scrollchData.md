@@ -52,6 +52,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v34.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v34.0.0)|・他譜面のデータを参照しつつ、個別のスクロール反転設定を組み合わせる機能を追加|
 |[v31.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.2.0)|・他譜面の`scrollch_data`名を指定することで他譜面のデータを参照する機能を追加|
 |[v30.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.0)|・初回実装|
 
