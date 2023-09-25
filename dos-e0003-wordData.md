@@ -96,6 +96,20 @@ Cross, Split 他についてはScrollが`---`以外が指定された場合（�
   - SETTINGS 画面で Reverse：ON、Scroll：--- (指定なし) を指定してプレイ開始した場合
   - 歌詞表示がすべて1段表示の場合（2段の場合、反転すると文字が重なる場合があるため）
 
+### 補足2
+- ver34.0.0より、キー別・パターン別の指定が可能になりました。
+```
+|transKey9A=$$9B$9C|
+
+|word_data=...|         // 全体共通
+|word2_data=...|        // 2譜面目共通
+|wordEn2_data=...|      // 2譜面目、英語モードのみ適用
+|wordAEn2_data=...|     // 2譜面目、英語モード、別キーモード(9B, 9C)のみ適用
+|word<9C>En2_data=...|  // 2譜面目、英語モード、別キーモード(9C)のみ適用
+|word<9A>En2_data=...|  // 2譜面目、英語モード、別キーモード外のみ適用
+|word[2]En2_data=...|   // 2譜面目、英語モード、キーパターン:2のみ適用
+```
+
 ### 関連項目
 - [displayUse](dos-h0057-displayUse) [:pencil:](dos-h0035-displayUse/_edit) Display項目の利用有無
 - [wordAutoReverse](dos-h0069-wordAutoReverse) [:pencil:](dos-h0069-wordAutoReverse/_edit) Reverse時に歌詞表示を条件付きで反転させる設定
