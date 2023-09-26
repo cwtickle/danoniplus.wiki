@@ -411,3 +411,9 @@
 ### 結果画面
 - makeCssResultPlayData (_id, _x, _class, _heightPos, _text, _align)
 - makeCssResultSymbol (_id, _x, _class, _heightPos, _text, _align)
+
+### 参考
+※以下の情報は古い可能性があります。あくまで参考としてください。
+- [主要オブジェクトのプロパティ](./objectMainRef)
+- [オブジェクトリファレンス](./varReference)
+
