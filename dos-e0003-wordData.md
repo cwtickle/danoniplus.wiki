@@ -120,6 +120,7 @@ Cross, Split 他についてはScrollが`---`以外が指定された場合（�
 
 |Version|変更内容|
 |----|----|
+|[v34.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v34.1.0)|・カンマ＋半角スペースの組合せで歌詞表示箇所のみ区切り文字としてではなく通常のカンマが使えるよう変更|
 |[v34.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v34.0.0)|・他譜面のデータを参照しつつ、個別の歌詞表示を組み合わせる機能を追加<br>・キー別、キーパターン別の歌詞表示設定を実装|
 |[v31.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.2.0)|・他譜面の`word_data`名を指定することで他譜面のデータを参照する機能を追加|
 |[v30.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.0)|・スクロール別の歌詞表示に対応 (wordCross_data, wordSplit_data など)|
