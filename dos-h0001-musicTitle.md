@@ -75,6 +75,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v34.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v34.1.0)|・カンマ＋半角スペースの組合せで曲名・アーティスト名のみ区切り文字としてではなく通常のカンマが使えるよう変更|
 |[v29.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v29.1.0)|・言語別の設定に対応|
 |[v27.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.5.0)|・$区切りの代替として改行区切りに対応|
 |[v8.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v8.2.0)|・曲名（複数行）を1行で表示する場合に<br>　間を空白で埋めない（全角で埋める）設定を追加|
