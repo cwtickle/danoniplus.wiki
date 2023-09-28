@@ -39,7 +39,7 @@ ParaFla版と比較して、フェードイン・アウトなどの機能が追�
 - 歌詞表示部分のカンマについては、ver34.1.0以降は例外的に「カンマ+半角スペース」がある場合で
 歌詞表示中にカンマの間に数字単独になることが無い限り、区切り文字として扱わないようにしました。
 ```
-8945,0,They search my face in a silky voice, <br>but they&#039;re scared of me at the bottom of their heart.
+8945,0,They search my face in a silky voice, <br>but they*squo*re scared of me at the bottom of their heart.
 9097,0,It makes me annoyed tremendously...<br>Their behavior disgusts me !
 ```
 
