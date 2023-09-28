@@ -34,7 +34,14 @@ ParaFla版と比較して、フェードイン・アウトなどの機能が追�
 |----|----|----|----|
 |1|Frame|1436|変更するタイミングのフレーム数を指定します。|
 |2|Position|0|歌詞表示する位置。<br>"0","2", ..(偶数)が上段、"1","3", ..(奇数)が下段です。|
-|3|Lyrics|♪ 歌詞を表示|歌詞表示。文字色などのタグが利用できます。|
+|3|Lyrics|♪ 歌詞を表示|歌詞表示。文字色などのタグが利用できます。<br>カンマなどの特殊文字を使用する際は、[譜面データにおける特殊文字の取り扱い](./SpecialCharacters)に従って文字を置き換える必要があります。|
+
+- 歌詞表示部分のカンマについては、ver34.1.0以降は例外的に「カンマ+半角スペース」がある場合で
+歌詞表示中にカンマの間に数字単独になることが無い限り、区切り文字として扱わないようにしました。
+```
+8945,0,They search my face in a silky voice, <br>but they&#039;re scared of me at the bottom of their heart.
+9097,0,It makes me annoyed tremendously...<br>Their behavior disgusts me !
+```
 
 #### 2. 歌詞変化(フェードイン・アウト、表示位置変更)
 
@@ -115,6 +122,7 @@ Cross, Split 他についてはScrollが`---`以外が指定された場合（�
 - [wordAutoReverse](dos-h0069-wordAutoReverse) [:pencil:](dos-h0069-wordAutoReverse/_edit) Reverse時に歌詞表示を条件付きで反転させる設定
 - [bottomWordSet](dos-h0059-bottomWordSet) [:pencil:](dos-h0059-bottomWordSet/_edit) 下側の歌詞表示位置をステップゾーン位置に連動させる設定
 - [背景・マスクモーション (back_data, mask_data)](dos-e0004-animationData) [:pencil:](dos-e0004-animationData/_edit) 
+- [譜面データにおける特殊文字の取り扱い](./SpecialCharacters)
 
 ### 更新履歴
 
