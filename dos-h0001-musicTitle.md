@@ -23,6 +23,15 @@
 また、ver4.0.0以降は"$"区切り(ver27.5.0以降は改行区切りも可能)で2曲目以降を指定できます。
 
 
+曲名やアーティスト名にカンマなどの特殊文字があるときは、[譜面データにおける特殊文字の取り扱い](./SpecialCharacters)に従って文字の置き換えが必要です。  
+ver34.1.0以降は、カンマ+半角スペースがセットになっている場合に限り、通常のカンマとして扱うようになりました。
+下記の例のように曲名だけもしくはアーティスト名だけカンマがある場合は「カンマ+半角スペース」でも問題ないですが、両方ともカンマを含む場合は紛らわしいので、特殊文字を当てることをお勧めします。
+```
+|musicTitle=Hello*comma* world,artistA| // 特殊文字を使う例
+|musicTitle=Hello, world,artistA| // カンマ+半角スペースで特殊文字を使わない例
+-> 曲名: Hello, world / アーティスト名: artistA
+```
+
 #### 言語別設定 (ver29.1.0以降)
 
 |通常設定|言語別設定(Ja)|言語別設定(En)|
@@ -70,6 +79,7 @@
 - [**customTitleUse**](dos-h0025-customTitleUse) [:pencil:](dos-h0025-customTitleUse/_edit) タイトルの曲名文字
 - [**titleSize**](dos-h0030-titlesize) [:pencil:](dos-h0030-titlesize/_edit) 文字サイズ
 - [**titleFont**](dos-h0031-titlefont) [:pencil:](dos-h0031-titlefont/_edit) フォント
+- [譜面データにおける特殊文字の取り扱い](./SpecialCharacters)
 
 ### 更新履歴
 
