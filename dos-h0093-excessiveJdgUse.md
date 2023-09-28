@@ -1,5 +1,4 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/dos-h0093-excessiveJdgUse) | Japanese** 
----
 
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [プレイ時の初期設定](dos_header#-プレイ時の初期設定) &gt; [ライフゲージ・判定関連の設定](dos_header#ライフゲージ判定関連の設定)
 

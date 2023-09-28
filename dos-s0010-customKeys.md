@@ -1,5 +1,4 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/dos-s0010-customKeys) | Japanese** 
----
 
 [↑ 共通設定ファイル仕様に戻る](dos_setting)
 

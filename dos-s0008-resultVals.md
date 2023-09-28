@@ -1,5 +1,4 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/dos-s0008-resultVals) | Japanese** 
----
 
 [↑ 共通設定ファイル仕様に戻る](dos_setting)
 

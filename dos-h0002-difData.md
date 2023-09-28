@@ -1,5 +1,5 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/dos-h0002-difData) | Japanese** 
----
+
 
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [楽曲・譜面情報](dos_header#-楽曲譜面情報)
 

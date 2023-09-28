@@ -1,5 +1,4 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/dos-h0029-customReadyUse) | Japanese** 
----
 
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [デフォルトデザインの利用有無
 ](dos_header#-デフォルトデザインの利用有無)
