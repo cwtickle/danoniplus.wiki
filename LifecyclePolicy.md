@@ -5,7 +5,7 @@
 原則メジャーバージョンが3回上がるまでは不具合修正を行う予定です。
 - 各サイトによってしばらく本体更新ができない可能性を考慮し、5世代ごとに長めの不具合修正を行うバージョンを準備します。
 
-<img src="https://user-images.githubusercontent.com/44026291/157678773-6dd8825f-f58c-421c-8c2c-bc4b40b209df.png" width="80%">
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/30bdeae5-eb16-4c3b-8403-259e4f7ae0ba" width="100%">
 
 ## 関連項目
 - [Security Policy](https://github.com/cwtickle/danoniplus/security/policy)
