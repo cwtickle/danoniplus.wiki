@@ -1,3 +1,5 @@
+| [< リリースまでの流れ](./Release-Procedures) || **Ruffleの使い方** || [トップページ >](./) |
+
 # Ruffleの利用方法
 - Flash Playerのエミュレーター、Ruffleの利用方法をまとめます。  
 (最新の使い方は[Using Ruffle](https://github.com/ruffle-rs/ruffle/wiki/Using-Ruffle)も参考にしてください)
@@ -56,3 +58,5 @@ AddType application/wasm .wasm
 
 - HTMLファイルをサーバーにアップロードして、Ruffleが優先されるか確認します。  
 動作サンプル：[サンプルページ](https://cw7.sakura.ne.jp/danoni/2006/lapis/)
+
+| [< リリースまでの流れ](./Release-Procedures) || **Ruffleの使い方** || [トップページ >](./) |
