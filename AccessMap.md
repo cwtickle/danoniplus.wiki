@@ -1,5 +1,7 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/AccessMap) | Japanese** 
 
+| [< トップページ](./) || **用途別アクセスマップ** | [ゲーム画面の説明 >](./AboutGameSystem) |
+
 # 用途別アクセスマップ
 
 ## Dancing☆Onigiriを遊ぶ
@@ -80,3 +82,5 @@
 
 ### 警告が出た場合の対処方法を知りたい
 - [実行時エラー一覧](ErrorList)
+
+| [< トップページ](./) || **用途別アクセスマップ** | [ゲーム画面の説明 >](./AboutGameSystem) |
