@@ -1,5 +1,7 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/KeyCtrlCodeList) | Japanese** 
 
+| [< キーの仕様について](./keys) | **KeyCtrl属性で使用するキーコード** | [実行時エラー一覧 >](./ErrorList) |
+
 # KeyCtrl属性で使用するキーコード
 - [キー数仕様](./keys)のカスタムキー定義の **keyCtrlX** で使用する  
 キーコード(KeyCode)と[KeyboardEvent.code](https://developer.mozilla.org/ja/docs/Web/API/KeyboardEvent/code)及び略記、日本語キーボードでの対応キーの対応表です。
@@ -132,3 +134,5 @@
 |[v32.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.0.0)|・Shift, Ctrl, Altキーの左右キーの割り当てを分離<br>・日本語キーボードと対応キーが異なるキー(Quote, BracketLeft, BracketRight, Backslash, Equal)について別名を追加|
 |[v31.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.4.0)|・キー割当設定について KeyboardEvent.code の値及び略名が使えるよう変更|
 |[v16.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v16.0.0)|・KeyBoardEvent.keyCode から KeyBoardEvent.code へ移行<br>(この時点で指定可能な値は従来のキーコードのみ)|
+
+| [< キーの仕様について](./keys) | **KeyCtrl属性で使用するキーコード** | [実行時エラー一覧 >](./ErrorList) |
