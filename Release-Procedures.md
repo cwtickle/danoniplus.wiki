@@ -1,3 +1,5 @@
+| [< ライフサイクルポリシー](./LifecyclePolicy) | **リリースまでの流れ** || [Ruffleの使い方 >](./Ruffle) |
+
 # リリースまでの流れ / Release Procedures
 - Dancing☆Onigiri (CW Edition)では、作品別に独自のカスタム(利用者定義)が入ることがあるため、  
 「直近の変化点」「最近追加・変更された機能」「更新時の留意事項」といった情報が必要。  
@@ -267,3 +269,5 @@ https://github.com/cwtickle/danoniplus-docs/issues/1
 - (Nothing)
 ```
 <img src="https://user-images.githubusercontent.com/44026291/226219288-9a312f9e-eb43-4fbb-931d-3bd05d44a1bd.png" width="70%">
+
+| [< ライフサイクルポリシー](./LifecyclePolicy) | **リリースまでの流れ** || [Ruffleの使い方 >](./Ruffle) |
