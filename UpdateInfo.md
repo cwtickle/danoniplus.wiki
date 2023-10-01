@@ -1,5 +1,7 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/UpdateInfo) | Japanese** 
 
+| [< アップグレードガイド](./MigrationGuide) | **更新情報概要** | [更新を終了したバージョンの不具合情報 >](./DeprecatedVersionBugs) |
+
 # 更新情報 / UpdateInfo
 - 新機能を中心にまとめています。
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
@@ -753,3 +755,5 @@ setColor/frzColor/setShadowColor/frzShadowColorの記述があれば、その値
 - [キーの仕様について](keys)
 - 譜面ヘッダー仕様 ( [endFrame](dos-h0007-endFrame) / [musicUrl](dos-h0011-musicUrl) / [customFont](dos-h0020-customFont) / [gaugeX](dos-h0022-gaugeX) / [finishView](dos-h0023-finishView) )
 - 譜面エフェクト仕様 ( [word_data](dos-e0003-wordData) )
+
+| [< アップグレードガイド](./MigrationGuide) | **更新情報概要** | [更新を終了したバージョンの不具合情報 >](./DeprecatedVersionBugs) |
