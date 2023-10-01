@@ -1,6 +1,7 @@
+| [< 機能実装方針](./FunctionalPolicy) | **ブランチポリシー** | [バージョン管理ポリシー >](./VersioningPolicy) |
+
 # ブランチポリシー / Branches Policy
 - Dancing☆Onigiri (CW Edition)では、複数ブランチにより管理しています。  
-暗黙ルールだったため、念のため明文化します。
 
 ## master
 - リリース専用ブランチ。  
@@ -63,3 +64,5 @@ gitGraph
    checkout main
    merge develop tag:"v20.0.0"
 ```
+
+| [< 機能実装方針](./FunctionalPolicy) | **ブランチポリシー** | [バージョン管理ポリシー >](./VersioningPolicy) |
