@@ -1,3 +1,5 @@
+| [< Pull Requestに上がっているソースの取得方法](./fetch-source) || **Tips一覧** || [機能実装方針 >](./FunctionalPolicy) |
+
 # Tips Index
 - Dancing☆Onigiri (CW Edition) を利用する際のTipsをまとめました。
 
@@ -26,3 +28,5 @@
 
 ## テンプレート
 - [Tipsテンプレート](tips-XXXX-template) [:pencil:](tips-XXXX-template/_edit)
+
+| [< Pull Requestに上がっているソースの取得方法](./fetch-source) || **Tips一覧** || [機能実装方針 >](./FunctionalPolicy) |
