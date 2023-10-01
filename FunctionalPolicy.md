@@ -1,3 +1,5 @@
+| [< Tips一覧](./tips-index) || **機能実装方針** | [ブランチポリシー >](./BranchesPolicy) |
+
 # 機能実装方針 / Functional Policy
 - Dancing☆Onigiri (CW Edition)の実装方針について記述します。
 
@@ -77,3 +79,5 @@
 
 ## 主な関数の定義方針
 1. 画面の初期表示関数は titleInit, optionInit, resultInit など末尾にInitをつけて定義する。
+
+| [< Tips一覧](./tips-index) || **機能実装方針** | [ブランチポリシー >](./BranchesPolicy) |
