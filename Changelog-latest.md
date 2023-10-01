@@ -1,14 +1,14 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/Changelog-latest) | Japanese** 
 
 | **v34** | [**v33 ->**](./Changelog-v33)  
-(**🔖 [2 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av34)** )
+(**🔖 [3 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av34)** )
 
 ## 🔃 Files changed (v34)
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v34.1.0/danoni_main.js)|**v34.1.0**|
-|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v34.0.0/danoni_constants.js)|[v34.0.0](./Changelog-latest#v3400-2023-09-24)|
+|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v34.2.0/danoni_main.js)|**v34.2.0**|
+|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v34.2.0/danoni_constants.js)|**v34.2.0**|
 
 <details>
 <summary>Changed file list before v33</summary>
@@ -24,6 +24,14 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v34.2.0 ([2023-10-01](https://github.com/cwtickle/danoniplus/releases/tag/v34.2.0))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v34.2.0/total)](https://github.com/cwtickle/danoniplus/archive/v34.2.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v34.2.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v34.2.0...master#files_bucket)
+- ⭐ USキーボード向けのキーコンフィグ表記に対応 ( PR [#1569](https://github.com/cwtickle/danoniplus/pull/1569) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v34.2.0)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.1.0...v34.2.0#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.2.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.2.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.2.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v34.2.0/js/lib/danoni_constants.js)
 
 ## v34.1.0 ([2023-09-27](https://github.com/cwtickle/danoniplus/releases/tag/v34.1.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v34.1.0/total)](https://github.com/cwtickle/danoniplus/archive/v34.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v34.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v34.1.0...master#files_bucket)
