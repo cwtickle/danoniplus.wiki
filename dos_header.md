@@ -1,5 +1,7 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/dos_header) | Japanese** 
 
+| [< Changelog](./Changelog-latest) || **譜面ヘッダー仕様** | [譜面本体仕様 >](./dos_score) |
+
 # 譜面ヘッダー仕様 (初期設定)
 ParaFla版をベースとしているため、ほとんどの項目はそのまま使えます。  
 また区切り文字として"|"を使用していますが、"&"も一応使えます。  
@@ -134,3 +136,5 @@ ParaFla版をベースとしているため、ほとんどの項目はそのま�
 - [**makerView**](dos-h0050-makerView) [:pencil:](dos-h0050-makerView/_edit) 譜面別の制作者名表示設定 
 - [**hashTag**](dos-h0018-hashTag) [:pencil:](dos-h0018-hashTag/_edit) ハッシュタグ
 - [releaseDate](dos-h0036-releaseDate) [:pencil:](dos-h0036-releaseDate/_edit) 作品公開日
+
+| [< Changelog](./Changelog-latest) || **譜面ヘッダー仕様** | [譜面本体仕様 >](./dos_score) |
