@@ -1,3 +1,5 @@
+| [< 譜面の作成概要](./HowtoMake) | **ParaFla!ユーザ向け移行概要** | [作品データのWeb公開方法 >](./HowToFileUpload) |
+
 # ParaFla!ソース利用者向け 作品移行方法
 ## ソース一式をダウンロード  
 [Release](https://github.com/cwtickle/danoniplus/releases/latest)ページより、「Source code」を選択してダウンロードします。  
@@ -119,3 +121,5 @@ Allow from all
 Deny from env=deny_ref
 </pre>
 太字のところはサーバによって読み替えてください。「\.」は「\\\.」で置き換えます。  
+
+| [< 譜面の作成概要](./HowtoMake) | **ParaFla!ユーザ向け移行概要** | [作品データのWeb公開方法 >](./HowToFileUpload) |
