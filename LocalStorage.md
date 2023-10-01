@@ -1,3 +1,5 @@
+| [< 色付きオブジェクト仕様](./AboutColorObject) | **ローカルストレージ仕様** | [オーディオ仕様 >](./Audio) |
+
 # ローカルストレージ仕様 / LocalStorage
 - Dancing☆Onigiri (CW Edition)で使用しているローカルストレージのデータ格納仕様です。  
 データはドメイン別に格納され、ドメインを跨いで共有されることはありません。  
@@ -98,3 +100,5 @@
 |[v4.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v4.6.0)|・キー毎にリバース、キーコンフィグを自動保存する機能を実装|
 |[v4.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v4.3.0)|・作品別にハイスコア時のスコア・判定情報を自動保存する機能を実装|
 |[v4.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v4.1.0)|・作品別にAdjustment, Volumeを自動保存する機能を実装（初回実装）|
+
+| [< 色付きオブジェクト仕様](./AboutColorObject) | **ローカルストレージ仕様** | [オーディオ仕様 >](./Audio) |
