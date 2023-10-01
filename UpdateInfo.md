@@ -9,9 +9,10 @@
 - 歌詞表示、背景・マスク・スタイルデータについてキー名・キーパターン毎に設定する機能を追加
 - 譜面エフェクトデータについて、既存の他データが存在していればその設定を引用する機能を追加
 - 歌詞表示及びタイトル曲名・アーティスト名表示で、条件付きでカンマが使えるよう変更
+- USキーボード向けのキーコンフィグ表記に対応
 
 ### 💡 Feature Updates
-- [**v34.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v34.1.0) / [**v34.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v34.0.0)
+- [v34.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v34.2.0) / [**v34.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v34.1.0) / [**v34.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v34.0.0)
 
 ### 📔 Documentation
 - [譜面エフェクト仕様](./dos_effect)
