@@ -1,3 +1,5 @@
+| [< Gitクライアントを使ったFork、Pull Requestの方法](./fork-pull-request) | **Pull Requestに上がっているソースの取得方法** || [Tips一覧 >](./tips-index) |
+
 # Pull Requestに上がっているソースの取得方法
 - GitHubのサイトでPull Requestに上がっているソースをダウンロードしたい場合、  
 [GitHub Desktop](https://desktop.github.com/)を使うのがお手軽です。Fork不要。
@@ -42,3 +44,5 @@ https://desktop.github.com/
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/30e1f00b-f017-4403-96d6-16ec4b7ac9f3" width="60%">
 
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/ee3e911f-904f-4ffe-80bb-84e731609395" width="60%">
+
+| [< Gitクライアントを使ったFork、Pull Requestの方法](./fork-pull-request) | **Pull Requestに上がっているソースの取得方法** || [Tips一覧 >](./tips-index) |
