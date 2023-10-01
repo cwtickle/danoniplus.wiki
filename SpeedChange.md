@@ -1,5 +1,7 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/SpeedChange) | Japanese** 
 
+| [< オーディオ仕様](./Audio) | **速度変化・Motionオプション仕様** | [判定仕様 >](./AboutJudgment) |
+
 # 速度変化・Motionオプション仕様<br> / Speed change &amp; Motions
 - Dancing☆Onigiri (CW Edition)における矢印の速度変化は、大きく3種類あります。
 
@@ -38,3 +40,5 @@
 |[v28.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.4.0)|・Motionの軌道加算分の計算式を変更<br>・Motionに「Hi-Boost」を追加|
 |[v23.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.1)|・Motion「Boost」の軌道計算式を変更|
 |[v1.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.0)|・初期実装|
+
+| [< オーディオ仕様](./Audio) | **速度変化・Motionオプション仕様** | [判定仕様 >](./AboutJudgment) |
