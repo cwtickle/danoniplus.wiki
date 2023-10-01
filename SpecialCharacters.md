@@ -1,5 +1,7 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/SpecialCharacters) | Japanese** 
 
+| [< 作品URLのクエリパラメーター仕様](./QueryParameter) | **譜面データ中の特殊文字の取り扱い** | [キーの仕様について >](./keys) |
+
 # 譜面データにおける特殊文字の取り扱い
 - 譜面データでは`|`や`&`,`,`を区切り文字として使用しているため、  
 そのままの状態で使用することはできません。
@@ -50,3 +52,5 @@ true/falseを前提とした譜面ヘッダー　他
 |[v14.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v14.5.1)|・バッククォート(\`), シングルクォート(')文字を対象に追加|
 |[v14.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v14.4.0)|・カンマ(\,), ドル($)文字を対象に追加|
 |[v14.3.4](https://github.com/cwtickle/danoniplus/releases/tag/v14.3.4)|・初回実装|
+
+| [< 作品URLのクエリパラメーター仕様](./QueryParameter) | **譜面データ中の特殊文字の取り扱い** | [キーの仕様について >](./keys) |
