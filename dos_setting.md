@@ -1,5 +1,7 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/dos_setting) | Japanese** 
 
+| [< グラデーション仕様](./dos-c0001-gradation) | **共通設定ファイル仕様** | [スキンファイル仕様 >](./AboutSkin) |
+
 # 共通設定ファイル仕様
 - 作品の共通設定については`danoni_setting.js`で設定することができます。
 - グループごとに共通設定を分けることが可能です。詳細は譜面ヘッダー：[settingType](dos-h0056-settingType)をご覧ください。
@@ -29,3 +31,5 @@
 |[v26.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1)|・共通設定ファイルで使用する変数名を g_presetObj へ統合|
 |[v10.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v10.0.0)|・共通設定ファイルの変更、分割設定（-> [settingType](dos-h0056-settingType)）の実装|
 |[v3.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.0.0)|・初期実装|
+
+| [< グラデーション仕様](./dos-c0001-gradation) | **共通設定ファイル仕様** | [スキンファイル仕様 >](./AboutSkin) |
