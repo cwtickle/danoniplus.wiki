@@ -2,7 +2,7 @@
 - 難易度表 :link: : [通常](http://dodl4.g3.xrea.com/normal7/) / [発狂](http://dodl4.g3.xrea.com/insane7/)
 - メジャー多鍵データベース :link: : [7key](https://apoi108.sakura.ne.jp/danoni/danoni_all_list/?key=7)
 
-<img src="../wiki/keyimg/key7_01.png" width="40%">
+<img src="https://raw.githubusercontent.com/wiki/cwtickle/danoniplus/wiki/keyimg/key7_01.png" width="40%">
 
 ## 概要
 - おにぎりを中央に、左右に3つずつ並ぶキー。初出は**2005年**。
