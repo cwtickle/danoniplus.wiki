@@ -1,3 +1,5 @@
+| [< スキンファイル仕様](./AboutSkin) | **作品URLのクエリパラメーター仕様** | [譜面データ中の特殊文字の取り扱い >](./SpecialCharacters) |
+
 # 作品URLのクエリパラメーター仕様
 - URLの後ろに付与するクエリパラメーターの仕様です。
 `http://localhost/danoniplus/danoni/dTemplate.html?dos=0001_ThrustUp` のように指定します。
@@ -41,3 +43,5 @@
 |----|----|
 |[v15.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.2.0)|・dos, dosDivide, dosLockを追加|
 |[v7.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.3.0)|・初回実装 (scoreNo)|
+
+| [< スキンファイル仕様](./AboutSkin) | **作品URLのクエリパラメーター仕様** | [譜面データ中の特殊文字の取り扱い >](./SpecialCharacters) |
