@@ -1,5 +1,7 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/HowtoMake) | Japanese** 
 
+| [< Flash版との機能差異](./DifferenceFromFlashVer) || **譜面の作成概要** | [ParaFla!ユーザ向け移行概要 >](./forParaFlaUser) |
+
 # 譜面の作成概要
 
 ## 準備するもの
@@ -297,3 +299,5 @@ function externalDosInit() {
 <!--// 譜面番号固定フラグ（valueを"true"にすると譜面番号が変わっても譜面番号は1譜面目と同じ） //-->
 <input type="hidden" name="externalDosLock" id="externalDosLock" value="true">
 ```
+
+| [< Flash版との機能差異](./DifferenceFromFlashVer) || **譜面の作成概要** | [ParaFla!ユーザ向け移行概要 >](./forParaFlaUser) |
