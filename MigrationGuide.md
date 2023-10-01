@@ -1,5 +1,7 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/MigrationGuide) | Japanese** 
 
+| [< 本体のバージョンアップ](./HowToUpdate) | **アップグレードガイド** | [更新情報概要 >](./UpdateInfo) |
+
 # アップグレードガイド / Migration Guide
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases)をご覧ください。
 - 更新情報の概要については[更新情報(UpdateInfo)](./UpdateInfo)もご覧ください。
@@ -938,3 +940,5 @@ const g_presetGaugeCustom = {
 
 #### 🛠 修正事項（必須）
 - [ver2.1.0への移行について](./for_ver2.1.0)をご覧ください。
+
+| [< 本体のバージョンアップ](./HowToUpdate) | **アップグレードガイド** | [更新情報概要 >](./UpdateInfo) |
