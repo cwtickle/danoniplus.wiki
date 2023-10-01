@@ -1,5 +1,7 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/keys) | Japanese** 
 
+| [< 譜面データ中の特殊文字の取り扱い](./SpecialCharacters) | **キーの仕様について** | [KeyCtrl属性で使用するキーコード >](./KeyCtrlCodeList) |
+
 # キー数仕様 / Key type's Specification
 <img src="./wiki/keys1.png" width="400">
 
@@ -335,3 +337,5 @@ ver30.5.0以降は`12_(0)`と括弧付きで指定すれば他のカスタム定
 |[v4.8.0](https://github.com/cwtickle/danoniplus/releases/tag/v4.8.0)|・別キーとしてプレイできるモードの設定(transKeyX_Y)を追加|
 |[v3.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.1.0)|・ミラー／ランダムの設定(shuffleX_Y)を追加|
 |[v1.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|・初期実装|
+
+| [< 譜面データ中の特殊文字の取り扱い](./SpecialCharacters) | **キーの仕様について** | [KeyCtrl属性で使用するキーコード >](./KeyCtrlCodeList) |
