@@ -1,5 +1,7 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/HowToFileUpload) | Japanese** 
 
+| [< ParaFla!ユーザ向け移行概要](./forParaFlaUser) | **作品データのWeb公開方法** | [ソースの構成 >](./AboutSource) |
+
 # 作品データのWeb公開方法
 - Dancing☆Onigiri (CW Edition) で制作したダンおに作品は  
 ネットワークに繋がなくても遊ぶことが可能です。  
@@ -94,3 +96,5 @@ WinSCPの設定に追加します（他のファイル転送ソフトでも同�
 
 ## 補足. WebページのみWordPressを使う場合
 - [WordPressを使って作品を公開](tips-0008-wordpress)をご覧ください。
+
+| [< ParaFla!ユーザ向け移行概要](./forParaFlaUser) | **作品データのWeb公開方法** | [ソースの構成 >](./AboutSource) |
