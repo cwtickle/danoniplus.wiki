@@ -1,5 +1,7 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/dos_score) | Japanese** 
 
+| [< 譜面ヘッダー仕様](./dos_header) | **譜面本体仕様** | [譜面エフェクト仕様 (速度/ 色/ 背景) >](./dos_effect) |
+
 # 譜面本体仕様
 - 譜面データは、譜面ヘッダーと譜面本体、画面効果データ(フッター)の3つから構成されます。  
 譜面本体の仕様はParaFlaソースのものとほぼ同一です。  
