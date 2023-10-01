@@ -1,5 +1,7 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/Audio) | Japanese** 
 
+| [< ローカルストレージ仕様](./LocalStorage) | **オーディオ仕様** | [速度変化・Motionオプション仕様 >](./SpeedChange) |
+
 # オーディオ仕様 / Audio
 - Dancing☆Onigiri (CW Edition)における音源再生は、可能な限りWeb Audio APIを使うことで音源の再生遅延を抑えています。  
 しかし、Web Audio APIの仕様で利用できないケースがあり、  
@@ -41,3 +43,5 @@
 - [**endFrame**](dos-h0007-endFrame) [:pencil:](dos-h0007-endFrame/_edit) プレイ終了フレーム数
 - [**fadeFrame**](dos-h0008-fadeFrame) [:pencil:](dos-h0008-fadeFrame/_edit) フェードアウト開始フレーム数
 - [**adjustment**](dos-h0009-adjustment) [:pencil:](dos-h0009-adjustment/_edit) 譜面位置の初期調整- 
+
+| [< ローカルストレージ仕様](./LocalStorage) | **オーディオ仕様** | [速度変化・Motionオプション仕様 >](./SpeedChange) |
