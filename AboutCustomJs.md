@@ -1,3 +1,5 @@
+| [< 疑似フレーム処理仕様](./AboutFrameProcessing) | **カスタムjs(スキンjs)による処理割込み** | [色付きオブジェクト仕様 >](./AboutColorObject) |
+
 # カスタムjs(スキンjs)による処理割込み
 Dancing☆Onigiri(CW Edition)ソースでは、  
 カスタムjsファイルやスキンjsファイルによる処理割込みを行うことで  
@@ -31,3 +33,4 @@ ver25.3.0より、カスタム関数の定義に一部変更がありました�
 ## 結果画面 (resultInit)
 ![interrupt7](./wiki/interrupt7.png)
 
+| [< 疑似フレーム処理仕様](./AboutFrameProcessing) | **カスタムjs(スキンjs)による処理割込み** | [色付きオブジェクト仕様 >](./AboutColorObject) |
