@@ -312,3 +312,5 @@ Noは上から下、左から右になるように割り振っています。パ
 |20|下-24|sup_data|sfrzUp_data|&lt;|0|4 (2)|
 |21|下-25|srightdia_data|sfrzRdia_data|L|1|4 (2)|
 |22|下-26|sright_data|sfrzRight_data|&gt;|0|4 (2)|
+
+| [< 譜面ヘッダー仕様](./dos_header) | **譜面本体仕様** | [譜面エフェクト仕様 (速度/ 色/ 背景) >](./dos_effect) |
