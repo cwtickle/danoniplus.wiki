@@ -1,3 +1,5 @@
+| [< Ruffleの使い方](./Ruffle) || **トップページ** || [用途別アクセスマップ >](./AccessMap) |
+
 # Dancing☆Onigiri (CW Edition)  
 -> English Version is [**HERE**](https://github.com/cwtickle/danoniplus-docs/wiki). * Some pages may have broken links.
 
@@ -63,3 +65,5 @@ In previous years, events featuring the works have been held. For details, pleas
 - [Dancing☆Onigiri 作品一覧](https://cw7.sakura.ne.jp/lst/)  
 - [Dancing☆Onigiri 難易度表 for.js](http://dodl4.g3.xrea.com/) 
 - [多鍵データベース](https://apoi108.sakura.ne.jp/danoni/ta/)
+
+| [< Ruffleの使い方](./Ruffle) || **トップページ** || [用途別アクセスマップ >](./AccessMap) |
