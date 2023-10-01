@@ -1,5 +1,7 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/AboutKeys-fingering) | Japanese** 
 
+| [< ゲーム内ショートカット](./Shortcut) | **多鍵の種類について** | [ローカルでのプレイ方法 >](./HowToLocalPlay) |
+
 [<- Home](./) || [運指型](AboutKeys-fingering) | [バランス型](AboutKeys-balance) | [指移動型](AboutKeys-finger-movement) | [スクラッチ型](AboutKeys-scratch) | [オリジナル](AboutKeys-customKeys)
 
 # 多鍵の種類（運指型）
@@ -108,3 +110,5 @@
 |[指移動型](AboutKeys-finger-movement)|[11key](AboutKeys-finger-movement#11key) / [11Lkey](AboutKeys-finger-movement#11lkey) / [13key[トリプルプレイ]](AboutKeys-finger-movement#13key-トリプルプレイ) / [15Akey](AboutKeys-finger-movement#15akey) / [15Bkey](AboutKeys-finger-movement#15Bkey) / [14ikey](AboutKeys-finger-movement#14ikey) / [16ikey](AboutKeys-finger-movement#16ikey)|
 |[スクラッチ型](AboutKeys-scratch)|[8key](AboutKeys-scratch#8key) / [11Wkey](AboutKeys-scratch#11wkey)|
 |[オリジナル](AboutKeys-customKeys)|(Various Keys)|
+
+| [< ゲーム内ショートカット](./Shortcut) | **多鍵の種類について** | [ローカルでのプレイ方法 >](./HowToLocalPlay) |
