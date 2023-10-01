@@ -1,5 +1,7 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/AboutGameSystem) | Japanese** 
 
+| [< 用途別アクセスマップ](./AccessMap) | **ゲーム画面の説明** | [ゲーム内ショートカット >](./Shortcut) |
+
 # ゲーム画面の説明 (About Game System)
 - [ゲーム内で使用できるショートカット](Shortcut)も合わせてご覧ください。
 - 多鍵などキー数については [多鍵の種類](./AboutKeys-fingering) のページをご覧ください。
@@ -349,3 +351,5 @@ Type1～4では、左側のカラーパレットを使用することでグル�
    Result--Back-->GameTitle;
    Result--CopyResult-->Result;
 ```
+
+| [< 用途別アクセスマップ](./AccessMap) | **ゲーム画面の説明** | [ゲーム内ショートカット >](./Shortcut) |
