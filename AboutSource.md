@@ -1,5 +1,7 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/AboutSource) | Japanese** 
 
+| [< 作品データのWeb公開方法](./forParaFlaUser) | **ソースの構成** | [オンラインイベント(祭り)への参加ガイドライン >](./HowToJoinEvents) |
+
 # ソースの構成
 Dancing☆Onigiri(CW Edition)ソースの各ファイルの詳細説明です。  
 譜面設定については下記をご覧ください。
@@ -44,3 +46,5 @@ Dancing☆Onigiri(CW Edition)ソースの各ファイルの詳細説明です。
 |skin|danoni_skin_background.js||背景用スキン拡張テンプレート|
 |skin|danoni_skin_blank.css||スキン2つ目テンプレート|
 |skin|danoni_skin_blank.js||スキン2つ目拡張テンプレート|
+
+| [< 作品データのWeb公開方法](./forParaFlaUser) | **ソースの構成** | [オンラインイベント(祭り)への参加ガイドライン >](./HowToJoinEvents) |
