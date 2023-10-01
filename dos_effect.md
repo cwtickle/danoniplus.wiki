@@ -1,5 +1,7 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/dos_effect) | Japanese** 
 
+| [< 譜面本体仕様](./dos_score) | **譜面エフェクト仕様 (速度/ 色/ 背景)** | [グラデーション仕様 >](./dos-c0001-gradation) |
+
 # 譜面エフェクト仕様
 
 速度変化・色変化など、譜面データには画面内にさまざまな効果を与える機能があります。  
@@ -15,3 +17,5 @@ ParaFlaソースとの共用項目には(★)をつけています。
 - [矢印・フリーズアローモーション (arrowMotion_data, frzMotion_data)](dos-e0005-motionData) [:pencil:](dos-e0005-motionData/_edit) 
 - [キー数変化 (keych_data)](dos-e0006-keychData) [:pencil:](dos-e0006-keychData/_edit)
 - [スクロール反転 (scrollch_data)](dos-e0007-scrollchData) [:pencil:](dos-e0007-scrollchData/_edit)
+
+| [< 譜面本体仕様](./dos_score) | **譜面エフェクト仕様 (速度/ 色/ 背景)** | [グラデーション仕様 >](./dos-c0001-gradation) |
