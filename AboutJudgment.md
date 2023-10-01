@@ -1,5 +1,7 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/AboutJudgment) | Japanese** 
 
+| [< 速度変化・Motionオプション仕様](./SpeedChange) | **判定仕様** | [Gitクライアントを使ったFork、Pull Requestの方法 >](./fork-pull-request) |
+
 # 判定仕様 / Judgment
 - Dancing☆Onigiri (CW Edition)における判定は（疑似）フレーム単位での判定です。
 - 疑似フレームについては「[疑似フレーム処理仕様](AboutFrameProcessing)」をご覧ください。
@@ -81,3 +83,5 @@ end;
 |[v18.9.1](https://github.com/cwtickle/danoniplus/releases/tag/v18.9.1)|・同一レーン上に通常矢印とフリーズアローが短い間隔で存在するとき、通常矢印の判定が優先されてしまう事象を修正|
 |[v5.12.1](https://github.com/cwtickle/danoniplus/releases/tag/v5.12.1)|・前のフリーズアローの判定が終了する前に後のフリーズアローがステップゾーンに到達した場合、例外的に前のフリーズアローから判定を移す処理を追加<br>　（この処理が無かったことで、フリーズアローが止まる問題として解消）|
 |[v1.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|・初期実装|
+
+| [< 速度変化・Motionオプション仕様](./SpeedChange) | **判定仕様** | [Gitクライアントを使ったFork、Pull Requestの方法 >](./fork-pull-request) |
