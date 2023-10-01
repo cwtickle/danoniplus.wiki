@@ -1,3 +1,5 @@
+| [< ローカルでのプレイ方法](./HowToLocalPlay) | **Flash版との機能差異** || [譜面の作成概要 >](./HowtoMake) |
+
 # Flash版との機能差異について
 - Dancing☆Onigiri (CW Edition)では基本的にParaFla!版の仕様に準拠していますが、  
 細かい点が従来と異なります。
@@ -243,3 +245,5 @@
 |KeyConfig|<img src="./wiki/disp/04A_keyconfig.png" width="100%">|<img src="./wiki/disp/04B_keyconfig.png" width="100%">|<img src="./wiki/disp/04C_keyconfig.png" width="100%">|
 |Main|<img src="./wiki/disp/05A_main.png" width="100%">|<img src="./wiki/disp/05B_main.png" width="100%">|<img src="./wiki/disp/05C_main.png" width="100%">|
 |Result|<img src="./wiki/disp/06A_result.png" width="100%">|<img src="./wiki/disp/06B_result.png" width="100%">|<img src="./wiki/disp/06C_result.png" width="100%">|
+
+| [< ローカルでのプレイ方法](./HowToLocalPlay) | **Flash版との機能差異** || [譜面の作成概要 >](./HowtoMake) |
