@@ -1,5 +1,7 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/Changelog-latest) | Japanese** 
 
+| [< 更新を終了したバージョンの不具合情報](./DeprecatedVersionBugs) | **Changelog** || [譜面ヘッダー仕様 >](./dos_header) |
+
 | **v34** | [**v33 ->**](./Changelog-v33)  
 (**🔖 [3 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av34)** )
 
@@ -52,3 +54,5 @@
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.0.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.0.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v34.0.0/js/lib/danoni_constants.js)
 
 | **v34** | [**v33 ->**](./Changelog-v33)   
+
+| [< 更新を終了したバージョンの不具合情報](./DeprecatedVersionBugs) | **Changelog** || [譜面ヘッダー仕様 >](./dos_header) |
