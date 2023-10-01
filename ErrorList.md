@@ -1,5 +1,7 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/ErrorList) | Japanese**
 
+| [< KeyCtrl属性で使用するキーコード](./KeyCtrlCodeList) | **実行時エラー一覧** || [ID一覧 >](./IdReferenceIndex) |
+
 # 実行時エラー一覧
 - Dancing☆Onigiri (CW Edition)でダンおにを作成し、  
 起動したときに表示されるエラーの一覧と、対処方法について記載します。
@@ -81,3 +83,5 @@ displayChainOFFの指定に誤りが無いか確認してください。以下�
 #### E-0104 : 新しいキー:{0}の[keyCtrl]が未定義です。<br>|keyCtrl{0}=75,79,76,80,187,32/0|
 - 独自キーの指定で、キーコンフィグの初期値である keyCtrl{0} が無い時に表示されます。  
 ※{0}には独自キーの名前が入る
+
+| [< KeyCtrl属性で使用するキーコード](./KeyCtrlCodeList) | **実行時エラー一覧** || [ID一覧 >](./IdReferenceIndex) |
