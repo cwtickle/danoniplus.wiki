@@ -1,5 +1,7 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/IdReferenceIndex) | Japanese** 
 
+| [< 実行時エラー一覧](./ErrorList) || **ID一覧** | [オブジェクト一覧 >](./ObjectReferenceIndex) |
+
 # IDリファレンス
 
 ## タイトル画面
@@ -431,3 +433,5 @@
 - btnCopyImage - リザルト画像コピー用ボタン
 - maskResultSprite - マスクモーション(メイン)
   - maskResultSprite*N*
+
+| [< 実行時エラー一覧](./ErrorList) || **ID一覧** | [オブジェクト一覧 >](./ObjectReferenceIndex) |
