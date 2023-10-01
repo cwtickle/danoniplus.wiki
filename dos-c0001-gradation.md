@@ -1,5 +1,7 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/dos-c0001-gradation) | Japanese** 
 
+| [< 譜面エフェクト仕様 (速度/ 色/ 背景)](./dos_effect) | **グラデーション仕様** | [共通設定ファイル仕様 >](./dos_setting) |
+
 [← 譜面ヘッダー仕様に戻る](dos_header)  
 [← 譜面エフェクト仕様に戻る](dos_effect)  
 ## グラデーション仕様（共通）
@@ -72,3 +74,5 @@ https://developer.mozilla.org/ja/docs/Web/CSS/CSS_Images/Using_CSS_gradients
 |[v19.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.2.0)|・色名指定時、透明度を指定できるように変更|
 |[v14.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v14.1.0)|・色名指定に対応|
 |[v12.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v12.0.0)|・初期実装|
+
+| [< 譜面エフェクト仕様 (速度/ 色/ 背景)](./dos_effect) | **グラデーション仕様** | [共通設定ファイル仕様 >](./dos_setting) |
