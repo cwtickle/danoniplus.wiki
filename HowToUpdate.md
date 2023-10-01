@@ -1,5 +1,7 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/HowToUpdate) | Japanese** 
 
+| [< オンラインイベント(祭り)への参加ガイドライン](./HowToJoinEvents) || **本体のバージョンアップ** | [アップグレードガイド >](./MigrationGuide) |
+
 # 本体のバージョンアップ方法
 - Dancing☆Onigiri (CW Edition)では、  
 基本的に更新ファイルを入れ替えることでバージョンアップができます。
@@ -96,3 +98,5 @@ npm update danoniplus@26.1.2
 - また、変更内容からリンクされている部分には、Pull RequestやIssueへのリンクがあり、  
 変更理由や背景を記録しています。  
 <img src="./wiki/danoniReleaseE.png" width="90%">
+
+| [< オンラインイベント(祭り)への参加ガイドライン](./HowToJoinEvents) || **本体のバージョンアップ** | [アップグレードガイド >](./MigrationGuide) |
