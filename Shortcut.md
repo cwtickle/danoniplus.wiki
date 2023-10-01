@@ -1,5 +1,7 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/Shortcut) | Japanese** 
 
+| [< ゲーム画面の説明](./AboutGameSystem) | **ゲーム内ショートカット** | [多鍵の種類について >](./AboutKeys-fingering) |
+
 # Shortcuts / ゲーム内で使用できるショートカット
 
 ## GameTitle / ゲームタイトル
@@ -191,3 +193,5 @@
 |[v20.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v20.2.0)|・MacOS/iPadに合わせてショートカットキーを一部変更|
 |[v20.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v20.1.2)|・Adjustmentのショートカットキーにテンキーを割り当て|
 |[v19.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.5.0)|・ショートカットキーを拡充|
+
+| [< ゲーム画面の説明](./AboutGameSystem) | **ゲーム内ショートカット** | [多鍵の種類について >](./AboutKeys-fingering) |
