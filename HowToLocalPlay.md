@@ -1,5 +1,7 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/HowToLocalPlay) | Japanese** 
 
+| [< 多鍵の種類について](./AboutKeys-fingering) | **ローカルでのプレイ方法** | [Flash版との機能差異 >](./DifferenceFromFlashVer) |
+
 # ローカルでのプレイ方法
 - Chrome 79より、ローカル上での画像読込に制限が入り、  
 既定の状態(htmlファイルをダブルクリックで起動)ではプレイできなくなりました。  
@@ -113,3 +115,5 @@ Chromeの画面を全て閉じます。
 　面倒かもしれませんがフォルダーをコピーしてURLエリアへ貼り付けてください。
 
 例）C:/danoni/sample/danoni1.html
+
+| [< 多鍵の種類について](./AboutKeys-fingering) | **ローカルでのプレイ方法** | [Flash版との機能差異 >](./DifferenceFromFlashVer) |
