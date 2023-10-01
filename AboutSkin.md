@@ -1,5 +1,7 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/AboutSkin) | Japanese** 
 
+| [< 共通設定ファイル仕様](./dos_setting) | **スキンファイル仕様** | [作品URLのクエリパラメーター仕様 >](./QueryParameter) |
+
 # スキンファイル仕様
 - 「skin」フォルダ内にある「danoni_skin_XXX.css」(XXXはスキン名)で設定できる項目の一覧です。
 - 設定したスキンは[共通設定ファイル仕様](./dos_setting)や譜面ヘッダー:[skinType](./dos-h0054-skinType)にて設定が可能です。
@@ -295,3 +297,5 @@
 |[v33.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.1)|・判定系の表記においてグラデーション指定を取り止め|
 |[v33.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.0.0)|・カスタムプロパティ名の設定を実装|
 |[v10.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v10.0.0)|・初期実装|
+
+| [< 共通設定ファイル仕様](./dos_setting) | **スキンファイル仕様** | [作品URLのクエリパラメーター仕様 >](./QueryParameter) |
