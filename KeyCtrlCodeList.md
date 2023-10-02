@@ -4,7 +4,8 @@
 
 # KeyCtrl属性で使用するキーコード
 - [キー数仕様](./keys)のカスタムキー定義の **keyCtrlX** で使用する  
-キーコード(KeyCode)と[KeyboardEvent.code](https://developer.mozilla.org/ja/docs/Web/API/KeyboardEvent/code)及び略記、日本語キーボードでの対応キーの対応表です。
+キーコード(KeyCode)と[KeyboardEvent.code](https://developer.mozilla.org/ja/docs/Web/API/KeyboardEvent/code)及び略記、JIS/USキーボードでの対応キーの対応表です。
+- キーコンフィグ画面上のキー表示はタイトルの言語設定で変わります。(Ja⇒JIS, En⇒US)
 - キーコードは基本的に`KeyboardEvent.keyCode`の値に準拠していますが、一部拡張しています。
 
 |KeyCode|Code略名|[KeyboardEvent.code](https://developer.mozilla.org/ja/docs/Web/API/KeyboardEvent/code)|キー名(JIS)|キー名(US)|
@@ -132,6 +133,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v34.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v34.2.0)|・タイトルの言語設定の切り替えにより、キーコンフィグ画面のキー表示をJIS/USキーボードに切り替える機能を追加|
 |[v32.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.0.0)|・Shift, Ctrl, Altキーの左右キーの割り当てを分離<br>・日本語キーボードと対応キーが異なるキー(Quote, BracketLeft, BracketRight, Backslash, Equal)について別名を追加|
 |[v31.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.4.0)|・キー割当設定について KeyboardEvent.code の値及び略名が使えるよう変更|
 |[v16.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v16.0.0)|・KeyBoardEvent.keyCode から KeyBoardEvent.code へ移行<br>(この時点で指定可能な値は従来のキーコードのみ)|
