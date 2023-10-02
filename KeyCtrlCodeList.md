@@ -6,7 +6,7 @@
 - [キー数仕様](./keys)のカスタムキー定義の **keyCtrlX** で使用する  
 キーコード(KeyCode)と[KeyboardEvent.code](https://developer.mozilla.org/ja/docs/Web/API/KeyboardEvent/code)及び略記、JIS/USキーボードでの対応キーの対応表です。
 - キーコンフィグ画面上のキー表示はタイトルの言語設定で変わります。(Ja⇒JIS, En⇒US)
-- キーコードは基本的に`KeyboardEvent.keyCode`の値に準拠していますが、一部拡張しています。
+- キーコードは基本的に`KeyboardEvent.keyCode` (Windows, JIS) の値に準拠していますが、一部拡張しています。
 
 |KeyCode|Code略名|[KeyboardEvent.code](https://developer.mozilla.org/ja/docs/Web/API/KeyboardEvent/code)|キー名(JIS)|キー名(US)|
 |----|----|----|----|----|
