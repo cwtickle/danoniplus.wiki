@@ -31,7 +31,7 @@
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v34.3.0/total)](https://github.com/cwtickle/danoniplus/archive/v34.3.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v34.3.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v34.3.0...master#files_bucket)
 - 🛠️ 譜面明細画面のショートカット表示位置を変更 ( PR [#1571](https://github.com/cwtickle/danoniplus/pull/1571) )
 - 🛠️ コードの整理 ( PR [#1572](https://github.com/cwtickle/danoniplus/pull/1572), [#1573](https://github.com/cwtickle/danoniplus/pull/1573) )
-- 🐞 **B)** difDataで指定したノルマが反映されない問題を修正 ( PR [#1575](https://github.com/cwtickle/danoniplus/pull/1575) ) <- :boom: [**v32.6.0**](./Changelog-v32#v3260-2023-06-30)
+- 🐞 **B)** difDataで指定したノルマが反映されない問題を修正 ( PR [#1575](https://github.com/cwtickle/danoniplus/pull/1575), Issue [#1574](https://github.com/cwtickle/danoniplus/pull/1574) ) <- :boom: [**v32.6.0**](./Changelog-v32#v3260-2023-06-30)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v34.3.0)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.2.0...v34.3.0#files_bucket)
