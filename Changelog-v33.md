@@ -1,4 +1,4 @@
-**[English](https://github.com/cwtickle/danoniplus-docs/wiki/Changelog-latest) | Japanese** 
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/Changelog-v33) | Japanese** 
 
 [**<- v34**](./Changelog-latest) | **v33** | [**v32 ->**](./Changelog-v32)  
 (**🔖 [15 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av33)** )
