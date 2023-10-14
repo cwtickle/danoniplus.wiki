@@ -1,6 +1,6 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/Changelog-v32) | Japanese** 
 
-[**<- v33**](./Changelog-latest) | **v32** | [**v31 ->**](./Changelog-v31)  
+[**<- v33**](./Changelog-v33) | **v32** | [**v31 ->**](./Changelog-v31)  
 (**🔖 [16 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av32)** )
 
 ## 🔃 Files changed (v32)
@@ -182,4 +182,4 @@
 
 <img src="https://user-images.githubusercontent.com/44026291/236628807-ee7a8696-0829-4c0f-a8f1-cf4b845cbd59.png" width="70%">
 
-[**<- v33**](./Changelog-latest) | **v32** | [**v31 ->**](./Changelog-v31)  
+[**<- v33**](./Changelog-v33) | **v32** | [**v31 ->**](./Changelog-v31)  
