@@ -27,7 +27,7 @@
 
 ## v32.7.5 ([2023-10-13](https://github.com/cwtickle/danoniplus/releases/tag/v32.7.5))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v32.7.5/total)](https://github.com/cwtickle/danoniplus/archive/v32.7.5.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v32.7.5/support/v32?style=social)](https://github.com/cwtickle/danoniplus/compare/v32.7.5...support/v32#files_bucket)
-- 🐞 **B)** difDataで指定したノルマが反映されない問題を修正 ( PR [#1575](https://github.com/cwtickle/danoniplus/pull/1575) ) <- :boom: [**v32.6.0**](./Changelog-v32#v3260-2023-06-30)
+- 🐞 **B)** difDataで指定したノルマが反映されない問題を修正 ( PR [#1575](https://github.com/cwtickle/danoniplus/pull/1575), Issue [#1574](https://github.com/cwtickle/danoniplus/pull/1574) ) <- :boom: [**v32.6.0**](./Changelog-v32#v3260-2023-06-30)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v32.7.5)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v32.7.3...v32.7.5#files_bucket)
