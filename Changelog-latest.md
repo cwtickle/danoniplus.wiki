@@ -29,7 +29,7 @@
 
 ## v34.3.1 ([2023-10-15](https://github.com/cwtickle/danoniplus/releases/tag/v34.3.1))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v34.3.1/total)](https://github.com/cwtickle/danoniplus/archive/v34.3.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v34.3.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v34.3.1...master#files_bucket)
-- 🐞 **B)** startFrame未指定時に起動に失敗する問題を修正 ( PR [#1577](https://github.com/cwtickle/danoniplus/pull/1577) ) <- :boom: [**v34.3.0**](./Changelog-latest#v3430-2023-10-03)
+- 🐞 **B)** startFrame未指定時に起動に失敗する問題を修正 ( PR [#1577](https://github.com/cwtickle/danoniplus/pull/1577) ) <- :boom: [**v34.3.0**](./Changelog-latest#v3430-2023-10-13)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v34.3.1)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.3.0...v34.3.1#files_bucket)
