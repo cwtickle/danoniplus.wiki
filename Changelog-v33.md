@@ -1,13 +1,13 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/Changelog-v33) | Japanese** 
 
 [**<- v34**](./Changelog-latest) | **v33** | [**v32 ->**](./Changelog-v32)  
-(**🔖 [15 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av33)** )
+(**🔖 [16 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av33)** )
 
 ## 🔃 Files changed (v33)
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v33.7.1/danoni_main.js)|**v33.7.1**|
+|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v33.7.2/danoni_main.js)|**v33.7.2**|
 |/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v33.6.0/danoni_constants.js)|[v33.6.0](./Changelog-v33#v3360-2023-09-07)|
 |/css|danoni_main.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v33.2.0/danoni_main.css)|[v33.2.0](./Changelog-v33#v3320-2023-08-20)|
 |/skin|danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v33.0.0/skin_css.zip)|[v33.0.0](./Changelog-v33#v3300-2023-07-29)|
@@ -24,6 +24,15 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v33.7.2 ([2023-10-21](https://github.com/cwtickle/danoniplus/releases/tag/v33.7.2))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v33.7.2/total)](https://github.com/cwtickle/danoniplus/archive/v33.7.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v33.7.2/support/v33?style=social)](https://github.com/cwtickle/danoniplus/compare/v33.7.2...support/v33#files_bucket)
+- 🐞 **B)** HitPosition設定が機能していない問題を修正 ( PR [#1579](https://github.com/cwtickle/danoniplus/pull/1579) ) <- :boom: [**v31.0.0**](./Changelog-v31#v3100-2023-03-20)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v33.7.2)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v33.7.1...v33.7.2#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v33.7.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v33.7.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v33.7.2/js/danoni_main.js)
+/ 🎣 [**v34.3.2**](./Changelog-latest#v3432-2023-10-21)
 
 ## v33.7.1 ([2023-10-13](https://github.com/cwtickle/danoniplus/releases/tag/v33.7.1))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v33.7.1/total)](https://github.com/cwtickle/danoniplus/archive/v33.7.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v33.7.1/support/v33?style=social)](https://github.com/cwtickle/danoniplus/compare/v33.7.1...support/v33#files_bucket)
