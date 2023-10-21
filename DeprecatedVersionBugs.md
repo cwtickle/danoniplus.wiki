@@ -11,7 +11,7 @@
 また、最終パッチバージョン以前のバージョンでは、ここに掲載している以外の別の不具合が残っている可能性があります。  
 
 ## v31
-- (現状なし)
+- HitPosition設定が機能していない ⇒ ( [v34.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v34.3.2) / [fix](https://github.com/cwtickle/danoniplus/pull/1579) )
 
 ## v30
 - エラー時に表示される音楽ファイルの参照先URLが実際と異なる ⇒ ( [v33.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.3.0) / [fix](https://github.com/cwtickle/danoniplus/pull/1540) )
