@@ -14,10 +14,11 @@
 - USキーボード向けのキーコンフィグ表記に対応
 
 ### 💡 Feature Updates
-- [v34.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v34.3.0) / [v34.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v34.2.0) / [**v34.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v34.1.0) / [**v34.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v34.0.0)
+- [v34.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v34.4.0) / [v34.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v34.3.0) / [v34.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v34.2.0) / [**v34.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v34.1.0) / [**v34.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v34.0.0)
 
 ### 📔 Documentation
 - [譜面エフェクト仕様](./dos_effect)
+- [KeyCtrl属性で使用するキーコード](https://github.com/cwtickle/danoniplus/wiki/KeyCtrlCodeList)
 
 ## ⭐ v33 ([Changelog](./Changelog-v33))
 - **スキンを一時変更**できる機能を実装
