@@ -18,7 +18,7 @@
 
 ### 📔 Documentation
 - [譜面エフェクト仕様](./dos_effect)
-- [KeyCtrl属性で使用するキーコード](https://github.com/cwtickle/danoniplus/wiki/KeyCtrlCodeList)
+- [KeyCtrl属性で使用するキーコード](./KeyCtrlCodeList)
 
 ## ⭐ v33 ([Changelog](./Changelog-v33))
 - **スキンを一時変更**できる機能を実装
