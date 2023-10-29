@@ -125,7 +125,7 @@
 |256|ShiftRight|ShiftRight|右`Shift`|右`Shift`|
 |257|ControlRight|ControlRight|右`Ctrl`|右`Ctrl`|
 |258|AltRight|AltRight|右`Alt`|右`Alt`|
-|260|-|-|右`Shift`|右`Shift`<br>(KeyboardEvent.key="Shift"とセット)|
+|260|-|-|右`Shift`<br>(KeyboardEvent.key="Shift"とセット)|右`Shift`<br>(KeyboardEvent.key="Shift"とセット)|
 
 ### 関連項目
 - [キー数仕様](./keys)
