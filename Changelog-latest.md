@@ -30,6 +30,7 @@
 ## v34.4.2 ([2023-11-03](https://github.com/cwtickle/danoniplus/releases/tag/v34.4.2))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v34.4.2/total)](https://github.com/cwtickle/danoniplus/archive/v34.4.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v34.4.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v34.4.2...master#files_bucket)
 - 🛠️ コードの整理 ( PR [#1587](https://github.com/cwtickle/danoniplus/pull/1587), [#1588](https://github.com/cwtickle/danoniplus/pull/1588) )
+- 🐞 **C)** プレイ画面以外の画面で、右シフトキーが押したままになってしまう問題を修正 ( PR [#1588](https://github.com/cwtickle/danoniplus/pull/1588) ) <- :boom: [**v34.4.0**](./Changelog-latest#v3440-2023-10-29)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v34.4.2)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.4.1...v34.4.2#files_bucket)
