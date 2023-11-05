@@ -67,7 +67,7 @@
 |--settings-slice-gaugeTable|.settings_gaugeDivCover|border-image|ゲージ詳細の枠の使用範囲(border-image-slice)|
 |--settings-border-gaugeTable-x|.settings_gaugeDivCover|border-image|ゲージ詳細の枠色、slice以外の設定|
 |--settings-maxArrowCnts-x|.settings_maxArrowCnts|color|譜面明細子画面(DifLevel)のレーン別矢印数の最大値の色<br>(未指定時は`--common-uwan`の色を適用)|
-|--settings-minArrowCnts-x|.settings_maxArrowCnts|color|譜面明細子画面(DifLevel)のレーン別矢印数の最小値の色<br>(未指定時は`--common-ii`の色を適用)|
+|--settings-minArrowCnts-x|.settings_minArrowCnts|color|譜面明細子画面(DifLevel)のレーン別矢印数の最小値の色<br>(未指定時は`--common-ii`の色を適用)|
 
 ### キーコンフィグ画面
 ```
