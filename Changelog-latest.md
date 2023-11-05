@@ -38,6 +38,8 @@
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.4.2...v34.5.0#files_bucket)
 / :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.5.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.5.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.5.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v34.5.0/js/lib/danoni_constants.js)[🔴](https://github.com/cwtickle/danoniplus/blob/v34.5.0/css/danoni_main.css)
 
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/3fbb8ec1-9be1-4f0b-8087-fa3740ee2131" width="60%">
+
 ## v34.4.2 ([2023-11-03](https://github.com/cwtickle/danoniplus/releases/tag/v34.4.2))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v34.4.2/total)](https://github.com/cwtickle/danoniplus/archive/v34.4.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v34.4.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v34.4.2...master#files_bucket)
 - 🛠️ コードの整理 ( PR [#1587](https://github.com/cwtickle/danoniplus/pull/1587), [#1588](https://github.com/cwtickle/danoniplus/pull/1588) )
