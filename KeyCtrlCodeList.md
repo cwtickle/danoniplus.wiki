@@ -125,7 +125,6 @@
 |256|ShiftRight|ShiftRight|右`Shift`|右`Shift`|
 |257|ControlRight|ControlRight|右`Ctrl`|右`Ctrl`|
 |258|AltRight|AltRight|右`Alt`|右`Alt`|
-|260|-|-|右`Shift`<br>(KeyboardEvent.key="Shift"とセット)|右`Shift`<br>(KeyboardEvent.key="Shift"とセット)|
 
 ### 関連項目
 - [キー数仕様](./keys)
@@ -134,6 +133,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v34.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v34.5.1)|・キーコード: 260の利用を取り止め(キーコード: 256へ統合)|
 |[v34.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v34.4.0)|・Chrome系ブラウザの右シフト解釈変更対応（キーコード: 260を追加）|
 |[v34.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v34.2.0)|・タイトルの言語設定の切り替えにより、キーコンフィグ画面のキー表示をJIS/USキーボードに切り替える機能を追加|
 |[v32.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.0.0)|・Shift, Ctrl, Altキーの左右キーの割り当てを分離<br>・日本語キーボードと対応キーが異なるキー(Quote, BracketLeft, BracketRight, Backslash, Equal)について別名を追加|
