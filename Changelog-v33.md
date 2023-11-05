@@ -7,7 +7,7 @@
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v33.7.4/danoni_main.js)|**v33.7.4**|
+|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v33.7.5/danoni_main.js)|**v33.7.5**|
 |/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v33.6.0/danoni_constants.js)|[v33.6.0](./Changelog-v33#v3360-2023-09-07)|
 |/css|danoni_main.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v33.2.0/danoni_main.css)|[v33.2.0](./Changelog-v33#v3320-2023-08-20)|
 |/skin|danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v33.0.0/skin_css.zip)|[v33.0.0](./Changelog-v33#v3300-2023-07-29)|
@@ -25,14 +25,15 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
-## v33.7.4 ([2023-11-05](https://github.com/cwtickle/danoniplus/releases/tag/v33.7.4))
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v33.7.4/total)](https://github.com/cwtickle/danoniplus/archive/v33.7.4.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v33.7.4/support/v33?style=social)](https://github.com/cwtickle/danoniplus/compare/v33.7.4...support/v33#files_bucket)
+## v33.7.5 ([2023-11-05](https://github.com/cwtickle/danoniplus/releases/tag/v33.7.5))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v33.7.5/total)](https://github.com/cwtickle/danoniplus/archive/v33.7.5.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v33.7.5/support/v33?style=social)](https://github.com/cwtickle/danoniplus/compare/v33.7.5...support/v33#files_bucket)
+- 🛠️ 右シフトキーが環境により動作しない問題を改善 ( PR [#1593](https://github.com/cwtickle/danoniplus/pull/1593) )
 - 🐞 **C)** keyGroupOrderの一部譜面の設定が空の場合、設定の適用先が本来とずれる問題を修正 ( PR [#1591](https://github.com/cwtickle/danoniplus/pull/1591) ) <- :boom: [**v33.5.0**](./Changelog-v33#v3350-2023-09-02)
 
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v33.7.4)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v33.7.3...v33.7.4#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v33.7.4.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v33.7.4.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v33.7.4/js/danoni_main.js)
-/ 🎣 [**v34.5.0**](./Changelog-latest#v3450-2023-11-05)
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v33.7.5)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v33.7.3...v33.7.5#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v33.7.5.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v33.7.5.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v33.7.5/js/danoni_main.js)
+/ 🎣 [**v34.5.1**](./Changelog-latest#v3451-2023-11-05)
 
 ## v33.7.3 ([2023-10-29](https://github.com/cwtickle/danoniplus/releases/tag/v33.7.3))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v33.7.3/total)](https://github.com/cwtickle/danoniplus/archive/v33.7.3.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v33.7.3/support/v33?style=social)](https://github.com/cwtickle/danoniplus/compare/v33.7.3...support/v33#files_bucket)
