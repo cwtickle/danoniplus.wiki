@@ -66,6 +66,8 @@
 |--settings-bc-gaugeTable|.settings_gaugeDivCover|border-image|ゲージ詳細の枠色(グラデーション可)|
 |--settings-slice-gaugeTable|.settings_gaugeDivCover|border-image|ゲージ詳細の枠の使用範囲(border-image-slice)|
 |--settings-border-gaugeTable-x|.settings_gaugeDivCover|border-image|ゲージ詳細の枠色、slice以外の設定|
+|--settings-maxArrowCnts-x|.settings_maxArrowCnts|color|譜面明細子画面(DifLevel)のレーン別矢印数の最大値の色<br>(未指定時は`--common-uwan`の色を適用)|
+|--settings-minArrowCnts-x|.settings_maxArrowCnts|color|譜面明細子画面(DifLevel)のレーン別矢印数の最小値の色<br>(未指定時は`--common-ii`の色を適用)|
 
 ### キーコンフィグ画面
 ```
@@ -293,6 +295,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v34.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v34.5.1)|・譜面明細子画面(DifLevel)のレーン別矢印数の最大・最小値の色(`--settings-maxArrowCnts-x`, `--settings-minArrowCnts-x`)を追加|
 |[v33.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.2.0)|・全体の画面枠の設定(`--back-border-x`)を追加|
 |[v33.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.1)|・判定系の表記においてグラデーション指定を取り止め|
 |[v33.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.0.0)|・カスタムプロパティ名の設定を実装|
