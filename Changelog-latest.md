@@ -9,9 +9,9 @@
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v34.5.0/danoni_main.js)|**v34.5.0**|
-|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v34.5.0/danoni_constants.js)|**v34.5.0**|
-|/css|danoni_main.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v34.5.0/danoni_main.css)|**v34.5.0**|
+|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v34.5.1/danoni_main.js)|**v34.5.1**|
+|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v34.5.1/danoni_constants.js)|**v34.5.1**|
+|/css|danoni_main.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v34.5.1/danoni_main.css)|**v34.5.1**|
 
 <details>
 <summary>Changed file list before v33</summary>
@@ -27,16 +27,17 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
-## v34.5.0 ([2023-11-05](https://github.com/cwtickle/danoniplus/releases/tag/v34.5.0))
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v34.5.0/total)](https://github.com/cwtickle/danoniplus/archive/v34.5.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v34.5.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v34.5.0...master#files_bucket)
+## v34.5.1 ([2023-11-05](https://github.com/cwtickle/danoniplus/releases/tag/v34.5.1))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v34.5.1/total)](https://github.com/cwtickle/danoniplus/archive/v34.5.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v34.5.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v34.5.1...master#files_bucket)
 - ⭐ 譜面明細子画面のレーン別矢印数で最大・最小がわかるよう表示を追加 ( PR [#1590](https://github.com/cwtickle/danoniplus/pull/1590) )
 - 🛠️ 譜面明細子画面の3つ押し位置の表示仕様変更 ( PR [#1590](https://github.com/cwtickle/danoniplus/pull/1590) )
 - 🛠️ 譜面明細子画面について横幅に合わせて右側を自動拡張するよう変更 ( PR [#1590](https://github.com/cwtickle/danoniplus/pull/1590) )
+- 🛠️ 右シフトキー対応のコード整理 ( PR [#1593](https://github.com/cwtickle/danoniplus/pull/1593) )
 - 🐞 **C)** keyGroupOrderの一部譜面の設定が空の場合、設定の適用先が本来とずれる問題を修正 ( PR [#1591](https://github.com/cwtickle/danoniplus/pull/1591) ) <- :boom: [**v33.5.0**](./Changelog-v33#v3350-2023-09-02)
 
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v34.5.0)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.4.2...v34.5.0#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.5.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.5.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.5.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v34.5.0/js/lib/danoni_constants.js)[🔴](https://github.com/cwtickle/danoniplus/blob/v34.5.0/css/danoni_main.css)
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v34.5.1)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.4.2...v34.5.1#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.5.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.5.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.5.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v34.5.1/js/lib/danoni_constants.js)[🔴](https://github.com/cwtickle/danoniplus/blob/v34.5.1/css/danoni_main.css)
 
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/3fbb8ec1-9be1-4f0b-8087-fa3740ee2131" width="60%">
 
