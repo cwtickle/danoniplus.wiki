@@ -27,7 +27,7 @@
 
 ## v33.7.5 ([2023-11-05](https://github.com/cwtickle/danoniplus/releases/tag/v33.7.5))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v33.7.5/total)](https://github.com/cwtickle/danoniplus/archive/v33.7.5.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v33.7.5/support/v33?style=social)](https://github.com/cwtickle/danoniplus/compare/v33.7.5...support/v33#files_bucket)
-- 🛠️ 右シフトキーが環境により動作しない問題を改善 ( PR [#1593](https://github.com/cwtickle/danoniplus/pull/1593) )
+- 🛠️ 右シフトキーが環境により動作しない問題を改善 ( PR [#1593](https://github.com/cwtickle/danoniplus/pull/1593) ) <- :boom: [**v16.0.0**](./Changelog-v16#v1600-2020-08-06)
 - 🐞 **C)** keyGroupOrderの一部譜面の設定が空の場合、設定の適用先が本来とずれる問題を修正 ( PR [#1591](https://github.com/cwtickle/danoniplus/pull/1591) ) <- :boom: [**v33.5.0**](./Changelog-v33#v3350-2023-09-02)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v33.7.5)
