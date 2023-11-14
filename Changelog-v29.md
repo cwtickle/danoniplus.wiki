@@ -27,7 +27,7 @@
 
 ## v29.4.10 ([2023-11-05](https://github.com/cwtickle/danoniplus/releases/tag/v29.4.10))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v29.4.10/total)](https://github.com/cwtickle/danoniplus/archive/v29.4.10.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v29.4.10/support/v29?style=social)](https://github.com/cwtickle/danoniplus/compare/v29.4.10...support/v29#files_bucket)
-- 🛠️ 右シフトキーが環境により動作しない問題を改善 ( PR [#1593](https://github.com/cwtickle/danoniplus/pull/1593) )
+- 🛠️ 右シフトキーが環境により動作しない問題を改善 ( PR [#1593](https://github.com/cwtickle/danoniplus/pull/1593) ) <- :boom: [**v16.0.0**](./Changelog-v16#v1600-2020-08-06)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v29.4.10)
 / :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v29.4.9...v29.4.10#files_bucket)
