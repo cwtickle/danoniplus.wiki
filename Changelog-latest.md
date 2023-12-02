@@ -3,15 +3,15 @@
 | [< 更新を終了したバージョンの不具合情報](./DeprecatedVersionBugs) | **Changelog** || [譜面ヘッダー仕様 >](./dos_header) |
 
 | **v34** | [**v33 ->**](./Changelog-v33)  
-(**🔖 [10 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av34)** )
+(**🔖 [11 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av34)** )
 
 ## 🔃 Files changed (v34)
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v34.5.1/danoni_main.js)|**v34.5.1**|
-|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v34.5.1/danoni_constants.js)|**v34.5.1**|
-|/css|danoni_main.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v34.5.1/danoni_main.css)|**v34.5.1**|
+|/js|danoni_main.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v34.5.2/danoni_main.js)|**v34.5.2**|
+|/js/lib|danoni_constants.js|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v34.5.1/danoni_constants.js)|[v34.5.1](./Changelog-latest#v3451-2023-11-05)|
+|/css|danoni_main.css|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v34.5.1/danoni_main.css)|[v34.5.1](./Changelog-latest#v3451-2023-11-05)|
 
 <details>
 <summary>Changed file list before v33</summary>
@@ -26,6 +26,14 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v34.5.2 ([2023-12-02](https://github.com/cwtickle/danoniplus/releases/tag/v34.5.2))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v34.5.2/total)](https://github.com/cwtickle/danoniplus/archive/v34.5.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v34.5.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v34.5.2...master#files_bucket)
+- 🐞 **B)** startFrameに空白を指定したときプレイ開始できない問題を修正 ( PR [#1595](https://github.com/cwtickle/danoniplus/pull/1595) ) <- :boom: [**v34.3.0**](./Changelog-latest#v3430-2023-10-13)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v34.5.2)
+/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.5.1...v34.5.2#files_bucket)
+/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.5.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.5.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.5.2/js/danoni_main.js)
 
 ## v34.5.1 ([2023-11-05](https://github.com/cwtickle/danoniplus/releases/tag/v34.5.1))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v34.5.1/total)](https://github.com/cwtickle/danoniplus/archive/v34.5.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v34.5.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v34.5.1...master#files_bucket)
