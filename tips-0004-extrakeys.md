@@ -357,7 +357,7 @@ map=11110121212133331111
 ```
 |minWidth21i=750|
 |keyCtrl21i=F1,F2,F3,F4,F5,F6,F7,F8,F9,F10,F11,F12,9B_0|
-|chara21i=f1,f2,f3,f4,f5,f6,f7,f8,f9,f10,f11,f12,9B_0|
+|chara21i=f1key,f2key,f3key,f4key,f5key,f6key,f7key,f8key,f9key,f10key,f11key,f12key,9B_0|
 |color21i=1,0,1,0,3,3,3,3,0,1,0,1,4,0,4,0,2,0,4,0,4|
 |stepRtn21i=45,0,-45,-90,giko,onigiri,iyo,c,90,135,180,225,9B_0_0|
 |div21i=12|
