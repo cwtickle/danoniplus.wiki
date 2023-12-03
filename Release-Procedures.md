@@ -93,7 +93,7 @@ Changelog-v29#v2941-2023-01-28
 - `danoni_setting.js`の場合は、前回変更したファイルのバージョン名を控え、compareリンクを作成する。  
 下記は、前回変更したバージョンがv27.1.0で、変更先がv30.1.1である例。
 ```md
-|/js/template|[danoni_setting(-template).js](https://github.com/cwtickle/danoniplus/compare/v27.1.0...v30.1.1#files_bucket)|[:inbox_tray:](https://github.com/cwtickle/danoniplus/releases/download/v30.1.1/danoni_setting-template.js)|[v30.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v30.1.1)|
+|/js/template|[danoni_setting(-template).js](https://github.com/cwtickle/danoniplus/compare/v27.1.0...v30.1.1#files_bucket)|[📥](https://github.com/cwtickle/danoniplus/releases/download/v30.1.1/danoni_setting-template.js)|[v30.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v30.1.1)|
 ```
 
 - マージされた内容を New Features, Improvements, Bug Fixes に振り分ける。

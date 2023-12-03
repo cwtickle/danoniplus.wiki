@@ -13,8 +13,8 @@
 - 🐞 changeStyle関数のコードミスを修正 ( PR [#958](https://github.com/cwtickle/danoniplus/pull/958) ) <- :boom: [**v17.1.0**](Changelog-v17#v1710-2020-09-28)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v17.5.9)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v17.5.8...v17.5.9#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.5.9.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.5.9.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v17.5.9/js/danoni_main.js)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v17.5.8...v17.5.9#files_bucket)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.5.9.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.5.9.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v17.5.9/js/danoni_main.js)
 / 🎣 [**v19.5.2**](./Changelog-v19#v1952-2021-02-12), [**v19.4.1**](./Changelog-v19#v1941-2021-02-06)
 
 ## v17.5.8 ([2021-01-05](https://github.com/cwtickle/danoniplus/releases/tag/v17.5.8))
@@ -22,8 +22,8 @@
 - 🐞 同一レーン上に通常矢印とフリーズアローが短い間隔で存在するとき、通常矢印の判定が優先されてしまう事象を修正 ( PR [#929](https://github.com/cwtickle/danoniplus/pull/929), [#930](https://github.com/cwtickle/danoniplus/pull/930), [#932](https://github.com/cwtickle/danoniplus/pull/932) ) <- :boom: **initial**
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v17.5.8)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v17.5.7...v17.5.8#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.5.8.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.5.8.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v17.5.8/js/danoni_main.js)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v17.5.7...v17.5.8#files_bucket)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.5.8.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.5.8.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v17.5.8/js/danoni_main.js)
 / 🎣 [**v18.9.2**](./Changelog-v18#v1892-2021-01-05), [**v18.9.1**](./Changelog-v18#v1891-2021-01-03)
 
 ## v17.5.7 ([2020-12-30](https://github.com/cwtickle/danoniplus/releases/tag/v17.5.7))
@@ -31,8 +31,8 @@
 - 🐞 一部のキーを押すと全押し状態になる問題を修正 ( PR [#924](https://github.com/cwtickle/danoniplus/pull/924) ) <- :boom: [**v16.0.0**](Changelog-v16#v1600-2020-08-06) 
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v17.5.7)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v17.5.6...v17.5.7#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.5.7.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.5.7.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v17.5.7/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v17.5.7/js/lib/danoni_constants.js)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v17.5.6...v17.5.7#files_bucket)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.5.7.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.5.7.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v17.5.7/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v17.5.7/js/lib/danoni_constants.js)
 / 🎣 [**v18.8.2**](./Changelog-v18#v1892-2020-12-30)
 
 ## v17.5.6 ([2020-12-25](https://github.com/cwtickle/danoniplus/releases/tag/v17.5.6))
@@ -41,8 +41,8 @@
 - 🐞 楽曲・画像読込チェックの待ち時間誤りを修正 ( PR [#915](https://github.com/cwtickle/danoniplus/pull/915) ) <- :boom: [**v10.1.1**](Changelog-v10#v1011-2019-11-11)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v17.5.6)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v17.5.5...v17.5.6#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.5.6.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.5.6.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v17.5.6/js/danoni_main.js)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v17.5.5...v17.5.6#files_bucket)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.5.6.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.5.6.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v17.5.6/js/danoni_main.js)
 / 🎣 [**v18.7.0**](./Changelog-v18#v1870-2020-12-25)
 
 ## v17.5.5 ([2020-12-21](https://github.com/cwtickle/danoniplus/releases/tag/v17.5.5))
@@ -50,8 +50,8 @@
 - 🐞 曲終了直後にリトライキーを押すとALL0のリザルトが表示される問題を修正 ( PR [#908](https://github.com/cwtickle/danoniplus/pull/908) ) <- :boom: [**v0.67.x**](Changelog-v0#v067x-2018-11-17) 
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v17.5.5)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v17.5.4...v17.5.5#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.5.5.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.5.5.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v17.5.5/js/danoni_main.js)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v17.5.4...v17.5.5#files_bucket)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.5.5.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.5.5.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v17.5.5/js/danoni_main.js)
 / 🎣 [**v18.6.0**](./Changelog-v18#v1860-2020-12-21)
 
 ## v17.5.4 ([2020-11-23](https://github.com/cwtickle/danoniplus/releases/tag/v17.5.4))
@@ -59,8 +59,8 @@
 - 🐞 Display:Colorのボタンが無効化されていた場合にColorTypeの挙動により、Display:Colorの切り替えができてしまう問題を修正 ( PR [#892](https://github.com/cwtickle/danoniplus/pull/892) ) <- :boom: [**v14.0.2**](Changelog-v14#v1402-2020-04-29)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v17.5.4)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v17.5.3...v17.5.4#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.5.4.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.5.4.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v17.5.4/js/danoni_main.js)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v17.5.3...v17.5.4#files_bucket)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.5.4.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.5.4.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v17.5.4/js/danoni_main.js)
 / 🎣 [**v18.3.0**](./Changelog-v18#v1830-2020-11-18)
 
 ## v17.5.3 ([2020-11-02](https://github.com/cwtickle/danoniplus/releases/tag/v17.5.3))
@@ -68,8 +68,8 @@
 - 🐞 速度データ(speed_change)が空の場合、データがあると判断されてしまいspeed_changeが優先されてしまう問題を修正 ( PR [#884](https://github.com/cwtickle/danoniplus/pull/884) ) <- :boom: [**v8.0.0**](Changelog-v8#v800-2019-09-08) 
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v17.5.3)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v17.5.2...v17.5.3#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.5.3.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.5.3.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v17.5.3/js/danoni_main.js)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v17.5.2...v17.5.3#files_bucket)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.5.3.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.5.3.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v17.5.3/js/danoni_main.js)
 / 🎣 [**v18.3.0**](./Changelog-v18#v1830-2020-11-18)
 
 ## v17.5.2 ([2020-10-31](https://github.com/cwtickle/danoniplus/releases/tag/v17.5.2))
@@ -77,8 +77,8 @@
 - 🐞 複数曲搭載時に曲名の2段目がundefinedになる問題を修正 ( PR [#882](https://github.com/cwtickle/danoniplus/pull/882) ) <- :boom: [**v17.3.0**](Changelog-v17#v1730-2020-10-08)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v17.5.2)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v17.5.1...v17.5.2#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.5.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.5.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v17.5.2/js/danoni_main.js)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v17.5.1...v17.5.2#files_bucket)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.5.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.5.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v17.5.2/js/danoni_main.js)
 / 🎣 [**v18.0.1**](./Changelog-v18#v1801-2020-10-31)
 
 ----
@@ -88,8 +88,8 @@
 - 🐞 カンマのエスケープ文字の変換間違いを修正 ( Gitter [2020-10-21](https://gitter.im/danonicw/community?at=5f903fc0631a250ab2823b73), PR [#877](https://github.com/cwtickle/danoniplus/pull/877) ) <- :boom: [**v17.4.2**](Changelog-v17#v1742-2020-10-11)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v17.5.1)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v17.5.0...v17.5.1#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.5.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.5.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v17.5.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v17.5.1/js/lib/danoni_constants.js)<br>❤️ izkdic
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v17.5.0...v17.5.1#files_bucket)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.5.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.5.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v17.5.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v17.5.1/js/lib/danoni_constants.js)<br>❤️ izkdic
 
 ## v17.5.0 ([2020-10-17](https://github.com/cwtickle/danoniplus/releases/tag/v17.5.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v17.5.0/total)](https://github.com/cwtickle/danoniplus/archive/v17.5.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v17.5.0/support/v17?style=social)](https://github.com/cwtickle/danoniplus/compare/v17.5.0...support/v17#files_bucket) 
@@ -98,8 +98,8 @@
 - 🛠️ 長い名前の関数を全体的に見直し、その他コード整理 ( PR [#872](https://github.com/cwtickle/danoniplus/pull/872), [#873](https://github.com/cwtickle/danoniplus/pull/873) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v17.5.0)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v17.4.3...v17.5.0#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.5.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.5.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v17.5.0/js/danoni_main.js)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v17.4.3...v17.5.0#files_bucket)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.5.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.5.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v17.5.0/js/danoni_main.js)
 
 ```javascript
 g_cxtDeleteFlg.btnStart = true;  // g_cxtDeleteFlg.(ボタンID) = true でボタンIDの右クリック処理をやめる
@@ -114,8 +114,8 @@ g_cxtAddFunc.btnStart = _ => {
 - 🐞 DataSaveをOFFにしたとき、Reverseのstyleが反映されない問題を修正 ( PR [#867](https://github.com/cwtickle/danoniplus/pull/867) ) <- :boom: [**v17.0.1**](Changelog-v17#v1701-2020-09-27)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v17.4.3)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v17.4.2...v17.4.3#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.4.3.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.4.3.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v17.4.3/js/danoni_main.js)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v17.4.2...v17.4.3#files_bucket)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.4.3.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.4.3.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v17.4.3/js/danoni_main.js)
 
 ## v17.4.2 ([2020-10-11](https://github.com/cwtickle/danoniplus/releases/tag/v17.4.2))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v17.4.2/total)](https://github.com/cwtickle/danoniplus/archive/v17.4.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v17.4.2/support/v17?style=social)](https://github.com/cwtickle/danoniplus/compare/v17.4.2...support/v17#files_bucket) 
@@ -125,8 +125,8 @@ g_cxtAddFunc.btnStart = _ => {
 - 🐞 strictモード有効化に伴い、初期化されていない変数を修正 ( PR [#864](https://github.com/cwtickle/danoniplus/pull/864) ) <- :boom: [**v17.4.0**](Changelog-v17#v1740-2020-10-09)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v17.4.2)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v17.4.0...v17.4.2#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.4.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.4.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v17.4.2/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v17.4.2/js/lib/danoni_constants.js)<br>❤️ apoi, izkdic
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v17.4.0...v17.4.2#files_bucket)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.4.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.4.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v17.4.2/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v17.4.2/js/lib/danoni_constants.js)<br>❤️ apoi, izkdic
 
 ## v17.4.0 ([2020-10-09](https://github.com/cwtickle/danoniplus/releases/tag/v17.4.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v17.4.0/total)](https://github.com/cwtickle/danoniplus/archive/v17.4.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v17.4.0/support/v17?style=social)](https://github.com/cwtickle/danoniplus/compare/v17.4.0...support/v17#files_bucket) 
@@ -136,8 +136,8 @@ g_cxtAddFunc.btnStart = _ => {
 - 🐞 ツール値出力時、時間表示がおかしくなることがある問題を修正 ( PR [#858](https://github.com/cwtickle/danoniplus/pull/858) ) <- :boom: [**v12.0.0**](Changelog-v12#v1200-2020-02-09) <- [**v2.0.0**](Changelog-v2#v200-2019-01-18)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v17.4.0)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v17.3.0...v17.4.0#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.4.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.4.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v17.4.0/js/danoni_main.js)<br>❤️ goe (@goe0)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v17.3.0...v17.4.0#files_bucket)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.4.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.4.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v17.4.0/js/danoni_main.js)<br>❤️ goe (@goe0)
 
 ## v17.3.0 ([2020-10-08](https://github.com/cwtickle/danoniplus/releases/tag/v17.3.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v17.3.0/total)](https://github.com/cwtickle/danoniplus/archive/v17.3.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v17.3.0/support/v17?style=social)](https://github.com/cwtickle/danoniplus/compare/v17.3.0...support/v17#files_bucket) 
@@ -146,8 +146,8 @@ g_cxtAddFunc.btnStart = _ => {
 - 🐞 tuningのみ指定があった場合に制作者リンクが出ない問題を修正 ( PR [#850](https://github.com/cwtickle/danoniplus/pull/850) ) <- :boom: [**v3.0.0**](Changelog-v3#v300-2019-02-25)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v17.3.0)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v17.2.0...v17.3.0#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.3.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.3.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v17.3.0/js/danoni_main.js)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v17.2.0...v17.3.0#files_bucket)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.3.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.3.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v17.3.0/js/danoni_main.js)
 
 ## v17.2.0 ([2020-10-03](https://github.com/cwtickle/danoniplus/releases/tag/v17.2.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v17.2.0/total)](https://github.com/cwtickle/danoniplus/archive/v17.2.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v17.2.0/support/v17?style=social)](https://github.com/cwtickle/danoniplus/compare/v17.2.0...support/v17#files_bucket) 
@@ -156,8 +156,8 @@ g_cxtAddFunc.btnStart = _ => {
 - 🛠️ その他コード整理、CodeQLの適用 ( PR [#844](https://github.com/cwtickle/danoniplus/pull/844), [#848](https://github.com/cwtickle/danoniplus/pull/848) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v17.2.0)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v17.1.0...v17.2.0#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.2.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.2.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v17.2.0/js/danoni_main.js)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v17.1.0...v17.2.0#files_bucket)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.2.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.2.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v17.2.0/js/danoni_main.js)
 
 ## v17.1.0 ([2020-09-28](https://github.com/cwtickle/danoniplus/releases/tag/v17.1.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v17.1.0/total)](https://github.com/cwtickle/danoniplus/archive/v17.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v17.1.0/support/v17?style=social)](https://github.com/cwtickle/danoniplus/compare/v17.1.0...support/v17#files_bucket) 
@@ -166,8 +166,8 @@ g_cxtAddFunc.btnStart = _ => {
 - 🐞 フェードイン時、フリーズアローの計算処理で止まる問題を修正 ( Gitter [2020-09-27](https://gitter.im/danonicw/community?at=5f7096740b5f3873c9f74f7e), PR [#842](https://github.com/cwtickle/danoniplus/pull/842) ) <- :boom: [**v17.0.1**](Changelog-v17#v1701-2020-09-27)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v17.1.0)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v17.0.1...v17.1.0#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.1.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.1.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v17.1.0/js/danoni_main.js)<br>❤️ goe (@goe0), ショウタ
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v17.0.1...v17.1.0#files_bucket)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.1.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.1.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v17.1.0/js/danoni_main.js)<br>❤️ goe (@goe0), ショウタ
 
 ```javascript
 g_btnDeleteFlg.btnStart = true;  // g_btnDeleteFlg.(ボタンID) = true でボタンIDが行っている処理をやめる
@@ -183,7 +183,7 @@ g_btnAddFunc.btnStart = _ => {
 - 🐞 user-selectがSafariブラウザのみ動作しない問題を修正 ( PR [#832](https://github.com/cwtickle/danoniplus/pull/832) ) <- :boom: [**v16.4.0**](Changelog-v16#v1640-2020-09-22)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v17.0.1)
-/ :arrow_up_down: [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v16.4.0...v17.0.1#files_bucket)
-/ :inbox_tray: **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.0.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.0.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v17.0.1/js/danoni_main.js)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v16.4.0...v17.0.1#files_bucket)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.0.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v17.0.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v17.0.1/js/danoni_main.js)
 
 [**<- v18**](Changelog-v18) | **v17** | [**v16 ->**](Changelog-v16)
