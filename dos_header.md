@@ -14,6 +14,7 @@ ParaFla版をベースとしているため、ほとんどの項目はそのま�
 ## 🎶 楽曲・譜面情報
 - [**musicTitle**](dos-h0001-musicTitle) (🌎, ★) [:pencil:](dos-h0001-musicTitle/_edit) 楽曲／楽曲クレジット
 - [**difData**](dos-h0002-difData) ([🔧](dos-s0003-initialGauge#デフォルトのゲージ設定-g_presetobjgauge), ◇, ★) [:pencil:](dos-h0002-difData/_edit) 譜面情報 
+- **dosNo** 譜面に割り当てる譜面ファイル番号及び譜面番号の設定
 - [**musicUrl**](dos-h0011-musicUrl) [:pencil:](dos-h0011-musicUrl/_edit) 楽曲ファイル名
 - [musicNo](dos-h0012-musicNo) (◇) [:pencil:](dos-h0012-musicNo/_edit) 楽曲ファイルと譜面の対応付け
 - [musicFolder](dos-h0013-musicFolder) [:pencil:](dos-h0013-musicFolder/_edit) 楽曲ファイルの格納先
