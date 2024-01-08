@@ -2,7 +2,7 @@
 
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [楽曲・譜面情報](dos_header#-楽曲譜面情報)
 
-| [<- difData](dos-h0002-difData) | **musicUrl** | [musicNo ->](dos-h0012-musicNo) |
+| [<- dosNo](dos-h0098-dosNo) | **musicUrl** | [musicNo ->](dos-h0012-musicNo) |
 
 ## musicUrl
 - 楽曲ファイル名の設定
@@ -68,4 +68,4 @@ musicTitleの"$"区切り、musicNoの番号と連動します。
 |[v1.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.7.0)|・base64変換したmp3データ(jsファイル)を指定できるように変更|
 |[v1.0.0<br>(v0.40.0)](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|・初回実装|
 
-| [<- difData](dos-h0002-difData) | **musicUrl** | [musicNo ->](dos-h0012-musicNo) |
+| [<- dosNo](dos-h0098-dosNo) | **musicUrl** | [musicNo ->](dos-h0012-musicNo) |
