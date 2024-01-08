@@ -12,7 +12,6 @@
 ```javascript
 g_presetObj.keysData = `
 
-|keyExtraList=6,9v|
 |color6=0,1,0,1,0,2$2,0,1,0,1,0|
 |chara6=left,leftdia,down,rightdia,right,space$space,left,leftdia,down,rightdia,right|
 |div6=6$6|
@@ -52,6 +51,7 @@ g_presetObj.keysDataLib.push(customLibData);
 
 |Version|変更内容|
 |----|----|
+|[v31.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v31.3.1)|・カスタムキーリスト(keyExtraList)の指定を原則不要化|
 |[v30.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v30.6.0)|・ライブラリ用カスタムキー定義 (g_presetObj.keysDataLib)を追加|
 |[v26.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1)|・変数名変更<br>　・g_presetKeysData -> g_presetObj.keysData|
 |[v26.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v26.2.0)|・共通カスタムキー定義(g_presetKeysData)を追加|
