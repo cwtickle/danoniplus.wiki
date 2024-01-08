@@ -291,7 +291,7 @@ W,E,D3/D4,R,Space,U,I,D8/D9,O,S,D,F,V,B,N,J,K,L|
 |chara18=sleft,sdown,sup,sright,space,aleft,adown,aup,aright,left,leftdia,down,gor,oni,iyo,up,rightdia,right$18_0$18_0$18_0|
 |color18=3,3,3,3,2,4,4,4,4,0,1,0,2,2,2,0,1,0$18_0$18_0$18_0|
 |div18=9$18_0$18_0$18_0|
-|stepRtn18=0,-90,90,180,onigiri,0,-90,90,180,0,-45,-90,giko,onigiri,iyo,90,135,180$18_0$18_0$18_0|
+|stepRtn18=9A_0,0,-45,-90,giko,onigiri,iyo,90,135,180$18_0$18_0$18_0|
 |shuffle18=0,0,0,0,1,2,2,2,2,3,3,3,4,4,4,3,3,3$18_0$18_0$18_0|
 |scroll18=Flat::1,1,1,1,1,1,1,1,1,-,-,-,-,-,-,-,-,-|
 ```
