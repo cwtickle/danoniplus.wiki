@@ -86,6 +86,21 @@
 |transKey8i=$8$8$12$12$12$12|
 ```
 
+## 9dkey
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/a8c6349b-47c9-4876-91c6-7970ebcf5246" width="70%">
+
+### 譜面データ本体
+```
+|minWidth9d=650|
+|keyCtrl9d=S,D,F,V,B,N,J,K,L|
+|chara9d=9B_0|
+|color9d=0,1,0,2,2,2,0,1,0|
+|stepRtn9d=0,-45,-90,giko,onigiri,iyo,90,135,180|
+|shuffle9d=0,0,0,1,1,1,2,2,2|
+|scroll9d=9B_0/Cross::1,1,1,-1,-1,-1,1,1,1|
+|assist9d=AA::0,0,0,1,1,1,0,0,0|
+```
+
 ## 9jkey
 <img src="https://user-images.githubusercontent.com/44026291/221361969-48acb80f-b78d-4f90-9f86-8159caba3bed.png" width="70%">
 
