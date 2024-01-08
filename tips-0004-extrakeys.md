@@ -101,20 +101,6 @@
 |assist9d=AA::0,0,0,1,1,1,0,0,0|
 ```
 
-## 9jkey
-<img src="https://user-images.githubusercontent.com/44026291/221361969-48acb80f-b78d-4f90-9f86-8159caba3bed.png" width="70%">
-
-### 譜面データ本体
-```
-|keyCtrl9j=Tab,7_0,Enter$9A_0$9A_1$9A_2|
-|chara9j=9A_0$9A_0$9A_1$9A_2|
-|color9j=2,7_0_0,2$9A_0$9A_1$9A_2|
-|stepRtn9j=giko,7_0_0,iyo$9A_0$9A_1$9A_2|
-|shuffle9j=1,7_0_0,1$9A_0$9A_1$9A_2|
-|scroll9j=9A_0/Cross::1,1,1,-,-,-,1,1,1/AA-Split::1,-,-,-,1,-,-,-,1$9A_0$9A_1$9A_2|
-|transKey9j=$9A$9A$9B|
-```
-
 ## 9gkey
 <img src="https://user-images.githubusercontent.com/44026291/221360972-d8a1e505-4c46-444c-a237-e83ef4ae58ff.png" width="70%">
 
@@ -127,6 +113,20 @@
 |blank9g=52.5|
 |shuffle9g=0,0,0,0,1,1,1,1,2$9g_0|
 |scroll9g=Cross::1,1,-,-,-,-,1,1,1/Split::1,1,1,1,-,-,-,-,-/Alternate::1,-,1,-,1,-,1,-,1$9g_0|
+```
+
+## 9jkey
+<img src="https://user-images.githubusercontent.com/44026291/221361969-48acb80f-b78d-4f90-9f86-8159caba3bed.png" width="70%">
+
+### 譜面データ本体
+```
+|keyCtrl9j=Tab,7_0,Enter$9A_0$9A_1$9A_2|
+|chara9j=9A_0$9A_0$9A_1$9A_2|
+|color9j=2,7_0_0,2$9A_0$9A_1$9A_2|
+|stepRtn9j=giko,7_0_0,iyo$9A_0$9A_1$9A_2|
+|shuffle9j=1,7_0_0,1$9A_0$9A_1$9A_2|
+|scroll9j=9A_0/Cross::1,1,1,-,-,-,1,1,1/AA-Split::1,-,-,-,1,-,-,-,1$9A_0$9A_1$9A_2|
+|transKey9j=$9A$9A$9B|
 ```
 
 ## 9tkey
