@@ -389,3 +389,4 @@ map=11110121212133331111
 - [キーの仕様について](./keys)
 - [既存キーのキーパターン上書き](./tips-0006-keypattern-update)
 - [共通設定ファイル仕様](./dos_setting) &gt; [カスタムキー定義](./dos-s0010-customKeys)
+- [KeyCtrl属性で使用するキーコード](./KeyCtrlCodeList)
