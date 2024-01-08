@@ -8,7 +8,7 @@
 ## dosNo
 - 譜面に割り当てる譜面ファイル番号及び譜面番号の設定  
 
-## 前提条件
+### 前提条件
 - この設定は、html側で譜面分割(externalDosDivide)及び譜面番号固定(externalDosLock)が有効になっている必要があります。
 ```html
 <input type="hidden" name="externalDosDivide" id="externalDosDivide" value="true">
