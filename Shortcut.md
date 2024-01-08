@@ -160,6 +160,7 @@
 |----|----|
 |<kbd>Escape</kbd>|前の画面へ(もしくは<kbd>Shift</kbd>+<kbd>Tab</kbd>)<br>Go to the previous screen (can also use <kbd>Shift</kbd>+<kbd>Tab</kbd>)|
 |<kbd>C</kbd>|結果をクリップボードへコピー(<kbd>Ctrl</kbd>+<kbd>C</kbd>)時は無効)<br>Copy the result to the clipboard (Invalid when <kbd>Ctrl</kbd>+<kbd>C</kbd>)|
+|<kbd>Shift</kbd>+<kbd>C</kbd>|結果(デフォルトフォーマット)をクリップボードへコピー<br>Copy the result (Default Format) to the clipboard|
 |<kbd>T</kbd>|結果をTwitterへ投稿<br>Post the results to Twitter|
 |<kbd>G</kbd>|結果をGitterへ投稿（リンクのみ）<br>Post the results to Gitter (link only)|
 |<kbd>P</kbd>|結果をSNS投稿用の画像として作成しクリップボードへコピー<br>Create the result as an image for SNS posting and copy it to the clipboard|
@@ -174,6 +175,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v34.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v34.6.0)|・デフォルトのリザルトデータコピー用のショートカットを追加|
 |[v33.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.5.0)|・SNS投稿用の画像を表示する機能を実装|
 |[v33.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.4.0)|・プレイ画面のショートカットキーが通常と異なる場合に、プレイ画面右下に表示するよう変更|
 |[v33.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.0)|・結果をSNS投稿用の画像として作成しクリップボードへコピーする機能を実装<br>(クリップボードコピーに対応しない場合はSNS投稿用の画像を表示)|
