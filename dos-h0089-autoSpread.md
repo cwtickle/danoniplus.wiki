@@ -2,7 +2,7 @@
 
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [クレジット関連、共通設定](dos_header#-クレジット関連共通設定)
 
-| [<- titleAnimationClass](dos-h0079-titleanimationclass) || **autoSpread** | [windowWidth ->](dos-h0090-windowWidth) |
+| [<- titleArrowName](dos-h0099-titleArrowName) || **autoSpread** | [windowWidth ->](dos-h0090-windowWidth) |
 
 ## autoSpread
 - 自動横幅拡張設定
@@ -32,4 +32,4 @@
 |----|----|
 |[v27.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.1.0)|・初回実装|
 
-| [<- titleAnimationClass](dos-h0079-titleanimationclass) || **autoSpread** | [windowWidth ->](dos-h0090-windowWidth) |
+| [<- titleArrowName](dos-h0099-titleArrowName) || **autoSpread** | [windowWidth ->](dos-h0090-windowWidth) |
