@@ -127,6 +127,7 @@ ParaFla版をベースとしているため、ほとんどの項目はそのま�
 - [**titleLineHeight**](dos-h0034-titlelineheight) (🌎) [:pencil:](dos-h0034-titlelineheight/_edit) 複数行の際の行間
 - [**titleAnimation**](dos-h0077-titleanimation) (🌎) [:pencil:](dos-h0077-titleanimation/_edit) アニメーション設定
 - [titleAnimationClass](dos-h0079-titleanimationclass) (🌎) [:pencil:](dos-h0079-titleanimationclass/_edit) アニメーションクラス設定
+- [titleArrowName](dos-h0099-titleArrowName) [:pencil:](dos-h0099-titleArrowName/_edit) 矢印種類
 
 ## 📋 クレジット関連、共通設定
 - [**autoSpread**](dos-h0089-autoSpread) ([🔧](dos-s0001-makerInfo#自動横幅拡張設定-g_presetobjautospread)) [:pencil:](dos-h0089-autoSpread/_edit) 自動横幅拡張設定
