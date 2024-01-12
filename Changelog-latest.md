@@ -29,7 +29,7 @@
 
 ## v34.7.0 ([2024-01-12](https://github.com/cwtickle/danoniplus/releases/tag/v34.7.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v34.7.0/total)](https://github.com/cwtickle/danoniplus/archive/v34.7.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v34.7.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v34.7.0...master#files_bucket)
-- ⭐ 譜面番号固定時に他の譜面ファイル番号や譜面番号を参照できる機能を追加 ( PR [#1605](https://github.com/cwtickle/danoniplus/pull/1605), [#1606](https://github.com/cwtickle/danoniplus/pull/1606) )
+- ⭐ デフォルトのタイトル矢印の回転・種別を自由に決められるよう変更 ( PR [#1605](https://github.com/cwtickle/danoniplus/pull/1605), [#1606](https://github.com/cwtickle/danoniplus/pull/1606) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v34.7.0)
 / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.6.1...v34.7.0#files_bucket)
