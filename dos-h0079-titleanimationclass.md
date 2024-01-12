@@ -2,7 +2,7 @@
 
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [タイトル曲名文字(デフォルトデザイン)のエフェクト](dos_header#-タイトル曲名文字デフォルトデザインのエフェクト)
 
-| [<- titleAnimation](dos-h0077-titleanimation) | **titleAnimationClass** || [autoSpread ->](dos-h0089-autoSpread) |
+| [<- titleAnimation](dos-h0077-titleanimation) | **titleAnimationClass** | [titleArrowName ->](dos-h0099-titleArrowName) |
 
 ## titleAnimationClass (titleanimationclass)
 - タイトル文字のアニメーションクラス設定
@@ -34,4 +34,4 @@ $区切りで2行目のクラス名を指定できます。1つ目のみを指�
 |[v32.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.7.0)|・キャメル表記での指定に対応<br>・言語別の設定に対応|
 |[v18.9.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.9.0)|・初回実装|
 
-| [<- titleAnimation](dos-h0077-titleanimation) | **titleAnimationClass** || [autoSpread ->](dos-h0089-autoSpread) |
+| [<- titleAnimation](dos-h0077-titleanimation) | **titleAnimationClass** | [titleArrowName ->](dos-h0099-titleArrowName) |
