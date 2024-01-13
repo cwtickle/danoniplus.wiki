@@ -3,6 +3,7 @@
 | [< 実行時エラー一覧](./ErrorList) || **ID一覧** | [オブジェクト一覧 >](./ObjectReferenceIndex) |
 
 # IDリファレンス
+- Base Version: [v34.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v34.7.0)
 
 ## タイトル画面
 <img src="./wiki/id01_title.png" width="100%">
@@ -178,9 +179,11 @@
   - difList - 譜面選択用セレクター(右側)
     - dif*N*
   - difCover - 譜面選択用セレクター(左側)
+    - difFilter
+      - keyFilter*N*
+    - lblDifCnt
     - difRandom
     - keyFilter
-    - keyFilter*N*
   - btnDifU
   - btnDifD
 - btnBack [[lbl.b_back](obj-v0015-g_lblNameObj#画面移動系ボタン)]
