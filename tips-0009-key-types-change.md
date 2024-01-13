@@ -27,7 +27,7 @@
 |color11D=3,3,3,3,4,4,4,4,0,1,0,2,0,1,0,3,3,3,3,2,4,4,4,4|
 |chara11D=sleft,sdown,sup,sright,tleft,tdown,tup,tright,left,leftdia,down,space,up,rightdia,right,aleft,adown,aup,aright,aspace,bleft,bdown,bup,bright|
 |stepRtn11D=0,-90,90,180,0,-90,90,180,0,-45,-90,onigiri,90,135,180,0,-90,90,180,onigiri,0,-90,90,180|
-|keyCtrl11D=87/0,69/0,51/52,82/0,37/0,40/0,38/0,39/0,83/0,68/0,70/0,32/0,74/0,75/0,76/0,87/0,69/0,51/52,82/0,32/0,37/0,40/0,38/0,39/0|
+|keyCtrl11D=W,E,D3/D4,R,Left,Down,Up,Right,S,D,F,Space,J,K,L,W,E,D3/D4,R,Space,Left,Down,Up,Right|
 ```
 
 ## キー変化データの入れ込み
