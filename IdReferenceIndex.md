@@ -3,7 +3,7 @@
 | [< 実行時エラー一覧](./ErrorList) || **ID一覧** | [オブジェクト一覧 >](./ObjectReferenceIndex) |
 
 # IDリファレンス
-- Base Version: [v34.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v34.7.0)
+- Base Version: [**v34.7.0**](./Changelog-latest#3470-2024-01-12)
 
 ## タイトル画面
 <img src="./wiki/id01_title.png" width="100%">
