@@ -173,7 +173,8 @@ Dancing☆Onigiri (CW Edition)の場合、
 「*」は3つ以上の同時押しがあることを表します。
 - 「データ表示」より、全譜面の難易度状況をクリップボードへコピーすることができます。
 
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/c4480db9-fc84-49d7-a3b9-944fe283b488" width="45%">
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/d496d9d4-b6c4-475f-8f54-5a3fc7fbd5b5" width="45%">
+
 
 ## Display Settings / 画面の見え方
 <img src="https://user-images.githubusercontent.com/44026291/226270273-379250a7-c325-4cb9-9fc4-4f992a824025.png" width="70%">
