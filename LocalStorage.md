@@ -1,3 +1,5 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/LocalStorage) | Japanese**
+
 | [< 色付きオブジェクト仕様](./AboutColorObject) | **ローカルストレージ仕様** | [オーディオ仕様 >](./Audio) |
 
 # ローカルストレージ仕様 / LocalStorage
