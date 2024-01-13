@@ -1,6 +1,7 @@
 | [< ID一覧](./IdReferenceIndex) | **オブジェクト一覧** | [オブジェクト構成・ボタン >](./DOM) |
 
 # オブジェクトリファレンス
+- Base Version: [**v34.7.0**](./Changelog-latest#v3470-2024-01-12)
 
 ## 主要オブジェクト
 - [g_rootObj](obj-v0001-g_rootObj) [:pencil:](obj-v0001-g_rootObj/_edit)
@@ -114,8 +115,8 @@
 - [resetColorAndGauge (_scoreId)](fnc-c0011-loadChartFile#resetcolorandgauge)
 - copySetColor(_baseObj, _scoreId)
 - [makeWarningWindow (_text, { resetFlg, backBtnUse })](fnc-c0013-makeWarningWindow) [:pencil:](fnc-c0013-makeWarningWindow/_edit)
-- [makeInfoWindow (_text, _animationName)](fnc-c0012-makeInfoWindow) [:pencil:](fnc-c0012-makeInfoWindow/_edit)
-  - setWindowStyle (_text, _bkColor, _textColor, _align)
+- [makeInfoWindow (_text, _animationName, { _backColor, _x, _y })](fnc-c0012-makeInfoWindow) [:pencil:](fnc-c0012-makeInfoWindow/_edit)
+  - setWindowStyle (_text, _bkColor, _textColor, _align, { _x, _y })
 - [**setShortcutEvent** (_displayName, _func, { displayFlg, dfEvtFlg })](fnc-c0035-setShortcutEvent) [:pencil:](fnc-c0035-setShortcutEvent/_edit)
   - [createScTextCommon (_displayName)](fnc-c0034-createScTextCommon) [:pencil:](fnc-c0034-createScTextCommon/_edit)
     - [**createScText** (_obj, _settingLabel, { displayName, dfLabel, targetLabel, x })](fnc-c0008-createScText) [:pencil:](fnc-c0008-createScText/_edit)
@@ -134,6 +135,8 @@
 #### 値や配列のチェック・変換
 - [**hasVal** (_data)](fnc-c0017-hasVal) [:pencil:](fnc-c0017-hasVal/_edit)
 - [**setVal** (_checkStr, _default, _type)](fnc-c0001-setVal) [:pencil:](fnc-c0001-setVal/_edit)
+- boolToSwitch (_condition)
+- wUnit (_val, _unitName)
 - setBoolval (_val, _defaultVal)
 - setIntVal (_val, _defaultVal)
 - [toCapitalize (_str)](fnc-c0015-toCapitalize) [:pencil:](fnc-c0015-toCapitalize/_edit)
@@ -143,6 +146,7 @@
 - hasArrayList (_data, _length)
 - [**splitLF** (_str)](fnc-c0045-splitLF) [:pencil:](fnc-c0045-splitLF/_edit)
 - [**splitLF2** (_str, _delim)](fnc-c0045-splitLF#splitlf2) [:pencil:](fnc-c0045-splitLF/_edit)
+- splitComma (_str)
 - makeDedupliArray (_array1, ..._arrays)
 - **copyArray2d** (_array2d)
 - **sumData** (_array)
@@ -158,7 +162,7 @@
 - **nextPos** (_basePos, _num, _length)
 
 #### キーコード関連
-- transCode (_setKey)
+- transCode (_evt)
 - blockCode (_setKey)
 
 #### ファイル・リンク制御
@@ -200,9 +204,10 @@
 - [**createCss2Button** (_id, _text, _func, {x, y, w, h, siz, align, title, groupName, initDisabledFlg, resetFunc, cxtFunc, ...rest}, ..._classes)](fnc-c0004-createCss2Button) [:pencil:](fnc-c0004-createCss2Button/_edit)
 - [**changeStyle** (_id, {x, y, w, h, siz, align, title, ...rest})](fnc-c0005-changeStyle) [:pencil:](fnc-c0005-changeStyle/_edit)
 - getTitleDivLabel (_id, _titlename, _x, _y)
+- makeBgCanvas (_ctx, { w = g_sWidth, h = g_sHeight })
 - [**clearWindow** (_redrawFlg, _customDisplayName)](fnc-c0021-clearWindow) [:pencil:](fnc-c0021-clearWindow/_edit)
   - resetKeyControl ()
-  - [drawDefaultBackImage (_key)](fnc-c0024-drawDefaultBackImage) [:pencil:](fnc-c0024-drawDefaultBackImage/_edit)
+  - [drawDefaultBackImage (_key)](fnc-c0024-drawDefaultBackImage) [:pencil:](fnc-c0024-drawDefaultBackImage/_edit)　※clearWindowへ統合済
 - [checkDuplicatedObjects (_obj)](fnc-c0038-checkDuplicatedObjects) [:pencil:](fnc-c0038-checkDuplicatedObjects/_edit)
 
 #### CSSの初期設定
@@ -219,7 +224,7 @@
 
 ### 共通（汎用的で無いもの）
 - **current** ()
-- updateImgType (_imgType)
+- updateImgType (_imgType, _initFlg)
 - makeSpriteData (_data, _calcFrame)
     - makeSpriteImage (_obj)
     - makeSpriteText (_obj)
@@ -260,7 +265,6 @@
 ### 設定画面
 - commonSettingBtn (_labelName)
 - **setSpriteList** (_settingList)
-- createOptionSprite (_sprite)
 - createOptionWindow (_sprite)
   - createScoreDetail (_name, _graphUseFlg)
   - setScoreDetail ()
@@ -337,6 +341,7 @@
 
 ### ロード画面
 - setScoreIdHeader (_scoreId, _scoreLockFlg)
+- setDosIdHeader (_scoreId, _scoreLockFlg)
 - applyShuffle (_keyNum, _shuffleGroup, _style)
 - applyMirror (_keyNum, _shuffleGroup)
 - applyRandom (_keyNum, _shuffleGroup)
