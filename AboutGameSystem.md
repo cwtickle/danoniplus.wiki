@@ -244,7 +244,8 @@ Type1～4では、左側のカラーパレットを使用することでグル�
 矢印、おにぎりなどのノーツスキンを変更できます。  
 サイトによっては、設定できない場合があります。
 
-<img src="https://user-images.githubusercontent.com/44026291/226272111-6329f0fa-e2e5-491d-907d-36e73db95a58.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/226272230-32cd000d-5874-4ce3-87b7-158d0773e3e7.png" width="45%">
+<img src="https://user-images.githubusercontent.com/44026291/226272111-6329f0fa-e2e5-491d-907d-36e73db95a58.png" width="45%"><img src="https://github.com/cwtickle/danoniplus-docs/assets/44026291/ef5fead6-bf6b-4204-a1cf-8f422c98ef99" width="45%">
+<img src="https://github.com/cwtickle/danoniplus-docs/assets/44026291/5f364b81-ac23-43e9-a451-4a392d1b189d" width="45%"><img src="https://user-images.githubusercontent.com/44026291/226272230-32cd000d-5874-4ce3-87b7-158d0773e3e7.png" width="45%">
 
 ### ShuffleGr. / ColorGr. / ShapeGr.
 一部のキーでシャッフル、色、形状グループのパターンを変更できます。  
