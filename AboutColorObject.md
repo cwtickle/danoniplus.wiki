@@ -1,3 +1,5 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/AboutColorObject) | Japanese** 
+
 | [< カスタムjs(スキンjs)による処理割込み](./AboutCustomJs) | **色付きオブジェクト仕様** | [ローカルストレージ仕様 >](./LocalStorage) |
 
 # 色付きオブジェクト仕様
