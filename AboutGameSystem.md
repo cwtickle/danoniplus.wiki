@@ -25,7 +25,8 @@
 譜面数が多い場合、譜面名をクリックすると下記のように譜面を選択するリストが出ます。  
 上下キーで譜面を切り替え、キー数を選択して譜面の絞り込み、「RANDOM」ボタンで譜面をランダムに選択できます。
 
-<img src="https://user-images.githubusercontent.com/44026291/233775299-1171a139-5e9f-4334-b427-8bfdaf1a307c.png" width="90%">
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/890922e7-6bcb-4299-b487-db8fb5bf52dc" width="90%">
+
 
 ### Speed (速度)
 1x から 10x の間で矢印の流れる速度を変更できます。  
