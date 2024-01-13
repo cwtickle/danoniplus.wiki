@@ -145,6 +145,11 @@ Dancing☆Onigiri (CW Edition)の場合、
 
 ### Adjustment (譜面のタイミング調整)
 タイミングにズレを感じる場合、数値を変えることでズレを直すことができます。  
+0.5フレーム(1/120秒)単位で調整できます。  
+どの程度ずれているかは、プレイ後に結果画面で「推定Adj」という項目を確認することでも確認が可能です。
+
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/b9b1a235-d8de-42c8-99bf-e3fafa5458e8" width="80%">
+
 
 ### Fadein (フェードイン)
 譜面を途中から再生します。  
