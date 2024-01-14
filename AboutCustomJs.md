@@ -30,7 +30,7 @@ g_customJsObj.pretitle.push(preTitle1);
 function skinTitle1 () {
     // 処理
 }
-g_customJsObj.title.push(skinTitle1);
+g_skinJsObj.title.push(skinTitle1);
 ```
 
 ## タイトル画面 (titleInit)
