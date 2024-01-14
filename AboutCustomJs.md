@@ -14,14 +14,14 @@ ver25.3.0より、カスタム関数の定義に一部変更がありました�
 下記の図は、次の設定がされていることが前提になっています。  
 スキンJs名は便宜上の名前です。実際のスキンJs名は「danoni_skin_(スキン名).js」の形式にする必要があります。
 
-### カスタムJs側の設定（一部）
+### カスタムJs側の関数の指定例
 ```js
 function preTitle1 () {
     // 処理
 }
 g_customJsObj.pretitle.push(preTitle1);
 ```
-### スキンJs側の設定（一部）
+### スキンJs側の関数の指定例
 ```js
 function skinTitle1 () {
     // 処理
