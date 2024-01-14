@@ -64,7 +64,6 @@ ver25.3.0より導入され、既存の関数もここで定義される形式�
 |settingsDisplay|Display設定画面（初期）|skinSettingsDisplayInit|
 |keyconfig|キーコンフィグ画面（初期）|skinKeyConfigInit|
 |preloading|ロード開始時|skinPreloadingInit|
-|loading|ロード画面|skinLoadingInit|
 |main|プレイ画面（初期）|skinMainInit|
 |result|結果画面（初期）|skinResultInit|
 
