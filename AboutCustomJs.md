@@ -25,26 +25,32 @@ function skinTitle1 () {
 g_skinJsObj.title.push(skinTitle1);
 ```
 
-## タイトル画面 (titleInit)
+## 画面別の割込み処理の流れ
+### タイトル画面 (titleInit)
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/ddaeb8a0-6725-46ea-80e9-8f57b4006ed5" width="80%">
 
-## 設定画面 (optionInit)
+### 設定画面 (optionInit)
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/4ab981cb-727b-4268-bf73-9bb3dc02ab9c" width="80%">
 
-## 設定(Display)画面 (settingsDisplayInit)
+### 設定(Display)画面 (settingsDisplayInit)
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/f731affa-9731-4236-a5ff-fae14aa4e3bf" width="80%">
 
-## キーコンフィグ画面 (keyConfigInit)
+### キーコンフィグ画面 (keyConfigInit)
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/7a7f2ad3-72b4-4f21-8f81-3bf20329cf75" width="80%">
 
-## 読込画面 (loadingScoreInit)
+### 読込画面 (loadingScoreInit)
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/cb573630-0799-4b23-9e67-7572a2a4375d" width="80%">
 
-## メイン画面 (mainInit)
+### メイン画面 (mainInit)
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/e88b4481-ac65-4bbe-9e2a-03f1e76ed9c1" width="80%">
 
-## 結果画面 (resultInit)
+### 結果画面 (resultInit)
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/99fd3d83-7e8e-43d6-9e8a-46c5c2e160d8" width="80%">
+
+## 割込み関数の制限
+- 同じ画面内であれば、基本的に[ID一覧](./IdReferenceIndex)で定義されているIDが使用できます。  
+ただし、他の画面へ移動するボタンにはアクセスできません。
+- [オブジェクト一覧](./ObjectReferenceIndex)で定義されている関数のうち、外側にある関数（関数内関数ではない）が使用できます。
 
 ## 関連項目
 - [**customJs**](dos-h0019-customjs) カスタムjsファイルの指定
