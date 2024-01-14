@@ -26,6 +26,9 @@ g_skinJsObj.title.push(skinTitle1);
 ```
 
 ## 画面別の割込み処理の流れ
+- 四角の中に記載されている名前は関数名を表します。
+- custom1, custom2, skin1, skin2に記載の関数名は最初から存在しているわけではなく、上記の設定例に沿って定義する必要があります。
+
 ### タイトル画面 (titleInit)
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/ddaeb8a0-6725-46ea-80e9-8f57b4006ed5" width="80%">
 
