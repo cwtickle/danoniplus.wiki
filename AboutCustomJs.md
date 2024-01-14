@@ -1,14 +1,10 @@
 | [< 疑似フレーム処理仕様](./AboutFrameProcessing) | **カスタムjs(スキンjs)による処理割込み** | [色付きオブジェクト仕様 >](./AboutColorObject) |
 
 # カスタムjs(スキンjs)による処理割込み
-Dancing☆Onigiri(CW Edition)ソースでは、  
-カスタムjsファイルやスキンjsファイルによる処理割込みを行うことで  
-danoni_main.js を直接変更することなく、画面内のオブジェクトの情報を変更することができます。    
+Dancing☆Onigiri(CW Edition)ソースでは、カスタムjsファイルやスキンjsファイルによる処理割込みを行うことで`danoni_main.js`を直接変更することなく、画面内のオブジェクトの情報を変更することができます。    
 アクセスできるオブジェクトについては[DOM](DOM)、[ID一覧](idReferenceIndex)、[オブジェクト一覧](objectReferenceIndex)のページもご覧ください。  
 
-なお、スキン用関数についてはフォントサイズや色変更などが  
-CSSで制御できない場合に使用することを想定していますが、  
-カスタムjsと同じような使い方をすることも可能です。  
+なお、スキン用関数についてはフォントサイズや色変更などがCSSで制御できない場合に使用することを想定していますが、カスタムjsと同じような使い方をすることも可能です。  
 
 ver25.3.0より、カスタム関数の定義に一部変更がありました。[カスタム関数の定義](AboutCustomFunction)もご覧ください。  
 下記の図は、次の設定がされていることが前提になっています。  
@@ -49,5 +45,9 @@ g_skinJsObj.title.push(skinTitle1);
 
 ## 結果画面 (resultInit)
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/99fd3d83-7e8e-43d6-9e8a-46c5c2e160d8" width="80%">
+
+## 関連項目
+- [**customJs**](dos-h0019-customjs) カスタムjsファイルの指定
+- [**skinType**](dos-h0054-skinType) スキン設定
 
 | [< 疑似フレーム処理仕様](./AboutFrameProcessing) | **カスタムjs(スキンjs)による処理割込み** | [色付きオブジェクト仕様 >](./AboutColorObject) |
