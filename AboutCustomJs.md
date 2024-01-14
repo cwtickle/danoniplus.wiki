@@ -13,24 +13,24 @@ CSSで制御できない場合に使用することを想定していますが�
 ver25.3.0より、カスタム関数の定義に一部変更がありました。[カスタム関数の定義](AboutCustomFunction)もご覧ください。
 
 ## タイトル画面 (titleInit)
-![interrupt1](./wiki/interrupt1.png)
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/ddaeb8a0-6725-46ea-80e9-8f57b4006ed5" width="80%">
 
 ## 設定画面 (optionInit)
-![interrupt2](./wiki/interrupt2.png)
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/4ab981cb-727b-4268-bf73-9bb3dc02ab9c" width="80%">
 
 ## 設定(Display)画面 (settingsDisplayInit)
-![interrupt3](./wiki/interrupt3.png)
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/f731affa-9731-4236-a5ff-fae14aa4e3bf" width="80%">
 
 ## キーコンフィグ画面 (keyConfigInit)
-![interrupt4](./wiki/interrupt4.png)
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/7a7f2ad3-72b4-4f21-8f81-3bf20329cf75" width="80%">
 
 ## 読込画面 (loadingScoreInit)
-![interrupt5](./wiki/interrupt5.png)
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/cb573630-0799-4b23-9e67-7572a2a4375d" width="80%">
 
 ## メイン画面 (mainInit)
-![interrupt6](./wiki/interrupt6.png)
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/e88b4481-ac65-4bbe-9e2a-03f1e76ed9c1" width="80%">
 
 ## 結果画面 (resultInit)
-![interrupt7](./wiki/interrupt7.png)
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/99fd3d83-7e8e-43d6-9e8a-46c5c2e160d8" width="80%">
 
 | [< 疑似フレーム処理仕様](./AboutFrameProcessing) | **カスタムjs(スキンjs)による処理割込み** | [色付きオブジェクト仕様 >](./AboutColorObject) |
