@@ -10,7 +10,28 @@ danoni_main.js を直接変更することなく、画面内のオブジェク�
 CSSで制御できない場合に使用することを想定していますが、  
 カスタムjsと同じような使い方をすることも可能です。  
 
-ver25.3.0より、カスタム関数の定義に一部変更がありました。[カスタム関数の定義](AboutCustomFunction)もご覧ください。
+ver25.3.0より、カスタム関数の定義に一部変更がありました。[カスタム関数の定義](AboutCustomFunction)もご覧ください。  
+下記の図は、次の設定がされていることが前提になっています。
+
+### 譜面側の設定
+```
+|customJs=custom1.js,custom2.js|
+|customCss=skin1.js,skin2.js|
+```
+### カスタムJs側の設定（一部）
+```js
+function preTitle1 () {
+    // 処理
+}
+g_customJsObj.pretitle.push(preTitle1);
+```
+### スキンJs側の設定（一部）
+```js
+function skinTitle1 () {
+    // 処理
+}
+g_customJsObj.title.push(skinTitle1);
+```
 
 ## タイトル画面 (titleInit)
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/ddaeb8a0-6725-46ea-80e9-8f57b4006ed5" width="80%">
