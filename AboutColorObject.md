@@ -1,6 +1,6 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/AboutColorObject) | Japanese** 
 
-| [< カスタムjs(スキンjs)による処理割込み](./AboutCustomJs) | **色付きオブジェクト仕様** | [ローカルストレージ仕様 >](./LocalStorage) |
+| [< カスタム関数の定義](./AboutCustomFunction) | **色付きオブジェクト仕様** | [ローカルストレージ仕様 >](./LocalStorage) |
 
 # 色付きオブジェクト仕様
 - 色付きオブジェクトとは、Dancing☆Onigiri (CW Edition)の表示で使用している  
@@ -140,4 +140,4 @@ g_customJsObj.preTitle.push(addImages); // 挿入する場所はcustomJsのpreTi
 |[v23.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.0.0)|・デフォルト画像セット(ImgType)を複数指定できるように変更|
 |[v22.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v22.5.1)|・初期実装|
 
-| [< カスタムjs(スキンjs)による処理割込み](./AboutCustomJs) | **色付きオブジェクト仕様** | [ローカルストレージ仕様 >](./LocalStorage) |
+| [< カスタム関数の定義](./AboutCustomFunction) | **色付きオブジェクト仕様** | [ローカルストレージ仕様 >](./LocalStorage) |
