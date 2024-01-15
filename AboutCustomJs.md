@@ -1,3 +1,5 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/AboutCustomJs) | Japanese**
+
 | [< 疑似フレーム処理仕様](./AboutFrameProcessing) | **カスタムjs(スキンjs)による処理割込み** | [カスタム関数の定義 >](./AboutCustomFunction) |
 
 # カスタムjs(スキンjs)による処理割込み
