@@ -1,4 +1,4 @@
-| [< 疑似フレーム処理仕様](./AboutFrameProcessing) | **カスタムjs(スキンjs)による処理割込み** | [色付きオブジェクト仕様 >](./AboutColorObject) |
+| [< 疑似フレーム処理仕様](./AboutFrameProcessing) | **カスタムjs(スキンjs)による処理割込み** | [カスタム関数の定義 >](./AboutCustomFunction) |
 
 # カスタムjs(スキンjs)による処理割込み
 Dancing☆Onigiri(CW Edition)ソースでは、カスタムjsファイルやスキンjsファイルによる処理割込みを行うことで`danoni_main.js`を直接変更することなく、画面内のオブジェクトの情報を変更することができます。    
@@ -59,4 +59,4 @@ g_skinJsObj.title.push(skinTitle1);
 - [**customJs**](dos-h0019-customjs) カスタムjsファイルの指定
 - [**skinType**](dos-h0054-skinType) スキン設定
 
-| [< 疑似フレーム処理仕様](./AboutFrameProcessing) | **カスタムjs(スキンjs)による処理割込み** | [色付きオブジェクト仕様 >](./AboutColorObject) |
+| [< 疑似フレーム処理仕様](./AboutFrameProcessing) | **カスタムjs(スキンjs)による処理割込み** | [カスタム関数の定義 >](./AboutCustomFunction) |
