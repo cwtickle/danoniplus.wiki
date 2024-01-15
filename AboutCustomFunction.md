@@ -1,3 +1,5 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/AboutCustomFunction) | Japanese**
+
 | [< カスタムjs(スキンjs)による処理割込み](./AboutCustomJs) | **カスタム関数の定義** | [色付きオブジェクト仕様 >](./AboutColorObject) |
 
 # カスタム関数の定義
