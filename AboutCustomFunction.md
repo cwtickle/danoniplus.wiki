@@ -1,3 +1,5 @@
+| [< カスタムjs(スキンjs)による処理割込み](./AboutCustomJs) | **カスタム関数の定義** | [色付きオブジェクト仕様 >](./AboutColorObject) |
+
 # カスタム関数の定義
 
 ## カスタム関数（任意）の追加方法
@@ -74,3 +76,5 @@ ver25.3.0より導入され、既存の関数もここで定義される形式�
 |[v31.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.7.0)|・フリーズアローヒット時の割込み処理を追加<br>　(g_customJsObj.judg_frzHit, judg_dummyFrzHit)|
 |[v26.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1)|・タイトル画面表示前にカスタム関数を挿入できるよう変更<br>　(g_customJsObj.preTitle)|
 |[v25.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.3.0)|・カスタム関数の定義見直し|
+
+| [< カスタムjs(スキンjs)による処理割込み](./AboutCustomJs) | **カスタム関数の定義** | [色付きオブジェクト仕様 >](./AboutColorObject) |
