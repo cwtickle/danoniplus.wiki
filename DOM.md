@@ -1,3 +1,5 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/DOM) | Japanese** 
+
 | [< オブジェクト一覧](./ObjectReferenceIndex) | **オブジェクト構成・ボタン** | [疑似フレーム処理仕様 >](./AboutFrameProcessing) |
 
 # オブジェクト構成・ボタン
