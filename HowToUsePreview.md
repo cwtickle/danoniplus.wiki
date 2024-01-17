@@ -1,6 +1,6 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/HowToUsePreview) | Japanese** 
 
-| [< 譜面の作成概要](./HowtoMake) || **プレビューサイトの使い方** | [ParaFla!ユーザ向け移行概要 >](./forParaFlaUser) |
+| [< 譜面の作成概要](./HowtoMake) | **プレビューサイトの使い方** | [ParaFla!ユーザ向け移行概要 >](./forParaFlaUser) |
 
 # プレビューサイトの使い方
 - [Dancing☆Onigiri Preview 🔗 ](https://danonicw.skr.jp/)から譜面を作成したりデバッグを行うことができます。
@@ -59,4 +59,4 @@ Adjustmentなど一部設定は「追加設定」より行えますので、そ�
 - ver19.4.0以前に設定した場合、ファイルのアップロードはできません。検証用としての利用想定のためです。
 - ver0のバージョンは通常の方法では動作しないことが多いため、プレビューサイト側であらかじめ初期設定を差し込んでいます。
 
-| [< 譜面の作成概要](./HowtoMake) || **プレビューサイトからの譜面作成方法** | [ParaFla!ユーザ向け移行概要 >](./forParaFlaUser) |
+| [< 譜面の作成概要](./HowtoMake) | **プレビューサイトの使い方** | [ParaFla!ユーザ向け移行概要 >](./forParaFlaUser) |
