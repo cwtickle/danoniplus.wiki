@@ -13,6 +13,7 @@
 
 ## How To Make<br>(作り方、移行方法)
 * [譜面の作成概要](HowtoMake) [:pencil:](HowtoMake/_edit)
+* [プレビューサイトの使い方](HowToUsePreview) [:pencil:](HowToUsePreview/_edit)
 * [ParaFla!ユーザ向け移行概要](forParaFlaUser) [:pencil:](forParaFlaUser/_edit)
 * [作品データのWeb公開方法](HowToFileUpload) [:pencil:](HowToFileUpload/_edit)
 * [ソースの構成](AboutSource) [:pencil:](AboutSource/_edit)
