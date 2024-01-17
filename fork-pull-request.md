@@ -1,3 +1,5 @@
+**Japanese only** 
+
 | [< 判定仕様](./AboutJudgment) | **Gitクライアントを使ったFork、Pull Requestの方法** | [Pull Requestに上がっているソースの取得方法 >](./fetch-source) |
 
 # Gitクライアントを使ったFork、Pull Requestの方法
