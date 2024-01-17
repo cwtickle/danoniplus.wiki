@@ -1,3 +1,5 @@
+**Japanese only**
+
 | [< 譜面の作成概要](./HowtoMake) | **ParaFla!ユーザ向け移行概要** | [作品データのWeb公開方法 >](./HowToFileUpload) |
 
 # ParaFla!ソース利用者向け 作品移行方法
