@@ -1,6 +1,6 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/HowtoMake) | Japanese** 
 
-| [< Flash版との機能差異](./DifferenceFromFlashVer) || **譜面の作成概要** | [ParaFla!ユーザ向け移行概要 >](./forParaFlaUser) |
+| [< Flash版との機能差異](./DifferenceFromFlashVer) || **譜面の作成概要** | [プレビューサイトの使い方 >](./HowToUsePreview) |
 
 # 譜面の作成概要
 
