@@ -1,3 +1,5 @@
+**Japanese only** 
+
 | [< Gitクライアントを使ったFork、Pull Requestの方法](./fork-pull-request) | **Pull Requestに上がっているソースの取得方法** || [Tips一覧 >](./tips-index) |
 
 # Pull Requestに上がっているソースの取得方法
