@@ -1,13 +1,14 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/HowToUsePreview) | Japanese** 
 
-| [< 譜面の作成概要](./HowtoMake) || **プレビューサイトからの譜面作成方法** | [ParaFla!ユーザ向け移行概要 >](./forParaFlaUser) |
+| [< 譜面の作成概要](./HowtoMake) || **プレビューサイトの使い方** | [ParaFla!ユーザ向け移行概要 >](./forParaFlaUser) |
 
-# プレビューサイトからの譜面作成方法
-- [Dancing☆Onigiri Preview 🔗 ](https://danonicw.skr.jp/)から譜面を作成することができます。
+# プレビューサイトの使い方
+- [Dancing☆Onigiri Preview 🔗 ](https://danonicw.skr.jp/)から譜面を作成したりデバッグを行うことができます。
 - 作品を公開する場合は、[作品データのWeb公開方法](./HowToFileUpload)を参考にしてみてください。
 
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/5a41afe5-7cd0-437f-a233-301adeb2d458" width="70%">
 
+## プレビューサイトからの譜面作成方法
 ### 1. エディターから譜面データを作成
 - ページ上にあるリンク「[Dancing☆Onigiri エディター (CW Edition対応)](https://superkuppabros.github.io/danoni-editor/)」からエディターのページに行き、譜面データを作成します。作成方法はリンク先をご覧ください。
 
@@ -34,5 +35,30 @@
 - テキストエリア内の譜面を選択＆ペーストでテキストが書き換わります。この後「譜面読込」を押すと読み込まれます。
 - アップロードしたデータは画面を閉じたりしない限り、維持されます。  
 ただし毎日6:00(GMT+9)に削除されるため、基本的に日を跨いでの使用はできません。
+
+### データ読込後の画面イメージ
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/6758c9af-3646-4297-82d4-c984d0a299e6" width="70%">
+
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/69c5f7cb-ecf7-4842-90fe-9b5b06c93fff" width="70%">
+
+## バージョン検証方法
+- 基本的には上記の譜面作成方法と同じです。
+- 譜面データを貼り付け後、検証したいバージョンを選択すると対象のバージョンで稼働します。  
+選択したバージョンの横にある「Release」から、そのリリース内容を確認することが可能です。（日本語のみ）
+- 古いバージョンの場合、横幅が自動で拡張しないことがあります。その場合は「Width」の項目を変更してみてください。
+
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/e6264809-2b1a-4998-a1aa-1306cbf5f255" width="40%">
+
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/8ada4a52-6870-4481-8215-708d580c718c" width="40%">
+
+
+### プレビューサイトの制約
+- 外部の譜面ファイル形式(`function externalDosInit() { ... }`)には対応していません。直接譜面データを貼り付けてください。
+- 不正な読込を防ぐため、バッククォート(`` ` ``)は譜面データから自動除去されます。代わりに`*bkquo*`を使ってください。
+- データセーブは原則できません。前と異なる譜面データを読み込んだ場合、前の譜面の保存データにより起動できなくなる可能性があるためです。  
+Adjustmentなど一部設定は「追加設定」より行えますので、そちらをご利用ください。  
+それ以外の設定を変えたい場合は、カスタムJS内に設定を直接記述するなりして回避してください。
+- ver19.4.0以前に設定した場合、ファイルのアップロードはできません。検証用としての利用想定のためです。
+- ver0のバージョンは通常の方法では動作しないことが多いため、プレビューサイト側であらかじめ初期設定を差し込んでいます。
 
 | [< 譜面の作成概要](./HowtoMake) || **プレビューサイトからの譜面作成方法** | [ParaFla!ユーザ向け移行概要 >](./forParaFlaUser) |
