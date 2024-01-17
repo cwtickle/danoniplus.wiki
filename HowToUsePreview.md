@@ -48,10 +48,7 @@
 選択したバージョンの横にある「Release」から、そのリリース内容を確認することが可能です。（日本語のみ）
 - 古いバージョンの場合、横幅が自動で拡張しないことがあります。その場合は「Width」の項目を変更してみてください。
 
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/e6264809-2b1a-4998-a1aa-1306cbf5f255" width="40%">
-
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/8ada4a52-6870-4481-8215-708d580c718c" width="40%">
-
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/e6264809-2b1a-4998-a1aa-1306cbf5f255" width="45%"><img src="https://github.com/cwtickle/danoniplus/assets/44026291/8ada4a52-6870-4481-8215-708d580c718c" width="45%">
 
 ### プレビューサイトの制約
 - 外部の譜面ファイル形式(`function externalDosInit() { ... }`)には対応していません。直接譜面データを貼り付けてください。
