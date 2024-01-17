@@ -300,4 +300,4 @@ function externalDosInit() {
 <input type="hidden" name="externalDosLock" id="externalDosLock" value="true">
 ```
 
-| [< Flash版との機能差異](./DifferenceFromFlashVer) || **譜面の作成概要** | [ParaFla!ユーザ向け移行概要 >](./forParaFlaUser) |
+| [< Flash版との機能差異](./DifferenceFromFlashVer) || **譜面の作成概要** | [プレビューサイトの使い方 >](./HowToUsePreview) |
