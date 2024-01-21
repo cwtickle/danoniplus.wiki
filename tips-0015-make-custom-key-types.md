@@ -1,3 +1,5 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/tips-0015-make-custom-key-types) | Japanese**
+
 [← Tips Indexに戻る](./tips-index)
 # カスタムキーの作成方法
 
