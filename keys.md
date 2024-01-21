@@ -154,7 +154,7 @@ pos<b>11</b>_<b>0</b>
 |----|----|
 |keyNameX|keyName6=6j|
 |minWidthX|minWidth6=500|
-|keyCtrlX|keyCtrl6=75,79,76,80,187,32/0$75,79,76,80,187,32/0|
+|keyCtrlX|keyCtrl6=K,O,L,P,Semicolon,Space$K,O,L,P,Semicolon,Space|
 |charaX|chara6=arrowA,arrowB,arrowC,arrowD,arrowE,arrowF$arrowA,arrowB,arrowC,arrowD,arrowE,arrowF|
 |colorX|color6=0,1,0,1,0,2$0,1,0,1,0,2|
 |divX|div6=6$3|
