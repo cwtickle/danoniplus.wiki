@@ -3,7 +3,7 @@
 | [< 譜面データ中の特殊文字の取り扱い](./SpecialCharacters) | **キーの仕様について** | [KeyCtrl属性で使用するキーコード >](./KeyCtrlCodeList) |
 
 # キー数仕様 / Key type's Specification
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/3f82a63a-3c02-4784-afd2-a6a0d0c0fea8" width="45%"><img src="https://github.com/cwtickle/danoniplus/assets/44026291/2c3f2f1a-9241-4161-a7d9-4da665612d38" width="45%">
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/3f82a63a-3c02-4784-afd2-a6a0d0c0fea8" width="50%"><img src="https://github.com/cwtickle/danoniplus/assets/44026291/2c3f2f1a-9241-4161-a7d9-4da665612d38" width="50%">
 
 - Dancing☆Onigiri (CW Edition)における各キーは、キーとパターンの組み合わせから成っています。  
 以下であれば、11keyの1番目（0番目）のパターンであることを示します。
