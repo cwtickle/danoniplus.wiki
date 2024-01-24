@@ -45,6 +45,13 @@ g_headerObj.imgType[1] = {
 };
 ```
 
+### タイトルの背景矢印の設定
+- titleArrowNo (number)
+- titleArrowRotate (number)
+
+### 横幅自動拡張設定
+- autoSpread (boolean)
+
 ### 楽曲情報
 - musicTitles (array)
 - musicTitlesForView (array)
@@ -79,6 +86,10 @@ g_headerObj.musicNos = [0, 0, 1];
 - tuning (string) @
 - creatorUrl (string)
 - tuningInit (string)
+
+### 対応する譜面ファイル名、譜面番号
+- dosNos (array)
+- scoreNos (array)
 
 ### 譜面情報
 - keyLabels (array)
