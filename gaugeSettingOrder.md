@@ -60,7 +60,7 @@ g_gaugeOptionObj = { clearBorder: [], rcvBorder: [], dmgBorder: [], initBorder: 
     - `g_gaugeOptionObj.varBorder[譜面番号]` の値が「OFF」なら固定、「ON」なら変動。
 
 ### 関連項目
-- [譜面ヘッダー仕様](./dos_header) &gt; [difData](./dos-h0002-difData) 譜面情報
-- [譜面ヘッダー仕様](./dos_header) &gt; [customGauge](./dos-h0053-customGauge) カスタムゲージ設定
-- [譜面ヘッダー仕様](./dos_header) &gt; [gaugeX](./dos-h0022-gaugeX) ゲージ設定の詳細
+- [譜面ヘッダー仕様](./dos_header) &gt; [difData](./dos-h0002-difData)　- 譜面情報
+- [譜面ヘッダー仕様](./dos_header) &gt; [customGauge](./dos-h0053-customGauge)　- カスタムゲージ設定
+- [譜面ヘッダー仕様](./dos_header) &gt; [gaugeX](./dos-h0022-gaugeX)　- ゲージ設定の詳細
 - [共通設定ファイル仕様](./dos_setting) &gt; [ゲージ設定](./dos-s0003-initialGauge)
