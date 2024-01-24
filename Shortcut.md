@@ -168,8 +168,8 @@
 |<kbd>Backspace</kbd>|リトライ(MacOS/iPadでは<kbd>Delete</kbd>)<br>Play again (<kbd>Delete</kbd> in MacOS, iPad)|
 
 ### 関連項目
-- オブジェクト一覧 &gt; [g_shortcutObj](obj-v0017-g_shortcutObj)
-- 譜面ヘッダー仕様 ( [scArea](./dos-h0096-scArea) )
+- [オブジェクト一覧](./ObjectReferenceIndex) &gt; [g_shortcutObj](obj-v0017-g_shortcutObj)
+- [譜面ヘッダー仕様](./dos_header) &gt; [scArea](./dos-h0096-scArea)
 
 ### 更新履歴
 
