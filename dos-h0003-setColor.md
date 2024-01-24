@@ -42,7 +42,7 @@ setColor2, setColor3, ... のように指定します。使い方はsetColorと�
 ### 参考：setColorで割り当てられた色について
 - 割り当て色は、キーコンフィグ画面で確認できます。
 
-![dos-h0003-01.png](./wiki/dos-h0003-01.png)
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/c1488d28-7afd-4438-b9ec-2ae19dd97603" width="60%">
 
 ### 関連項目
 - [colorCdPaddingUse](dos-h0047-colorCdPaddingUse) [:pencil:](dos-h0047-colorCdPaddingUse/_edit) 初期矢印色/フリーズアロー色のゼロパディング有無設定
