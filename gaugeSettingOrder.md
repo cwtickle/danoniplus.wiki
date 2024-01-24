@@ -1,3 +1,5 @@
+| [< 判定仕様](./AboutJudgment) | **ゲージ設定適用順仕様** | [Gitクライアントを使ったFork、Pull Requestの方法 >](./fork-pull-request) |
+
 # ゲージ設定適用順仕様
 - 仕様が複雑なため、備忘用として記載します。
 
@@ -65,3 +67,7 @@ g_gaugeOptionObj = { clearBorder: [], rcvBorder: [], dmgBorder: [], initBorder: 
 - [譜面ヘッダー仕様](./dos_header) &gt; [customGauge](./dos-h0053-customGauge)　- カスタムゲージ設定
 - [譜面ヘッダー仕様](./dos_header) &gt; [gaugeX](./dos-h0022-gaugeX)　- ゲージ設定の詳細
 - [共通設定ファイル仕様](./dos_setting) &gt; [ゲージ設定](./dos-s0003-initialGauge)
+- [オブジェクト一覧](./ObjectReferenceIndex) &gt; [g_headerObj](./obj-v0002-g_headerObj)
+- [オブジェクト一覧](./ObjectReferenceIndex) &gt; [g_gaugeOptionObj](./obj-v0007-g_gaugeOptionObj)
+
+| [< 判定仕様](./AboutJudgment) | **ゲージ設定適用順仕様** | [Gitクライアントを使ったFork、Pull Requestの方法 >](./fork-pull-request) |
