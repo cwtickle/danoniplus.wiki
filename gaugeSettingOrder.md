@@ -20,10 +20,10 @@
 
 ### 3. ゲージ設定関連の変数（ノルマ、回復、ダメージ、初期値）
 複数譜面あるため、いずれも配列で保持。  
-#### ゲージ個別設定(gaugeXXX)、共通設定(g_presetObj.gaugeCustom)  
+#### ゲージ個別設定(gaugeX)、共通設定(g_presetObj.gaugeCustom)  
 ※この部分の初期化処理は`getGaugeSetting`で実施
 ```javascript
-g_gaugeOptionObj.gaugeXXXs = { lifeBorders: [], lifeRecoverys: [], lifeDamages: [], lifeInits: []  }
+g_gaugeOptionObj.gaugeXs = { lifeBorders: [], lifeRecoverys: [], lifeDamages: [], lifeInits: []  }
 ```
 
 #### 譜面ヘッダー(difData)  
@@ -46,7 +46,7 @@ g_gaugeOptionObj = { clearBorder: [], rcvBorder: [], dmgBorder: [], initBorder: 
 ```
 
 ### 4. ノルマ制ゲージ決定条件
-- ゲージ個別設定(gaugeXXX)、共通設定(g_presetObj.gaugeCustom)
+- ゲージ個別設定(gaugeX)、共通設定(g_presetObj.gaugeCustom)
     - `g_gaugeOptionObj.gaugeXXXs.lifeBorders[譜面番号]` が「x」以外であること。
 - 譜面ヘッダー(difData)  
     - `g_headerObj.lifeBorders[譜面番号]`が「x」以外であること。
