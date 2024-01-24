@@ -1,6 +1,6 @@
 **Japanese only** 
 
-| [< 判定仕様](./AboutJudgment) | **Gitクライアントを使ったFork、Pull Requestの方法** | [Pull Requestに上がっているソースの取得方法 >](./fetch-source) |
+| [< ゲージ設定適用順仕様](./gaugeSettingOrder) | **Gitクライアントを使ったFork、Pull Requestの方法** | [Pull Requestに上がっているソースの取得方法 >](./fetch-source) |
 
 # Gitクライアントを使ったFork、Pull Requestの方法
 - ここではGitクライアント「[fork](https://git-fork.com/)」を使った場合の例です。
@@ -86,4 +86,4 @@
 
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/d071a145-b110-4833-aba2-445a20d2a676" width="80%">
 
-| [< 判定仕様](./AboutJudgment) | **Gitクライアントを使ったFork、Pull Requestの方法** | [Pull Requestに上がっているソースの取得方法 >](./fetch-source) |
+| [< ゲージ設定適用順仕様](./gaugeSettingOrder) | **Gitクライアントを使ったFork、Pull Requestの方法** | [Pull Requestに上がっているソースの取得方法 >](./fetch-source) |
