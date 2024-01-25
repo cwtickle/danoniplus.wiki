@@ -319,7 +319,7 @@ Type1～4では、左側のカラーパレットを使用することでグル�
 ## Result / 結果画面
 - ゲームが終わると、結果画面へ移行します。  
 最終的な判定やランク、ハイスコア差分やFast/Slowが画面に表示されます。  
-「Tweet」ボタンを押すことでTwitterへ投稿が可能です。
+「Tweet」ボタンを押すことでX(Twitter)へ投稿が可能です。
 
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/236c1e8f-7a1b-4677-a96a-0ad873e8a87f" width="70%">
 
