@@ -3,14 +3,14 @@
 | [< 更新を終了したバージョンの不具合情報](./DeprecatedVersionBugs) | **Changelog** || [譜面ヘッダー仕様 >](./dos_header) |
 
 | **v34** | [**v33 ->**](./Changelog-v33)  
-(**🔖 [14 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av34)** )
+(**🔖 [15 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av34)** )
 
 ## 🔃 Files changed (v34)
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v34.7.0/danoni_main.js)|**v34.7.0**|
-|/js/lib|danoni_constants.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v34.7.0/danoni_constants.js)|**v34.7.0**|
+|/js|danoni_main.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v34.7.1/danoni_main.js)|**v34.7.1**|
+|/js/lib|danoni_constants.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v34.7.0/danoni_constants.js)|[v34.7.0](./Changelog-latest#v3470-2024-01-12)|
 |/css|danoni_main.css|[📥](https://github.com/cwtickle/danoniplus/releases/download/v34.5.1/danoni_main.css)|[v34.5.1](./Changelog-latest#v3451-2023-11-05)|
 
 <details>
@@ -26,6 +26,14 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v34.7.1 ([2024-01-28](https://github.com/cwtickle/danoniplus/releases/tag/v34.7.1))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v34.7.1/total)](https://github.com/cwtickle/danoniplus/archive/v34.7.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v34.7.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v34.7.1...master#files_bucket)
+- 🐞 **C)** 背景矢印でカラーコードを0x始まりにしたときに透明度が適用されない問題を修正 ( PR [#1609](https://github.com/cwtickle/danoniplus/pull/1609) ) <- :boom: [**v33.5.0**](./Changelog-v33#v3350-2023-09-02)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v34.7.1)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.7.0...v34.7.1#files_bucket)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.7.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.7.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.7.1/js/danoni_main.js)
 
 ## v34.7.0 ([2024-01-12](https://github.com/cwtickle/danoniplus/releases/tag/v34.7.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v34.7.0/total)](https://github.com/cwtickle/danoniplus/archive/v34.7.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v34.7.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v34.7.0...master#files_bucket)
