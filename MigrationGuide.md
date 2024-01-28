@@ -6,6 +6,25 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases)をご覧ください。
 - 更新情報の概要については[更新情報(UpdateInfo)](./UpdateInfo)もご覧ください。
 
+## ⭐ v34 -> v35
+ReleasesのFiles Changedの項目を参照してください。
+
+### 1. 高さ変更パラメータ`h`導入による変更
+- ver35.0.0より、ウィンドウの高さを動的に変更するパラメータ`h`が実装されています。
+- これはデフォルトで無効になっていますが、有効にする場合は背景・マスクで指定している座標に留意してください。
+
+#### 🛠 修正事項
+- 背景・マスクモーションにて、ステップゾーン(下)の位置に合わせた背景やマスクを設定している場合、  
+座標指定を変数化する必要があります。
+- 背景・マスクモーションでは、座標指定に変数`{}`が使用できるため、その機能を使用します。  
+`g_headerObj.playingY + g_headerObj.playingHeight`が画面サイズの一番下になるように、位置を調整します。
+- この設定は高さ変更パラメータ`h`を有効にした場合の対応です。無効にしている場合は対処不要です。
+```
+|back_data=
+400,2,文字のフローテスト,,100,{g_headerObj.playingY + g_headerObj.playingHeight - 50},36,0,0,fromBig,100,forwards
+|
+```
+
 ## ⭐ v33 -> v34
 ReleasesのFiles Changedの項目を参照してください。
 
