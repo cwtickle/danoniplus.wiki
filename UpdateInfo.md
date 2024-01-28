@@ -7,7 +7,7 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
-## ⭐ v34 ([Changelog](./Changelog-latest))
+## ⭐ v34 ([Changelog](./Changelog-v34))
 - 歌詞表示、背景・マスク・スタイルデータについてキー名・キーパターン毎に設定する機能を追加
 - 譜面エフェクトデータについて、既存の他データが存在していればその設定を引用する機能を追加
 - 歌詞表示及びタイトル曲名・アーティスト名表示で、条件付きでカンマが使えるよう変更
