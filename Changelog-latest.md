@@ -13,7 +13,7 @@
 |/js/lib|danoni_constants.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v35.0.0/danoni_constants.js)|**v35.0.0**|
 
 <details>
-<summary>Changed file list before v33</summary>
+<summary>Changed file list before v34</summary>
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
