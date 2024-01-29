@@ -34,6 +34,11 @@
 - 初回アクセス時、初期表示する譜面の番号（0以上）を指定します。  
 1譜面目：0、2譜面目：1, 3譜面目：2, ... のように指定します。
 
+## h (高さ)
+- 初回アクセス時、画面ウィンドウの高さを変更します。  
+px単位で、400px～1000pxの間で指定が可能です。  
+※譜面ヘッダー「heightVariable」もしくは共通設定ファイル内の「heightVariable」が有効になっている必要があります。
+
 ### 関連項目
 - [譜面の作成概要 - その他の設定](HowtoMake#参考その他の設定)
 
@@ -41,6 +46,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v35.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v35.0.0)|・h (高さ)を追加|
 |[v15.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.2.0)|・dos, dosDivide, dosLockを追加|
 |[v7.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v7.3.0)|・初回実装 (scoreNo)|
 
