@@ -2,7 +2,7 @@
 
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [クレジット関連、共通設定](dos_header#-クレジット関連共通設定)
 
-| [<- windowWidth](dos-h0090-windowWidth) | **windowHeight** | [windowAlign ->](dos-h0091-windowAlign) |
+| [<- windowWidth](dos-h0090-windowWidth) | **windowHeight** | [heightVariable ->](dos-h0100-heightVariable) |
 
 ## windowHeight
 - 画面ウィンドウの高さ設定
@@ -26,4 +26,4 @@
 |----|----|
 |[v33.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.6.0)|・初回実装|
 
-| [<- windowWidth](dos-h0090-windowWidth) | **windowHeight** | [windowAlign ->](dos-h0091-windowAlign) |
+| [<- windowWidth](dos-h0090-windowWidth) | **windowHeight** | [heightVariable ->](dos-h0100-heightVariable) |
