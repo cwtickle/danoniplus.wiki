@@ -6,7 +6,7 @@
 
 ## heightVariable
 - 画面ウィンドウの高さ可変設定
-- 共通設定 ⇒ [g_presetObj.heightVariable](dos-s0001-makerInfo)
+- 共通設定 ⇒ [g_presetObj.heightVariable](dos-s0001-makerInfo#高さ可変設定-g_presetobjheightvariable)
 
 ### 使い方
 ```
