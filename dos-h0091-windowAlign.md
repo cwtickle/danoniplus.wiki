@@ -2,7 +2,7 @@
 
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [クレジット関連、共通設定](dos_header#-クレジット関連共通設定)
 
-| [<- windowHeight](dos-h0097-windowHeight) | **windowAlign** | [tuning -> ](dos-h0017-tuning) | 
+| [<- heightVariable](dos-h0100-heightVariable) | **windowAlign** | [tuning -> ](dos-h0017-tuning) | 
 
 ## windowAlign
 - 画面ウィンドウの位置設定
@@ -33,4 +33,4 @@
 |----|----|
 |[v27.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.1.0)|・初回実装|
 
-| [<- windowHeight](dos-h0097-windowHeight) | **windowAlign** | [tuning -> ](dos-h0017-tuning) | 
+| [<- heightVariable](dos-h0100-heightVariable) | **windowAlign** | [tuning -> ](dos-h0017-tuning) | 
