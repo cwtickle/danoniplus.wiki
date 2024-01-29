@@ -1,3 +1,5 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/QueryParameter) | Japanese** 
+
 | [< スキンファイル仕様](./AboutSkin) | **作品URLのクエリパラメーター仕様** | [譜面データ中の特殊文字の取り扱い >](./SpecialCharacters) |
 
 # 作品URLのクエリパラメーター仕様
@@ -37,7 +39,7 @@
 ## h (高さ)
 - 初回アクセス時、画面ウィンドウの高さを変更します。  
 px単位で、400px～1000pxの間で指定が可能です。  
-※譜面ヘッダー「heightVariable」もしくは共通設定ファイル内の「heightVariable」が有効になっている必要があります。
+※譜面ヘッダー「[heightVariable](./dos-h0100-heightVariable)」もしくは共通設定ファイル内の「[g_presetObj.heightVariable](./dos-s0001-makerInfo)」が有効になっている必要があります。
 
 ### 関連項目
 - [譜面の作成概要 - その他の設定](HowtoMake#参考その他の設定)
