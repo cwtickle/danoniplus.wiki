@@ -10,6 +10,9 @@
 このため、バージョン固有の不具合については未調査です。ご注意ください。
 また、最終パッチバージョン以前のバージョンでは、ここに掲載している以外の別の不具合が残っている可能性があります。  
 
+## v32
+- (現状なし)
+
 ## v31
 - Chrome系のブラウザで右シフトキーを使ったショートカットが動作しない ⇒ ( [v34.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v34.5.1) / [fix](https://github.com/cwtickle/danoniplus/pull/1593) )
 - HitPosition設定が機能していない ⇒ ( [v34.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v34.3.2) / [fix](https://github.com/cwtickle/danoniplus/pull/1579) )
