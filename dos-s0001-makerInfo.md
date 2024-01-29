@@ -46,6 +46,15 @@ g_presetObj.autoMinWidth = 600;
 g_presetObj.autoMinHeight = 500;
 ```
 
+### 高さ可変設定 (g_presetObj.heightVariable)
+⇒ 指定があった場合に優先される譜面ヘッダー：[heightVariable](dos-h0100-heightVariable)
+- この作品の画面ウィンドウの高さをパラメータ`h`にて制御できるようにするかを設定します。デフォルトは`false`(制御しない)です。  
+パラメータ`h`の制御範囲は400px～1000pxです。  
+500px以下を指定した場合は高さは500pxとなり、プレイ画面のサイズが指定された値に縮小されます。 
+```javascript
+g_presetObj.heightVariable = true;
+```
+
 ### ウィンドウ位置 (g_presetObj.windowAlign)
 ⇒ 指定があった場合に優先される譜面ヘッダー：[windowAlign](dos-h0091-windowAlign)
 - 作品部分のウィンドウ位置を左寄せ(left)/中央(center)/右寄せ(right)から選択します。  
@@ -58,6 +67,7 @@ g_presetObj.windowAlign = `left`;
 
 |Version|変更内容|
 |----|----|
+|[v35.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v35.0.0)|・高さ可変設定 (g_presetObj.heightVariable)を追加|
 |[v33.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.7.0)|・最小高さ設定 (g_presetObj.autoMinHeight)を追加|
 |[v29.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v29.2.0)|・譜面製作者名 (g_presetObj.tuning)に対して言語別の設定を追加|
 |[v27.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.1.0)|・自動横幅拡張設定 (g_presetObj.autoSpread)、最小横幅設定 (g_presetObj.autoMinWidth)、<br>　ウィンドウ位置 (g_presetObj.windowAlign)を追加|
