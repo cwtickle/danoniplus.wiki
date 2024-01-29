@@ -7,6 +7,18 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
+## ⭐ v35 ([Changelog](./Changelog-latest))
+- ウィンドウサイズ（高さ）とステップゾーン位置により基準速度を変更
+- Appearance設定で可視範囲を明記するよう変更
+- ウィンドウサイズ（高さ）を外部パラメータから変更できる機能を追加
+
+### 💡 Feature Updates
+- [**v35.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v35.0.0)
+
+### 📔 Documentation
+- [共通設定ファイル仕様](./dos_setting) ( [制作者クレジット・基本設定](./dos-s0001-makerInfo) )
+- 譜面ヘッダー仕様 ( [heightVariable](./dos-h0100-heightVariable) )
+
 ## ⭐ v34 ([Changelog](./Changelog-v34))
 - 歌詞表示、背景・マスク・スタイルデータについてキー名・キーパターン毎に設定する機能を追加
 - 譜面エフェクトデータについて、既存の他データが存在していればその設定を引用する機能を追加
