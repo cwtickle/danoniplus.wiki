@@ -186,6 +186,7 @@
     - keyFilter
   - btnDifU
   - btnDifD
+- lblBaseSpd
 - btnBack [[lbl.b_back](obj-v0015-g_lblNameObj#画面移動系ボタン)]
   - scBack
 - btnKeyConfig [[lbl.b_keyConfig](obj-v0015-g_lblNameObj#画面移動系ボタン)]
