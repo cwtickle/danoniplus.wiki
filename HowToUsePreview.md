@@ -6,7 +6,7 @@
 - [Dancing☆Onigiri Preview 🔗 ](https://danonicw.skr.jp/)から譜面を作成したりデバッグを行うことができます。
 - 作品を公開する場合は、[作品データのWeb公開方法](./HowToFileUpload)を参考にしてみてください。
 
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/09d9ac77-9380-47f3-95a2-e2e463c7fe5e" width="70%">
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/2e7741b6-3a2d-4127-9d31-c1c5d4f26cb8" width="70%">
 
 ## プレビューサイトからの譜面作成方法
 ### 1. エディターから譜面データを作成
@@ -45,6 +45,21 @@
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/6758c9af-3646-4297-82d4-c984d0a299e6" width="70%">
 
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/69c5f7cb-ecf7-4842-90fe-9b5b06c93fff" width="70%">
+
+### 8. ページのダウンロード（任意）
+- 作成した譜面データからhtmlファイルを作成してダウンロードすることができます。  
+「Download As File」から譜面データを含むhtmlファイルをダウンロードできます。
+- アップロードしたファイルは下記のように「tmp」フォルダ上に置くと動作します。
+
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/843a6677-2371-42b8-ab46-fb91b9c04291" width="50%">
+
+- ここで使用している「danoni_main.js」「danoni_main.css」等は「cwtickle.github.io」にあるファイルを使用しています。  
+これらのファイルはバージョンごとに自動で更新されますので、カスタムJs等を使っている場合はご注意ください。  
+また、ネットワーク不可の環境では使用できませんので、その場合はソース一式を別途ダウンロードしてください。
+- ダウンロードしたhtmlファイル中の下記を修正することでネットワーク接続無しでも利用することができます。
+```html
+<script src="https://cwtickle.github.io/danoniplus/js/danoni_main.js" charset="UTF-8"></script>
+```
 
 ## バージョン検証方法
 - 基本的には上記の譜面作成方法と同じです。
