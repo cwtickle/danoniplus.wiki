@@ -269,7 +269,6 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/abe5b6e52511fe07928ca41a723e973529030a5d) / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/7f94775...abe5b6e) / 📃 [**Main source**](https://github.com/cwtickle/danoniplus/raw/abe5b6e52511fe07928ca41a723e973529030a5d/js/danoni_main.js)
 
 ----
-----
 
 ### v0.39.x (2018-10-27)
 - 速度変化（個別加速）を実装
