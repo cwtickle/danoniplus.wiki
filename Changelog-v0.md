@@ -271,88 +271,88 @@
 ----
 ----
 
-## v0.39.x (2018-10-27)
+### v0.39.x (2018-10-27)
 - 速度変化（個別加速）を実装
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/7f94775) / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/69a56a0...7f94775)
 / 📃 [**Main source**](https://github.com/cwtickle/danoniplus/raw/7f94775/js/danoni_main.js)
 
-## v0.38.x (2018-10-27)
+### v0.38.x (2018-10-27)
 - パーフェクト演出（暫定）を追加
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/69a56a0) / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/a47b359...69a56a0)
 / 📃 [**Main source**](https://github.com/cwtickle/danoniplus/raw/69a56a0/js/danoni_main.js)
 
-## v0.37.x (2018-10-27)
+### v0.37.x (2018-10-27)
 - オートプレイ実装、ステップゾーンの挙動を一部見直し、AAのフリーズアローを実装
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/a47b359) / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/f230661...a47b359)
 / 📃 [**Main source**](https://github.com/cwtickle/danoniplus/raw/a47b359/js/danoni_main.js)
 
-## v0.36.x (2018-10-27)
+### v0.36.x (2018-10-27)
 - 判定キャラクタを追加
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/f230661) / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/88e39c8...f230661)
 / 📃 [**Main source**](https://github.com/cwtickle/danoniplus/raw/f230661/js/danoni_main.js)
 
-## v0.35.x (2018-10-26)
+### v0.35.x (2018-10-26)
 - 11W, 15Akeyを追加、Enterキーによる画面移動・Shift+Delによる強制終了実装
 - スコア計算式修正、9ikeyのキーコンのデフォルトをオリジナルに戻す
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/88e39c8) / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/f3c91de...88e39c8)
 / 📃 [**Main source**](https://github.com/cwtickle/danoniplus/raw/88e39c8/js/danoni_main.js)
 
-## v0.34.x (2018-10-24)
+### v0.34.x (2018-10-24)
 - 結果スコア実装（暫定）、ランク表示を暫定で追加
 - フリーズアロー失敗判定が多重になる不具合を修正
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/f3c91de) / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/9dcce95...f3c91de)
 / 📃 [**Main source**](https://github.com/cwtickle/danoniplus/raw/f3c91de/js/danoni_main.js)
 
-## v0.33.x (2018-10-24)
+### v0.33.x (2018-10-24)
 - 17key、9ikeyのステップゾーン配置に対応
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/9dcce95) / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/fc2aea9...9dcce95)
 / 📃 [**Main source**](https://github.com/cwtickle/danoniplus/raw/9dcce95/js/danoni_main.js)
 
-## v0.32.x (2018-10-24)
+### v0.32.x (2018-10-24)
 - 曲時間表示追加、譜面データからのフェードイン・アウト実装
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/fc2aea9) / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/936f6f1...fc2aea9)
 / 📃 [**Main source**](https://github.com/cwtickle/danoniplus/raw/fc2aea9/js/danoni_main.js)
 
-## v0.31.x (2018-10-22)
+### v0.31.x (2018-10-22)
 - フリーズアローの実装
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/936f6f1) / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/4fd2bc8...936f6f1)
 / 📃 [**Main source**](https://github.com/cwtickle/danoniplus/raw/936f6f1/js/danoni_main.js)
 
-## v0.29.x (2018-10-21)
+### v0.29.x (2018-10-21)
 - Speed/Adjustmentに対して逆回しボタン（右クリック操作）を追加
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/4fd2bc8) / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/50ceba1...4fd2bc8)
 / 📃 [**Main source**](https://github.com/cwtickle/danoniplus/raw/4fd2bc8/js/danoni_main.js)
 
-## v0.28.x (2018-10-21)
+### v0.28.x (2018-10-21)
 - 音楽の再生が不安定な事象を改善、曲中リトライ・タイトルバックに対応
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/50ceba1) / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/936422e...50ceba1)
 / 📃 [**Main source**](https://github.com/cwtickle/danoniplus/raw/50ceba1/js/danoni_main.js)
 
-## v0.27.x (2018-10-21)
+### v0.27.x (2018-10-21)
 - フェードイン（譜面データから指定）に対応
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/936422e) / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/dc8de48...936422e)
 / 📃 [**Main source**](https://github.com/cwtickle/danoniplus/raw/936422e/js/danoni_main.js)
 
-## v0.26.x (2018-10-21)
+### v0.26.x (2018-10-21)
 - 歌詞表示に対応、速度変化の不具合を修正
 - Tweetリンク実装、プレイ中の曲名表示実装
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/dc8de48) / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/5c61ff8...dc8de48)
 / 📃 [**Main source**](https://github.com/cwtickle/danoniplus/raw/dc8de48/js/danoni_main.js)
 
-## v0.25.x (2018-10-20)
+### v0.25.x (2018-10-20)
 - サンプルをhtml5用に置き換え、矢印のヒット条件追加、リザルト画面一部実装
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/5c61ff8) 
