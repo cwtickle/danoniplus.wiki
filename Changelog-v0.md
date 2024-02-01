@@ -352,7 +352,8 @@
 / 📃 [**Main source**](https://github.com/cwtickle/danoniplus/raw/dc8de48/js/danoni_main.js)
 
 ### v0.25.x (2018-10-20)
-- サンプルをhtml5用に置き換え、矢印のヒット条件追加、リザルト画面一部実装
+- 矢印判定の実装、判定用表示の追加
+- サンプルをhtml5用に置き換え、リザルト画面一部実装
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/5c61ff8) 
 / 📃 [**Main source**](https://github.com/cwtickle/danoniplus/raw/5c61ff8/js/danoni_main.js)
