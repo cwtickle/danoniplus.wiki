@@ -384,10 +384,10 @@
 ### v0.16.x (2018-10-14)[📃](https://github.com/cwtickle/danoniplus/raw/fbe748a/js/danoni_main.js)[↕️](https://github.com/cwtickle/danoniplus/compare/c0ff4d0..fbe748a)
 - グローバル変数名の表記見直し、strictモード適用
 
-### v0.15.x (2018-10-14)[📃](https://github.com/cwtickle/danoniplus/raw/c0ff4d0/js/danoni_main.js)[↕️](https://github.com/cwtickle/danoniplus/compare/b4ca511..c0ff4d0)
+### v0.15.x (2018-10-14)[📃](https://github.com/cwtickle/danoniplus/raw/c0ff4d0/js/danoni_main.js)[↕️](https://github.com/cwtickle/danoniplus/compare/cfa2ce7..c0ff4d0)
 - AAキャラクタの追加、キーコンフィグパターン切替ボタンの実装
 
-### v0.14.x (2018-10-14)[📃](https://github.com/cwtickle/danoniplus/raw/b4ca511/js/danoni_main.js)[↕️](https://github.com/cwtickle/danoniplus/compare/3e0b3cd..b4ca511)
+### v0.14.x (2018-10-14)[📃](https://github.com/cwtickle/danoniplus/raw/cfa2ce7/js/danoni_main.js)[↕️](https://github.com/cwtickle/danoniplus/compare/3e0b3cd..cfa2ce7)
 - キーコンフィグ画面上のスキップ、無効化キーの実装
 - キーコンフィグ画面用のカーソル画像の追加
 - 譜面データ（矢印本体）の分解処理追加、フリーズアロー名の自動取得追加
