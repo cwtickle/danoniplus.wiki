@@ -358,11 +358,9 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/5c61ff8) 
  / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v0.25.x) / 📃 [**Main source**](https://github.com/cwtickle/danoniplus/raw/5c61ff8/js/danoni_main.js)
 
-※これ以前のコミットは[こちら](https://github.com/cwtickle/danoniplus/commits/5c61ff8)
-
-
-
 ## v0.24.x以前のバージョン
+- v0.24.x以前のコミットは[こちら](https://github.com/cwtickle/danoniplus/commits/5c61ff8)
+
 ### v0.24.x (2018-10-19)
 - ステップゾーン仮実装、矢印処理仮実装、Boost/Brake実装
 
