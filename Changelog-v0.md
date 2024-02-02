@@ -392,10 +392,10 @@
 - キーコンフィグ画面用のカーソル画像の追加
 - 譜面データ（矢印本体）の分解処理追加、フリーズアロー名の自動取得追加
 
-### v0.13.x (2018-10-13)[📃](https://github.com/cwtickle/danoniplus/raw/3e0b3cd/js/danoni_main.js)[↕️](https://github.com/cwtickle/danoniplus/compare/12d3bef..3e0b3cd)
+### v0.13.x (2018-10-13)[📃](https://github.com/cwtickle/danoniplus/raw/3e0b3cd/js/danoni_main.js)[↕️](https://github.com/cwtickle/danoniplus/compare/12d2bef..3e0b3cd)
 - キーコンフィグ初期実装、おにぎりの画像追加
 
-### v0.12.x (2018-10-13)[📃](https://github.com/cwtickle/danoniplus/raw/12d3bef/js/danoni_main.js)[↕️](https://github.com/cwtickle/danoniplus/compare/8325581..12d3bef)
+### v0.12.x (2018-10-13)[📃](https://github.com/cwtickle/danoniplus/raw/12d2bef/js/danoni_main.js)[↕️](https://github.com/cwtickle/danoniplus/compare/8325581..12d2bef)
 - 横幅可変対応、グローバル変数の見直し
 
 ### v0.11.x (2018-10-13)[📃](https://github.com/cwtickle/danoniplus/raw/8325581/js/danoni_main.js)[↕️](https://github.com/cwtickle/danoniplus/compare/af83906..8325581)
