@@ -378,10 +378,10 @@
 ### v0.18.x (2018-10-14)[📃](https://github.com/cwtickle/danoniplus/raw/9ca922b/js/danoni_main.js)[↕️](https://github.com/cwtickle/danoniplus/compare/b4ca511..9ca922b)
 - 7ikeyのAAキャラクタの位置間違いを修正
 
-### v0.17.x (2018-10-14)[📃](https://github.com/cwtickle/danoniplus/raw/b4ca511/js/danoni_main.js)[↕️](https://github.com/cwtickle/danoniplus/compare/fb3748a..b4ca511)
+### v0.17.x (2018-10-14)[📃](https://github.com/cwtickle/danoniplus/raw/b4ca511/js/danoni_main.js)[↕️](https://github.com/cwtickle/danoniplus/compare/fbe748a..b4ca511)
 - キーコンフィグの位置の二段表示対応 (11key等への対応)
 
-### v0.16.x (2018-10-14)[📃](https://github.com/cwtickle/danoniplus/raw/fb3748a/js/danoni_main.js)[↕️](https://github.com/cwtickle/danoniplus/compare/c0ff4d0..fb3748a)
+### v0.16.x (2018-10-14)[📃](https://github.com/cwtickle/danoniplus/raw/fbe748a/js/danoni_main.js)[↕️](https://github.com/cwtickle/danoniplus/compare/c0ff4d0..fbe748a)
 - グローバル変数名の表記見直し、strictモード適用
 
 ### v0.15.x (2018-10-14)[📃](https://github.com/cwtickle/danoniplus/raw/c0ff4d0/js/danoni_main.js)[↕️](https://github.com/cwtickle/danoniplus/compare/b4ca511..c0ff4d0)
