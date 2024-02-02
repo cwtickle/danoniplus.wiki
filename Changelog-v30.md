@@ -33,7 +33,7 @@
 - 🐞 **C)** customCreditWidthが使用できない問題を修正 ( PR [#1496](https://github.com/cwtickle/danoniplus/pull/1496) ) <- :boom: [**v23.4.0**](./Changelog-v23#v2340-2021-10-02)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v30.6.3)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.6.2...v30.6.3#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.6.2...v30.6.3#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v30.6.3)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.6.3.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.6.3.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v30.6.3/js/danoni_main.js)
 / 🎣 [**v32.3.0**](./Changelog-v32#v3230-2023-06-02)
 
@@ -43,7 +43,7 @@
 - 🐞 **C)** 譜面リスト選択時にキーコンフィグ画面で止まることがある問題を修正 ( PR [#1470](https://github.com/cwtickle/danoniplus/pull/1470) ) <- :boom: [**v24.5.1**](./Changelog-v24#v2451-2021-12-13)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v30.6.2)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.6.1...v30.6.2#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.6.1...v30.6.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v30.6.2)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.6.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.6.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v30.6.2/js/danoni_main.js)
 / 🎣 [**v31.6.0**](./Changelog-v31#v3160-2023-04-26)
 
@@ -52,7 +52,7 @@
 - 🐞 **C)** 譜面リストで、上下キーを使って選択した譜面がキー数違いのときにキーコンフィグ画面へ移動すると画面が止まる問題を修正 ( PR [#1446](https://github.com/cwtickle/danoniplus/pull/1446) ) <- :boom: [**v24.5.1**](./Changelog-v24#v2451-2021-12-13)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v30.6.1)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.6.0...v30.6.1#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.6.0...v30.6.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v30.6.1)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.6.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.6.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v30.6.1/js/danoni_main.js)
 / 🎣 [**v31.0.1**](./Changelog-v31#v3101-2023-03-22)
 
@@ -65,7 +65,7 @@
 - 🛠️ キーコンフィグ画面で割り当てキーを直接クリックしたときのキー連続チェックを取り止め ( PR [#1435](https://github.com/cwtickle/danoniplus/pull/1435) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v30.6.0)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.5.0...v30.6.0#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.5.0...v30.6.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v30.6.0)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.6.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.6.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v30.6.0/js/danoni_main.js)
 
 ## v30.5.0 ([2023-03-12](https://github.com/cwtickle/danoniplus/releases/tag/v30.5.0))
@@ -76,7 +76,7 @@
 - 🛠️ 1つのキーにつき常時2キー以上割り当てできるよう処理を自動化 ( PR [#1429](https://github.com/cwtickle/danoniplus/pull/1429) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v30.5.0)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.4.0...v30.5.0#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.4.0...v30.5.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v30.5.0)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.5.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.5.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v30.5.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v30.5.0/js/lib/danoni_constants.js)
 
 ## v30.4.0 ([2023-03-10](https://github.com/cwtickle/danoniplus/releases/tag/v30.4.0))
@@ -86,7 +86,7 @@
 - ⭐ 12key, 23keyについてスクロール拡張設定を追加 ( PR [#1424](https://github.com/cwtickle/danoniplus/pull/1424), [#1426](https://github.com/cwtickle/danoniplus/pull/1426) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v30.4.0)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.3.1...v30.4.0#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.3.1...v30.4.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v30.4.0)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.4.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.4.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v30.4.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v30.4.0/js/lib/danoni_constants.js)
 
 ## v30.3.1 ([2023-03-04](https://github.com/cwtickle/danoniplus/releases/tag/v30.3.1))
@@ -95,7 +95,7 @@
 - 🐞 **B)** 14ikeyのステップゾーンが想定位置になっていない問題を修正 ( PR [#1421](https://github.com/cwtickle/danoniplus/pull/1421) ) <- :boom: [**v30.2.2**](./Changelog-v30#v3022-2023-02-20)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v30.3.1)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.3.0...v30.3.1#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.3.0...v30.3.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v30.3.1)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.3.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.3.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v30.3.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v30.3.1/js/lib/danoni_constants.js)
 
 ## v30.3.0 ([2023-03-01](https://github.com/cwtickle/danoniplus/releases/tag/v30.3.0))
@@ -104,7 +104,7 @@
 - 🛠️ 基本キーの別キーモード等に対して一部略記できるようコードを変更 ( PR [#1418](https://github.com/cwtickle/danoniplus/pull/1418) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v30.3.0)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.2.3...v30.3.0#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.2.3...v30.3.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v30.3.0)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.3.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.3.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v30.3.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v30.3.0/js/lib/danoni_constants.js)
 
 
@@ -115,7 +115,7 @@
 - 🐞 **C)** カスタムキーのshuffleXが未定義のとき、エラーで止まる問題を修正 ( PR [#1414](https://github.com/cwtickle/danoniplus/pull/1414) ) <- :boom: **initial**
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v30.2.3)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.2.2...v30.2.3#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.2.2...v30.2.3#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v30.2.3)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.2.3.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.2.3.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v30.2.3/js/danoni_main.js)
 
 ## v30.2.2 ([2023-02-20](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.2))
@@ -125,7 +125,7 @@
 - 🐞 **C)** キーグループが未指定のとき、キー数変化データ（keych_data）が使えない問題を修正 ( PR [#1411](https://github.com/cwtickle/danoniplus/pull/1411) ) <- :boom: [**v30.0.1**](./Changelog-v30#v3001-2023-02-11)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v30.2.2)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.2.1...v30.2.2#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.2.1...v30.2.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v30.2.2)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.2.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.2.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v30.2.2/js/danoni_main.js)
 
 ## v30.2.1 ([2023-02-18](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.1))
@@ -133,7 +133,7 @@
 - 🐞 **C)** フェードイン、スクロール反転機能を同時に利用した場合にスクロール初期位置が正しく反映されない問題を修正 ( PR [#1408](https://github.com/cwtickle/danoniplus/pull/1408) ) <- :boom: [**v30.2.0**](./Changelog-v30#v3020-2023-02-17)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v30.2.1)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.2.0...v30.2.1#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.2.0...v30.2.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v30.2.1)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.2.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.2.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v30.2.1/js/danoni_main.js)
 
 ## v30.2.0 ([2023-02-17](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.0))
@@ -144,7 +144,7 @@
 - 🛠️ キー数変化（keych_data）について改行区切りに対応 ( PR [#1406](https://github.com/cwtickle/danoniplus/pull/1406) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v30.2.0)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.1.2...v30.2.0#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.1.2...v30.2.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v30.2.0)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.2.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.2.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v30.2.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v30.2.0/js/lib/danoni_constants.js)
 
 ## v30.1.2 ([2023-02-15](https://github.com/cwtickle/danoniplus/releases/tag/v30.1.2))
@@ -152,7 +152,7 @@
 - 🐞 **C)** ScrollがDefault以外のときに別キーモード用のword/back/maskデータが適用されない場合がある問題を修正 ( PR [#1403](https://github.com/cwtickle/danoniplus/pull/1403) ) <- :boom: [**v30.0.1**](./Changelog-v30#v3001-2023-02-11)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v30.1.2)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.1.1...v30.1.2#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.1.1...v30.1.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v30.1.2)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.1.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.1.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v30.1.2/js/danoni_main.js)
 
 ## v30.1.1 ([2023-02-14](https://github.com/cwtickle/danoniplus/releases/tag/v30.1.1))
@@ -162,7 +162,7 @@
 - ⭐ 背景・マスクモーションの項目に「animation-fill-mode」を追加 ( PR [#1399](https://github.com/cwtickle/danoniplus/pull/1399) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v30.1.1)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.0.1...v30.1.1#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v30.0.1...v30.1.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v30.1.1)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.1.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.1.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v30.1.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v30.1.1/js/lib/danoni_constants.js)
 
 ## v30.0.1 ([2023-02-11](https://github.com/cwtickle/danoniplus/releases/tag/v30.0.1))
@@ -175,7 +175,7 @@
 <img src="https://user-images.githubusercontent.com/44026291/217821439-4dc8a7c1-459e-4fd9-9593-d139c183b994.png" width="50%"><img src="https://user-images.githubusercontent.com/44026291/217821591-9ea4b9ca-9dff-4c02-a52d-b77469fb49b7.png" width="50%">
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v30.0.1)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v29.4.1...v30.0.1#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v29.4.1...v30.0.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v30.0.1)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.0.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v30.0.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v30.0.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v30.0.1/js/lib/danoni_constants.js)
 
 [**<- v31**](Changelog-v31) | **v30** | [**v29 ->**](Changelog-v29)  
