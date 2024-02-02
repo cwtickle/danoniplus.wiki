@@ -347,6 +347,7 @@
 ### v0.26.x (2018-10-21)
 - 歌詞表示に対応、速度変化の不具合を修正
 - Tweetリンク実装、プレイ中の曲名表示実装
+- タイトルの曲名文字サイズの調整
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/dc8de48) / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/5c61ff8...dc8de48)
  / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v0.26.x) / 📃 [**Main source**](https://github.com/cwtickle/danoniplus/raw/dc8de48/js/danoni_main.js)
