@@ -362,48 +362,48 @@
 ## v0.24.x以前のバージョン
 ⇒ v0.24.x以前のコミットは[こちら](https://github.com/cwtickle/danoniplus/commits/5c61ff8)
 
-### v0.24.x (2018-10-19)[📃](https://github.com/cwtickle/danoniplus/raw/da72aef/js/danoni_main.js)[↕️](https://github.com/cwtickle/danoniplus/compare/0dee669...da72aef)
+### v0.24.x (2018-10-19)[📃](https://github.com/cwtickle/danoniplus/raw/da72aef/js/danoni_main.js)[↕️](https://github.com/cwtickle/danoniplus/compare/0dee669..da72aef)
 - 読込処理仮実装
 - ステップゾーン仮実装、矢印処理仮実装
 
-### v0.21.x (2018-10-16)[📃](https://github.com/cwtickle/danoniplus/raw/0dee669/js/danoni_main.js)[↕️](https://github.com/cwtickle/danoniplus/compare/2ff8e49...0dee669)
+### v0.21.x (2018-10-16)[📃](https://github.com/cwtickle/danoniplus/raw/0dee669/js/danoni_main.js)[↕️](https://github.com/cwtickle/danoniplus/compare/2ff8e49..0dee669)
 - キーコンフィグ位置をキーの表示位置に合わせて位置調整
 - 誤動作対策 (矢印キーやBackSpaceキー、ファンクションキーのブラウザ標準の動きを止める)
 - Firefoxでキーが反応しない問題に対応
 
-### v0.19.x (2018-10-14)[📃](https://github.com/cwtickle/danoniplus/raw/2ff8e49/js/danoni_main.js)[↕️](https://github.com/cwtickle/danoniplus/compare/9ca922b...2ff8e49)
+### v0.19.x (2018-10-14)[📃](https://github.com/cwtickle/danoniplus/raw/2ff8e49/js/danoni_main.js)[↕️](https://github.com/cwtickle/danoniplus/compare/9ca922b..2ff8e49)
 - 譜面データからカスタムキーを追加する機能を実装
 - g_keyObjの主要項目についてキー別・パターン別で管理するよう変更
 
-### v0.18.x (2018-10-14)[📃](https://github.com/cwtickle/danoniplus/raw/9ca922b/js/danoni_main.js)[↕️](https://github.com/cwtickle/danoniplus/compare/b4ca511...9ca922b)
+### v0.18.x (2018-10-14)[📃](https://github.com/cwtickle/danoniplus/raw/9ca922b/js/danoni_main.js)[↕️](https://github.com/cwtickle/danoniplus/compare/b4ca511..9ca922b)
 - 7ikeyのAAキャラクタの位置間違いを修正
 
-### v0.17.x (2018-10-14)[📃](https://github.com/cwtickle/danoniplus/raw/b4ca511/js/danoni_main.js)[↕️](https://github.com/cwtickle/danoniplus/compare/fb3748a...b4ca511)
+### v0.17.x (2018-10-14)[📃](https://github.com/cwtickle/danoniplus/raw/b4ca511/js/danoni_main.js)[↕️](https://github.com/cwtickle/danoniplus/compare/fb3748a..b4ca511)
 - キーコンフィグの位置の二段表示対応 (11key等への対応)
 
-### v0.16.x (2018-10-14)[📃](https://github.com/cwtickle/danoniplus/raw/fb3748a/js/danoni_main.js)[↕️](https://github.com/cwtickle/danoniplus/compare/c0ff4d0...fb3748a)
+### v0.16.x (2018-10-14)[📃](https://github.com/cwtickle/danoniplus/raw/fb3748a/js/danoni_main.js)[↕️](https://github.com/cwtickle/danoniplus/compare/c0ff4d0..fb3748a)
 - グローバル変数名の表記見直し、strictモード適用
 
-### v0.15.x (2018-10-14)[📃](https://github.com/cwtickle/danoniplus/raw/c0ff4d0/js/danoni_main.js)[↕️](https://github.com/cwtickle/danoniplus/compare/b4ca511...c0ff4d0)
+### v0.15.x (2018-10-14)[📃](https://github.com/cwtickle/danoniplus/raw/c0ff4d0/js/danoni_main.js)[↕️](https://github.com/cwtickle/danoniplus/compare/b4ca511..c0ff4d0)
 - AAキャラクタの追加、キーコンフィグパターン切替ボタンの実装
 
-### v0.14.x (2018-10-14)[📃](https://github.com/cwtickle/danoniplus/raw/b4ca511/js/danoni_main.js)[↕️](https://github.com/cwtickle/danoniplus/compare/3e0b3cd...b4ca511)
+### v0.14.x (2018-10-14)[📃](https://github.com/cwtickle/danoniplus/raw/b4ca511/js/danoni_main.js)[↕️](https://github.com/cwtickle/danoniplus/compare/3e0b3cd..b4ca511)
 - キーコンフィグ画面上のスキップ、無効化キーの実装
 - キーコンフィグ画面用のカーソル画像の追加
 - 譜面データ（矢印本体）の分解処理追加、フリーズアロー名の自動取得追加
 
-### v0.13.x (2018-10-13)[📃](https://github.com/cwtickle/danoniplus/raw/3e0b3cd/js/danoni_main.js)[↕️](https://github.com/cwtickle/danoniplus/compare/12d3bef...3e0b3cd)
+### v0.13.x (2018-10-13)[📃](https://github.com/cwtickle/danoniplus/raw/3e0b3cd/js/danoni_main.js)[↕️](https://github.com/cwtickle/danoniplus/compare/12d3bef..3e0b3cd)
 - キーコンフィグ初期実装、おにぎりの画像追加
 
-### v0.12.x (2018-10-13)[📃](https://github.com/cwtickle/danoniplus/raw/12d3bef/js/danoni_main.js)[↕️](https://github.com/cwtickle/danoniplus/compare/8325581...12d3bef)
+### v0.12.x (2018-10-13)[📃](https://github.com/cwtickle/danoniplus/raw/12d3bef/js/danoni_main.js)[↕️](https://github.com/cwtickle/danoniplus/compare/8325581..12d3bef)
 - 横幅可変対応、グローバル変数の見直し
 
-### v0.11.x (2018-10-13)[📃](https://github.com/cwtickle/danoniplus/raw/8325581/js/danoni_main.js)[↕️](https://github.com/cwtickle/danoniplus/compare/af83906...8325581)
+### v0.11.x (2018-10-13)[📃](https://github.com/cwtickle/danoniplus/raw/8325581/js/danoni_main.js)[↕️](https://github.com/cwtickle/danoniplus/compare/af83906..8325581)
 - オプション画面のボタンを実装
 - ボタン・ラベルの選択不可設定を追加
 - 矢印画像追加及び画像表示の反映
 
-### v0.10.x (2018-10-12)[📃](https://github.com/cwtickle/danoniplus/raw/af83906/js/danoni_main.js)[↕️](https://github.com/cwtickle/danoniplus/compare/5bf014d...af83906)
+### v0.10.x (2018-10-12)[📃](https://github.com/cwtickle/danoniplus/raw/af83906/js/danoni_main.js)[↕️](https://github.com/cwtickle/danoniplus/compare/5bf014d..af83906)
 - タイトルラベルについてコンテキスト直書きからdiv子要素へ変更
 - 譜面データ（矢印本体）の分解処理の一部実装
 
