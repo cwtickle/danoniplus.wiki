@@ -381,7 +381,7 @@
 ### v0.17.x (2018-10-14)[📃](https://github.com/cwtickle/danoniplus/raw/b4ca511/js/danoni_main.js)
 - キーコンフィグの位置の二段表示対応 (11key等への対応)
 
-### v0.16.x (2018-10-14)[📃](https://github.com/cwtickle/danoniplus/raw/b4ca511/js/danoni_main.js)
+### v0.16.x (2018-10-14)[📃](https://github.com/cwtickle/danoniplus/raw/fb3748a/js/danoni_main.js)
 - グローバル変数名の表記見直し、strictモード適用
 
 ### v0.15.x (2018-10-14)[📃](https://github.com/cwtickle/danoniplus/raw/c0ff4d0/js/danoni_main.js)
@@ -407,8 +407,8 @@
 - タイトルラベルについてコンテキスト直書きからdiv子要素へ変更
 - 譜面データ（矢印本体）の分解処理の一部実装
 
-### v0.9.x (2018-10-12)[📃](https://github.com/cwtickle/danoniplus/raw/5bf014d/js/danoni_main.js)
-- GitHubへの初回コミット  
+### v0.9.x (2018-10-11)[📃](https://github.com/cwtickle/danoniplus/raw/5bf014d/js/danoni_main.js)
+- GitHubへの初回コミット ※コミット日は2018-10-12  
 （各画面の枠表示、最低限のボタン・ラベル表示と譜面分解処理を実装）
 
 ### v0.1.x (2018-10-08)
