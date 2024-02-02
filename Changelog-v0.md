@@ -11,7 +11,7 @@
 - 🐞 結果画面表示のColor:OFFの表示不具合を修正 ( [#107](https://github.com/cwtickle/danoniplus/pull/107) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/f03b2caa8d7a3cb4b439b5b76698ecc5651418cd)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/68b8deb7f149f0720cb913ddcbb27a2f56fc7e14...f03b2caa8d7a3cb4b439b5b76698ecc5651418cd#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/68b8deb7f149f0720cb913ddcbb27a2f56fc7e14...f03b2caa8d7a3cb4b439b5b76698ecc5651418cd#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v0.77.x)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/f03b2ca.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/f03b2ca.tar.gz) )
 / 📃 [**Main source**](https://github.com/cwtickle/danoniplus/raw/f03b2caa8d7a3cb4b439b5b76698ecc5651418cd/js/danoni_main.js)
 
