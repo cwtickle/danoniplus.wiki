@@ -11,7 +11,7 @@
 - 🐞 速度変化が同一フレームにあると正常に動作しなくなる不具合を修正 ( PR [#477](https://github.com/cwtickle/danoniplus/pull/477) ) <- :boom: **initial**
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v4.10.22)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.10.21...v4.10.22#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.10.21...v4.10.22#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v4.10.22)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.10.22.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.10.22.tar.gz) )
 / 🎣 [**v8.7.3**](./Changelog-v8#v873-2019-10-08)
 
@@ -20,7 +20,7 @@
 - 🐞 エスケープ文字の適用順序誤りを修正 ( PR [#472](https://github.com/cwtickle/danoniplus/pull/472), [#473](https://github.com/cwtickle/danoniplus/pull/473) ) <- :boom: [**v0.66.x**](Changelog-v0#v066x-2018-11-16)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v4.10.21)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.10.20...v4.10.21#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.10.20...v4.10.21#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v4.10.21)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.10.21.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.10.21.tar.gz) )
 / 🎣 [**v8.7.2**](./Changelog-v8#v872-2019-10-06)
 
@@ -29,7 +29,7 @@
 - 🐞 エラーウィンドウが表示されない問題を修正 ( PR [#459](https://github.com/cwtickle/danoniplus/pull/459) ) <- :boom: [**v2.6.0**](Changelog-v2#v260-2019-02-10)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v4.10.20)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.10.19...v4.10.20#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.10.19...v4.10.20#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v4.10.20)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.10.20.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.10.20.tar.gz) )
 / 🎣 [**v8.6.1**](./Changelog-v8#v861-2019-09-30)
 
@@ -39,7 +39,7 @@
 - 🐞 メイン画面で曲中リトライキーを連打した場合に譜面がずれることがある問題を修正 ( PR [#433](https://github.com/cwtickle/danoniplus/pull/433) ) <- :boom: **initial**
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v4.10.19)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.10.18...v4.10.19#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.10.18...v4.10.19#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v4.10.19)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.10.19.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.10.19.tar.gz) )
 / 🎣 [**v8.0.4**](./Changelog-v8#v804-2019-09-23)
 
@@ -48,7 +48,7 @@
 - 🐞 ゲームオーバー時の200ミリ秒遅延により、ハイスコア表示がおかしくなることがある問題を修正 ( PR [#428](https://github.com/cwtickle/danoniplus/pull/428) ) <- :boom: **initial**
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v4.10.18)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.10.17...v4.10.18#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.10.17...v4.10.18#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v4.10.18)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.10.18.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.10.18.tar.gz) )
 / 🎣 [**v8.0.2**](./Changelog-v8#v802-2019-09-16)
 
@@ -57,7 +57,7 @@
 - 🐞 速度変化が補正込みで負のフレームにあるときの不具合を修正 ( PR [#426](https://github.com/cwtickle/danoniplus/pull/426) ) <- :boom: **initial**
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v4.10.17)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.10.16...v4.10.17#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.10.16...v4.10.17#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v4.10.17)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.10.17.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.10.17.tar.gz) )
 / 🎣 [**v8.0.1**](./Changelog-v8#v801-2019-09-15)
 
@@ -66,7 +66,7 @@
 - 🐞 back_data, mask_dataで0フレームが指定された場合に動作しないことがある問題を修正 ( PR [#388](https://github.com/cwtickle/danoniplus/pull/388) ) <- :boom: [**v4.2.0**](Changelog-v4#v420-2019-04-30), [**v0.65.x**](Changelog-v0#v065x-2018-11-16)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v4.10.16)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.10.15...v4.10.16#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.10.15...v4.10.16#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v4.10.16)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.10.16.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.10.16.tar.gz) )
 / 🎣 [**v7.5.1**](./Changelog-v7#v751-2019-08-03)
 
@@ -75,7 +75,7 @@
 - 🐞 リザルト画面で、フェードアウト中にTitleBack/Retryするとフェードアウト状態が引き継がれてしまう問題を修正 ( PR [#384](https://github.com/cwtickle/danoniplus/pull/384) ) <- :boom: [**v0.68.x**](Changelog-v0#v068x-2018-11-17)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v4.10.15)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.10.14...v4.10.15#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.10.14...v4.10.15#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v4.10.15)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.10.15.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.10.15.tar.gz) )
 / 🎣 [**v7.4.0**](./Changelog-v7#v740-2019-07-21)
 
@@ -84,7 +84,7 @@
 - 🐞 変更したキーコンフィグ内容が反映されないことがある問題を修正 ( PR [#365](https://github.com/cwtickle/danoniplus/pull/365) ) <- :boom: [**v4.6.0**](Changelog-v4#v460-2019-05-03)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v4.10.14)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.10.13...v4.10.14#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.10.13...v4.10.14#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v4.10.14)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.10.14.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.10.14.tar.gz) )
 / 🎣 [**v6.6.0**](./Changelog-v6#v660-2019-07-08)
 
@@ -93,7 +93,7 @@
 - 🐞 フェードイン時に個別加速が掛からない問題を修正 ( PR [#363](https://github.com/cwtickle/danoniplus/pull/363) ) <- :boom: **initial**
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v4.10.13)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.10.12...v4.10.13#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.10.12...v4.10.13#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v4.10.13)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.10.13.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.10.13.tar.gz) )
 / 🎣 [**v6.5.1**](./Changelog-v6#v651-2019-07-06)
 
@@ -102,7 +102,7 @@
 - 🐞 [#355](https://github.com/cwtickle/danoniplus/pull/355) にて直す必要のない条件文を再修正 <- :boom: [**v4.10.11**](Changelog-v4#v41011-2019-06-26)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v4.10.12)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.10.11...v4.10.12#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.10.11...v4.10.12#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v4.10.12)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.10.12.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.10.12.tar.gz) )
 / 🎣 [**v6.2.1**](./Changelog-v6#v621-2019-06-26)
 
@@ -112,7 +112,7 @@
 - 🐞 `danoni_setting.js` の `g_presetGaugeCustom` において0が指定できない問題を修正 ( PR [#355](https://github.com/cwtickle/danoniplus/pull/355) ) <- :boom: [**v4.6.0**](Changelog-v4#v460-2019-05-03)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v4.10.11)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.10.10...v4.10.11#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.10.10...v4.10.11#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v4.10.11)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.10.11.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.10.11.tar.gz) )
 / 🎣 [**v6.2.1**](./Changelog-v6#v621-2019-06-26)
 
@@ -122,7 +122,7 @@
 - 🐞 フリーズアローのみの譜面が再生できない問題を修正 ( PR [#343](https://github.com/cwtickle/danoniplus/pull/343) ) <- :boom: **initial**
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v4.10.10)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.10.9...v4.10.10#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.10.9...v4.10.10#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v4.10.10)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.10.10.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.10.10.tar.gz) )
 / 🎣 [**v5.12.2**](./Changelog-v5#v5122-2019-06-18)
 
@@ -131,7 +131,7 @@
 - 🐞 判定基準位置が1フレーム手前になっている問題を修正 ( PR [#318](https://github.com/cwtickle/danoniplus/pull/318), [#323](https://github.com/cwtickle/danoniplus/pull/323) ) <- :boom: **initial**
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v4.10.9)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.10.5...v4.10.9#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.10.5...v4.10.9#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v4.10.9)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.10.9.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.10.9.tar.gz) )
 / 🎣 [**v5.6.6**](./Changelog-v5#v566-2019-05-31)
 
@@ -140,7 +140,7 @@
 - 🐞 譜面ヘッダー：titlesizeを64以上に指定すると文字欠けが起こる問題を修正 ( PR [#308](https://github.com/cwtickle/danoniplus/pull/308) ) <- :boom: [**v3.5.0**](Changelog-v3#v350-2019-03-23)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v4.10.5)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.10.4...v4.10.5#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.10.4...v4.10.5#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v4.10.5)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.10.5.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.10.5.tar.gz) )
 / 🎣 [**v5.2.2**](./Changelog-v5#v522-2019-05-26)
 
@@ -150,7 +150,7 @@
 - 🐞 既存キーの譜面から特殊キーへ移るときにリバースの設定がリセットされない問題を修正 ( PR [#305](https://github.com/cwtickle/danoniplus/pull/305) ) <- :boom: [**v4.6.0**](Changelog-v4#v460-2019-05-03)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v4.10.4)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.10.3...v4.10.4#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.10.3...v4.10.4#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v4.10.4)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.10.4.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.10.4.tar.gz) )
 / 🎣 [**v5.2.1**](./Changelog-v5#v521-2019-05-21)
 
@@ -159,7 +159,7 @@
 - 🐞 LocalStorageが設定されていないキーのときにReverseが初期化されない問題を修正 ( PR [#299](https://github.com/cwtickle/danoniplus/pull/299) ) <- :boom: [**v4.6.0**](Changelog-v4#v460-2019-05-03)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v4.10.3)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.10.2...v4.10.3#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.10.2...v4.10.3#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v4.10.3)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.10.3.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.10.3.tar.gz) )
 / 🎣 [**v5.1.1**](./Changelog-v5#v511-2019-05-19)
 
@@ -168,7 +168,7 @@
 - 🐞 特殊キーが既存キーと同一の場合に、設定画面で止まる問題を修正 ( PR [#295](https://github.com/cwtickle/danoniplus/pull/295) ) <- :boom: [**v4.6.0**](Changelog-v4#v460-2019-05-03) 
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v4.10.2)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.10.1...v4.10.2#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.10.1...v4.10.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v4.10.2)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.10.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.10.2.tar.gz) )
 / 🎣 [**v5.0.2**](./Changelog-v5#v502-2019-05-17)
 
@@ -179,7 +179,7 @@
 - 🐞 fadeFrame指定あり・endFrameが無指定のときにendFrameが優先されない場合がある問題を修正 ( PR [#290](https://github.com/cwtickle/danoniplus/pull/290) ) <- :boom: [**v4.10.0**](Changelog-v4#v4100-2019-05-15) 
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v4.10.1)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.10.0...v4.10.1#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.10.0...v4.10.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v4.10.1)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.10.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.10.1.tar.gz) )
 
 ## v4.10.0 ([2019-05-15](https://github.com/cwtickle/danoniplus/releases/tag/v4.10.0))
@@ -189,7 +189,7 @@
 - 🛠️ ローディングバーについて、Canvas描画からdiv要素へ変更 ( PR [#288](https://github.com/cwtickle/danoniplus/pull/288) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v4.10.0)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.9.1...v4.10.0#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.9.1...v4.10.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v4.10.0)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.10.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.10.0.tar.gz) )<br>❤️ izkdic
 
 ## v4.9.1 ([2019-05-12](https://github.com/cwtickle/danoniplus/releases/tag/v4.9.1))
@@ -197,7 +197,7 @@
 - 🐞 Display画面からEnterキーで開始すると画面が止まる問題を修正 ( PR [#287](https://github.com/cwtickle/danoniplus/pull/287) ) <- :boom: [**v4.0.0**](Changelog-v4#v400-2019-04-25)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v4.9.1)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.9.0...v4.9.1#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.9.0...v4.9.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v4.9.1)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.9.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.9.1.tar.gz) )
 
 ## v4.9.0 ([2019-05-11](https://github.com/cwtickle/danoniplus/releases/tag/v4.9.0))
@@ -206,7 +206,7 @@
 - 🛠️ キーコンフィグ画面において、別キーモード時にデータ保存しない旨のメッセージを追加  ( PR [#285](https://github.com/cwtickle/danoniplus/pull/285) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v4.9.0)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.8.1...v4.9.0#files_bucket) 
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.8.1...v4.9.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v4.9.0) 
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.9.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.9.0.tar.gz) )<br>❤️ izkdic
 
 ## v4.8.1 ([2019-05-11](https://github.com/cwtickle/danoniplus/releases/tag/v4.8.1))
@@ -214,7 +214,7 @@
 - 🐞 ライフ回復・ダメージ量計算でフリーズアローのカウントが間違っていたのを修正 ( PR [#284](https://github.com/cwtickle/danoniplus/pull/284) ) <- :boom: [**v0.72.x**](Changelog-v0#v072x-2018-11-20)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v4.8.1)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.8.0...v4.8.1#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.8.0...v4.8.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v4.8.1)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.8.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.8.1.tar.gz) )<br>❤️ izkdic
 
 ## v4.8.0 ([2019-05-10](https://github.com/cwtickle/danoniplus/releases/tag/v4.8.0))
@@ -225,7 +225,7 @@
 - 🐞 独自キー(keyExtraList)を指定した作品で、複数譜面時に譜面選択できない問題を修正 <- :boom: [**v4.7.0**](Changelog-v4#v470-2019-05-05)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v4.8.0)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.7.0...v4.8.0#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.7.0...v4.8.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v4.8.0)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.8.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.8.0.tar.gz) )<br>❤️ apoi
  
 ## v4.7.0 ([2019-05-05](https://github.com/cwtickle/danoniplus/releases/tag/v4.7.0))
@@ -233,7 +233,7 @@
 - ⭐️ タイトルモーション(backtitle_data)において、キーワード指定によりループやフレームジャンプが行えるように変更 ( PR [#279](https://github.com/cwtickle/danoniplus/pull/279) ) 
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v4.7.0)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.6.2...v4.7.0#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.6.2...v4.7.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v4.7.0)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.7.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.7.0.tar.gz) )
 
 ## v4.6.2 ([2019-05-04](https://github.com/cwtickle/danoniplus/releases/tag/v4.6.2))
@@ -241,7 +241,7 @@
 - 🐞 タイトルバック時に速度、ゲージ、リバース設定が初期化されることがある問題を修正 ( PR [#278](https://github.com/cwtickle/danoniplus/pull/278) ) <- :boom: [**v4.6.0**](Changelog-v4#v460-2019-05-03) 
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v4.6.2)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.6.1...v4.6.2#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.6.1...v4.6.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v4.6.2)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.6.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.6.2.tar.gz) )
 
 ## v4.6.1 ([2019-05-03](https://github.com/cwtickle/danoniplus/releases/tag/v4.6.1))
@@ -249,7 +249,7 @@
 - 🐞 キーコンフィグ(ローカル保存中データ)を使用する際、Shuffle配列がコピーされない可能性がある問題を修正 ( PR [#277](https://github.com/cwtickle/danoniplus/pull/277) ) <- :boom: [**v4.6.0**](Changelog-v4#v460-2019-05-03) 
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v4.6.1)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.6.0...v4.6.1#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.6.0...v4.6.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v4.6.1)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.6.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.6.1.tar.gz) )
 
 ## v4.6.0 ([2019-05-03](https://github.com/cwtickle/danoniplus/releases/tag/v4.6.0))
@@ -259,7 +259,7 @@
 - ⭐️ ローカルストレージ保存有無ボタンの追加 ( PR [#274](https://github.com/cwtickle/danoniplus/pull/274) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v4.6.0)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.4.1...v4.6.0#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.4.1...v4.6.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v4.6.0)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.6.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.6.0.tar.gz) )<br>❤️ MFV2 (@MFV2)
 
 ## v4.4.1 ([2019-05-02](https://github.com/cwtickle/danoniplus/releases/tag/v4.4.1))
@@ -268,7 +268,7 @@
 - 🐞 startFrameがundefined以外でかつ、未指定の場合にエラーとなる問題を修正 ( PR [#271](https://github.com/cwtickle/danoniplus/pull/271) ) <- :boom: [**v3.13.1**](Changelog-v3#v3131-2019-04-21)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v4.4.1)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.4.0...v4.4.1#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.4.0...v4.4.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v4.4.1)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.4.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.4.1.tar.gz) )
 
 ## v4.4.0 ([2019-05-01](https://github.com/cwtickle/danoniplus/releases/tag/v4.4.0))
@@ -277,7 +277,7 @@
 - ⭐️ ローカルストレージを削除(初期化)するボタンを追加 ( PR [#268](https://github.com/cwtickle/danoniplus/pull/268) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v4.4.0)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.3.2...v4.4.0#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.3.2...v4.4.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v4.4.0)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.4.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.4.0.tar.gz) )<br>❤️ ショウタ
 
 ## v4.3.2 ([2019-05-01](https://github.com/cwtickle/danoniplus/releases/tag/v4.3.2))
@@ -286,7 +286,7 @@
 - 🐞 ライフの初期値が設定の方法により異なることがある問題を修正 ( PR [#265](https://github.com/cwtickle/danoniplus/pull/265) ) <- :boom: [**v4.3.0**](Changelog-v4#v430-2019-04-30)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v4.3.2)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.3.1...v4.3.2#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.3.1...v4.3.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v4.3.2)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.3.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.3.2.tar.gz) )
 
 ## v4.3.1 ([2019-05-01](https://github.com/cwtickle/danoniplus/releases/tag/v4.3.1))
@@ -294,7 +294,7 @@
 - 🐞 ハイスコアの初期化忘れを修正 ( PR [#263](https://github.com/cwtickle/danoniplus/pull/263) ) <- :boom: [**v4.3.0**](Changelog-v4#v430-2019-04-30)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v4.3.1)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.3.0...v4.3.1#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.3.0...v4.3.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v4.3.1)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.3.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.3.1.tar.gz) )
 
 ## v4.3.0 ([2019-04-30](https://github.com/cwtickle/danoniplus/releases/tag/v4.3.0))
@@ -302,7 +302,7 @@
 - ⭐️ ハイスコア機能の実装 ( PR [#261](https://github.com/cwtickle/danoniplus/pull/261), Issue [#205](https://github.com/cwtickle/danoniplus/pull/205) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v4.3.0)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.2.1...v4.3.0#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.2.1...v4.3.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v4.3.0)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.3.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.3.0.tar.gz) )<br>❤️ MFV2 (@MFV2), izkdic
 
 ## v4.2.1 ([2019-04-30](https://github.com/cwtickle/danoniplus/releases/tag/v4.2.1))
@@ -310,7 +310,7 @@
 - 🐞 マスク表示(mask_data)で、背景表示(back_data)より深度が大きいものを指定した場合、プレイ時に止まる問題を修正 ( PR [#260](https://github.com/cwtickle/danoniplus/pull/260) ) <- :boom: [**v4.2.0**](Changelog-v4#v420-2019-04-30)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v4.2.1)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.2.0...v4.2.1#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.2.0...v4.2.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v4.2.1)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.2.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.2.1.tar.gz) )
 
 ## v4.2.0 ([2019-04-30](https://github.com/cwtickle/danoniplus/releases/tag/v4.2.0))
@@ -318,7 +318,7 @@
 - ⭐️ 画面全体にマスクを設定するためのデータ(mask_data)を実装 ( PR [#258](https://github.com/cwtickle/danoniplus/pull/258) ) 
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v4.2.0)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.1.1...v4.2.0#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.1.1...v4.2.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v4.2.0)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.2.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.2.0.tar.gz) )<br>❤️ ショウタ
 
 ## v4.1.1 ([2019-04-29](https://github.com/cwtickle/danoniplus/releases/tag/v4.1.1))
@@ -326,7 +326,7 @@
 - 🐞 Display画面からプレイ開始できない問題を修正 ( PR [#257](https://github.com/cwtickle/danoniplus/pull/257) ) <- :boom: [**v4.0.0**](Changelog-v4#v400-2019-04-25) 
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v4.1.1)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.1.0...v4.1.1#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.1.0...v4.1.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v4.1.1)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.1.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.1.1.tar.gz) )
 
 ## v4.1.0 ([2019-04-29](https://github.com/cwtickle/danoniplus/releases/tag/v4.1.0))
@@ -334,7 +334,7 @@
 - ⭐️ ローカルストレージ(作品別)に「Adjustment」「Volume」を追加 ( PR [#255](https://github.com/cwtickle/danoniplus/pull/255), Issue [#205](https://github.com/cwtickle/danoniplus/pull/205) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v4.1.0)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.0.1...v4.1.0#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.0.1...v4.1.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v4.1.0)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.1.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.1.0.tar.gz) )<br>❤️ izkdic
 
 ## v4.0.1 ([2019-04-27](https://github.com/cwtickle/danoniplus/releases/tag/v4.0.1))
@@ -343,7 +343,7 @@
 - 🐞 back_dataでOpacityが機能していない問題を修正 ( PR [#254](https://github.com/cwtickle/danoniplus/pull/254) ) <- :boom: [**v0.65.x**](Changelog-v0#v065x-2018-11-16)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v4.0.1)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.0.0...v4.0.1#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v4.0.0...v4.0.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v4.0.1)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.0.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.0.1.tar.gz) )<br>❤️ ショウタ, izkdic
 
 ## v4.0.0 ([2019-04-25](https://github.com/cwtickle/danoniplus/releases/tag/v4.0.0))
@@ -352,7 +352,7 @@
 - ⭐️ 譜面別に曲名を複数表示できるように変更 ( PR [#252](https://github.com/cwtickle/danoniplus/pull/252) ) 
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v4.0.0)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v3.13.1...v4.0.0#files_bucket)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v3.13.1...v4.0.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v4.0.0)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.0.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v4.0.0.tar.gz) )<br>❤️ izkdic
 
 [**<- v5**](Changelog-v5) | **v4** | [**v3 ->**](Changelog-v3)
