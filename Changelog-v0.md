@@ -402,6 +402,7 @@
 - オプション画面のボタンを実装
 - ボタン・ラベルの選択不可設定を追加
 - 矢印画像追加及び画像表示の反映
+- キー別管理オブジェクトの準備
 
 ### v0.10.x (2018-10-12)[📃](https://github.com/cwtickle/danoniplus/raw/af83906/js/danoni_main.js)[↕️](https://github.com/cwtickle/danoniplus/compare/5bf014d..af83906)
 - タイトルラベルについてコンテキスト直書きからdiv子要素へ変更
