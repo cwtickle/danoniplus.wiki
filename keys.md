@@ -30,6 +30,7 @@ pos<b>11</b>_<b>0</b>
 |scrollDirX_Y|スクロール拡張の方向設定|矢印毎の方向設定。「1」は下から上へ、「-1」は上から下へ流れる。|
 |assistPosX_Y|アシストするキーの設定|矢印毎のアシスト設定。「1」はオートプレイ対象、「0」はオートプレイ対象外。|
 |keyGroupX_Y|部分キーの割当先指定|矢印毎に部分キー（キーグループ）をどのように割り当てるかを指定。デフォルトはすべて0(同一グループ)。|
+|keyGroupOrderX_Y|部分キーグループの表示順制御|keyGroupXで定義したキーグループをキーコンフィグ側でどう表示するかを指定。デフォルトはすべて表示。|
 |transKeyX_Y|別キーモードの設定|指定されたキーパターンが別キーのものである場合にそのキーの名前を指定。<u>同一キーの場合は指定しない。</u><br>指定した場合、結果画面にてここで指定したキーが補足情報として表示される。<br>また、別キーモードでプレイ中はハイスコアやキーコンフィグ等の保存対象外となる。|
 |keyRetryX_Y|リトライキー|プレイ中ショートカットで、リトライが行えるキーのキーコードを指定。<br>デフォルトは8(BackSpace)。|
 |keyTitleBackX_Y|タイトルバックキー|プレイ中ショートカットで、タイトルバックが行えるキーのキーコードを指定。<br>デフォルトは46(Delete)。|
@@ -96,8 +97,8 @@ pos<b>11</b>_<b>0</b>
 - カスタムキーの場合には通常使用しません。
 - 下記の「既存キーのパターン追加設定について」もご覧ください。
 
-### colorX, charaX, stepRtnX, keyCtrlX, blankX, shuffleX, keyGroupX
-- それぞれ、colorX_Y, charaX_Y, stepRtnX_Y, keyCtrlX_Y, blankX_Y, shuffleX_Y, keyGroupX_Yに相当します。キーパターンが複数ある場合は"$"で区切ります。  
+### colorX, charaX, stepRtnX, keyCtrlX, blankX, shuffleX, keyGroupX, keyGroupOrderX
+- それぞれ、colorX_Y, charaX_Y, stepRtnX_Y, keyCtrlX_Y, blankX_Y, shuffleX_Y, keyGroupX_Y, keyGroupOrderX_Yに相当します。キーパターンが複数ある場合は"$"で区切ります。  
 - keyCtrlの場合、代替キー指定はスラッシュ(/)で区切ります。  
 - keyGroupの場合、複数の部分キーに属させたい場合はスラッシュ(/)で区切ります。  
 - keyGroupで指定した部分キー（キーグループ）で使用した名前はキー変化時のキーグループ名として使用することができます。
@@ -272,6 +273,7 @@ Reverse::-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
 
 |Version|変更内容|
 |----|----|
+|[v35.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v35.1.0)|・部分キーの表示順制御(keyGroupOrderX)を追加|
 |[v33.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.4.0)|・折り返し位置設定(divX), 表示位置設定(posX)について下段の相対位置表記での指定に対応|
 |[v32.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.0.0)|・キー割当設定(keyCtrlX)で定義できるcode略名を拡張<br>・同一パターン内の部分略記に対応<br>・拡張スクロール設定(scrollX)におけるリバースの略記指定(`-1`の代わりに`-`を使う)に対応<br>・blankX, scaleX, keyRetryX, keyTitleBackX, transKeyXの略記指定に対応|
 |[v31.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.4.0)|・キー割当設定(keyCtrlX)について[KeyboardEvent.code](https://developer.mozilla.org/ja/docs/Web/API/KeyboardEvent/code)及び略記での指定に対応|
