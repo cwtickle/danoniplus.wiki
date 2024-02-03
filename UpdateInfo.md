@@ -19,8 +19,8 @@
 ### 📔 Documentation
 - [共通設定ファイル仕様](./dos_setting) ( [制作者クレジット・基本設定](./dos-s0001-makerInfo) )
 - 譜面ヘッダー仕様 ( [heightVariable](./dos-h0100-heightVariable) / [keyGroupOrder](./dos-h0092-keyGroupOrder) )
-- [作品URLのクエリパラメーター仕様](./QueryParameter)
 - [キー数仕様](./keys)
+- [作品URLのクエリパラメーター仕様](./QueryParameter)
 
 ## ⭐ v34 ([Changelog](./Changelog-v34))
 - 歌詞表示、背景・マスク・スタイルデータについてキー名・キーパターン毎に設定する機能を追加
