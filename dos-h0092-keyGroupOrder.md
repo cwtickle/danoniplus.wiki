@@ -30,7 +30,8 @@
 
 ### 補足
 - トランスキーのような一時的な利用で無い場合は、カスタムキー定義とすることも可能です。
-- 全てを表示しておきキーコンフィグ画面のみ分割する例
+
+### 全てを表示しておきキーコンフィグ画面のみ分割する例 (keyGroupOrderX)
 ```
 |keyCtrl25=D2,D3,D4,D7,D8,D9,W,E,R,U,I,O,7_0,Z,X,C,M,Comma,Period|
 |chara25=aleft,aleftdia,adown,aup,arightdia,aright,bleft,bleftdia,bdown,bup,brightdia,bright,7_0,cleft,cleftdia,cdown,cup,crightdia,cright|
