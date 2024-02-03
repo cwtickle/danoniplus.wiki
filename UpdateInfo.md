@@ -11,14 +11,16 @@
 - ウィンドウサイズ（高さ）とステップゾーン位置により基準速度を変更
 - Appearance設定で可視範囲を明記するよう変更
 - ウィンドウサイズ（高さ）を外部パラメータから変更できる機能を追加
+- keyGroupOrderをカスタムキー定義の1項目として追加
 
 ### 💡 Feature Updates
-- [**v35.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v35.0.0)
+- [v35.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v35.1.0) / [**v35.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v35.0.0)
 
 ### 📔 Documentation
 - [共通設定ファイル仕様](./dos_setting) ( [制作者クレジット・基本設定](./dos-s0001-makerInfo) )
-- 譜面ヘッダー仕様 ( [heightVariable](./dos-h0100-heightVariable) )
+- 譜面ヘッダー仕様 ( [heightVariable](./dos-h0100-heightVariable) / [keyGroupOrder](./dos-h0092-keyGroupOrder) )
 - [作品URLのクエリパラメーター仕様](./QueryParameter)
+- [キー数仕様](./keys)
 
 ## ⭐ v34 ([Changelog](./Changelog-v34))
 - 歌詞表示、背景・マスク・スタイルデータについてキー名・キーパターン毎に設定する機能を追加
