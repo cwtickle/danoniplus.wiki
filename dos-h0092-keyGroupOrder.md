@@ -46,6 +46,7 @@
 ### 関連項目
 - [キー数仕様](./keys)
 - [キー数変化 (keych_data)](./dos-e0006-keychData)
+- [キー変化作品の実装例](./tips-0009-key-types-change)
 
 ### 更新履歴
 
