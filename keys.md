@@ -263,7 +263,7 @@ Reverse::-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
 - 略記指定については、既存パターンからコピーする場合は`12_0`, `12_1`のように指定し、追加したパターンからコピーする場合は`12_(0)`, `12_(1)`のように括弧付きで指定します。  
 詳細は[既存キーのキーパターン上書き](./tips-0006-keypattern-update)をご覧ください。
 
-### その他の略記指定について (ver35.2.0以降)
+### その他の略記指定について (ver35.2.1以降)
 #### posX
 - `(開始数字)...(終了数字)`の記法で開始から終了までカウントアップした文字列を自動生成します。
 開始数字には小数を使うこともできます。
@@ -368,7 +368,7 @@ W,E,D3/D4,R,Space,U,I,D8/D9,O,S,D,F,V,B,N,J,K,L|
 
 |Version|変更内容|
 |----|----|
-|[v35.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v35.2.0)|・部分キーの定義を追加<br>・posX, colorX, shuffleX, stepRtnXの略記指定を追加|
+|[v35.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v35.2.1)|・部分キーの定義を追加<br>・posX, colorX, shuffleX, stepRtnXの略記指定を追加|
 |[v35.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v35.1.0)|・部分キーの表示順制御(keyGroupOrderX)を追加|
 |[v33.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.4.0)|・折り返し位置設定(divX), 表示位置設定(posX)について下段の相対位置表記での指定に対応|
 |[v32.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.0.0)|・キー割当設定(keyCtrlX)で定義できるcode略名を拡張<br>・同一パターン内の部分略記に対応<br>・拡張スクロール設定(scrollX)におけるリバースの略記指定(`-1`の代わりに`-`を使う)に対応<br>・blankX, scaleX, keyRetryX, keyTitleBackX, transKeyXの略記指定に対応|
