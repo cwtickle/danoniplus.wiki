@@ -263,6 +263,100 @@ Reverse::-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
 - 略記指定については、既存パターンからコピーする場合は`12_0`, `12_1`のように指定し、追加したパターンからコピーする場合は`12_(0)`, `12_(1)`のように括弧付きで指定します。  
 詳細は[既存キーのキーパターン上書き](./tips-0006-keypattern-update)をご覧ください。
 
+### その他の略記指定について (ver35.2.0以降)
+#### posX
+`(開始数字)...(終了数字)`の記法で開始から終了までカウントアップした文字列を自動生成します。
+開始数字には小数を使うこともできます。
+また、`(開始数字)...(+加算数)`の記法で開始から加算数を加えた分までカウントアップした文字列を自動生成します。
+```
+|pos9j=0...4,6...9| <-> |pos9j=0,1,2,3,4,6,7,8,9| 
+
+|pos20=0...3,5...+3,10...+11$|
+<->
+|pos20=0...3,5...8,10...21$|
+<->
+|pos20=0,1,2,3,5,6,7,8,10,11,12,13,14,15,16,17,18,19,20,21$|
+<->
+|pos20=0,1,2,3,5,6,7,8,10,11,12,13,14,15,16,17,18,19,20,21$0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19|
+```
+
+#### colorX, shuffleX, stepRtnX
+`(対象)@:(繰り返し数)`の記法で対象文字を繰り返し表示することができます。
+また、`(対象1!対象2!対象3)@:(繰り返し数)`で対象1～3を繰り返すこともできます。
+```
+|color20=4@:4,3@:4,4@:4,8_2_0$20_0|
+-> |color20=4,4,4,4,3,3,3,3,4,4,4,4,8_2_0$20_0|
+-> |color20=4,4,4,4,3,3,3,3,4,4,4,4,2,0,1,0,1,0,1,0$20_0|
+-> |color20=4,4,4,4,3,3,3,3,4,4,4,4,2,0,1,0,1,0,1,0$4,4,4,4,3,3,3,3,4,4,4,4,2,0,1,0,1,0,1,0|
+
+|stepRtnXX=onigiri@3|
+-> |stepRtnXX=onigiri,onigiri,onigiri|
+
+|stepRtnXX=0!-90!90!180@:3|
+-> |stepRtnXX=0,-90,90,180,0,-90,90,180,0,-90,90,180|
+```
+
+#### 部分キー定義
+- 通常のキー定義とは別に、カスタムキー定義用の部分キー定義があります。  
+これを使うことで、簡潔に記載が可能です。
+```javascript
+g_keyObj = {
+
+    // 頻度の高い譜面データ名パターン
+    // 後で chara4A, chara4A_a, chara4A_b, ... に変換する
+    ptchara4A: [`left`, `down`, `up`, `right`],
+    ptchara3S: [`left`, `leftdia`, `down`],
+    ptchara3J: [`up`, `rightdia`, `right`],
+    ptchara7: [`left`, `leftdia`, `down`, `space`, `up`, `rightdia`, `right`],
+
+    // 頻度の高い部分ShapeGroupの定義
+    stepRtn4A: [0, -90, 90, 180],
+    stepRtn3S: [0, -45, -90],
+    stepRtn3J: [90, 135, 180],
+    stepRtn3Z: [`giko`, `onigiri`, `iyo`],
+
+    // 頻度の高い部分キーコンフィグの定義
+    keyCtrl4A: [[`Left`], [`Down`], [`Up`], [`Right`]],
+    keyCtrl4S: [[`S`], [`D`], [`E`, `R`], [`F`]],
+    keyCtrl4J: [[`J`], [`K`], [`I`, `O`], [`L`]],
+    keyCtrl4W: [[`W`], [`E`], [`D3`, `D4`], [`R`]],
+    keyCtrl4U: [[`U`], [`I`], [`D8`, `D9`], [`O`]],
+    keyCtrl3S: [[`S`], [`D`], [`F`]],
+    keyCtrl3J: [[`J`], [`K`], [`L`]],
+    keyCtrl3W: [[`W`], [`E`], [`R`]],
+    keyCtrl3Z: [[`Z`], [`X`], [`C`]],
+};
+```
+- 利用例
+```
+|keyCtrl9A=4S,Space,4J|     // S, D, E/R, F, Space, J, K, I/O, L と同じ
+|chara9A=4A,space,4A_s|     // left, down, up, right, space, sleft, sdown, sup, sright と同じ
+|stepRtn9A=4A,onigiri,4A|   // 0, -90, 90, 180, onigiri, 0, -90, 90, 180 と同じ
+
+|keyCtrl18=
+4W,Space,4A,3S,3Z,3J
+4W,Space,4A,3S,V,B,N,3J
+4W,Space,4U,3S,3Z,3J
+4W,Space,4U,3S,V,B,N,3J
+|
+|chara18=4A_s,space,4A_a,3S,gor,oni,iyo,3J$18_0$18_0$18_0|
+|stepRtn18=9A_0,3S,3Z,3J$18_0$18_0$18_0|
+
+->
+|keyCtrl18=
+W,E,D3/D4,R,Space,Left,Down,Up,Right,S,D,F,Z,X,C,J,K,L
+W,E,D3/D4,R,Space,Left,Down,Up,Right,S,D,F,V,B,N,J,K,L
+W,E,D3/D4,R,Space,U,I,D8/D9,O,S,D,F,Z,X,C,J,K,L
+W,E,D3/D4,R,Space,U,I,D8/D9,O,S,D,F,V,B,N,J,K,L|
+|chara18=sleft,sdown,sup,sright,space,aleft,adown,aup,aright,left,leftdia,down,gor,oni,iyo,up,rightdia,right$18_0$18_0$18_0|
+|stepRtn18=9A_0,0,-45,-90,giko,onigiri,iyo,90,135,180$18_0$18_0$18_0|
+```
+
+- `sleft, sleftdia, sdown, sspace, sup, srightdia, sright` を指定したいとき
+⇒ `|charaX=7_s|` と指定
+- `tleft, tleftdia, tdown, tup, trightdia, tright` を指定したいとき
+⇒ `|charaX=3S_t,3J_t|`と指定
+
 ## 関連項目
 - [KeyCtrl属性で使用するキーコード](./KeyCtrlCodeList)
 - [カスタムキーテンプレート](./tips-0004-extrakeys)
@@ -274,6 +368,7 @@ Reverse::-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
 
 |Version|変更内容|
 |----|----|
+|[v35.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v35.2.0)|・部分キーの定義を追加<br>・posX, colorX, shuffleX, stepRtnXの略記指定を追加|
 |[v35.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v35.1.0)|・部分キーの表示順制御(keyGroupOrderX)を追加|
 |[v33.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.4.0)|・折り返し位置設定(divX), 表示位置設定(posX)について下段の相対位置表記での指定に対応|
 |[v32.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.0.0)|・キー割当設定(keyCtrlX)で定義できるcode略名を拡張<br>・同一パターン内の部分略記に対応<br>・拡張スクロール設定(scrollX)におけるリバースの略記指定(`-1`の代わりに`-`を使う)に対応<br>・blankX, scaleX, keyRetryX, keyTitleBackX, transKeyXの略記指定に対応|
