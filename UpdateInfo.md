@@ -12,9 +12,11 @@
 - Appearance設定で可視範囲を明記するよう変更
 - ウィンドウサイズ（高さ）を外部パラメータから変更できる機能を追加
 - keyGroupOrderをカスタムキー定義の1項目として追加
+- カスタムキー用に一部の部分キー定義を標準実装
+- カスタムキーの略記指定パターンを追加
 
 ### 💡 Feature Updates
-- [v35.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v35.1.0) / [**v35.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v35.0.0)
+- [**v35.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v35.2.0) / [v35.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v35.1.0) / [**v35.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v35.0.0)
 
 ### 📔 Documentation
 - [ID一覧](./IdReferenceIndex)
