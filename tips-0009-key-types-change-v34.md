@@ -1,4 +1,4 @@
-**[English](https://github.com/cwtickle/danoniplus-docs/wiki/tips-0009-key-types-change) | Japanese** 
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/tips-0009-key-types-change-v34) | Japanese** 
 
 [← Tips Indexに戻る](tips-index)
 # キー変化作品の実装例 (v35.1.0以前)
