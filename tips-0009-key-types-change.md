@@ -4,6 +4,7 @@
 # キー変化作品の実装例
 - ver30より、キー変化作品がcustomJsを使わなくても作成できるようになりました。  
 ただ、実際に作る場合にカスタムキー定義などの前提知識が必要となるため、実際の例を元にtipsとしてまとめました。
+- ver35.1.0以前については[こちら](./tips-0009-key-types-change-v34)をご覧ください。
 
 ## カスタムキー定義
 - 部分キーを重ねるように定義します。  
@@ -16,7 +17,7 @@
 
 ```
 |minWidth11D=650| // このキー数で要求する最小横幅(px単位)
-|pos11D=1.5,2.5,3.5,4.5,3.5,4.5,5.5,6.5,9,10,11,12,13,14,15,0,1,2,3,4,5,6,7,8|
+|pos11D=1.5...4.5,3.5...6.5,9...15,0...8|
 |keyGroup11D=11L,11L,11L,11L,11,11,11,11,11/11L,11/11L,11/11L,11/11L,11/11L,11/11L,11/11L,9C,9C,9C,9C,9C,9C,9C,9C,9C|
 |div11D=9,16|
 ```
@@ -25,10 +26,14 @@
 ```
 // 表示順の都合で、11Lkey(上段)→11key(上段)→7key(下段)→9Ckey(上段)の順に指定しています
 |color11D=3,3,3,3,4,4,4,4,0,1,0,2,0,1,0,3,3,3,3,2,4,4,4,4|
-|chara11D=sleft,sdown,sup,sright,tleft,tdown,tup,tright,left,leftdia,down,space,up,rightdia,right,aleft,adown,aup,aright,aspace,bleft,bdown,bup,bright|
-|stepRtn11D=0,-90,90,180,0,-90,90,180,0,-45,-90,onigiri,90,135,180,0,-90,90,180,onigiri,0,-90,90,180|
-|keyCtrl11D=W,E,D3/D4,R,Left,Down,Up,Right,S,D,F,Space,J,K,L,W,E,D3/D4,R,Space,Left,Down,Up,Right|
+|chara11D=4A_s,4A_t,7,4A_a,aspace,4A_b|
+|stepRtn11D=4A,4A,0,-45,-90,onigiri,90,135,180,4A,onigiri,4A|
+|keyCtrl11D=4W,4A,S,D,F,Space,J,K,L,4W,Space,4A|
 ```
+- |charaXX=4A_s| -> sleft, sdown, sup, sright / |charaXX=4A_t| -> tleft, tdown, tup, tright
+- |charaXX=7| -> left, leftdia, down, space, up, rightdia, right
+- |stepRtnXX=4A| -> 0, -90, 90, 180
+- |keyCtrlXX=4A| -> Left, Down, Up, Right / |keyCtrlXX=4W| -> W, E, 3/4, R
 
 ## キー変化データの入れ込み
 - キー変化するタイミングを譜面から読み取り、設定していきます。
