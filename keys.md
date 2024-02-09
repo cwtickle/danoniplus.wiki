@@ -357,6 +357,16 @@ W,E,D3/D4,R,Space,U,I,D8/D9,O,S,D,F,V,B,N,J,K,L|
 - `tleft, tleftdia, tdown, tup, trightdia, tright` を指定したいとき
 ⇒ `|charaX=3S_t,3J_t|`と指定
 
+### カスタムキー定義における禁則文字について
+- 略記指定を実装している関係で、一部定義できない設定が存在します。  
+これらを名称として利用すると、別の意味となってしまうため使用しないでください。
+
+#### charaX, stepRtnX
+- 4A, 3S, 3J, 7, 4A_x, 3S_x, 3J_x, 7_x  
+※ _x は_a, _b, ... _z を表す
+- (キー数)_(パターン番号)  
+※ 例: 5_0, 5_1, 7_0, 7i_0, ..., 23_0
+
 ## 関連項目
 - [KeyCtrl属性で使用するキーコード](./KeyCtrlCodeList)
 - [カスタムキーテンプレート](./tips-0004-extrakeys)
