@@ -1,5 +1,8 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/Changelog-v31) | Japanese** 
 
+[^ Back to All Version List (Security Policy)](https://github.com/cwtickle/danoniplus/security/policy)  
+[^ Back to Update Info](./UpdateInfo#-v31-changelog)
+
 [**<- v32**](Changelog-v32) | **v31** | [**v30 ->**](Changelog-v30)  
 (**🔖 [17 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av31)** )
 

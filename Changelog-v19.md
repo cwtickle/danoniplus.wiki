@@ -1,5 +1,8 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/Changelog-v19) | Japanese** 
 
+[^ Back to All Version List (Security Policy)](https://github.com/cwtickle/danoniplus/security/policy)  
+[^ Back to Update Info](./UpdateInfo#-v19-changelog)
+
 [**<- v20**](Changelog-v20) | **v19** | [**v18** ->](Changelog-v18)  
 (**🔖 [22 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av19)** )
 
