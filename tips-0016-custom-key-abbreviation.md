@@ -6,7 +6,8 @@
 
 ## 1. 他のパターンを引用
 ### 1-1. `(キー数)_(パターン番号-1)`
-- 使用できるカスタム定義変数: **keyNameX, minWidthX, appendX を除く全て**
+#### 使用できるカスタム定義変数
+- **keyNameX, minWidthX, appendX を除く全て**
 
 #### 利用例1: 同じキーのパターンを丸ごと引用
 - キーコンフィグのみが変更されているパターン違いでは、ほとんどの設定が同じことが多いです。
@@ -28,7 +29,8 @@
 </pre>
 
 ### 1-2. `(キー数)_(パターン番号-1)_(グループ番号-1)`
-- 使用できるカスタム定義変数: **colorX, shuffleX, stepRtnX**
+#### 使用できるカスタム定義変数
+- **colorX, shuffleX, stepRtnX**
 
 #### 利用例
 - **colorX, shuffleX, stepRtnX**は複数のグループを保持しているため、明示的にグループ1の設定を引用したい場合にこの指定をします。
@@ -38,7 +40,8 @@
 </pre>
 
 ### 1-3. `(部分キー名)_(接頭辞)`
-- 使用できるカスタム定義変数: **keyCtrlX, charaX, stepRtnX**
+#### 使用できるカスタム定義変数
+- **keyCtrlX, charaX, stepRtnX**
 
 #### 利用例1
 - charaXに限り、接頭辞を`(部分キー名)_(接頭辞)`の形式で指定できます。
@@ -61,7 +64,8 @@
 </pre>
 
 ## 2. `-1`から`-` への省略
-- 使用できるカスタム定義変数: **scrollX**
+#### 使用できるカスタム定義変数
+- **scrollX**
 
 #### 利用例
 <pre>
@@ -72,7 +76,8 @@
 ## 3. `(開始数字)...(終了数字)`
 
 ### 3-1. `(開始数字)...(終了数字)`
-- 使用できるカスタム定義変数: **keyCtrlX, charaX, colorX, stepRtnX, posX, shuffleX, keyGroupX, keyGroupOrderX, scrollX, assistX**
+#### 使用できるカスタム定義変数
+- **keyCtrlX, colorX, stepRtnX, posX, shuffleX, keyGroupOrderX**
 
 #### 利用例
 <pre>
@@ -81,7 +86,8 @@
 </pre>
 
 ### 3-2. `(開始数字)...(+加算数)`
-- 使用できるカスタム定義変数: **keyCtrlX, charaX, colorX, stepRtnX, posX, shuffleX, keyGroupX, keyGroupOrderX, scrollX, assistX**
+#### 使用できるカスタム定義変数
+- **keyCtrlX, colorX, stepRtnX, posX, shuffleX, keyGroupOrderX**
 
 #### 利用例
 <pre>
@@ -93,7 +99,8 @@
 ## 4. `(対象)@:(繰り返し数)`
 
 ### 4-1. `(対象)@:(繰り返し数)`
-- 使用できるカスタム定義変数: **keyCtrlX, charaX, colorX, stepRtnX, posX, shuffleX, keyGroupX, keyGroupOrderX, scrollX, assistX**
+#### 使用できるカスタム定義変数
+- **keyCtrlX, charaX, colorX, stepRtnX, posX, shuffleX, keyGroupX, keyGroupOrderX, scrollX, assistX**
 
 #### 利用例1
 - 同じ設定を9回ずつ繰り返す例です。
@@ -103,7 +110,8 @@
 </pre>
 
 ### 4-2. `(対象1!対象2!...!対象N)@:(繰り返し数)`
-- 使用できるカスタム定義変数: **keyCtrlX, charaX, colorX, stepRtnX, posX, shuffleX, keyGroupX, keyGroupOrderX, scrollX, assistX**
+#### 使用できるカスタム定義変数
+- **keyCtrlX, charaX, colorX, stepRtnX, posX, shuffleX, keyGroupX, keyGroupOrderX, scrollX, assistX**
 
 #### 利用例1
 - "0,-90,90,180"の組を3回繰り返すような場合、下記のように書けます。
