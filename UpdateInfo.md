@@ -14,9 +14,10 @@
 - keyGroupOrderをカスタムキー定義の1項目として追加
 - カスタムキー用に一部の部分キー定義を標準実装
 - カスタムキーの略記指定パターンを追加
+- カスタムキーの略記指定の組み合わせに対応
 
 ### 💡 Feature Updates
-- [**v35.2.1**](https://github.com/cwtickle/danoniplus/releases/tag/v35.2.1) / [v35.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v35.1.0) / [**v35.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v35.0.0)
+- [**v35.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v35.3.0) / [**v35.2.1**](https://github.com/cwtickle/danoniplus/releases/tag/v35.2.1) / [v35.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v35.1.0) / [**v35.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v35.0.0)
 
 ### 📔 Documentation
 - [ID一覧](./IdReferenceIndex)
