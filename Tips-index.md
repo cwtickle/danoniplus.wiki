@@ -15,6 +15,7 @@
 - [既存キーのキーパターン上書き](tips-0006-keypattern-update) [:pencil:](tips-0006-keypattern-update/_edit)
 - [キー変化作品の実装例](tips-0009-key-types-change) [:pencil:](tips-0009-key-types-change/_edit)
 - [カスタムキーで独自のReverseを設定](tips-0011-original-reverse) [:pencil:](tips-0011-original-reverse/_edit)
+- [カスタムキーの省略形記法](tips-0016-custom-key-abbreviation) [:pencil:](tips-0016-custom-key-abbreviation/_edit)
 
 ## Webアップロード
 - [作品ページを任意の場所に配置](tips-0007-works-folder) [:pencil:](tips-0007-works-folder/_edit)
