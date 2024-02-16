@@ -2,7 +2,7 @@
 
 [← Tips Indexに戻る](./tips-index)
 # カスタムキーの省略形記法
-- カスタムキー定義では正確に定義すれば正しく反映されますが、何度も同じ定義を書かなくて済むように省略形記法が用意されています。
+- カスタムキー定義では正確に定義すれば正しく反映されますが、何度も同じ定義を書かなくて済むように省略形記法があります。
 
 ## 1. 他のパターンを引用
 ### 1-1. `(キー数)_(パターン番号-1)`
@@ -30,7 +30,7 @@
 
 ### 1-2. `(キー数)_(パターン番号-1)_(グループ番号-1)`
 #### 使用できるカスタム定義変数
-- **colorX, shuffleX, stepRtnX**
+- colorX, shuffleX, stepRtnX
 
 #### 利用例
 - **colorX, shuffleX, stepRtnX**は複数のグループを保持しているため、明示的にグループ1の設定を引用したい場合にこの指定をします。
@@ -41,7 +41,7 @@
 
 ### 1-3. `(部分キー名)_(接頭辞)`
 #### 使用できるカスタム定義変数
-- **keyCtrlX, charaX, stepRtnX**
+- keyCtrlX, charaX, stepRtnX
 
 #### 利用例1
 - charaXに限り、接頭辞を`(部分キー名)_(接頭辞)`の形式で指定できます。
@@ -65,7 +65,7 @@
 
 ## 2. `-1`から`-` への省略
 #### 使用できるカスタム定義変数
-- **scrollX**
+- scrollX
 
 #### 利用例
 <pre>
@@ -77,7 +77,7 @@
 
 ### 3-1. `(開始数字)...(終了数字)`
 #### 使用できるカスタム定義変数
-- **keyCtrlX, colorX, stepRtnX, posX, shuffleX, keyGroupOrderX**
+- keyCtrlX, colorX, stepRtnX, posX, shuffleX, keyGroupOrderX
 
 #### 利用例
 <pre>
@@ -87,7 +87,7 @@
 
 ### 3-2. `(開始数字)...(+加算数)`
 #### 使用できるカスタム定義変数
-- **keyCtrlX, colorX, stepRtnX, posX, shuffleX, keyGroupOrderX**
+- keyCtrlX, colorX, stepRtnX, posX, shuffleX, keyGroupOrderX
 
 #### 利用例
 <pre>
@@ -97,10 +97,12 @@
 </pre>
 
 ## 4. `(対象)@:(繰り返し数)`
+- カンマ区切りで同じ指定を繰り返す場合に使用できます。
+キーパターンを跨いだ繰り返し($区切り)には使えません。
 
 ### 4-1. `(対象)@:(繰り返し数)`
 #### 使用できるカスタム定義変数
-- **keyCtrlX, charaX, colorX, stepRtnX, posX, shuffleX, keyGroupX, keyGroupOrderX, scrollX, assistX**
+- keyCtrlX, charaX, colorX, stepRtnX, posX, shuffleX, keyGroupX, keyGroupOrderX, scrollX, assistX
 
 #### 利用例1
 - 同じ設定を9回ずつ繰り返す例です。
@@ -109,9 +111,17 @@
 -> |scroll18=Flat::1<b>@:9</b>,-<b>@:9</b>|
 </pre>
 
+#### 利用例2
+- 同じ設定を6回もしくは3回繰り返す例です。keyGroupXとkeyCtrlXは設定上少し特殊で、スラッシュを含む部分が1セットとなります。
+<pre>
+|keyGroup25=0/1,0/1,0/1,0/1,0/1,0/1,0/2,0/2,0/2,0/2,0/2,0/2,0/3,0/3,0/3,0/1/2/3/4,0/3,0/3,0/3,0/4,0/4,0/4,0/4,0/4,0/4|
+-> |keyGroup25=0/1<b>@:6</b>,0/2<b>@:6</b>,0/3<b>@:3</b>,0/1/2/3/4,0/3<b>@:3</b>,0/4<b>@:6</b>|
+|
+</pre>
+
 ### 4-2. `(対象1!対象2!...!対象N)@:(繰り返し数)`
 #### 使用できるカスタム定義変数
-- **keyCtrlX, charaX, colorX, stepRtnX, posX, shuffleX, keyGroupX, keyGroupOrderX, scrollX, assistX**
+- keyCtrlX, charaX, colorX, stepRtnX, posX, shuffleX, keyGroupX, keyGroupOrderX, scrollX, assistX
 
 #### 利用例1
 - "0,-90,90,180"の組を3回繰り返すような場合、下記のように書けます。
