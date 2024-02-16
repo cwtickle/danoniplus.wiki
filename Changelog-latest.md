@@ -12,8 +12,8 @@
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v35.2.1/danoni_main.js)|**v35.2.1**|
-|/js/lib|danoni_constants.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v35.2.1/danoni_constants.js)|**v35.2.1**|
+|/js|danoni_main.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v35.3.0/danoni_main.js)|**v35.3.0**|
+|/js/lib|danoni_constants.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v35.2.1/danoni_constants.js)|[v35.2.1](./Changelog-latest#v3521-2024-02-08)|
 
 <details>
 <summary>Changed file list before v34</summary>
@@ -29,6 +29,15 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v35.3.0 ([2024-02-16](https://github.com/cwtickle/danoniplus/releases/tag/v35.3.0))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v35.3.0/total)](https://github.com/cwtickle/danoniplus/archive/v35.3.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.3.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.3.0...master#files_bucket)
+- ⭐ カスタムキーの略記指定の組み合わせに対応 ( PR [#1618](https://github.com/cwtickle/danoniplus/pull/1618) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v35.3.0)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v35.2.1...v35.3.0#files_bucket)
+/ ▶️ [**Preview**](https://danonicw.skr.jp/?v=v35.3.0)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v35.3.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v35.3.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v35.3.0/js/danoni_main.js)
 
 ## v35.2.1 ([2024-02-08](https://github.com/cwtickle/danoniplus/releases/tag/v35.2.1))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v35.2.1/total)](https://github.com/cwtickle/danoniplus/archive/v35.2.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.2.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.2.1...master#files_bucket)
