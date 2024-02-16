@@ -74,10 +74,12 @@
 </pre>
 
 ## 3. `(開始数字)...(終了数字)`
+- 開始の数字と最後の数字を元に数字列を作成します。開始の数字には小数も使用できます。
+- ほぼpos用の機能ですが、他の一部設定でも一応使うことができます。
 
 ### 3-1. `(開始数字)...(終了数字)`
 #### 使用できるカスタム定義変数
-- keyCtrlX, colorX, stepRtnX, posX, shuffleX, keyGroupOrderX
+- keyCtrlX, colorX, posX, shuffleX, keyGroupOrderX
 
 #### 利用例
 <pre>
@@ -87,13 +89,13 @@
 
 ### 3-2. `(開始数字)...(+加算数)`
 #### 使用できるカスタム定義変数
-- keyCtrlX, colorX, stepRtnX, posX, shuffleX, keyGroupOrderX
+- keyCtrlX, colorX, posX, shuffleX, keyGroupOrderX
 
 #### 利用例
 <pre>
 |pos20=0,1,2,3,5,6,7,8,10,11,12,13,14,15,16,17,18,19,20,21|
 -> |pos20=0...3,5...8,10...13,14...21</b>|
--> |pos20=0...3,5...8,10...13,<b>b0...+11</b>|
+-> |pos20=0...</b>+3</b>,5...<b>+3<b>,10...<b>+3</b>,b0...<b>+11</b>|
 </pre>
 
 ## 4. `(対象)@:(繰り返し数)`
