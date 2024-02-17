@@ -112,6 +112,16 @@
 
 |設定名|略名|実際の展開名|
 |----|----|----|
+|keyCtrlX|4A|Left,Down,Up,Right|
+|keyCtrlX|4S|S,D,E/R,F|
+|keyCtrlX|4J|J,K,I/O,L|
+|keyCtrlX|4W|W,E,Digit3/Digit4,R|
+|keyCtrlX|4U|U,I,Digit8/Digit9,O|
+|keyCtrlX|4W|W,E,Digit3/Digit4,R|
+|keyCtrlX|3S|S,D,F|
+|keyCtrlX|3J|J,K,L|
+|keyCtrlX|3W|W,E,R|
+|keyCtrlX|3Z|Z,X,C|
 |charaX|4A|left,down,up,right|
 |charaX|4A_x|xleft,xdown,xup,xright　※x: a~z|
 |charaX|3S|left,leftdia,down|
@@ -124,16 +134,6 @@
 |stepRtnX|3S|0,-45,-90|
 |stepRtnX|3J|90,135,180|
 |stepRtnX|3Z|giko,onigiri,iyo|
-|keyCtrlX|4A|Left,Down,Up,Right|
-|keyCtrlX|4S|S,D,E/R,F|
-|keyCtrlX|4J|J,K,I/O,L|
-|keyCtrlX|4W|W,E,Digit3/Digit4,R|
-|keyCtrlX|4U|U,I,Digit8/Digit9,O|
-|keyCtrlX|4W|W,E,Digit3/Digit4,R|
-|keyCtrlX|3S|S,D,F|
-|keyCtrlX|3J|J,K,L|
-|keyCtrlX|3W|W,E,R|
-|keyCtrlX|3Z|Z,X,C|
 
 #### 利用例1
 - charaXに限り、接頭辞を`(部分キー名)_(接頭辞)`の形式で指定できます。
