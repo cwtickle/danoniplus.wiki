@@ -25,6 +25,7 @@
 - 譜面ヘッダー仕様 ( [heightVariable](./dos-h0100-heightVariable) / [keyGroupOrder](./dos-h0092-keyGroupOrder) )
 - [キー数仕様](./keys)
 - [作品URLのクエリパラメーター仕様](./QueryParameter)
+- [カスタムキーの省略形記法](./tips-0016-custom-key-abbreviation)
 
 ## ⭐ v34 ([Changelog](./Changelog-v34))
 - 歌詞表示、背景・マスク・スタイルデータについてキー名・キーパターン毎に設定する機能を追加
