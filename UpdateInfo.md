@@ -15,12 +15,17 @@
 - カスタムキー用に一部の部分キー定義を標準実装
 - カスタムキーの略記指定パターンを追加
 - カスタムキーの略記指定の組み合わせに対応
+- カスタムキー定義に強制的にステップゾーンをFlat化する設定を追加
+- Displayオプションの「StepZone」に「FlatBar」設定を追加
+- 上下両方にステップゾーンがある場合、両方に「Flat」の線が出るように変更
+- 拡張スクロール名の末尾が「Flat」なら、自動でステップゾーンをFlat化するよう変更
 
 ### 💡 Feature Updates
-- [**v35.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v35.3.0) / [**v35.2.1**](https://github.com/cwtickle/danoniplus/releases/tag/v35.2.1) / [v35.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v35.1.0) / [**v35.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v35.0.0)
+- [**v35.4.0**](https://github.com/cwtickle/danoniplus/releases/tag/v35.4.0) / [**v35.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v35.3.0) / [**v35.2.1**](https://github.com/cwtickle/danoniplus/releases/tag/v35.2.1) / [v35.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v35.1.0) / [**v35.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v35.0.0)
 
 ### 📔 Documentation
 - [ID一覧](./IdReferenceIndex)
+- [ゲーム内で使用できるショートカット](./Shortcut)
 - [共通設定ファイル仕様](./dos_setting) ( [制作者クレジット・基本設定](./dos-s0001-makerInfo) )
 - 譜面ヘッダー仕様 ( [heightVariable](./dos-h0100-heightVariable) / [keyGroupOrder](./dos-h0092-keyGroupOrder) )
 - [キー数仕様](./keys)
