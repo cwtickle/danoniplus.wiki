@@ -3,7 +3,7 @@
 | [< 実行時エラー一覧](./ErrorList) || **ID一覧** | [オブジェクト一覧 >](./ObjectReferenceIndex) |
 
 # IDリファレンス
-- Base Version: [**v35.0.0**](./Changelog-latest#3500-2024-01-28)
+- Base Version: [**v35.4.1**](./Changelog-latest#3541-2024-02-23)
 
 ## タイトル画面
 <img src="./wiki/id01_title.png" width="100%">
@@ -199,7 +199,7 @@
   - scSave
 
 ## Display画面
-<img src="./wiki/id03_settings01.png" width="100%">  
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/f98c6277-65c0-459e-979d-730a53e67953" width="70%">
 
 - divBack
 - lblTitle
@@ -230,6 +230,7 @@
   - displaySprite
     - lnkstepZone [[lbl.d_StepZone](obj-v0015-g_lblNameObj#設定画面display画面)]
       - scstepZone
+    - lnkstepZoneR
     - lnkjudgment [[lbl.d_Judgment](obj-v0015-g_lblNameObj#設定画面display画面)]
       - scjudgment
     - lnkfastSlow [[lbl.d_FastSlow](obj-v0015-g_lblNameObj#設定画面display画面)]
