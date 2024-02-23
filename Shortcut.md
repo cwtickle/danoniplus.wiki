@@ -91,7 +91,7 @@
 |<kbd>Tab</kbd>|設定画面（Display）へ<br>Go to display setting screen|
 
 ## Display Settings / 画面の見え方
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/c78695b5-c646-4aee-b1b0-8b5d9c404be6" width="70%">
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/ba7e292a-f6c2-4326-b0a9-3af45ad585b3" width="70%">
 
 |対応キー|操作|
 |----|----|
