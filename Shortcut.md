@@ -96,18 +96,31 @@
 |対応キー|操作|
 |----|----|
 |<kbd>1</kbd> or <kbd>Num1</kbd>|Display - StepZone|
+|<kbd>Shift</kbd>+<kbd>1</kbd> or <kbd>Num1</kbd>|Display - StepZone (拡張設定用)|
 |<kbd>2</kbd> or <kbd>Num2</kbd>|Display - Judgment|
+|<kbd>Shift</kbd>+<kbd>2</kbd> or <kbd>Num2</kbd>|Display - Judgment (拡張設定用)|
 |<kbd>3</kbd> or <kbd>Num3</kbd>|Display - FastSlow|
+|<kbd>Shift</kbd>+<kbd>3</kbd> or <kbd>Num3</kbd>|Display - FastSlow (拡張設定用)|
 |<kbd>4</kbd> or <kbd>Num4</kbd>|Display - LifeGauge|
+|<kbd>Shift</kbd>+<kbd>4</kbd> or <kbd>Num4</kbd>|Display - LifeGauge (拡張設定用)|
 |<kbd>5</kbd> or <kbd>Num5</kbd>|Display - Score|
+|<kbd>Shift</kbd>+<kbd>5</kbd> or <kbd>Num5</kbd>|Display - Score (拡張設定用)|
 |<kbd>6</kbd> or <kbd>Num6</kbd>|Display - MusicInfo|
+|<kbd>Shift</kbd>+<kbd>6</kbd> or <kbd>Num6</kbd>|Display - MusicInfo (拡張設定用)|
 |<kbd>7</kbd> or <kbd>Num7</kbd>|Display - FilterLine|
-|<kbd>8</kbd> or <kbd>Num8</kbd>|Display - Speed|
+|<kbd>Shift</kbd>+<kbd>7</kbd> or <kbd>Num7</kbd>|Display - FilterLine (拡張設定用)|
+|<kbd>8</kbd> or <kbd>Num8</kbd>|Display - Velocity|
+|<kbd>Shift</kbd>+<kbd>8</kbd> or <kbd>Num8</kbd>|Display - Velocity (拡張設定用)|
 |<kbd>9</kbd> or <kbd>Num9</kbd>|Display - Color|
+|<kbd>Shift</kbd>+<kbd>9</kbd> or <kbd>Num9</kbd>|Display - Color (拡張設定用)|
 |<kbd>0</kbd> or <kbd>Num0</kbd>|Display - Lyrics|
+|<kbd>Shift</kbd>+<kbd>0</kbd> or <kbd>Num0</kbd>|Display - Lyrics (拡張設定用)|
 |<kbd>+</kbd> or <kbd>Num+</kbd>|Display - Background|
+|<kbd>Shift</kbd>+<kbd>+</kbd> or <kbd>Num+</kbd>|Display - Background (拡張設定用)|
 |<kbd>-</kbd> or <kbd>Num-</kbd>|Display - ArrowEffect|
+|<kbd>Shift</kbd>+<kbd>-</kbd> or <kbd>Num-</kbd>|Display - ArrowEffect (拡張設定用)|
 |<kbd>/</kbd> or <kbd>Num/</kbd>|Display - Special|
+|<kbd>Shift</kbd>+<kbd>/</kbd> or <kbd>Num/</kbd>|Display - Special (拡張設定用)|
 |<kbd>A</kbd>|Appearance (右回り / Next item)|
 |<kbd>Shift</kbd>+<kbd>A</kbd>|Appearance (左回り / Previous item)|
 |<kbd>O</kbd>|Opacity (右回り / Next item)|
@@ -175,6 +188,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v35.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v35.4.0)|・Display設定の拡張用ショートカットを追加|
 |[v34.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v34.6.0)|・デフォルトのリザルトデータコピー用のショートカットを追加|
 |[v33.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.5.0)|・SNS投稿用の画像を表示する機能を実装|
 |[v33.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.4.0)|・プレイ画面のショートカットキーが通常と異なる場合に、プレイ画面右下に表示するよう変更|
