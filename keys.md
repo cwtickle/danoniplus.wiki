@@ -32,6 +32,7 @@ pos<b>11</b>_<b>0</b>
 |keyGroupX_Y|部分キーの割当先指定|矢印毎に部分キー（キーグループ）をどのように割り当てるかを指定。デフォルトはすべて0(同一グループ)。|
 |keyGroupOrderX_Y|部分キーグループの表示順制御|keyGroupXで定義したキーグループをキーコンフィグ側でどう表示するかを指定。デフォルトはすべて表示。|
 |transKeyX_Y|別キーモードの設定|指定されたキーパターンが別キーのものである場合にそのキーの名前を指定。<u>同一キーの場合は指定しない。</u><br>指定した場合、結果画面にてここで指定したキーが補足情報として表示される。<br>また、別キーモードでプレイ中はハイスコアやキーコンフィグ等の保存対象外となる。|
+|flatModeX_Y|フラットモード|`true`にするとステップゾーンを常時Flat化します。<br>デフォルトは`false`(Flat化しない)。|
 |keyRetryX_Y|リトライキー|プレイ中ショートカットで、リトライが行えるキーのキーコードを指定。<br>デフォルトは8(BackSpace)。|
 |keyTitleBackX_Y|タイトルバックキー|プレイ中ショートカットで、タイトルバックが行えるキーのキーコードを指定。<br>デフォルトは46(Delete)。|
 
@@ -97,8 +98,8 @@ pos<b>11</b>_<b>0</b>
 - カスタムキーの場合には通常使用しません。
 - 下記の「既存キーのパターン追加設定について」もご覧ください。
 
-### colorX, charaX, stepRtnX, keyCtrlX, blankX, shuffleX, keyGroupX, keyGroupOrderX
-- それぞれ、colorX_Y, charaX_Y, stepRtnX_Y, keyCtrlX_Y, blankX_Y, shuffleX_Y, keyGroupX_Y, keyGroupOrderX_Yに相当します。キーパターンが複数ある場合は"$"で区切ります。  
+### colorX, charaX, stepRtnX, keyCtrlX, blankX, shuffleX, keyGroupX, keyGroupOrderX, flatModeX
+- それぞれ、colorX_Y, charaX_Y, stepRtnX_Y, keyCtrlX_Y, blankX_Y, shuffleX_Y, keyGroupX_Y, keyGroupOrderX_Y, flatModeX_Yに相当します。キーパターンが複数ある場合は"$"で区切ります。  
 - keyCtrlの場合、代替キー指定はスラッシュ(/)で区切ります。  
 - keyGroupの場合、複数の部分キーに属させたい場合はスラッシュ(/)で区切ります。  
 - keyGroupで指定した部分キー（キーグループ）で使用した名前はキー変化時のキーグループ名として使用することができます。
@@ -380,7 +381,7 @@ W,E,D3/D4,R,Space,U,I,D8/D9,O,S,D,F,V,B,N,J,K,L|
 
 |Version|変更内容|
 |----|----|
-|[v35.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v35.4.0)|・charaXの略記拡張設定仕様を一部変更|
+|[v35.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v35.4.0)|・ステップゾーンを強制Flat化する設定(flatModeX)を追加<br>・charaXの略記拡張設定仕様を一部変更|
 |[v35.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v35.3.0)|・posX, colorX, shuffleX, stepRtnXの略記指定を他の設定にも拡張|
 |[v35.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v35.2.1)|・部分キーの定義を追加<br>・posX, colorX, shuffleX, stepRtnXの略記指定を追加|
 |[v35.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v35.1.0)|・部分キーの表示順制御(keyGroupOrderX)を追加|
