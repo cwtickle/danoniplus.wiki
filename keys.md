@@ -330,7 +330,7 @@ g_keyObj = {
 - 利用例
 ```
 |keyCtrl9A=4S,Space,4J|     // S, D, E/R, F, Space, J, K, I/O, L と同じ
-|chara9A=4A,space,4A_s|     // left, down, up, right, space, sleft, sdown, sup, sright と同じ
+|chara9A=4A,space,s>4A|     // left, down, up, right, space, sleft, sdown, sup, sright と同じ
 |stepRtn9A=4A,onigiri,4A|   // 0, -90, 90, 180, onigiri, 0, -90, 90, 180 と同じ
 
 |keyCtrl18=
@@ -339,7 +339,7 @@ g_keyObj = {
 4W,Space,4U,3S,3Z,3J
 4W,Space,4U,3S,V,B,N,3J
 |
-|chara18=4A_s,space,4A_a,3S,gor,oni,iyo,3J$18_0$18_0$18_0|
+|chara18=s>4A,space,a>4A,3S,gor,oni,iyo,3J$18_0$18_0$18_0|
 |stepRtn18=9A_0,3S,3Z,3J$18_0$18_0$18_0|
 
 ->
@@ -353,9 +353,10 @@ W,E,D3/D4,R,Space,U,I,D8/D9,O,S,D,F,V,B,N,J,K,L|
 ```
 
 - `sleft, sleftdia, sdown, sspace, sup, srightdia, sright` を指定したいとき
-⇒ `|charaX=7_s|` と指定
+⇒ `|charaX=s>7_0|` と指定　（ver35.2.1, ver35.3.0は`7_s`）
 - `tleft, tleftdia, tdown, tup, trightdia, tright` を指定したいとき
-⇒ `|charaX=3S_t,3J_t|`と指定
+⇒ `|charaX=t>3S,t>3J|`と指定　（ver35.2.1, ver35.3.0は`7_t`）
+
 
 ### カスタムキー定義における禁則文字について
 - 略記指定を実装している関係で、一部定義できない設定が存在します。  
@@ -373,11 +374,13 @@ W,E,D3/D4,R,Space,U,I,D8/D9,O,S,D,F,V,B,N,J,K,L|
 - [カスタムキーの作成方法](./tips-0015-make-custom-key-types)
 - [既存キーのキーパターン上書き](./tips-0006-keypattern-update)
 - [キー変化作品の実装例](./tips-0009-key-types-change)
+- [カスタムキーの省略形記法](./tips-0016-custom-key-abbreviation)
 
 ## 更新履歴
 
 |Version|変更内容|
 |----|----|
+|[v35.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v35.4.0)|・charaXの略記拡張設定仕様を一部変更|
 |[v35.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v35.3.0)|・posX, colorX, shuffleX, stepRtnXの略記指定を他の設定にも拡張|
 |[v35.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v35.2.1)|・部分キーの定義を追加<br>・posX, colorX, shuffleX, stepRtnXの略記指定を追加|
 |[v35.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v35.1.0)|・部分キーの表示順制御(keyGroupOrderX)を追加|
