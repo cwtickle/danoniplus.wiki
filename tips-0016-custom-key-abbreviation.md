@@ -104,7 +104,26 @@
 -> |stepRtn10=<b>9A_0_0</b>,onigiri|
 </pre>
 
-### 2-3. `(部分キー名)_(接頭辞)`
+### 2-3. `(接頭辞)>(キー数 or 部分キー名)`
+#### 使用できるカスタム定義変数
+- charaX
+
+#### 置換パターン
+
+|略名|実際の展開名|
+|----|----|
+|7_0|left,leftdia,down,up,rightdia,right|
+|a>7_0|<b>a</b>left,<b>a</b>leftdia,<b>a</b>down,<b>a</b>up,<b>a</b>rightdia,<b>a</b>right|
+|4A|left,down,up,right|
+|bt3>7_0|<b>bt3</b>left,<b>bt3</b>down,<b>bt3</b>up,<b>bt3</b>right|
+
+#### 利用例1
+<pre>
+|charaXX=<b>left,down,up,right,space</b>,<b>sleft,sdown,sup,sright</b>|
+-> |chara9a=<b>5_0</b>,<b>s>4A</b>|
+</pre>
+
+### 2-4. `(部分キー名)`
 #### 使用できるカスタム定義変数
 - keyCtrlX, charaX, stepRtnX
 
@@ -123,23 +142,18 @@
 |keyCtrlX|3W|W,E,R|
 |keyCtrlX|3Z|Z,X,C|
 |charaX|4A|left,down,up,right|
-|charaX|4A_x|xleft,xdown,xup,xright　※x: a~z|
 |charaX|3S|left,leftdia,down|
-|charaX|3S_x|xleft,xleftdia,xdown　※x: a~z|
 |charaX|3J|up,rightdia,right|
-|charaX|3J_x|xup,xrightdia,xright　※x: a~z|
 |charaX|7|left,leftdia,down,space,up,rightdia,right|
-|charaX|7_x|xleft,xleftdia,xdown,xspace,xup,xrightdia,xright　※x: a~z|
 |stepRtnX|4A|0,-90,90,180|
 |stepRtnX|3S|0,-45,-90|
 |stepRtnX|3J|90,135,180|
 |stepRtnX|3Z|giko,onigiri,iyo|
 
 #### 利用例1
-- charaXに限り、接頭辞を`(部分キー名)_(接頭辞)`の形式で指定できます。
 <pre>
 |chara9a=<b>left,down,up,right</b>,space,<b>sleft,sdown,sup,sright</b>|
--> |chara9a=<b>4A</b>,space,<b>4A_s</b>|
+-> |chara9a=<b>4A</b>,space,<b>s>4A</b>|
 </pre>
 
 #### 利用例2
@@ -149,7 +163,7 @@
 -> |keyCtrl18=<b>4W</b>,Space,<b>4A</b>,<b>3S</b>,<b>3Z</b>,<b>3J</b>|
 
 |chara18=<b>sleft,sdown,sup,sright</b>,space,<b>aleft,adown,aup,aright</b>,<b>left,leftdia,down</b>,gor,oni,iyo,<b>up,rightdia,right</b>|
-->|chara18=<b>4A_s</b>,space,<b>4A_a</b>,<b>3S</b>,gor,oni,iyo,<b>3J</b>|
+->|chara18=<b>s>4A</b>,space,<b>a>4A</b>,<b>3S</b>,gor,oni,iyo,<b>3J</b>|
 
 |stepRtn18=<b>0,-90,90,180</b>,onigiri,<b>0,-90,90,180</b>,<b>0,-45,-90</b>,<b>giko,onigiri,iyo</b>,<b>90,135,180</b>|
 -> |stepRtn18=<b>4A</b>,onigiri,<b>4A</b>,<b>3S</b>,<b>3Z</b>,<b>3J</b>|
