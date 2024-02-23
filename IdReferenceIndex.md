@@ -199,7 +199,7 @@
   - scSave
 
 ## Display画面
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/f98c6277-65c0-459e-979d-730a53e67953" width="70%">
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/f98c6277-65c0-459e-979d-730a53e67953" width="100%">
 
 - divBack
 - lblTitle
