@@ -183,7 +183,7 @@ Dancing☆Onigiri (CW Edition)の場合、
 
 
 ## Display Settings / 画面の見え方
-<img src="https://user-images.githubusercontent.com/44026291/226270273-379250a7-c325-4cb9-9fc4-4f992a824025.png" width="70%">
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/baf1e9ad-dea6-4fb8-a4d6-87616606b74b" width="70%">
 
 ### Display (オブジェクト等の表示／非表示)
 プレイ画面上に存在するものの表示／非表示を切り替えます。  
