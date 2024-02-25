@@ -190,7 +190,7 @@ Dancing☆Onigiri (CW Edition)の場合、
 
 |種類<br>Paramater|内容<br>Description|
 |----|----|
-|StepZone|ステップゾーンの表示|
+|StepZone|ステップゾーンの表示<br>(拡張ボタンでステップゾーンをFlat化)|
 |Judgment|判定キャラクタ・コンボの表示|
 |FastSlow|Fast/Slow表示|
 |LifeGauge|ライフゲージの表示|
