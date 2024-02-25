@@ -197,7 +197,7 @@ Dancing☆Onigiri (CW Edition)の場合、
 |Score|現時点の判定数を表示|
 |MusicInfo|楽曲情報、時間表記の表示|
 |FilterLine|Hidden+, Sudden+使用時のフィルターの境界線表示|
-|Speed|途中変速、個別加速の有効化|
+|Velocity|途中変速、個別加速の有効化|
 |Color|色変化の有効化|
 |Lyrics|歌詞表示の有効化|
 |Background|背景・マスクモーションの有効化|
