@@ -213,9 +213,9 @@ Dancing☆Onigiri (CW Edition)の場合、
 |Visible|すべてが見える状態|
 |Hidden|初めの50%までは見えますが、その後は見えなくなります。|
 |Sudden|初めの40%までは見えませんが、その後は見えるようになります。|
-|Hidden+|基本的にHiddenと同じですが、Hiddenの可視範囲をプレイ中に調整できます。|
-|Sudden+|基本的にSuddenと同じですが、Suddenの可視範囲をプレイ中に調整できます。|
-|Hid&Sud+|Hidden+とSudden+を組み合わせて表示します。|
+|Hidden+|基本的にHiddenと同じですが、Hiddenの可視範囲をプレイ中に調整できます。<br>初期値を10%～100%の間で設定できます。「Lock」ボタンで可視範囲の調整を不可にします。|
+|Sudden+|基本的にSuddenと同じですが、Suddenの可視範囲をプレイ中に調整できます。<br>初期値を0%～90%の間で設定できます。「Lock」ボタンで可視範囲の調整を不可にします。|
+|Hid&Sud+|Hidden+とSudden+を組み合わせて表示します。<br>初期値を0%～50%の間で設定できます。「Lock」ボタンで可視範囲の調整を不可にします。|
 
 <img src="https://user-images.githubusercontent.com/44026291/193053461-47c77dc3-4509-4a6e-923f-1f8e1a440b16.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/193053721-93c59089-daf0-47ed-9192-3c0ab0b21ff0.png" width="45%">
 
