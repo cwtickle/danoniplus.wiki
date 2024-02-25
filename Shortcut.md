@@ -70,7 +70,7 @@
 |<kbd>Shift</kbd>+<kbd>Q</kbd>|譜面詳細データ切替 (ツール値 -> 密度 -> 速度)<br>Previous charts detail data (Difficulty calculated value -> Density graph -> Speed graph)|
 
 ### 設定 - 譜面セレクター
-<img src="https://user-images.githubusercontent.com/44026291/226868515-57ebaa6d-a7d9-49df-aa0d-b229540e2c4b.png" width="70%">
+<img src="https://github.com/cwtickle/danoniplus-docs/assets/44026291/53386ab3-9582-450b-92c5-19b4c48cdb6a" width="70%">
 
 |対応キー|操作|
 |----|----|
