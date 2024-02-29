@@ -30,7 +30,7 @@
 
 ## v34.7.2 ([2024-02-29](https://github.com/cwtickle/danoniplus/releases/tag/v34.7.2))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v34.7.2/total)](https://github.com/cwtickle/danoniplus/archive/v34.7.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v34.7.2/support/v34?style=social)](https://github.com/cwtickle/danoniplus/compare/v34.7.2...support/v34#files_bucket)
-- 🐞 **C)** 背景矢印でカラーコードを0x始まりにしたときに透明度が適用されない問題を修正 ( PR [#1609](https://github.com/cwtickle/danoniplus/pull/1609) ) <- :boom: [**v33.5.0**](./Changelog-v33#v3350-2023-09-02)
+- 🐞 **C)** 環境によりタイトルの背景矢印が表示されない問題を修正 ( PR [#1625](https://github.com/cwtickle/danoniplus/pull/1625) ) <- :boom: [**v34.7.0**](./Changelog-v34#v3470-2024-01-12)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v34.7.2)
 / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.7.1...v34.7.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v34.7.2)
