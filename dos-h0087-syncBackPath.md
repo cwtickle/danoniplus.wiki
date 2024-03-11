@@ -29,7 +29,7 @@
 
 |画像パス|実際の画像パス<br>(falseのとき)|実際の画像パス<br>(trueのとき)|
 |----|----|----|
-|image001.png|/danoniplus/works/js/image001.png|/danoniplus/sub/image001.png|
+|image001.png|/danoniplus/js/image001.png|/danoniplus/works/sub/image001.png|
 |../img/image002.png|/danoniplus/img/image002.png|/danoniplus/works/img/image002.png|
 |(..)image003.png|/danoniplus/js/(..)image003.png|/danoniplus/works/sub/image003.png|
 
