@@ -15,13 +15,13 @@
 
 ### 説明
 背景・マスクモーションで指定する画像パスを、customJsやskinTypeで指定しているようなカレントディレクトリ指定にするかどうかを指定します。  
-指定すると、カレントディレクトリの基準が常に /danoniplus/js/ になるため、フォルダを移動してもdanoni_main.jsのパスを正しく設定しておけば背景・マスクモーションで指定する画像パスを見直す必要が無くなります。  
+指定すると、カレントディレクトリの基準が常に作品ページになるため、フォルダを移動してもdanoni_main.jsのパスを正しく設定しておけば背景・マスクモーションで指定する画像パスを見直す必要が無くなります。  
 自身の作品のパスを指定したい場合、カレント指定`(..)`が使えます。
 
 |値|既定|内容|
 |----|----|----|
-|false|*|カレントディレクトリ指定を使用しない（基準フォルダは作品ページがあるフォルダ）|
-|true||カレントディレクトリ指定を使用する（基準フォルダを /danoniplus/js/ にする）|
+|false|*|カレントディレクトリ指定を使用しない（基準フォルダは /danoniplus/js/）|
+|true||カレントディレクトリ指定を使用する（基準フォルダは作品ページがあるフォルダ）|
 
 #### `syncBackPath`の指定による実際の画像パスの違い
 - ここでは、作品のルートパスを `/danoniplus/works/sub/`とします。
@@ -29,9 +29,9 @@
 
 |画像パス|実際の画像パス<br>(falseのとき)|実際の画像パス<br>(trueのとき)|
 |----|----|----|
-|image001.png|/danoniplus/works/sub/image001.png|/danoniplus/js/image001.png|
-|../img/image002.png|/danoniplus/works/img/image002.png|/danoniplus/img/image001.png|
-|(..)image003.png|/danoniplus/works/sub/(..)image003.png|/danoniplus/works/sub/image003.png|
+|image001.png|/danoniplus/works/js/image001.png|/danoniplus/sub/image001.png|
+|../img/image002.png|/danoniplus/img/image002.png|/danoniplus/works/img/image002.png|
+|(..)image003.png|/danoniplus/js/(..)image003.png|/danoniplus/works/sub/image003.png|
 
 ### 関連項目
 - [共通設定ファイル仕様](dos_setting)
