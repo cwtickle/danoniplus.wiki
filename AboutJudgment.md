@@ -77,14 +77,14 @@ end;
 
 |Version|変更内容|
 |----|----|
-|[v33.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.2)|・フリーズアローの終点と次のフリーズアローの始点が近い場合の判定不具合を修正|
+|[v33.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.2)|・フリーズアローの終点と次のフリーズアローの始点が近い場合の判定不具合を修正 [#1530](https://github.com/cwtickle/danoniplus/pull/1530)|
 |[v32.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.5.0)|・空押し判定実装|
-|[v29.3.3](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.3)|・フリーズアローの始点判定が有効で遅ショボーンを出したときに二重判定することがある問題を修正|
-|[v29.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.2)|・フリーズアローの始点判定が有効のとき、始点判定でNGを出すと矢印側判定が二重になる問題を修正|
+|[v29.3.3](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.3)|・フリーズアローの始点判定が有効で遅ショボーンを出したときに二重判定することがある問題を修正 [#1376](https://github.com/cwtickle/danoniplus/pull/1376)|
+|[v29.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.2)|・フリーズアローの始点判定が有効のとき、始点判定でNGを出すと矢印側判定が二重になる問題を修正 [#1374](https://github.com/cwtickle/danoniplus/pull/1374)|
 |[v29.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v29.0.1)|・フリーズアロー(始点)に対して始点判定によらず、Fast/Slowをカウントするよう変更<br>・フリーズアロー(始点)の判定範囲を枠外手前まで拡大|
-|[v28.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0)|・前の矢印の判定が終了する前に後の矢印がステップゾーンに到達した場合、例外的に前の矢印から判定を移す処理を追加|
-|[v18.9.1](https://github.com/cwtickle/danoniplus/releases/tag/v18.9.1)|・同一レーン上に通常矢印とフリーズアローが短い間隔で存在するとき、通常矢印の判定が優先されてしまう事象を修正|
-|[v5.12.1](https://github.com/cwtickle/danoniplus/releases/tag/v5.12.1)|・前のフリーズアローの判定が終了する前に後のフリーズアローがステップゾーンに到達した場合、例外的に前のフリーズアローから判定を移す処理を追加<br>　（この処理が無かったことで、フリーズアローが止まる問題として解消）|
+|[v28.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0)|・前の矢印の判定が終了する前に後の矢印がステップゾーンに到達した場合、例外的に前の矢印から判定を移す処理を追加 [#1342](https://github.com/cwtickle/danoniplus/pull/1342)|
+|[v18.9.1](https://github.com/cwtickle/danoniplus/releases/tag/v18.9.1)|・同一レーン上に通常矢印とフリーズアローが短い間隔で存在するとき、通常矢印の判定が優先されてしまう事象を修正 [#930](https://github.com/cwtickle/danoniplus/pull/930)|
+|[v5.12.1](https://github.com/cwtickle/danoniplus/releases/tag/v5.12.1)|・前のフリーズアローの判定が終了する前に後のフリーズアローがステップゾーンに到達した場合、例外的に前のフリーズアローから判定を移す処理を追加<br>　（この処理が無かったことで、フリーズアローが止まる問題として解消）[#341](https://github.com/cwtickle/danoniplus/pull/341)|
 |[v1.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|・初期実装|
 
 | [< 速度変化・Motionオプション仕様](./SpeedChange) | **判定仕様** | [ゲージ設定適用順仕様 >](./gaugeSettingOrder) |
