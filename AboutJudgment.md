@@ -77,7 +77,10 @@ end;
 
 |Version|変更内容|
 |----|----|
+|[v33.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.2)|・フリーズアローの終点と次のフリーズアローの始点が近い場合の判定不具合を修正|
 |[v32.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.5.0)|・空押し判定実装|
+|[v29.3.3](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.3)|・フリーズアローの始点判定が有効で遅ショボーンを出したときに二重判定することがある問題を修正|
+|[v29.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.2)|・フリーズアローの始点判定が有効のとき、始点判定でNGを出すと矢印側判定が二重になる問題を修正|
 |[v29.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v29.0.1)|・フリーズアロー(始点)に対して始点判定によらず、Fast/Slowをカウントするよう変更<br>・フリーズアロー(始点)の判定範囲を枠外手前まで拡大|
 |[v28.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0)|・前の矢印の判定が終了する前に後の矢印がステップゾーンに到達した場合、例外的に前の矢印から判定を移す処理を追加|
 |[v18.9.1](https://github.com/cwtickle/danoniplus/releases/tag/v18.9.1)|・同一レーン上に通常矢印とフリーズアローが短い間隔で存在するとき、通常矢印の判定が優先されてしまう事象を修正|
