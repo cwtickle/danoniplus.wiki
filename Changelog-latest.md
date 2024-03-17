@@ -6,13 +6,13 @@
 [^ Back to Update Info](./UpdateInfo#-v35-changelog)
 
 | **v35** | [**v34 ->**](./Changelog-v34)  
-(**🔖 [6 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av35)** )
+(**🔖 [7 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av35)** )
 
 ## 🔃 Files changed (v35)
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v35.4.2/danoni_main.js)|**v35.4.2**|
+|/js|danoni_main.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v35.4.3/danoni_main.js)|**v35.4.3**|
 |/js/lib|danoni_constants.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v35.4.1/danoni_constants.js)|[v35.4.1](./Changelog-latest#v3541-2024-02-23)|
 
 <details>
@@ -29,6 +29,14 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v35.4.3 ([2024-03-17](https://github.com/cwtickle/danoniplus/releases/tag/v35.4.3))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v35.4.3/total)](https://github.com/cwtickle/danoniplus/archive/v35.4.3.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.4.3/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.4.3...master#files_bucket)
+- 🐞 **C)** 一つ前のフリーズアローの判定条件の問題を修正 ( PR [#1627](https://github.com/cwtickle/danoniplus/pull/1627), [#1628](https://github.com/cwtickle/danoniplus/pull/1628) ) <- :boom: [**v29.0.1**](./Changelog-v29#v2901-2022-11-05)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v35.4.3)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v35.4.2...v35.4.3#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v35.4.3)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v35.4.3.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v35.4.3.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v35.4.3/js/danoni_main.js)<br>❤️ goe (@goe0), apoi
 
 ## v35.4.2 ([2024-02-29](https://github.com/cwtickle/danoniplus/releases/tag/v35.4.2))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v35.4.2/total)](https://github.com/cwtickle/danoniplus/archive/v35.4.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.4.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.4.2...master#files_bucket)
