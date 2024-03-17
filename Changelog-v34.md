@@ -30,7 +30,7 @@
 
 ## v34.7.3 ([2024-03-17](https://github.com/cwtickle/danoniplus/releases/tag/v34.7.3))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v34.7.3/total)](https://github.com/cwtickle/danoniplus/archive/v34.7.3.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v34.7.3/support/v34?style=social)](https://github.com/cwtickle/danoniplus/compare/v34.7.3...support/v34#files_bucket)
-- 🐞 **C)** 一つ前のフリーズアローの判定条件の問題を修正 ( PR [#1627](https://github.com/cwtickle/danoniplus/pull/1627), [#1628](https://github.com/cwtickle/danoniplus/pull/1628) ) <- :boom: [**v29.0.1**](./Changelog-v29#v2901-2022-11-05)
+- 🐞 **C)** フリーズアローの終点と始点が近いとき、キーを押しても次のフリーズアローが反応しないことがある問題を修正 ( PR [#1627](https://github.com/cwtickle/danoniplus/pull/1627), [#1628](https://github.com/cwtickle/danoniplus/pull/1628) ) <- :boom: [**v29.0.1**](./Changelog-v29#v2901-2022-11-05)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v34.7.3)
 / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.7.2...v34.7.3#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v34.7.3)
