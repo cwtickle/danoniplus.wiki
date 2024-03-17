@@ -4,13 +4,13 @@
 [^ Back to Update Info](./UpdateInfo#-v33-changelog)
 
 [**<- v34**](./Changelog-v34) | **v33** | [**v32 ->**](./Changelog-v32)  
-(**🔖 [19 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av33)** )
+(**🔖 [20 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av33)** )
 
 ## 🔃 Files changed (v33)
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v33.7.6/danoni_main.js)|**v33.7.6**|
+|/js|danoni_main.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v33.7.7/danoni_main.js)|**v33.7.7**|
 |/js/lib|danoni_constants.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v33.6.0/danoni_constants.js)|[v33.6.0](./Changelog-v33#v3360-2023-09-07)|
 |/css|danoni_main.css|[📥](https://github.com/cwtickle/danoniplus/releases/download/v33.2.0/danoni_main.css)|[v33.2.0](./Changelog-v33#v3320-2023-08-20)|
 |/skin|danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css|[📥](https://github.com/cwtickle/danoniplus/releases/download/v33.0.0/skin_css.zip)|[v33.0.0](./Changelog-v33#v3300-2023-07-29)|
@@ -27,6 +27,15 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v33.7.7 ([2024-03-17](https://github.com/cwtickle/danoniplus/releases/tag/v33.7.7))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v33.7.7/total)](https://github.com/cwtickle/danoniplus/archive/v33.7.7.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v33.7.7/support/v33?style=social)](https://github.com/cwtickle/danoniplus/compare/v33.7.7...support/v33#files_bucket)
+- 🐞 **C)** 一つ前のフリーズアローの判定条件の問題を修正 ( PR [#1627](https://github.com/cwtickle/danoniplus/pull/1627), [#1628](https://github.com/cwtickle/danoniplus/pull/1628) ) <- :boom: [**v29.0.1**](./Changelog-v29#v2901-2022-11-05)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v33.7.7)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v33.7.6...v33.7.7#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v33.7.7)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v33.7.7.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v33.7.7.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v33.7.7/js/danoni_main.js)
+/ 🎣 [**v35.4.3**](./Changelog-latest#v3543-2024-03-17)
 
 ## v33.7.6 ([2024-01-28](https://github.com/cwtickle/danoniplus/releases/tag/v33.7.6))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v33.7.6/total)](https://github.com/cwtickle/danoniplus/archive/v33.7.6.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v33.7.6/support/v33?style=social)](https://github.com/cwtickle/danoniplus/compare/v33.7.6...support/v33#files_bucket)
