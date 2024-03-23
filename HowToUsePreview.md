@@ -54,9 +54,9 @@
 ```
 
 ### 読込後イメージ
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/1667a3c0-c12d-42c7-8629-bd7d4afb3bfc" width="75%">
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/6178c27a-feca-4a29-bca7-c8e2e5fe3f8b" width="75%">
 
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/fb2d8de1-e14c-43ac-9e36-b620fc66b8d6" width="75%">
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/b7ef6fc4-f444-4c04-998f-287b7e39ab08" width="75%">
 
 ## HTMLテンプレート仕様（譜面データ埋め込み形式）
 - 上記の6.でダウンロードできるHTMLテンプレートは、差し替えが可能です。
