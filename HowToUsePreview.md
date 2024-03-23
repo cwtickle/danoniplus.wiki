@@ -6,9 +6,11 @@
 - [Dancing☆Onigiri Preview 🔗 ](https://danonicw.skr.jp/)から譜面を作成したりデバッグを行うことができます。
 - 作品を公開する場合は、[作品データのWeb公開方法](./HowToFileUpload)を参考にしてみてください。
 
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/043a165f-77b6-4525-b367-4d06711c5271" width="75%">
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/e0845266-44cc-4219-ad0a-1f25d5d36554" width="75%">
 
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/7ba39abe-3485-4b2a-9051-7f642d65fa4f" width="75%">
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/d23fe7a1-7c16-4d76-bc5e-9acbd9ec5a3e" width="75%">
+
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/ff0b042b-0a0c-4a83-b479-568c162e9389" width="75%">
 
 ## プレビューサイトからの譜面作成方法
 ### 1. エディターから譜面データを作成
