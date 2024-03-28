@@ -32,7 +32,7 @@
 
 ## v35.4.5 ([2024-03-28](https://github.com/cwtickle/danoniplus/releases/tag/v35.4.5))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v35.4.5/total)](https://github.com/cwtickle/danoniplus/archive/v35.4.5.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.4.5/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.4.5...master#files_bucket)
-- 🐞 **C)** カスタムキー定義のkeyGroupOrderX, flatModeXのローカル保存後、その情報が取り出せない問題を修正 ( PR [#1630](https://github.com/cwtickle/danoniplus/pull/1630), [#1632](https://github.com/cwtickle/danoniplus/pull/1632) ) <- :boom: [**v35.1.0**](./Changelog-latest#v3510-2024-02-03) / [**v35.4.1**](./Changelog-latest#v3510-2024-02-23)
+- 🐞 **C)** カスタムキー定義のkeyGroupOrderX, flatModeXのローカル保存後、その情報が取り出せない問題を修正 ( PR [#1630](https://github.com/cwtickle/danoniplus/pull/1630), [#1632](https://github.com/cwtickle/danoniplus/pull/1632) ) <- :boom: [**v35.1.0**](./Changelog-latest#v3510-2024-02-03) / [**v35.4.1**](./Changelog-latest#v3541-2024-02-23)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v35.4.5)
 / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v35.4.3...v35.4.5#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v35.4.5)
