@@ -12,8 +12,8 @@
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v35.4.4/danoni_main.js)|**v35.4.4**|
-|/js/lib|danoni_constants.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v35.4.4/danoni_constants.js)|**v35.4.4**|
+|/js|danoni_main.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v35.4.5/danoni_main.js)|**v35.4.5**|
+|/js/lib|danoni_constants.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v35.4.5/danoni_constants.js)|**v35.4.5**|
 
 <details>
 <summary>Changed file list before v34</summary>
@@ -30,13 +30,13 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
-## v35.4.4 ([2024-03-27](https://github.com/cwtickle/danoniplus/releases/tag/v35.4.4))
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v35.4.4/total)](https://github.com/cwtickle/danoniplus/archive/v35.4.4.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.4.4/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.4.4...master#files_bucket)
-- 🐞 **C)** カスタムキー定義のkeyGroupOrderXのローカル保存後、その情報が取り出せない問題を修正 ( PR [#1631](https://github.com/cwtickle/danoniplus/pull/1631) ) <- :boom: [**v35.1.0**](./Changelog-latest#v3510-2024-02-03)
+## v35.4.5 ([2024-03-28](https://github.com/cwtickle/danoniplus/releases/tag/v35.4.5))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v35.4.5/total)](https://github.com/cwtickle/danoniplus/archive/v35.4.5.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.4.5/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.4.5...master#files_bucket)
+- 🐞 **C)** カスタムキー定義のkeyGroupOrderX, flatModeXのローカル保存後、その情報が取り出せない問題を修正 ( PR [#1630](https://github.com/cwtickle/danoniplus/pull/1630), [#1632](https://github.com/cwtickle/danoniplus/pull/1632) ) <- :boom: [**v35.1.0**](./Changelog-latest#v3510-2024-02-03) / [**v35.4.1**](./Changelog-latest#v3510-2024-02-23)
 
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v35.4.4)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v35.4.3...v35.4.4#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v35.4.4)
-/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v35.4.4.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v35.4.4.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v35.4.4/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v35.4.4/js/lib/danoni_constants.js)
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v35.4.5)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v35.4.3...v35.4.5#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v35.4.5)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v35.4.5.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v35.4.5.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v35.4.5/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v35.4.5/js/lib/danoni_constants.js)
 
 ## v35.4.3 ([2024-03-17](https://github.com/cwtickle/danoniplus/releases/tag/v35.4.3))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v35.4.3/total)](https://github.com/cwtickle/danoniplus/archive/v35.4.3.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.4.3/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.4.3...master#files_bucket)
