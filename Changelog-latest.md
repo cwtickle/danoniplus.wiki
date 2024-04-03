@@ -32,7 +32,7 @@
 
 ## v35.5.0 ([2024-04-03](https://github.com/cwtickle/danoniplus/releases/tag/v35.5.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v35.5.0/total)](https://github.com/cwtickle/danoniplus/archive/v35.5.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.5.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.5.0...master#files_bucket)
-- ⭐ 横幅が900pxを超えるときに伸縮するボタンを固定化するよう変更 ( PR [#1634](https://github.com/cwtickle/danoniplus/pull/1634) )
+- ⭐ 横幅が900pxを超えるときに、ボタンの伸縮を固定するよう変更 ( PR [#1634](https://github.com/cwtickle/danoniplus/pull/1634) )
 - 🛠️ キーコンフィグ画面で横スクロールが必要な場合に、表示するよう変更 ( PR [#1634](https://github.com/cwtickle/danoniplus/pull/1634) )
 - 🐞 **C)** キーコンフィグ画面でオブジェクトが画面外になるとき、キーを押しても画面が見える位置に移動しない問題を修正 ( PR [#1634](https://github.com/cwtickle/danoniplus/pull/1634) ) <- :boom: [**v30.0.1**](./Changelog-v30#v3001-2023-02-11)
 
