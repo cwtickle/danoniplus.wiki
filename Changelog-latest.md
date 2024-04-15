@@ -3,7 +3,7 @@
 | [< 更新を終了したバージョンの不具合情報](./DeprecatedVersionBugs) | **Changelog** || [譜面ヘッダー仕様 >](./dos_header) |
 
 [^ Back to All Version List (Security Policy)](https://github.com/cwtickle/danoniplus/security/policy)  
-[^ Back to Update Info](./UpdateInfo#-v35-changelog)
+[^ Back to Update Info](./UpdateInfo#-v36-changelog)
 
 | **v36** | [**v35 ->**](./Changelog-v35)  
 (**🔖 [1 Release](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av36)** )
