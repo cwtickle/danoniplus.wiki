@@ -10,6 +10,9 @@
 このため、バージョン固有の不具合については未調査です。ご注意ください。
 また、最終パッチバージョン以前のバージョンでは、ここに掲載している以外の別の不具合が残っている可能性があります。  
 
+## v33
+- (現状なし)
+
 ## v32
 - キーコンフィグ画面でオブジェクトが画面外になるとき、キーを押しても画面が見える位置に移動しない ⇒ ( [v35.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v35.5.0) / [fix](https://github.com/cwtickle/danoniplus/pull/1634) )
 - フリーズアローの終点と始点が近いとき、キーを押しても次のフリーズアローが反応しないことがある ⇒ ( [v35.4.3](https://github.com/cwtickle/danoniplus/releases/tag/v35.4.3) / [fix](https://github.com/cwtickle/danoniplus/pull/1627) )
