@@ -10,7 +10,8 @@ ParaFla版の仕様と互換性があります。
 ParaFlaソースとの共用項目には(★)をつけています。  
 
 - [速度変化 (speed_data/change, boost_data)](dos-e0001-speedData)(★) [:pencil:](dos-e0001-speedData/_edit) 
-- [色変化 (ncolor_data)](dos-e0002-ncolorData)(★) [:pencil:](dos-e0002-ncolorData/_edit) 
+- [色変化 (ncolor_data)](dos-e0002-ncolorData) [:pencil:](dos-e0002-ncolorData/_edit) 
+    - [色変化[旧仕様] (ncolor_data)](dos-e0002-colorData)(★) [:pencil:](dos-e0002-colorData/_edit) 
 - [歌詞表示 (word_data)](dos-e0003-wordData)(★) [:pencil:](dos-e0003-wordData/_edit) 
 - [背景・マスクモーション (back_data, mask_data)](dos-e0004-animationData) [:pencil:](dos-e0004-animationData/_edit) 
 - [スキン変更 (style_data)](dos-e0008-styleData) [:pencil:](dos-e0008-styleData/_edit) 
