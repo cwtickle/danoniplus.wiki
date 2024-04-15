@@ -7,6 +7,17 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
+## ⭐ v36 ([Changelog](./Changelog-latest))
+- 色変化の新記述形式を実装
+- 色変化(新仕様)において矢印・フリーズアローの塗りつぶし部分の変化に対応
+- 色変化(新仕様)においてフリーズアローのレーン個別の色変化に対応
+
+### 💡 Feature Updates
+- [**v36.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.0.0)
+
+### 📔 Documentation
+- [色変化 (ncolor_data)](./dos-e0002-ncolor_data)
+
 ## ⭐ v35 ([Changelog](./Changelog-v35))
 - ウィンドウサイズ（高さ）とステップゾーン位置により基準速度を変更
 - Appearance設定で可視範囲を明記するよう変更
