@@ -16,7 +16,7 @@
 - [**v36.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.0.0)
 
 ### 📔 Documentation
-- [色変化 (ncolor_data)](./dos-e0002-ncolor_data)
+- [色変化 (ncolor_data)](./dos-e0002-ncolorData)
 
 ## ⭐ v35 ([Changelog](./Changelog-v35))
 - ウィンドウサイズ（高さ）とステップゾーン位置により基準速度を変更
