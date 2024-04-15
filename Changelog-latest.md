@@ -32,9 +32,10 @@
 
 ## v36.0.0 ([2024-04-15](https://github.com/cwtickle/danoniplus/releases/tag/v36.0.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v36.0.0/total)](https://github.com/cwtickle/danoniplus/archive/v36.0.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v36.0.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v36.0.0...master#files_bucket)
-- ⭐ 横幅が900pxを超えるときに、ボタンの伸縮を固定するよう変更 ( PR [#1634](https://github.com/cwtickle/danoniplus/pull/1634) )
-- 🛠️ キーコンフィグ画面で横スクロールが必要な場合に、表示するよう変更 ( PR [#1634](https://github.com/cwtickle/danoniplus/pull/1634) )
-- 🐞 **C)** キーコンフィグ画面でオブジェクトが画面外になるとき、キーを押しても画面が見える位置に移動しない問題を修正 ( PR [#1634](https://github.com/cwtickle/danoniplus/pull/1634) ) <- :boom: [**v30.0.1**](./Changelog-v30#v3001-2023-02-11)
+- ⭐ 色変化の新記述形式を実装 ( PR [#1638](https://github.com/cwtickle/danoniplus/pull/1638), Issue [#1637](https://github.com/cwtickle/danoniplus/pull/1637) )
+- ⭐ 色変化(新仕様)において矢印・フリーズアローの塗りつぶし部分の変化に対応 ( PR [#1638](https://github.com/cwtickle/danoniplus/pull/1638) )
+- ⭐ 色変化(新仕様)においてフリーズアローのレーン個別の色変化に対応 ( PR [#1638](https://github.com/cwtickle/danoniplus/pull/1638) )
+- 🛠️ 色変化(新仕様)、歌詞表示、背景・マスクモーションについてタブ・前後の半角スペースを自動除去するよう変更 ( PR [#1638](https://github.com/cwtickle/danoniplus/pull/1638) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v36.0.0)
 / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v35.5.0...v36.0.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v36.0.0)
