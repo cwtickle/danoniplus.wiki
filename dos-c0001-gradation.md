@@ -62,7 +62,7 @@ https://developer.mozilla.org/ja/docs/Web/CSS/CSS_Images/Using_CSS_gradients
 - [**setColor**](dos-h0003-setColor) [:pencil:](dos-h0003-setColor/_edit) 矢印色
 - [**frzColor**](dos-h0004-frzColor) [:pencil:](dos-h0004-frzColor/_edit) フリーズアロー色
 - [titlegrd / titleArrowgrd](dos-h0032-titlegrd) [:pencil:](dos-h0032-titlegrd/_edit) グラデーション
-- [色変化 (acolor_data, color_data)](dos-e0002-colorData) [:pencil:](dos-e0002-colorData/_edit) 
+- [色変化 (ncolor_data)](dos-e0002-ncolorData) [:pencil:](dos-e0002-ncolorData/_edit) 
 - [スキン変更 (style_data)](dos-e0008-styleData) [:pencil:](dos-e0008-styleData/_edit) 
 
 ### 更新履歴

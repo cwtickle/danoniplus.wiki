@@ -2,7 +2,7 @@
 
 [↑ 譜面エフェクト仕様に戻る](dos_effect)
 
-| [< 色変化](dos-e0002-colorData) | **歌詞表示** | [背景・マスクモーション >](dos-e0004-animationData) |
+| [< 色変化](dos-e0002-ncolorData) | **歌詞表示** | [背景・マスクモーション >](dos-e0004-animationData) |
 
 ## 歌詞表示 ( word_data )
 ### 概要
@@ -148,4 +148,4 @@ Cross, Split 他についてはScrollが`---`以外が指定された場合（�
 |[v1.9.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.9.0)|・左揃え/中央揃え/右揃えの設定に対応<br>・歌詞表示種類を2から4へ拡大|
 |[v1.0.0<br>(v0.46.0)](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|初回実装|
 
-| [< 色変化](dos-e0002-colorData) | **歌詞表示** | [背景・マスクモーション >](dos-e0004-animationData) |
+| [< 色変化](dos-e0002-ncolorData) | **歌詞表示** | [背景・マスクモーション >](dos-e0004-animationData) |
