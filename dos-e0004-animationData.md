@@ -243,6 +243,7 @@ back_data, mask_dataはメイン画面用のため、譜面別にデータを持
 
 |Version|変更内容|
 |----|----|
+|[v36.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v36.0.0)|・タブとカンマ前後にある半角スペースを自動除去するよう変更|
 |[v34.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v34.0.0)|・他譜面のデータを参照しつつ、個別の背景・マスクモーションを組み合わせる機能を追加<br>・キー別、キーパターン別の背景・マスクモーション設定を実装|
 |[v31.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.2.0)|・他の背景、マスクモーションのデータ名を指定することでそのデータ名の設定を参照する機能を追加|
 |[v30.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.0)|・スクロール別の背景、マスクモーションに対応 (backCross_data, backSplit_data など)|
