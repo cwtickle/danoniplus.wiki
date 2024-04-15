@@ -7,7 +7,7 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
-## ⭐ v35 ([Changelog](./Changelog-latest))
+## ⭐ v35 ([Changelog](./Changelog-v35))
 - ウィンドウサイズ（高さ）とステップゾーン位置により基準速度を変更
 - Appearance設定で可視範囲を明記するよう変更
 - ウィンドウサイズ（高さ）を外部パラメータから変更できる機能を追加

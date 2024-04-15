@@ -3,7 +3,7 @@
 [^ Back to All Version List (Security Policy)](https://github.com/cwtickle/danoniplus/security/policy)  
 [^ Back to Update Info](./UpdateInfo#-v34-changelog)
 
-[**<- v35**](./Changelog-latest) | **v34** | [**v33 ->**](./Changelog-v33)  
+[**<- v35**](./Changelog-v35) | **v34** | [**v33 ->**](./Changelog-v33)  
 (**🔖 [18 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av34)** )
 
 ## 🔃 Files changed (v34)
@@ -35,7 +35,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v34.7.4)
 / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.7.3...v34.7.4#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v34.7.4)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.7.4.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.7.4.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.7.4/js/danoni_main.js)
-/ 🎣 [**v35.5.0**](./Changelog-latest#v3550-2024-04-03)
+/ 🎣 [**v35.5.0**](./Changelog-v35#v3550-2024-04-03)
 
 ## v34.7.3 ([2024-03-17](https://github.com/cwtickle/danoniplus/releases/tag/v34.7.3))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v34.7.3/total)](https://github.com/cwtickle/danoniplus/archive/v34.7.3.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v34.7.3/support/v34?style=social)](https://github.com/cwtickle/danoniplus/compare/v34.7.3...support/v34#files_bucket)
@@ -44,7 +44,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v34.7.3)
 / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.7.2...v34.7.3#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v34.7.3)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.7.3.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.7.3.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.7.3/js/danoni_main.js)
-/ 🎣 [**v35.4.3**](./Changelog-latest#v3543-2024-03-17)
+/ 🎣 [**v35.4.3**](./Changelog-v35#v3543-2024-03-17)
 
 ## v34.7.2 ([2024-02-29](https://github.com/cwtickle/danoniplus/releases/tag/v34.7.2))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v34.7.2/total)](https://github.com/cwtickle/danoniplus/archive/v34.7.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v34.7.2/support/v34?style=social)](https://github.com/cwtickle/danoniplus/compare/v34.7.2...support/v34#files_bucket)
@@ -53,7 +53,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v34.7.2)
 / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.7.1...v34.7.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v34.7.2)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.7.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.7.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.7.2/js/danoni_main.js)
-/ 🎣 [**v35.4.2**](./Changelog-latest#v3542-2024-02-29)
+/ 🎣 [**v35.4.2**](./Changelog-v35#v3542-2024-02-29)
 
 ---
 
@@ -191,4 +191,4 @@
 / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v33.7.0...v34.0.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v34.0.0)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.0.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.0.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v34.0.0/js/lib/danoni_constants.js)
 
-[**<- v35**](./Changelog-latest) | **v34** | [**v33 ->**](./Changelog-v33)   
+[**<- v35**](./Changelog-v35) | **v34** | [**v33 ->**](./Changelog-v33)   

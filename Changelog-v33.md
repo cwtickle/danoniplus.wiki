@@ -35,7 +35,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v33.7.8)
 / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v33.7.7...v33.7.8#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v33.7.8)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v33.7.8.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v33.7.8.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v33.7.8/js/danoni_main.js)
-/ 🎣 [**v35.5.0**](./Changelog-latest#v3550-2024-04-03)
+/ 🎣 [**v35.5.0**](./Changelog-v35#v3550-2024-04-03)
 
 ## v33.7.7 ([2024-03-17](https://github.com/cwtickle/danoniplus/releases/tag/v33.7.7))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v33.7.7/total)](https://github.com/cwtickle/danoniplus/archive/v33.7.7.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v33.7.7/support/v33?style=social)](https://github.com/cwtickle/danoniplus/compare/v33.7.7...support/v33#files_bucket)
@@ -44,7 +44,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v33.7.7)
 / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v33.7.6...v33.7.7#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v33.7.7)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v33.7.7.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v33.7.7.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v33.7.7/js/danoni_main.js)
-/ 🎣 [**v35.4.3**](./Changelog-latest#v3543-2024-03-17)
+/ 🎣 [**v35.4.3**](./Changelog-v35#v3543-2024-03-17)
 
 ## v33.7.6 ([2024-01-28](https://github.com/cwtickle/danoniplus/releases/tag/v33.7.6))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v33.7.6/total)](https://github.com/cwtickle/danoniplus/archive/v33.7.6.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v33.7.6/support/v33?style=social)](https://github.com/cwtickle/danoniplus/compare/v33.7.6...support/v33#files_bucket)
