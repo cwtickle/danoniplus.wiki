@@ -5,7 +5,7 @@
 | [<- gaugeX](dos-h0022-gaugeX) | **colorDataType** | [colorCdPaddingUse ->](dos-h0047-colorCdPaddingUse) |
 
 ## colorDataType
-- 色変化の過去互換設定
+- 色変化の過去互換設定  
 ※ ver36.1.0以降、この設定は使用できません。
 
 ### 使い方
