@@ -33,7 +33,7 @@
 ## v36.1.0 ([2024-04-18](https://github.com/cwtickle/danoniplus/releases/tag/v36.1.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v36.1.0/total)](https://github.com/cwtickle/danoniplus/archive/v36.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v36.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v36.1.0...master#files_bucket)
 - ⭐ フリーズアローのヒット時における個別色変化の動作仕様を変更 ( PR [#1642](https://github.com/cwtickle/danoniplus/pull/1642) )
-- 🛠️ ベンダープレフィックスの削除、画像プリロード方式の統一 ( PR [#1642](https://github.com/cwtickle/danoniplus/pull/1642), Issue [#1636](https://github.com/cwtickle/danoniplus/pull/1636) )
+- 🛠️ ベンダープレフィックスの削除、画像プリロード方式の統一 ( PR [#1641](https://github.com/cwtickle/danoniplus/pull/1642), Issue [#1636](https://github.com/cwtickle/danoniplus/pull/1636) )
 - 🛠️ 譜面ヘッダー「colorDataType」の廃止 ( PR [#1642](https://github.com/cwtickle/danoniplus/pull/1642) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v36.1.0)
