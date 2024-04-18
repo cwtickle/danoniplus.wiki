@@ -3,7 +3,7 @@
 | [< ID一覧](./IdReferenceIndex) | **オブジェクト一覧** | [オブジェクト構成・ボタン >](./DOM) |
 
 # オブジェクトリファレンス
-- Base Version: [**v34.7.0**](./Changelog-v34#v3470-2024-01-12)
+- Base Version: [**v35.0.0**](./Changelog-v35#v3500-2024-01-28)
 
 ## 主要オブジェクト
 - [g_rootObj](obj-v0001-g_rootObj) [:pencil:](obj-v0001-g_rootObj/_edit)
@@ -20,7 +20,7 @@
 - [g_resultObj](obj-v0011-g_resultObj) [:pencil:](obj-v0011-g_resultObj/_edit)
 - [g_resultMsgObj](obj-v0012-g_resultMsgObj) [:pencil:](obj-v0012-g_resultMsgObj/_edit) - v19.5.2以降廃止
 - [g_rankObj](obj-v0013-g_rankObj) [:pencil:](obj-v0013-g_rankObj/_edit)
-- [g_hidSudObj](obj-v0014-g_hidSudObj) [:pencil:](obj-v0014-g_hidSudObj/_edit)
+- [g_hidSudObj / g_hidSudFunc](obj-v0014-g_hidSudObj) [:pencil:](obj-v0014-g_hidSudObj/_edit)
 - [**g_lblNameObj / g_lang_lblNameObj**](obj-v0015-g_lblNameObj) [:pencil:](obj-v0015-g_lblNameObj/_edit)
 - [**g_msgObj / g_lang_msgObj**](obj-v0016-g_msgObj) [:pencil:](obj-v0016-g_msgObj/_edit)
 - [g_msgInfoObj](obj-v0024-g_msgInfoObj) [:pencil:](obj-v0024-g_msgInfoObj/_edit)
