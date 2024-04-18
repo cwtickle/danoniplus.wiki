@@ -13,7 +13,7 @@
 - 色変化(新仕様)においてフリーズアローのレーン個別の色変化に対応
 
 ### 💡 Feature Updates
-- [**v36.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.0.0)
+- [**v36.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.1.0) / [**v36.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.0.0)
 
 ### 📔 Documentation
 - [色変化 (ncolor_data)](./dos-e0002-ncolorData)
