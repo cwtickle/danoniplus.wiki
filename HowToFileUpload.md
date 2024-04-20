@@ -39,7 +39,7 @@
 #### レンタルサーバの申し込み方法など
 - 以下の外部リンクを参照ください。  
   - [無料で使える！Star Server Free の魅力と使い方（登録編）](https://enisys-llc.com/engsprt/tips/star-server-free/)
-  - [XFREE（エックスフリー）HTML無料レンタルサーバーの使い方](https://pckatada.jp/xfree-html%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9/)
+  - [広告なしの WordPress 無料サーバー「シン・クラウド for Free」の使い方](https://naifix.com/xfree/#i-2)
 
 ### ファイル転送ソフト
 - 利用頻度がありそうなものを掲載しています。これもいずれかがあれば大丈夫です。
