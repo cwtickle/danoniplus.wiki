@@ -181,6 +181,13 @@ Dancing☆Onigiri (CW Edition)の場合、
 
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/d496d9d4-b6c4-475f-8f54-5a3fc7fbd5b5" width="45%">
 
+#### Highscore view / ハイスコア表示
+- ハイスコアの詳細を表示します。
+- シャッフル(Mirror/X-Mirrorのみ)別、アシスト(AutoPlay:OFF/ALL以外)、別キーモードのハイスコアは「Shuffle」「AutoPlay」の設定やキーコンパターンを切り替えることで表示を切り替えられます。
+- 「CopyResult」にてハイスコア時の結果をクリップボードにコピーします。
+- 「Reset」にて現在表示しているハイスコアをクリアします。
+
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/708c1cad-63f1-46d9-a1e6-ffb6ebc6a75e" width="50%">
 
 ## Display Settings / 画面の見え方
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/baf1e9ad-dea6-4fb8-a4d6-87616606b74b" width="70%">
