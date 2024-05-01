@@ -3,7 +3,7 @@
 | [< 実行時エラー一覧](./ErrorList) || **ID一覧** | [オブジェクト一覧 >](./ObjectReferenceIndex) |
 
 # IDリファレンス
-- Base Version: [**v35.4.1**](./Changelog-v35#3541-2024-02-23)
+- Base Version: [**v36.2.0**](./Changelog-latest#3620-2024-05-01)
 
 ## タイトル画面
 <img src="./wiki/id01_title.png" width="100%">
@@ -176,6 +176,46 @@
       - dataArrowInfo2
       - lnkDifInfo [[lbl.s_print](obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
         - scDifInfo
+    - detailHighScore - ハイスコア表示描画エリア
+      - lblHighScore
+      - dataHighScore
+      - lblHIi
+      - lblHIiS
+      - lblHShakin
+      - lblHShakinS
+      - lblHMatari
+      - lblHMatariS
+      - lblHShobon
+      - lblHShobonS
+      - lblHUwan
+      - lblHUwanS
+      - lblHKita
+      - lblHKitaS
+      - lblHIknai
+      - lblHIknaiS
+      - lblHMaxCombo
+      - lblHMaxComboS
+      - lblHFmaxCombo
+      - lblHFmaxComboS
+      - lblHScore
+      - lblHScoreS
+      - lblHFast
+      - lblHFastS
+      - lblHSlow
+      - lblHSlowS
+      - lblHAdj
+      - lblHAdjS
+      - lblHExcessive
+      - lblHExcessiveS
+      - lblHRank
+      - lblHDateTime
+      - lblHMarks
+      - lblHClearLamps
+      - lblHShuffle
+      - lblHAssist
+      - lblHAnother
+      - lnkResetHighScore - Resetボタン [[lbl.s_resetResult](./obj-v0015-g_lblNameObj)]
+      - lnkHighScore - CopyResultボタン [[lbl.s_result](./obj-v0015-g_lblNameObj)]
   - difList - 譜面選択用セレクター(右側)
     - dif*N*
   - difCover - 譜面選択用セレクター(左側)
