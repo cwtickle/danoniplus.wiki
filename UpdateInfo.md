@@ -11,12 +11,14 @@
 - 色変化の新記述形式を実装
 - 色変化(新仕様)において矢印・フリーズアローの塗りつぶし部分の変化に対応
 - 色変化(新仕様)においてフリーズアローのレーン個別の色変化に対応
+- 譜面明細画面にハイスコア表示を実装
 
 ### 💡 Feature Updates
-- [**v36.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.1.0) / [**v36.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.0.0)
+- [**v36.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.2.0) / [**v36.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.1.0) / [**v36.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.0.0)
 
 ### 📔 Documentation
 - [色変化 (ncolor_data)](./dos-e0002-ncolorData)
+- [ローカルストレージ仕様](./LocalStorage)
 
 ## ⭐ v35 ([Changelog](./Changelog-v35))
 - ウィンドウサイズ（高さ）とステップゾーン位置により基準速度を変更
