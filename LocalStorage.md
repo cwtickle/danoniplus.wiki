@@ -56,6 +56,19 @@
 |maxCombo|200|ハイスコアのMaxCombo数|
 |fmaxCombo|50|ハイスコアのフリーズアローのMaxCombo数|
 |score|947000|ハイスコア|
+|rankMark|AAA|ハイスコア時のランク|
+|rankColor|#ff6666|ハイスコア時のランク色|
+|fast|30|ハイスコア時のFast数|
+|slow|22|ハイスコア時のSlow数|
+|adj|0.7|ハイスコア時の推定Adj（平均値ではない）|
+|excessive|`---`|ハイスコア時のExcessive数（設定時のみ。未設定時は`---`に設定）|
+|dateTime|2024/5/1 14:30:00|ハイスコア更新日時|
+|playStyle|3.5x, Brake|ハイスコア時の設定オプション（CopyResult用）|
+|fullCombo|true|フルコンボランプ (trueでランプ有効)|
+|perfect||パーフェクトランプ (trueでランプ有効)|
+|allPerfect||APランプ (trueでランプ有効)|
+|clearLamps|Normal, Hard|クリアランプリスト (ゲージごと、配列で管理)|
+|（カスタム変数）||ハイスコア時のカスタム変数値 (g_presetObj.resultVals で設定した変数)<br>※画面に表示できるのは `resultValsView` で指定した変数のみ|
 
 #### 作品別 (廃止項目)
 
@@ -90,6 +103,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v36.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v36.2.0)|・highscoresにFast/Slow、ランク等の情報を追加|
 |[v31.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.5.0)|・highscoresの管理キーに別キーモード時のキーとMirror可否の設定を追加|
 |[v31.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.0)|・作品別にHitPositionを自動保存する機能を実装|
 |[v28.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v28.2.1)|・作品別からDisplay設定の保存を取り止め|
