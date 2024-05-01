@@ -33,7 +33,7 @@
 ## v36.2.0 ([2024-05-01](https://github.com/cwtickle/danoniplus/releases/tag/v36.2.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v36.2.0/total)](https://github.com/cwtickle/danoniplus/archive/v36.2.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v36.2.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v36.2.0...master#files_bucket)
 - ⭐ 譜面明細画面にハイスコア表示を実装 ( PR [#1644](https://github.com/cwtickle/danoniplus/pull/1644), [#1646](https://github.com/cwtickle/danoniplus/pull/1646) )
-- ⭐ ハイスコアにFast/Slow、ランク等の情報をローカルストレージデータに追加 ( PR [#1644](https://github.com/cwtickle/danoniplus/pull/1644) )
+- ⭐ ハイスコアのFast/Slow、ランク等の情報をローカルストレージデータに追加 ( PR [#1644](https://github.com/cwtickle/danoniplus/pull/1644) )
 - 🛠️ キーコンフィグエラー部分の文言を見直し ( PR [#1645](https://github.com/cwtickle/danoniplus/pull/1645) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v36.2.0)
