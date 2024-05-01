@@ -6,15 +6,15 @@
 [^ Back to Update Info](./UpdateInfo#-v36-changelog)
 
 | **v36** | [**v35 ->**](./Changelog-v35)  
-(**🔖 [2 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av36)** )
+(**🔖 [3 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av36)** )
 
 ## 🔃 Files changed (v36)
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v36.1.0/danoni_main.js)|**v36.1.0**|
-|/js/lib|danoni_constants.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v36.0.0/danoni_constants.js)|[v36.0.0](./Changelog-latest#v3600-2024-04-15)|
-|/css|danoni_main.css|[📥](https://github.com/cwtickle/danoniplus/releases/download/v36.1.0/danoni_main.css)|**v36.1.0**|
+|/js|danoni_main.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v36.2.0/danoni_main.js)|**v36.2.0**|
+|/js/lib|danoni_constants.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v36.2.0/danoni_constants.js)|**v36.2.0**|
+|/css|danoni_main.css|[📥](https://github.com/cwtickle/danoniplus/releases/download/v36.1.0/danoni_main.css)|[v36.1.0](./Changelog-latest#v3610-2024-04-18)|
 
 <details>
 <summary>Changed file list before v35</summary>
@@ -29,6 +29,16 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v36.2.0 ([2024-05-01](https://github.com/cwtickle/danoniplus/releases/tag/v36.2.0))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v36.2.0/total)](https://github.com/cwtickle/danoniplus/archive/v36.2.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v36.2.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v36.2.0...master#files_bucket)
+- ⭐ 譜面明細画面にハイスコア表示を実装 ( PR [#1644](https://github.com/cwtickle/danoniplus/pull/1644), [#1646](https://github.com/cwtickle/danoniplus/pull/1646) )
+- ⭐ ハイスコアにFast/Slow、ランク等の情報をローカルストレージデータに追加 ( PR [#1644](https://github.com/cwtickle/danoniplus/pull/1644) )
+- 🛠️ キーコンフィグエラー部分の文言を見直し ( PR [#1645](https://github.com/cwtickle/danoniplus/pull/1645) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v36.2.0)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v36.1.0...v36.2.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v36.2.0)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v36.2.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v36.2.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v36.2.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v36.2.0/js/lib/danoni_constants.js)
 
 ## v36.1.0 ([2024-04-18](https://github.com/cwtickle/danoniplus/releases/tag/v36.1.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v36.1.0/total)](https://github.com/cwtickle/danoniplus/archive/v36.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v36.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v36.1.0...master#files_bucket)
