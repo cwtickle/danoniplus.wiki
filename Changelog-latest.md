@@ -40,6 +40,8 @@
 / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v36.1.0...v36.2.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v36.2.0)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v36.2.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v36.2.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v36.2.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v36.2.0/js/lib/danoni_constants.js)
 
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/24ed5e06-891f-42a7-bd61-1be9836c831e" width="50%"><img src="https://github.com/cwtickle/danoniplus/assets/44026291/3ef6d42e-626e-488b-a840-f96b89c41add" width="50%">
+
 ## v36.1.0 ([2024-04-18](https://github.com/cwtickle/danoniplus/releases/tag/v36.1.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v36.1.0/total)](https://github.com/cwtickle/danoniplus/archive/v36.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v36.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v36.1.0...master#files_bucket)
 - ⭐ フリーズアローのヒット時における個別色変化の動作仕様を変更 ( PR [#1642](https://github.com/cwtickle/danoniplus/pull/1642) )
