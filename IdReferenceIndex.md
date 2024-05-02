@@ -180,8 +180,6 @@
       - lnkDifInfo [[lbl.s_print](obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
         - scDifInfo
     - detailHighScore - ハイスコア表示描画エリア
-      - lblHighScore
-      - dataHighScore
       - lblHIi
       - lblHIiS
       - lblHShakin
