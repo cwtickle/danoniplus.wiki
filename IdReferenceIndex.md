@@ -34,6 +34,7 @@
 ## 設定画面
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/0a1ba4d0-a729-4630-90d3-53e2e5c308df" width="100%">  
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/3ce1cb51-b823-4fe6-adde-6a4447415fe5" width="100%">
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/46fbddd2-a3a0-4be6-964e-94705102afab" width="50%">
 
 - divBack
 - lblTitle
@@ -205,6 +206,7 @@
       - lblHSlowS
       - lblHAdj
       - lblHAdjS
+      - lblHAdjF
       - lblHExcessive
       - lblHExcessiveS
       - lblHRank
