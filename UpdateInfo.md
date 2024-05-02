@@ -18,6 +18,7 @@
 
 ### 📔 Documentation
 - [ゲーム画面の説明](./AboutGameSystem)
+- [ゲーム内で使用できるショートカット](./Shortcut)
 - [ID一覧](./IdReferenceIndex)
 - [色変化 (ncolor_data)](./dos-e0002-ncolorData)
 - [ローカルストレージ仕様](./LocalStorage)
