@@ -12,9 +12,11 @@
 - 色変化(新仕様)において矢印・フリーズアローの塗りつぶし部分の変化に対応
 - 色変化(新仕様)においてフリーズアローのレーン個別の色変化に対応
 - 譜面明細画面にハイスコア表示を実装
+- カラーグループ数を5から10に拡張、カラーピッカーで設定した色をリセットする機能を実装
+- 一時的に変更できるシャッフルグループ数を10から20に変更
 
 ### 💡 Feature Updates
-- [**v36.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.2.0) / [**v36.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.1.0) / [**v36.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.0.0)
+- [**v36.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.3.0) / [**v36.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.2.0) / [**v36.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.1.0) / [**v36.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.0.0)
 
 ### 📔 Documentation
 - [ゲーム画面の説明](./AboutGameSystem)
