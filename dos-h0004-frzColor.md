@@ -62,6 +62,7 @@ frzColor2, frzColor3, ... のように指定します。使い方はfrzColorと�
 
 |Version|変更内容|
 |----|----|
+|[v36.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v36.3.0)|・最大10セットまで指定できるよう拡張|
 |[v31.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.2.0)|・他譜面の`frzColor`名を指定することで他譜面のデータを参照する機能を追加|
 |[v27.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.5.0)|・$区切りの代替として改行区切りに対応|
 |[v21.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.1.0)|・2譜面目以降の個別設定に対応（譜面分割＆譜面番号可変時）|
