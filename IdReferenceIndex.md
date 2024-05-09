@@ -348,9 +348,11 @@
 - lnkStepRtnGroupL
 - lnkStepRtnGroupR
 - colorPickSprite
+  - lnkColorR
+  - lnkColorCopy
   - lblPickArrow
   - lblPickFrz
-  - lnkColorCopy
+  - lnkColorReset
   - pickarrow*N*
   - pickarrowShadow*N*
   - pickfrz*N*
