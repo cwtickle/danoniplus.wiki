@@ -24,6 +24,7 @@
 - [ID一覧](./IdReferenceIndex)
 - [色変化 (ncolor_data)](./dos-e0002-ncolorData)
 - [ローカルストレージ仕様](./LocalStorage)
+- 譜面ヘッダー仕様 ( [setColor](./dos-h0003-setColor) / [frzColor](./dos-h0004-frzColor) )
 
 ## ⭐ v35 ([Changelog](./Changelog-v35))
 - ウィンドウサイズ（高さ）とステップゾーン位置により基準速度を変更
