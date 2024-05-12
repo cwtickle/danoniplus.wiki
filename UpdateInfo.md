@@ -16,7 +16,7 @@
 - 一時的に変更できるシャッフルグループ数を10から20に変更
 
 ### 💡 Feature Updates
-- [**v36.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.3.0) / [**v36.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.2.0) / [**v36.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.1.0) / [**v36.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.0.0)
+- [v36.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v36.4.0) / [**v36.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.3.0) / [**v36.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.2.0) / [**v36.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.1.0) / [**v36.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v36.0.0)
 
 ### 📔 Documentation
 - [ゲーム画面の説明](./AboutGameSystem)
