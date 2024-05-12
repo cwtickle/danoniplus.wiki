@@ -83,6 +83,9 @@
 |--keyconfig-colorType-x|.keyconfig_ColorType::first-letter|color||
 |--keyconfig-changekey-x|.keyconfig_Changekey|color||
 |--keyconfig-defaultkey-x|.keyconfig_Defaultkey|color||
+|--keyconfig-colorGr-x|.keyconfig_ColorGr::first-letter|color|未指定時は`--keyconfig-colorType-x`の色を適用|
+|--keyconfig-shuffleGr-x|.keyconfig_ShuffleGr::first-letter|color|未指定時は`--settings-shuffle-x`の色を適用|
+|--keyconfig-stepRtnGr-x|.keyconfig_StepRtnGr::first-letter|color|未指定時は`--settings-adjustment-x`の色を適用|
 
 ### ステップゾーン
 ```
@@ -295,6 +298,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v36.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v36.4.0)|・キーコンフィグのColorGr./ShuffleGr./StepRtnGr.の色(`--keyconfig-colorGr-x`, `--keyconfig-shuffleGr-x``--keyconfig-stepRtnGr-x`)を追加|
 |[v34.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v34.5.1)|・譜面明細子画面(DifLevel)のレーン別矢印数の最大・最小値の色(`--settings-maxArrowCnts-x`, `--settings-minArrowCnts-x`)を追加|
 |[v33.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.2.0)|・全体の画面枠の設定(`--back-border-x`)を追加|
 |[v33.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.1)|・判定系の表記においてグラデーション指定を取り止め|
