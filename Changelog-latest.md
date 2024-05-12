@@ -6,15 +6,15 @@
 [^ Back to Update Info](./UpdateInfo#-v36-changelog)
 
 | **v36** | [**v35 ->**](./Changelog-v35)  
-(**🔖 [7 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av36)** )
+(**🔖 [8 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av36)** )
 
 ## 🔃 Files changed (v36)
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v36.3.2/danoni_main.js)|**v36.3.2**|
-|/js/lib|danoni_constants.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v36.3.2/danoni_constants.js)|**v36.3.2**|
-|/css|danoni_main.css|[📥](https://github.com/cwtickle/danoniplus/releases/download/v36.1.0/danoni_main.css)|[v36.1.0](./Changelog-latest#v3610-2024-04-18)|
+|/js|danoni_main.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v36.4.0/danoni_main.js)|**v36.4.0**|
+|/js/lib|danoni_constants.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v36.4.0/danoni_constants.js)|**v36.4.0**|
+|/css|danoni_main.css|[📥](https://github.com/cwtickle/danoniplus/releases/download/v36.4.0/danoni_main.css)|**v36.4.0**|
 
 <details>
 <summary>Changed file list before v35</summary>
@@ -29,6 +29,17 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v36.4.0 ([2024-05-12](https://github.com/cwtickle/danoniplus/releases/tag/v36.4.0))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v36.4.0/total)](https://github.com/cwtickle/danoniplus/archive/v36.4.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v36.4.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v36.4.0...master#files_bucket)
+- 🛠️ 空押し設定（Excessive）が変更不可かつ有効のときに設定画面にその旨を表示するよう変更 ( PR [#1657](https://github.com/cwtickle/danoniplus/pull/1657) )
+- 🛠️ 設定画面の各項目のオンマウスで下線が出るよう変更 ( PR [#1658](https://github.com/cwtickle/danoniplus/pull/1658) )
+- 🛠️ 譜面明細画面の各ボタンのオンマウス説明文を追加 ( PR [#1658](https://github.com/cwtickle/danoniplus/pull/1658) )
+- 🛠️ 譜面明細画面と譜面選択リストの組み合わせにより、ウィンドウの端が見えてしまう問題を見直し ( PR [#1658](https://github.com/cwtickle/danoniplus/pull/1658) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v36.4.0)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v36.3.2...v36.4.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v36.4.0)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v36.4.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v36.4.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v36.4.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v36.4.0/js/lib/danoni_constants.js)[🔴](https://github.com/cwtickle/danoniplus/blob/v36.4.0/css/danoni_main.css)
 
 ## v36.3.2 ([2024-05-11](https://github.com/cwtickle/danoniplus/releases/tag/v36.3.2))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v36.3.2/total)](https://github.com/cwtickle/danoniplus/archive/v36.3.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v36.3.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v36.3.2...master#files_bucket)
