@@ -67,6 +67,8 @@
 / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v36.2.1...v36.3.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v36.3.0)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v36.3.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v36.3.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v36.3.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v36.3.0/js/lib/danoni_constants.js)
 
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/6f673706-38ab-44c8-bd60-cfedc793ac27" width="50%"><img src="https://github.com/cwtickle/danoniplus/assets/44026291/45168347-0dac-48a8-87e9-ad903ffc4c78" width="50%">
+
 ## v36.2.1 ([2024-05-02](https://github.com/cwtickle/danoniplus/releases/tag/v36.2.1))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v36.2.1/total)](https://github.com/cwtickle/danoniplus/archive/v36.2.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v36.2.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v36.2.1...master#files_bucket)
 - 🐞 **B)** Accuracyが計算外のときに結果画面でエラーになることがある問題を修正 ( PR [#1648](https://github.com/cwtickle/danoniplus/pull/1648) ) <- :boom: [**v36.2.0**](./Changelog-latest#v3620-2024-05-01)
