@@ -39,6 +39,7 @@
 |----|----|
 |[v28.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.4.0)|・Motionの軌道加算分の計算式を変更<br>・Motionに「Hi-Boost」を追加|
 |[v23.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.1)|・Motion「Boost」の軌道計算式を変更|
+|[v8.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v8.0.0)|・「speed_data」「speed_change」の区別を廃止|
 |[v1.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.0)|・初期実装|
 
 | [< オーディオ仕様](./Audio) | **速度変化・Motionオプション仕様** | [判定仕様 >](./AboutJudgment) |
