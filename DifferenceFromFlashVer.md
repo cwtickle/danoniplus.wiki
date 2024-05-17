@@ -111,8 +111,8 @@
 |速度変化(全体)|:heavy_check_mark:|:heavy_check_mark:|:warning:<br>(専用エディター必須)|
 |速度変化(個別)|:heavy_check_mark:|:heavy_check_mark:|:x:|
 |マイナス速度|:heavy_check_mark:|:heavy_check_mark:|:x:|
-|色変化(全体)|:heavy_check_mark:|:warning:<br>(フリーズアローはグループ指定のみ)|:x:|
-|色変化(個別)|:heavy_check_mark:|:warning:<br>(フリーズアローはグループ指定のみ)|:x:|
+|色変化(全体)|:heavy_check_mark:|:warning:<br>(フリーズアローは<br>グループ指定のみ)|:x:|
+|色変化(個別)|:heavy_check_mark:|:warning:<br>(フリーズアローは<br>グループ指定のみ)|:x:|
 |歌詞表示|:heavy_check_mark:|:heavy_check_mark:|:x:|
 |歌詞表示の<br>フェードイン・アウト|:heavy_check_mark:|:x:|:heavy_minus_sign:|
 |歌詞表示の<br>表示位置変更|:heavy_check_mark:|:x:|:heavy_minus_sign:|
