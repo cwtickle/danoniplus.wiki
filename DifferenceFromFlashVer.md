@@ -221,7 +221,7 @@
 |項目|CW Edition<br>(GitHub)|ParaFla! ver 5.34x<br>(おにぎり☆ぼっくす)|Flash MX ver2<br>(祭'05)|
 |----|----|----|----|
 |ハイスコア|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|
-|プレイ・クリア回数|:x:|:heavy_check_mark:|:heavy_minus_sign:|
+|プレイ・クリア回数|:warning:<br>(クリア状況のみ)|:heavy_check_mark:|:heavy_minus_sign:|
 |譜面位置調整 (Adjustment)|:heavy_check_mark:|:heavy_check_mark:|:heavy_minus_sign:|
 |音量調整|:heavy_check_mark:|:x:|:heavy_minus_sign:|
 |画面内の非表示化 (Dark)|:heavy_check_mark:|:x:|:heavy_minus_sign:|
