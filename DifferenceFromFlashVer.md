@@ -118,6 +118,8 @@
 |歌詞表示の<br>表示位置変更|:heavy_check_mark:|:x:|:heavy_minus_sign:|
 |歌詞表示の<br>フォント変更|:heavy_check_mark:|:x:|:heavy_minus_sign:|
 |背景、マスク表示|:heavy_check_mark:<br>(譜面データ形式で指定)|:warning:<br>(Parafla!にて<br>独自カスタマイズ)|:warning:<br>(Flashにて<br>独自カスタマイズ)|
+|キー数変更|:heavy_check_mark:|:x:|:heavy_minus_sign:|
+|スクロール反転|:heavy_check_mark:|:x:|:heavy_minus_sign:|
 
 ## プレイ中の設定
 
