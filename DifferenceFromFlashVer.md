@@ -111,8 +111,8 @@
 |速度変化(全体)|:heavy_check_mark:|:heavy_check_mark:|:warning:<br>(専用エディター必須)|
 |速度変化(個別)|:heavy_check_mark:|:heavy_check_mark:|:x:|
 |マイナス速度|:heavy_check_mark:|:heavy_check_mark:|:x:|
-|色変化(全体)|:heavy_check_mark:|:heavy_check_mark:|:x:|
-|色変化(個別)|:heavy_check_mark:|:heavy_check_mark:|:x:|
+|色変化(全体)|:heavy_check_mark:|:warning:<br>(フリーズアローはグループ指定のみ)|:x:|
+|色変化(個別)|:heavy_check_mark:|:warning:<br>(フリーズアローはグループ指定のみ)|:x:|
 |歌詞表示|:heavy_check_mark:|:heavy_check_mark:|:x:|
 |歌詞表示の<br>フェードイン・アウト|:heavy_check_mark:|:x:|:heavy_minus_sign:|
 |歌詞表示の<br>表示位置変更|:heavy_check_mark:|:x:|:heavy_minus_sign:|
@@ -182,15 +182,17 @@
 |判定キャラクタの位置 (JudgePos)|:x:|:heavy_check_mark:|:x:|
 |判定幅の設定 (JudgeRange)|:x:|:heavy_check_mark:|:x:|
 |Fast/Slow表示 (TimingCheck)|:heavy_check_mark:|:heavy_check_mark:|:x:|
-|空押し判定有無 (Pgya)|:x:|:heavy_check_mark:|:x:|
+|空押し判定有無 (Pgya)|:heavy_check_mark:|:heavy_check_mark:|:x:|
 |矢印色調整 (ColorType)|:heavy_check_mark:|:heavy_check_mark:|:x:|
 |矢印色の部分変更|:heavy_check_mark:|:x:|:x:|
+|矢印色のカスタマイズ|:heavy_check_mark:|:x:|:x:|
 
 ## オプション（環境設定）
 
 |項目|CW Edition<br>(GitHub)|ParaFla! ver 5.34x<br>(おにぎり☆ぼっくす)|Flash MX ver2<br>(祭'05)|
 |----|----|----|----|
 |譜面位置調整 (Adjustment)|:heavy_check_mark:|:heavy_check_mark:|:x:|
+|判定位置調整 (HitPosition)|:heavy_check_mark:|:x:|:x:|
 |速度変化・色変化OFF|:heavy_check_mark:|:heavy_check_mark:|:x:|
 |フェードイン|:heavy_check_mark:|:heavy_check_mark:|:x:|
 |音量調整|:heavy_check_mark:|:heavy_check_mark:|:x:|
@@ -209,6 +211,8 @@
 |譜面レベル表示|:heavy_check_mark:|:x:|:x:|
 |レーン別矢印数|:heavy_check_mark:|:x:|:x:|
 |3つ押し箇所表示|:heavy_check_mark:|:x:|:x:|
+|ハイスコア表示|:heavy_check_mark:|:heavy_check_mark:|:x:|
+|ハイスコアリザルトのコピー|:heavy_check_mark:|:heavy_check_mark:|:x:|
 
 ## ローカルデータ保存
 
