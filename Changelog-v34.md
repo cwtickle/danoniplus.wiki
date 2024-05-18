@@ -33,7 +33,7 @@
 - 🛠️ 結果画面の旧Twitter、GitterのリンクをX, Discordに変更 ( PR [#1661](https://github.com/cwtickle/danoniplus/pull/1661) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v34.7.5)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.7.3...v34.7.5#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v34.7.5)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.7.4...v34.7.5#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v34.7.5)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.7.5.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.7.5.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.7.5/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v34.7.5/js/lib/danoni_constants.js)
 / 🎣 [**v36.4.1**](./Changelog-latest#v3641-2024-05-18)
 
