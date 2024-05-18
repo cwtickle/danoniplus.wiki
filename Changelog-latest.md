@@ -6,7 +6,7 @@
 [^ Back to Update Info](./UpdateInfo#-v36-changelog)
 
 | **v36** | [**v35 ->**](./Changelog-v35)  
-(**🔖 [8 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av36)** )
+(**🔖 [9 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av36)** )
 
 ## 🔃 Files changed (v36)
 
