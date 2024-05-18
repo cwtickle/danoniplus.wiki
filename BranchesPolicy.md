@@ -3,6 +3,8 @@
 # ブランチポリシー / Branches Policy
 - Dancing☆Onigiri (CW Edition)では、複数ブランチにより管理しています。  
 
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/b1ed0a5a-5cb9-4699-9083-5294bdd05762" width="100%">
+
 ## master
 - リリース専用ブランチ。  
 コミット間違いを除き、このブランチからリリースされます。  
@@ -28,8 +30,6 @@ Contributor及び管理者はこのブランチへPull Requestを行います。
 
 ## hotfix/*
 - ローカル管理用の不具合修正用ブランチです。
-
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/b1ed0a5a-5cb9-4699-9083-5294bdd05762" width="100%">
 
 <!--
 ```mermaid
