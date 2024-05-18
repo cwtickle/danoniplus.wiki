@@ -178,8 +178,8 @@
 |<kbd>Escape</kbd>|前の画面へ(もしくは<kbd>Shift</kbd>+<kbd>Tab</kbd>)<br>Go to the previous screen (can also use <kbd>Shift</kbd>+<kbd>Tab</kbd>)|
 |<kbd>C</kbd>|結果をクリップボードへコピー(<kbd>Ctrl</kbd>+<kbd>C</kbd>)時は無効)<br>Copy the result to the clipboard (Invalid when <kbd>Ctrl</kbd>+<kbd>C</kbd>)|
 |<kbd>Shift</kbd>+<kbd>C</kbd>|結果(デフォルトフォーマット)をクリップボードへコピー<br>Copy the result (Default Format) to the clipboard|
-|<kbd>T</kbd>|結果をTwitterへ投稿<br>Post the results to Twitter|
-|<kbd>G</kbd>|結果をGitterへ投稿（リンクのみ）<br>Post the results to Gitter (link only)|
+|<kbd>X</kbd>|結果をX (Twitter)へ投稿<br>Post the results to X (Twitter)|
+|<kbd>D</kbd>|結果をDiscordへ投稿（リンクのみ）<br>Post the results to Discord server (link only)|
 |<kbd>P</kbd>|結果をSNS投稿用の画像として作成しクリップボードへコピー<br>Create the result as an image for SNS posting and copy it to the clipboard|
 |<kbd>Shift</kbd>+<kbd>P</kbd>|SNS投稿用の画像を表示（コピー可能）<br>Display images for SNS posting (can be copied)|
 |<kbd>Backspace</kbd>|リトライ(MacOS/iPadでは<kbd>Delete</kbd>)<br>Play again (<kbd>Delete</kbd> in MacOS, iPad)|
@@ -192,6 +192,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v36.4.1](https://github.com/cwtickle/danoniplus/releases/tag/v36.4.1)|・Twitter投稿のショートカットキーを「T」から「X」に変更<br>・GitterリンクをDiscordリンクへ変更<br>・Discordリンクのショートカットキーを「G」から「D」に変更|
 |[v36.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v36.2.0)|・ハイスコア表示及びハイスコアをクリップボードへコピーするショートカットを追加|
 |[v35.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v35.4.0)|・Display設定の拡張用ショートカットを追加|
 |[v34.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v34.6.0)|・デフォルトのリザルトデータコピー用のショートカットを追加|
