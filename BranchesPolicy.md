@@ -29,6 +29,9 @@ Contributor及び管理者はこのブランチへPull Requestを行います。
 ## hotfix/*
 - ローカル管理用の不具合修正用ブランチです。
 
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/b1ed0a5a-5cb9-4699-9083-5294bdd05762" width="100%">
+
+<!--
 ```mermaid
 gitGraph
    commit id:"000" tag:"v19.5.0"
@@ -64,5 +67,6 @@ gitGraph
    checkout main
    merge develop tag:"v20.0.0"
 ```
+-->
 
 | [< 機能実装方針](./FunctionalPolicy) | **ブランチポリシー** | [バージョン管理ポリシー >](./VersioningPolicy) |
