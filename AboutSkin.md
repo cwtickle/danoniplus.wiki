@@ -256,6 +256,7 @@
 |--button-bg-sns|.button_Tweet|background||
 |--button-colorHover-sns-x|.button_Tweet:hover|color|オンマウス用|
 |--button-bgHover-sns|.button_Tweet:hover|background|オンマウス用|
+|--button-bgHover-discord|.button_Discord:hover|background|オンマウス用　※Discordリンクで使用|
 
 ### ボタン (ON/OFFボタン)
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/6f6b6135-b863-4ba4-89bd-3024bdcae8fa" width="50%">
@@ -298,6 +299,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v36.4.1](https://github.com/cwtickle/danoniplus/releases/tag/v36.4.1)|・Discordリンクのオンマウスの色(`--button-bgHover-discord`)を追加|
 |[v36.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v36.4.0)|・キーコンフィグのColorGr./ShuffleGr./StepRtnGr.の色(`--keyconfig-colorGr-x`, `--keyconfig-shuffleGr-x``--keyconfig-stepRtnGr-x`)を追加|
 |[v34.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v34.5.1)|・譜面明細子画面(DifLevel)のレーン別矢印数の最大・最小値の色(`--settings-maxArrowCnts-x`, `--settings-minArrowCnts-x`)を追加|
 |[v33.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.2.0)|・全体の画面枠の設定(`--back-border-x`)を追加|
