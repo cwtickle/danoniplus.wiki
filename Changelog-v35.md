@@ -4,14 +4,14 @@
 [^ Back to Update Info](./UpdateInfo#-v35-changelog)
 
 [**<- v36**](./Changelog-latest) | **v35** | [**v34 ->**](./Changelog-v34)  
-(**🔖 [9 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av35)** )
+(**🔖 [10 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av35)** )
 
 ## 🔃 Files changed (v35)
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v35.5.0/danoni_main.js)|**v35.5.0**|
-|/js/lib|danoni_constants.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v35.5.0/danoni_constants.js)|**v35.5.0**|
+|/js|danoni_main.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v35.5.1/danoni_main.js)|**v35.5.1**|
+|/js/lib|danoni_constants.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v35.5.1/danoni_constants.js)|**v35.5.1**|
 
 <details>
 <summary>Changed file list before v34</summary>
@@ -27,6 +27,17 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v35.5.1 ([2024-05-18](https://github.com/cwtickle/danoniplus/releases/tag/v35.5.1))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v35.5.1/total)](https://github.com/cwtickle/danoniplus/archive/v35.5.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.5.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.5.1...support/v35#files_bucket)
+- 🛠️ 結果画面の旧Twitter、GitterのリンクをX, Discordに変更 ( PR [#1661](https://github.com/cwtickle/danoniplus/pull/1661) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v35.5.1)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v35.5.0...v35.5.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v35.5.1)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v35.5.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v35.5.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v35.5.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v35.5.1/js/lib/danoni_constants.js)
+/ 🎣 [**v36.4.1**](./Changelog-latest#v3641-2024-05-18)
+
+---
 
 ## v35.5.0 ([2024-04-03](https://github.com/cwtickle/danoniplus/releases/tag/v35.5.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v35.5.0/total)](https://github.com/cwtickle/danoniplus/archive/v35.5.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.5.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.5.0...support/v35#files_bucket)
