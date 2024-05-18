@@ -29,7 +29,7 @@
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
 ## v35.5.1 ([2024-05-18](https://github.com/cwtickle/danoniplus/releases/tag/v35.5.1))
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v35.5.1/total)](https://github.com/cwtickle/danoniplus/archive/v35.5.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.5.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.5.1...support/v35#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v35.5.1/total)](https://github.com/cwtickle/danoniplus/archive/v35.5.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.5.1/support/v35?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.5.1...support/v35#files_bucket)
 - 🛠️ 結果画面の旧Twitter、GitterのリンクをX, Discordに変更 ( PR [#1661](https://github.com/cwtickle/danoniplus/pull/1661) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v35.5.1)
@@ -40,7 +40,7 @@
 ---
 
 ## v35.5.0 ([2024-04-03](https://github.com/cwtickle/danoniplus/releases/tag/v35.5.0))
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v35.5.0/total)](https://github.com/cwtickle/danoniplus/archive/v35.5.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.5.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.5.0...support/v35#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v35.5.0/total)](https://github.com/cwtickle/danoniplus/archive/v35.5.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.5.0/support/v35?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.5.0...support/v35#files_bucket)
 - ⭐ 横幅が900pxを超えるときに、ボタンの伸縮を固定するよう変更 ( PR [#1634](https://github.com/cwtickle/danoniplus/pull/1634) )
 - 🛠️ キーコンフィグ画面で横スクロールが必要な場合に、表示するよう変更 ( PR [#1634](https://github.com/cwtickle/danoniplus/pull/1634) )
 - 🐞 **C)** キーコンフィグ画面でオブジェクトが画面外になるとき、キーを押しても画面が見える位置に移動しない問題を修正 ( PR [#1634](https://github.com/cwtickle/danoniplus/pull/1634) ) <- :boom: [**v30.0.1**](./Changelog-v30#v3001-2023-02-11)
@@ -50,7 +50,7 @@
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v35.5.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v35.5.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v35.5.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v35.5.0/js/lib/danoni_constants.js)
 
 ## v35.4.5 ([2024-03-28](https://github.com/cwtickle/danoniplus/releases/tag/v35.4.5))
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v35.4.5/total)](https://github.com/cwtickle/danoniplus/archive/v35.4.5.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.4.5/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.4.5...support/v35#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v35.4.5/total)](https://github.com/cwtickle/danoniplus/archive/v35.4.5.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.4.5/support/v35?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.4.5...support/v35#files_bucket)
 - 🐞 **C)** カスタムキー定義のkeyGroupOrderX, flatModeXのローカル保存後、その情報が取り出せない問題を修正 ( PR [#1630](https://github.com/cwtickle/danoniplus/pull/1630), [#1632](https://github.com/cwtickle/danoniplus/pull/1632) ) <- :boom: [**v35.1.0**](./Changelog-v35#v3510-2024-02-03) / [**v35.4.1**](./Changelog-v35#v3541-2024-02-23)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v35.4.5)
@@ -58,7 +58,7 @@
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v35.4.5.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v35.4.5.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v35.4.5/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v35.4.5/js/lib/danoni_constants.js)
 
 ## v35.4.3 ([2024-03-17](https://github.com/cwtickle/danoniplus/releases/tag/v35.4.3))
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v35.4.3/total)](https://github.com/cwtickle/danoniplus/archive/v35.4.3.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.4.3/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.4.3...support/v35#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v35.4.3/total)](https://github.com/cwtickle/danoniplus/archive/v35.4.3.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.4.3/support/v35?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.4.3...support/v35#files_bucket)
 - 🐞 **C)** フリーズアローの終点と始点が近いとき、キーを押しても次のフリーズアローが反応しないことがある問題を修正 ( PR [#1627](https://github.com/cwtickle/danoniplus/pull/1627), [#1628](https://github.com/cwtickle/danoniplus/pull/1628) ) <- :boom: [**v29.0.1**](./Changelog-v29#v2901-2022-11-05)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v35.4.3)
@@ -66,7 +66,7 @@
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v35.4.3.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v35.4.3.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v35.4.3/js/danoni_main.js)<br>❤️ goe (@goe0), apoi
 
 ## v35.4.2 ([2024-02-29](https://github.com/cwtickle/danoniplus/releases/tag/v35.4.2))
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v35.4.2/total)](https://github.com/cwtickle/danoniplus/archive/v35.4.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.4.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.4.2...support/v35#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v35.4.2/total)](https://github.com/cwtickle/danoniplus/archive/v35.4.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.4.2/support/v35?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.4.2...support/v35#files_bucket)
 - 🐞 **C)** 環境によりタイトルの背景矢印が表示されない問題を修正 ( PR [#1625](https://github.com/cwtickle/danoniplus/pull/1625) ) <- :boom: [**v34.7.0**](./Changelog-v34#v3470-2024-01-12)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v35.4.2)
@@ -74,7 +74,7 @@
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v35.4.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v35.4.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v35.4.2/js/danoni_main.js)
 
 ## v35.4.1 ([2024-02-23](https://github.com/cwtickle/danoniplus/releases/tag/v35.4.1))
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v35.4.1/total)](https://github.com/cwtickle/danoniplus/archive/v35.4.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.4.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.4.1...support/v35#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v35.4.1/total)](https://github.com/cwtickle/danoniplus/archive/v35.4.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.4.1/support/v35?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.4.1...support/v35#files_bucket)
 - ⭐ カスタムキー定義に強制的にステップゾーンをFlat化する設定を追加 ( PR [#1620](https://github.com/cwtickle/danoniplus/pull/1620) )
 - ⭐ Displayオプションの「StepZone」に「FlatBar」設定を追加 ( PR [#1620](https://github.com/cwtickle/danoniplus/pull/1620), [#1623](https://github.com/cwtickle/danoniplus/pull/1623) )
 - ⭐ 上下両方にステップゾーンがある場合、両方に「Flat」の線が出るように変更 ( PR [#1620](https://github.com/cwtickle/danoniplus/pull/1620) )
@@ -89,7 +89,7 @@
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v35.4.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v35.4.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v35.4.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v35.4.1/js/lib/danoni_constants.js)
 
 ## v35.3.0 ([2024-02-16](https://github.com/cwtickle/danoniplus/releases/tag/v35.3.0))
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v35.3.0/total)](https://github.com/cwtickle/danoniplus/archive/v35.3.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.3.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.3.0...support/v35#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v35.3.0/total)](https://github.com/cwtickle/danoniplus/archive/v35.3.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.3.0/support/v35?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.3.0...support/v35#files_bucket)
 - ⭐ カスタムキーの略記指定の組み合わせに対応 ( PR [#1618](https://github.com/cwtickle/danoniplus/pull/1618) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v35.3.0)
@@ -98,7 +98,7 @@
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v35.3.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v35.3.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v35.3.0/js/danoni_main.js)
 
 ## v35.2.1 ([2024-02-08](https://github.com/cwtickle/danoniplus/releases/tag/v35.2.1))
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v35.2.1/total)](https://github.com/cwtickle/danoniplus/archive/v35.2.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.2.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.2.1...support/v35#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v35.2.1/total)](https://github.com/cwtickle/danoniplus/archive/v35.2.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.2.1/support/v35?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.2.1...support/v35#files_bucket)
 - ⭐ カスタムキー用に一部の部分キー定義を標準実装 ( PR [#1614](https://github.com/cwtickle/danoniplus/pull/1614) )
 - ⭐ カスタムキーの略記指定パターンを追加 ( PR [#1614](https://github.com/cwtickle/danoniplus/pull/1614), [#1616](https://github.com/cwtickle/danoniplus/pull/1616) )
 
@@ -108,7 +108,7 @@
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v35.2.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v35.2.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v35.2.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v35.2.1/js/lib/danoni_constants.js)
 
 ## v35.1.0 ([2024-02-03](https://github.com/cwtickle/danoniplus/releases/tag/v35.1.0))
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v35.1.0/total)](https://github.com/cwtickle/danoniplus/archive/v35.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.1.0...support/v35#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v35.1.0/total)](https://github.com/cwtickle/danoniplus/archive/v35.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.1.0/support/v35?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.1.0...support/v35#files_bucket)
 - ⭐ keyGroupOrderをカスタムキー定義の1項目として追加 ( PR [#1612](https://github.com/cwtickle/danoniplus/pull/1612) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v35.1.0)
@@ -117,7 +117,7 @@
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v35.1.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v35.1.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v35.1.0/js/danoni_main.js)
 
 ## v35.0.0 ([2024-01-28](https://github.com/cwtickle/danoniplus/releases/tag/v35.0.0))
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v35.0.0/total)](https://github.com/cwtickle/danoniplus/archive/v35.0.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.0.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.0.0...support/v35#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v35.0.0/total)](https://github.com/cwtickle/danoniplus/archive/v35.0.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.0.0/support/v35?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.0.0...support/v35#files_bucket)
 - ⭐ ウィンドウサイズ（高さ）とステップゾーン位置により基準速度を変更 ( PR [#1608](https://github.com/cwtickle/danoniplus/pull/1608) )
 - ⭐ Appearance設定で可視範囲を明記するよう変更 ( PR [#1608](https://github.com/cwtickle/danoniplus/pull/1608) )
 - ⭐ ウィンドウサイズ（高さ）を外部パラメータから変更できる機能を追加 ( PR [#1608](https://github.com/cwtickle/danoniplus/pull/1608) )
