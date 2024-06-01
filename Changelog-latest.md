@@ -6,16 +6,16 @@
 [^ Back to Update Info](./UpdateInfo#-v36-changelog)
 
 | **v36** | [**v35 ->**](./Changelog-v35)  
-(**🔖 [9 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av36)** )
+(**🔖 [10 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av36)** )
 
 ## 🔃 Files changed (v36)
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v36.4.1/danoni_main.js)|**v36.4.1**|
-|/js/lib|danoni_constants.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v36.4.1/danoni_constants.js)|**v36.4.1**|
-|/css|danoni_main.css|[📥](https://github.com/cwtickle/danoniplus/releases/download/v36.4.1/danoni_main.css)|**v36.4.1**|
-|/skin|danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css|[📥](https://github.com/cwtickle/danoniplus/releases/download/v36.4.1/skin_css.zip)|**v36.4.1**|
+|/js|danoni_main.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v36.4.2/danoni_main.js)|**v36.4.2**|
+|/js/lib|danoni_constants.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v36.4.1/danoni_constants.js)|[v36.4.1](./Changelog-latest#v3641-2024-05-18)|
+|/css|danoni_main.css|[📥](https://github.com/cwtickle/danoniplus/releases/download/v36.4.1/danoni_main.css)|[v36.4.1](./Changelog-latest#v3641-2024-05-18)|
+|/skin|danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css|[📥](https://github.com/cwtickle/danoniplus/releases/download/v36.4.1/skin_css.zip)|[v36.4.1](./Changelog-latest#v3641-2024-05-18)|
 
 <details>
 <summary>Changed file list before v35</summary>
@@ -29,6 +29,15 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v36.4.2 ([2024-06-01](https://github.com/cwtickle/danoniplus/releases/tag/v36.4.2))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v36.4.2/total)](https://github.com/cwtickle/danoniplus/archive/v36.4.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v36.4.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v36.4.2...master#files_bucket)
+- 🐞 **B)** 色変化、歌詞表示、背景・マスクモーションにおいて不要な文字までトリムしてしまう問題を修正 ( PR [#1665](https://github.com/cwtickle/danoniplus/pull/1665) ) <- :boom: [**v36.0.0**](./Changelog-latest#v3600-2024-04-15)
+- 🐞 背景・マスクモーションで深度を空で指定したときに`[loop][jump]`コマンドがスキップされる問題を修正 ( PR [#1666](https://github.com/cwtickle/danoniplus/pull/1666) ) <- :boom: [**v36.3.0**](./Changelog-latest#v3630-2024-05-08)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v36.4.2)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v36.4.1...v36.4.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v36.4.2)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v36.4.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v36.4.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v36.4.2/js/danoni_main.js)
 
 ## v36.4.1 ([2024-05-18](https://github.com/cwtickle/danoniplus/releases/tag/v36.4.1))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v36.4.1/total)](https://github.com/cwtickle/danoniplus/archive/v36.4.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v36.4.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v36.4.1...master#files_bucket)
