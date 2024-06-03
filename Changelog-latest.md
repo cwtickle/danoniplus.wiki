@@ -30,6 +30,10 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
+## Upcoming Features
+- ⭐ Shuffle設定に縦連打が発生しにくいオプションを追加 ( PR [#1668](https://github.com/cwtickle/danoniplus/pull/1668) )
+- 🛠️ 全押し中にフリーズアローがいた場合、S-Randomロード中にエラーで止まらないよう処理を改善 ( PR [#1668](https://github.com/cwtickle/danoniplus/pull/1668) )
+
 ## v36.4.2 ([2024-06-01](https://github.com/cwtickle/danoniplus/releases/tag/v36.4.2))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v36.4.2/total)](https://github.com/cwtickle/danoniplus/archive/v36.4.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v36.4.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v36.4.2...master#files_bucket)
 - 🐞 **B)** 色変化、歌詞表示、背景・マスクモーションにおいて全角空白や改行など想定外な文字まで自動除去してしまう問題を修正 ( PR [#1665](https://github.com/cwtickle/danoniplus/pull/1665) ) <- :boom: [**v36.0.0**](./Changelog-latest#v3600-2024-04-15)
