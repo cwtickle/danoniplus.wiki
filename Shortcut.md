@@ -138,7 +138,7 @@
 |<kbd>Enter</kbd> or <kbd>NumEnter</kbd>|次の画面へ<br>Go to next screen|
 |<kbd>Tab</kbd>|設定画面（Settings）へ<br>Go to display setting screen|
 
-## Keyconfig / キーコンフィグ（矢印に対応するキーの割り当て）
+## KeyConfig / キーコンフィグ（矢印に対応するキーの割り当て）
 <img src="https://github.com/cwtickle/danoniplus-docs/assets/44026291/5ca98f40-2872-4276-aa27-83d1a3110d88" width="70%">
 
 |対応キー|操作|
