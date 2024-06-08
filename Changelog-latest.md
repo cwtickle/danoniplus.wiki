@@ -6,14 +6,14 @@
 [^ Back to Update Info](./UpdateInfo#-v36-changelog)
 
 | **v36** | [**v35 ->**](./Changelog-v35)  
-(**🔖 [11 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av36)** )
+(**🔖 [12 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av36)** )
 
 ## 🔃 Files changed (v36)
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v36.5.0/danoni_main.js)|**v36.5.0**|
-|/js/lib|danoni_constants.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v36.5.0/danoni_constants.js)|**v36.5.0**|
+|/js|danoni_main.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v36.6.0/danoni_main.js)|**v36.6.0**|
+|/js/lib|danoni_constants.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v36.6.0/danoni_constants.js)|**v36.6.0**|
 |/css|danoni_main.css|[📥](https://github.com/cwtickle/danoniplus/releases/download/v36.4.1/danoni_main.css)|[v36.4.1](./Changelog-latest#v3641-2024-05-18)|
 |/skin|danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css|[📥](https://github.com/cwtickle/danoniplus/releases/download/v36.4.1/skin_css.zip)|[v36.4.1](./Changelog-latest#v3641-2024-05-18)|
 
@@ -29,6 +29,18 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v36.6.0 ([2024-06-08](https://github.com/cwtickle/danoniplus/releases/tag/v36.6.0))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v36.6.0/total)](https://github.com/cwtickle/danoniplus/archive/v36.6.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v36.6.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v36.6.0...master#files_bucket)
+- ⭐ シャッフルグループ数の上限をキー毎に変えるよう変更 ( PR [#1672](https://github.com/cwtickle/danoniplus/pull/1672) )
+- 🛠️ Mirror/X-Mirrorのハイスコア保存条件の変更、関連メッセージの追加 ( PR [#1672](https://github.com/cwtickle/danoniplus/pull/1672) )
+- 🛠️ シャッフル利用時、通常と異なるシャッフルグループを指定した場合の譜面名の表記を変更 ( PR [#1672](https://github.com/cwtickle/danoniplus/pull/1672) )
+- 🛠️ Xのポスト用URLの変更 ( PR [#1671](https://github.com/cwtickle/danoniplus/pull/1671) )
+- 🐞 **C)** Hudden+/Sudden+でHitPosition変更時、フィルター用のバーと実際に隠れる位置がずれる問題を修正 ( PR [#1673](https://github.com/cwtickle/danoniplus/pull/1673) ) <- :boom: [**v31.0.0**](./Changelog-v31#v3100-2023-03-20)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v36.6.0)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v36.5.0...v36.6.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v36.6.0)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v36.6.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v36.6.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v36.6.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v36.6.0/js/lib/danoni_constants.js)
 
 ## v36.5.0 ([2024-06-05](https://github.com/cwtickle/danoniplus/releases/tag/v36.5.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v36.5.0/total)](https://github.com/cwtickle/danoniplus/archive/v36.5.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v36.5.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v36.5.0...master#files_bucket)
