@@ -1,3 +1,5 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/VersioningPolicy) | Japanese**
+
 | [< ブランチポリシー](./BranchesPolicy) | **バージョン管理ポリシー** | [ライフサイクルポリシー >](./LifecyclePolicy) |
 
 # バージョン管理ポリシー / Versioning Policy
