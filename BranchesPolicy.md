@@ -1,3 +1,5 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/BranchesPolicy) | Japanese** 
+
 | [< 機能実装方針](./FunctionalPolicy) | **ブランチポリシー** | [バージョン管理ポリシー >](./VersioningPolicy) |
 
 # ブランチポリシー / Branches Policy
