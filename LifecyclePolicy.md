@@ -1,3 +1,5 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/LifecyclePolicy) | Japanese** 
+
 | [< バージョン管理ポリシー](./VersioningPolicy) | **ライフサイクルポリシー** | [リリースまでの流れ >](./Release-Procedures) |
 
 # ライフサイクルポリシー / Lifecycle Policy
