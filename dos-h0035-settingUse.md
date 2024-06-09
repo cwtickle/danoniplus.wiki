@@ -56,6 +56,7 @@ g_presetObj.settingUse = {
 - [transKeyUse](dos-h0024-transKeyUse) [:pencil:](dos-h0024-transKeyUse/_edit) 別キーモードの利用有無
 - [customGauge](dos-h0053-customGauge) [:pencil:](dos-h0053-customGauge/_edit) カスタムゲージ設定
 - [**gaugeX**](dos-h0022-gaugeX) [:pencil:](dos-h0022-gaugeX/_edit) ゲージ設定の詳細
+- [excessiveJdgUse](dos-h0093-excessiveJdgUse) [:pencil:](dos-h0093-excessiveJdgUse/_edit) 空押し判定のデフォルト設定
 - [共通設定ファイル仕様](dos_setting) &gt; [オプション有効化](dos-s0006-settingUse)
 
 ### 更新履歴
