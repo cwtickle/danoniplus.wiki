@@ -1,3 +1,5 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/tips-0011-original-reverse) | Japanese** 
+
 [← Tips Indexに戻る](./tips-index)
 
 # カスタムキーで独自のReverseを設定
