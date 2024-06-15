@@ -36,7 +36,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v34.7.6)
 / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.7.5...v34.7.6#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v34.7.6)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.7.6.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.7.6.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.7.6/js/danoni_main.js)
-/ 🎣 [**v36.6.0**](./Changelog-latest#v3660-2024-06-08)
+/ 🎣 [**v36.6.0**](./Changelog-v36#v3660-2024-06-08)
 
 ## v34.7.5 ([2024-05-18](https://github.com/cwtickle/danoniplus/releases/tag/v34.7.5))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v34.7.5/total)](https://github.com/cwtickle/danoniplus/archive/v34.7.5.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v34.7.5/support/v34?style=social)](https://github.com/cwtickle/danoniplus/compare/v34.7.5...support/v34#files_bucket)
@@ -45,7 +45,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v34.7.5)
 / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.7.4...v34.7.5#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v34.7.5)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.7.5.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.7.5.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.7.5/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v34.7.5/js/lib/danoni_constants.js)
-/ 🎣 [**v36.4.1**](./Changelog-latest#v3641-2024-05-18)
+/ 🎣 [**v36.4.1**](./Changelog-v36#v3641-2024-05-18)
 
 ## v34.7.4 ([2024-04-03](https://github.com/cwtickle/danoniplus/releases/tag/v34.7.4))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v34.7.4/total)](https://github.com/cwtickle/danoniplus/archive/v34.7.4.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v34.7.4/support/v34?style=social)](https://github.com/cwtickle/danoniplus/compare/v34.7.4...support/v34#files_bucket)

@@ -7,7 +7,7 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
-## ⭐ v36 ([Changelog](./Changelog-latest))
+## ⭐ v36 ([Changelog](./Changelog-v36))
 - 色変化の新記述形式を実装
 - 色変化(新仕様)において矢印・フリーズアローの塗りつぶし部分の変化に対応
 - 色変化(新仕様)においてフリーズアローのレーン個別の色変化に対応
