@@ -5,7 +5,7 @@
 [^ Back to All Version List (Security Policy)](https://github.com/cwtickle/danoniplus/security/policy)  
 [^ Back to Update Info](./UpdateInfo#-v37-changelog)
 
-| **v37** | [**v37 ->**](./Changelog-v36)  
+| **v37** | [**v36 ->**](./Changelog-v36)  
 (**🔖 [1 Release](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av37)** )
 
 ## 🔃 Files changed (v37)
