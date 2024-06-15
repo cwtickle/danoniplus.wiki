@@ -6,6 +6,18 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases)をご覧ください。
 - 更新情報の概要については[更新情報(UpdateInfo)](./UpdateInfo)もご覧ください。
 
+## ⭐ v36 -> v37
+ReleasesのFiles Changedの項目を参照してください。
+
+### 1. danoni_legacy_function.jsの廃止
+- ver37.0.0より、過去互換用の関数群である `danoni_legacy_function.js` を廃止しました。
+
+#### 🛠 修正事項（任意）
+- 可能な場合は、新しい関数への移行を検討してください。
+  - [v10で追加された後継関数](./UpdateInfo-v10#5-%E9%96%A2%E6%95%B0%E5%90%8D%E3%81%AE%E5%A4%89%E6%9B%B4-customjs%E5%88%A9%E7%94%A8%E8%80%85%E5%90%91%E3%81%91) / 
+[v17で追加された後継関数](./MigrationGuide#2-%E3%83%A9%E3%83%99%E3%83%AB%E3%83%9C%E3%82%BF%E3%83%B3%E8%89%B2%E4%BB%98%E3%81%8D%E3%82%AA%E3%83%96%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E4%BD%9C%E6%88%90%E7%94%A8%E9%96%A2%E6%95%B0%E3%81%AE%E5%A4%89%E6%9B%B4)
+- 過去互換用の関数群を継続して使う場合は、使う関数だけカスタムJSへ移行してください。
+
 ## ⭐ v35 -> v36
 ReleasesのFiles Changedの項目を参照してください。
 
