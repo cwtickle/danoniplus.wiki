@@ -7,6 +7,15 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
+## ⭐ v37 ([Changelog](./Changelog-v37))
+- キー数変化 (keych_data) で同時に複数のキーを共存させる機能を実装
+
+### 💡 Feature Updates
+- [**v37.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v37.0.0)
+
+### 📔 Documentation
+- [キー数変化 (keych_data)](./dos-e0006-keychData)
+
 ## ⭐ v36 ([Changelog](./Changelog-v36))
 - 色変化の新記述形式を実装
 - 色変化(新仕様)において矢印・フリーズアローの塗りつぶし部分の変化に対応
