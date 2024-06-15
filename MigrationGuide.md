@@ -11,6 +11,7 @@ ReleasesのFiles Changedの項目を参照してください。
 
 ### 1. danoni_legacy_function.jsの廃止
 - ver37.0.0より、過去互換用の関数群である `danoni_legacy_function.js` を廃止しました。
+- v16以前の関数（多くはv9以前）なので、それ以後から使い始めていた場合は影響しません。
 
 #### 🛠 修正事項（任意）
 - 可能な場合は、新しい関数への移行を検討してください。
