@@ -10,7 +10,7 @@
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v35.5.2/danoni_main.js)|**v35.5.2**|
+|/js|danoni_main.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v35.5.3/danoni_main.js)|**v35.5.3**|
 |/js/lib|danoni_constants.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v35.5.1/danoni_constants.js)|[v35.5.1](./Changelog-v35#v3551-2024-05-18)|
 
 <details>
@@ -27,6 +27,16 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v35.5.3 ([2024-06-20](https://github.com/cwtickle/danoniplus/releases/tag/v35.5.3))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v35.5.3/total)](https://github.com/cwtickle/danoniplus/archive/v35.5.3.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.5.3/support/v35?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.5.3...support/v35#files_bucket)
+- 🐞 **C)** Reverseのときに歌詞表示の自動反転が効かない問題を修正 ( PR [#1679](https://github.com/cwtickle/danoniplus/pull/1679), [#1681](https://github.com/cwtickle/danoniplus/pull/1681) ) <- :boom: [**v30.0.1**](./Changelog-v30#v3001-2023-02-11)
+- 🐞 **C)** ダミーフリーズアローヒット時に、開始矢印の塗りつぶし色が消えてしまう問題を修正 ( PR [#1680](https://github.com/cwtickle/danoniplus/pull/1680) ) <- :boom: [**v31.0.0**](./Changelog-v31#v3100-2023-03-20)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v35.5.3)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v35.5.2...v35.5.3#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v35.5.3)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v35.5.3.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v35.5.3.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v35.5.3/js/danoni_main.js)
+/ 🎣 [**v37.0.1**](./Changelog-latest#v3701-2024-06-20)
 
 ## v35.5.2 ([2024-06-08](https://github.com/cwtickle/danoniplus/releases/tag/v35.5.2))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v35.5.2/total)](https://github.com/cwtickle/danoniplus/archive/v35.5.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.5.2/support/v35?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.5.2...support/v35#files_bucket)
