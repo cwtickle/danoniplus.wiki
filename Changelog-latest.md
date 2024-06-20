@@ -6,14 +6,14 @@
 [^ Back to Update Info](./UpdateInfo#-v37-changelog)
 
 | **v37** | [**v36 ->**](./Changelog-v36)  
-(**🔖 [1 Release](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av37)** )
+(**🔖 [2 Release](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av37)** )
 
 ## 🔃 Files changed (v37)
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v37.0.0/danoni_main.js)|**v37.0.0**|
-|/js/lib|danoni_constants.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v37.0.0/danoni_constants.js)|**v37.0.0**|
+|/js|danoni_main.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v37.0.1/danoni_main.js)|**v37.0.1**|
+|/js/lib|danoni_constants.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v37.0.0/danoni_constants.js)|[v37.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.0.0)|
 
 <details>
 <summary>Changed file list before v36</summary>
@@ -29,6 +29,17 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v37.0.1 ([2024-06-20](https://github.com/cwtickle/danoniplus/releases/tag/v37.0.1))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v37.0.1/total)](https://github.com/cwtickle/danoniplus/archive/v37.0.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v37.0.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v37.0.1...master#files_bucket)
+🐞 **C)** Reverseのときに歌詞表示の自動反転が効かない問題を修正 ( PR [#1679](https://github.com/cwtickle/danoniplus/pull/1679), [#1681](https://github.com/cwtickle/danoniplus/pull/1681) ) <- :boom: [**v30.0.1**](./Changelog-v30#v3001-2023-02-11)
+🐞 **B)** ダミーフリーズアロー（部分オートノーツ）生成時に画面が止まってしまう問題を修正 ( PR [#1680](https://github.com/cwtickle/danoniplus/pull/1680) ) <- :boom: [**v36.0.0**](./Changelog-v36#v3600-2024-04-15)
+🐞 **C)** ダミーフリーズアローヒット時に、開始矢印の塗りつぶし色が消えてしまう問題を修正 ( PR [#1680](https://github.com/cwtickle/danoniplus/pull/1680) ) <- :boom: [**v31.0.0**](./Changelog-v31#v3100-2023-03-20)
+🐞 **C)** スキンがデフォルトのとき、ダミーフリーズアローの矢印の塗りつぶし色が矢印の枠色と同じになってしまう問題を修正 ( PR [#1680](https://github.com/cwtickle/danoniplus/pull/1680) ) <- :boom: [**v36.0.0**](./Changelog-v36#v3600-2024-04-15)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v37.0.1)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v37.0.0...v37.0.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v37.0.1)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v37.0.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v37.0.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v37.0.1/js/danoni_main.js)<br>❤️ すずめ ( @suzme )
 
 ## v37.0.0 ([2024-06-15](https://github.com/cwtickle/danoniplus/releases/tag/v37.0.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v37.0.0/total)](https://github.com/cwtickle/danoniplus/archive/v37.0.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v37.0.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v37.0.0...master#files_bucket)
