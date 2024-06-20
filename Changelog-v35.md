@@ -4,7 +4,7 @@
 [^ Back to Update Info](./UpdateInfo#-v35-changelog)
 
 [**<- v36**](./Changelog-v36) | **v35** | [**v34 ->**](./Changelog-v34)  
-(**🔖 [11 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av35)** )
+(**🔖 [12 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av35)** )
 
 ## 🔃 Files changed (v35)
 
