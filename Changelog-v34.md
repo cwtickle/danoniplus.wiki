@@ -4,13 +4,13 @@
 [^ Back to Update Info](./UpdateInfo#-v34-changelog)
 
 [**<- v35**](./Changelog-v35) | **v34** | [**v33 ->**](./Changelog-v33)  
-(**🔖 [20 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av34)** )
+(**🔖 [21 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av34)** )
 
 ## 🔃 Files changed (v34)
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v34.7.6/danoni_main.js)|**v34.7.6**|
+|/js|danoni_main.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v34.7.7/danoni_main.js)|**v34.7.7**|
 |/js/lib|danoni_constants.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v34.7.5/danoni_constants.js)|[v34.7.5](./Changelog-v34#v3475-2024-05-18)|
 |/css|danoni_main.css|[📥](https://github.com/cwtickle/danoniplus/releases/download/v34.5.1/danoni_main.css)|[v34.5.1](./Changelog-v34#v3451-2023-11-05)|
 
@@ -27,6 +27,16 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v34.7.7 ([2024-06-20](https://github.com/cwtickle/danoniplus/releases/tag/v34.7.7))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v34.7.7/total)](https://github.com/cwtickle/danoniplus/archive/v34.7.7.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v34.7.7/support/v34?style=social)](https://github.com/cwtickle/danoniplus/compare/v34.7.7...support/v34#files_bucket)
+- 🐞 **C)** Reverseのときに歌詞表示の自動反転が効かない問題を修正 ( PR [#1679](https://github.com/cwtickle/danoniplus/pull/1679), [#1681](https://github.com/cwtickle/danoniplus/pull/1681) ) <- :boom: [**v30.0.1**](./Changelog-v30#v3001-2023-02-11)
+- 🐞 **C)** ダミーフリーズアローヒット時に、開始矢印の塗りつぶし色が消えてしまう問題を修正 ( PR [#1680](https://github.com/cwtickle/danoniplus/pull/1680) ) <- :boom: [**v31.0.0**](./Changelog-v31#v3100-2023-03-20)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v34.7.7)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.7.6...v34.7.7#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v34.7.7)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.7.7.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.7.7.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.7.7/js/danoni_main.js)
+/ 🎣 [**v37.0.1**](./Changelog-latest#v3701-2024-06-20)
 
 ## v34.7.6 ([2024-06-08](https://github.com/cwtickle/danoniplus/releases/tag/v34.7.6))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v34.7.6/total)](https://github.com/cwtickle/danoniplus/archive/v34.7.6.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v34.7.6/support/v34?style=social)](https://github.com/cwtickle/danoniplus/compare/v34.7.6...support/v34#files_bucket)
