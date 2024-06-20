@@ -1,7 +1,5 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/Changelog-v36) | Japanese** 
 
-| [< 更新を終了したバージョンの不具合情報](./DeprecatedVersionBugs) | **Changelog** || [譜面ヘッダー仕様 >](./dos_header) |
-
 [^ Back to All Version List (Security Policy)](https://github.com/cwtickle/danoniplus/security/policy)  
 [^ Back to Update Info](./UpdateInfo#-v36-changelog)
 
@@ -164,5 +162,3 @@
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v36.0.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v36.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v36.0.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v36.0.0/js/lib/danoni_constants.js)
 
 [**<- v37**](./Changelog-latest) | **v36** | [**v35 ->**](./Changelog-v35)  
-
-| [< 更新を終了したバージョンの不具合情報](./DeprecatedVersionBugs) | **Changelog** || [譜面ヘッダー仕様 >](./dos_header) |
