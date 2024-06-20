@@ -6,14 +6,14 @@
 [^ Back to Update Info](./UpdateInfo#-v36-changelog)
 
 [**<- v37**](./Changelog-latest) | **v36** | [**v35 ->**](./Changelog-v35)  
-(**🔖 [12 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av36)** )
+(**🔖 [13 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av36)** )
 
 ## 🔃 Files changed (v36)
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v36.6.0/danoni_main.js)|**v36.6.0**|
-|/js/lib|danoni_constants.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v36.6.0/danoni_constants.js)|**v36.6.0**|
+|/js|danoni_main.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v36.6.1/danoni_main.js)|**v36.6.1**|
+|/js/lib|danoni_constants.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v36.6.0/danoni_constants.js)|[v36.6.0](./Changelog-v36#v3660-2024-06-08)|
 |/css|danoni_main.css|[📥](https://github.com/cwtickle/danoniplus/releases/download/v36.4.1/danoni_main.css)|[v36.4.1](./Changelog-v36#v3641-2024-05-18)|
 |/skin|danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css|[📥](https://github.com/cwtickle/danoniplus/releases/download/v36.4.1/skin_css.zip)|[v36.4.1](./Changelog-v36#v3641-2024-05-18)|
 
@@ -29,6 +29,20 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v36.6.1 ([2024-06-20](https://github.com/cwtickle/danoniplus/releases/tag/v36.6.1))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v36.6.1/total)](https://github.com/cwtickle/danoniplus/archive/v36.6.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v36.6.1/support/v36?style=social)](https://github.com/cwtickle/danoniplus/compare/v36.6.1...support/v36#files_bucket)
+- 🐞 **C)** Reverseのときに歌詞表示の自動反転が効かない問題を修正 ( PR [#1679](https://github.com/cwtickle/danoniplus/pull/1679), [#1681](https://github.com/cwtickle/danoniplus/pull/1681) ) <- :boom: [**v30.0.1**](./Changelog-v30#v3001-2023-02-11)
+- 🐞 **B)** ダミーフリーズアロー（部分オートノーツ）生成時に画面が止まってしまう問題を修正 ( PR [#1680](https://github.com/cwtickle/danoniplus/pull/1680) ) <- :boom: [**v36.0.0**](./Changelog-v36#v3600-2024-04-15)
+- 🐞 **C)** ダミーフリーズアローヒット時に、開始矢印の塗りつぶし色が消えてしまう問題を修正 ( PR [#1680](https://github.com/cwtickle/danoniplus/pull/1680) ) <- :boom: [**v31.0.0**](./Changelog-v31#v3100-2023-03-20)
+- 🐞 **C)** スキンがデフォルトのとき、ダミーフリーズアローの矢印の塗りつぶし色が矢印の枠色と同じになってしまう問題を修正 ( PR [#1680](https://github.com/cwtickle/danoniplus/pull/1680) ) <- :boom: [**v36.0.0**](./Changelog-v36#v3600-2024-04-15)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v36.6.1)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v36.6.0...v36.6.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v36.6.1)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v36.6.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v36.6.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v36.6.1/js/danoni_main.js)
+/ 🎣 [**v37.0.1**](./Changelog-latest#v3701-2024-06-20)
+
+---
 
 ## v36.6.0 ([2024-06-08](https://github.com/cwtickle/danoniplus/releases/tag/v36.6.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v36.6.0/total)](https://github.com/cwtickle/danoniplus/archive/v36.6.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v36.6.0/support/v36?style=social)](https://github.com/cwtickle/danoniplus/compare/v36.6.0...support/v36#files_bucket)
