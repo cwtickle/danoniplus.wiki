@@ -6,14 +6,14 @@
 [^ Back to Update Info](./UpdateInfo#-v37-changelog)
 
 | **v37** | [**v36 ->**](./Changelog-v36)  
-(**🔖 [2 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av37)** )
+(**🔖 [3 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av37)** )
 
 ## 🔃 Files changed (v37)
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v37.0.1/danoni_main.js)|**v37.0.1**|
-|/js/lib|danoni_constants.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v37.0.0/danoni_constants.js)|[v37.0.0](./Changelog-latest#v3700-2024-06-15)|
+|/js|danoni_main.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v37.1.0/danoni_main.js)|**v37.1.0**|
+|/js/lib|danoni_constants.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v37.1.0/danoni_constants.js)|**v37.1.0**|
 
 <details>
 <summary>Changed file list before v36</summary>
@@ -29,6 +29,17 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v37.1.0 ([2024-06-25](https://github.com/cwtickle/danoniplus/releases/tag/v37.1.0))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v37.1.0/total)](https://github.com/cwtickle/danoniplus/archive/v37.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v37.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v37.1.0...master#files_bucket)
+- ⭐ Appearance設定のLockボタンにショートカットキーを割り当て ( PR [#1684](https://github.com/cwtickle/danoniplus/pull/1684) )
+- ⭐ 速度変化グラフにおいて最低/最高変化量を表記するように変更 ( PR [#1684](https://github.com/cwtickle/danoniplus/pull/1685) )
+- 🛠️ 譜面選択ウィンドウの位置調整、速度変化グラフの表示幅を調整 ( PR [#1685](https://github.com/cwtickle/danoniplus/pull/1685) )
+- 🐞 **C)** 速度変化平均（AvgO, AvgB）の表示が想定より高く出ることがある問題を修正 ( PR [#1685](https://github.com/cwtickle/danoniplus/pull/1685) ) <- :boom: [**v32.2.0**](./Changelog-v32#v3220-2023-05-21)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v37.1.0)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v37.0.1...v37.1.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v37.1.0)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v37.1.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v37.1.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v37.1.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v37.0.0/js/lib/danoni_constants.js)<br>❤️ すずめ ( @suzme )
 
 ## v37.0.1 ([2024-06-20](https://github.com/cwtickle/danoniplus/releases/tag/v37.0.1))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v37.0.1/total)](https://github.com/cwtickle/danoniplus/archive/v37.0.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v37.0.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v37.0.1...master#files_bucket)
