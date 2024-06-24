@@ -9,11 +9,14 @@
 
 ## ⭐ v37 ([Changelog](./Changelog-v37))
 - キー数変化 (keych_data) で同時に複数のキーを共存させる機能を実装
+- Appearance設定のLockボタンにショートカットキーを割り当て
+- 速度変化グラフにおいて最低/最高変化量を表記するように変更
 
 ### 💡 Feature Updates
-- [**v37.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v37.0.0)
+- [**v37.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v37.1.0) / [**v37.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v37.0.0)
 
 ### 📔 Documentation
+- [ゲーム内で使用できるショートカット](./Shortcut)
 - [キー数変化 (keych_data)](./dos-e0006-keychData)
 
 ## ⭐ v36 ([Changelog](./Changelog-v36))
