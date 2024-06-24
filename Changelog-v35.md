@@ -4,13 +4,13 @@
 [^ Back to Update Info](./UpdateInfo#-v35-changelog)
 
 [**<- v36**](./Changelog-v36) | **v35** | [**v34 ->**](./Changelog-v34)  
-(**🔖 [12 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av35)** )
+(**🔖 [13 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av35)** )
 
 ## 🔃 Files changed (v35)
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v35.5.3/danoni_main.js)|**v35.5.3**|
+|/js|danoni_main.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v35.5.4/danoni_main.js)|**v35.5.4**|
 |/js/lib|danoni_constants.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v35.5.1/danoni_constants.js)|[v35.5.1](./Changelog-v35#v3551-2024-05-18)|
 
 <details>
@@ -27,6 +27,15 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v35.5.4 ([2024-06-25](https://github.com/cwtickle/danoniplus/releases/tag/v35.5.4))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v35.5.4/total)](https://github.com/cwtickle/danoniplus/archive/v35.5.4.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.5.4/support/v35?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.5.4...support/v35#files_bucket)
+- 🐞 **C)** 速度変化平均（AvgO, AvgB）の表示が想定より高く出ることがある問題を修正 ( PR [#1685](https://github.com/cwtickle/danoniplus/pull/1685) ) <- :boom: [**v32.2.0**](./Changelog-v32#v3220-2023-05-21)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v35.5.4)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v35.5.3...v35.5.4#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v35.5.4)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v35.5.4.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v35.5.4.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v35.5.4/js/danoni_main.js)
+/ 🎣 [**v37.1.0**](./Changelog-latest#v3710-2024-06-25)
 
 ## v35.5.3 ([2024-06-20](https://github.com/cwtickle/danoniplus/releases/tag/v35.5.3))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v35.5.3/total)](https://github.com/cwtickle/danoniplus/archive/v35.5.3.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v35.5.3/support/v35?style=social)](https://github.com/cwtickle/danoniplus/compare/v35.5.3...support/v35#files_bucket)
