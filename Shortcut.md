@@ -127,6 +127,7 @@
 |<kbd>Shift</kbd>+(<kbd>/</kbd> or <kbd>Num/</kbd>)|Display - Special (拡張設定用)|
 |<kbd>A</kbd>|Appearance (右回り / Next item)|
 |<kbd>Shift</kbd>+<kbd>A</kbd>|Appearance (左回り / Previous item)|
+|<kbd>L</kbd>|Appearance (Hidden+/Sudden+/Hid&Sud+ のロックボタン / Lock button)|
 |<kbd>O</kbd>|Opacity (右回り / Next item)|
 |<kbd>Shift</kbd>+<kbd>O</kbd>|Opacity (左回り / Previous item)|
 |<kbd>B</kbd>|HitPosition (右回り、1刻み / Next item, every 1px)|
@@ -193,6 +194,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v37.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.1.0)|・AppearanceのLockボタンに対するショートカットキーを追加|
 |[v36.4.1](https://github.com/cwtickle/danoniplus/releases/tag/v36.4.1)|・Twitter投稿のショートカットキーを「T」から「X」に変更<br>・GitterリンクをDiscordリンクへ変更<br>・Discordリンクのショートカットキーを「G」から「D」に変更|
 |[v36.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v36.2.0)|・ハイスコア表示及びハイスコアをクリップボードへコピーするショートカットを追加|
 |[v35.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v35.4.0)|・Display設定の拡張用ショートカットを追加|
