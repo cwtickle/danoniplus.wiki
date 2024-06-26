@@ -12,7 +12,7 @@
 |3|Motionオプション<br>(Boost/Hi-Boost/Brake)|Motion<br>オプション|矢印の軌道全体に加減速のモーションを掛けます。|
 
 - 全体変速、個別加速状況については速度変化グラフにて確認することができます。
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/a0d1f09a-cc7a-41ab-a17a-7ee3fc0f6fd6" width="50%">
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/dd43764c-c240-4a79-924c-9f370987d41f" width="50%">
 
 ## 1フレームで移動する計算式
 ### ver28.4.0以降
