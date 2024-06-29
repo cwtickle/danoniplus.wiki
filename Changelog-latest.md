@@ -54,6 +54,8 @@
 / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v37.0.1...v37.1.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v37.1.0)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v37.1.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v37.1.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v37.1.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v37.1.0/js/lib/danoni_constants.js)<br>❤️ apoi, MFV2 ( @MFV2 )
 
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/4201ea71-ae66-48e1-ac94-dd1a5dd1a4bf" width="50%">
+
 ## v37.0.1 ([2024-06-20](https://github.com/cwtickle/danoniplus/releases/tag/v37.0.1))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v37.0.1/total)](https://github.com/cwtickle/danoniplus/archive/v37.0.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v37.0.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v37.0.1...master#files_bucket)
 - 🐞 **C)** Reverseのときに歌詞表示の自動反転が効かない問題を修正 ( PR [#1679](https://github.com/cwtickle/danoniplus/pull/1679), [#1681](https://github.com/cwtickle/danoniplus/pull/1681) ) <- :boom: [**v30.0.1**](./Changelog-v30#v3001-2023-02-11)
