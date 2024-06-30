@@ -13,7 +13,7 @@
 |Directory|FileName||Last Updated|
 |----|----|----|----|
 |/js|danoni_main.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v37.2.1/danoni_main.js)|**v37.2.1**|
-|/js/lib|danoni_constants.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v37.2.0/danoni_constants.js)|[v37.2.0](./Changelog-latest#v3720-2024-06-29))|
+|/js/lib|danoni_constants.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v37.2.0/danoni_constants.js)|[v37.2.0](./Changelog-latest#v3720-2024-06-29)|
 |/css|danoni_main.css|[📥](https://github.com/cwtickle/danoniplus/releases/download/v37.2.1/danoni_main.css)|**v37.2.1**|
 
 <details>
