@@ -14,6 +14,7 @@
 |----|----|----|----|
 |/js|danoni_main.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v37.2.1/danoni_main.js)|**v37.2.1**|
 |/js/lib|danoni_constants.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v37.2.0/danoni_constants.js)|[v37.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.2.0)|
+|/css|danoni_main.css|[📥](https://github.com/cwtickle/danoniplus/releases/download/v37.2.1/danoni_main.css)|**v37.2.1**|
 
 <details>
 <summary>Changed file list before v36</summary>
@@ -21,7 +22,6 @@
 |Directory|FileName||Last Updated|
 |----|----|----|----|
 |/js/lib|danoni_localbinary.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v15.1.0/danoni_localbinary.js)|[v15.1.0](./Changelog-v15#v1510-2020-05-21)|
-|/css|danoni_main.css|[📥](https://github.com/cwtickle/danoniplus/releases/download/v36.4.1/danoni_main.css)|[v36.4.1](./Changelog-latest#v3641-2024-05-18)|
 |/skin|danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css|[📥](https://github.com/cwtickle/danoniplus/releases/download/v36.4.1/skin_css.zip)|[v36.4.1](./Changelog-latest#v3641-2024-05-18)|
 |/img|aaShadow.svg<br>arrow.svg<br>arrowShadow.svg<br>borderline.svg<br>c.svg<br>cursor.svg<br>giko.svg<br>iyo.svg<br>monar.svg<br>morara.svg<br>onigiri.svg|[📥](https://github.com/cwtickle/danoniplus/releases/download/v15.1.0/img.zip)|[v15.1.0](./Changelog-v15#v1510-2020-05-21)|
 
