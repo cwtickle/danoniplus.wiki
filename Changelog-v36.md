@@ -28,7 +28,7 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
-## v36.6.3 ([2024-06-25](https://github.com/cwtickle/danoniplus/releases/tag/v36.6.3))
+## v36.6.3 ([2024-06-30](https://github.com/cwtickle/danoniplus/releases/tag/v36.6.3))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v36.6.3/total)](https://github.com/cwtickle/danoniplus/archive/v36.6.3.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v36.6.3/support/v36?style=social)](https://github.com/cwtickle/danoniplus/compare/v36.6.3...support/v36#files_bucket)
 - 🛠️ mask, background-clipについてベンダープレフィックスの互換設定を元に戻す ( PR [#1689](https://github.com/cwtickle/danoniplus/pull/1689) )
 
