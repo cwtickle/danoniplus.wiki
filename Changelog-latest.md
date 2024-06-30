@@ -35,7 +35,7 @@
 - 🛠️ mask, background-clipについてベンダープレフィックスの互換設定を元に戻す ( PR [#1689](https://github.com/cwtickle/danoniplus/pull/1689) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v37.2.1)
-/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v37.1.0...v37.2.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v37.2.1)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v37.2.0...v37.2.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v37.2.1)
 / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v37.2.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v37.2.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v37.2.1/js/danoni_main.js)[🔴](https://github.com/cwtickle/danoniplus/blob/v37.2.1/css/danoni_main.css)
 
 ## v37.2.0 ([2024-06-29](https://github.com/cwtickle/danoniplus/releases/tag/v37.2.0))
