@@ -14,7 +14,7 @@
 - playbackRateの値に合わせてAdjustmentの設定幅を伸縮するよう変更
 
 ### 💡 Feature Updates
-- [v37.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.2.0) / [**v37.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v37.1.0) / [**v37.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v37.0.0)
+- [v37.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.3.0) / [v37.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.2.0) / [**v37.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v37.1.0) / [**v37.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v37.0.0)
 
 ### 📔 Documentation
 - [ゲーム内で使用できるショートカット](./Shortcut)
