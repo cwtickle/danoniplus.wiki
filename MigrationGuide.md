@@ -49,7 +49,15 @@ ReleasesのFiles Changedの項目を参照してください。
 |C_LEN_JDGCNTS_HEIGHT|g_limitObj.jdgCntsHeight|
 |C_SIZ_JDGCNTS|g_limitObj.jdgCntsSiz|
 |C_LEN_GRAPH_WIDTH|g_limitObj.graphWidth|
-|C_LEN_GRAPH_HEIGHT|limitObj.graphHeight|
+|C_LEN_GRAPH_HEIGHT|g_limitObj.graphHeight|
+|C_LBL_TITLESIZE|g_limitObj.titleSiz|
+|C_SIZ_MAIN|g_limitObj.mainSiz|
+|C_SIZ_MUSIC_TITLE|g_limitObj.musicTitleSiz|
+|C_CLR_SPEEDGRAPH_SPEED|g_graphColorObj.speed|
+|C_CLR_SPEEDGRAPH_BOOST|g_graphColorObj.boost|
+|C_CLR_DENSITY_MAX|g_graphColorObj.max|
+|C_CLR_DENSITY_DEFAULT|g_graphColorObj.default|
+|C_LEN_DENSITY_DIVISION|g_limitObj.densityDivision|
 
 ## ⭐ v35 -> v36
 ReleasesのFiles Changedの項目を参照してください。
