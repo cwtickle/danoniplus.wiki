@@ -19,6 +19,38 @@ ReleasesのFiles Changedの項目を参照してください。
 [v17で追加された後継関数](./MigrationGuide#2-%E3%83%A9%E3%83%99%E3%83%AB%E3%83%9C%E3%82%BF%E3%83%B3%E8%89%B2%E4%BB%98%E3%81%8D%E3%82%AA%E3%83%96%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E4%BD%9C%E6%88%90%E7%94%A8%E9%96%A2%E6%95%B0%E3%81%AE%E5%A4%89%E6%9B%B4)
 - 過去互換用の関数群を継続して使う場合は、使う関数だけカスタムJSへ移行してください。
 
+### 2. 未使用定数の廃止
+- ver37.0.0より、v31.3.0以降未使用となっていた定数群を削除しました。
+- 移行先は `g_limitObj`, `g_graphColorObj`となっています。
+
+#### 🛠 修正事項
+- 必要に応じて、定数からオブジェクト変数への移行を行ってください。
+- もしくは、customjs側に元の定数を再定義することでも対応可能です（当面の対応としてはこちらがお手軽）。
+
+|旧定数|新オブジェクト変数|
+|----|----|
+|C_BTN_HEIGHT|g_limitObj.btnHeight|
+|C_LBL_BTNSIZE|g_limitObj.btnSiz|
+|C_LNK_HEIGHT|g_limitObj.lnkHeight|
+|C_LBL_LNKSIZE|g_limitObj.lnkSiz|
+|C_LEN_SETLBL_LEFT|g_limitObj.setLblLeft|
+|C_LEN_SETLBL_WIDTH|g_limitObj.setLblWidth|
+|C_LEN_SETLBL_HEIGHT|g_limitObj.setLblHeight|
+|C_SIZ_SETLBL|g_limitObj.setLblSiz|
+|C_LEN_SETMINI_WIDTH|g_limitObj.setMiniWidth|
+|C_SIZ_SETMINI|g_limitObj.setMiniSiz|
+|C_LEN_DIFSELECTOR_WIDTH|g_limitObj.difSelectorWidth|
+|C_SIZ_DIFSELECTOR|g_limitObj.difSelectorSiz|
+|C_LEN_DIFCOVER_WIDTH|g_limitObj.difCoverWidth|
+|C_LEN_JDGCHARA_WIDTH|g_limitObj.jdgCharaWidth|
+|C_LEN_JDGCHARA_HEIGHT|g_limitObj.jdgCharaHeight|
+|C_SIZ_JDGCHARA|g_limitObj.jdgCharaSiz|
+|C_LEN_JDGCNTS_WIDTH|g_limitObj.jdgCntsWidth|
+|C_LEN_JDGCNTS_HEIGHT|g_limitObj.jdgCntsHeight|
+|C_SIZ_JDGCNTS|g_limitObj.jdgCntsSiz|
+|C_LEN_GRAPH_WIDTH|g_limitObj.graphWidth|
+|C_LEN_GRAPH_HEIGHT|limitObj.graphHeight|
+
 ## ⭐ v35 -> v36
 ReleasesのFiles Changedの項目を参照してください。
 
