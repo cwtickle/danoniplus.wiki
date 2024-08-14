@@ -273,11 +273,11 @@ Type1～4では、左側のカラーパレットを使用することでグル�
 
 #### キー別のShuffleGr., ColorGr., ShapeGr. 利用可否
 
-|種類<br>Parameter|9A, 11, 11L, 15A, 15Bkey|9Bkey|11ikey|17key|Others|
-|----|----|----|----|----|----|
-|ShuffleGr.|:heavy_check_mark:||:heavy_check_mark:|:heavy_check_mark:||
-|ColorGr.||:heavy_check_mark:||:heavy_check_mark:||
-|ShapeGr.|||:heavy_check_mark:|:heavy_check_mark:||
+|種類<br>Parameter|11, 11L, 15A, 15Bkey|9Akey|9Bkey|11ikey|17key|Others|
+|----|----|----|----|----|----|----|
+|ShuffleGr.|:heavy_check_mark:|:heavy_check_mark:||:heavy_check_mark:|:heavy_check_mark:||
+|ColorGr.||:heavy_check_mark:|:heavy_check_mark:||:heavy_check_mark:||
+|ShapeGr.||||:heavy_check_mark:|:heavy_check_mark:||
 
 ### KeyConfigパターン変更 (< > ボタン)
 キーコンフィグの配列パターンを変更します。  
