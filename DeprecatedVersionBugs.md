@@ -11,11 +11,13 @@
 また、最終パッチバージョン以前のバージョンでは、ここに掲載している以外の別の不具合が残っている可能性があります。  
 
 ## v33
+- 文字列置換の過程で、`$&`という文字が含まれていると正しく文字列置換されない ⇒ ( [v37.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1697) )
 - Reverseのときに歌詞表示の自動反転が効かない ⇒ ( [v37.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v37.0.1) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1679), [Fix2](https://github.com/cwtickle/danoniplus/pull/1681) )
 - ダミーフリーズアローヒット時に、開始矢印の塗りつぶし色が消えてしまう ⇒ ( [v37.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v37.0.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1680) )
 - Hudden+/Sudden+でHitPosition変更時、フィルター用のバーと実際に隠れる位置がずれる ⇒ ( [v36.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v36.6.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1673) )
 
 ## v32
+- 文字列置換の過程で、`$&`という文字が含まれていると正しく文字列置換されない ⇒ ( [v37.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1697) )
 - Reverseのときに歌詞表示の自動反転が効かない ⇒ ( [v37.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v37.0.1) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1679), [Fix2](https://github.com/cwtickle/danoniplus/pull/1681) )
 - ダミーフリーズアローヒット時に、開始矢印の塗りつぶし色が消えてしまう ⇒ ( [v37.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v37.0.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1680) )
 - Hudden+/Sudden+でHitPosition変更時、フィルター用のバーと実際に隠れる位置がずれる ⇒ ( [v36.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v36.6.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1673) )
@@ -23,6 +25,7 @@
 - フリーズアローの終点と始点が近いとき、キーを押しても次のフリーズアローが反応しないことがある ⇒ ( [v35.4.3](https://github.com/cwtickle/danoniplus/releases/tag/v35.4.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1627) )
 
 ## v31
+- 文字列置換の過程で、`$&`という文字が含まれていると正しく文字列置換されない ⇒ ( [v37.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1697) )
 - Reverseのときに歌詞表示の自動反転が効かない ⇒ ( [v37.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v37.0.1) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1679), [Fix2](https://github.com/cwtickle/danoniplus/pull/1681) )
 - ダミーフリーズアローヒット時に、開始矢印の塗りつぶし色が消えてしまう ⇒ ( [v37.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v37.0.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1680) )
 - キーコンフィグ画面でオブジェクトが画面外になるとき、キーを押しても画面が見える位置に移動しない ⇒ ( [v35.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v35.5.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1634) )
@@ -31,6 +34,7 @@
 - HitPosition設定が機能していない ⇒ ( [v34.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v34.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1579) )
 
 ## v30
+- 文字列置換の過程で、`$&`という文字が含まれていると正しく文字列置換されない ⇒ ( [v37.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1697) )
 - Reverseのときに歌詞表示の自動反転が効かない ⇒ ( [v37.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v37.0.1) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1679), [Fix2](https://github.com/cwtickle/danoniplus/pull/1681) )
 - キーコンフィグ画面でオブジェクトが画面外になるとき、キーを押しても画面が見える位置に移動しない ⇒ ( [v35.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v35.5.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1634) )
 - フリーズアローの終点と始点が近いとき、キーを押しても次のフリーズアローが反応しないことがある ⇒ ( [v35.4.3](https://github.com/cwtickle/danoniplus/releases/tag/v35.4.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1627) )
@@ -41,11 +45,13 @@
 - フリーズアローの終点と次のフリーズアローの始点が近い場合に先のフリーズアローで枠内NG判定を出すと、後のフリーズアローが反応しなくなる場合がある ⇒ ( [v33.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1530) )
 
 ## v28
+- 文字列置換の過程で、`$&`という文字が含まれていると正しく文字列置換されない ⇒ ( [v37.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1697) )
 - Chrome系のブラウザで右シフトキーを使ったショートカットが動作しない ⇒ ( [v34.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v34.5.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1593) )
 - stockForceDel使用中に除外する検索対象が未定義の場合、エラーになる ⇒ ( [v33.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.2.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1536) )
 - 譜面リストで、上下キーを使って選択した譜面がキー数違いのときにキーコンフィグ画面へ移動すると画面が止まる ⇒ ( [v31.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.1), [v31.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.6.0) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1446), [Fix2](https://github.com/cwtickle/danoniplus/pull/1470) )
 
 ## v27
+- 文字列置換の過程で、`$&`という文字が含まれていると正しく文字列置換されない ⇒ ( [v37.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1697) )
 - Chrome系のブラウザで右シフトキーを使ったショートカットが動作しない ⇒ ( [v34.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v34.5.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1593) )
 - stockForceDel使用中に除外する検索対象が未定義の場合、エラーになる ⇒ ( [v33.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.2.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1536) )
 - 譜面リストで、上下キーを使って選択した譜面がキー数違いのときにキーコンフィグ画面へ移動すると画面が止まる ⇒ ( [v31.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.1), [v31.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.6.0) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1446), [Fix2](https://github.com/cwtickle/danoniplus/pull/1470) )
