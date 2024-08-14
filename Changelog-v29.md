@@ -4,14 +4,14 @@
 [^ Back to Update Info](./UpdateInfo#-v29-changelog)
 
 [**<- v30**](Changelog-v30) | **v29** | [**v28 ->**](Changelog-v28)  
-(**🔖 [21 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av29)** )
+(**🔖 [22 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av29)** )
 
 ## 🔃 Files changed (v29)
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v29.4.12/danoni_main.js)|**v29.4.12**|
-|/js/lib|danoni_constants.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v29.4.12/danoni_constants.js)|**v29.4.12**|
+|/js|danoni_main.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v29.4.13/danoni_main.js)|**v29.4.13**|
+|/js/lib|danoni_constants.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v29.4.12/danoni_constants.js)|[v29.4.12](./Changelog-v29#v29412-2024-05-18)|
 
 <details>
 <summary>Changed file list before v28</summary>
@@ -27,6 +27,14 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v29.4.13 ([2024-08-14](https://github.com/cwtickle/danoniplus/releases/tag/v29.4.13))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v29.4.13/total)](https://github.com/cwtickle/danoniplus/archive/v29.4.13.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v29.4.13/support/v29?style=social)](https://github.com/cwtickle/danoniplus/compare/v29.4.13...support/v29#files_bucket)
+- 🐞 **C)** 一部文字列の置換処理がおかしくなる問題を修正 ( PR [#1697](https://github.com/cwtickle/danoniplus/pull/1697) ) <- :boom: [**v27.0.0**](./Changelog-v27#v2700-2022-03-18)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v29.4.13)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v29.4.12...v29.4.13#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v29.4.13)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v29.4.13.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v29.4.13.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v29.4.13/js/danoni_main.js)
 
 ## v29.4.12 ([2024-05-18](https://github.com/cwtickle/danoniplus/releases/tag/v29.4.12))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v29.4.12/total)](https://github.com/cwtickle/danoniplus/archive/v29.4.12.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v29.4.12/support/v29?style=social)](https://github.com/cwtickle/danoniplus/compare/v29.4.12...support/v29#files_bucket)
