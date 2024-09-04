@@ -7,7 +7,7 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
-## ⭐ v37 ([Changelog](./Changelog-v37))
+## ⭐ v37 ([Changelog](./Changelog-latest))
 - キー数変化 (keych_data) で同時に複数のキーを共存させる機能を実装
 - Appearance設定のLockボタンにショートカットキーを割り当て
 - 速度変化グラフにおいて最低/最高変化量を表記するように変更
