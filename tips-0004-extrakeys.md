@@ -277,6 +277,21 @@ https://github.com/suzme/danoni-9t
 |scroll14e=Cross::1,-,-,-,-,-,1,1,1,1,-,-,-,-,-,1|
 ```
 
+## 16key
+<img src="https://github.com/user-attachments/assets/8a982905-fceb-4a26-ba09-35b930468749" width="70%">
+
+### 譜面データ本体
+```
+|minWidth16=700|
+|keyCtrl16=D1/D2,T,Space,Y,D0/Minus,S,D,F,V,G,B,H,N,J,K,L|
+|chara16=sleft,sdown,space,sup,sright,aleft,adown,aup,gor,aright,oni,left,iyo,down,up,right|
+|color16=0,1,2,1,0,3,2,3,4,3,4,3,4,3,2,3|
+|stepRtn16=30,150,onigiri,30,150,0,-45,-90,giko,180,onigiri,0,iyo,90,135,180/30,150,onigiri,30,150,0,-45,-90,giko,180,monar,0,iyo,90,135,180/c,135,onigiri,45,morara,0,-45,-90,giko,180,monar,0,iyo,90,135,180|
+|pos16=0.5,4,5,6,9.5,11,12,13,14,15,16,17,18,19,20,21|
+|div16=11|
+|shuffle16=0,0,3,0,0,1,1,1,2,1,2,1,2,1,1,1|
+```
+
 ## 18key
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/cd5820b1-5ae7-4089-969f-e6fa9b2c3cf8" width="70%">
 
