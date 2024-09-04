@@ -13,14 +13,17 @@
 - 速度変化グラフにおいて最低/最高変化量を表記するように変更
 - playbackRateの値に合わせてAdjustmentの設定幅を伸縮するよう変更
 - 生成タイミングが同じでY座標違いの場合でも矢印・フリーズアローを区別して生成できるよう対応
+- 9Akey, 13keyにカラーグループを追加
+- リバース設定を制限する機能を実装
 
 ### 💡 Feature Updates
-- [v37.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.3.0) / [v37.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.2.0) / [**v37.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v37.1.0) / [**v37.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v37.0.0)
+- [v37.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.5.0) / [v37.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.4.0) / [v37.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.3.0) / [v37.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.2.0) / [**v37.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v37.1.0) / [**v37.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v37.0.0)
 
 ### 📔 Documentation
 - [ゲーム内で使用できるショートカット](./Shortcut)
 - [キー数変化 (keych_data)](./dos-e0006-keychData)
 - [速度変化・Motionオプション仕様](./SpeedChange)
+- 譜面ヘッダー仕様 ( [settingUse](./dos-h0035-settingUse) )
 
 ## ⭐ v36 ([Changelog](./Changelog-v36))
 - 色変化の新記述形式を実装
