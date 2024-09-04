@@ -20,6 +20,7 @@
 - [v37.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.5.0) / [v37.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.4.0) / [v37.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.3.0) / [v37.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.2.0) / [**v37.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v37.1.0) / [**v37.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v37.0.0)
 
 ### 📔 Documentation
+- [ゲーム画面の説明](./AboutGameSystem)
 - [ゲーム内で使用できるショートカット](./Shortcut)
 - [キー数変化 (keych_data)](./dos-e0006-keychData)
 - [速度変化・Motionオプション仕様](./SpeedChange)
