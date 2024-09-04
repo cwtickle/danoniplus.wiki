@@ -398,6 +398,20 @@ map=11110121212133331111
 |shuffle21i=0,0,0,0,1,1,1,1,2,2,2,2,3,3,3,3,4,3,3,3,3$21i_0|
 ```
 
+## himsiyauz key
+<img src="https://github.com/user-attachments/assets/7fba5d50-bf3d-4a6e-a30d-83dc37404e48" width="50%">
+
+### 譜面データ本体
+```
+|keyCtrlhimsiyauz=H,I,M,S,D1,Y,A,U,Z|
+|charahimsiyauz=hx,ix,mx,sx,1x,yx,ax,ux,zx|
+|stepRtnhimsiyauz=-45,180,-90,135,giko,0,45,-90,-90|
+|poshimsiyauz=11.5,6,13,10,0,4,8,5,9|
+|colorhimsiyauz=1,3,0,1,2,3,1,3,0|
+|divhimsiyauz=7,15|
+|shufflehimsiyauz=0,0,0,1,1,0,1,0,1|
+```
+
 ## 動作確認バージョン
 - ver32.0.0以降
 
