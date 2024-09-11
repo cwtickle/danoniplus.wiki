@@ -91,7 +91,11 @@ pos<b>11</b>_<b>0</b>
 |keyExtraList=6|
 </pre>
 
-### keyNameX, minWidthX
+### keyNameX
+- キー名とキー単位名の順に指定します。間はカンマで区切ります。(ver37.6.0以降)
+- キー単位名は省略も可能です。
+
+### minWidthX
 - 区切り文字無し。具体的な値をそのまま指定します。
 
 ### appendX
@@ -382,6 +386,7 @@ W,E,D3/D4,R,Space,U,I,D8/D9,O,S,D,F,V,B,N,J,K,L|
 
 |Version|変更内容|
 |----|----|
+|[v37.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.6.0)|・keyNameXでキー単位名を指定できる機能を追加|
 |[v35.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v35.4.0)|・ステップゾーンを強制Flat化する設定(flatModeX)を追加<br>・charaXの略記拡張設定仕様を一部変更|
 |[v35.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v35.3.0)|・posX, colorX, shuffleX, stepRtnXの略記指定を他の設定にも拡張|
 |[v35.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v35.2.1)|・部分キーの定義を追加<br>・posX, colorX, shuffleX, stepRtnXの略記指定を追加|
