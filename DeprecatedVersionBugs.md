@@ -13,6 +13,7 @@
 ## v33
 - ImgTypeで拡張子の指定がある場合でも、強制的に他の拡張子に変更する設定になっているとそれに書き替わる ⇒ ( [v37.6.2](https://github.com/cwtickle/danoniplus/releases/tag/v37.6.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1708) )
 - 文字列置換の過程で、`$&`という文字が含まれていると正しく文字列置換されない ⇒ ( [v37.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1697) )
+- 速度変化平均（AvgO, AvgB）の表示が想定より高く出ることがある ⇒ ( [v37.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.1.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1685) )
 - Reverseのときに歌詞表示の自動反転が効かない ⇒ ( [v37.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v37.0.1) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1679), [Fix2](https://github.com/cwtickle/danoniplus/pull/1681) )
 - ダミーフリーズアローヒット時に、開始矢印の塗りつぶし色が消えてしまう ⇒ ( [v37.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v37.0.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1680) )
 - Hudden+/Sudden+でHitPosition変更時、フィルター用のバーと実際に隠れる位置がずれる ⇒ ( [v36.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v36.6.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1673) )
@@ -20,6 +21,7 @@
 ## v32
 - ImgTypeで拡張子の指定がある場合でも、強制的に他の拡張子に変更する設定になっているとそれに書き替わる ⇒ ( [v37.6.2](https://github.com/cwtickle/danoniplus/releases/tag/v37.6.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1708) )
 - 文字列置換の過程で、`$&`という文字が含まれていると正しく文字列置換されない ⇒ ( [v37.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1697) )
+- 速度変化平均（AvgO, AvgB）の表示が想定より高く出ることがある ⇒ ( [v37.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.1.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1685) )
 - Reverseのときに歌詞表示の自動反転が効かない ⇒ ( [v37.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v37.0.1) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1679), [Fix2](https://github.com/cwtickle/danoniplus/pull/1681) )
 - ダミーフリーズアローヒット時に、開始矢印の塗りつぶし色が消えてしまう ⇒ ( [v37.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v37.0.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1680) )
 - Hudden+/Sudden+でHitPosition変更時、フィルター用のバーと実際に隠れる位置がずれる ⇒ ( [v36.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v36.6.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1673) )
