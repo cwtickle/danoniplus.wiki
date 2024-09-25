@@ -4,13 +4,13 @@
 [^ Back to Update Info](./UpdateInfo#-v36-changelog)
 
 [**<- v37**](./Changelog-latest) | **v36** | [**v35 ->**](./Changelog-v35)  
-(**🔖 [16 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av36)** )
+(**🔖 [17 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av36)** )
 
 ## 🔃 Files changed (v36)
 
 |Directory|FileName||Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v36.6.4/danoni_main.js)|**v36.6.4**|
+|/js|danoni_main.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v36.6.5/danoni_main.js)|**v36.6.5**|
 |/js/lib|danoni_constants.js|[📥](https://github.com/cwtickle/danoniplus/releases/download/v36.6.0/danoni_constants.js)|[v36.6.0](./Changelog-v36#v3660-2024-06-08)|
 |/css|danoni_main.css|[📥](https://github.com/cwtickle/danoniplus/releases/download/v36.6.3/danoni_main.css)|[v36.6.3](./Changelog-v36#v3663-2024-06-30)|
 |/skin|danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css|[📥](https://github.com/cwtickle/danoniplus/releases/download/v36.4.1/skin_css.zip)|[v36.4.1](./Changelog-v36#v3641-2024-05-18)|
@@ -27,6 +27,15 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v36.6.5 ([2024-09-25](https://github.com/cwtickle/danoniplus/releases/tag/v36.6.5))
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v36.6.5/total)](https://github.com/cwtickle/danoniplus/archive/v36.6.5.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v36.6.5/support/v36?style=social)](https://github.com/cwtickle/danoniplus/compare/v36.6.5...support/v36#files_bucket)
+- 🐞 **C)** ImgTypeで拡張子の指定がないときに、強制的に他の拡張子に変更する機能の問題を修正 ( PR [#1708](https://github.com/cwtickle/danoniplus/pull/1708) ) <- :boom: [**v23.1.0**](./Changelog-v23#v2310-2021-09-11)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v36.6.5)
+/ ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v36.6.4...v36.6.5#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v36.6.5)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v36.6.5.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v36.6.5.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v36.6.5/js/danoni_main.js)
+/ 🎣 [**v37.6.2**](./Changelog-latest#v3762-2024-09-25)
 
 ## v36.6.4 ([2024-08-14](https://github.com/cwtickle/danoniplus/releases/tag/v36.6.4))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v36.6.4/total)](https://github.com/cwtickle/danoniplus/archive/v36.6.4.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v36.6.4/support/v36?style=social)](https://github.com/cwtickle/danoniplus/compare/v36.6.4...support/v36#files_bucket)
