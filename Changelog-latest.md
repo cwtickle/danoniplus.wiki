@@ -36,7 +36,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v37.7.1)
 / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v37.7.0...v37.7.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v37.7.1)
-/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v37.7.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v37.7.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v37.7.1/js/danoni_main.js)
+/ 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v37.7.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v37.7.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v37.7.1/js/danoni_main.js)<br>❤️ ショウタ
 
 ## v37.7.0 ([2024-10-06](https://github.com/cwtickle/danoniplus/releases/tag/v37.7.0))
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v37.7.0/total)](https://github.com/cwtickle/danoniplus/archive/v37.7.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v37.7.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v37.7.0...master#files_bucket)
