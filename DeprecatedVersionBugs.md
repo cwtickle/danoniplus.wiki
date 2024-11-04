@@ -10,6 +10,9 @@
 このため、バージョン固有の不具合については未調査です。ご注意ください。
 また、最終パッチバージョン以前のバージョンでは、ここに掲載している以外の別の不具合が残っている可能性があります。  
 
+## v35
+- (対象無し)
+
 ## v33
 - ImgTypeで拡張子の指定がある場合でも、強制的に他の拡張子に変更する設定になっているとそれに書き替わる ⇒ ( [v37.6.2](https://github.com/cwtickle/danoniplus/releases/tag/v37.6.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1708) )
 - 文字列置換の過程で、`$&`という文字が含まれていると正しく文字列置換されない ⇒ ( [v37.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1697) )
@@ -49,6 +52,9 @@
 - stockForceDel使用中に除外する検索対象が未定義の場合、エラーになる ⇒ ( [v33.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.2.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1536) )
 - キー変化でadjustmentやplaybackRateが反映されない ⇒ ( [v33.1.4](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.4) / [Fix](https://github.com/cwtickle/danoniplus/pull/1534) )
 - フリーズアローの終点と次のフリーズアローの始点が近い場合に先のフリーズアローで枠内NG判定を出すと、後のフリーズアローが反応しなくなる場合がある ⇒ ( [v33.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1530) )
+
+## v29
+- (対象無し)
 
 ## v28
 - ImgTypeで拡張子の指定がある場合でも、強制的に他の拡張子に変更する設定になっているとそれに書き替わる ⇒ ( [v37.6.2](https://github.com/cwtickle/danoniplus/releases/tag/v37.6.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1708) )
