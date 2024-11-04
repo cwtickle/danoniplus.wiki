@@ -6,22 +6,29 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases)をご覧ください。
 - 更新情報の概要については[更新情報(UpdateInfo)](./UpdateInfo)もご覧ください。
 
+## ⭐ v37 -> v38
+ReleasesのFiles Changedの項目を参照してください。
+
 ## ⭐ v36 -> v37
 ReleasesのFiles Changedの項目を参照してください。
 
-### 1. danoni_legacy_function.jsの廃止
-- ver37.0.0より、過去互換用の関数群である `danoni_legacy_function.js` を廃止しました。
+### 1. danoni_legacy_function.jsの廃止、legacy_functions.jsの導入
+- ver37.0.0より、過去互換用の関数群である `danoni_legacy_function.js` を廃止し、  
+代わりにlegacy_functions.jsを導入しました。
 - v16以前の関数（多くはv9以前）なので、それ以後から使い始めていた場合は影響しません。
 
 #### 🛠 修正事項
-- `danoni_legacy_function.js`にいる関数を使っている場合、新しい関数への移行を検討してください。
+- `danoni_legacy_function.js`にいる関数を使っている場合、新しい関数への移行を検討するか、
+`legacy_functions.js`に差し替えてください。
   - [v10で追加された後継関数](./UpdateInfo-v10#5-%E9%96%A2%E6%95%B0%E5%90%8D%E3%81%AE%E5%A4%89%E6%9B%B4-customjs%E5%88%A9%E7%94%A8%E8%80%85%E5%90%91%E3%81%91) / 
 [v17で追加された後継関数](./MigrationGuide#2-%E3%83%A9%E3%83%99%E3%83%AB%E3%83%9C%E3%82%BF%E3%83%B3%E8%89%B2%E4%BB%98%E3%81%8D%E3%82%AA%E3%83%96%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E4%BD%9C%E6%88%90%E7%94%A8%E9%96%A2%E6%95%B0%E3%81%AE%E5%A4%89%E6%9B%B4)
-- 過去互換用の関数群を継続して使う場合は、使う関数だけカスタムJSへ移行してください。
+- ただし、`legacy_functions.js`には以下の関数が存在しません。必要な場合はカスタムJSへ移行してください。
+  - createLabel, getStrLength, loadScript, importCssFile, loadMultipleFiles
 
 ### 2. 未使用定数の廃止
 - ver37.0.0より、v31.3.0以降未使用となっていた定数群を削除しました。
-- 移行先は `g_limitObj`, `g_graphColorObj`となっています。
+- 移行先は `g_limitObj`, `g_graphColorObj`となっています。  
+※ver37.8.0以降は `C_CLR_DEFAULTA～E, C_CLR_SFSF`を除いて`legacy_functions.js`へ移行しました。
 
 #### 🛠 修正事項
 - 必要に応じて、定数からオブジェクト変数への移行を行ってください。
