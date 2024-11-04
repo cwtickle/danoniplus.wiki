@@ -10,8 +10,8 @@
 
 | Directory | FileName                                                                    |                                                                                            | Last Updated                                |
 | --------- | --------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ | ------------------------------------------- |
-| /js       | danoni_main.js                                                              | [📥](https://github.com/cwtickle/danoniplus/releases/download/v36.6.5/danoni_main.js)      | **v36.6.5**                                 |
-| /js/lib   | danoni_constants.js                                                         | [📥](https://github.com/cwtickle/danoniplus/releases/download/v36.6.0/danoni_constants.js) | [v36.6.0](./Changelog-v36#v3660-2024-06-08) |
+| /js       | danoni_main.js                                                              | [📥](https://github.com/cwtickle/danoniplus/releases/download/v36.6.6/danoni_main.js)      | **v36.6.6**                                 |
+| /js/lib   | danoni_constants.js                                                         | [📥](https://github.com/cwtickle/danoniplus/releases/download/v36.6.6/danoni_constants.js) | **v36.6.6**                                 |
 | /css      | danoni_main.css                                                             | [📥](https://github.com/cwtickle/danoniplus/releases/download/v36.6.3/danoni_main.css)     | [v36.6.3](./Changelog-v36#v3663-2024-06-30) |
 | /skin     | danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css | [📥](https://github.com/cwtickle/danoniplus/releases/download/v36.4.1/skin_css.zip)        | [v36.4.1](./Changelog-v36#v3641-2024-05-18) |
 
@@ -27,6 +27,18 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v36.6.6 ([2024-11-04](https://github.com/cwtickle/danoniplus/releases/tag/v36.6.6))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v36.6.6/total)](https://github.com/cwtickle/danoniplus/archive/v36.6.6.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v36.6.6/support/v36?style=social)](https://github.com/cwtickle/danoniplus/compare/v36.6.6...support/v36#files_bucket)
+
+- 🛠️ ハッシュタグの前後に半角スペースを追加 ( PR [#1718](https://github.com/cwtickle/danoniplus/pull/1718) )
+- 🐞 **C)** フェードインで矢印が足りない場合でもクリアランプの点灯条件を通過してしまう問題を修正 ( PR [#1719](https://github.com/cwtickle/danoniplus/pull/1719) ) <- :boom: [**v36.2.0**](./Changelog-v36#v3620-2024-05-01)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v36.6.6)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v36.6.5...v36.6.6#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v36.6.6)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v36.6.6.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v36.6.6.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v36.6.6/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v36.6.6/js/lib/danoni_constants.js)
+> / 🎣 [**v38.0.0**](./Changelog-latest#v3800-2024-11-04)
 
 ## v36.6.5 ([2024-09-25](https://github.com/cwtickle/danoniplus/releases/tag/v36.6.5))
 
