@@ -32,7 +32,7 @@
 
 ## v38.0.0 ([2024-11-04](https://github.com/cwtickle/danoniplus/releases/tag/v38.0.0))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v38.0.0/total)](https://github.com/cwtickle/danoniplus/archive/v38.0.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v38.0.0/support/v37?style=social)](https://github.com/cwtickle/danoniplus/compare/v38.0.0...support/v37#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v38.0.0/total)](https://github.com/cwtickle/danoniplus/archive/v38.0.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v38.0.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v38.0.0...support/v37#files_bucket)
 
 - ⭐ ゲージ設定部分で数式が使えるように変更 ( PR [#1717](https://github.com/cwtickle/danoniplus/pull/1717), [#1720](https://github.com/cwtickle/danoniplus/pull/1720) )
 - 🛠️ ハッシュタグの前後に半角スペースを追加 ( PR [#1718](https://github.com/cwtickle/danoniplus/pull/1718) )
