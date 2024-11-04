@@ -4,14 +4,14 @@
 [^ Back to Update Info](./UpdateInfo#-v29-changelog)
 
 [**<- v30**](Changelog-v30) | **v29** | [**v28 ->**](Changelog-v28)  
-(**🔖 [23 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av29)** )
+(**🔖 [24 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av29)** )
 
 ## 🔃 Files changed (v29)
 
 | Directory | FileName            |                                                                                             | Last Updated                                  |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------- | --------------------------------------------- |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v29.4.14/danoni_main.js)      | **v29.4.14**                                  |
-| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v29.4.12/danoni_constants.js) | [v29.4.12](./Changelog-v29#v29412-2024-05-18) |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v29.4.15/danoni_main.js)      | **v29.4.15**                                  |
+| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v29.4.15/danoni_constants.js) | **v29.4.15**                                  |
 
 <details>
 <summary>Changed file list before v28</summary>
@@ -27,6 +27,20 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## [Warning] 更新終了後の不具合情報
+- [更新を終了したバージョンの不具合情報#v29](./DeprecatedVersionBugs#v29) を参照
+
+## v29.4.15 ([2024-11-04](https://github.com/cwtickle/danoniplus/releases/tag/v29.4.15))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v29.4.15/total)](https://github.com/cwtickle/danoniplus/archive/v29.4.15.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v29.4.15/support/v29?style=social)](https://github.com/cwtickle/danoniplus/compare/v29.4.15...support/v29#files_bucket)
+
+- 🛠️ ハッシュタグの前後に半角スペースを追加 ( PR [#1718](https://github.com/cwtickle/danoniplus/pull/1718) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v29.4.15)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v29.4.14...v29.4.15#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v29.4.15)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v29.4.15.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v29.4.15.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v29.4.15/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v29.4.15/js/lib/danoni_constants.js)
+> / 🎣 [**v38.0.0**](./Changelog-latest#v3800-2024-11-04)
 
 ## v29.4.14 ([2024-09-25](https://github.com/cwtickle/danoniplus/releases/tag/v29.4.14))
 
