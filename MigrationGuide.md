@@ -9,6 +9,29 @@
 ## ⭐ v37 -> v38
 ReleasesのFiles Changedの項目を参照してください。
 
+### 1. `resetColorAndGauge`関数から`resetColorSetting` / `resetGaugeSetting`関数への分離
+- ver38.0.0より、ゲージ設定で数式を使えるようにするためにsetGauge関数呼び出しまで計算させないように変更しました。
+- この関係で`resetColorAndGauge`関数を廃止し、`resetColorSetting` / `resetGaugeSetting`関数の2つに分離しました。
+- 実際の使用箇所は下記になります。
+```js
+for (let j = 0; j < g_headerObj.keyLabels.length; j++) {
+
+	// 譜面ファイルが分割されている場合、譜面詳細情報取得のために譜面をロード
+	if (g_stateObj.dosDivideFlg) {
+		await loadChartFile(j);
+		resetColorSetting(j);
+	}
+	getScoreDetailData(j);
+}
+const loopCount = g_stateObj.dosDivideFlg ? g_headerObj.keyLabels.length : 1;
+for (let j = 0; j < loopCount; j++) {
+	resetGaugeSetting(j);
+}
+```
+
+#### 🛠 修正事項
+- `resetColorAndGauge`関数をカスタムJSを利用している場合、上記を参考に書き換えてください。
+
 ## ⭐ v36 -> v37
 ReleasesのFiles Changedの項目を参照してください。
 
