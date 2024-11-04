@@ -8,6 +8,14 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
+## ⭐ v38 ([Changelog](./Changelog-latest))
+
+- ゲージ設定部分で数式が使えるように変更
+
+### 💡 Feature Updates
+
+- [**v38.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v38.0.0)
+
 ## ⭐ v37 ([Changelog](./Changelog-v37))
 
 - キー数変化 (keych_data) で同時に複数のキーを共存させる機能を実装
