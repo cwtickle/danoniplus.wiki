@@ -36,7 +36,7 @@
 
 - ⭐ ゲージ設定部分で数式が使えるように変更 ( PR [#1717](https://github.com/cwtickle/danoniplus/pull/1717), [#1720](https://github.com/cwtickle/danoniplus/pull/1720) )
 - 🛠️ ハッシュタグの前後に半角スペースを追加 ( PR [#1718](https://github.com/cwtickle/danoniplus/pull/1718) )
-- 🐞 フェードインで矢印が足りない場合でもクリアランプの点灯条件を通過してしまう問題を修正 ( PR [#1719](https://github.com/cwtickle/danoniplus/pull/1719) ) <- :boom: [**v36.2.0**](./Changelog-v36#v3620-2024-05-01)
+- 🐞 **C)** フェードインで矢印が足りない場合でもクリアランプの点灯条件を通過してしまう問題を修正 ( PR [#1719](https://github.com/cwtickle/danoniplus/pull/1719) ) <- :boom: [**v36.2.0**](./Changelog-v36#v3620-2024-05-01)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v38.0.0)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v37.8.0..v38.0.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v38.0.0)
