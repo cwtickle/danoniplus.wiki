@@ -1,4 +1,4 @@
-**[English](https://github.com/cwtickle/danoniplus-docs/wiki/Changelog-latest) | Japanese**
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/Changelog-v37) | Japanese**
 
 | [< 更新を終了したバージョンの不具合情報](./DeprecatedVersionBugs) | **Changelog** || [譜面ヘッダー仕様 >](./dos_header) |
 
