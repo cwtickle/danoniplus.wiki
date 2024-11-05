@@ -37,7 +37,7 @@
 - 🐞 **B)** 結果画面で定義前に使われている定数がいる問題を修正 ( PR [#1722](https://github.com/cwtickle/danoniplus/pull/1722) ) <- :boom: [**v38.0.0**](./Changelog-latest#v3800-2024-11-04)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v38.0.1)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v38.0.0..v38.0.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v38.0.1)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v38.0.0...v38.0.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v38.0.1)
 > / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v38.0.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v38.0.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v38.0.1/js/danoni_main.js)
 
 ## v38.0.0 ([2024-11-04](https://github.com/cwtickle/danoniplus/releases/tag/v38.0.0))
