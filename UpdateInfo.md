@@ -16,6 +16,10 @@
 
 - [**v38.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v38.0.0)
 
+### 📔 Documentation
+
+- 譜面ヘッダー仕様 ( [gaugeX](./dos-h0022-gaugeX) )
+
 ## ⭐ v37 ([Changelog](./Changelog-v37))
 
 - キー数変化 (keych_data) で同時に複数のキーを共存させる機能を実装
