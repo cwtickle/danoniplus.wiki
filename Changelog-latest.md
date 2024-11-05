@@ -6,14 +6,14 @@
 [^ Back to Update Info](./UpdateInfo#-v38-changelog)
 
 | **v38** | [**v37 ->**](./Changelog-v37)  
-(**🔖 [1 Release](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av38)** )
+(**🔖 [2 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av38)** )
 
 ## 🔃 Files changed (v38)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v38.0.0/danoni_main.js)      | **v38.0.0**  |
-| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v38.0.0/danoni_constants.js) | **v38.0.0**  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v38.0.1/danoni_main.js)      | **v38.0.1**  |
+| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v38.0.0/danoni_constants.js) | [v38.0.0](./Changelog-latest#v3800-2024-11-04)  |
 
 <details>
 <summary>Changed file list before v37</summary>
@@ -29,6 +29,16 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v38.0.1 ([2024-11-05](https://github.com/cwtickle/danoniplus/releases/tag/v38.0.1))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v38.0.1/total)](https://github.com/cwtickle/danoniplus/archive/v38.0.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v38.0.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v38.0.1...support/v37#files_bucket)
+
+- 🐞 **C)** 結果画面で定義前に使われている定数がいる問題を修正 ( PR [#1719](https://github.com/cwtickle/danoniplus/pull/1722) ) <- :boom: [**v38.0.0**](./Changelog-latest#v3800-2024-11-04)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v38.0.1)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v38.0.0..v38.0.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v38.0.1)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v38.0.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v38.0.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v38.0.1/js/danoni_main.js)
 
 ## v38.0.0 ([2024-11-04](https://github.com/cwtickle/danoniplus/releases/tag/v38.0.0))
 
