@@ -6,14 +6,14 @@
 [^ Back to Update Info](./UpdateInfo#-v37-changelog)
 
 [**<- v38**](./Changelog-latest) | **v37** | [**v36 ->**](./Changelog-v36)  
-(**🔖 [16 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av37)** )
+(**🔖 [17 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av37)** )
 
 ## 🔃 Files changed (v37)
 
 | Directory | FileName            |                                                                                            | Last Updated                                |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------------------------------------- |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v37.8.1/danoni_main.js)      | **v37.8.1**                                 |
-| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v37.8.1/danoni_constants.js) | **v37.8.1**                                 |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v37.8.2/danoni_main.js)      | **v37.8.2**                                 |
+| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v37.8.1/danoni_constants.js) | [v37.8.1](./Changelog-v37#v3781-2024-11-04) |
 | /css      | danoni_main.css     | [📥](https://github.com/cwtickle/danoniplus/releases/download/v37.2.1/danoni_main.css)     | [v37.2.1](./Changelog-v37#v3721-2024-06-30) |
 
 <details>
@@ -29,6 +29,17 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v37.8.2 ([2024-11-07](https://github.com/cwtickle/danoniplus/releases/tag/v37.8.2))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v37.8.2/total)](https://github.com/cwtickle/danoniplus/archive/v37.8.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v37.8.2/support/v37?style=social)](https://github.com/cwtickle/danoniplus/compare/v37.8.2...support/v37#files_bucket)
+
+- 🐞 **C)** 旧関数のボタン作成処理の引数間違いを修正 ( PR [#1724](https://github.com/cwtickle/danoniplus/pull/1724) ) <- :boom: [**v37.8.0**](./Changelog-v37#v3780-2024-11-01)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v37.8.2)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v37.8.1...v37.8.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v37.8.2)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v37.8.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v37.8.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v37.8.2/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v37.8.2/js/lib/danoni_constants.js)
+> / 🎣 [**v38.0.2**](./Changelog-latest#v3802-2024-11-07)
 
 ## v37.8.1 ([2024-11-04](https://github.com/cwtickle/danoniplus/releases/tag/v37.8.1))
 
