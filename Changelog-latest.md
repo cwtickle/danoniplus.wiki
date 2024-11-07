@@ -34,7 +34,7 @@
 
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v38.0.2/total)](https://github.com/cwtickle/danoniplus/archive/v38.0.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v38.0.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v38.0.2...master#files_bucket)
 
-- 🐞 **C)** 旧関数のボタン作成処理の引数間違いを修正 ( PR [#1724](https://github.com/cwtickle/danoniplus/pull/1724) ) <- :boom: [**v37.8.0**](./Changelog-v37#v3780-2024-11-041)
+- 🐞 **C)** 旧関数のボタン作成処理の引数間違いを修正 ( PR [#1724](https://github.com/cwtickle/danoniplus/pull/1724) ) <- :boom: [**v37.8.0**](./Changelog-v37#v3780-2024-11-01)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v38.0.2)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v38.0.1...v38.0.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v38.0.2)
