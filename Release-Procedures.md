@@ -9,7 +9,7 @@
 ### 0. 準備するもの
 - テキストエディター ( [Visual Source Code](https://azure.microsoft.com/ja-jp/products/visual-studio-code) など )
 - gitクライアント ( [fork](https://git-fork.com/), [GitKraken](https://www.gitkraken.com/) )
-- Web上のテキスト置換ツール ( Chrome拡張: [Find &amp; Replace for Text Editing](https://chrome.google.com/webstore/detail/find-replace-for-text-edi/jajhdmnpiocpbpnlpejbgmpijgmoknnl) )
+- Web上のテキスト置換ツール ( Chrome拡張: [Find &amp; Replace for Text Editing](https://chromewebstore.google.com/detail/find-replace-for-text-edi/mogefjlnnldblkakpbakdaffphhjfjba) )
 
 ### 1. 変更ファイルに対してバージョン名と日付を更新し、developブランチにcommit
 #### 1-1. 現行バージョンの場合
