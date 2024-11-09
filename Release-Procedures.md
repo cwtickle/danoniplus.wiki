@@ -76,7 +76,7 @@
 - リリースノートを1から作るのは手間のため、前回のリリースノートを編集してコピーする。
 <img src="https://user-images.githubusercontent.com/44026291/222430618-8f763030-ae2e-46c8-bf4f-69dd85d31a8c.png" width="60%">
 
-- Chrome拡張: [Find & Replace for Text Editing](https://chrome.google.com/webstore/detail/find-replace-for-text-edi/jajhdmnpiocpbpnlpejbgmpijgmoknnl) を使ってバージョン名を一斉置換する。  
+- Chrome拡張: [Find & Replace for Text Editing](https://chromewebstore.google.com/detail/find-replace-for-text-edi/mogefjlnnldblkakpbakdaffphhjfjba) を使ってバージョン名を一斉置換する。  
 Changelogのリンクはバージョン名で置換できないため、手動で修正する。
 ```
 Changelog-latest#v3030-2023-03-01  // バージョン名のドットを取って、更新日を付与する
@@ -190,7 +190,7 @@ https://github.com/cwtickle/danoniplus-docs/issues/1
 
 ### 11. リリースノート(現行バージョン)のリンク先修正
 - リリースノート(現行バージョン)にはmasterブランチとの比較用にリンクが張られているが、メジャーバージョンが上がると過去バージョンになるため、比較対象がsupportブランチに変わる。
-- Chrome拡張: [Find & Replace for Text Editing](https://chrome.google.com/webstore/detail/find-replace-for-text-edi/jajhdmnpiocpbpnlpejbgmpijgmoknnl) を使って`master`を`support/v30`(ver30の場合)へ一斉置換する。
+- Chrome拡張: [Find & Replace for Text Editing](https://chromewebstore.google.com/detail/find-replace-for-text-edi/mogefjlnnldblkakpbakdaffphhjfjba) を使って`master`を`support/v30`(ver30の場合)へ一斉置換する。
 - 同じく、Changelogのリンクも変わるため`latest`を`v30`(ver30の場合)に置換する。
 - これらを現行バージョンのリリースノートすべてに対して行う。
 
@@ -198,7 +198,7 @@ https://github.com/cwtickle/danoniplus-docs/issues/1
 
 ### 12. Changelog-latest のデータ移動
 - 最新のChangelogが古くなるため、(ver30の場合)`Changelog-v30`を作成し`Changelog-latest`から引っ越しを行う。
-- Chrome拡張: [Find & Replace for Text Editing](https://chrome.google.com/webstore/detail/find-replace-for-text-edi/jajhdmnpiocpbpnlpejbgmpijgmoknnl) を使って`master`を`support/v30`(ver30の場合)へ一斉置換する。
+- Chrome拡張: [Find & Replace for Text Editing](https://chromewebstore.google.com/detail/find-replace-for-text-edi/mogefjlnnldblkakpbakdaffphhjfjba) を使って`master`を`support/v30`(ver30の場合)へ一斉置換する。
 - 同じく、Changelogのリンクも変わるため`latest`を`v30`(ver30の場合)に置換する。
 
 <img src="https://user-images.githubusercontent.com/44026291/226216817-76b7d33d-2ec6-4a56-afcc-b3f24f30ad6d.png" width="100%">
