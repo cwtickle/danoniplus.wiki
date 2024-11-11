@@ -67,7 +67,7 @@
 
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v37.7.1/total)](https://github.com/cwtickle/danoniplus/archive/v37.7.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v37.7.1/support/v37?style=social)](https://github.com/cwtickle/danoniplus/compare/v37.7.1...support/v37#files_bucket)
 
-- 🐞 色変化（ncolor_data）で矢印種類を省略したときに色変化対象が正しく反映されない問題を修正 ( PR [#1714](https://github.com/cwtickle/danoniplus/pull/1714) ) <- :boom: [**v37.4.0**](./Changelog-v37#v3740-2024-08-14)
+- 🐞 **C)** 色変化（ncolor_data）で矢印種類を省略したときに色変化対象が正しく反映されない問題を修正 ( PR [#1714](https://github.com/cwtickle/danoniplus/pull/1714) ) <- :boom: [**v37.4.0**](./Changelog-v37#v3740-2024-08-14)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v37.7.1)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v37.7.0...v37.7.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v37.7.1)
