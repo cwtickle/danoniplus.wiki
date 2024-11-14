@@ -27,10 +27,10 @@
 |keyGroupX|部分キーの割当先指定|0,0,0,... (全て同一グループ)|
 |keyGroupOrderX|部分キーグループの表示順制御|(全てのグループを表示)|
 |transKeyX|別キーモードの設定|(別キーモードの設定なし)|
-|flatModeX|ステップゾーンを常時Flat化する設定|false(Flat化しない)|
+|flatModeX|ステップゾーンを常時Flat化する設定|false (Flat化しない)|
 |keyRetryX|リトライキー|BackSpace|
 |keyTitleBackX|タイトルバックキー|Delete|
-|appendX|既存キーのパターン追記設定|false(追記しない)|
+|appendX|既存キーのパターン追記設定|false (追記しない)|
 
 ### 1-1. 部分無指定
 #### 使用できるカスタム定義変数
