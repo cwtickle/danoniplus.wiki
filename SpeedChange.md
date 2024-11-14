@@ -26,7 +26,7 @@
 - ピクセル数が枠外～ステップゾーン間の距離を超える場合は、そのピクセル数だけずらして表示します。
 
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/629bb907-66f7-423a-9f41-de0cd90a00d1" width="80%">
-<img src="https://github.com/user-attachments/assets/142b6211-b157-40eb-81e1-534cd0095c90" width="80%">
+<img src="https://github.com/user-attachments/assets/26e23b79-dc32-42fb-851f-619672af444b" width="80%">
 
 ## 個別加速における描画開始位置の計算方法
 - 矢印・フリーズアローは、生成した順序で判定を行います。  
