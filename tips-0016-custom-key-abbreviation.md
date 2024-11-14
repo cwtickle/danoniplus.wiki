@@ -12,7 +12,7 @@
 
 |設定名|意味|デフォルト値|
 |----|----|----|
-|keyNameX|キー名|X|
+|keyNameX|キー名, キー単位|X,key|
 |minWidthX|対象キーの最小横幅|600(px)|
 |charaX|読込変数の接頭辞|1a,2a,3a, ...|
 |colorX|矢印色グループ|0,0,0,... (全て同一グループ)|
@@ -27,8 +27,10 @@
 |keyGroupX|部分キーの割当先指定|0,0,0,... (全て同一グループ)|
 |keyGroupOrderX|部分キーグループの表示順制御|(全てのグループを表示)|
 |transKeyX|別キーモードの設定|(別キーモードの設定なし)|
+|flatModeX|ステップゾーンを常時Flat化する設定|false(Flat化しない)|
 |keyRetryX|リトライキー|BackSpace|
 |keyTitleBackX|タイトルバックキー|Delete|
+|appendX|既存キーのパターン追記設定|false(追記しない)|
 
 ### 1-1. 部分無指定
 #### 使用できるカスタム定義変数
