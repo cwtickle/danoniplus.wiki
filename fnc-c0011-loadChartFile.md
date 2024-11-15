@@ -29,7 +29,7 @@ async function load(_scoreId){
 }
 ```
 
-## resetColorAndGauge
+## resetColorSetting / resetGaugeSetting
 ### 概要
 - 譜面ファイル分割が有効な場合で、初期色設定もしくはゲージ個別設定が各個別の譜面ファイルに書かれていた場合、初期色設定とゲージ個別設定を再設定する処理を行う。
 
