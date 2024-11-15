@@ -25,7 +25,8 @@
 async function load(_scoreId){
     await loadChartFile(_scoreId); // 関数の前に`await`をつけて呼び出し
     getScoreDetailData(_scoreId); // 後続処理
-    resetColorAndGauge(_scoreId);
+    resetColorSetting(_scoreId);
+    resetGaugeSetting(_scoreId);
 }
 ```
 
