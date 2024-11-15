@@ -116,9 +116,8 @@
 
 ## 画面定義関数（補助）
 - [**loadChartFile** (_scoreId)](./fnc-c0011-loadChartFile) [:pencil:](./fnc-c0011-loadChartFile/edit)
-- [resetColorAndGauge (_scoreId)](./fnc-c0011-loadChartFile#resetcolorandgauge) ※v38廃止
-- resetColorSetting (_scoreId)
-- resetGaugeSetting (_scoreId)
+- [resetColorSetting (_scoreId)](./fnc-c0011-loadChartFile#resetcolorsetting--resetgaugesetting)
+- [resetGaugeSetting (_scoreId)](./fnc-c0011-loadChartFile#resetcolorsetting--resetgaugesetting)
 - copySetColor(_baseObj, _scoreId)
 - [makeWarningWindow (_text, { resetFlg, backBtnUse })](./fnc-c0013-makeWarningWindow) [:pencil:](./fnc-c0013-makeWarningWindow/edit)
 - [makeInfoWindow (_text, _animationName, { _backColor, _x, _y }](./fnc-c0012-makeInfoWindow) [:pencil:](./fnc-c0012-makeInfoWindow/edit)
