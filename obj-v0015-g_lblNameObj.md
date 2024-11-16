@@ -38,6 +38,7 @@
     kcShortcutDesc: `プレイ中ショートカット：「{0}」タイトルバック / 「{1}」リトライ`,
     transKeyDesc: `別キーモードではハイスコア、キーコンフィグ等は保存されません`,
     sdShortcutDesc: `Hid+/Sud+時ショートカット：「pageUp」カバーを上へ / 「pageDown」下へ`,
+    resultImageDesc: `画像を右クリックしてコピーできます`,
 }
 ```
 
@@ -71,9 +72,11 @@
     b_reset: `Reset`,
     b_settings: `To Settings`,
     b_copy: `CopyResult`,
-    b_tweet: `Tweet`,
-    b_gitter: `Gitter`,
+    b_tweet: `Post X`,
+    b_gitter: `Discord`,
     b_retry: `Retry`,
+    b_close: `Close`,
+    b_cReset: `Reset`,
 }
 ```
 
@@ -127,7 +130,7 @@
 - s_level ~ s_printHeader は日本語/英語で異なる
 ```javascript
 {
-    s_speed: `Speed`,
+    s_speed: `Overall`,
     s_boost: `Boost`,
     s_avg: `Avg.`,
     s_avgDspeed: `AvgS)`,
@@ -183,6 +186,7 @@
     'u_OFF': `OFF`,
     'u_ON': `ON`,
     'u_Boost': `Boost`,
+    'u_Hi-Boost': `Hi-Boost`,
     'u_Brake': `Brake`,
 
     'u_Cross': `Cross`,
@@ -195,11 +199,13 @@
     'u_Reverse': `Reverse`,
 
     'u_Mirror': `Mirror`,
-    'u_Asym-Mirror': `Asym-Mirror`,
+    'u_X-Mirror': `X-Mirror`,
+    'u_Turning': `Turning`,
     'u_Random': `Random`,
     'u_Random+': `Random+`,
     'u_S-Random': `S-Random`,
     'u_S-Random+': `S-Random+`,
+    'u_(S)': `(S)`,
 
     'u_ALL': `ALL`,
     'u_Onigiri': `Onigiri`,
@@ -218,6 +224,8 @@
     'u_Hard': `Hard`,
     'u_Easy': `Easy`,
 
+    'u_FlatBar': `FlatBar`,
+
     'u_Visible': `Visible`,
     'u_Hidden': `Hidden`,
     'u_Hidden+': `Hidden+`,
@@ -228,6 +236,7 @@
     'u_Speed': `Speed`,
     'u_Density': `Density`,
     'u_ToolDif': `ToolDif`,
+    'u_HighScore': `HighScore`,
 
     'u_Main': `Main`,
     'u_Replaced': `Replaced`,
@@ -249,6 +258,7 @@
     ImgType: `ImgType`,
     ColorGroup: `ColorGr`,
     ShuffleGroup: `ShuffleGr`,
+    StepRtnGroup: `ShapeGr.`,
     KeyPattern: `KeyPattern`,
 }
 ```
@@ -311,6 +321,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v33.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.0)|・リザルト画像コピー用メッセージ(resultImageDesc), リザルト画像コピー画面のClose文字(b_close)を追加|
 |[v32.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.5.0)|・空押し設定及び表示部分のラベル(Excessive, j_excessive)を追加|
 |[v32.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.4.0)|・ゲージ詳細部分のAccuracyを表示するラベル(g_rate)を追加|
 |[v32.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.2.0)|・速度変化グラフの速度変化平均値を表示するラベル(s_avg, s_avgDspeed, s_avgDboost)を追加|
