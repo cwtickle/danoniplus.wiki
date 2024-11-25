@@ -27,6 +27,9 @@
 - [画面の位置調整方法](tips-0003-position-adjustment) [:pencil:](tips-0003-position-adjustment/_edit)
 - [ステップゾーンや矢印全体を一時的に隠す](tips-0010-hide-objects) [:pencil:](tips-0010-hide-objects/_edit)
 
+## その他
+- [プレイ画面外のテキスト入力を有効にする](tips-0017-external-input) [:pencil:](tips-0017-external-input/_edit)
+
 ## テンプレート
 - [Tipsテンプレート](tips-XXXX-template) [:pencil:](tips-XXXX-template/_edit)
 
