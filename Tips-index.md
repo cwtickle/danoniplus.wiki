@@ -29,6 +29,7 @@
 
 ## その他
 - [プレイ画面外のテキスト入力を有効にする](tips-0017-external-input) [:pencil:](tips-0017-external-input/_edit)
+- [複数バージョンのファイル切り替え](tips-0018-multiple-versions) [:pencil:](tips-0018-multiple-versions)
 
 ## テンプレート
 - [Tipsテンプレート](tips-XXXX-template) [:pencil:](tips-XXXX-template/_edit)
