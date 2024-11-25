@@ -33,6 +33,7 @@
 * [グラデーション仕様](dos-c0001-gradation) [:pencil:](dos-c0001-gradation/_edit)
 * [共通設定ファイル仕様](dos_setting) [:pencil:](dos_setting/_edit)
 * [スキンファイル仕様](AboutSkin) [:pencil:](AboutSkin/_edit)
+* [基準ディレクトリ仕様](AboutBaseDirectory) [:pencil:](AboutBaseDirectory/_edit)
 * [作品URLのクエリパラメーター仕様](QueryParameter) [:pencil:](QueryParameter/_edit)  
 * [譜面データ中の特殊文字の取り扱い](SpecialCharacters) [:pencil:](SpecialCharacters/_edit)
 * [キーの仕様について](keys) [:pencil:](keys/_edit)  
