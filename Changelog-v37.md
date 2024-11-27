@@ -4,13 +4,13 @@
 [^ Back to Update Info](./UpdateInfo#-v37-changelog)
 
 [**<- v38**](./Changelog-latest) | **v37** | [**v36 ->**](./Changelog-v36)  
-(**🔖 [17 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av37)** )
+(**🔖 [18 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av37)** )
 
 ## 🔃 Files changed (v37)
 
 | Directory | FileName            |                                                                                            | Last Updated                                |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------------------------------------- |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v37.8.2/danoni_main.js)      | **v37.8.2**                                 |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v37.8.3/danoni_main.js)      | **v37.8.3**                                 |
 | /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v37.8.1/danoni_constants.js) | [v37.8.1](./Changelog-v37#v3781-2024-11-04) |
 | /css      | danoni_main.css     | [📥](https://github.com/cwtickle/danoniplus/releases/download/v37.2.1/danoni_main.css)     | [v37.2.1](./Changelog-v37#v3721-2024-06-30) |
 
@@ -27,6 +27,17 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v37.8.3 ([2024-11-27](https://github.com/cwtickle/danoniplus/releases/tag/v37.8.3))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v37.8.3/total)](https://github.com/cwtickle/danoniplus/archive/v37.8.3.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v37.8.3/support/v37?style=social)](https://github.com/cwtickle/danoniplus/compare/v37.8.3...support/v37#files_bucket)
+
+- 🛠️ リモート接続用サンプルHTMLをnetlifyに変更 ( PR [#1728](https://github.com/cwtickle/danoniplus/pull/1728) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v37.8.3)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v37.8.2...v37.8.3#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v37.8.3)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v37.8.3.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v37.8.3.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v37.8.3/js/danoni_main.js)
+> / 🎣 [**v38.1.0**](./Changelog-latest#v3810-2024-11-27)
 
 ## v37.8.2 ([2024-11-07](https://github.com/cwtickle/danoniplus/releases/tag/v37.8.2))
 
