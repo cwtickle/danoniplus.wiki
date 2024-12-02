@@ -6,14 +6,14 @@
 [^ Back to Update Info](./UpdateInfo#-v38-changelog)
 
 | **v38** | [**v37 ->**](./Changelog-v37)  
-(**🔖 [4 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av38)** )
+(**🔖 [5 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av38)** )
 
 ## 🔃 Files changed (v38)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v38.0.3/danoni_main.js)      | **v38.0.3**  |
-| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v38.0.0/danoni_constants.js) | [v38.0.0](./Changelog-latest#v3800-2024-11-04)  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v38.1.0/danoni_main.js)      | **v38.1.0**  |
+| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v38.1.0/danoni_constants.js) | **v38.1.0**  |
 
 <details>
 <summary>Changed file list before v37</summary>
@@ -29,6 +29,17 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v38.1.0 ([2024-12-02](https://github.com/cwtickle/danoniplus/releases/tag/v38.1.0))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v38.1.0/total)](https://github.com/cwtickle/danoniplus/archive/v38.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v38.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v38.1.0...master#files_bucket)
+
+- ⭐ MotionオプションにCompress, Fountainを追加 ( PR [#1729](https://github.com/cwtickle/danoniplus/pull/1729), [#1730](https://github.com/cwtickle/danoniplus/pull/1730) )
+- ⭐ リモート参照時のみ、カレントパス指定なしで作品URLの相対パスとしてファイル参照するよう変更 ( PR [#1728](https://github.com/cwtickle/danoniplus/pull/1728) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v38.1.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v38.0.3...v38.1.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v38.1.0)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v38.1.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v38.1.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v38.1.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v38.1.0/js/lib/danoni_constants.js)
 
 ## v38.0.3 ([2024-11-11](https://github.com/cwtickle/danoniplus/releases/tag/v38.0.3))
 
