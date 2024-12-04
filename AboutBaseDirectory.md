@@ -17,7 +17,7 @@
 
 ## 具体例
 
-### danoni_main.jsの場所: /work/js/, 作品ディレクトリ: /work/danoni/
+### danoni_main.jsの場所: /work/js/<br>作品ディレクトリ: /work/danoni/
 
 |譜面ヘッダー/エフェクト名|基準ディレクトリ|カレントディレクトリ指定時|
 |----|----|----|
@@ -26,7 +26,7 @@
 |skinType|/work/skin/|/work/danoni/|
 |settingType|/work/js/|/work/danoni/|
 
-### danoni_main.jsの場所: /work/js/, 作品ディレクトリ: /work/danoni/2/
+### danoni_main.jsの場所: /work/js/<br>作品ディレクトリ: /work/danoni/2/
 
 |譜面ヘッダー/エフェクト名|基準ディレクトリ|カレントディレクトリ指定時|
 |----|----|----|
@@ -35,7 +35,7 @@
 |skinType|/work/skin/|/work/danoni/2/|
 |settingType|/work/js/|/work/danoni/2/|
 
-### danoni_main.jsの場所: cwtickle.github.io/danoniplus/js/, 作品ディレクトリ: /work/danoni/
+### danoni_main.jsの場所: cwtickle.github.io/danoniplus/js/<br>作品ディレクトリ: /work/danoni/
 - danoni_main.jsがcwtickle.github.ioの場合、ver38.1.0以降は下記の通り作品ディレクトリに合わせて修正される
 
 |譜面ヘッダー/エフェクト名|基準ディレクトリ|カレントディレクトリ指定時|
@@ -45,7 +45,7 @@
 |skinType|/work/skin/|/work/danoni/|
 |settingType|/work/js/|/work/danoni/|
 
-### danoni_main.jsの場所: cwtickle.github.io/danoniplus/js/, 作品ディレクトリ: /work/danoni/2/
+### danoni_main.jsの場所: cwtickle.github.io/danoniplus/js/<br>作品ディレクトリ: /work/danoni/2/
 
 |譜面ヘッダー/エフェクト名|基準ディレクトリ|カレントディレクトリ指定時|
 |----|----|----|
