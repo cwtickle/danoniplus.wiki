@@ -43,6 +43,7 @@ RewriteEngine on
 #RewriteRule img/(.*)$ old/v37.3.1/img/$1 [L]
 ```
 - work2フォルダだけルール適用したい場合は、work2フォルダに以下の.htaccessを配置します。
+- この場合、danoniフォルダには.htaccessを配置しないほうが良いです（ルールが重複するため）。
 ```perl
 RewriteEngine on
 RewriteBase /danoni/work2/
