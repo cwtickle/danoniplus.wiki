@@ -15,6 +15,7 @@
   └ [img]
   └ [music]
   └ [work]  - 作品本体の格納先
+  └ [work2]
   └ [old]   - 過去バージョンのjsファイルなど一式
     └ [v37.3.1]  - バージョン名（一例）
       └ [js]
@@ -40,6 +41,15 @@ RewriteEngine on
 #RewriteRule css/(.*)$ old/v37.3.1/css/$1 [L]
 #RewriteRule skin/(.*)$ old/v37.3.1/skin/$1 [L]
 #RewriteRule img/(.*)$ old/v37.3.1/img/$1 [L]
+```
+- work2フォルダだけルール適用したい場合は、work2フォルダに以下の.htaccessを配置します。
+```perl
+RewriteEngine on
+RewriteBase /danoni/work2/
+RewriteRule ../js/(.*)$ ../old/v37.3.1/js/$1 [L]
+RewriteRule ../css/(.*)$ ../old/v37.3.1/css/$1 [L]
+RewriteRule ../skin/(.*)$ ../old/v37.3.1/skin/$1 [L]
+RewriteRule ../img/(.*)$ ../old/v37.3.1/img/$1 [L]
 ```
 
 ## ページ作成者
