@@ -36,7 +36,7 @@
 |settingType|/work/js/|/work/danoni/2/|
 
 ### danoni_main.jsの場所: cwtickle.github.io/danoniplus/js/<br>作品ディレクトリ: /work/danoni/
-- danoni_main.jsがcwtickle.github.ioの場合、ver38.1.0以降は下記の通り作品ディレクトリに合わせて修正される
+- danoni_main.jsがcwtickle.github.ioの場合、ver38.1.0以降は下記の通り作品ディレクトリに合わせて自動修正
 
 |譜面ヘッダー/エフェクト名|基準ディレクトリ|カレントディレクトリ指定時|
 |----|----|----|
