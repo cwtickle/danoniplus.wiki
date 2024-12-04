@@ -20,6 +20,7 @@
 
 ### 📔 Documentation
 - [ゲーム画面の説明](./AboutGameSystem)
+- [基準ディレクトリ仕様](./AboutBaseDirectory)
 - 譜面ヘッダー仕様 ( [gaugeX](./dos-h0022-gaugeX) )
 
 ## ⭐ v37 ([Changelog](./Changelog-v37))
