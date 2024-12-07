@@ -4,13 +4,13 @@
 [^ Back to Update Info](./UpdateInfo#-v34-changelog)
 
 [**<- v35**](./Changelog-v35) | **v34** | [**v33 ->**](./Changelog-v33)  
-(**🔖 [26 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av34)** )
+(**🔖 [27 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av34)** )
 
 ## 🔃 Files changed (v34)
 
 | Directory | FileName            |                                                                                            | Last Updated                                |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------------------------------------- |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v34.7.12/danoni_main.js)     | **v34.7.12**                                |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v34.7.13/danoni_main.js)     | **v34.7.13**                                |
 | /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v34.7.11/danoni_constants.js) | [v34.7.11](./Changelog-v34#v34711-2024-11-04) |
 | /css      | danoni_main.css     | [📥](https://github.com/cwtickle/danoniplus/releases/download/v34.5.1/danoni_main.css)     | [v34.5.1](./Changelog-v34#v3451-2023-11-05) |
 
@@ -27,6 +27,17 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v34.7.13 ([2024-12-07](https://github.com/cwtickle/danoniplus/releases/tag/v34.7.13))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v34.7.13/total)](https://github.com/cwtickle/danoniplus/archive/v34.7.13.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v34.7.13/support/v34?style=social)](https://github.com/cwtickle/danoniplus/compare/v34.7.13...support/v34#files_bucket)
+
+- 🐞 **B)** 加算するモーションフレーム数の計算方法の誤りを修正 ( PR [#1734](https://github.com/cwtickle/danoniplus/pull/1734) ) <- :boom: [**v28.4.0**](./Changelog-v28#v2840-2022-10-20)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v34.7.13)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.7.12...v34.7.13#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v34.7.13)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.7.13.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.7.13.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.7.13/js/danoni_main.js)
+> / 🎣 [**v38.1.2**](./Changelog-latest#v3812-2024-12-07)
 
 ## v34.7.12 ([2024-11-27](https://github.com/cwtickle/danoniplus/releases/tag/v34.7.12))
 
