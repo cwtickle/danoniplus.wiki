@@ -12,8 +12,8 @@
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v38.1.1/danoni_main.js)      | **v38.1.1**  |
-| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v38.1.0/danoni_constants.js) | [v38.1.0](./Changelog-latest#v3810-2024-12-02)  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v38.1.0/danoni_main.js)      | **v38.1.0**  |
+| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v38.1.0/danoni_constants.js) | **v38.1.0**  |
 
 <details>
 <summary>Changed file list before v37</summary>
@@ -29,16 +29,6 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
-
-## v38.1.1 ([2024-12-07](https://github.com/cwtickle/danoniplus/releases/tag/v38.1.1))
-
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v38.1.1/total)](https://github.com/cwtickle/danoniplus/archive/v38.1.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v38.1.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v38.1.1...master#files_bucket)
-
-- 🐞 **C)** Fountainで全体変速が1倍未満、個別加速が1倍以上のときにモーションが見づらくなる問題を修正 ( PR [#1732](https://github.com/cwtickle/danoniplus/pull/1732) ) <- :boom: [**v38.1.0**](./Changelog-latest#v3810-2024-12-02)
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v38.1.1)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v38.1.0...v38.1.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v38.1.1)
-> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v38.1.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v38.1.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v38.1.1/js/danoni_main.js)
 
 ## v38.1.0 ([2024-12-02](https://github.com/cwtickle/danoniplus/releases/tag/v38.1.0))
 
