@@ -11,10 +11,10 @@
 また、最終パッチバージョン以前のバージョンでは、ここに掲載している以外の別の不具合が残っている可能性があります。  
 
 ## v35
-- 加算するモーションフレーム数の計算方法に問題があり、モーション方法によってはずれることがある ⇒ ( [v38.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v38.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1734) )
+- 加算するモーションフレーム数の計算方法に問題があり、Motionオプションによってはステップゾーン上の位置からずれることがある ⇒ ( [v38.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v38.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1734) )
 
 ## v33
-- 加算するモーションフレーム数の計算方法に問題があり、モーション方法によってはずれることがある ⇒ ( [v38.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v38.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1734) )
+- 加算するモーションフレーム数の計算方法に問題があり、Motionオプションによってはステップゾーン上の位置からずれることがある ⇒ ( [v38.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v38.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1734) )
 - ImgTypeで拡張子の指定がある場合でも、強制的に他の拡張子に変更する設定になっているとそれに書き替わる ⇒ ( [v37.6.2](https://github.com/cwtickle/danoniplus/releases/tag/v37.6.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1708) )
 - 文字列置換の過程で、`$&`という文字が含まれていると正しく文字列置換されない ⇒ ( [v37.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1697) )
 - 速度変化平均（AvgO, AvgB）の表示が想定より高く出ることがある ⇒ ( [v37.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.1.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1685) )
@@ -23,7 +23,7 @@
 - Hudden+/Sudden+でHitPosition変更時、フィルター用のバーと実際に隠れる位置がずれる ⇒ ( [v36.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v36.6.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1673) )
 
 ## v32
-- 加算するモーションフレーム数の計算方法に問題があり、モーション方法によってはずれることがある ⇒ ( [v38.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v38.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1734) )
+- 加算するモーションフレーム数の計算方法に問題があり、Motionオプションによってはステップゾーン上の位置からずれることがある ⇒ ( [v38.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v38.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1734) )
 - ImgTypeで拡張子の指定がある場合でも、強制的に他の拡張子に変更する設定になっているとそれに書き替わる ⇒ ( [v37.6.2](https://github.com/cwtickle/danoniplus/releases/tag/v37.6.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1708) )
 - 文字列置換の過程で、`$&`という文字が含まれていると正しく文字列置換されない ⇒ ( [v37.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1697) )
 - 速度変化平均（AvgO, AvgB）の表示が想定より高く出ることがある ⇒ ( [v37.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.1.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1685) )
@@ -34,7 +34,7 @@
 - フリーズアローの終点と始点が近いとき、キーを押しても次のフリーズアローが反応しないことがある ⇒ ( [v35.4.3](https://github.com/cwtickle/danoniplus/releases/tag/v35.4.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1627) )
 
 ## v31
-- 加算するモーションフレーム数の計算方法に問題があり、モーション方法によってはずれることがある ⇒ ( [v38.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v38.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1734) )
+- 加算するモーションフレーム数の計算方法に問題があり、Motionオプションによってはステップゾーン上の位置からずれることがある ⇒ ( [v38.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v38.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1734) )
 - ImgTypeで拡張子の指定がある場合でも、強制的に他の拡張子に変更する設定になっているとそれに書き替わる ⇒ ( [v37.6.2](https://github.com/cwtickle/danoniplus/releases/tag/v37.6.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1708) )
 - 文字列置換の過程で、`$&`という文字が含まれていると正しく文字列置換されない ⇒ ( [v37.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1697) )
 - Reverseのときに歌詞表示の自動反転が効かない ⇒ ( [v37.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v37.0.1) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1679), [Fix2](https://github.com/cwtickle/danoniplus/pull/1681) )
@@ -45,7 +45,7 @@
 - HitPosition設定が機能していない ⇒ ( [v34.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v34.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1579) )
 
 ## v30
-- 加算するモーションフレーム数の計算方法に問題があり、モーション方法によってはずれることがある ⇒ ( [v38.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v38.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1734) )
+- 加算するモーションフレーム数の計算方法に問題があり、Motionオプションによってはステップゾーン上の位置からずれることがある ⇒ ( [v38.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v38.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1734) )
 - ImgTypeで拡張子の指定がある場合でも、強制的に他の拡張子に変更する設定になっているとそれに書き替わる ⇒ ( [v37.6.2](https://github.com/cwtickle/danoniplus/releases/tag/v37.6.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1708) )
 - 文字列置換の過程で、`$&`という文字が含まれていると正しく文字列置換されない ⇒ ( [v37.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1697) )
 - Reverseのときに歌詞表示の自動反転が効かない ⇒ ( [v37.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v37.0.1) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1679), [Fix2](https://github.com/cwtickle/danoniplus/pull/1681) )
@@ -58,10 +58,10 @@
 - フリーズアローの終点と次のフリーズアローの始点が近い場合に先のフリーズアローで枠内NG判定を出すと、後のフリーズアローが反応しなくなる場合がある ⇒ ( [v33.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1530) )
 
 ## v29
-- 加算するモーションフレーム数の計算方法に問題があり、モーション方法によってはずれることがある ⇒ ( [v38.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v38.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1734) )
+- 加算するモーションフレーム数の計算方法に問題があり、Motionオプションによってはステップゾーン上の位置からずれることがある ⇒ ( [v38.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v38.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1734) )
 
 ## v28
-- 加算するモーションフレーム数の計算方法に問題があり、モーション方法によってはずれることがある ⇒ ( [v38.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v38.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1734) )
+- 加算するモーションフレーム数の計算方法に問題があり、Motionオプションによってはステップゾーン上の位置からずれることがある ⇒ ( [v38.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v38.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1734) )
 - ImgTypeで拡張子の指定がある場合でも、強制的に他の拡張子に変更する設定になっているとそれに書き替わる ⇒ ( [v37.6.2](https://github.com/cwtickle/danoniplus/releases/tag/v37.6.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1708) )
 - 文字列置換の過程で、`$&`という文字が含まれていると正しく文字列置換されない ⇒ ( [v37.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1697) )
 - Chrome系のブラウザで右シフトキーを使ったショートカットが動作しない ⇒ ( [v34.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v34.5.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1593) )
