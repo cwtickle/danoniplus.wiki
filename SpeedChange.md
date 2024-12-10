@@ -47,6 +47,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v38.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v38.1.0)|・Motionに「Compress」「Fountain」を追加|
 |[v28.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.4.0)|・Motionの軌道加算分の計算式を変更<br>・Motionに「Hi-Boost」を追加|
 |[v23.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.1)|・Motion「Boost」の軌道計算式を変更|
 |[v8.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v8.0.0)|・「speed_data」「speed_change」の区別を廃止|
