@@ -43,6 +43,7 @@
 <img src="https://user-images.githubusercontent.com/44026291/198289791-b29df453-3d16-4f38-91e7-c619fad2e480.png" width="80%">
 
 ### Motionオプション別のY座標加算グラフ
+- Boostは、Hi-Boost (1.5x)と同じ加算グラフになります。
 
 <img src="https://github.com/user-attachments/assets/ae97ceb0-9e0d-40a8-837e-011821f34f82" width="70%">
 
