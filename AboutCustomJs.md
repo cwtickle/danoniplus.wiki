@@ -60,5 +60,7 @@ g_skinJsObj.title.push(skinTitle1);
 ## 関連項目
 - [**customJs**](dos-h0019-customjs) カスタムjsファイルの指定
 - [**skinType**](dos-h0054-skinType) スキン設定
+- [ボタン処理の拡張・上書き](tips-0005-button-expansion)
+- [ボタン処理のコピー](tips-0014-copy-button-process)
 
 | [< 疑似フレーム処理仕様](./AboutFrameProcessing) | **カスタムjs(スキンjs)による処理割込み** | [カスタム関数の定義 >](./AboutCustomFunction) |
