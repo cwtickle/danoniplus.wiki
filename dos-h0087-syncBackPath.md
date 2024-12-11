@@ -37,6 +37,7 @@
 - [共通設定ファイル仕様](dos_setting)
 - [**customJs**](dos-h0019-customjs) [:pencil:](dos-h0019-customjs/_edit) カスタムjsファイルの指定
 - [**skinType**](dos-h0054-skinType) [:pencil:](dos-h0054-skinType/_edit) スキン設定
+- [基準ディレクトリ仕様](AboutBaseDirectory)
 
 ### 更新履歴
 
