@@ -24,6 +24,7 @@
 |Density||譜面密度グラフを表示|
 |Velocity (Speed)||速度変化グラフを表示|
 |DifLevel (ToolDif)||譜面情報を表示|
+|HighScore||ハイスコアデータを表示|
 
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/d2cd2d6b-a031-4590-bbb3-d055ddefa8b9" width="60%">
 
@@ -34,6 +35,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v36.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v36.2.0)|・ハイスコア表示(HighScore)を追加|
 |[v32.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.7.0)|・"chartDetailUse"での指定に対応（利用方法は同じ）|
 |[v32.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.5.0)|・速度変化グラフ、譜面情報の設定名(Velocity, DifLevel)を追加|
 |[v32.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.2.0)|・譜面明細子画面別の表示／非表示設定を追加|
