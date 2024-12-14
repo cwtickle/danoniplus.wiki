@@ -6,13 +6,13 @@
 [^ Back to Update Info](./UpdateInfo#-v38-changelog)
 
 | **v38** | [**v37 ->**](./Changelog-v37)  
-(**🔖 [6 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av38)** )
+(**🔖 [7 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av38)** )
 
 ## 🔃 Files changed (v38)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v38.1.2/danoni_main.js)      | **v38.1.2**  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v38.2.0/danoni_main.js)      | **v38.2.0**  |
 | /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v38.1.0/danoni_constants.js) | [v38.1.0](./Changelog-latest#v3810-2024-12-02)  |
 
 <details>
@@ -30,7 +30,17 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
-## v38.1.2 ([2024-12-02](https://github.com/cwtickle/danoniplus/releases/tag/v38.1.2))
+## v38.2.0 ([2024-12-14](https://github.com/cwtickle/danoniplus/releases/tag/v38.2.0))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v38.2.0/total)](https://github.com/cwtickle/danoniplus/archive/v38.2.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v38.2.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v38.2.0...master#files_bucket)
+
+- 🛠️ Scatterオプションのシャッフル方法を一部見直し ( PR [#1736](https://github.com/cwtickle/danoniplus/pull/1736) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v38.2.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v38.1.2...v38.2.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v38.2.0)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v38.2.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v38.2.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v38.2.0/js/danoni_main.js)
+
+## v38.1.2 ([2024-12-07](https://github.com/cwtickle/danoniplus/releases/tag/v38.1.2))
 
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v38.1.2/total)](https://github.com/cwtickle/danoniplus/archive/v38.1.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v38.1.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v38.1.2...master#files_bucket)
 
