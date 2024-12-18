@@ -13,14 +13,16 @@
 - ゲージ設定部分で数式が使えるように変更
 - MotionオプションにCompress, Fountainを追加
 - リモート参照時のみ、カレントパス指定なしで作品URLの相対パスとしてファイル参照するよう変更
+- Scatterオプションのシャッフル方法を一部見直し
 
 ### 💡 Feature Updates
 
-- [**v38.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v38.1.0) / [**v38.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v38.0.0)
+- [v38.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v38.2.0) / [**v38.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v38.1.0) / [**v38.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v38.0.0)
 
 ### 📔 Documentation
 - [ゲーム画面の説明](./AboutGameSystem)
 - [基準ディレクトリ仕様](./AboutBaseDirectory)
+- [速度変化・Motionオプション仕様](./SpeedChange)
 - 譜面ヘッダー仕様 ( [gaugeX](./dos-h0022-gaugeX) )
 
 ## ⭐ v37 ([Changelog](./Changelog-v37))
