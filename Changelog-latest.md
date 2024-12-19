@@ -6,13 +6,13 @@
 [^ Back to Update Info](./UpdateInfo#-v38-changelog)
 
 | **v38** | [**v37 ->**](./Changelog-v37)  
-(**🔖 [7 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av38)** )
+(**🔖 [8 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av38)** )
 
 ## 🔃 Files changed (v38)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v38.2.0/danoni_main.js)      | **v38.2.0**  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v38.2.2/danoni_main.js)      | **v38.2.2**  |
 | /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v38.1.0/danoni_constants.js) | [v38.1.0](./Changelog-latest#v3810-2024-12-02)  |
 
 <details>
@@ -29,6 +29,16 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v38.2.2 ([2024-12-19](https://github.com/cwtickle/danoniplus/releases/tag/v38.2.2))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v38.2.2/total)](https://github.com/cwtickle/danoniplus/archive/v38.2.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v38.2.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v38.2.2...master#files_bucket)
+
+- 🐞 **C)** 色変化(ncolor_data)でキーパターンを変えると適用する矢印グループが想定と異なる問題を修正 ( PR [#1738](https://github.com/cwtickle/danoniplus/pull/1738), [#1740](https://github.com/cwtickle/danoniplus/pull/1740) ) <- :boom: [**v36.0.0**](./Changelog-v36#v3600-2024-04-15)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v38.2.2)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v38.2.0...v38.2.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v38.2.2)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v38.2.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v38.2.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v38.2.2/js/danoni_main.js)
 
 ## v38.2.0 ([2024-12-14](https://github.com/cwtickle/danoniplus/releases/tag/v38.2.0))
 
