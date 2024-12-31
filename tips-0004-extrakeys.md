@@ -162,6 +162,22 @@ https://github.com/suzme/danoni-9t
 |scroll10=Cross::9A_0,1/Split::9A_0,-/Alternate::9A_0,-/Twist::9A_0,-/Asymmetry::9A_0,1/AA-Split::-,-,-,-,1,-,-,-,-,1|
 ```
 
+## 10Akey
+<img src="https://github.com/user-attachments/assets/bf61fe5e-89e2-4e0a-9186-ba19b325f12a" width="60%">
+
+### 譜面データ本体
+```
+|keyCtrl10A=E/W/R/Q/T/D3/D4/D2/D5,I/U/O/Y/P/D8/D9/D7/D0,Up/Down/Left/Right,7_0$11_0$11L_0$11W_0$12_0|
+|chara10A=sleft,sdown,sright,7_0$11_0$11L_0$11W_0$12_0|
+|color10A=3,3,3,7_0_0$11_0$11L_0$11W_0$12_0|
+|stepRtn10A=giko,c,iyo,7_0_0$11_0$11L_0$11W_0$12_0|
+|pos10A=1.5,4.5,8,9,10,11,12,13,14,15$11_0$11L_0$11W_0$12_0|
+|div10A=9$11_0$11L_0$11W_0$12_0|
+|shuffle10A=2,2,2,7_0_0$11_0$11L_0$11W_0$12_0|
+|scroll10A=Flat::1,1,1,-,-,-,-,-,-,-$11_0$11L_0$11W_0$12_0|
+|transKey10A=$11$11L$11W$12|
+```
+
 ## 10pkey
 <img src="https://user-images.githubusercontent.com/44026291/221349870-272e0ede-c691-4eb5-8508-bd97bff397c3.png" width="70%">
 
