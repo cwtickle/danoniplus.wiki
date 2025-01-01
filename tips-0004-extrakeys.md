@@ -167,6 +167,7 @@ https://github.com/suzme/danoni-9t
 
 ### 譜面データ本体
 ```
+|minWidth10A=700|
 |keyCtrl10A=E/W/R/Q/T/D3/D4/D2/D5,I/U/O/Y/P/D8/D9/D7/D0,Up/Down/Left/Right,7_0$11_0$11L_0$11W_0$12_0|
 |chara10A=sleft,sdown,sright,7_0$11_0$11L_0$11W_0$12_0|
 |color10A=3,3,3,7_0_0$11_0$11L_0$11W_0$12_0|
@@ -176,6 +177,8 @@ https://github.com/suzme/danoni-9t
 |shuffle10A=2,2,2,7_0_0$11_0$11L_0$11W_0$12_0|
 |scroll10A=Flat::1,1,1,-,-,-,-,-,-,-$11_0$11L_0$11W_0$12_0|
 |transKey10A=$11$11L$11W$12|
+|keyGroup10A=0/1,0/1,0/1,0/2,0/2,0/2,0/2,0/2,0/2,0/2|
+|keyGroupOrder10A=1,2|
 ```
 
 ## 10pkey
