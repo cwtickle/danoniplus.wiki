@@ -3,7 +3,7 @@
 | [< 実行時エラー一覧](./ErrorList) || **ID一覧** | [オブジェクト一覧 >](./ObjectReferenceIndex) |
 
 # IDリファレンス
-- Base Version: [**v38.0.3**](./Changelog-latest#3803-2024-11-11)
+- Base Version: [**v38.3.0**](./Changelog-latest#3830-2025-01-08)
 
 ## タイトル画面
 <img src="./wiki/id01_title.png" width="100%">
@@ -326,6 +326,8 @@
   - keycon*N*_*P*
   - cursor
 - scMsg - ショートカットキーの説明エリア
+- scTitleBack - タイトルバックのショートカットキー変更ボタン
+- scRetry - リトライのショートカットキー変更ボタン
 - kcMsg - 別キーモードの説明エリア
 - lblcolorType [[lbl.ColorType](obj-v0015-g_lblNameObj#キーコンフィグ画面)]
 - lnkColorType
