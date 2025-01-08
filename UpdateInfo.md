@@ -14,10 +14,11 @@
 - MotionオプションにCompress, Fountainを追加
 - リモート参照時のみ、カレントパス指定なしで作品URLの相対パスとしてファイル参照するよう変更
 - Scatterオプションのシャッフル方法を一部見直し
+- プレイ中ショートカットの変更に対応
 
 ### 💡 Feature Updates
 
-- [v38.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v38.2.0) / [**v38.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v38.1.0) / [**v38.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v38.0.0)
+- [**v38.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v38.3.0) / [v38.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v38.2.0) / [**v38.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v38.1.0) / [**v38.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v38.0.0)
 
 ### 📔 Documentation
 - [ゲーム画面の説明](./AboutGameSystem)
