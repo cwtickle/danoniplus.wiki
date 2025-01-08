@@ -3,7 +3,7 @@
 | [< ID一覧](./IdReferenceIndex) | **オブジェクト一覧** | [オブジェクト構成・ボタン >](./DOM) |
 
 # オブジェクトリファレンス
-- Base Version: [**v38.0.3**](./Changelog-latest#v3803-2024-11-11)
+- Base Version: [**v38.3.0**](./Changelog-latest#v3830-2025-01-08)
 
 ## 主要オブジェクト
 - [g_rootObj](obj-v0001-g_rootObj) [:pencil:](obj-v0001-g_rootObj/_edit)
@@ -341,6 +341,8 @@
 - interlockingButton (_headerObj, _name, _current, _next, _buttonFlg)
 
 ### キーコンフィグ画面
+- getScMsg.Titleback ()
+- getScMsg.Retry ()
 - adjustScrollPoint (_targetX)
 - getKeyConfigColor (_j, _colorPos)
 - changeKeyConfigColor (_j, _k, _cssName)
