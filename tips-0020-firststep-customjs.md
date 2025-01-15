@@ -62,6 +62,7 @@ g_customJsObj.option.push(() => {
 ### 具体例2: カスタムラベルを作る
 - [createDivCss2Label](./fnc-c0002-createDivCss2Label) 関数を使ってラベルが作成できます。
 - 下記は、タイトル画面に任意のラベルを作成して表示する例です。
+- idの名前は、本体と被らないように名前の先頭に「local_」「308_」（作品番号）など区別できる文字をつけると良いです。
 
 ```javascript
 g_customJsObj.title.push(() => {
@@ -77,6 +78,28 @@ g_customJsObj.title.push(() => {
     divRoot.appendChild(label);
 });
 ```
+
+### 具体例3: カスタムボタンを作る
+- [createCss2Button](./fnc-c0004-createCss2Button) 関数を使ってボタンが作成できます。
+- 下記は、タイトル画面に任意のボタンを作成して表示する例です。
+
+```javascript
+g_customJsObj.title.push(() => {
+
+    // id: local_btnInfo という名前のボタンを作成
+    // 第二引数に処理する関数、第三引数はボタンの位置・サイズ、付属処理を表す
+    // ここでは x: 画面横サイズの3/4の位置, y: 340px, 横幅: 画面横サイズの1/4 のボタンを作る
+    // clearTimeout(g_timeoutEvtTitleId)はタイトル画面内のループ処理を止めるために必要
+    const btn = createCss2Button(`local_btnInfo`, `Info`, _ => clearTimeout(g_timeoutEvtTitleId), {
+        x: g_sWidth / 4 * 3, y: 340, w: g_sWidth / 4,
+        resetFunc: _ => customCommentInit(),
+    }, g_cssObj.button_Tweet);
+
+    // 追加したいオブジェクトに対して上に格納した変数を追加するとボタンが表示される
+    divRoot.appendChild(btn);
+});
+```
+
 
 ## ページ作成者
 - ティックル
