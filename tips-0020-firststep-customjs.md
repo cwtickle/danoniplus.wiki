@@ -85,6 +85,9 @@ g_customJsObj.title.push(() => {
 
     // 追加したいオブジェクトに対して上に格納した変数を追加するとラベルが表示される
     divRoot.appendChild(label);
+
+    // 作成したラベルは document.getElementById で呼び出せます
+    const newLabel = document.getElementById(`local_lblName`);
 });
 ```
 
@@ -111,6 +114,9 @@ g_customJsObj.title.push(() => {
 
     // 追加したいオブジェクトに対して上に格納した変数を追加するとボタンが表示される
     divRoot.appendChild(btn);
+
+    // 作成したボタンは document.getElementById で呼び出せます
+    const newButton = document.getElementById(`local_btnInfo`);
 });
 ```
 
