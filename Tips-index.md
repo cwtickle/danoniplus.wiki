@@ -16,6 +16,7 @@
 - [WordPressを使って作品を公開](tips-0008-wordpress) [:pencil:](tips-0008-wordpress/_edit)
 
 ## カスタムJS共通
+⇒ [カスタムjs(スキンjs)による処理割込み](./AboutCustomJs) / [カスタム関数の定義](./AboutCustomFunction) もご覧ください。
 - [ボタン処理の拡張・上書き](tips-0005-button-expansion) [:pencil:](tips-0005-button-expansion/_edit)
 - [ボタン処理のコピー](tips-0014-copy-button-process) [:pencil:](tips-0014-copy-button-process/_edit)
 - [イベントリスナーの追加・削除](tips-0012-event-listener) [:pencil:](tips-0012-event-listener/_edit)
