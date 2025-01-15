@@ -7,7 +7,8 @@
 ## 使い方
 - customJsを利用します。
 ```javascript
-function customTitleEnterFrame2() {
+g_customJsObj.titleEnterFrame.push(() => {
+
         // スキップ開始元
         const skipFrameFrom = 0;
 
@@ -53,7 +54,7 @@ function customTitleEnterFrame2() {
                 // Skipボタンを削除
                 maskTitleSprite.removeChild(document.querySelector(`#lnkSkip`));
         }
-}
+});
 ```
 
 ## ページ作成者
