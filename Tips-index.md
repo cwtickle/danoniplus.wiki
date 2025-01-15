@@ -3,12 +3,6 @@
 # Tips Index
 - Dancing☆Onigiri (CW Edition) を利用する際のTipsをまとめました。
 
-## 汎用系
-- [タイトルや歌詞表示に半角コンマ(,)を使う](tips-0001-comma) [:pencil:](tips-0001-comma/_edit)
-- [ボタン処理の拡張・上書き](tips-0005-button-expansion) [:pencil:](tips-0005-button-expansion/_edit)
-- [ボタン処理のコピー](tips-0014-copy-button-process) [:pencil:](tips-0014-copy-button-process/_edit)
-- [イベントリスナーの追加・削除](tips-0012-event-listener) [:pencil:](tips-0012-event-listener/_edit)
-
 ## カスタムキー関連
 - [カスタムキーテンプレート](tips-0004-extrakeys) [:pencil:](tips-0004-extrakeys/_edit)
 - [カスタムキーの作成方法](tips-0015-make-custom-key-types) [:pencil:](tips-0015-make-custom-key-types/_edit)
@@ -21,6 +15,11 @@
 - [作品ページを任意の場所に配置](tips-0007-works-folder) [:pencil:](tips-0007-works-folder/_edit)
 - [WordPressを使って作品を公開](tips-0008-wordpress) [:pencil:](tips-0008-wordpress/_edit)
 
+## カスタムJS共通
+- [ボタン処理の拡張・上書き](tips-0005-button-expansion) [:pencil:](tips-0005-button-expansion/_edit)
+- [ボタン処理のコピー](tips-0014-copy-button-process) [:pencil:](tips-0014-copy-button-process/_edit)
+- [イベントリスナーの追加・削除](tips-0012-event-listener) [:pencil:](tips-0012-event-listener/_edit)
+
 ## プレイ画面のカスタマイズ
 - [スキップボタンの作成方法(タイトル画面)](tips-0013-titleskip) [:pencil:](tips-0013-titleskip/_edit)
 - [背景の表示方法](tips-0002-background) [:pencil:](tips-0002-background/_edit)
@@ -28,6 +27,7 @@
 - [ステップゾーンや矢印全体を一時的に隠す](tips-0010-hide-objects) [:pencil:](tips-0010-hide-objects/_edit)
 
 ## その他
+- [タイトルや歌詞表示に半角コンマ(,)を使う](tips-0001-comma) [:pencil:](tips-0001-comma/_edit)
 - [ブックマークレット集](tips-0019-bookmarklet) [:pencil:](tips-0019-bookmarklet/_edit)
 - [プレイ画面外のテキスト入力を有効にする](tips-0017-external-input) [:pencil:](tips-0017-external-input/_edit)
 - [複数バージョンのファイル切り替え](tips-0018-multiple-versions) [:pencil:](tips-0018-multiple-versions)
