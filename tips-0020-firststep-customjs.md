@@ -134,8 +134,8 @@ g_customJsObj.title.push(() => {
     // 譜面側で定義したカスタム変数を格納する処理
     // 指定されない場合を見越して、未定義(undefined)かどうかを確認すると良い
     let workNo = ``;
-    if (g_rootObj.workNo !== undefined) {
-        workNo = g_rootObj.workNo;
+    if (g_rootObj.local_workNo !== undefined) {
+        workNo = g_rootObj.local_workNo;
     }
 
 });
