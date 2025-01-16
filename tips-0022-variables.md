@@ -23,6 +23,7 @@
 |g_headerObj.playingX|プレイ時のX軸補正値<br>(譜面ヘッダー: playingX 指定時に有効)|
 |g_headerObj.playingHeight|プレイ時の高さ<br>(譜面ヘッダー: playingHeight 指定時に有効)|
 |g_headerObj.playingY|プレイ時のY軸補正値<br>(譜面ヘッダー: playingY 指定時に有効)|
+|g_headerObj.scAreaWidth|ショートカットキーが通常と異なる場合のショートカットエリアの横幅<br>(譜面ヘッダー: scArea 指定時に有効)|
 
 ## 時間経過
 
@@ -54,3 +55,4 @@
 ## 関連項目
 - [playingX / playingY](dos-h0070-playingX) ([🔧](dos-s0007-viewControl#ゲーム表示エリアのx-y座標-g_presetobjplayingx-g_presetobjplayingy)) ゲーム表示エリアのX, Y座標
 - [playingWidth / playingHeight](dos-h0071-playingWidth) ([🔧](dos-s0007-viewControl#ゲーム表示エリアの横幅高さ-g_presetobjplayingwidth-g_presetobjplayingheight)) ゲーム表示エリアの横幅、高さ
+- [scArea](./dos-h0096-scArea) ([🔧](./dos-s0007-viewControl#ショートカットキーエリアの横幅拡張設定-g_presetobjscareawidth)[🔧](./dos-s0007-viewControl#プレイ画面の表示レイアウト-g_presetobjplayinglayout)) ショートカットキー表示の横幅拡張設定
