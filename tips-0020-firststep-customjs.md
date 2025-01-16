@@ -32,7 +32,7 @@
 
 - JavaScriptを記述するので、対応するテキストエディターがあるとよいです。
 - [Visual Studio Code](https://code.visualstudio.com/) がおすすめです。
-- [オブジェクト構造・ボタン](./DOM) / [ID一覧](./IdReferenceIndex) : 既存のオブジェクトの関係性を記載したページです。
+- [オブジェクト構成・ボタン](./DOM) / [ID一覧](./IdReferenceIndex) : 既存のオブジェクトの関係性を記載したページです。
 
 ## 基本的な使い方
 
