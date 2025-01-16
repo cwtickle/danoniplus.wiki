@@ -40,3 +40,7 @@
 
 ## ページ作成者
 - ティックル
+
+## 関連項目
+- [playingX / playingY](dos-h0070-playingX) ([🔧](dos-s0007-viewControl#ゲーム表示エリアのx-y座標-g_presetobjplayingx-g_presetobjplayingy)) ゲーム表示エリアのX, Y座標
+- [playingWidth / playingHeight](dos-h0071-playingWidth) ([🔧](dos-s0007-viewControl#ゲーム表示エリアの横幅高さ-g_presetobjplayingwidth-g_presetobjplayingheight)) ゲーム表示エリアの横幅、高さ
