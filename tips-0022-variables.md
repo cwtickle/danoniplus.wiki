@@ -38,6 +38,16 @@
 |g_detailObj.playingFrameWithBlank[scoreId]|プレイ時間|
 |g_detailObj.playingFrame[scoreId]|プレイ時間(最初の矢印出現時までを除く)|
 
+## 判定範囲
+
+- 詳細は [g_judgObj](./obj-v0028-g_judgObj) のページをご覧ください。
+
+|変数|値|
+|----|----|
+|g_judgObj.arrow|矢印の判定範囲|
+|g_judgObj.frz|フリーズアローの判定範囲|
+
+
 ## ページ作成者
 - ティックル
 
