@@ -26,5 +26,19 @@
 - どの画面にも「canvas-frame」「divRoot」オブジェクトはありますが画面を切り替えると「divRoot」配下にいるオブジェクトはすべて消えます。（divRootそのものは消えません）
 - 永続的に表示したい場合は「canvas-frame」になりますが、上の図にあるように「canvas-frame」に追加したラベルは常に手前に表示されることになるため、注意が必要です。
 
+### ラベルが画面全体を覆う場合の解消方法
+
+- ラベルが大きい場合、下記のように状況によっては既存のボタンが押せなくなる場合があります。
+- この場合は、`createDivCss2Label`関数指定時に`pointerEvents: "none"`を指定すれば解消されます。
+
+<img src="https://github.com/user-attachments/assets/8cbfb8f8-6b61-4c66-9047-288b0838fcf8" width="70%">
+
+```javascript
+    const label = createDivCss2Label(`local_lblName`, `ラベルテスト用`, {
+        x: 0, y: 350, w: g_sWidth, h: 30, siz: 14, align: C_ALIGN_LEFT, color: `#cccccc`, 
+        pointerEvents: `none`,
+    });
+```
+
 ## ページ作成者
 - ティックル
