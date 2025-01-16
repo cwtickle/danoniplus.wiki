@@ -31,7 +31,7 @@
 - ラベルが大きい場合、下記のように状況によっては既存のボタンが押せなくなる場合があります。
 - この場合は、`createDivCss2Label`関数指定時に`pointerEvents: "none"`を指定すれば解消されます。
 
-<img src="https://github.com/user-attachments/assets/8cbfb8f8-6b61-4c66-9047-288b0838fcf8" width="70%">
+<img src="https://github.com/user-attachments/assets/8cbfb8f8-6b61-4c66-9047-288b0838fcf8" width="90%">
 
 ```javascript
     const label = createDivCss2Label(`local_lblName`, `ラベルテスト用`, {
