@@ -19,6 +19,7 @@
 ⇒ [カスタムjs(スキンjs)による処理割込み](./AboutCustomJs) / [カスタム関数の定義](./AboutCustomFunction) もご覧ください。
 - [カスタムJS事始め](tips-0020-firststep-customjs) [:pencil:](tips-0020-firststep-customjs)
 - [オブジェクトの階層とラベル・ボタンの挿入](tips-0021-object-layer) [:pencil:](tips-0021-object-layer/_edit)
+- [利便性の高い変数群](tips-0022-variables) [:pencil:](tips-0022-variables/_edit)
 - [ボタン処理の拡張・上書き](tips-0005-button-expansion) [:pencil:](tips-0005-button-expansion/_edit)
 - [ボタン処理のコピー](tips-0014-copy-button-process) [:pencil:](tips-0014-copy-button-process/_edit)
 - [イベントリスナーの追加・削除](tips-0012-event-listener) [:pencil:](tips-0012-event-listener/_edit)
