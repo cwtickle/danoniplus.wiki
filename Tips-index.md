@@ -29,6 +29,7 @@
 - [背景の表示方法](tips-0002-background) [:pencil:](tips-0002-background/_edit)
 - [画面の位置調整方法](tips-0003-position-adjustment) [:pencil:](tips-0003-position-adjustment/_edit)
 - [ステップゾーンや矢印全体を一時的に隠す](tips-0010-hide-objects) [:pencil:](tips-0010-hide-objects/_edit)
+- [スコアドラムロール](tips-0023-score-drum-roll) [:pencil:](tips-0023-score-drum-roll/_edit)
 
 ## その他
 - [タイトルや歌詞表示に半角コンマ(,)を使う](tips-0001-comma) [:pencil:](tips-0001-comma/_edit)
