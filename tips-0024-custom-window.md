@@ -125,7 +125,7 @@ const _exSettingInit = () => {
 };
 ```
 
-<img src="https://github.com/user-attachments/assets/bb3b879f-ce5f-48d6-a766-17f91da11fa5" width="60%">
+<img src="https://github.com/user-attachments/assets/09be6eaf-27fe-46b6-8c71-2ad3664481c7" width="60%">
 
 ## プレイ画面
 
