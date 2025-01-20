@@ -1,4 +1,7 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/tips-0007-works-folder) | Japanese**
+
 [← Tips Indexに戻る](tips-index)
+
 # 作品ページを任意の場所に配置
 - v19.4.1より、作品ページを任意のフォルダに配置できるようになりました。
 - またv27.1.0より、cssファイルのリンク指定が不要になっています。
