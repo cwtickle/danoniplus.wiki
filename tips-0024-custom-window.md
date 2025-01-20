@@ -71,6 +71,8 @@ g_customJsObj.option.push(() => _addExButton());
 g_customJsObj.settingsDisplay.push(() => _addExButton());
 ```
 
+<img src="https://github.com/user-attachments/assets/8c1e210d-7aa0-456b-b64b-64e61f998984" width="60%">
+
 ## 独自の設定画面（Ex-Settings）
 
 - 独自の画面を作成する部分です。大きく分けて以下に留意します。
@@ -122,6 +124,8 @@ const _exSettingInit = () => {
     document.oncontextmenu = () => true;
 };
 ```
+
+<img src="https://github.com/user-attachments/assets/bb3b879f-ce5f-48d6-a766-17f91da11fa5" width="60%">
 
 ## プレイ画面
 
