@@ -1,3 +1,5 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/tips-0020-firststep-customjs) | Japanese**
+
 [← Tips Indexに戻る](./tips-index)
 
 # カスタムJS事始め
