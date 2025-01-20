@@ -1,3 +1,5 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/tips-0021-object-layer) | Japanese**
+
 [← Tips Indexに戻る](./tips-index)
 
 # オブジェクトの階層とラベル・ボタンの挿入
