@@ -1,3 +1,5 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/tips-0022-variables) | Japanese**
+
 [← Tips Indexに戻る](./tips-index)
 
 # 利便性の高い変数群
