@@ -1,4 +1,4 @@
-**[English](https://github.com/cwtickle/danoniplus-docs/tips-index) | Japanese** 
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/tips-index) | Japanese** 
 
 | [< Pull Requestに上がっているソースの取得方法](./fetch-source) || **Tips一覧** || [機能実装方針 >](./FunctionalPolicy) |
 
