@@ -1,4 +1,4 @@
-[← Tips Indexに戻る](./tips-index)
+[^ Tips Indexに戻る](./tips-index)
 
 # カスタム画面の作成
 
@@ -20,6 +20,9 @@ g_customJsObj.preTitle.push(() => {
     g_lblNameObj.StepArea = `StepArea`;
     g_lang_msgObj.Ja.stepArea = `ステップゾーン及び矢印の位置を全体的に回転する等の設定です。\n[Stairs] ステップゾーンを階段状にします`;
     g_lang_msgObj.En.stepArea = `This is the setting for overall rotation of the step zone and arrow position, etc.\n[Stairs] The step zone is in a staircase shape.`;
+
+    // リザルトフォーマットの加工 (Ex-Settings設定を追加)
+    g_headerObj.resultFormatOrg = g_headerObj.resultFormat.replace(`[playStyle]`, `[playStyle], [exSettings]`);
 
     // カスタムで設定したメッセージ群を再設定
     Object.assign(g_msgObj, g_lang_msgObj[g_localeObj.val], g_presetObj.msg?.[g_localeObj.val]);
@@ -127,12 +130,18 @@ const _exSettingInit = () => {
 
 <img src="https://github.com/user-attachments/assets/09be6eaf-27fe-46b6-8c71-2ad3664481c7" width="60%">
 
-## プレイ画面
+## ロード／プレイ画面
 
 - 独自の設定を行うために、プレイ画面の初期処理にて設定を行います。
 - `g_stateObj.stepArea`の値によって処理分岐するようにしています。
 
 ```javascript
+g_customJsObj.loading.push(() => {
+
+    // リザルトフォーマットの初期化
+    g_headerObj.resultFormat = g_headerObj.resultFormatOrg;
+
+});
 g_customJsObj.main.push(() => {
 
     const _changeStairs = (_rad) =>
@@ -161,8 +170,16 @@ g_customJsObj.result.push(() => {
     const exSettingData = [
         withOptions(g_stateObj.stepArea, C_FLG_OFF),
     ].filter(value => value !== ``).join(`, `);
+
+    // 結果画面へのEx-Settings設定の反映
     if (exSettingData !== ``) {
         lblStyleData.innerHTML += `, <span class="result_FullCombo">${exSettingData}</span>`;
+
+        // 幅が足りなくなるためフォントサイズを350pxを上限に調整
+        lblStyleData.style.fontSize = `${getFontSize(lblStyleData.textContent, 350, getBasicFont(), 14)}px`;
+
+        // リザルトフォーマットへEx-Settings設定を追加
+        g_headerObj.resultFormat = g_headerObj.resultFormatOrg.replace(`[exSettings]`, exSettingData);
     }
 });
 ```
