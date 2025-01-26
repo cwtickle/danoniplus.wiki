@@ -54,7 +54,6 @@ g_customJsObj.loading.push(() => {
     g_workObj._freezeReturnFlg = false;
 };
 
-```javascript
 g_customJsObj.main.push(() => {
 
     // メイン初期でのtransform設定を更新
