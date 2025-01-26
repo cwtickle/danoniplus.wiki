@@ -43,6 +43,7 @@ const _exSettingInit = () => {
     createGeneralSetting(spriteList.freezeReturn, `freezeReturn`);
     // ・・・省略
 };
+```
 
 ## ロード画面／プレイ画面（初期）
 
