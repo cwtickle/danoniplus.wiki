@@ -4,13 +4,13 @@
 [^ Back to Update Info](./UpdateInfo#-v36-changelog)
 
 [**<- v37**](./Changelog-v37) | **v36** | [**v35 ->**](./Changelog-v35)  
-(**🔖 [21 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av36)** )
+(**🔖 [22 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av36)** )
 
 ## 🔃 Files changed (v36)
 
 | Directory | FileName                                                                    |                                                                                            | Last Updated                                |
 | --------- | --------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ | ------------------------------------------- |
-| /js       | danoni_main.js                                                              | [📥](https://github.com/cwtickle/danoniplus/releases/download/v36.6.9/danoni_main.js)      | **v36.6.9**                                 |
+| /js       | danoni_main.js                                                              | [📥](https://github.com/cwtickle/danoniplus/releases/download/v36.6.10/danoni_main.js)      | **v36.6.10**                                 |
 | /js/lib   | danoni_constants.js                                                         | [📥](https://github.com/cwtickle/danoniplus/releases/download/v36.6.6/danoni_constants.js) | [v36.6.6](./Changelog-v36#v3666-2024-11-04) |
 | /css      | danoni_main.css                                                             | [📥](https://github.com/cwtickle/danoniplus/releases/download/v36.6.3/danoni_main.css)     | [v36.6.3](./Changelog-v36#v3663-2024-06-30) |
 | /skin     | danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css | [📥](https://github.com/cwtickle/danoniplus/releases/download/v36.4.1/skin_css.zip)        | [v36.4.1](./Changelog-v36#v3641-2024-05-18) |
@@ -27,6 +27,18 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v36.6.10 ([2025-01-28](https://github.com/cwtickle/danoniplus/releases/tag/v36.6.10))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v36.6.10/total)](https://github.com/cwtickle/danoniplus/archive/v36.6.10.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v36.6.10/support/v36?style=social)](https://github.com/cwtickle/danoniplus/compare/v36.6.10...support/v36#files_bucket)
+
+- 🐞 **B)** フリーズアロー移動中のフリーズアロー長の計算誤りを修正 ( PR [#1744](https://github.com/cwtickle/danoniplus/pull/1744) ) <- :boom: **initial**
+- 🐞 **B)** フリーズアローの末尾付近に矢印がいる場合の判定不具合を修正 ( PR [#1744](https://github.com/cwtickle/danoniplus/pull/1744) ) <- :boom: **initial**
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v36.6.10)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v36.6.9...v36.6.10#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v36.6.10)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v36.6.10.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v36.6.10.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v36.6.10/js/danoni_main.js)
+> / 🎣 [**v38.3.1**](./Changelog-latest#v3831-2025-01-28)
 
 ## v36.6.9 ([2024-12-19](https://github.com/cwtickle/danoniplus/releases/tag/v36.6.9))
 
