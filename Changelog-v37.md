@@ -4,13 +4,13 @@
 [^ Back to Update Info](./UpdateInfo#-v37-changelog)
 
 [**<- v38**](./Changelog-latest) | **v37** | [**v36 ->**](./Changelog-v36)  
-(**🔖 [20 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av37)** )
+(**🔖 [21 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av37)** )
 
 ## 🔃 Files changed (v37)
 
 | Directory | FileName            |                                                                                            | Last Updated                                |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------------------------------------- |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v37.8.5/danoni_main.js)      | **v37.8.5**                                 |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v37.8.6/danoni_main.js)      | **v37.8.6**                                 |
 | /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v37.8.1/danoni_constants.js) | [v37.8.1](./Changelog-v37#v3781-2024-11-04) |
 | /css      | danoni_main.css     | [📥](https://github.com/cwtickle/danoniplus/releases/download/v37.2.1/danoni_main.css)     | [v37.2.1](./Changelog-v37#v3721-2024-06-30) |
 
@@ -27,6 +27,18 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v37.8.6 ([2025-01-28](https://github.com/cwtickle/danoniplus/releases/tag/v37.8.6))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v37.8.6/total)](https://github.com/cwtickle/danoniplus/archive/v37.8.6.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v37.8.6/support/v37?style=social)](https://github.com/cwtickle/danoniplus/compare/v37.8.6...support/v37#files_bucket)
+
+- 🐞 **B)** フリーズアロー移動中のフリーズアロー長の計算誤りを修正 ( PR [#1744](https://github.com/cwtickle/danoniplus/pull/1744) ) <- :boom: **initial**
+- 🐞 **B)** フリーズアローの末尾付近に矢印がいる場合の判定不具合を修正 ( PR [#1744](https://github.com/cwtickle/danoniplus/pull/1744) ) <- :boom: **initial**
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v37.8.6)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v37.8.5...v37.8.6#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v37.8.6)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v37.8.6.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v37.8.6.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v37.8.6/js/danoni_main.js)
+> / 🎣 [**v38.3.1**](./Changelog-latest#v3831-2025-01-28)
 
 ## v37.8.5 ([2024-12-19](https://github.com/cwtickle/danoniplus/releases/tag/v37.8.5))
 
