@@ -1,4 +1,4 @@
-
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/AboutGameSystem-ex) | Japanese** 
 
 # ゲーム画面の説明（拡張設定）
 
