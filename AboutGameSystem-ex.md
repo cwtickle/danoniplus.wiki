@@ -65,8 +65,8 @@ X/Y/Z軸のいずれかに360度回転します。
 <img src="https://github.com/user-attachments/assets/356b4eb6-41ba-43e9-a176-8c729c2c67cc" width="45%">
 
 ### Effect
-- 矢印・フリーズアローにエフェクトをかけます。
-※矢印・フリーズアローモーションが設定されている場合は、設定してもOFFに戻されます。
+- 矢印・フリーズアローにエフェクトをかけます。  
+※矢印・フリーズアローモーションが設定されている場合は、設定してもOFFに戻されます。  
 ※この設定を有効にした場合、DisplayのArrowEffect設定が強制的にONに変わります。
 
 |種類<br>Paramater|内容<br>Description|
