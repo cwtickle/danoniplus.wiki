@@ -31,6 +31,7 @@
 |Default|デフォルト。何もしません。|
 |Halfway|ステップゾーンが中央に並び、表示範囲が半分になります。<br>※上下スクロールがあるキーの場合は、<br>　強制的にステップゾーンがFlatに変わります。|
 |Mismatched /<br>R-Mismatched|スクロールの向きが上下で異なる方向に流れます。<br>※Appearanceの「Hidden+」「Sudden+」の<br>　フィルター線がずれるようになります。|
+|X-Flower|中央を境に左右から矢印が降ってきます。|
 
 <img src="https://github.com/user-attachments/assets/6dd10f0d-d797-4549-89ad-7230e5b3cb3e" width="45%"><img src="https://github.com/user-attachments/assets/2acbb2a6-c22d-40fd-863c-78ef4ffc7d06" width="45%">
 
