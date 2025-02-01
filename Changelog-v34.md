@@ -4,13 +4,13 @@
 [^ Back to Update Info](./UpdateInfo#-v34-changelog)
 
 [**<- v35**](./Changelog-v35) | **v34** | [**v33 ->**](./Changelog-v33)  
-(**🔖 [28 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av34)** )
+(**🔖 [29 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av34)** )
 
 ## 🔃 Files changed (v34)
 
 | Directory | FileName            |                                                                                            | Last Updated                                |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------------------------------------- |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v34.7.14/danoni_main.js)     | **v34.7.14**                                |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v34.7.15/danoni_main.js)     | **v34.7.15**                                |
 | /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v34.7.11/danoni_constants.js) | [v34.7.11](./Changelog-v34#v34711-2024-11-04) |
 | /css      | danoni_main.css     | [📥](https://github.com/cwtickle/danoniplus/releases/download/v34.5.1/danoni_main.css)     | [v34.5.1](./Changelog-v34#v3451-2023-11-05) |
 
@@ -27,6 +27,17 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v34.7.15 ([2025-02-01](https://github.com/cwtickle/danoniplus/releases/tag/v34.7.15))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v34.7.15/total)](https://github.com/cwtickle/danoniplus/archive/v34.7.15.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v34.7.15/support/v34?style=social)](https://github.com/cwtickle/danoniplus/compare/v34.7.15...support/v34#files_bucket)
+
+- 🐞 **C)** HitPosition有効時にHidden+/Sudden+のフィルター位置がずれる問題を修正 ( PR [#1746](https://github.com/cwtickle/danoniplus/pull/1746) ) <- :boom: **[v31.0.0](./Changelog-v31#v3100-2023-03-20)**
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v34.7.15)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.7.14...v34.7.15#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v34.7.15)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.7.15.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.7.15.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.7.15/js/danoni_main.js)
+> / 🎣 [**v39.0.0**](./Changelog-latest#v3900-2025-02-01)
 
 ## v34.7.14 ([2025-01-28](https://github.com/cwtickle/danoniplus/releases/tag/v34.7.14))
 
