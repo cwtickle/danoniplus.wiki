@@ -25,6 +25,7 @@
 
 ### StepArea
 - ステップゾーンの位置を変更します。
+- スクロール変化が存在する場合、選択してもDefaultに戻されます。
 
 |種類<br>Paramater|内容<br>Description|
 |----|----|
