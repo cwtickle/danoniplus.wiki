@@ -106,9 +106,6 @@ X/Y/Z軸のいずれかに360度回転します。
 
 ### JudgRange
 - 判定の許容範囲を設定します。
-- 無効化する場合の設定：`judgRangeUse=false` （もしくは `g_presetObj.settingUse.judgRange`）
-- デフォルトは`g_judgObj`で設定したものが反映されます。
-- 設定別にすべて書き換えたい場合、`g_judgRanges`にて設定別の変更が可能です。（後述）
 
 |種類<br>Paramater|内容<br>Description|
 |----|----|
