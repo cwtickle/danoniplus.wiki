@@ -5,7 +5,7 @@
 - 主要機能については [ゲーム画面の説明](./AboutGameSystem) をご覧ください。
 - このページでは、v39から使用できる「Ex-Settings」について説明します。
 
-## Ex-Settings (拡張設定)
+## Ex-Settings / 拡張設定
 
 <img src="https://github.com/user-attachments/assets/e400e4e7-9208-4bd0-84f4-27d22be2d54d" width="70%">
 
