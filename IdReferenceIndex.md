@@ -3,7 +3,7 @@
 | [< 実行時エラー一覧](./ErrorList) || **ID一覧** | [オブジェクト一覧 >](./ObjectReferenceIndex) |
 
 # IDリファレンス
-- Base Version: [**v38.3.0**](./Changelog-latest#3830-2025-01-08)
+- Base Version: [**v38.3.0**](./Changelog-v38#3830-2025-01-08)
 
 ## タイトル画面
 <img src="./wiki/id01_title.png" width="100%">

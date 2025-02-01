@@ -3,10 +3,10 @@
 | [< 更新を終了したバージョンの不具合情報](./DeprecatedVersionBugs) | **Changelog** || [譜面ヘッダー仕様 >](./dos_header) |
 
 [^ Back to All Version List (Security Policy)](https://github.com/cwtickle/danoniplus/security/policy)  
-[^ Back to Update Info](./UpdateInfo#-v38-changelog)
+[^ Back to Update Info](./UpdateInfo#-v39-changelog)
 
-| **v38** | [**v37 ->**](./Changelog-v37)  
-(**🔖 [10 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av38)** )
+| **v39** | [**v38 ->**](./Changelog-v38)  
+(**🔖 [10 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av39)** )
 
 ## 🔃 Files changed (v38)
 
@@ -135,6 +135,6 @@
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v37.8.0..v38.0.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v38.0.0)
 > / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v38.0.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v38.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v38.0.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v38.0.0/js/lib/danoni_constants.js)<br>❤️ すずめ ( @suzme ), ショウタ
 
-| **v38** | [**v37 ->**](./Changelog-v37)
+| **v39** | [**v38 ->**](./Changelog-v38)
 
 | [< 更新を終了したバージョンの不具合情報](./DeprecatedVersionBugs) | **Changelog** || [譜面ヘッダー仕様 >](./dos_header) |

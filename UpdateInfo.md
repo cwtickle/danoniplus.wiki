@@ -8,7 +8,7 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
-## ⭐ v38 ([Changelog](./Changelog-latest))
+## ⭐ v38 ([Changelog](./Changelog-v38))
 
 - ゲージ設定部分で数式が使えるように変更
 - MotionオプションにCompress, Fountainを追加
