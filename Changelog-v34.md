@@ -32,7 +32,7 @@
 
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v34.7.15/total)](https://github.com/cwtickle/danoniplus/archive/v34.7.15.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v34.7.15/support/v34?style=social)](https://github.com/cwtickle/danoniplus/compare/v34.7.15...support/v34#files_bucket)
 
-- 🐞 **C)** HitPosition有効時にHidden+/Sudden+のフィルター位置がずれる問題を修正 ( PR [#1746](https://github.com/cwtickle/danoniplus/pull/1746) ) <- :boom: **[v31.0.0](./Changelog-v31#v3100-2023-03-20)**
+- 🐞 **C)** HitPosition有効時にHidden+/Sudden+のフィルター位置がずれる問題を修正 ( PR [#1746](https://github.com/cwtickle/danoniplus/pull/1746) ) <- :boom: [**v31.0.0**](./Changelog-v31#v3100-2023-03-20)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v34.7.15)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.7.14...v34.7.15#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v34.7.15)
