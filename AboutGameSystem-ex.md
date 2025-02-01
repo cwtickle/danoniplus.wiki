@@ -12,7 +12,6 @@
 
 ### PlayWindow
 - ステップゾーン及び矢印の位置を全体的に回転する設定です。
-- 無効化する場合の設定：`playWindowUse=false` （もしくは `g_presetObj.settingUse.playWindow`）
 
 |種類<br>Paramater|内容<br>Description|
 |----|----|
@@ -26,7 +25,6 @@
 
 ### StepArea
 - ステップゾーンの位置を変更します。
-- 無効化する場合の設定：`stepAreaUse=false` （もしくは `g_presetObj.settingUse.stepArea`）
 
 |種類<br>Paramater|内容<br>Description|
 |----|----|
@@ -39,7 +37,6 @@
 ### FrzReturn
 - フリーズアロー到達時もしくは矢印の回復判定が100の倍数に達するごとに、
 X/Y/Z軸のいずれかに360度回転します。
-- 無効化する場合の設定：`frzReturnUse=false` （もしくは `g_presetObj.settingUse.frzReturn`）
 
 |種類<br>Paramater|内容<br>Description|
 |----|----|
@@ -57,7 +54,6 @@ X/Y/Z軸のいずれかに360度回転します。
 
 ### Shaking
 - ステップゾーン及び矢印、画面全体を揺らす設定です。
-- 無効化する場合の設定：`shakingUse=false` （もしくは `g_presetObj.settingUse.shaking`）
 
 |種類<br>Paramater|内容<br>Description|
 |----|----|
@@ -72,7 +68,6 @@ X/Y/Z軸のいずれかに360度回転します。
 - 矢印・フリーズアローにエフェクトをかけます。
 ※矢印・フリーズアローモーションが設定されている場合は、設定してもOFFに戻されます。
 ※この設定を有効にした場合、DisplayのArrowEffect設定が強制的にONに変わります。
-- 無効化する場合の設定：`effectUse=false` （もしくは `g_presetObj.settingUse.effect`）
 
 |種類<br>Paramater|内容<br>Description|
 |----|----|
@@ -88,7 +83,6 @@ X/Y/Z軸のいずれかに360度回転します。
 
 ### Camoufrage
 - 矢印・フリーズアローの見た目が他の矢印・フリーズアローの色／形状に擬態します。
-- 無効化する場合の設定：`camoufrageUse=false` （もしくは `g_presetObj.settingUse.camoufrage`）
 
 |種類<br>Paramater|内容<br>Description|
 |----|----|
@@ -101,7 +95,6 @@ X/Y/Z軸のいずれかに360度回転します。
 
 ### Swapping
 - ステップゾーンの位置をグループ単位で入れ替えます。
-- 無効化する場合の設定：`swappingUse=false` （もしくは `g_presetObj.settingUse.swapping`）
 
 |種類<br>Paramater|内容<br>Description|
 |----|----|
@@ -126,7 +119,6 @@ X/Y/Z軸のいずれかに360度回転します。
 
 ### AutoRetry
 - ミスやマターリを出したときに自動でリトライを行う設定です。
-- 無効化する場合の設定：`autoRetryUse=false` （もしくは `g_presetObj.settingUse.autoRetry`）
 
 |種類<br>Paramater|内容<br>Description|
 |----|----|
