@@ -5,6 +5,7 @@
 # ゲーム画面の説明 (About Game System)
 - [ゲーム内で使用できるショートカット](Shortcut)も合わせてご覧ください。
 - 多鍵などキー数については [多鍵の種類](./AboutKeys-fingering) のページをご覧ください。
+- v39から使用できる拡張設定については [ゲーム画面の説明(拡張設定)](./AboutGameSystem-ex) をご覧ください。
 
 ## GameTitle / ゲームタイトル
 - Click Here!! を押してゲームをスタートします。  
