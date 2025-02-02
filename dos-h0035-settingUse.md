@@ -52,7 +52,7 @@ settingUseという設定があるわけではなく、実際には各項目別�
 |stepAreaUse|StepArea|`true`: StepAreaを有効化<br>`false`: StepAreaを無効化|
 |frzReturnUse|FrzReturn|`true`: FrzReturnを有効化<br>`false`: FrzReturnを無効化|
 |shakingUse|Shaking|`true`: Shakingを有効化<br>`false`: Shakingを無効化|
-|effectUse|Effect|`true`: Effectを有効化　※<br>`false`: Effectを無効化|
+|effectUse|Effect|`true`: Effectを有効化<br>`false`: Effectを無効化|
 |camoufrageUse|Camoufrage|`true`: Camoufrageを有効化<br>`false`: Camoufrageを無効化|
 |swappingUse|Swapping|`true`: Swappingを有効化<br>`false`: Swappingを無効化|
 |judgRangeUse|JudgRange|`true`: JudgRangeを有効化<br>`false`: JudgRangeを無効化|
