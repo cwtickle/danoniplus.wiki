@@ -8,6 +8,30 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
+## ⭐ v39 ([Changelog](./Changelog-latest))
+
+- Ex-Settings画面を追加
+- PlayWindow, StepArea, FrzReturn, Shaking, Effect, Camoufrage, Swapping, JudgRange, AutoRetry機能を追加
+- プレイ画面の makeArrow / makeFrzArrow 関数に対してカスタムJSを追加 
+- フリーズアローの階層構造を一部変更
+- プレイ画面の階層構造を変更、多層化に対応
+- 結果画面に表示される設定名（PlayStyle）について全体に収まるようにレイアウトを見直し
+
+### 💡 Feature Updates
+
+- [**v39.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v39.0.0)
+
+### 📔 Documentation
+
+- [ゲーム画面の説明（拡張設定）](./AboutGameSystem-ex)
+- [ゲーム内で使用できるショートカット](./Shortcut)
+- [ID一覧](./IdReferenceIndex)
+- [オブジェクト一覧](./ObjectReferenceIndex)
+- [スキンファイル仕様](./AboutSkin)
+- 譜面ヘッダー仕様 ( [settingUse](./dos-h0035-settingUse) )
+- 共通設定ファイル仕様 ( [オプション有効化](./dos-s0006-settingUse) )
+- [アップグレードガイド](./MigrationGuide)
+
 ## ⭐ v38 ([Changelog](./Changelog-v38))
 
 - ゲージ設定部分で数式が使えるように変更
