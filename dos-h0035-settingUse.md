@@ -45,7 +45,7 @@ settingUseという設定があるわけではなく、実際には各項目別�
 |shuffleUse|Shuffle|`true`: Shuffleを有効化<br>`group`: 「Random+」「S-Random+」「Scatter+」を除外<br>`false`: Reverseを無効化|
 |autoPlayUse|AutoPlay|`true`: AutoPlayを有効化<br>`false`: AutoPlayを無効化|
 |gaugeUse|Gauge|`true`: Gaugeを有効化<br>`false`: Gaugeを無効化|
-|excessiveUse|Gauge|`true`: 空押し判定を有効化<br>`false`: 空押し判定を無効化|
+|excessiveUse|Excessive<br>(空押し判定)|`true`: 空押し判定を有効化<br>`false`: 空押し判定を無効化|
 |appearanceUse|Appearance|`true`: Appearanceを有効化<br>`false`: Appearanceを無効化|
 |playWindowUse|PlayWindow|`true`: PlayWindowを有効化<br>`false`: PlayWindowを無効化|
 |stepAreaUse|StepArea|`true`: StepAreaを有効化<br>`false`: StepAreaを無効化|
