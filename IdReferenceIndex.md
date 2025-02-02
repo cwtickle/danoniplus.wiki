@@ -1,8 +1,7 @@
-**[English](https://github.com/cwtickle/danoniplus-docs/wiki/IdReferenceIndex-v38) | Japanese** 
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/IdReferenceIndex) | Japanese** 
 
 # IDリファレンス
-- Base Version: [**v38.3.0**](./Changelog-v38#3830-2025-01-08)  
-⇒ [最新のID一覧はこちら](./IdReferenceIndex)
+- Base Version: [**v39.0.0**](./Changelog-latest#3900-2025-02-01)  
 
 ## タイトル画面
 <img src="./wiki/id01_title.png" width="100%">
