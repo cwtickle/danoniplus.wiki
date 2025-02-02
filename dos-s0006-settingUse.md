@@ -35,6 +35,16 @@ g_presetObj.settingUse = {
 	background: `true`,
 	arrowEffect: `true`,
 	special: `true`,
+
+	playWindow: `true`,
+	stepArea: `true`,
+	frzReturn : `true`,
+	shaking : `true`,
+	effect : `true`,
+	camoufrage : `true`,
+	swapping : `true`,
+	judgRange : `true`,
+	autoRetry : `true`,
 };
 ```
 
@@ -42,6 +52,7 @@ g_presetObj.settingUse = {
 
 |Version|変更内容|
 |----|----|
+|[v39.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v39.0.0)|・オプション有効化設定 (g_presetObj.settingUse)について<br>　PlayWindow, StepArea, FrzReturn, Shaking, Effect, Camoufrage, Swapping, JudgRange, AutoRetryの設定有無を追加|
 |[v37.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.5.0)|・オプション有効化設定 (g_presetObj.settingUse)について<br>　Reverseの設定有無を追加|
 |[v32.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.5.0)|・オプション有効化設定 (g_presetObj.settingUse)について<br>　Excessiveの設定有無を追加|
 |[v26.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1)|・変数名変更<br>　・g_presetSettingUse -> g_presetObj.settingUse|
