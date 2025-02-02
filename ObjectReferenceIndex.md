@@ -80,15 +80,15 @@
     - flowTitleTimeline ()
 3. [設定画面表示](./dsp-m0003-optionInit)
     - optionInit ()  
-4-1. [設定画面（Display）表示](./dsp-m0004-settingsDisplayInit)
+4. [設定画面（Display）表示](./dsp-m0004-settingsDisplayInit)
     - settingsDisplayInit ()  
-4-2. 拡張設定画面表示
+5. 拡張設定画面表示
     - exSettingInit ()  
-5. キーコンフィグ画面表示
+6. キーコンフィグ画面表示
     - keyConfigInit ()
       - getKeyConfigColor (_j, _colorPos)
       - searchPattern (_tempPtn, _sign, _transKeyUse, _keyCheck)
-6. [プレイ開始前設定](./dsp-m0006-loadingScoreInit)
+7. [プレイ開始前設定](./dsp-m0006-loadingScoreInit)
     - loadMusic ()
     - setAudio (_url)
     - initWebAudioAPIfromBase64 (_url)
@@ -96,7 +96,7 @@
     - musicAfterLoaded ()
     - loadingScoreInit ()
        - setData (_data, _minLength)
-7. プレイ画面表示
+8. プレイ画面表示
     - mainInit ()
       - checkMusicSiz (_text, _siz)
       - mainKeyDownActFunc[_autoAllFlg] (_keyCode)
@@ -116,7 +116,7 @@
       - **makeFrzArrow** (_attrs, _arrowCnt, _name, _normalColor, _barColor, _shadowColor)
       - **movFrzArrow** (_j, _k, _name)
     - flowTimeline ()
-8. 結果画面表示
+9. 結果画面表示
     - resultInit ()
       - withOptions (_flg, _defaultSet, _displayText)
       - copyResultImageData (_msg)
