@@ -37,7 +37,7 @@ settingUseという設定があるわけではなく、実際には各項目別�
 - 「shuffleUse」限定で、`|shuffleUse=group|`と指定することで「Random+」「S-Random+」「Scatter+」を除外した設定に変更することができます。  
 この設定は譜面ヘッダー限定の設定で、danoni_setting.jsでは使用できません。
 
-|譜面ヘッダー名|制御対象の設定|値と概要|
+|譜面ヘッダー名|制御対象|値と概要|
 |----|----|----|
 |motionUse|Motion|`true`: Motionを有効化<br>`false`: Motionを無効化|
 |scrollUse|Scroll|`true`: Scrollを有効化<br>`false`: Scrollを無効化 (Reverseは無効化しない)|
