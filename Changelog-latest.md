@@ -36,7 +36,6 @@
 
 - ⭐ Ex-Settings画面を追加 ( PR [#1746](https://github.com/cwtickle/danoniplus/pull/1746) )
 - ⭐ PlayWindow, StepArea, FrzReturn, Shaking, Effect, Camoufrage, Swapping, JudgRange, AutoRetry機能を追加 ( PR [#1746](https://github.com/cwtickle/danoniplus/pull/1746) )
-- ⭐ PlayWindow, StepArea, FrzReturn, Shaking, Effect, Camoufrage, Swapping, JudgRange, AutoRetry機能を追加 ( PR [#1746](https://github.com/cwtickle/danoniplus/pull/1746) )
 - ⭐ プレイ画面の makeArrow / makeFrzArrow 関数に対してカスタムJSを追加 ( PR [#1746](https://github.com/cwtickle/danoniplus/pull/1746) )
 - 🛠️ フリーズアローの階層構造を一部変更 ( PR [#1746](https://github.com/cwtickle/danoniplus/pull/1746) )
 - 🛠️ プレイ画面の階層構造を変更、多層化に対応 ( PR [#1746](https://github.com/cwtickle/danoniplus/pull/1746) )
