@@ -79,11 +79,11 @@
        - createCreditBtn (_id, _text, _url)
     - flowTitleTimeline ()
 3. [設定画面表示](./dsp-m0003-optionInit)
-    - optionInit ()
+    - optionInit ()  
 4-1. [設定画面（Display）表示](./dsp-m0004-settingsDisplayInit)
-    - settingsDisplayInit ()
+    - settingsDisplayInit ()  
 4-2. 拡張設定画面表示
-    - exSettingInit ()
+    - exSettingInit ()  
 5. キーコンフィグ画面表示
     - keyConfigInit ()
       - getKeyConfigColor (_j, _colorPos)
