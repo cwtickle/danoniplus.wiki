@@ -134,6 +134,37 @@
 |<kbd>T</kbd>|HitPosition (左回り、1刻み / Previous item, every 1px)|
 |<kbd>Shift</kbd>+<kbd>B</kbd>|HitPosition (右回り、5刻み / Next item, every 5px)|
 |<kbd>Shift</kbd>+<kbd>T</kbd>|HitPosition (左回り、5刻み / Previous item, every 5px)|
+|<kbd>Z</kbd>|セーブ有無切替<br>Switch with or without save|
+|<kbd>Escape</kbd>|前の画面へ(もしくは<kbd>Shift</kbd>+<kbd>Tab</kbd>)<br>Go to the previous screen (can also use <kbd>Shift</kbd>+<kbd>Tab</kbd>)|
+|<kbd>Space</kbd>|キーコンフィグ画面へ<br>Go to the key config screen|
+|<kbd>Enter</kbd> or <kbd>NumEnter</kbd>|次の画面へ<br>Go to next screen|
+|<kbd>Tab</kbd>|拡張設定画面（Ex-Settings）へ<br>Go to expansion settings screen|
+
+## Ex-Settings / 拡張設定
+
+<img src="https://github.com/user-attachments/assets/d6692f8e-b080-41e2-9ff8-57c41cfbbcf3" width="70%">
+
+|対応キー|操作|
+|----|----|
+|<kbd>P</kbd>|PlayWindow (右回り / Next item)|
+|<kbd>Shift</kbd>+<kbd>P</kbd>|PlayWindow (左回り / Previous item)|
+|<kbd>S</kbd>|StepArea (右回り / Next item)|
+|<kbd>Shift</kbd>+<kbd>S</kbd>|StepArea (左回り / Previous item)|
+|<kbd>F</kbd>|FrzReturn (右回り / Next item)|
+|<kbd>Shift</kbd>+<kbd>F</kbd>|FrzReturn (左回り / Previous item)|
+|<kbd>H</kbd>|Shaking (右回り / Next item)|
+|<kbd>Shift</kbd>+<kbd>H</kbd>|Shaking (左回り / Previous item)|
+|<kbd>E</kbd>|Effect (右回り / Next item)|
+|<kbd>Shift</kbd>+<kbd>E</kbd>|Effect (左回り / Previous item)|
+|<kbd>C</kbd>|Camoufrage (右回り / Next item)|
+|<kbd>Shift</kbd>+<kbd>C</kbd>|Camoufrage (左回り / Previous item)|
+|<kbd>W</kbd>|Swapping (右回り / Next item)|
+|<kbd>Shift</kbd>+<kbd>W</kbd>|Swapping (左回り / Previous item)|
+|<kbd>J</kbd>|JudgRange (右回り / Next item)|
+|<kbd>Shift</kbd>+<kbd>H</kbd>|JudgRange (左回り / Previous item)|
+|<kbd>A</kbd>|AutoRetry (右回り / Next item)|
+|<kbd>Shift</kbd>+<kbd>A</kbd>|AutoRetry (左回り / Previous item)|
+|<kbd>Z</kbd>|セーブ有無切替<br>Switch with or without save|
 |<kbd>Escape</kbd>|前の画面へ(もしくは<kbd>Shift</kbd>+<kbd>Tab</kbd>)<br>Go to the previous screen (can also use <kbd>Shift</kbd>+<kbd>Tab</kbd>)|
 |<kbd>Space</kbd>|キーコンフィグ画面へ<br>Go to the key config screen|
 |<kbd>Enter</kbd> or <kbd>NumEnter</kbd>|次の画面へ<br>Go to next screen|
