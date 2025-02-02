@@ -6,6 +6,139 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases)をご覧ください。
 - 更新情報の概要については[更新情報(UpdateInfo)](./UpdateInfo)もご覧ください。
 
+## ⭐ v38 -> v39
+ReleasesのFiles Changedの項目を参照してください。
+
+### 1. フリーズアローの階層構造変更
+
+- ver39.0.0より、フリーズアローの階層構造が下記のように変更になりました。
+- 個々のidに対してカスタムJS等で座標変更を行っている場合、影響が出る可能性があります。
+
+#### 変更前
+
+- X = 矢印種類 (0～N)、 Y = その矢印のカウント番号 (_arrowCnt) を表します。
+- 5keyの左矢印の20番目のフリーズアローの先頭矢印であれば、`frzTop0_20` となります。
+
+```
+frzRoot
+  - frzBarX_Y (フリーズアローバー)
+  - frzTopShadowX_Y (フリーズアローの先頭矢印の影部分)
+  - frzTopX_Y (フリーズアローの先頭矢印)
+  - frzBtmShadowX_Y (フリーズアローの後矢印の影部分)
+  - frzBtmX_Y (フリーズアローの後矢印)
+```
+
+#### 変更後
+
+- frzTopRootX_Y, frzBtmRootX_Y がグループに入り、個々の位置調整がしやすくなりました。
+- frzBtmShadowX_Y と frzBtmX_Y は frzBtmRootX_Y に対する相対距離に変わるので、デフォルトのY座標が 0px になります。
+
+```
+frzRoot
+  - frzBarX_Y (フリーズアローバー)
+  - frzTopRootX_Y
+    - frzTopShadowX_Y (フリーズアローの先頭矢印の影部分)
+    - frzTopX_Y (フリーズアローの先頭矢印)
+  - frzBtmRootX_Y
+    - frzBtmShadowX_Y (フリーズアローの後矢印の影部分)　※座標影響を受けるid
+    - frzBtmX_Y (フリーズアローの後矢印)　※座標影響を受けるid
+```
+
+#### 🛠 修正事項
+
+- 個々のidに対してカスタムJS等で座標変更を行っている場合、上記を参考に書き換えてください。  
+できれば、グループ化された frzTopRootX_Y, frzBtmRootX_Y を使ってコントロールすることをお勧めします。
+- また、ver39.0.0より個々の矢印・フリーズアローに対してカスタムJSを挟めるようになったため、その方法も検討してください。
+- それぞれ、`g_customJsObj.makeArrow`, `g_customJsObj.makeFrzArrow`で、引数を持っています。  
+詳細は [v39.0.0 のリリースノート](https://github.com/cwtickle/danoniplus/releases/tag/v39.0.0) を参照してください。
+
+
+### 2. プレイ画面の階層構造の変更
+
+- ver39.0.0より、プレイ画面の階層構造が下記のように変更になりました。
+- 個々のidに対して指定している場合は影響はありませんが、カスタムJSにて親子関係の相対参照を行っている場合は影響があります。
+
+#### 変更前
+
+```
+mainSprite
+  - stepRoot0 ～ stepRootN
+  - arrowSprite0 / arrowSprite1
+  - frzHit0 ～ frzHitN
+```
+
+#### 変更後
+
+- ステップゾーン、フリーズアローヒット部分についてグループ化したスプライトができました。  
+(stepSprite*N*, frzHitSprite*N*)
+- また、ステップゾーン・矢印／フリーズアロー・フリーズアローヒット部分をまとめて扱える mainSprite*N* ができました。
+- *N* の部分は現状スクロール方向によって変わり、通常側が「0」、リバース側が「1」になっています。  
+ステップゾーン上段に位置するステップゾーン・矢印が「0」に入り、下段が「1」に入るイメージです。
+
+```
+mainSprite
+  - mainSpriteN
+    - stepSpriteN
+      - stepRoot0 ～ stepRootN　※グループNに属するもののみ
+    - arrowSpriteN
+    - frzHitSpriteN
+      - frzHit0 ～ frzHitN　※グループNに属するもののみ
+```
+
+#### 🛠 修正事項
+
+- カスタムJSにて親子関係の相対参照を行っている場合はdivの親子関係が変わるため、上記を参考に見直してください。
+- また、個々の矢印・フリーズアローに対しての処理であればver39.0.0よりカスタムJSを挟めるようになったため、その方法も検討してください。
+- それぞれ、`g_customJsObj.makeArrow`, `g_customJsObj.makeFrzArrow`で、引数を持っています。  
+詳細は [v39.0.0 のリリースノート](https://github.com/cwtickle/danoniplus/releases/tag/v39.0.0) を参照してください。
+
+
+### 3. 廃止された変数とその代替
+
+- g_baseDisp
+  - g_settings.settingWindowsへ移行しました。ページの追加に対応しています。
+他の設定系と同じ使い方になりました。
+
+```javascript
+g_settings.settingWindows = [optionInit, settingsDisplayInit, exSettingInit];
+g_settings.settingWindowNum = 0;
+```
+
+- g_jumpSettingWindow
+  - g_moveSettingWindowへ移行しました。下記のように使います。
+```javascript
+g_moveSettingWindow();  // １つ先の設定画面へ（設定画面の「＞」ボタンでの利用を想定）
+g_moveSettingWindow(true, -1);  // １つ前の設定画面へ（設定画面の「＞」ボタンでの利用を想定）
+g_moveSettingWindow(false);  // 同じ画面にとどまる（KeyConfig画面からの戻り先で指定）
+```
+
+#### 🛠 修正事項
+
+- カスタムの設定画面を作成している場合、上記を参考に見直してください。
+
+
+### 4. 判定（g_judgObj）を直接書き換えている場合の扱い
+
+- ver39.0.0にて JudgRange 設定が追加され、設定画面側で判定範囲を変更できるようになりました。
+- この画面では現在設定されている判定範囲も表示します。
+- カスタムJSでの定義方法によっては、うまく反映されない場合があります。
+
+#### 🛠 修正事項
+
+- g_judgObj を直接書き換える場合は、設定画面より前で行ってください。
+  - g_customJsObj.preTitle (初期設定、一度しか通らないため推奨)
+  - g_customJsObj.title (タイトル画面表示後)
+- 他の判定種類を設定させたくない場合は、共通設定ファイル（`danoni_setting.js`）にて  
+`g_presetObj.settingUse` の項目にて `judgRange : false, `を追加してください。
+- 他の判定種類も含めて変更したい場合は、`g_judgRanges`ごと書き換えれば対処可能です。
+
+```javascript
+g_judgRanges.Normal = [[2, 4, 6, 8, 16], [2, 4, 8]];
+g_judgRanges.Narrow = [[2, 3, 4, 8, 16], [2, 4, 8]];
+g_judgRanges.Hard = [[1, 3, 5, 8, 16], [1, 3, 8]];
+g_judgRanges.ExHard = [[1, 2, 3, 8, 16], [1, 2, 8]]; 
+```
+
 ## ⭐ v37 -> v38
 ReleasesのFiles Changedの項目を参照してください。
 
