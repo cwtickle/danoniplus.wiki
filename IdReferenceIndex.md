@@ -453,6 +453,9 @@
 - backSprite - 背景モーション(メイン)
   - backSprite*N*
 - mainSprite
+  - filterBar*N* - Appearance用の境界線フィルター
+  - borderBar*N* - 矢印描画（最大）境界線フィルター
+  - filterView - Appearance(Hidden+/Sudden+)の表示率
   - mainSprite*N*
     - stepSprite*N*
       - stepRoot*N* - ステップゾーン
@@ -477,9 +480,6 @@
       - frzHit*N* - フリーズアローヒット部分
         - frzHitShadow*N*
         - frzHitTop*N*
-  - filterBar*N* - Appearance用の境界線フィルター
-  - borderBar*N* - 矢印描画（最大）境界線フィルター
-  - filterView - Appearance(Hidden+/Sudden+)の表示率
 - infoSprite
   - lblLife - ライフ（数字）
   - lifeBackObj - ライフ背景オブジェクト
