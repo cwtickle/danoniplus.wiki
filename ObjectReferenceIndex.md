@@ -3,44 +3,52 @@
 | [< ID一覧](./IdReferenceIndex) | **オブジェクト一覧** | [オブジェクト構成・ボタン >](./DOM) |
 
 # オブジェクトリファレンス
-- Base Version: [**v38.3.0**](./Changelog-v38#v3830-2025-01-08)
+- Base Version: [**v39.0.0**](./Changelog-latest#v3900-2025-02-01)
 
 ## 主要オブジェクト
-- [g_rootObj](obj-v0001-g_rootObj) [:pencil:](obj-v0001-g_rootObj/_edit)
-- [**g_presetObj** (共通設定ファイル)](dos_setting) [:pencil:](dos_setting/_edit) 
-- [**g_headerObj**](obj-v0002-g_headerObj) [:pencil:](obj-v0002-g_headerObj/_edit) 
-- [**g_keyObj** ](obj-v0003-g_keyObj) [:pencil:](obj-v0003-g_keyObj/_edit) 
-- [**g_stateObj**](obj-v0004-g_stateObj) [:pencil:](obj-v0004-g_stateObj/_edit) 
-- [g_scoreObj](obj-v0005-g_scoreObj) [:pencil:](obj-v0005-g_scoreObj/_edit) 
-- [g_loadObj](obj-v0006-g_loadObj) [:pencil:](obj-v0006-g_loadObj/_edit) 
-- [g_gaugeOptionObj](obj-v0007-g_gaugeOptionObj) [:pencil:](obj-v0007-g_gaugeOptionObj/_edit) 
-- [g_detailObj](obj-v0008-g_detailObj) [:pencil:](obj-v0008-g_detailObj/_edit) 
-- [g_wordObj](obj-v0009-g_wordObj) [:pencil:](obj-v0009-g_wordObj/_edit) 
-- [**g_attrObj**](obj-v0010-g_attrObj) [:pencil:](obj-v0010-g_attrObj/_edit)
-- [g_resultObj](obj-v0011-g_resultObj) [:pencil:](obj-v0011-g_resultObj/_edit)
-- [g_resultMsgObj](obj-v0012-g_resultMsgObj) [:pencil:](obj-v0012-g_resultMsgObj/_edit) - v19.5.2以降廃止
-- [g_rankObj](obj-v0013-g_rankObj) [:pencil:](obj-v0013-g_rankObj/_edit)
-- [g_hidSudObj / g_hidSudFunc](obj-v0014-g_hidSudObj) [:pencil:](obj-v0014-g_hidSudObj/_edit)
-- [**g_lblNameObj / g_lang_lblNameObj**](obj-v0015-g_lblNameObj) [:pencil:](obj-v0015-g_lblNameObj/_edit)
-- [**g_msgObj / g_lang_msgObj**](obj-v0016-g_msgObj) [:pencil:](obj-v0016-g_msgObj/_edit)
-- [g_msgInfoObj](obj-v0024-g_msgInfoObj) [:pencil:](obj-v0024-g_msgInfoObj/_edit)
-- [g_errMsgObj](obj-v0026-g_errMsgObj) [:pencil:](obj-v0026-g_errMsgObj/_edit)
-- [**g_btnAddFunc** / **g_cxtAddFunc**](obj-v0018-g_btnAddFunc) [:pencil:](obj-v0018-g_btnAddFunc/_edit)
-- [**g_btnDeleteFlg** / **g_cxtDeleteFlg**](obj-v0019-g_btnDeleteFlg) [:pencil:](obj-v0019-g_btnDeleteFlg/_edit)
-- [**g_shortcutObj**](obj-v0017-g_shortcutObj) [:pencil:](obj-v0017-g_shortcutObj/_edit)
-- [**g_btnWaitFrame**](obj-v0020-g_btnWaitFrame) [:pencil:](obj-v0020-g_btnWaitFrame/_edit)
-- [g_btnPatterns](obj-v0021-g_btnPatterns) [:pencil:](obj-v0021-g_btnPatterns/_edit)
-- [g_scViewObj](obj-v0022-g_scViewObj) [:pencil:](obj-v0022-g_scViewObj/_edit)
-- [g_escapeStr](obj-v0023-g_escapeStr) [:pencil:](obj-v0023-g_escapeStr/_edit)
-- [g_settings](obj-v0025-g_settings) [:pencil:](obj-v0025-g_settings/_edit)
-- g_keycons
-- g_jumpSettingWindow
+- [g_rootObj](./obj-v0001-g_rootObj) [:pencil:](./obj-v0001-g_rootObj/_edit)
+- [**g_presetObj** (共通設定ファイル)](./dos_setting) [:pencil:](./dos_setting/_edit) 
+- [**g_headerObj**](./obj-v0002-g_headerObj) [:pencil:](./obj-v0002-g_headerObj/_edit) 
+- [**g_keyObj** ](./obj-v0003-g_keyObj) [:pencil:](./obj-v0003-g_keyObj/_edit) 
+- [**g_stateObj**](./obj-v0004-g_stateObj) [:pencil:](./obj-v0004-g_stateObj/_edit) 
+- [g_scoreObj](./obj-v0005-g_scoreObj) [:pencil:](./obj-v0005-g_scoreObj/_edit) 
+- [g_loadObj](./obj-v0006-g_loadObj) [:pencil:](./obj-v0006-g_loadObj/_edit) 
+- [g_gaugeOptionObj](./obj-v0007-g_gaugeOptionObj) [:pencil:](./obj-v0007-g_gaugeOptionObj/_edit) 
+- [g_detailObj](./obj-v0008-g_detailObj) [:pencil:](./obj-v0008-g_detailObj/_edit) 
+- [g_wordObj](./obj-v0009-g_wordObj) [:pencil:](./obj-v0009-g_wordObj/_edit) 
+- [**g_attrObj**](./obj-v0010-g_attrObj) [:pencil:](./obj-v0010-g_attrObj/_edit)
+- [g_resultObj](./obj-v0011-g_resultObj) [:pencil:](./obj-v0011-g_resultObj/_edit)
+- [g_resultMsgObj](./obj-v0012-g_resultMsgObj) [:pencil:](./obj-v0012-g_resultMsgObj/_edit) - v19.5.2以降廃止
+- [g_rankObj](./obj-v0013-g_rankObj) [:pencil:](./obj-v0013-g_rankObj/_edit)
+- [g_hidSudObj / g_hidSudFunc](./obj-v0014-g_hidSudObj) [:pencil:](./obj-v0014-g_hidSudObj/_edit)
+- [**g_lblNameObj / g_lang_lblNameObj**](./obj-v0015-g_lblNameObj) [:pencil:](./obj-v0015-g_lblNameObj/_edit)
+- [**g_msgObj / g_lang_msgObj**](./obj-v0016-g_msgObj) [:pencil:](./obj-v0016-g_msgObj/_edit)
+- [g_msgInfoObj](./obj-v0024-g_msgInfoObj) [:pencil:](./obj-v0024-g_msgInfoObj/_edit)
+- [g_errMsgObj](./obj-v0026-g_errMsgObj) [:pencil:](./obj-v0026-g_errMsgObj/_edit)
+- [**g_btnAddFunc** / **g_cxtAddFunc**](./obj-v0018-g_btnAddFunc) [:pencil:](./obj-v0018-g_btnAddFunc/_edit)
+- [**g_btnDeleteFlg** / **g_cxtDeleteFlg**](./obj-v0019-g_btnDeleteFlg) [:pencil:](./obj-v0019-g_btnDeleteFlg/_edit)
+- [**g_shortcutObj**](./obj-v0017-g_shortcutObj) [:pencil:](./obj-v0017-g_shortcutObj/_edit)
+- [**g_btnWaitFrame**](./obj-v0020-g_btnWaitFrame) [:pencil:](./obj-v0020-g_btnWaitFrame/_edit)
+- [g_btnPatterns](./obj-v0021-g_btnPatterns) [:pencil:](./obj-v0021-g_btnPatterns/_edit)
+- [g_scViewObj](./obj-v0022-g_scViewObj) [:pencil:](./obj-v0022-g_scViewObj/_edit)
+- [g_escapeStr](./obj-v0023-g_escapeStr) [:pencil:](./obj-v0023-g_escapeStr/_edit)
+- [g_settings](./obj-v0025-g_settings) [:pencil:](./obj-v0025-g_settings/_edit)
+- g_moveSettingWindow
 - g_shuffleFunc
 - g_motionFunc
+- g_changeStairs
+- g_changeSkew
+- g_playWindowFunc
+- g_stepAreaFunc
+- g_shakingFunc
+- g_frzReturnFunc
+- g_setEffect
+- g_effectFunc
+- g_keycons
 - g_typeLists
 - g_graphColorObj
 - g_settingBtnObj
-- [g_judgObj](obj-v0028-g_judgObj) [:pencil:](obj-v0028-g_judgObj/_edit)
+- [g_judgObj](./obj-v0028-g_judgObj) [:pencil:](./obj-v0028-g_judgObj/_edit)
 - g_judgPosObj
 - g_posObj
 - g_diffObj
@@ -49,12 +57,12 @@
 - g_windowObj
 - g_windowAlign
 - **g_lblPosObj**
-- [**g_workObj**](obj-v0027-g_workObj) [:pencil:](obj-v0027-g_workObj/_edit)
-- [**g_customJsObj / g_skinJsObj**](AboutCustomFunction) [:pencil:](AboutCustomFunction/_edit)
+- [**g_workObj**](./obj-v0027-g_workObj) [:pencil:](./obj-v0027-g_workObj/_edit)
+- [**g_customJsObj / g_skinJsObj**](./AboutCustomFunction) [:pencil:](./AboutCustomFunction/_edit)
 - g_dfColorObj / g_dfColorBaseObj
 
 ## 画面定義関数
-1. [タイトル前処理](dsp-m0001-initialControl)
+1. [タイトル前処理](./dsp-m0001-initialControl)
     - initialControl ()
         - loadLocalStorage ()
         - getScoreDetailData (_scoreId)
@@ -65,20 +73,22 @@
         - updateLocalDesc ()
     - **headerConvert** (_dosObj)
     - getDifSelectorUse (_headerFlg, _viewLists)
-2. [タイトル表示](dsp-m0002-titleInit)
+2. [タイトル表示](./dsp-m0002-titleInit)
     - titleInit ()
        - getLinkSiz (_name)
        - createCreditBtn (_id, _text, _url)
     - flowTitleTimeline ()
-3. [設定画面表示](dsp-m0003-optionInit)
+3. [設定画面表示](./dsp-m0003-optionInit)
     - optionInit ()
-4. [設定画面（Display）表示](dsp-m0004-settingsDisplayInit)
+4-1. [設定画面（Display）表示](./dsp-m0004-settingsDisplayInit)
     - settingsDisplayInit ()
+4-2. 拡張設定画面表示
+    - exSettingInit ()
 5. キーコンフィグ画面表示
     - keyConfigInit ()
       - getKeyConfigColor (_j, _colorPos)
       - searchPattern (_tempPtn, _sign, _transKeyUse, _keyCheck)
-6. [プレイ開始前設定](dsp-m0006-loadingScoreInit)
+6. [プレイ開始前設定](./dsp-m0006-loadingScoreInit)
     - loadMusic ()
     - setAudio (_url)
     - initWebAudioAPIfromBase64 (_url)
@@ -422,6 +432,8 @@
 - makeCounterSymbol (_id, _x, _class, _heightPos, _text)
 - appearStepZone (_j, _display, _alpha)
 - appearKeyTypes (_j, _targets, _alphas)
+- changeReturn (_rad, _axis)
+- quickRetry (_retryNum)
 - **changeColors** (_mkColor, _mkColorCd, _objType = `arrow`)
 - changeCssMotions (_mkCssMotion, _mkCssMotionName, _name)
 - changeScrollArrowDirs (_frame)
