@@ -308,6 +308,77 @@
 - btnSave [[lbl.dataSave](obj-v0015-g_lblNameObj#固定ボタン)]
   - scSave
 
+## 拡張設定画面 (Ex-Settings)
+
+- divBack
+- lblTitle
+- optionsprite - 設定描画エリア
+  - playWindowSprite
+    - lblPlayWindow
+    - lnkPlayWindow
+    - lnkPlayWindowR
+    - lnkPlayWindowL
+    - scPlayWindow
+  - stepAreaSprite
+    - lblStepArea
+    - lnkStepArea
+    - lnkStepAreaR
+    - lnkStepAreaL
+    - scStepArea
+  - frzReturnSprite
+    - lblFrzReturn
+    - lnkFrzReturn
+    - lnkFrzReturnR
+    - lnkFrzReturnL
+    - scFrzReturn
+  - shakingSprite
+    - lblShaking
+    - lnkShaking
+    - lnkShakingR
+    - lnkShakingL
+    - scShaking
+  - effectSprite
+    - lblEffect
+    - lnkEffect
+    - lnkEffectR
+    - lnkEffectL
+    - scEffect
+  - camoufrageSprite
+    - lblCamoufrage
+    - lnkCamoufrage
+    - lnkCamoufrageR
+    - lnkCamoufrageL
+    - scCamoufrage
+  - swappingSprite
+    - lblSwapping
+    - lnkSwapping
+    - lnkSwappingR
+    - lnkSwappingL
+    - scSwapping
+  - judgRangeSprite
+    - lblJudgRange
+    - lnkJudgRange
+    - lnkJudgRangeR
+    - lnkJudgRangeL
+    - scJudgRange
+    - lblJudgRangeView
+  - autoRetrySprite
+    - lblAutoRetry
+    - lnkAutoRetry
+    - lnkAutoRetryR
+    - lnkAutoRetryL
+    - scAutoRetry
+- btnBack [[lbl.b_back](obj-v0015-g_lblNameObj#画面移動系ボタン)]
+  - scBack
+- btnKeyConfig [[lbl.b_keyConfig](obj-v0015-g_lblNameObj#画面移動系ボタン)]
+  - scKeyConfig
+- btnPlay [[lbl.b_play](obj-v0015-g_lblNameObj#画面移動系ボタン)]
+  - scPlay
+- btnexSetting
+  - scexSetting
+- btnSave [[lbl.dataSave](obj-v0015-g_lblNameObj#固定ボタン)]
+  - scSave
+
 ## キーコンフィグ画面
 <img src="https://user-images.githubusercontent.com/44026291/226300303-dc94b7fa-37ce-4740-8c94-8eb38d1f7738.png" width="70%">  
 <img src="https://user-images.githubusercontent.com/44026291/226300458-69eab142-a16a-49f6-b505-07d7b5111bdc.png" width="70%">  
@@ -380,28 +451,33 @@
 - backSprite - 背景モーション(メイン)
   - backSprite*N*
 - mainSprite
-  - stepRoot*N* - ステップゾーン
-    - stepShadow*N* - 本体の影部分
-    - step*N* - 本体
-    - stepDiv*N* - 空打ち時のオブジェクト
-    - stepHit*N* - ヒット時のオブジェクト
-  - stepBar - Flat時のステップゾーンの代わり
+  - mainSprite*N*
+    - stepSprite*N*
+      - stepRoot*N* - ステップゾーン
+        - stepShadow*N* - 本体の影部分
+        - step*N* - 本体
+        - stepDiv*N* - 空打ち時のオブジェクト
+        - stepHit*N* - ヒット時のオブジェクト
+      - stepBar - Flat時のステップゾーンの代わり
+    - arrowSprite*N*
+      - *arrowNameN*_*Cnt* - 矢印本体
+        - *arrowName*Shadow*N*_*Cnt*
+        - *arrowName*Top*N*_*Cnt*
+      - *frzNameN*_*Cnt* - フリーズアロー本体
+        - *frzName*Bar*N*_*Cnt*
+        - *frzName*TopRoot*N*_*Cnt*
+          - *frzName*TopShadow*N*_*Cnt*
+          - *frzName*Top*N*_*Cnt*
+        - *frzName*BtmRoot*N*_*Cnt*
+          - *frzName*BtmShadow*N*_*Cnt*
+          - *frzName*Btm*N*_*Cnt*
+    - frzHitSprite*N*
+      - frzHit*N* - フリーズアローヒット部分
+        - frzHitShadow*N*
+        - frzHitTop*N*
   - filterBar*N* - Appearance用の境界線フィルター
   - borderBar*N* - 矢印描画（最大）境界線フィルター
   - filterView - Appearance(Hidden+/Sudden+)の表示率
-  - arrowSprite*N*
-    - *arrowNameN*_*Cnt* - 矢印本体
-      - *arrowName*Shadow*N*_*Cnt*
-      - *arrowName*Top*N*_*Cnt*
-    - *frzNameN*_*Cnt* - フリーズアロー本体
-      - *frzName*Bar*N*_*Cnt*
-      - *frzName*TopShadow*N*_*Cnt*
-      - *frzName*Top*N*_*Cnt*
-      - *frzName*BtmShadow*N*_*Cnt*
-      - *frzName*Btm*N*_*Cnt*
-  - frzHit*N* - フリーズアローヒット部分
-    - frzHitShadow*N*
-    - frzHitTop*N*
 - infoSprite
   - lblLife - ライフ（数字）
   - lifeBackObj - ライフ背景オブジェクト
