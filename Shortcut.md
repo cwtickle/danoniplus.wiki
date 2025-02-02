@@ -225,6 +225,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v39.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v39.0.0)|・Ex-Settings画面追加に伴い、各種ショートカットキーを追加|
 |[v37.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.1.0)|・AppearanceのLockボタンに対するショートカットキーを追加|
 |[v36.4.1](https://github.com/cwtickle/danoniplus/releases/tag/v36.4.1)|・Twitter投稿のショートカットキーを「T」から「X」に変更<br>・GitterリンクをDiscordリンクへ変更<br>・Discordリンクのショートカットキーを「G」から「D」に変更|
 |[v36.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v36.2.0)|・ハイスコア表示及びハイスコアをクリップボードへコピーするショートカットを追加|
