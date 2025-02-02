@@ -33,8 +33,7 @@
 - 設定画面の項目を作品の都合上使用させない場合に使用します。  
 settingUseという設定があるわけではなく、実際には各項目別の設定が存在します。  
 以下のリストを参照。
-
--「scrollUse」については、falseにした場合でもReverseは設定可能です。  
+- 「scrollUse」については、falseにした場合でもReverseは設定可能です。  
 「reverseUse」をfalseにすることで、Reverseも設定不可とすることができます。（ver37.5.0以降）  
 - 「shuffleUse」限定で、`|shuffleUse=group|`と指定することで「Random+」「S-Random+」「Scatter+」を除外した設定に変更することができます。  
 この設定は譜面ヘッダー限定の設定で、danoni_setting.jsでは使用できません。
