@@ -139,14 +139,14 @@ g_judgRanges.Hard = [[1, 3, 5, 8, 16], [1, 3, 8]];
 g_judgRanges.ExHard = [[1, 2, 3, 8, 16], [1, 2, 8]]; 
 ```
 
-### 5. StepArea設定の扱い
+### 5. PlayWindow, StepArea設定の扱い
 
-- 動作上は問題ありませんが、作品演出によってはStepAreaのような画面を崩す設定の場合、  
+- 動作上は問題ありませんが、作品演出によってはPlayWIndowやStepAreaのような画面を崩す設定の場合、  
 意図しない動作となることがあります。
 
 #### 🛠 修正事項
 
-- 意図しない動作となる場合は個別に`|stepAreaUse=false|`を指定してください。  
+- 意図しない動作となる場合は個別に`|playWindowUse=false|`や`|stepAreaUse=false|`などを指定してください。  
 （もしくは、作品ページにその旨を明記）
 
 ## ⭐ v37 -> v38
