@@ -3,7 +3,7 @@
 [^ Back to All Version List (Security Policy)](https://github.com/cwtickle/danoniplus/security/policy)  
 [^ Back to Update Info](./UpdateInfo#-v38-changelog)
 
-[**<- v39**](./Changelog-v39) | **v38** | [**v37 ->**](./Changelog-v37)  
+[**<- v39**](./Changelog-latest) | **v38** | [**v37 ->**](./Changelog-v37)  
 (**🔖 [11 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av38)** )
 
 ## 🔃 Files changed (v38)
@@ -143,5 +143,5 @@
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v37.8.0..v38.0.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v38.0.0)
 > / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v38.0.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v38.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v38.0.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v38.0.0/js/lib/danoni_constants.js)<br>❤️ すずめ ( @suzme ), ショウタ
 
-[**<- v39**](./Changelog-v39) | **v38** | [**v37 ->**](./Changelog-v37)
+[**<- v39**](./Changelog-latest) | **v38** | [**v37 ->**](./Changelog-v37)
 
