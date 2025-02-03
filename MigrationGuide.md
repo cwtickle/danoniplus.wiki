@@ -141,7 +141,7 @@ g_judgRanges.ExHard = [[1, 2, 3, 8, 16], [1, 2, 8]];
 
 ### 5. PlayWindow, StepArea設定の扱い
 
-- 動作上は問題ありませんが、作品演出によってはPlayWIndowやStepAreaのような画面を崩す設定の場合、  
+- 動作上は問題ありませんが、作品演出によってはPlayWindowやStepAreaのような画面を崩す設定の場合、  
 意図しない動作となることがあります。
 
 #### 🛠 修正事項
