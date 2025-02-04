@@ -16,10 +16,14 @@
 - フリーズアローの階層構造を一部変更
 - プレイ画面の階層構造を変更、多層化に対応
 - 結果画面に表示される設定名（PlayStyle）について全体に収まるようにレイアウトを見直し
+- StepArea: Halfway, Mismatched, R-Mismatchedについて階層の数によらず適用するように変更
+- カスタムキー定義にレーン別の割当階層と階層別のCSS Transition定義を追加
+- スクロール反転（scrollch_data）データを拡張し、別階層への追加に対応
+- transform管理用の変数を追加
 
 ### 💡 Feature Updates
 
-- [**v39.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v39.0.0)
+- [**v39.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v39.1.0) / [**v39.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v39.0.0)
 
 ### 📔 Documentation
 
@@ -28,6 +32,8 @@
 - [ID一覧](./IdReferenceIndex)
 - [オブジェクト一覧](./ObjectReferenceIndex)
 - [スキンファイル仕様](./AboutSkin)
+- [キー数仕様](./keys)
+- [スクロール反転 (scrollch_data)](./dos-e0007-scrollchData)
 - 譜面ヘッダー仕様 ( [settingUse](./dos-h0035-settingUse) )
 - 共通設定ファイル仕様 ( [オプション有効化](./dos-s0006-settingUse) )
 - [アップグレードガイド](./MigrationGuide)
