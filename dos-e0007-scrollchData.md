@@ -18,6 +18,8 @@
 2000,20,1
 2000,21,1
 2000,22,1
+3000,20,-1,1
+4000,20,1
 |
 
 |scrollch2_data=...|
@@ -38,6 +40,7 @@
 |1|Frame|1436|変更するタイミングのフレーム数を指定します。|
 |2|ColorNo|20|矢印やフリーズアローなど、変更する対象オブジェクト（矢印番号）を指定。後述します。|
 |3|Scroll Direction|-1|スクロール反転設定。`-1`で反転、`1`で元に戻します。|
+|4|LayerGroup|1|階層グループ番号。キー数仕様のlayerGroupX_Yと同じ。<br>デフォルトは「-1」で、デフォルトのキー数定義に従います。|
 
 ### 矢印番号
 - 色変化と同様に、対象を示す矢印番号を指定します。仕様は下記の通りです。  
@@ -52,6 +55,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v39.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v39.1.0)|・階層グループ番号を追加|
 |[v34.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v34.0.0)|・他譜面のデータを参照しつつ、個別のスクロール反転設定を組み合わせる機能を追加|
 |[v31.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.2.0)|・他譜面の`scrollch_data`名を指定することで他譜面のデータを参照する機能を追加|
 |[v30.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.0)|・初回実装|
