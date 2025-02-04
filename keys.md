@@ -36,6 +36,8 @@ pos<b>11</b>_<b>0</b>
 |flatModeX_Y|フラットモード|`true`にするとステップゾーンを常時Flat化します。<br>デフォルトは`false`(Flat化しない)。|
 |keyRetryX_Y|リトライキー|プレイ中ショートカットで、リトライが行えるキーのキーコードを指定。<br>デフォルトは8(BackSpace)。|
 |keyTitleBackX_Y|タイトルバックキー|プレイ中ショートカットで、タイトルバックが行えるキーのキーコードを指定。<br>デフォルトは46(Delete)。|
+|layerGroupX_Y|階層グループ|レーン別に割り当てる階層番号を指定。デフォルトは0。<br>階層は通常スクロールとリバーススクロールの2層あるが、2層分を1セットとして数える。|
+|layerTransX_Y|階層別のCSS Transition設定|階層別のCSS Transitionを指定。デフォルトは空。<br>***階層グループではなく、通常スクロールとリバーススクロールの2層分個々**で指定する（階層グループが3層あれば、6層分指定するということ）。|
 
 ## 少しだけ具体例 (11keyの場合)  
 
@@ -103,8 +105,8 @@ pos<b>11</b>_<b>0</b>
 - カスタムキーの場合には通常使用しません。
 - 下記の「既存キーのパターン追加設定について」もご覧ください。
 
-### colorX, charaX, stepRtnX, keyCtrlX, blankX, shuffleX, keyGroupX, keyGroupOrderX, flatModeX
-- それぞれ、colorX_Y, charaX_Y, stepRtnX_Y, keyCtrlX_Y, blankX_Y, shuffleX_Y, keyGroupX_Y, keyGroupOrderX_Y, flatModeX_Yに相当します。キーパターンが複数ある場合は"$"で区切ります。  
+### colorX, charaX, stepRtnX, keyCtrlX, blankX, shuffleX, keyGroupX, keyGroupOrderX, flatModeX, layerGroupX
+- それぞれ、colorX_Y, charaX_Y, stepRtnX_Y, keyCtrlX_Y, blankX_Y, shuffleX_Y, keyGroupX_Y, keyGroupOrderX_Y, flatModeX_Y, layerGroupX_Yに相当します。キーパターンが複数ある場合は"$"で区切ります。  
 - keyCtrlの場合、代替キー指定はスラッシュ(/)で区切ります。  
 - keyGroupの場合、複数の部分キーに属させたい場合はスラッシュ(/)で区切ります。  
 - keyGroupで指定した部分キー（キーグループ）で使用した名前はキー変化時のキーグループ名として使用することができます。
@@ -112,6 +114,14 @@ pos<b>11</b>_<b>0</b>
 |keyGroupTr=5,5,5,5,5,7i,7i,7i,7i,7i,7i,7i,11,11,11,11,11L,11L,11L,11L,11W,11W,11W,11W,12,12,12,12,11/11L/11W,11/11L/11W,11/11L/11W,11/11L/11W,11/11L/11W,11/11L/11W,11/11L/11W,12,12,12,12,12,12,12,12|
 |keyGroupOrderTr=5,7i,11,11L,11W,12|
 ```  
+
+#### layerTransX
+- layerTransX_Yに相当します。使い方はcolorX等とほぼ同じですが、Transition名ではカンマを使用する関係で、  
+階層ごとの区切り文字は**スラッシュ(/)**となります。
+- 下記の例では、最初の2層は空、次の2層は「rotate(30deg)」「skew(10deg, -10deg) rotate(10deg)」が入ります。
+```
+|layerTransTr=//rotate(30deg)/skew(10deg, -10deg) rotate(10deg)|
+```
 
 #### colorX, shuffleX, StepRtnX の複数パターン指定
 - スラッシュ(/)区切りで同一キーパターンで複数のパターンを作成できます。
@@ -386,6 +396,7 @@ W,E,D3/D4,R,Space,U,I,D8/D9,O,S,D,F,V,B,N,J,K,L|
 
 |Version|変更内容|
 |----|----|
+|[v39.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v39.1.0)|・レーンごとの階層グループ指定(layerGroupX), 階層別のCSS Transition設定(layerTransX)を追加|
 |[v37.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.6.0)|・keyNameXでキー単位名を指定できる機能を追加|
 |[v35.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v35.4.0)|・ステップゾーンを強制Flat化する設定(flatModeX)を追加<br>・charaXの略記拡張設定仕様を一部変更|
 |[v35.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v35.3.0)|・posX, colorX, shuffleX, stepRtnXの略記指定を他の設定にも拡張|
