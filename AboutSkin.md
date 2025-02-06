@@ -59,6 +59,15 @@
 |--settings-appearance-x|.settings_Appearance::first-letter|color||
 |--settings-opacity-x|.settings_Opacity::first-letter|color||
 |--settings-hitPosition-x|.settings_HitPosition::first-letter|color||
+|--settings-playWindow-x|.settings_PlayWindow::first-letter|color||
+|--settings-stepArea-x|.settings_StepArea::first-letter|color||
+|--settings-frzReturn-x|.settings_FrzReturn::first-letter|color||
+|--settings-shaking-x|.settings_Shaking::first-letter|color||
+|--settings-effect-x|.settings_Effect::first-letter|color||
+|--settings-camoufrage-x|.settings_Camoufrage::first-letter|color||
+|--settings-swapping-x|.settings_Swapping::first-letter|color||
+|--settings-judgRange-x|.settings_JudgRange::first-letter|color||
+|--settings-autoRetry-x|.settings_AutoRetry::first-letter|color||
 |--settings-difSelector|.settings_DifSelector|background|(現在利用不可)|
 |--settings-disabled-x|.settings_Disabled|color||
 |--settings-fadeinBar-x|.settings_FadeinBar|color|フェードインの設定文字|
@@ -299,6 +308,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v39.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v39.0.0)|・PlayWindow, StepArea, FrzReturn, Shaking, Effect, Camoufrage, Swapping, JudgRange, AutoRetry設定の先頭文字色を追加|
 |[v36.4.1](https://github.com/cwtickle/danoniplus/releases/tag/v36.4.1)|・Discordリンクのオンマウスの色(`--button-bgHover-discord`)を追加|
 |[v36.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v36.4.0)|・キーコンフィグのColorGr./ShuffleGr./StepRtnGr.の色(`--keyconfig-colorGr-x`, `--keyconfig-shuffleGr-x``--keyconfig-stepRtnGr-x`)を追加|
 |[v34.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v34.5.1)|・譜面明細子画面(DifLevel)のレーン別矢印数の最大・最小値の色(`--settings-maxArrowCnts-x`, `--settings-minArrowCnts-x`)を追加|
