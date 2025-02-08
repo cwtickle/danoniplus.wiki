@@ -1,9 +1,36 @@
 [^ Tips Indexに戻る](./tips-index)
 
-# フリーズアローヒット時に画面回転する設定を追加 (FreezeReturn)
+# 設定追加の実例
 
 - [カスタム画面の作成](./tips-0024-custom-window) で画面ができていることを前提とします。
+- フリーズアローヒット時に画面回転する設定 (FrzReturn) をカスタムJSで実装した場合の例です。
 - この機能に関係のない箇所は省略しています。
+
+## v39以降の補足
+
+- v39で本機能が実装されたため、あくまで参考として残します。
+- transform属性の上書き・更新は、v39時点では`addTransform`という関数が用意されており、こちらを使った方が安全です。
+- 下記は本体での実装例です。（プレイ画面での処理部分を抜粋）
+
+```javascript
+const changeReturn = (_rad, _axis) => {
+	g_workObj.frzReturnFlg = true;
+	let _transform = `rotate${_axis[0]}(${_rad}deg)`;
+	if (_axis[1] !== undefined) {
+		_transform += ` rotate${_axis[1]}(${_rad}deg)`;
+	}
+	if (document.getElementById(`mainSprite`) !== null) {
+		addTransform(`mainSprite`, `frzReturn`, _transform);
+
+		if (_rad < 360 && g_workObj.frzReturnFlg) {
+			setTimeout(() => changeReturn(_rad + 4, _axis), 20);
+		} else {
+			addTransform(`mainSprite`, `frzReturn`, ``);
+			g_workObj.frzReturnFlg = false;
+		}
+	}
+}
+```
 
 ## タイトル画面前の読み込み処理
 
