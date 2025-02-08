@@ -29,6 +29,10 @@ g_customJsObj.title.push(() => {
     // scoreTypeにより計算式を切り替える。デフォルトは"Type1"
     if (g_rootObj.scoreType === undefined) {
         g_rootObj.scoreType = `Type1`;
+    } else if (g_rootObj.scoreType === `Type3`) {
+        // Type3のときは判定強制変更（暫定）
+        g_judgObj.arrowJ = [1, 3, 5, 7, 7];
+        g_judgObj.frzJ = [1, 5, 7];
     }
 });
 ```
@@ -94,10 +98,6 @@ g_customJsObj.loading.push(() => {
         // スコア除数は総ノート数÷100
         // 計算結果が1未満になった場合は1とする
         g_headerObj.cutRate = (g_fullArrows > 100) ? g_fullArrows / 100 : 1.00;
-
-        // 判定強制変更（暫定）
-        g_judgObj.arrowJ = [1, 3, 5, 7, 7];
-        g_judgObj.frzJ = [1, 5, 7];
     }
 });
 ```
