@@ -33,7 +33,7 @@
 - [ステップゾーンや矢印全体を一時的に隠す](tips-0010-hide-objects) [:pencil:](tips-0010-hide-objects/_edit)
 - [スコアドラムロールの作成](tips-0023-score-drum-roll) [:pencil:](tips-0023-score-drum-roll/_edit)
 - [カスタム画面の作成](tips-0024-custom-window) [:pencil:](tips-0024-custom-window/_edit)
-- [フリーズアローヒット時に画面回転する設定を追加 (FreezeReturn)](tips-0025-freeze-return) [:pencil:](tips-0025-freeze-return/_edit)
+- [設定追加の実例](tips-0025-freeze-return) [:pencil:](tips-0025-freeze-return/_edit)
 
 ## その他
 - [タイトルや歌詞表示に半角コンマ(,)を使う](tips-0001-comma) [:pencil:](tips-0001-comma/_edit)
