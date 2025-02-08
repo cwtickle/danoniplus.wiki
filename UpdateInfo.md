@@ -19,10 +19,11 @@
 - カスタムキー定義にレーン別の割当階層と階層別のCSS Transition定義を追加
 - スクロール反転（scrollch_data）データを拡張し、別階層への追加に対応
 - transform管理用の変数を追加
+- Appearance用のフィルターを階層別に定義するよう変更
 
 ### 💡 Feature Updates
 
-- [**v39.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v39.1.0) / [**v39.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v39.0.0)
+- [**v39.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v39.2.0) / [**v39.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v39.1.0) / [**v39.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v39.0.0)
 
 ### 📔 Documentation
 
