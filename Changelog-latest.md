@@ -6,14 +6,14 @@
 [^ Back to Update Info](./UpdateInfo#-v39-changelog)
 
 | **v39** | [**v38 ->**](./Changelog-v38)  
-(**🔖 [3 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av39)** )
+(**🔖 [4 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av39)** )
 
 ## 🔃 Files changed (v39)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.2.0/danoni_main.js)      | **v39.2.0**  |
-| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.2.0/danoni_constants.js) | **v39.2.0**  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.3.0/danoni_main.js)      | **v39.3.0**  |
+| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.3.0/danoni_constants.js) | **v39.3.0**  |
 | /skin     | danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css                                                                            | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.0.0/skin_css.zip)          | [v39.0.0](./Changelog-latest#v3900-2025-02-01) |
 | /css      | danoni_main.css                                                                                                                                        | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.0.0/danoni_main.css)       | [v39.0.0](./Changelog-latest#v3900-2025-02-01) |
 
@@ -29,6 +29,18 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v39.3.0 ([2025-02-09](https://github.com/cwtickle/danoniplus/releases/tag/v39.3.0))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v39.3.0/total)](https://github.com/cwtickle/danoniplus/archive/v39.3.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v39.3.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v39.3.0...master#files_bucket)
+
+- ⭐ StepArea設定に 2Step を追加 ( PR [#1752](https://github.com/cwtickle/danoniplus/pull/1752) )
+- ⭐ StepArea設定の Mismatched, R-Mismatched についてスクロール方向がすべて同じとき、一部ステップを段違いにするよう変更 ( PR [#1752](https://github.com/cwtickle/danoniplus/pull/1752) )
+- 🛠️ X, Y座標の管理用関数を作成 ( PR [#1752](https://github.com/cwtickle/danoniplus/pull/1752), [#1753](https://github.com/cwtickle/danoniplus/pull/1753), [#1754](https://github.com/cwtickle/danoniplus/pull/1754) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v39.3.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v39.2.0...v39.3.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v39.3.0)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v39.3.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v39.3.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v39.3.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v39.3.0/js/lib/danoni_constants.js)
 
 ## v39.2.0 ([2025-02-08](https://github.com/cwtickle/danoniplus/releases/tag/v39.2.0))
 
