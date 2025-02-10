@@ -39,7 +39,7 @@
 - 🛠️ Shaking設定、プレイ画面の主要オブジェクトについてX, Y座標の管理関数を使うよう変更 ( PR [#1758](https://github.com/cwtickle/danoniplus/pull/1758) )
 - 🛠️ プレイ画面のPlayWindow, Effect処理をカスタムJSの前に変更 ( PR [#1759](https://github.com/cwtickle/danoniplus/pull/1759) )
 - 🛠️ AutoRetryを行う関数の引数を数字から設定名に変更 ( PR [#1759](https://github.com/cwtickle/danoniplus/pull/1759) )
-- 🐞 Shakingで座標位置を直接書き換えていることで、左端が0pxで無いときにDrunkが機能しない問題を修正 ( PR [#1758](https://github.com/cwtickle/danoniplus/pull/1758) ) <- :boom: [**v39.0.0**](./Changelog-latest#v3900-2025-02-01)
+- 🐞 **C)** Shakingで座標位置を直接書き換えていることで、左端が0pxで無いときにDrunkが機能しない問題を修正 ( PR [#1758](https://github.com/cwtickle/danoniplus/pull/1758) ) <- :boom: [**v39.0.0**](./Changelog-latest#v3900-2025-02-01)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v39.4.0)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v39.3.0...v39.4.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v39.4.0)
