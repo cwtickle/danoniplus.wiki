@@ -42,6 +42,8 @@ ver25.3.0より導入され、既存の関数もここで定義される形式�
 |loading|ロード画面|customLoadingInit||
 |progress|音源読込中の動作|customLoadingProgress|_event|
 |main|プレイ画面（初期）|customMainInit||
+|makeArrow|矢印生成時|-|_attrs, _arrowName, _name, _arrowCnt|
+|makeFrzArrow|フリーズアロー生成時|-|_attrs, _arrowName, _name, _arrowCnt|
 |dummyArrow|ダミー矢印判定時|customJudgeDummyArrow||
 |dummyFrz|ダミーフリーズアロー判定時|customJudgeDummyFrz||
 |judg_ii|判定時（イイ）|customJudgeIi|_difFrame|
@@ -75,6 +77,7 @@ ver25.3.0より導入され、既存の関数もここで定義される形式�
 
 |Version|変更内容|
 |----|----|
+|[v39.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v39.0.0)|・矢印／フリーズアロー生成時の割込み処理を追加<br>　(g_customJsObj.makeArrow, makeFrzArrow)|
 |[v31.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.7.0)|・フリーズアローヒット時の割込み処理を追加<br>　(g_customJsObj.judg_frzHit, judg_dummyFrzHit)|
 |[v26.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1)|・タイトル画面表示前にカスタム関数を挿入できるよう変更<br>　(g_customJsObj.preTitle)|
 |[v25.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.3.0)|・カスタム関数の定義見直し|
