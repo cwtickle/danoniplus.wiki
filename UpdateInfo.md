@@ -32,6 +32,7 @@
 - [ID一覧](./IdReferenceIndex)
 - [オブジェクト一覧](./ObjectReferenceIndex)
 - [スキンファイル仕様](./AboutSkin)
+- [カスタム関数の定義](./AboutCustomFunction)
 - [キー数仕様](./keys)
 - [スクロール反転 (scrollch_data)](./dos-e0007-scrollchData)
 - 譜面ヘッダー仕様 ( [settingUse](./dos-h0035-settingUse) )
