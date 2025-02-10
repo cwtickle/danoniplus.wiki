@@ -6,14 +6,14 @@
 [^ Back to Update Info](./UpdateInfo#-v39-changelog)
 
 | **v39** | [**v38 ->**](./Changelog-v38)  
-(**🔖 [4 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av39)** )
+(**🔖 [5 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av39)** )
 
 ## 🔃 Files changed (v39)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.3.0/danoni_main.js)      | **v39.3.0**  |
-| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.3.0/danoni_constants.js) | **v39.3.0**  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.4.0/danoni_main.js)      | **v39.4.0**  |
+| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.4.0/danoni_constants.js) | **v39.4.0**  |
 | /skin     | danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css                                                                            | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.0.0/skin_css.zip)          | [v39.0.0](./Changelog-latest#v3900-2025-02-01) |
 | /css      | danoni_main.css                                                                                                                                        | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.0.0/danoni_main.css)       | [v39.0.0](./Changelog-latest#v3900-2025-02-01) |
 
@@ -29,6 +29,21 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v39.4.0 ([2025-02-10](https://github.com/cwtickle/danoniplus/releases/tag/v39.4.0))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v39.4.0/total)](https://github.com/cwtickle/danoniplus/archive/v39.4.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v39.4.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v39.4.0...master#files_bucket)
+
+- 🛠️ X, Y座標の管理関数を分離 ( PR [#1756](https://github.com/cwtickle/danoniplus/pull/1756), [#1757](https://github.com/cwtickle/danoniplus/pull/1757) )
+- 🛠️ 設定分岐部分をObjectからMapに変更 ( PR [#1758](https://github.com/cwtickle/danoniplus/pull/1758) )
+- 🛠️ Shaking設定、プレイ画面の主要オブジェクトについてX, Y座標の管理関数を使うよう変更 ( PR [#1758](https://github.com/cwtickle/danoniplus/pull/1758) )
+- 🛠️ プレイ画面のPlayWindow, Effect処理をカスタムJSの前に変更 ( PR [#1759](https://github.com/cwtickle/danoniplus/pull/1759) )
+- 🛠️ AutoRetryを行う関数の引数を数字から設定名に変更 ( PR [#1759](https://github.com/cwtickle/danoniplus/pull/1759) )
+- 🐞 Shakingで座標位置を直接書き換えていることで、左端が0pxで無いときにDrunkが機能しない問題を修正 ( PR [#1758](https://github.com/cwtickle/danoniplus/pull/1758) ) <- :boom: [**v39.0.0**](./Changelog-latest#v3900-2025-02-01)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v39.4.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v39.3.0...v39.4.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v39.4.0)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v39.4.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v39.4.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v39.4.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v39.4.0/js/lib/danoni_constants.js)
 
 ## v39.3.0 ([2025-02-09](https://github.com/cwtickle/danoniplus/releases/tag/v39.3.0))
 
