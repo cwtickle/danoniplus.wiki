@@ -59,6 +59,29 @@ ver25.3.0より導入され、既存の関数もここで定義される形式�
 |result|結果画面（初期）|customResultInit||
 |resultEnterFrame|結果画面（フレーム毎）|customResultEnterFrame||
 
+### 判定時で使える引数
+
+|引数名|内容|
+|----|----|
+|_difFrame|ジャストのタイミングからのフレーム数（正負あり）|
+
+### g_customJsObj.difficulty (難易度選択時)で使える引数
+
+|引数名|内容|
+|----|----|
+|_initFlg|初期表示時に`true`が入るフラグ|
+|_canLoadDifInfoFlg|譜面初期情報ロード許可フラグ<br>初期化したくない場合は`false`を指定。|
+
+### g_customJsObj.makeArrow / makeFrzArrowで使える引数
+
+|引数名|内容|
+|----|----|
+|_attrs|矢印の属性。オブジェクト形式で以下のプロパティを持つ。<br>　pos: 矢印種類<br>　arrivalFrame: 到達フレーム数<br>　initY: 初期表示位置<br>　initBoostY: Motion有効時の初期表示位置加算<br>　motionFrame: アニメーション有効フレーム数|
+|_arrowName|作成した矢印のid名|
+|_name|矢印の種類。arrowかdummyArrowが入る。|
+|_arrowCnt|作成した矢印の連番|
+
+
 ## g_skinJsObj
 - スキンjsで定義した関数を格納しているオブジェクトです。  
 ver25.3.0より導入され、既存の関数もここで定義される形式に変わっています。　　
