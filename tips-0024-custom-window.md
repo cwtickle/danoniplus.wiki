@@ -1,4 +1,7 @@
+
 [^ Tips Indexに戻る](./tips-index)
+
+| < [スコアドラムロールの作成](./tips-0023-score-drum-roll) | **カスタム画面の作成** | [設定追加の実装例](./tips-0025-freeze-return) > |
 
 # カスタム画面の作成
 
@@ -186,3 +189,7 @@ g_customJsObj.result.push(() => {
 
 ## ページ作成者
 - ティックル
+
+[^ Tips Indexに戻る](./tips-index)
+
+| < [スコアドラムロールの作成](./tips-0023-score-drum-roll) | **カスタム画面の作成** | [設定追加の実装例](./tips-0025-freeze-return) > |
