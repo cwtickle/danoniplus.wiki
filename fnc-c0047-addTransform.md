@@ -3,7 +3,7 @@
 # addTransform
 ### 概要
 
-- id名、識別子別のtransformを追加・変更する関数。
+- id名、識別子別のtransformを追加・変更する関数。処理後はid名のtransform属性を再結合して反映します。
 - 異なる識別子間のtransformはそれぞれ維持されます。
 - 過去に使用済みの識別子を使った場合、その識別子の値のみが上書きされます。
 
@@ -48,14 +48,6 @@ addTransform(`mainSprite`, `frzReturn`, `rotate(15deg)`);
 
 ```
 
-
-### 更新履歴
-
-|Version|変更内容|
-|----|----|
-|[v39.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v39.1.0)|・初期実装|
-
-
 # addTempTransform
 ### 概要
 
@@ -69,7 +61,7 @@ addTransform(`mainSprite`, `frzReturn`, `rotate(15deg)`);
 |_id|string|*|オブジェクトラベルに設定されているid名|
 |_transform|string|*|CSSのtransform形式で指定。複数ある場合は半角スペースを入れる。|
 
-### 更新履歴
+## 更新履歴
 
 |Version|変更内容|
 |----|----|
