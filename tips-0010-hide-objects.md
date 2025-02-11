@@ -1,4 +1,8 @@
-[← Tips Indexに戻る](./tips-index)
+
+[^ Tips Indexに戻る](./tips-index)
+
+| < [画面の位置調整方法](./tips-0003-position-adjustment) | **ステップゾーンや矢印全体を一時的に隠す** | [スコアドラムロールの作成](./tips-0023-score-drum-roll) > |
+
 
 # ステップゾーンや矢印全体を一時的に隠す
 - 演出上、瞬間的にステップゾーンや矢印全体を隠したい場合があります。
@@ -76,3 +80,7 @@ function customMainEnterFrame2() {
 
 ## ページ作成者
 - ティックル
+
+[^ Tips Indexに戻る](./tips-index)
+
+| < [画面の位置調整方法](./tips-0003-position-adjustment) | **ステップゾーンや矢印全体を一時的に隠す** | [スコアドラムロールの作成](./tips-0023-score-drum-roll) > |
