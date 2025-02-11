@@ -1,6 +1,8 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/tips-0011-original-reverse) | Japanese** 
 
-[← Tips Indexに戻る](./tips-index)
+[^ Tips Indexに戻る](./tips-index)
+
+| < [キー変化作品の実装例](./tips-0009-key-types-change) | **カスタムキーで独自のReverseを設定** | [カスタムキーの省略形記法](./tips-0016-custom-key-abbreviation) > |
 
 # カスタムキーで独自のReverseを設定
 - 通常、Reverse設定はデフォルトのスクロール方向をそのまま反転しますが、  
@@ -30,3 +32,7 @@
 ## 関連ページ
 - [キー数定義](./keys)
 - [カスタムキーテンプレート](./tips-0004-extrakeys)
+
+[^ Tips Indexに戻る](./tips-index)
+
+| < [キー変化作品の実装例](./tips-0009-key-types-change) | **カスタムキーで独自のReverseを設定** | [カスタムキーの省略形記法](./tips-0016-custom-key-abbreviation) > |
