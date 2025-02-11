@@ -9,7 +9,7 @@
 
 #### 補足：g_transforms
 
-- 下記の例の場合、次の意味になります。
+- 下記の例の場合、次の意味になります。  
 ⇒ mainSprite.style.transform = `rotate(15deg) skew(10deg, 10deg) rotate(45deg)`;
 
 ```javascript
