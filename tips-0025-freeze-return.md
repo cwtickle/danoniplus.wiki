@@ -1,4 +1,7 @@
+
 [^ Tips Indexに戻る](./tips-index)
+
+| < [カスタム画面の作成](./tips-0024-custom-window) | **設定追加の実装例** || [タイトルや歌詞表示に半角コンマ(,)を使う](./tips-0001-comma) > |
 
 # 設定追加の実装例
 
@@ -188,3 +191,7 @@ g_customJsObj.result.push(() => {
 
 ## ページ作成者
 - ティックル
+
+[^ Tips Indexに戻る](./tips-index)
+
+| < [カスタム画面の作成](./tips-0024-custom-window) | **設定追加の実装例** || [タイトルや歌詞表示に半角コンマ(,)を使う](./tips-0001-comma) > |
