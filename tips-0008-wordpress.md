@@ -1,4 +1,8 @@
-[← Tips Indexに戻る](tips-index)
+
+[^ Tips Indexに戻る](./tips-index)
+
+| < [作品ページを任意の場所に配置](./tips-0007-works-folder) | **WordPressを使って作品を公開** || [カスタムJS事始め](./tips-0020-firststep-customjs) > |
+
 # WordPressを使って作品を公開
 - WordPress上のページに公開したい場合は、適用中のテーマにjsファイルの読み込み処理を追加します。
 - 適用中のテーマに設定を追加するため、テーマを変更した場合は再設定が必要です。
@@ -61,3 +65,7 @@ wp_enqueue_script('Main-Script','https://xxxx/danoni/js/danoni_main.js');
 
 ## 関連項目
 - [作品データのWeb公開方法](HowToFileUpload)
+
+[^ Tips Indexに戻る](./tips-index)
+
+| < [作品ページを任意の場所に配置](./tips-0007-works-folder) | **WordPressを使って作品を公開** || [カスタムJS事始め](./tips-0020-firststep-customjs) > |
