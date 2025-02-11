@@ -13,9 +13,11 @@
 - [カスタムキーで独自のReverseを設定](tips-0011-original-reverse) [:pencil:](tips-0011-original-reverse/_edit)
 - [カスタムキーの省略形記法](tips-0016-custom-key-abbreviation) [:pencil:](tips-0016-custom-key-abbreviation/_edit)
 
-## Webアップロード
+## ローカルプレイ・Webアップロード
 - [作品ページを任意の場所に配置](tips-0007-works-folder) [:pencil:](tips-0007-works-folder/_edit)
 - [WordPressを使って作品を公開](tips-0008-wordpress) [:pencil:](tips-0008-wordpress/_edit)
+- [複数バージョンのファイル切り替え](tips-0018-multiple-versions) [:pencil:](tips-0018-multiple-versions/_edit)
+- [ローカルでのプレイ方法(補足)](./HowToLocalPlay-Appendix) [:pencil:](./HowToLocalPlay-Appendix/_edit)
 
 ## カスタムJS共通
 ⇒ [カスタムjs(スキンjs)による処理割込み](./AboutCustomJs) / [カスタム関数の定義](./AboutCustomFunction) もご覧ください。
@@ -39,8 +41,6 @@
 - [タイトルや歌詞表示に半角コンマ(,)を使う](tips-0001-comma) [:pencil:](tips-0001-comma/_edit)
 - [ブックマークレット集](tips-0019-bookmarklet) [:pencil:](tips-0019-bookmarklet/_edit)
 - [プレイ画面外のテキスト入力を有効にする](tips-0017-external-input) [:pencil:](tips-0017-external-input/_edit)
-- [複数バージョンのファイル切り替え](tips-0018-multiple-versions) [:pencil:](tips-0018-multiple-versions/_edit)
-- [ローカルでのプレイ方法(補足)](./HowToLocalPlay-Appendix) [:pencil:](./HowToLocalPlay-Appendix/_edit)
 
 ## テンプレート
 - [Tipsテンプレート](tips-XXXX-template) [:pencil:](tips-XXXX-template/_edit)
