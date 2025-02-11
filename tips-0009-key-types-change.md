@@ -1,6 +1,9 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/tips-0009-key-types-change) | Japanese** 
 
-[← Tips Indexに戻る](tips-index)
+[^ Tips Indexに戻る](./tips-index)
+
+| < [既存キーのキーパターン上書き](./tips-0006-keypattern-update) | **キー変化作品の実装例** | [カスタムキーで独自のReverseを設定](./tips-0011-original-reverse) > |
+
 # キー変化作品の実装例
 - ver30より、キー変化作品がcustomJsを使わなくても作成できるようになりました。  
 ただ、実際に作る場合にカスタムキー定義などの前提知識が必要となるため、実際の例を元にtipsとしてまとめました。
@@ -157,3 +160,7 @@
 - [背景・マスクモーション (back_data, mask_data)](./dos-e0004-animationData)
 - [キー数変化](./dos-e0006-keychData)
 - [keyGroupOrder](./dos-h0092-keyGroupOrder) (◇) - キーコンフィグで設定可能な部分キーグループの設定
+
+[^ Tips Indexに戻る](./tips-index)
+
+| < [既存キーのキーパターン上書き](./tips-0006-keypattern-update) | **キー変化作品の実装例** | [カスタムキーで独自のReverseを設定](./tips-0011-original-reverse) > |
