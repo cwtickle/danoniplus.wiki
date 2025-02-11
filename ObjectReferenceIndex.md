@@ -248,9 +248,9 @@
 - [**addX** (_id, _typeId, _x, _overwrite)](./fnc-c0048-addXY) [:pencil:](./fnc-c0048-addXY/_edit)
 - [**addY** (_id, _typeId, _y, _overwrite)](./fnc-c0048-addXY) [:pencil:](./fnc-c0048-addXY/_edit)
 - [**addXY** (_id, _typeId, _x, _y, _overwrite)](./fnc-c0048-addXY) [:pencil:](./fnc-c0048-addXY/_edit)
-- delX (_id, _typeId)
-- delY (_id, _typeId)
-- delXY (_id, _typeId)
+- [delX (_id, _typeId)](./fnc-c0048-addXY) [:pencil:](./fnc-c0048-addXY/_edit)
+- [delY (_id, _typeId)](./fnc-c0048-addXY) [:pencil:](./fnc-c0048-addXY/_edit)
+- [delXY (_id, _typeId)](./fnc-c0048-addXY) [:pencil:](./fnc-c0048-addXY/_edit)
 
 #### その他の設定
 - [**copyTextToClipboard** (_textVal, _msg)](./fnc-c0028-copyTextToClipboard) [:pencil:](./fnc-c0028-copyTextToClipboard/_edit)
