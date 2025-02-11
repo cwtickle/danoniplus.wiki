@@ -1,6 +1,8 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/tips-0020-firststep-customjs) | Japanese**
 
-[← Tips Indexに戻る](./tips-index)
+[^ Tips Indexに戻る](./tips-index)
+
+| < [WordPressを使って作品を公開](./tips-0008-wordpress) || **カスタムJS事始め** | [オブジェクトの階層とラベル・ボタンの挿入](./tips-0021-object-layer) > |
 
 # カスタムJS事始め
 
@@ -173,3 +175,7 @@ g_customJsObj.mainEnterFrame.push(() => {
 
 ## ページ作成者
 - ティックル
+
+[^ Tips Indexに戻る](./tips-index)
+
+| < [WordPressを使って作品を公開](./tips-0008-wordpress) || **カスタムJS事始め** | [オブジェクトの階層とラベル・ボタンの挿入](./tips-0021-object-layer) > |
