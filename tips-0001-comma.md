@@ -1,4 +1,8 @@
-[← Tips Indexに戻る](tips-index)
+
+[^ Tips Indexに戻る](./tips-index)
+
+| < [設定追加の実装例](./tips-0025-freeze-return) || **タイトルや歌詞表示に半角コンマ(,)を使う** | [ブックマークレット集](./tips-0019-bookmarklet) > |
+
 # タイトルや歌詞表示に半角コンマ(,)を使う
 半角コンマは区切り文字として使用しているため、  
 通常はタイトルや歌詞表示に使うことができません。  
@@ -48,3 +52,7 @@
 - [譜面の作成概要](HowtoMake)
 - [歌詞表示 (word_data)](dos-e0003-wordData)
 - [譜面データにおける特殊文字の取り扱い](SpecialCharacters)
+
+[^ Tips Indexに戻る](./tips-index)
+
+| < [設定追加の実装例](./tips-0025-freeze-return) || **タイトルや歌詞表示に半角コンマ(,)を使う** | [ブックマークレット集](./tips-0019-bookmarklet) > |
