@@ -1,4 +1,8 @@
-[← Tips Indexに戻る](tips-index)
+
+[^ Tips Indexに戻る](./tips-index)
+
+| < [背景の表示方法](./tips-0002-background) | **画面の位置調整方法** | [ステップゾーンや矢印全体を一時的に隠す](./tips-0010-hide-objects) > |
+
 # 画面の位置調整方法
 - ステップゾーン、判定キャラクタ、歌詞表示位置(一部)を変更できます。  
 変更できるのはいずれもY座標のみです。
@@ -53,3 +57,7 @@
 - [playingX](dos-h0070-playingX) [:pencil:](dos-h0070-playingX/_edit) ゲーム表示エリアのX座標
 - [playingWidth](dos-h0071-playingWidth) [:pencil:](dos-h0071-playingWidth/_edit) ゲーム表示エリアの横幅
 - [customCreditWidth](dos-h0083-customCreditWidth) [:pencil:](dos-h0071-playingWidth/_edit) カスタムクレジットエリアの横幅
+
+[^ Tips Indexに戻る](./tips-index)
+
+| < [背景の表示方法](./tips-0002-background) | **画面の位置調整方法** | [ステップゾーンや矢印全体を一時的に隠す](./tips-0010-hide-objects) > |
