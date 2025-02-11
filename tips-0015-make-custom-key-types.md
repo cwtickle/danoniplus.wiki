@@ -1,6 +1,9 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/tips-0015-make-custom-key-types) | Japanese**
 
-[← Tips Indexに戻る](./tips-index)
+[^ Tips Indexに戻る](./tips-index)
+
+| < [カスタムキーテンプレート](./tips-0004-extrakeys) | **カスタムキーの作成方法** | [既存キーのキーパターン上書き](./tips-0006-keypattern-update) > |
+
 # カスタムキーの作成方法
 
 ## 作成方法
@@ -111,3 +114,7 @@
 - [キー数仕様](./keys)
 - [KeyCtrl属性で使用するキーコード](./KeyCtrlCodeList)
 - [共通設定ファイル仕様](./dos_setting) &gt; [カスタムキー定義](./dos-s0010-customKeys)
+
+[^ Tips Indexに戻る](./tips-index)
+
+| < [カスタムキーテンプレート](./tips-0004-extrakeys) | **カスタムキーの作成方法** | [既存キーのキーパターン上書き](./tips-0006-keypattern-update) > |
