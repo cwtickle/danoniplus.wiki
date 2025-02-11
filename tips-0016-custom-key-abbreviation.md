@@ -1,6 +1,9 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/tips-0016-custom-key-abbreviation) | Japanese**
 
-[← Tips Indexに戻る](./tips-index)
+[^ Tips Indexに戻る](./tips-index)
+
+| < [カスタムキーで独自のReverseを設定](./tips-0011-original-reverse) | **カスタムキーの省略形記法** || [作品ページを任意の場所に配置](./tips-0007-works-folder) > |
+
 # カスタムキーの省略形記法
 - カスタムキー定義では正確に定義すれば正しく反映されますが、何度も同じ定義を書かなくて済むように省略形記法があります。
 
@@ -244,3 +247,7 @@
 ## 関連項目
 - [キー数仕様](./keys)
 - [カスタムキーの作成方法](./tips-0015-make-custom-key-types)
+
+[^ Tips Indexに戻る](./tips-index)
+
+| < [カスタムキーで独自のReverseを設定](./tips-0011-original-reverse) | **カスタムキーの省略形記法** || [作品ページを任意の場所に配置](./tips-0007-works-folder) > |
