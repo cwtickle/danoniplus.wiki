@@ -1,4 +1,7 @@
-[← Tips Indexに戻る](./tips-index)
+
+[^ Tips Indexに戻る](./tips-index)
+
+| < [ブックマークレット集](./tips-0019-bookmarklet) | **プレイ画面外のテキスト入力を有効にする** | [複数バージョンのファイル切り替え](./tips-0018-multiple-versions) > |
 
 # プレイ画面外のテキスト入力を有効にする
 - Dancing☆Onigiri (CW Edition)の画面では、プレイ中に想定しない動作が発生することを防ぐため、  
@@ -45,3 +48,7 @@ const dfCxt = evt => true;
 
 ## ページ作成者
 - ティックル
+
+[^ Tips Indexに戻る](./tips-index)
+
+| < [ブックマークレット集](./tips-0019-bookmarklet) | **プレイ画面外のテキスト入力を有効にする** | [複数バージョンのファイル切り替え](./tips-0018-multiple-versions) > |
