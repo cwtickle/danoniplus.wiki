@@ -30,7 +30,7 @@
 - [ゲーム画面の説明（拡張設定）](./AboutGameSystem-ex)
 - [ゲーム内で使用できるショートカット](./Shortcut)
 - [ID一覧](./IdReferenceIndex)
-- [オブジェクト一覧](./ObjectReferenceIndex)
+- [オブジェクト一覧](./ObjectReferenceIndex) ( [addTransform / addTempTransform](./fnc-c0047-addTransform) / [addXY / addX / addY / delXY / delX / delY](./fnc-c0048-addXY) )
 - [スキンファイル仕様](./AboutSkin)
 - [カスタム関数の定義](./AboutCustomFunction)
 - [キー数仕様](./keys)
