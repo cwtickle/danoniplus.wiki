@@ -2,7 +2,7 @@
 
 [^ Tips Indexに戻る](./tips-index)
 
-| < [WordPressを使って作品を公開](./tips-0008-wordpress) || **カスタムJS事始め** | [オブジェクトの階層とラベル・ボタンの挿入](./tips-0021-object-layer) > |
+| < [ローカルでのプレイ方法(補足)](./HowToLocalPlay-Appendix) || **カスタムJS事始め** | [オブジェクトの階層とラベル・ボタンの挿入](./tips-0021-object-layer) > |
 
 # カスタムJS事始め
 
@@ -178,4 +178,4 @@ g_customJsObj.mainEnterFrame.push(() => {
 
 [^ Tips Indexに戻る](./tips-index)
 
-| < [WordPressを使って作品を公開](./tips-0008-wordpress) || **カスタムJS事始め** | [オブジェクトの階層とラベル・ボタンの挿入](./tips-0021-object-layer) > |
+| < [ローカルでのプレイ方法(補足)](./HowToLocalPlay-Appendix) || **カスタムJS事始め** | [オブジェクトの階層とラベル・ボタンの挿入](./tips-0021-object-layer) > |
