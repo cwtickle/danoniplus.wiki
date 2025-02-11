@@ -125,24 +125,24 @@
       - flowResultTimeline ()
 
 ## 画面定義関数（補助）
-- [**loadChartFile** (_scoreId)](./fnc-c0011-loadChartFile) [:pencil:](./fnc-c0011-loadChartFile/edit)
+- [**loadChartFile** (_scoreId)](./fnc-c0011-loadChartFile) [:pencil:](./fnc-c0011-loadChartFile/_edit)
 - [resetColorSetting (_scoreId)](./fnc-c0011-loadChartFile#resetcolorsetting--resetgaugesetting)
 - [resetGaugeSetting (_scoreId)](./fnc-c0011-loadChartFile#resetcolorsetting--resetgaugesetting)
 - copySetColor(_baseObj, _scoreId)
-- [makeWarningWindow (_text, { resetFlg, backBtnUse })](./fnc-c0013-makeWarningWindow) [:pencil:](./fnc-c0013-makeWarningWindow/edit)
-- [makeInfoWindow (_text, _animationName, { _backColor, _x, _y }](./fnc-c0012-makeInfoWindow) [:pencil:](./fnc-c0012-makeInfoWindow/edit)
+- [makeWarningWindow (_text, { resetFlg, backBtnUse })](./fnc-c0013-makeWarningWindow) [:pencil:](./fnc-c0013-makeWarningWindow/_edit)
+- [makeInfoWindow (_text, _animationName, { _backColor, _x, _y }](./fnc-c0012-makeInfoWindow) [:pencil:](./fnc-c0012-makeInfoWindow/_edit)
   - setWindowStyle (_text, _bkColor, _textColor, _align, { _x, _y }
-- [**setShortcutEvent** (_displayName, _func, { displayFlg, dfEvtFlg })](./fnc-c0035-setShortcutEvent) [:pencil:](./fnc-c0035-setShortcutEvent/edit)
-  - [createScTextCommon (_displayName)](./fnc-c0034-createScTextCommon) [:pencil:](./fnc-c0034-createScTextCommon/edit)
-    - [**createScText** (_obj, _settingLabel, { displayName, dfLabel, targetLabel, x })](./fnc-c0008-createScText) [:pencil:](./fnc-c0008-createScText/edit)
-  - [**commonKeyDown** (_evt, _displayName, _func, _dfEvtFlg)](./fnc-c0007-commonKeyDown) [:pencil:](./fnc-c0007-commonKeyDown/edit)
+- [**setShortcutEvent** (_displayName, _func, { displayFlg, dfEvtFlg })](./fnc-c0035-setShortcutEvent) [:pencil:](./fnc-c0035-setShortcutEvent/_edit)
+  - [createScTextCommon (_displayName)](./fnc-c0034-createScTextCommon) [:pencil:](./fnc-c0034-createScTextCommon/_edit)
+    - [**createScText** (_obj, _settingLabel, { displayName, dfLabel, targetLabel, x })](./fnc-c0008-createScText) [:pencil:](./fnc-c0008-createScText/_edit)
+  - [**commonKeyDown** (_evt, _displayName, _func, _dfEvtFlg)](./fnc-c0007-commonKeyDown) [:pencil:](./fnc-c0007-commonKeyDown/_edit)
   - **commonKeyUp** (_evt)
 
 ## 主要関数
 ### 汎用
 #### 要素・属性
-- [**$id** (_id)](./fnc-c0014-id) [:pencil:](./fnc-c0014-id/edit)
-- [**multiAppend** (_baseObj, ...rest)](./fnc-c0042-multiAppend) [:pencil:](./fnc-c0042-multiAppend/edit)
+- [**$id** (_id)](./fnc-c0014-id) [:pencil:](./fnc-c0014-id/_edit)
+- [**multiAppend** (_baseObj, ...rest)](./fnc-c0042-multiAppend) [:pencil:](./fnc-c0042-multiAppend/_edit)
 - setAttrs (_baseObj, { ...rest })
 - getNumAttr (_baseObj, _attrkey)
 - convertStrToVal (_str)
@@ -152,20 +152,20 @@
 - isLocalMusicFile (_scoreId)
 
 #### 値や配列のチェック・変換
-- [**hasVal** (_data, ...strs)](./fnc-c0017-hasVal) [:pencil:](./fnc-c0017-hasVal/edit)
+- [**hasVal** (_data, ...strs)](./fnc-c0017-hasVal) [:pencil:](./fnc-c0017-hasVal/_edit)
 - **hasValN (_data, ...strs)**
-- [**setVal** (_checkStr, _default, _type)](./fnc-c0001-setVal) [:pencil:](./fnc-c0001-setVal/edit)
+- [**setVal** (_checkStr, _default, _type)](./fnc-c0001-setVal) [:pencil:](./fnc-c0001-setVal/_edit)
 - boolToSwitch (_condition)
 - wUnit (_val, _unitName)
 - setBoolval (_val, _defaultVal)
 - setIntVal (_val, _defaultVal)
-- [toCapitalize (_str)](./fnc-c0015-toCapitalize) [:pencil:](./fnc-c0015-toCapitalize/edit)
-- [roundZero (_num, _init = 0)](./fnc-c0016-roundZero) [:pencil:](./fnc-c0016-roundZero/edit)
+- [toCapitalize (_str)](./fnc-c0015-toCapitalize) [:pencil:](./fnc-c0015-toCapitalize/_edit)
+- [roundZero (_num, _init = 0)](./fnc-c0016-roundZero) [:pencil:](./fnc-c0016-roundZero/_edit)
 - hasValInArray (_val, _array, _pos)
 - addValtoArray (_arr, _target)
 - hasArrayList (_data, _length)
-- [**splitLF** (_str)](./fnc-c0045-splitLF) [:pencil:](./fnc-c0045-splitLF/edit)
-- [**splitLF2** (_str, _delim)](./fnc-c0045-splitLF#splitlf2) [:pencil:](./fnc-c0045-splitLF/edit)
+- [**splitLF** (_str)](./fnc-c0045-splitLF) [:pencil:](./fnc-c0045-splitLF/_edit)
+- [**splitLF2** (_str, _delim)](./fnc-c0045-splitLF#splitlf2) [:pencil:](./fnc-c0045-splitLF/_edit)
 - splitComma (_str)
 - makeDedupliArray (_array1, ..._arrays)
 - **copyArray2d** (_array2d)
@@ -173,13 +173,13 @@
 - fillArray (_length, _val)
 - makeBaseArray (_array, _minLength, _defaultVal)
 - getMaxValIdxs (_array, _num)
-- [**listMatching** (_str, _list, { prefix, suffix })](./fnc-c0006-listMatching) [:pencil:](./fnc-c0006-listMatching/edit)
-- [**fuzzyListMatching** (_str, _headerList, _footerList)](./fnc-c0039-fuzzyListMatching) [:pencil:](./fnc-c0039-fuzzyMatching/edit)
-- [**replaceStr (_str, _pairs)**](./fnc-c0046-replaceStr) [:pencil:](./fnc-c0046-replaceStr/edit)
-- [**escapeHtml** (_str, _escapeList)](./fnc-c0032-escapeHtml) [:pencil:](./fnc-c0032-escapeHtml/edit)
-- [**escapeHtmlForEnabledTag** (_str)](./fnc-c0032-escapeHtml) [:pencil:](./fnc-c0032-escapeHtml/edit)
+- [**listMatching** (_str, _list, { prefix, suffix })](./fnc-c0006-listMatching) [:pencil:](./fnc-c0006-listMatching/_edit)
+- [**fuzzyListMatching** (_str, _headerList, _footerList)](./fnc-c0039-fuzzyListMatching) [:pencil:](./fnc-c0039-fuzzyMatching/_edit)
+- [**replaceStr (_str, _pairs)**](./fnc-c0046-replaceStr) [:pencil:](./fnc-c0046-replaceStr/_edit)
+- [**escapeHtml** (_str, _escapeList)](./fnc-c0032-escapeHtml) [:pencil:](./fnc-c0032-escapeHtml/_edit)
+- [**escapeHtmlForEnabledTag** (_str)](./fnc-c0032-escapeHtml) [:pencil:](./fnc-c0032-escapeHtml/_edit)
 - unEscapeEmoji (_str)
-- [**unEscapeHtml** (_str)](./fnc-c0033-unEscapeHtml) [:pencil:](./fnc-c0033-unEscapeHtml/edit)
+- [**unEscapeHtml** (_str)](./fnc-c0033-unEscapeHtml) [:pencil:](./fnc-c0033-unEscapeHtml/_edit)
 - escapeHtmlForArray (_array)
 - **nextPos** (_basePos, _num, _length)
 
@@ -188,51 +188,51 @@
 - blockCode (_setKey)
 
 #### ファイル・リンク制御
-- [**openLink** (_url)](./fnc-c0018-openLink) [:pencil:](./fnc-c0018-openLink/edit)
-- [preloadFile (_as, _href, _type, _crossOrigin)](./fnc-c0019-preloadFile) [:pencil:](./fnc-c0019-preloadFile/edit)
-- [**loadScript2** (_url, _requiredFlg, _charset)](./fnc-c0010-loadScript) [:pencil:](./fnc-c0010-loadScript/edit)
-- [importCssFile2 (_href)](./fnc-c0020-importCssFile) [:pencil:](./fnc-c0020-importCssFile/edit)
-- [**getFilePath** (_fileName, _directory)](./fnc-c0037-getFilePath) [:pencil:](./fnc-c0037-getFilePath/edit)
+- [**openLink** (_url)](./fnc-c0018-openLink) [:pencil:](./fnc-c0018-openLink/_edit)
+- [preloadFile (_as, _href, _type, _crossOrigin)](./fnc-c0019-preloadFile) [:pencil:](./fnc-c0019-preloadFile/_edit)
+- [**loadScript2** (_url, _requiredFlg, _charset)](./fnc-c0010-loadScript) [:pencil:](./fnc-c0010-loadScript/_edit)
+- [importCssFile2 (_href)](./fnc-c0020-importCssFile) [:pencil:](./fnc-c0020-importCssFile/_edit)
+- [**getFilePath** (_fileName, _directory)](./fnc-c0037-getFilePath) [:pencil:](./fnc-c0037-getFilePath/_edit)
 - preloadImgFile (_imgPath, { directory = ``, syncBackPath = true }
 - getImageUrlPath (_str)
 - reviseCssText (_str)
 
 #### 色・グラデーション設定
-- [**checkLightOrDark** (_colorStr)](./fnc-c0041-checkLightOrDark) [:pencil:](./fnc-c0041-checkLightOrDark/edit)
-- [colorToHex (_color)](./fnc-c0027-colorToHex) [:pencil:](./fnc-c0027-colorToHex/edit)
-    - [colorNameToCode (_color)](./fnc-c0040-colorNameToCode) [:pencil:](./fnc-c0040-colorNameToCode/edit)
+- [**checkLightOrDark** (_colorStr)](./fnc-c0041-checkLightOrDark) [:pencil:](./fnc-c0041-checkLightOrDark/_edit)
+- [colorToHex (_color)](./fnc-c0027-colorToHex) [:pencil:](./fnc-c0027-colorToHex/_edit)
+    - [colorNameToCode (_color)](./fnc-c0040-colorNameToCode) [:pencil:](./fnc-c0040-colorNameToCode/_edit)
     - byteToHex (_num)
 - isColorCd (_str)
 - hasAnglePointInfo (_str)
 - colorCdPadding (_useFlg, _colorStr)
-- [**makeColorGradation** (_colorStr, { _defaultColorgrd, _colorCdPaddingUse, _objType, _shadowFlg })](./fnc-c0036-makeColorGradation) [:pencil:](./fnc-c0036-makeColorGradation/edit)
+- [**makeColorGradation** (_colorStr, { _defaultColorgrd, _colorCdPaddingUse, _objType, _shadowFlg })](./fnc-c0036-makeColorGradation) [:pencil:](./fnc-c0036-makeColorGradation/_edit)
 
 #### フォント設定
-- [getBasicFont (_priorityFont)](./fnc-c0029-getBasicFont) [:pencil:](./fnc-c0029-getBasicFont/edit)
-- [**getFontSize** (_str, _maxWidth, _font, _maxFontsize)](./fnc-c0009-getFontSize) [:pencil:](./fnc-c0009-getFontSize/edit)
+- [getBasicFont (_priorityFont)](./fnc-c0029-getBasicFont) [:pencil:](./fnc-c0029-getBasicFont/_edit)
+- [**getFontSize** (_str, _maxWidth, _font, _maxFontsize)](./fnc-c0009-getFontSize) [:pencil:](./fnc-c0009-getFontSize/_edit)
     - getStrWidth (_str, _fontsize, _font)
 
 #### ラベル・ボタン・オブジェクトの作成
 - createDiv (_id, _x, _y, _width, _height, _classes)
 - setUserSelect (_style, _value)
-- [**createDivCss2Label** (_id, {x, y, w, h, siz, align, ...rest}, ..._classes)](./fnc-c0002-createDivCss2Label) [:pencil:](./fnc-c0002-createDivCss2Label/edit)
+- [**createDivCss2Label** (_id, {x, y, w, h, siz, align, ...rest}, ..._classes)](./fnc-c0002-createDivCss2Label) [:pencil:](./fnc-c0002-createDivCss2Label/_edit)
 - createDescDiv (_id, _str, { altId = _id, siz = g_limitObj.mainSiz })
 - createImg (_id, _imgPath, _x, _y, _width, _height)
-- [**createColorObject2** (_id, {x, y, w, h, rotate, styleName, ...rest}, ..._classes)](./fnc-c0003-createColorObject2) [:pencil:](./fnc-c0003-createColorObject2/edit)
-- [**createEmptySprite** (_parentObj, _newObjId, {x, y, w, h, title, ...rest}, ..._classes)](./fnc-c0043-createEmptySprite) [:pencil:](./fnc-c0043-createEmptySprite/edit)
+- [**createColorObject2** (_id, {x, y, w, h, rotate, styleName, ...rest}, ..._classes)](./fnc-c0003-createColorObject2) [:pencil:](./fnc-c0003-createColorObject2/_edit)
+- [**createEmptySprite** (_parentObj, _newObjId, {x, y, w, h, title, ...rest}, ..._classes)](./fnc-c0043-createEmptySprite) [:pencil:](./fnc-c0043-createEmptySprite/_edit)
 - createMultipleSprite(_baseName, _num)
-- [**deleteChildspriteAll** (_parentObjName)](./fnc-c0022-deleteChildspriteAll) [:pencil:](./fnc-c0022-deleteChildspriteAll/edit)
+- [**deleteChildspriteAll** (_parentObjName)](./fnc-c0022-deleteChildspriteAll) [:pencil:](./fnc-c0022-deleteChildspriteAll/_edit)
 - deleteDiv (_parentId, _idName)
-- [**createCss2Button** (_id, _text, _func, {x, y, w, h, siz, align, title, groupName, initDisabledFlg, resetFunc, cxtFunc, ...rest}, ..._classes)](./fnc-c0004-createCss2Button) [:pencil:](./fnc-c0004-createCss2Button/edit)
-- [**changeStyle** (_id, {x, y, w, h, siz, align, title, ...rest})](./fnc-c0005-changeStyle) [:pencil:](./fnc-c0005-changeStyle/edit)
+- [**createCss2Button** (_id, _text, _func, {x, y, w, h, siz, align, title, groupName, initDisabledFlg, resetFunc, cxtFunc, ...rest}, ..._classes)](./fnc-c0004-createCss2Button) [:pencil:](./fnc-c0004-createCss2Button/_edit)
+- [**changeStyle** (_id, {x, y, w, h, siz, align, title, ...rest})](./fnc-c0005-changeStyle) [:pencil:](./fnc-c0005-changeStyle/_edit)
 - getTitleDivLabel (_id, _titlename, _x, _y)
 - makeBgCanvas (_ctx, { w = g_sWidth, h = g_sHeight })
-- [**clearWindow** (_redrawFlg, _customDisplayName)](./fnc-c0021-clearWindow) [:pencil:](./fnc-c0021-clearWindow/edit)
+- [**clearWindow** (_redrawFlg, _customDisplayName)](./fnc-c0021-clearWindow) [:pencil:](./fnc-c0021-clearWindow/_edit)
   - resetKeyControl ()
   - resetTransform ()
   - resetXY ()
-  - [drawDefaultBackImage (_key)](./fnc-c0024-drawDefaultBackImage) [:pencil:](./fnc-c0024-drawDefaultBackImage/edit)　※clearWindowへ統合済
-- [checkDuplicatedObjects (_obj)](./fnc-c0038-checkDuplicatedObjects) [:pencil:](./fnc-c0038-checkDuplicatedObjects/edit)
+  - [drawDefaultBackImage (_key)](./fnc-c0024-drawDefaultBackImage) [:pencil:](./fnc-c0024-drawDefaultBackImage/_edit)　※clearWindowへ統合済
+- [checkDuplicatedObjects (_obj)](./fnc-c0038-checkDuplicatedObjects) [:pencil:](./fnc-c0038-checkDuplicatedObjects/_edit)
 
 #### CSSの初期設定
 - getCssCustomProperty (_prop, _propData)
@@ -240,8 +240,8 @@
 
 #### 属性管理
 - g_transforms
-- **addTransform** (_id, _transformId, _transform)
-- addTempTransform (_id, _transform)
+- [**addTransform** (_id, _transformId, _transform)](./fnc-c0047-addTransform) [:pencil:](./fnc-c0047-addTransform/_edit)
+- [addTempTransform (_id, _transform)](./fnc-c0047-addTransform) [:pencil:](./fnc-c0047-addTransform/_edit)
 - getTransform (_id, _transformId)
 - g_posXs
 - g_posYs
@@ -253,12 +253,12 @@
 - delXY (_id, _typeId)
 
 #### その他の設定
-- [**copyTextToClipboard** (_textVal, _msg)](./fnc-c0028-copyTextToClipboard) [:pencil:](./fnc-c0028-copyTextToClipboard/edit)
-- [**getQueryParamVal** (_name)](./fnc-c0025-getQueryParamVal) [:pencil:](./fnc-c0025-getQueryParamVal/edit)
-- [transFrameToTimer (_frame)](./fnc-c0030-transFrameToTimer) [:pencil:](./fnc-c0030-transFrameToTimer/edit)
-- [transTimerToFrame (_str)](./fnc-c0031-transTimerToFrame) [:pencil:](./fnc-c0031-transTimerToFrame/edit)
-- [**checkImage** (_str)](./fnc-c0026-checkImage) [:pencil:](./fnc-c0026-checkImage/edit)
-- [**keyIsDown** (_keyCode)](./fnc-c0023-keyIsDown) [:pencil:](./fnc-c0023-keyIsDown/edit)
+- [**copyTextToClipboard** (_textVal, _msg)](./fnc-c0028-copyTextToClipboard) [:pencil:](./fnc-c0028-copyTextToClipboard/_edit)
+- [**getQueryParamVal** (_name)](./fnc-c0025-getQueryParamVal) [:pencil:](./fnc-c0025-getQueryParamVal/_edit)
+- [transFrameToTimer (_frame)](./fnc-c0030-transFrameToTimer) [:pencil:](./fnc-c0030-transFrameToTimer/_edit)
+- [transTimerToFrame (_str)](./fnc-c0031-transTimerToFrame) [:pencil:](./fnc-c0031-transTimerToFrame/_edit)
+- [**checkImage** (_str)](./fnc-c0026-checkImage) [:pencil:](./fnc-c0026-checkImage/_edit)
+- [**keyIsDown** (_keyCode)](./fnc-c0023-keyIsDown) [:pencil:](./fnc-c0023-keyIsDown/_edit)
 - keyIsShift ()
 
 ### 共通（汎用的で無いもの）
@@ -301,6 +301,7 @@
   - existParam (_data, _paramName)
   - toString (_str)
   - toFloat (_num)
+  - toInt (_num)
   - toKeyCtrlArray (_str)
   - toSplitArrayStr (_str)
   - toOriginalArray (_val, _func)
