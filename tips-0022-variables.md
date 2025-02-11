@@ -1,6 +1,8 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/tips-0022-variables) | Japanese**
 
-[← Tips Indexに戻る](./tips-index)
+[^ Tips Indexに戻る](./tips-index)
+
+| < [オブジェクトの階層とラベル・ボタンの挿入](./tips-0021-object-layer) | **利便性の高い変数群** | [ボタン処理の拡張・上書き](./tips-0005-button-expansion) > |
 
 # 利便性の高い変数群
 
@@ -60,3 +62,7 @@
 - [playingX / playingY](dos-h0070-playingX) ([🔧](dos-s0007-viewControl#ゲーム表示エリアのx-y座標-g_presetobjplayingx-g_presetobjplayingy)) ゲーム表示エリアのX, Y座標
 - [playingWidth / playingHeight](dos-h0071-playingWidth) ([🔧](dos-s0007-viewControl#ゲーム表示エリアの横幅高さ-g_presetobjplayingwidth-g_presetobjplayingheight)) ゲーム表示エリアの横幅、高さ
 - [scArea](./dos-h0096-scArea) ([🔧](./dos-s0007-viewControl#ショートカットキーエリアの横幅拡張設定-g_presetobjscareawidth)[🔧](./dos-s0007-viewControl#プレイ画面の表示レイアウト-g_presetobjplayinglayout)) ショートカットキー表示の横幅拡張設定
+
+[^ Tips Indexに戻る](./tips-index)
+
+| < [オブジェクトの階層とラベル・ボタンの挿入](./tips-0021-object-layer) | **利便性の高い変数群** | [ボタン処理の拡張・上書き](./tips-0005-button-expansion) > |
