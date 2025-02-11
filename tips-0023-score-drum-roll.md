@@ -1,4 +1,8 @@
-[← Tips Indexに戻る](./tips-index)
+
+[^ Tips Indexに戻る](./tips-index)
+
+| < [ステップゾーンや矢印全体を一時的に隠す](./tips-0010-hide-objects) | **スコアドラムロールの作成** | [カスタム画面の作成](./tips-0024-custom-window) > |
+
 
 # スコアドラムロールの作成
 
@@ -261,3 +265,7 @@ g_customJsObj.result.push(() => {
 
 ## ページ作成者
 - ティックル
+
+[^ Tips Indexに戻る](./tips-index)
+
+| < [ステップゾーンや矢印全体を一時的に隠す](./tips-0010-hide-objects) | **スコアドラムロールの作成** | [カスタム画面の作成](./tips-0024-custom-window) > |
