@@ -1,4 +1,12 @@
+
+[^ Tips Indexに戻る](./tips-index)
+
+| < [複数バージョンのファイル切り替え](./tips-0018-multiple-versions) | **ローカルでのプレイ方法(補足)** ||
+
 # ローカルでのプレイ方法(補足)
+
+- [ローカルでのプレイ方法](./HowToLocalPlay)もご覧ください。
+
 ## 1. Xampp(Apache)のDocumentRootを変えずに設定する方法 (Windows)
 - シンボリックリンクを使用します。  
 ダンおにフォルダーが`C:\danoniplus`の場合、コマンドプロンプト もしくは PowerShell(管理者)にて下記のように指定します。
@@ -61,3 +69,7 @@ Xamppを開き、Config -> httpd.conf をクリックします。
 - Xamppに戻り、Apacheを開始してください。  
 なおListenの数字を10000に変えた場合、アクセス先は`http://localhost:10000/`となります。  
 (Listenの数字を変わると、この10000の部分を変える必要があります)
+
+[^ Tips Indexに戻る](./tips-index)
+
+| < [複数バージョンのファイル切り替え](./tips-0018-multiple-versions) | **ローカルでのプレイ方法(補足)** ||
