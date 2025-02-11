@@ -1,6 +1,8 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/tips-0021-object-layer) | Japanese**
 
-[← Tips Indexに戻る](./tips-index)
+[^ Tips Indexに戻る](./tips-index)
+
+| < [カスタムJS事始め](./tips-0020-firststep-customjs) | **オブジェクトの階層とラベル・ボタンの挿入** | [利便性の高い変数群](./tips-0022-variables) > |
 
 # オブジェクトの階層とラベル・ボタンの挿入
 
@@ -44,3 +46,7 @@
 
 ## ページ作成者
 - ティックル
+
+[^ Tips Indexに戻る](./tips-index)
+
+| < [カスタムJS事始め](./tips-0020-firststep-customjs) | **オブジェクトの階層とラベル・ボタンの挿入** | [利便性の高い変数群](./tips-0022-variables) > |
