@@ -1,4 +1,8 @@
-[← Tips Indexに戻る](./tips-index)
+
+[^ Tips Indexに戻る](./tips-index)
+
+| < [ボタン処理の拡張・上書き](./tips-0005-button-expansion) | **ボタン処理のコピー** | [イベントリスナーの追加・削除](./tips-0012-event-listener) > |
+
 # ボタン処理のコピー
 - ver32.1.0より、ボタン処理を別のdiv要素にコピーすることができるようになりました。
 
@@ -61,3 +65,7 @@ g_btnFunc.cxt.newId2;    // newId2の右クリック時処理
 ## 関連項目
 - [ボタン処理の拡張・上書き](./tips-0005-button-expansion)
 - [createCss2Button](./fnc-c0004-createCss2Button)
+
+[^ Tips Indexに戻る](./tips-index)
+
+| < [ボタン処理の拡張・上書き](./tips-0005-button-expansion) | **ボタン処理のコピー** | [イベントリスナーの追加・削除](./tips-0012-event-listener) > |
