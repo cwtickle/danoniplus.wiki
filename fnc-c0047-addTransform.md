@@ -13,10 +13,10 @@
 ⇒ mainSprite.style.transform = `rotate(15deg) skew(10deg, 10deg) rotate(45deg)`;
 
 ```javascript
-g_transforms['mainSprite'] = {
-    playWindow: `rotate(15deg) skew(10deg, 10deg)`,
-    frzReturn: `rotate(45deg)`,
-};
+g_transforms['mainSprite'] = new Map([
+    ['playWindow', `rotate(15deg) skew(10deg, 10deg)`],
+    ['frzReturn', `rotate(45deg)`],
+]);
 ```
 
 ### 引数（括弧内はデフォルト値）
