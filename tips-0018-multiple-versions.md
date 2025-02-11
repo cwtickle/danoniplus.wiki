@@ -1,4 +1,7 @@
-[← Tips Indexに戻る](./tips-index)
+
+[^ Tips Indexに戻る](./tips-index)
+
+| < [プレイ画面外のテキスト入力を有効にする](./tips-0017-external-input) | **複数バージョンのファイル切り替え** | [ローカルでのプレイ方法(補足)](./HowToLocalPlay-Appendix) > |
 
 # 複数バージョンのファイル切り替え
 - customjsを多用している場合、バージョンが上がると動かず、元に戻したいときがあります。 
@@ -55,3 +58,7 @@ RewriteRule ../img/(.*)$ ../old/v37.3.1/img/$1 [L]
 
 ## ページ作成者
 - ティックル
+
+[^ Tips Indexに戻る](./tips-index)
+
+| < [プレイ画面外のテキスト入力を有効にする](./tips-0017-external-input) | **複数バージョンのファイル切り替え** | [ローカルでのプレイ方法(補足)](./HowToLocalPlay-Appendix) > |
