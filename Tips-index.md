@@ -39,7 +39,8 @@
 - [タイトルや歌詞表示に半角コンマ(,)を使う](tips-0001-comma) [:pencil:](tips-0001-comma/_edit)
 - [ブックマークレット集](tips-0019-bookmarklet) [:pencil:](tips-0019-bookmarklet/_edit)
 - [プレイ画面外のテキスト入力を有効にする](tips-0017-external-input) [:pencil:](tips-0017-external-input/_edit)
-- [複数バージョンのファイル切り替え](tips-0018-multiple-versions) [:pencil:](tips-0018-multiple-versions)
+- [複数バージョンのファイル切り替え](tips-0018-multiple-versions) [:pencil:](tips-0018-multiple-versions/_edit)
+- [ローカルでのプレイ方法(補足)](./HowToLocalPlay-Appendix) [:pencil:](./HowToLocalPlay-Appendix/_edit)
 
 ## テンプレート
 - [Tipsテンプレート](tips-XXXX-template) [:pencil:](tips-XXXX-template/_edit)
