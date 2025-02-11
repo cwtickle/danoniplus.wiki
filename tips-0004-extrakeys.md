@@ -1,6 +1,9 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/tips-0004-extraKeys) | Japanese** 
 
-[← Tips Indexに戻る](./tips-index)
+[^ Tips Indexに戻る](./tips-index)
+
+|| **カスタムキーテンプレート** | [カスタムキーの作成方法](./tips-0015-make-custom-key-types) > |
+
 # カスタムキーテンプレート
 - カスタムキー定義については [キーの仕様について](./keys) もご覧ください。
 - Dancing☆Onigiriエディター (CW Edition対応)における定義方法については[こちらのページ](https://github.com/superkuppabros/danoni-editor/wiki/%E9%9D%9E%E6%A8%99%E6%BA%96%E3%82%AD%E3%83%BC%E3%81%AE%E3%82%A8%E3%83%87%E3%82%A3%E3%82%BF%E5%AE%9A%E7%BE%A9%E3%81%BE%E3%81%A8%E3%82%81)をご覧ください。
@@ -458,3 +461,7 @@ map=11110121212133331111
 - [既存キーのキーパターン上書き](./tips-0006-keypattern-update)
 - [共通設定ファイル仕様](./dos_setting) &gt; [カスタムキー定義](./dos-s0010-customKeys)
 - [KeyCtrl属性で使用するキーコード](./KeyCtrlCodeList)
+
+[^ Tips Indexに戻る](./tips-index)
+
+|| **カスタムキーテンプレート** | [カスタムキーの作成方法](./tips-0015-make-custom-key-types) > |
