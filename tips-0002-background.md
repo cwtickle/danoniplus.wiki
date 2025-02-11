@@ -1,6 +1,9 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/tips-0002-background) | Japanese** 
 
-[← Tips Indexに戻る](tips-index)
+[^ Tips Indexに戻る](./tips-index)
+
+| < [スキップボタンの作成方法](./tips-0013-titleskip) | **背景の表示方法** | [画面の位置調整方法](./tips-0003-position-adjustment) > |
+
 # 背景の表示方法
 - 背景の表示方法はいくつかあります。
 
@@ -89,3 +92,7 @@ canvas要素を入れないことで、背景用div要素(divBack)が適用さ�
 - [譜面の作成概要](HowtoMake)
 - [**skinType**](dos-h0054-skinType) [:pencil:](dos-h0054-skinType/_edit) スキン設定
 - [背景・マスクモーション (back_data, mask_data)](dos-e0004-animationData)
+
+[^ Tips Indexに戻る](./tips-index)
+
+| < [スキップボタンの作成方法](./tips-0013-titleskip) | **背景の表示方法** | [画面の位置調整方法](./tips-0003-position-adjustment) > |
