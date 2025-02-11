@@ -1,4 +1,7 @@
-[← Tips Indexに戻る](./tips-index)
+
+[^ Tips Indexに戻る](./tips-index)
+
+| < [タイトルや歌詞表示に半角コンマ(,)を使う](./tips-0001-comma) | **ブックマークレット集** | [プレイ画面外のテキスト入力を有効にする](./tips-0017-external-input) > |
 
 # ブックマークレット集
 
@@ -53,3 +56,7 @@ javascript:(function(){g_customJsObj.main.push(()=>{document.getElementById("inf
 
 ## ページ作成者
 - ティックル
+
+[^ Tips Indexに戻る](./tips-index)
+
+| < [タイトルや歌詞表示に半角コンマ(,)を使う](./tips-0001-comma) | **ブックマークレット集** | [プレイ画面外のテキスト入力を有効にする](./tips-0017-external-input) > |
