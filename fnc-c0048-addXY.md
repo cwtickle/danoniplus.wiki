@@ -105,4 +105,5 @@ addY(`mainSprite`, `addOption2`, 30, true);
 
 |Version|変更内容|
 |----|----|
-|[v39.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v39.1.0)|・初期実装|
+|[v39.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v39.4.0)|・初期実装 (addX, addY, delX, delY)|
+|[v39.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v39.3.0)|・初期実装 (addXY, delXY)|
