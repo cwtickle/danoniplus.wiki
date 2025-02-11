@@ -12,6 +12,22 @@ mklink /D C:\danoniplus C:\xampp\apache\htdocs\danoniplus
 参考：
 https://dev.classmethod.jp/etc/make_windows_symbolic_link/
 
+### 1-1. Xampp(Apache)のAliasを使って設定する方法
+
+- httpd.confを編集して、Aliasを定義することで同じようなことができます。
+
+```conf
+Alias /danonitest "D:/danoni/danonicw/danonitest"
+```
+
+- また最新ソースの動作を確認したい場合は、ソースを置き換えなくても`C:\danoniplus`に最新版のソースを配置したうえで下記の記述をすれば、自身の作品フォルダ上からいつでも動作確認ができます。（コメント化すれば戻すことも可能）
+
+```conf
+Alias /my-works/js/danoni_main.js "C:/danoniplus/js/danoni_main.js"
+Alias /my-works/js/lib/danoni_constants.js "C:/danoniplus/js/lib/danoni_constants.js"
+Alias /my-works/css/danoni_main.css "C:/danoniplus/css/danoni_main.css"
+```
+
 ## 2. フォルダーに全角（漢字・カタカナ・ひらがな等）が含まれている場合
 - 直接フォルダー名を手打ちするとアクセスに失敗する可能性があります。
 いずれかを試してみてください。
