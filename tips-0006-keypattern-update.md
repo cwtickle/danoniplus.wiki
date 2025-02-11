@@ -1,6 +1,9 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/tips-0006-keypattern-update) | Japanese** 
 
-[← Tips Indexに戻る](tips-index)
+[^ Tips Indexに戻る](./tips-index)
+
+| < [カスタムキーの作成方法](./tips-0015-make-custom-key-types) | **既存キーのキーパターン上書き** | [キー変化作品の実装例](./tips-0009-key-types-change) > |
+
 # 既存キーのキーパターン上書き
 ## 注意
 - 既存キーの設定上書きは、設定方法によっては予期しない問題が発生する可能性があります。
@@ -70,3 +73,7 @@ g_presetObj.keysData = `
 ## 関連項目
 - [キー数仕様](keys)
 - [カスタムキーテンプレート](tips-0004-extrakeys)
+
+[^ Tips Indexに戻る](./tips-index)
+
+| < [カスタムキーの作成方法](./tips-0015-make-custom-key-types) | **既存キーのキーパターン上書き** | [キー変化作品の実装例](./tips-0009-key-types-change) > |
