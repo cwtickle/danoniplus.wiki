@@ -1,7 +1,7 @@
 
 [^ Tips Indexに戻る](./tips-index)
 
-| < [複数バージョンのファイル切り替え](./tips-0018-multiple-versions) | **ローカルでのプレイ方法(補足)** ||
+| < [複数バージョンのファイル切り替え](./tips-0018-multiple-versions) | **ローカルでのプレイ方法(補足)** || [カスタムJS事始め](./tips-0020-firststep-customjs) > | 
 
 # ローカルでのプレイ方法(補足)
 
@@ -72,4 +72,4 @@ Xamppを開き、Config -> httpd.conf をクリックします。
 
 [^ Tips Indexに戻る](./tips-index)
 
-| < [複数バージョンのファイル切り替え](./tips-0018-multiple-versions) | **ローカルでのプレイ方法(補足)** ||
+| < [複数バージョンのファイル切り替え](./tips-0018-multiple-versions) | **ローカルでのプレイ方法(補足)** || [カスタムJS事始め](./tips-0020-firststep-customjs) > |
