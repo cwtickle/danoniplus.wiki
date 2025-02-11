@@ -1,4 +1,8 @@
-[← Tips Indexに戻る](tips-index)
+
+[^ Tips Indexに戻る](./tips-index)
+
+| < [利便性の高い変数群](./tips-0022-variables) | **ボタン処理の拡張・上書き** | [ボタン処理のコピー](./tips-0014-copy-button-process) > |
+
 # ボタン処理の拡張・上書き
 - v17.1.0より、既存ボタンを上塗りすることなく処理を足すことが可能になりました。  
 既存ボタンに処理を足したり、上書きする場合の方法を記載します。
@@ -75,3 +79,7 @@
 - [createCss2Button](./fnc-c0004-createCss2Button)
 - [**g_btnAddFunc** / **g_cxtAddFunc**](./obj-v0018-g_btnAddFunc)
 - [**g_btnDeleteFlg** / **g_cxtDeleteFlg**](./obj-v0019-g_btnDeleteFlg)
+
+[^ Tips Indexに戻る](./tips-index)
+
+| < [利便性の高い変数群](./tips-0022-variables) | **ボタン処理の拡張・上書き** | [ボタン処理のコピー](./tips-0014-copy-button-process) > |
