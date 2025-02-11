@@ -3,7 +3,7 @@
 | [< ID一覧](./IdReferenceIndex) | **オブジェクト一覧** | [オブジェクト構成・ボタン >](./DOM) |
 
 # オブジェクトリファレンス
-- Base Version: [**v39.0.0**](./Changelog-latest#v3900-2025-02-01)
+- Base Version: [**v39.4.0**](./Changelog-latest#v3940-2025-02-10)
 
 ## 主要オブジェクト
 - [g_rootObj](./obj-v0001-g_rootObj) [:pencil:](./obj-v0001-g_rootObj/_edit)
@@ -229,12 +229,28 @@
 - makeBgCanvas (_ctx, { w = g_sWidth, h = g_sHeight })
 - [**clearWindow** (_redrawFlg, _customDisplayName)](./fnc-c0021-clearWindow) [:pencil:](./fnc-c0021-clearWindow/edit)
   - resetKeyControl ()
+  - resetTransform ()
+  - resetXY ()
   - [drawDefaultBackImage (_key)](./fnc-c0024-drawDefaultBackImage) [:pencil:](./fnc-c0024-drawDefaultBackImage/edit)　※clearWindowへ統合済
 - [checkDuplicatedObjects (_obj)](./fnc-c0038-checkDuplicatedObjects) [:pencil:](./fnc-c0038-checkDuplicatedObjects/edit)
 
 #### CSSの初期設定
 - getCssCustomProperty (_prop, _propData)
 - getCssCustomProperties ()
+
+#### 属性管理
+- g_transforms
+- **addTransform** (_id, _transformId, _transform)
+- addTempTransform (_id, _transform)
+- getTransform (_id, _transformId)
+- g_posXs
+- g_posYs
+- **addX** (_id, _typeId, _x, _overwrite)
+- **addY** (_id, _typeId, _y, _overwrite)
+- **addXY** (_id, _typeId, _x, _y, _overwrite)
+- delX (_id, _typeId)
+- delY (_id, _typeId)
+- delXY (_id, _typeId)
 
 #### その他の設定
 - [**copyTextToClipboard** (_textVal, _msg)](./fnc-c0028-copyTextToClipboard) [:pencil:](./fnc-c0028-copyTextToClipboard/edit)
