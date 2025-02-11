@@ -48,6 +48,14 @@ addTransform(`mainSprite`, `frzReturn`, `rotate(15deg)`);
 
 ```
 
+
+### 更新履歴
+
+|Version|変更内容|
+|----|----|
+|[v39.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v39.1.0)|・初期実装|
+
+
 # addTempTransform
 ### 概要
 
