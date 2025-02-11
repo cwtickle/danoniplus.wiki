@@ -1,6 +1,8 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/tips-0007-works-folder) | Japanese**
 
-[← Tips Indexに戻る](tips-index)
+[^ Tips Indexに戻る](./tips-index)
+
+| < [カスタムキーの省略形記法](./tips-0016-custom-key-abbreviation) || **作品ページを任意の場所に配置** | [WordPressを使って作品を公開](./tips-0008-wordpress) > |
 
 # 作品ページを任意の場所に配置
 - v19.4.1より、作品ページを任意のフォルダに配置できるようになりました。
@@ -32,3 +34,7 @@
 
 ## ページ作成者
 - ティックル
+
+[^ Tips Indexに戻る](./tips-index)
+
+| < [カスタムキーの省略形記法](./tips-0016-custom-key-abbreviation) || **作品ページを任意の場所に配置** | [WordPressを使って作品を公開](./tips-0008-wordpress) > |
