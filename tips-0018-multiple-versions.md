@@ -1,7 +1,7 @@
 
 [^ Tips Indexに戻る](./tips-index)
 
-| < [プレイ画面外のテキスト入力を有効にする](./tips-0017-external-input) | **複数バージョンのファイル切り替え** | [ローカルでのプレイ方法(補足)](./HowToLocalPlay-Appendix) > |
+| < [WordPressを使って作品を公開](./tips-0008-wordpress) | **複数バージョンのファイル切り替え** | [ローカルでのプレイ方法(補足)](./HowToLocalPlay-Appendix) > |
 
 # 複数バージョンのファイル切り替え
 - customjsを多用している場合、バージョンが上がると動かず、元に戻したいときがあります。 
@@ -61,4 +61,4 @@ RewriteRule ../img/(.*)$ ../old/v37.3.1/img/$1 [L]
 
 [^ Tips Indexに戻る](./tips-index)
 
-| < [プレイ画面外のテキスト入力を有効にする](./tips-0017-external-input) | **複数バージョンのファイル切り替え** | [ローカルでのプレイ方法(補足)](./HowToLocalPlay-Appendix) > |
+| < [WordPressを使って作品を公開](./tips-0008-wordpress) | **複数バージョンのファイル切り替え** | [ローカルでのプレイ方法(補足)](./HowToLocalPlay-Appendix) > |
