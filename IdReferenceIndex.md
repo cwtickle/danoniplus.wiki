@@ -3,7 +3,7 @@
 | [< 実行時エラー一覧](./ErrorList) || **ID一覧** | [オブジェクト一覧 >](./ObjectReferenceIndex) |
 
 # IDリファレンス
-- Base Version: [**v39.0.0**](./Changelog-latest#3900-2025-02-01)  
+- Base Version: [**v39.5.0**](./Changelog-latest#3950-2025-02-15)  
 
 ## タイトル画面
 <img src="./wiki/id01_title.png" width="100%">
@@ -19,7 +19,7 @@
 - lblWarning - 警告メッセージエリア
 - btnStart [[lbl.clickHere](obj-v0015-g_lblNameObj#ページタイトル)] - スタートボタン
   - scStart
-- btnReset - ローカルストレージのデータ消去ボタン
+- btnReset - ローカルストレージのデータ管理遷移ボタン
 - btnReload - リロードボタン
 - btnHelp - ゲーム画面説明へのリンクボタン　※ver18.8.0より
 - lnkMaker [[tuning](dos-h0017-tuning)] - 制作者リンク
@@ -30,6 +30,33 @@
 - btnComment [[lbl.comment](obj-v0015-g_lblNameObj#ページタイトル)] - コメントエリアの表示有無ボタン
 - maskTitleSprite - マスクモーション(タイトル)
   - maskTitleSprite*N*
+
+## データ管理画面
+<img src="https://github.com/user-attachments/assets/fa484a6c-4208-4c4c-bd88-e13bf365710b" width="65%">
+
+- divBack
+- lblTitle
+- dataDelMsg
+- optionsprite
+  - lblWorkData
+  - btnEnvironment
+    - scEnvironment
+  - btnHighscores
+    - scHighscores
+  - btnCustomKey
+    - scCustomKey
+  - btnOthers
+    - scOthers
+  - lblKeyData
+  - lblTargetKey
+  - keyListSprite
+    - btn*KeyName*
+- lblWorkDataView
+- lblKeyDataView
+- btnBack
+  - scBack
+- btnReset
+- btnUndo
 
 ## 設定画面
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/0a1ba4d0-a729-4630-90d3-53e2e5c308df" width="100%">  
@@ -239,6 +266,7 @@
   - scDisplay
 - btnSave [[lbl.dataSave](obj-v0015-g_lblNameObj#固定ボタン)]
   - scSave
+- btnReset - ローカルストレージのデータ管理遷移ボタン
 
 ## Display画面
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/f98c6277-65c0-459e-979d-730a53e67953" width="100%">
@@ -309,6 +337,7 @@
   - scSettings
 - btnSave [[lbl.dataSave](obj-v0015-g_lblNameObj#固定ボタン)]
   - scSave
+- btnReset - ローカルストレージのデータ管理遷移ボタン
 
 ## 拡張設定画面 (Ex-Settings)
 
@@ -380,6 +409,7 @@
   - scexSetting
 - btnSave [[lbl.dataSave](obj-v0015-g_lblNameObj#固定ボタン)]
   - scSave
+- btnReset - ローカルストレージのデータ管理遷移ボタン
 
 ## キーコンフィグ画面
 <img src="https://user-images.githubusercontent.com/44026291/226300303-dc94b7fa-37ce-4740-8c94-8eb38d1f7738.png" width="70%">  
