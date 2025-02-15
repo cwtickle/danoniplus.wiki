@@ -20,10 +20,11 @@
 - スクロール反転（scrollch_data）データを拡張し、別階層への追加に対応
 - transform管理用の変数を追加
 - Appearance用のフィルターを階層別に定義するよう変更
+- ローカルストレージのデータを管理する画面を実装
 
 ### 💡 Feature Updates
 
-- [v39.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v39.4.0) / [**v39.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v39.3.0) / [**v39.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v39.2.0) / [**v39.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v39.1.0) / [**v39.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v39.0.0)
+- [**v39.5.0**](https://github.com/cwtickle/danoniplus/releases/tag/v39.5.0) / [v39.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v39.4.0) / [**v39.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v39.3.0) / [**v39.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v39.2.0) / [**v39.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v39.1.0) / [**v39.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v39.0.0)
 
 ### 📔 Documentation
 
