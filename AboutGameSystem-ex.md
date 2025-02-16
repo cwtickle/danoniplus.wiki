@@ -9,7 +9,7 @@
 
 - 保存したデータの管理を行えます。
 
-<img src="https://github.com/user-attachments/assets/31929d16-812a-4c12-9a15-9b38f66634c0" width="70%">
+<img src="https://github.com/user-attachments/assets/bd454892-91ec-48b8-81d0-eda84316e543" width="70%">
 
 |設定名|削除対象|削除項目|
 |----|----|----|
@@ -25,7 +25,20 @@
 「Restore」ボタンが表示されていれば、戻すことができます。
 消去した内容によっては、既存の内容が上書きされる可能性に注意してください。
 
-<img src="https://github.com/user-attachments/assets/a9c54a03-7fef-4d9b-838f-62ee80f67339" width="90%">
+<img src="https://github.com/user-attachments/assets/25620418-fd7f-4ca0-9d42-31a6142d7bb0" width="90%">
+
+### セーフモードについて
+
+- ローカルストレージ情報が何らかの理由で壊れているかを検証するために、
+ローカルストレージ情報を使わないセーフモードがあります。Data Management にて設定が可能です。
+
+#### セーフモード中の挙動について
+
+- ローカルストレージ情報を使わなくなります。作品別／キー別問わず適用されます。
+- ローカルストレージ情報の保存が強制的にOFFになります。「Data Save」ボタンも押せません。
+- Data Management からローカルストレージ情報の消去ができなくなります。参照は可能です。
+
+<img src="https://github.com/user-attachments/assets/6b52dbe2-6eb4-4b07-8ed6-b7a0c912fa36" width="50%"><img src="https://github.com/user-attachments/assets/a3d70efb-a61d-4d6e-a02c-2ea3cac18d04" width="50%">
 
 
 ## Ex-Settings / 拡張設定
