@@ -238,6 +238,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v39.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v39.5.0)|・データ管理画面追加に伴い、各種ショートカットキーを追加|
 |[v39.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v39.2.0)|・階層が多い場合、アルファマスク用の境界線を切り替えるショートカットキーを追加|
 |[v39.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v39.0.0)|・Ex-Settings画面追加に伴い、各種ショートカットキーを追加|
 |[v37.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.1.0)|・AppearanceのLockボタンに対するショートカットキーを追加|
