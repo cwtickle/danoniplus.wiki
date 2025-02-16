@@ -14,6 +14,16 @@
 |<kbd>/ ?</kbd> or <kbd>F1</kbd>|ゲーム画面の説明（外部リンク）<br>About game system (external link)|
 |<kbd>Enter</kbd> or <kbd>NumEnter</kbd>|次の画面へ<br>Transition to the next screen|
 
+## Data Management / データ管理画面
+
+<img src="https://github.com/user-attachments/assets/a0f3b84f-e43c-47e8-a177-cc2b86484fcf" width="70%">
+
+|<kbd>E</kbd>|Environment|
+|<kbd>H</kbd>|Highscores|
+|<kbd>K</kbd>|CustomKey|
+|<kbd>O</kbd>|Others|
+|<kbd>Escape</kbd>|タイトル画面へ(もしくは<kbd>Shift</kbd>+<kbd>Tab</kbd>)<br>Go to the title screen (can also use <kbd>Shift</kbd>+<kbd>Tab</kbd>)|
+
 ## Settings / 設定画面
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/6495b8cf-5c55-4e75-98ce-c3e5106ce6c5" width="70%">
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/f685887a-e020-4783-8a09-2d7d586ccf3d" width="45%"><img src="https://github.com/cwtickle/danoniplus/assets/44026291/84f8551d-6968-4df1-8173-d05e7eaa4f1f" width="45%">
