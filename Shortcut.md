@@ -16,7 +16,7 @@
 
 ## Data Management / データ管理画面
 
-<img src="https://github.com/user-attachments/assets/a0f3b84f-e43c-47e8-a177-cc2b86484fcf" width="70%">
+<img src="https://github.com/user-attachments/assets/99d5274e-c84e-4a1f-8a44-01f182cd4cf2" width="70%">
 
 |対応キー|操作|
 |----|----|
