@@ -3,7 +3,7 @@
 | [< 実行時エラー一覧](./ErrorList) || **ID一覧** | [オブジェクト一覧 >](./ObjectReferenceIndex) |
 
 # IDリファレンス
-- Base Version: [**v39.5.0**](./Changelog-latest#3950-2025-02-15)  
+- Base Version: [**v39.6.0**](./Changelog-latest#3960-2025-02-16)  
 
 ## タイトル画面
 <img src="./wiki/id01_title.png" width="100%">
@@ -32,7 +32,7 @@
   - maskTitleSprite*N*
 
 ## データ管理画面
-<img src="https://github.com/user-attachments/assets/fa484a6c-4208-4c4c-bd88-e13bf365710b" width="65%">
+<img src="https://github.com/user-attachments/assets/d32806e6-62c4-4b1b-9c44-0c0571d188cb" width="65%">
 
 - divBack
 - lblTitle
@@ -55,6 +55,7 @@
 - lblKeyDataView
 - btnBack
   - scBack
+- btnSafeMode
 - btnReset
 - btnUndo
 
