@@ -3,7 +3,30 @@
 # ゲーム画面の説明（拡張設定）
 
 - 主要機能については [ゲーム画面の説明](./AboutGameSystem) をご覧ください。
-- このページでは、v39から使用できる「Ex-Settings」について説明します。
+- このページでは、v39から使用できる「Data Management」「Ex-Settings」について説明します。
+
+## Data Management / データ管理
+
+- 保存したデータの管理を行えます。
+
+<img src="https://github.com/user-attachments/assets/31929d16-812a-4c12-9a15-9b38f66634c0" width="70%">
+
+|設定名|削除対象|削除項目|
+|----|----|----|
+|Environment|作品別|Adjustment, Volume, Appearance, Opacity, ColorType|
+|Highscores|作品別|全譜面のハイスコア情報（譜面個別はSettings画面より）|
+|CustomKey|作品別|作品側で定義しているカスタムキー情報（データ整理用。通常はKeyDataからの個別消去を推奨）|
+|Others|作品別|上記以外のカスタム保存情報|
+|（KeyData）|キー数別|Reverse, KeyCtrl, KeyCtrlPtn, Color, Shuffle, StepRtn|
+
+- キー別の保存情報は矢印色情報を除き、消去できます。  
+※個別の矢印色情報については、上書きが容易なことと、ColorTypeの参照先が無くなることでエラーになる可能性を考慮して消去対象外となっています。
+- 消去後すぐの操作に限り、タブを閉じるまでひとつ前の保存内容を復元することができます。
+「Restore」ボタンが表示されていれば、戻すことができます。
+消去した内容によっては、既存の内容が上書きされる可能性に注意してください。
+
+<img src="https://github.com/user-attachments/assets/a9c54a03-7fef-4d9b-838f-62ee80f67339" width="90%">
+
 
 ## Ex-Settings / 拡張設定
 
