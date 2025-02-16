@@ -18,6 +18,8 @@
 
 <img src="https://github.com/user-attachments/assets/a0f3b84f-e43c-47e8-a177-cc2b86484fcf" width="70%">
 
+|対応キー|操作|
+|----|----|
 |<kbd>E</kbd>|Environment|
 |<kbd>H</kbd>|Highscores|
 |<kbd>K</kbd>|CustomKey|
