@@ -24,7 +24,7 @@
 |<kbd>H</kbd>|Highscores|
 |<kbd>K</kbd>|CustomKey|
 |<kbd>O</kbd>|Others|
-|<kbd>Escape</kbd>|タイトル画面へ(もしくは<kbd>Shift</kbd>+<kbd>Tab</kbd>)<br>Go to the title screen (can also use <kbd>Shift</kbd>+<kbd>Tab</kbd>)|
+|<kbd>Escape</kbd>|前の画面へ(もしくは<kbd>Shift</kbd>+<kbd>Tab</kbd>)<br>Go to the previous screen (can also use <kbd>Shift</kbd>+<kbd>Tab</kbd>)|
 
 ## Settings / 設定画面
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/6495b8cf-5c55-4e75-98ce-c3e5106ce6c5" width="70%">
