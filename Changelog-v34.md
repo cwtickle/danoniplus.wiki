@@ -4,13 +4,13 @@
 [^ Back to Update Info](./UpdateInfo#-v34-changelog)
 
 [**<- v35**](./Changelog-v35) | **v34** | [**v33 ->**](./Changelog-v33)  
-(**🔖 [29 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av34)** )
+(**🔖 [30 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av34)** )
 
 ## 🔃 Files changed (v34)
 
 | Directory | FileName            |                                                                                            | Last Updated                                |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------------------------------------- |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v34.7.15/danoni_main.js)     | **v34.7.15**                                |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v34.7.16/danoni_main.js)     | **v34.7.16**                                |
 | /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v34.7.11/danoni_constants.js) | [v34.7.11](./Changelog-v34#v34711-2024-11-04) |
 | /css      | danoni_main.css     | [📥](https://github.com/cwtickle/danoniplus/releases/download/v34.5.1/danoni_main.css)     | [v34.5.1](./Changelog-v34#v3451-2023-11-05) |
 
@@ -27,6 +27,17 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v34.7.16 ([2025-02-17](https://github.com/cwtickle/danoniplus/releases/tag/v34.7.16))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v34.7.16/total)](https://github.com/cwtickle/danoniplus/archive/v34.7.16.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v34.7.16/support/v34?style=social)](https://github.com/cwtickle/danoniplus/compare/v34.7.16...support/v34#files_bucket)
+
+- 🐞 **C)** キーパターンが別キーモードで、デフォルトの曲中ショートカットが異なる場合に曲中ショートカットキーが変わらない問題を修正 ( PR [#1773](https://github.com/cwtickle/danoniplus/pull/1773) ) <- :boom: **initial**
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v34.7.16)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.7.15...v34.7.16#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v34.7.16)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.7.16.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.7.16.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.7.16/js/danoni_main.js)
+> / 🎣 [**v39.6.1**](./Changelog-latest#v3961-2025-02-17)
 
 ## v34.7.15 ([2025-02-01](https://github.com/cwtickle/danoniplus/releases/tag/v34.7.15))
 
