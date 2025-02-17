@@ -32,7 +32,7 @@
 
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v38.3.3/total)](https://github.com/cwtickle/danoniplus/archive/v38.3.3.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v38.3.3/support/v38?style=social)](https://github.com/cwtickle/danoniplus/compare/v38.3.3...support/v38#files_bucket)
 
-- 🐞 **C)** キーパターンが別キーモードで、デフォルトの曲中ショートカットが異なる場合に曲中ショートカットキーが変わらない問題を修正 ( PR [#1773](https://github.com/cwtickle/danoniplus/pull/1773) ) <- :boom: **initial**
+- 🐞 **C)** キーパターンが別キーモードで、デフォルトの曲中ショートカットが異なる場合に曲中ショートカットキーが変わらない問題を修正 ( PR [#1773](https://github.com/cwtickle/danoniplus/pull/1773) ) <- :boom: [**v4.8.0**](./Changelog-v4#v480-2019-05-10)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v38.3.3)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v38.3.2...v38.3.3#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v38.3.3)
