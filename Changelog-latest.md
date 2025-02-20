@@ -12,7 +12,7 @@
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.7.1/danoni_main.js)      | **v39.7.1**  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.7.2/danoni_main.js)      | **v39.7.2**  |
 | /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.7.0/danoni_constants.js) | [v39.7.0](./Changelog-latest#v3970-2025-02-20)  |
 | /skin     | danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css                                                                            | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.0.0/skin_css.zip)          | [v39.0.0](./Changelog-latest#v3900-2025-02-01) |
 | /css      | danoni_main.css                                                                                                                                        | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.0.0/danoni_main.css)       | [v39.0.0](./Changelog-latest#v3900-2025-02-01) |
@@ -30,15 +30,16 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
-## v39.7.1 ([2025-02-20](https://github.com/cwtickle/danoniplus/releases/tag/v39.7.1))
+## v39.7.2 ([2025-02-20](https://github.com/cwtickle/danoniplus/releases/tag/v39.7.2))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v39.7.1/total)](https://github.com/cwtickle/danoniplus/archive/v39.7.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v39.7.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v39.7.1...master#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v39.7.2/total)](https://github.com/cwtickle/danoniplus/archive/v39.7.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v39.7.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v39.7.2...master#files_bucket)
 
 - 🐞 **C)** Data Management画面のJSON表示で、実際の割り当てキーがカスタムキーの場合に表示されない問題を修正 ( PR [#1777](https://github.com/cwtickle/danoniplus/pull/1777) ) <- :boom: [**v39.7.0**](./Changelog-latest#v3970-2025-02-20)
+- 🐞 **C)** Data Management画面のJSON表示でカスタムキーの場合に色データが上下両方に出てしまう問題を修正 ( PR [#1779](https://github.com/cwtickle/danoniplus/pull/1779) ) <- :boom: [**v39.6.0**](./Changelog-latest#v3960-2025-02-16)
 
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v39.7.1)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v39.7.0...v39.7.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v39.7.1)
-> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v39.7.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v39.7.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v39.7.1/js/danoni_main.js)
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v39.7.2)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v39.7.0...v39.7.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v39.7.2)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v39.7.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v39.7.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v39.7.2/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v39.7.2/js/lib/danoni_constants.js)
 
 ## v39.7.0 ([2025-02-20](https://github.com/cwtickle/danoniplus/releases/tag/v39.7.0))
 
