@@ -6,14 +6,14 @@
 [^ Back to Update Info](./UpdateInfo#-v39-changelog)
 
 | **v39** | [**v38 ->**](./Changelog-v38)  
-(**🔖 [11 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av39)** )
+(**🔖 [12 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av39)** )
 
 ## 🔃 Files changed (v39)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.6.1/danoni_main.js)      | **v39.6.1**  |
-| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.6.0/danoni_constants.js) | [v39.6.0](./Changelog-latest#v3960-2025-02-16)  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.7.0/danoni_main.js)      | **v39.7.0**  |
+| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.7.0/danoni_constants.js) | **v39.7.0**  |
 | /skin     | danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css                                                                            | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.0.0/skin_css.zip)          | [v39.0.0](./Changelog-latest#v3900-2025-02-01) |
 | /css      | danoni_main.css                                                                                                                                        | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.0.0/danoni_main.css)       | [v39.0.0](./Changelog-latest#v3900-2025-02-01) |
 
@@ -29,6 +29,18 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v39.7.0 ([2025-02-20](https://github.com/cwtickle/danoniplus/releases/tag/v39.7.0))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v39.7.0/total)](https://github.com/cwtickle/danoniplus/archive/v39.7.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v39.7.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v39.7.0...master#files_bucket)
+
+- 🛠️ Data Managementのレイアウト見直し ( PR [#1775](https://github.com/cwtickle/danoniplus/pull/1775) )
+- 🛠️ Data Management画面のJSON表示でカラーコード部分に実際の色を表示するよう変更 ( PR [#1775](https://github.com/cwtickle/danoniplus/pull/1775) )
+- 🛠️ Data Management画面のJSON表示で実際の割り当てキーを併記するよう変更 ( PR [#1775](https://github.com/cwtickle/danoniplus/pull/1775) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v39.7.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v39.6.1...v39.7.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v39.7.0)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v39.7.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v39.7.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v39.7.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v39.7.0/js/lib/danoni_constants.js)
 
 ## v39.6.1 ([2025-02-17](https://github.com/cwtickle/danoniplus/releases/tag/v39.6.1))
 
