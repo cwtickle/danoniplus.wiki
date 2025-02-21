@@ -6,14 +6,14 @@
 [^ Back to Update Info](./UpdateInfo#-v39-changelog)
 
 | **v39** | [**v38 ->**](./Changelog-v38)  
-(**🔖 [13 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av39)** )
+(**🔖 [14 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av39)** )
 
 ## 🔃 Files changed (v39)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.7.2/danoni_main.js)      | **v39.7.2**  |
-| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.7.0/danoni_constants.js) | **v39.7.2** |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.8.0/danoni_main.js)      | **v39.8.0**  |
+| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.8.0/danoni_constants.js) | **v39.8.0** |
 | /skin     | danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css                                                                            | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.0.0/skin_css.zip)          | [v39.0.0](./Changelog-latest#v3900-2025-02-01) |
 | /css      | danoni_main.css                                                                                                                                        | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.0.0/danoni_main.css)       | [v39.0.0](./Changelog-latest#v3900-2025-02-01) |
 
@@ -29,6 +29,17 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v39.8.0 ([2025-02-21](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.0))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v39.8.0/total)](https://github.com/cwtickle/danoniplus/archive/v39.8.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v39.8.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v39.8.0...master#files_bucket)
+
+- ⭐ ローカルストレージ情報のコピー機能を追加 ( PR [#1782](https://github.com/cwtickle/danoniplus/pull/1782) )
+- 🐞 **C)** 横幅が長いときにData Management画面のボタンが余計に左に表示される問題を修正 ( PR [#1781](https://github.com/cwtickle/danoniplus/pull/1781) ) <- :boom: [**v39.7.0**](./Changelog-latest#v3970-2025-02-20)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v39.8.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v39.7.2...v39.8.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v39.8.0)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v39.8.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v39.8.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v39.8.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v39.8.0/js/lib/danoni_constants.js)
 
 ## v39.7.2 ([2025-02-20](https://github.com/cwtickle/danoniplus/releases/tag/v39.7.2))
 
