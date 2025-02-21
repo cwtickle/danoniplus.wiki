@@ -6,12 +6,13 @@
 - Dancing☆Onigiri (CW Edition)で使用しているローカルストレージのデータ格納仕様です。  
 データはドメイン別に格納され、ドメインを跨いで共有されることはありません。  
 
-## ロケール
+## ロケール/共通
 - キー：`danoni-locale`
 
 |キー|設定値の例|補足|
 |----|----|----|
 |locale|Ja|言語(Ja: 日本語, En: 英語)|
+|safeMode|OFF|セーフモード(ONで読込時にローカルストレージ情報を使用しない)|
 
 ## 作品別
 - キー：作品URL (http://...)  
@@ -103,6 +104,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v39.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v39.6.0)|・ロケール(共通)設定にセーフモードを追加|
 |[v36.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v36.2.0)|・highscoresにFast/Slow、ランク等の情報を追加|
 |[v31.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.5.0)|・highscoresの管理キーに別キーモード時のキーとMirror可否の設定を追加|
 |[v31.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.0)|・作品別にHitPositionを自動保存する機能を実装|
