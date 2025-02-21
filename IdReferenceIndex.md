@@ -3,7 +3,7 @@
 | [< 実行時エラー一覧](./ErrorList) || **ID一覧** | [オブジェクト一覧 >](./ObjectReferenceIndex) |
 
 # IDリファレンス
-- Base Version: [**v39.6.0**](./Changelog-latest#3960-2025-02-16)  
+- Base Version: [**v39.8.0**](./Changelog-latest#3980-2025-02-21)  
 
 ## タイトル画面
 <img src="./wiki/id01_title.png" width="100%">
@@ -53,6 +53,8 @@
     - btn*KeyName*
 - lblWorkDataView
 - lblKeyDataView
+- btnWorkStorage
+- btnKeyStorage
 - btnBack
   - scBack
 - btnSafeMode
