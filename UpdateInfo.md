@@ -35,6 +35,7 @@
 - [オブジェクト一覧](./ObjectReferenceIndex) ( [addTransform / addTempTransform](./fnc-c0047-addTransform) / [addXY / addX / addY / delXY / delX / delY](./fnc-c0048-addXY) )
 - [スキンファイル仕様](./AboutSkin)
 - [カスタム関数の定義](./AboutCustomFunction)
+- [ローカルストレージ仕様](./LocalStorage)
 - [キー数仕様](./keys)
 - [スクロール反転 (scrollch_data)](./dos-e0007-scrollchData)
 - 譜面ヘッダー仕様 ( [settingUse](./dos-h0035-settingUse) )
