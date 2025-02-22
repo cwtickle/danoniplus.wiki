@@ -360,12 +360,16 @@ Type1～4では、左側のカラーパレットを使用することでグル�
 
 ```mermaid
  graph LR;
-   GameTitle--ClickHere-->Settings/Display;
-   Settings/Display--Back-->GameTitle;
-   Settings/Display--KeyConfig-->KeyConfig;
-   Settings/Display--Play-->Main;
+   GameTitle--ClickHere-->Settings/Display/ExSettings;
+   GameTitle--DataManagement-->DataManagement;
+   DataManagement--Back-->GameTitle;
+   Settings/Display/ExSettings--Back-->GameTitle;
+   Settings/Display/ExSettings--KeyConfig-->KeyConfig;
+   Settings/Display/ExSettings--Play-->Main;
+   Settings/Display/ExSettings--DataManagement-->DataManagement;
+   DataManagement--Back-->Settings/Display/ExSettings;
    KeyConfig--Play-->Main;
-   KeyConfig--ToSettings-->Settings/Display;
+   KeyConfig--ToSettings-->Settings/Display/ExSettings;
    Main-->Result;
    Result--Retry-->Main;
    Result--Back-->GameTitle;
