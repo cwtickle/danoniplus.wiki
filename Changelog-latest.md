@@ -35,6 +35,7 @@
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v39.8.0/total)](https://github.com/cwtickle/danoniplus/archive/v39.8.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v39.8.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v39.8.0...master#files_bucket)
 
 - ⭐ ローカルストレージ情報のコピー機能を追加 ( PR [#1782](https://github.com/cwtickle/danoniplus/pull/1782) )
+- 🛠️ キー別のストレージ情報について、初期値を選択中の譜面から取得するよう変更 ( PR [#1782](https://github.com/cwtickle/danoniplus/pull/1782) )
 - 🐞 **C)** 横幅が長いときにData Management画面のボタンが余計に左に表示される問題を修正 ( PR [#1781](https://github.com/cwtickle/danoniplus/pull/1781) ) <- :boom: [**v39.7.0**](./Changelog-latest#v3970-2025-02-20)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v39.8.0)
