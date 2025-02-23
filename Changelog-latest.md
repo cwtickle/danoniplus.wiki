@@ -98,6 +98,8 @@
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v39.5.0...v39.6.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v39.6.0)
 > / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v39.6.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v39.6.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v39.6.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v39.6.0/js/lib/danoni_constants.js)
 
+<img src="https://github.com/user-attachments/assets/6b52dbe2-6eb4-4b07-8ed6-b7a0c912fa36" width="50%"><img src="https://github.com/user-attachments/assets/a3d70efb-a61d-4d6e-a02c-2ea3cac18d04" width="50%">
+
 ## v39.5.0 ([2025-02-15](https://github.com/cwtickle/danoniplus/releases/tag/v39.5.0))
 
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v39.5.0/total)](https://github.com/cwtickle/danoniplus/archive/v39.5.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v39.5.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v39.5.0...master#files_bucket)
@@ -211,6 +213,10 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v39.0.0)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v38.3.1...v39.0.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v39.0.0)
 > / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v39.0.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v39.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v39.0.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v39.0.0/js/lib/danoni_constants.js)[🔴](https://github.com/cwtickle/danoniplus/blob/v39.0.0/css/danoni_main.css)
+
+<img src="https://github.com/user-attachments/assets/e400e4e7-9208-4bd0-84f4-27d22be2d54d" width="60%">
+
+<img src="https://github.com/user-attachments/assets/91b0f3de-f6e8-400c-a177-6c6e2344819c" width="50%"><img src="https://github.com/user-attachments/assets/bfb9138f-24bc-4a36-938a-72a845e148fc" width="50%">
 
 | **v39** | [**v38 ->**](./Changelog-v38)
 
