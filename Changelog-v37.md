@@ -4,13 +4,13 @@
 [^ Back to Update Info](./UpdateInfo#-v37-changelog)
 
 [**<- v38**](./Changelog-v38) | **v37** | [**v36 ->**](./Changelog-v36)  
-(**🔖 [23 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av37)** )
+(**🔖 [24 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av37)** )
 
 ## 🔃 Files changed (v37)
 
 | Directory | FileName            |                                                                                            | Last Updated                                |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------------------------------------- |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v37.8.8/danoni_main.js)      | **v37.8.8**                                 |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v37.8.9/danoni_main.js)      | **v37.8.9**                                 |
 | /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v37.8.1/danoni_constants.js) | [v37.8.1](./Changelog-v37#v3781-2024-11-04) |
 | /css      | danoni_main.css     | [📥](https://github.com/cwtickle/danoniplus/releases/download/v37.2.1/danoni_main.css)     | [v37.2.1](./Changelog-v37#v3721-2024-06-30) |
 
@@ -27,6 +27,17 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v37.8.9 ([2025-02-24](https://github.com/cwtickle/danoniplus/releases/tag/v37.8.9))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v37.8.9/total)](https://github.com/cwtickle/danoniplus/archive/v37.8.9.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v37.8.9/support/v37?style=social)](https://github.com/cwtickle/danoniplus/compare/v37.8.9...support/v37#files_bucket)
+
+- 🐞 **C)** キーパターン違いで対象のキーアシストがいない場合、キーパターン変更時に止まることがある問題を修正 ( PR [#1786](https://github.com/cwtickle/danoniplus/pull/1786) ) <- :boom: [**v15.0.0**](./Changelog-v15#v1500-2020-05-13)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v37.8.9)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v37.8.8...v37.8.9#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v37.8.9)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v37.8.9.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v37.8.9.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v37.8.9/js/danoni_main.js)
+> / 🎣 [**v39.8.2**](./Changelog-latest#v3982-2025-02-24)
 
 ## v37.8.8 ([2025-02-17](https://github.com/cwtickle/danoniplus/releases/tag/v37.8.8))
 
