@@ -8,7 +8,7 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
-## ⭐ v39 ([Changelog](./Changelog-latest))
+## ⭐ v39 ([Changelog](./Changelog-v39))
 
 - Ex-Settings画面を追加
 - PlayWindow, StepArea, FrzReturn, Shaking, Effect, Camoufrage, Swapping, JudgRange, AutoRetry機能を追加

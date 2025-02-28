@@ -3,7 +3,7 @@
 | [< ID一覧](./IdReferenceIndex) | **オブジェクト一覧** | [オブジェクト構成・ボタン >](./DOM) |
 
 # オブジェクトリファレンス
-- Base Version: [**v39.4.0**](./Changelog-latest#v3940-2025-02-10)
+- Base Version: [**v39.4.0**](./Changelog-v39#v3940-2025-02-10)
 
 ## 主要オブジェクト
 - [g_rootObj](./obj-v0001-g_rootObj) [:pencil:](./obj-v0001-g_rootObj/_edit)

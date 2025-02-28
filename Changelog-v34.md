@@ -37,7 +37,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v34.7.17)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.7.16...v34.7.17#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v34.7.17)
 > / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.7.17.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.7.17.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.7.17/js/danoni_main.js)
-> / 🎣 [**v39.8.2**](./Changelog-latest#v3982-2025-02-24)
+> / 🎣 [**v39.8.2**](./Changelog-v39#v3982-2025-02-24)
 
 ## v34.7.16 ([2025-02-17](https://github.com/cwtickle/danoniplus/releases/tag/v34.7.16))
 
@@ -48,7 +48,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v34.7.16)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.7.15...v34.7.16#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v34.7.16)
 > / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.7.16.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.7.16.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.7.16/js/danoni_main.js)
-> / 🎣 [**v39.6.1**](./Changelog-latest#v3961-2025-02-17)
+> / 🎣 [**v39.6.1**](./Changelog-v39#v3961-2025-02-17)
 
 ## v34.7.15 ([2025-02-01](https://github.com/cwtickle/danoniplus/releases/tag/v34.7.15))
 
@@ -59,7 +59,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v34.7.15)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v34.7.14...v34.7.15#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v34.7.15)
 > / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.7.15.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v34.7.15.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v34.7.15/js/danoni_main.js)
-> / 🎣 [**v39.0.0**](./Changelog-latest#v3900-2025-02-01)
+> / 🎣 [**v39.0.0**](./Changelog-v39#v3900-2025-02-01)
 
 ## v34.7.14 ([2025-01-28](https://github.com/cwtickle/danoniplus/releases/tag/v34.7.14))
 

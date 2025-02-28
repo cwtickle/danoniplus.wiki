@@ -3,7 +3,7 @@
 [^ Back to All Version List (Security Policy)](https://github.com/cwtickle/danoniplus/security/policy)  
 [^ Back to Update Info](./UpdateInfo#-v38-changelog)
 
-[**<- v39**](./Changelog-latest) | **v38** | [**v37 ->**](./Changelog-v37)  
+[**<- v39**](./Changelog-v39) | **v38** | [**v37 ->**](./Changelog-v37)  
 (**🔖 [13 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av38)** )
 
 ## 🔃 Files changed (v38)
@@ -11,7 +11,7 @@
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
 | /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v38.3.4/danoni_main.js)      | **v38.3.4**  |
-| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v38.3.0/danoni_constants.js) | [v38.3.0](./Changelog-latest#v3830-2025-01-08)  |
+| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v38.3.0/danoni_constants.js) | [v38.3.0](./Changelog-v38#v3830-2025-01-08)  |
 
 <details>
 <summary>Changed file list before v37</summary>
@@ -19,8 +19,8 @@
 | Directory | FileName                                                                                                                                               |                                                                                              | Last Updated                                   |
 | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------- | ---------------------------------------------- |
 | /js/lib   | danoni_localbinary.js                                                                                                                                  | [📥](https://github.com/cwtickle/danoniplus/releases/download/v15.1.0/danoni_localbinary.js) | [v15.1.0](./Changelog-v15#v1510-2020-05-21)    |
-| /skin     | danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css                                                                            | [📥](https://github.com/cwtickle/danoniplus/releases/download/v36.4.1/skin_css.zip)          | [v36.4.1](./Changelog-latest#v3641-2024-05-18) |
-| /css      | danoni_main.css                                                                                                                                        | [📥](https://github.com/cwtickle/danoniplus/releases/download/v37.2.1/danoni_main.css)       | [v37.2.1](./Changelog-latest#v3721-2024-06-30) |
+| /skin     | danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css                                                                            | [📥](https://github.com/cwtickle/danoniplus/releases/download/v36.4.1/skin_css.zip)          | [v36.4.1](./Changelog-v36#v3641-2024-05-18) |
+| /css      | danoni_main.css                                                                                                                                        | [📥](https://github.com/cwtickle/danoniplus/releases/download/v37.2.1/danoni_main.css)       | [v37.2.1](./Changelog-v37#v3721-2024-06-30) |
 | /img      | aaShadow.svg<br>arrow.svg<br>arrowShadow.svg<br>borderline.svg<br>c.svg<br>cursor.svg<br>giko.svg<br>iyo.svg<br>monar.svg<br>morara.svg<br>onigiri.svg | [📥](https://github.com/cwtickle/danoniplus/releases/download/v15.1.0/img.zip)               | [v15.1.0](./Changelog-v15#v1510-2020-05-21)    |
 
 </details>
@@ -37,7 +37,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v38.3.4)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v38.3.3...v38.3.4#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v38.3.4)
 > / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v38.3.4.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v38.3.4.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v38.3.4/js/danoni_main.js)
-> / 🎣 [**v39.8.2**](./Changelog-latest#v3982-2025-02-24)
+> / 🎣 [**v39.8.2**](./Changelog-v39#v3982-2025-02-24)
 
 ## v38.3.3 ([2025-02-17](https://github.com/cwtickle/danoniplus/releases/tag/v38.3.3))
 
@@ -48,7 +48,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v38.3.3)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v38.3.2...v38.3.3#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v38.3.3)
 > / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v38.3.3.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v38.3.3.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v38.3.3/js/danoni_main.js)
-> / 🎣 [**v39.6.1**](./Changelog-latest#v3961-2025-02-17)
+> / 🎣 [**v39.6.1**](./Changelog-v39#v3961-2025-02-17)
 
 ## v38.3.2 ([2025-02-01](https://github.com/cwtickle/danoniplus/releases/tag/v38.3.2))
 
@@ -59,7 +59,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v38.3.2)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v38.3.1...v38.3.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v38.3.2)
 > / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v38.3.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v38.3.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v38.3.2/js/danoni_main.js)
-> / 🎣 [**v39.0.0**](./Changelog-latest#v3900-2025-02-01)
+> / 🎣 [**v39.0.0**](./Changelog-v39#v3900-2025-02-01)
 
 ----
 
@@ -108,7 +108,7 @@
 
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v38.1.2/total)](https://github.com/cwtickle/danoniplus/archive/v38.1.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v38.1.2/support/v38?style=social)](https://github.com/cwtickle/danoniplus/compare/v38.1.2...support/v38#files_bucket)
 
-- 🐞 **C)** Fountainで全体変速が1倍未満、個別加速が1倍以上のときにモーションが見づらくなる問題を修正 ( PR [#1732](https://github.com/cwtickle/danoniplus/pull/1732), [#1734](https://github.com/cwtickle/danoniplus/pull/1734) ) <- :boom: [**v38.1.0**](./Changelog-latest#v3810-2024-12-02)
+- 🐞 **C)** Fountainで全体変速が1倍未満、個別加速が1倍以上のときにモーションが見づらくなる問題を修正 ( PR [#1732](https://github.com/cwtickle/danoniplus/pull/1732), [#1734](https://github.com/cwtickle/danoniplus/pull/1734) ) <- :boom: [**v38.1.0**](./Changelog-v38#v3810-2024-12-02)
 - 🐞 **B)** 加算するモーションフレーム数の計算方法の誤りを修正 ( PR [#1734](https://github.com/cwtickle/danoniplus/pull/1734) ) <- :boom: [**v28.4.0**](./Changelog-v28#v2840-2022-10-20)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v38.1.2)
@@ -130,7 +130,7 @@
 
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v38.0.3/total)](https://github.com/cwtickle/danoniplus/archive/v38.0.3.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v38.0.3/support/v38?style=social)](https://github.com/cwtickle/danoniplus/compare/v38.0.3...support/v38#files_bucket)
 
-- 🐞 **C)** 色変化（ncolor_data）で矢印種類を省略したときに色変化対象が正しく反映されない問題を修正 ( PR [#1726](https://github.com/cwtickle/danoniplus/pull/1726) ) <- :boom: [**v38.0.0**](./Changelog-latest#v3800-2024-11-04)
+- 🐞 **C)** 色変化（ncolor_data）で矢印種類を省略したときに色変化対象が正しく反映されない問題を修正 ( PR [#1726](https://github.com/cwtickle/danoniplus/pull/1726) ) <- :boom: [**v38.0.0**](./Changelog-v38#v3800-2024-11-04)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v38.0.3)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v38.0.2...v38.0.3#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v38.0.3)
@@ -150,7 +150,7 @@
 
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v38.0.1/total)](https://github.com/cwtickle/danoniplus/archive/v38.0.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v38.0.1/support/v38?style=social)](https://github.com/cwtickle/danoniplus/compare/v38.0.1...support/v38#files_bucket)
 
-- 🐞 **B)** 結果画面で定義前に使われている定数がいる問題を修正 ( PR [#1722](https://github.com/cwtickle/danoniplus/pull/1722) ) <- :boom: [**v38.0.0**](./Changelog-latest#v3800-2024-11-04)
+- 🐞 **B)** 結果画面で定義前に使われている定数がいる問題を修正 ( PR [#1722](https://github.com/cwtickle/danoniplus/pull/1722) ) <- :boom: [**v38.0.0**](./Changelog-v38#v3800-2024-11-04)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v38.0.1)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v38.0.0...v38.0.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v38.0.1)
@@ -168,5 +168,5 @@
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v37.8.0..v38.0.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v38.0.0)
 > / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v38.0.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v38.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v38.0.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v38.0.0/js/lib/danoni_constants.js)<br>❤️ すずめ ( @suzme ), ショウタ
 
-[**<- v39**](./Changelog-latest) | **v38** | [**v37 ->**](./Changelog-v37)
+[**<- v39**](./Changelog-v39) | **v38** | [**v37 ->**](./Changelog-v37)
 
