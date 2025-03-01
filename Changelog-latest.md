@@ -34,7 +34,7 @@
 
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v40.0.1/total)](https://github.com/cwtickle/danoniplus/archive/v40.0.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v40.0.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v40.0.1...master#files_bucket)
 
-- 🐞 **B)** g_keyObjの自動削除処理でdivMax, keyGroupOrderが消えてしまう問題を修正 ( PR [#1797](https://github.com/cwtickle/danoniplus/pull/1797) ) <- :boom: [**v40.0.1**](./Changelog-latest#v4000-2025-03-01)
+- 🐞 **B)** g_keyObjの自動削除処理でdivMax, keyGroupOrderが消えてしまう問題を修正 ( PR [#1797](https://github.com/cwtickle/danoniplus/pull/1797) ) <- :boom: [**v40.0.0**](./Changelog-latest#v4000-2025-03-01)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v40.0.1)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v40.0.0...v40.0.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v40.0.1)
