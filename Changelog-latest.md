@@ -5,10 +5,10 @@
 [^ Back to All Version List (Security Policy)](https://github.com/cwtickle/danoniplus/security/policy)  
 [^ Back to Update Info](./UpdateInfo#-v40-changelog)
 
-| **v40** | [**v39 ->**](./Changelog-v39)  
+| **v40** | [**v39 ->**](./Changelog-v40)  
 (**🔖 [1 Release](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av40)** )
 
-## 🔃 Files changed (v39)
+## 🔃 Files changed (v40)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
@@ -16,7 +16,7 @@
 | /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v40.0.0/danoni_constants.js) | **v40.0.0** |
 
 <details>
-<summary>Changed file list before v37</summary>
+<summary>Changed file list before v39</summary>
 
 | Directory | FileName                                                                                                                                               |                                                                                              | Last Updated                                   |
 | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------- | ---------------------------------------------- |
