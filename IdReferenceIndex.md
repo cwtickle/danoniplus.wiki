@@ -51,6 +51,7 @@
   - lblTargetKey
   - keyListSprite
     - btn*KeyName*
+    - btnView*KeyName*
 - lblWorkDataView
 - lblKeyDataView
 - btnWorkStorage
