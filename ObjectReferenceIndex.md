@@ -3,7 +3,7 @@
 | [< ID一覧](./IdReferenceIndex) | **オブジェクト一覧** | [オブジェクト構成・ボタン >](./DOM) |
 
 # オブジェクトリファレンス
-- Base Version: [**v39.4.0**](./Changelog-v39#v3940-2025-02-10)
+- Base Version: [**v40.0.1**](./Changelog-latest#4001-2025-03-01)
 
 ## 主要オブジェクト
 - [g_rootObj](./obj-v0001-g_rootObj) [:pencil:](./obj-v0001-g_rootObj/_edit)
@@ -34,6 +34,7 @@
 - [g_escapeStr](./obj-v0023-g_escapeStr) [:pencil:](./obj-v0023-g_escapeStr/_edit)
 - [g_settings](./obj-v0025-g_settings) [:pencil:](./obj-v0025-g_settings/_edit)
 - g_moveSettingWindow
+- g_resetFunc
 - g_shuffleFunc
 - g_motionFunc
 - g_changeStairs
@@ -73,22 +74,26 @@
         - updateLocalDesc ()
     - **headerConvert** (_dosObj)
     - getDifSelectorUse (_headerFlg, _viewLists)
-2. [タイトル表示](./dsp-m0002-titleInit)
+1. [タイトル表示](./dsp-m0002-titleInit)
     - titleInit ()
        - getLinkSiz (_name)
        - createCreditBtn (_id, _text, _url)
     - flowTitleTimeline ()
-3. [設定画面表示](./dsp-m0003-optionInit)
+1. データ管理画面
+    - dataMgtInit ()
+1. 前提条件画面
+    - preconditionInit ()
+1. [設定画面表示](./dsp-m0003-optionInit)
     - optionInit ()  
-4. [設定画面（Display）表示](./dsp-m0004-settingsDisplayInit)
+1. [設定画面（Display）表示](./dsp-m0004-settingsDisplayInit)
     - settingsDisplayInit ()  
-5. 拡張設定画面表示
+1. 拡張設定画面表示
     - exSettingInit ()  
-6. キーコンフィグ画面表示
+1. キーコンフィグ画面表示
     - keyConfigInit ()
       - getKeyConfigColor (_j, _colorPos)
       - searchPattern (_tempPtn, _sign, _transKeyUse, _keyCheck)
-7. [プレイ開始前設定](./dsp-m0006-loadingScoreInit)
+1. [プレイ開始前設定](./dsp-m0006-loadingScoreInit)
     - loadMusic ()
     - setAudio (_url)
     - initWebAudioAPIfromBase64 (_url)
@@ -96,7 +101,7 @@
     - musicAfterLoaded ()
     - loadingScoreInit ()
        - setData (_data, _minLength)
-8. プレイ画面表示
+1. プレイ画面表示
     - mainInit ()
       - checkMusicSiz (_text, _siz)
       - mainKeyDownActFunc[_autoAllFlg] (_keyCode)
@@ -116,7 +121,7 @@
       - **makeFrzArrow** (_attrs, _arrowCnt, _name, _normalColor, _barColor, _shadowColor)
       - **movFrzArrow** (_j, _k, _name)
     - flowTimeline ()
-9. 結果画面表示
+1. 結果画面表示
     - resultInit ()
       - withOptions (_flg, _defaultSet, _displayText)
       - copyResultImageData (_msg)
@@ -167,6 +172,11 @@
 - [**splitLF** (_str)](./fnc-c0045-splitLF) [:pencil:](./fnc-c0045-splitLF/_edit)
 - [**splitLF2** (_str, _delim)](./fnc-c0045-splitLF#splitlf2) [:pencil:](./fnc-c0045-splitLF/_edit)
 - splitComma (_str)
+- parseStorageData (_keyName, _default)
+- sortObjectByKeys (_obj)
+- getIndent (_level)
+- viewKeyStorage (_name, _key)
+- formatObject (_obj, _indent, {seen, colorFmt, key}, _parent)
 - makeDedupliArray (_array1, ..._arrays)
 - **copyArray2d** (_array2d)
 - **sumData** (_array)
@@ -277,6 +287,7 @@
 - drawTitleResultMotion (_spriteName)
 - getShadowColor (_colorPos, _arrowColor)
 - getKeyInfo ()
+- setPlayingShortcut ()
 - updateKeyInfo (_header, _keyCtrlPtn)
 - changeSetColor()
 - resetColorType ({ _from, _to, _fromObj, _toObj })
@@ -428,14 +439,14 @@
 - **setMotionOnFrame** ()
 - getBoostTrace (_frms, _spd, _pnFlg)
 - getBrakeTrace (_frms)
-- **getFirstArrivalFrame** (_startFrame, _speedOnFrame, motionOnFrame)
-- **pushArrows** (_dataObj, _speedOnFrame, _motionOnFrame, _firstArrivalFrame)
+- **getFirstArrivalFrame** (_startFrame, _speedOnFrame)
+- **pushArrows** (_dataObj, _speedOnFrame, _firstArrivalFrame)
   - **setNotes** (_j, _k, _data, _startPoint, _header, _frzFlg, { initY, initBoostY, arrivalFrame, motionFrame })
   - **calcNotes** (_j, _data, _header, _frzFlg)
   - getTimingData (_data)
   - **calcDataTiming** (_type, _header, _setFunc, { _term, _colorFlg, _calcFrameFlg } )
   - **calcAnimationData** (_type, _data)
-- **getArrowStartFrame** (_frame, _speedOnFrame, _motionOnFrame)
+- **getArrowStartFrame** (_frame, _speedOnFrame)
 - **getFrzLength** (_speedOnFrame, _startFrame, _endFrame)
 - **convertReplaceNums** ()
 - **pushColors** (_header, _frame, _val, _colorCd, _allFlg, _pattern)
