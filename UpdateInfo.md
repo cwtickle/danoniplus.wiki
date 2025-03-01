@@ -8,6 +8,22 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
+## ⭐ v40 ([Changelog](./Changelog-latest))
+
+- デバッグ用に主要オブジェクトの中身を表示する画面を実装
+- カスタムキー定義を複数定義できるよう変更
+- 未使用のg_keyObjプロパティをタイトル表示後に削除するよう変更
+
+### 💡 Feature Updates
+
+- [**v40.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v40.0.0)
+
+### 📔 Documentation
+
+- [ID一覧](./IdReferenceIndex)
+- [カスタム関数の定義](./AboutCustomFunction)
+- [アップグレードガイド](./MigrationGuide)
+
 ## ⭐ v39 ([Changelog](./Changelog-v39))
 
 - Ex-Settings画面を追加
