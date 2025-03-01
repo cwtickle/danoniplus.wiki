@@ -35,6 +35,7 @@
 - [g_settings](./obj-v0025-g_settings) [:pencil:](./obj-v0025-g_settings/_edit)
 - g_moveSettingWindow
 - g_resetFunc
+- g_storageFunc
 - g_shuffleFunc
 - g_motionFunc
 - g_changeStairs
@@ -441,7 +442,7 @@
 - getBrakeTrace (_frms)
 - **getFirstArrivalFrame** (_startFrame, _speedOnFrame)
 - **pushArrows** (_dataObj, _speedOnFrame, _firstArrivalFrame)
-  - **setNotes** (_j, _k, _data, _startPoint, _header, _frzFlg, { initY, initBoostY, arrivalFrame, motionFrame })
+  - **setNotes** (_j, _k, _data, _startPoint, _header, _frzFlg, { initY, initBoostY, arrivalFrame })
   - **calcNotes** (_j, _data, _header, _frzFlg)
   - getTimingData (_data)
   - **calcDataTiming** (_type, _header, _setFunc, { _term, _colorFlg, _calcFrameFlg } )
