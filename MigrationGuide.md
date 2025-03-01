@@ -18,6 +18,7 @@ ReleasesのFiles Changedの項目を参照してください。
 - 基本的に影響はないと思いますが、譜面ヘッダーのdifDataのキー名を外部から直接変更している場合、  
 遅くともタイトル画面表示までに変更するようにしてください。  
 - g_customJsObj.preTitle での変更を推奨。g_customJsObj.title (旧関数: customTitleInit)でも問題ありません。
+- g_headerObj.keyLists に対象がいるかどうかで判断しています。この変数に必要なキー種を入れるようにしてください。
 
 ## ⭐ v38 -> v39
 ReleasesのFiles Changedの項目を参照してください。
