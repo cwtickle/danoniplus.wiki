@@ -6,14 +6,14 @@
 [^ Back to Update Info](./UpdateInfo#-v40-changelog)
 
 | **v40** | [**v39 ->**](./Changelog-v39)  
-(**🔖 [2 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av40)** )
+(**🔖 [3 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av40)** )
 
 ## 🔃 Files changed (v40)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v40.0.1/danoni_main.js)      | **v40.0.1**  |
-| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v40.0.1/danoni_constants.js) | **v40.0.1** |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v40.1.0/danoni_main.js)      | **v40.1.0**  |
+| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v40.1.0/danoni_constants.js) | **v40.1.0** |
 
 <details>
 <summary>Changed file list before v39</summary>
@@ -29,6 +29,18 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v40.1.0 ([2025-03-02](https://github.com/cwtickle/danoniplus/releases/tag/v40.1.0))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v40.1.0/total)](https://github.com/cwtickle/danoniplus/archive/v40.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v40.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v40.1.0...master#files_bucket)
+
+- 🛠️ ローカル・特定ドメインにのみ常時デバッグモードにするよう変更 ( PR [#1799](https://github.com/cwtickle/danoniplus/pull/1799), [#1800](https://github.com/cwtickle/danoniplus/pull/1800) )
+- 🛠️ 新規画面追加時に、g_btnWaitFrameやg_btnPatternsを必須にしないよう変更 ( PR [#1801](https://github.com/cwtickle/danoniplus/pull/1801) )
+- 🛠️ キーコンフィグ保存時にコピーする元の配列が未定義の場合、それがコピーされないよう見直し ( PR [#1802](https://github.com/cwtickle/danoniplus/pull/1802) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v40.1.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v40.0.1...v40.1.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v40.1.0)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v40.1.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v40.1.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v40.1.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v40.1.0/js/lib/danoni_constants.js)
 
 ## v40.0.1 ([2025-03-01](https://github.com/cwtickle/danoniplus/releases/tag/v40.0.1))
 
