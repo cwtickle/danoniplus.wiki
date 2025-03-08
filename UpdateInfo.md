@@ -13,10 +13,12 @@
 - デバッグ用に主要オブジェクトの中身を表示する画面を実装
 - カスタムキー定義を複数定義できるよう変更
 - 未使用のg_keyObjプロパティをタイトル表示後に削除するよう変更
+- エディターのカスタムキー定義を自動生成する機能を追加
+- 前提条件画面のオブジェクトに対してクリップボードへコピーする機能を追加
 
 ### 💡 Feature Updates
 
-- [v40.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v40.2.0) / [v40.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v40.1.0) / [**v40.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v40.0.0)
+- [v40.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v40.3.0) / [v40.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v40.2.0) / [v40.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v40.1.0) / [**v40.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v40.0.0)
 
 ### 📔 Documentation
 
