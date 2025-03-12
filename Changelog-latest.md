@@ -13,7 +13,7 @@
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
 | /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v40.4.1/danoni_main.js)      | **v40.4.1**  |
-| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v40.4.0/danoni_constants.js) | **v40.4.0**  |
+| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v40.4.0/danoni_constants.js) | [v40.4.0](./Changelog-latest#v4040-2025-03-12)  |
 
 <details>
 <summary>Changed file list before v39</summary>
