@@ -32,22 +32,17 @@
 - jsdelivr, UNPKGのjs/css/svgファイルを利用する場合
   - jsdelivr, UNPKGについてはバージョン指定が可能です。
 ```html
-<!-- jsdelivr (最新) -->
+<!-- jsdelivr (最新, v40の最新, v40.5の最新, バージョン固定) -->
 <script src="https://cdn.jsdelivr.net/npm/danoniplus/js/danoni_main.min.js" charset="UTF-8">
-<!-- jsdelivr (v40の最新) -->
 <script src="https://cdn.jsdelivr.net/npm/danoniplus@40/js/danoni_main.min.js" charset="UTF-8">
-<!-- jsdelivr (v40.5の最新) -->
 <script src="https://cdn.jsdelivr.net/npm/danoniplus@40.5/js/danoni_main.min.js" charset="UTF-8">
-<!-- jsdelivr (バージョン固定) -->
 <script src="https://cdn.jsdelivr.net/npm/danoniplus@40.5.4/js/danoni_main.min.js" charset="UTF-8">
-
-<!-- UNPKG (最新) -->
+```
+```html
+<!-- UNPKG (最新, v40の最新, v40.5の最新, バージョン固定) -->
 <script src="https://unpkg.com/danoniplus/js/danoni_main.min.js" charset="UTF-8">
-<!-- UNPKG (v40の最新) -->
 <script src="https://unpkg.com/danoniplus@40/js/danoni_main.min.js" charset="UTF-8">
-<!-- UNPKG (v40.5の最新) -->
 <script src="https://unpkg.com/danoniplus@40.5/js/danoni_main.min.js" charset="UTF-8">
-<!-- UNPKG (バージョン固定) -->
 <script src="https://unpkg.com/danoniplus@40.5.4/js/danoni_main.min.js" charset="UTF-8">
 ```
 
