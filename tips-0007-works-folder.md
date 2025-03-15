@@ -24,13 +24,36 @@
 
 - GitHub Pagesに配置しているjs/css/svgファイルを利用する場合
    - この方法を利用する場合、jsファイル、cssファイルなどの個別ファイルのアップロードが不要です。
-   - 個別のjs/cssファイルを使用する場合には不向きです。(カレントディレクトリ指定を行えば一応可能)
+   - 個別のjs/cssファイルを使用する場合はver38.1.0以降、個別のスキンファイルについてはver40.4.0以降であれば可能です。
 ```html
 <script src="https://cwtickle.github.io/danoniplus/js/danoni_main.js" charset="UTF-8">
 ```
 
+- jsdelivr, UNPKGのjs/css/svgファイルを利用する場合
+  - jsdelivr, UNPKGについてはバージョン指定が可能です。
+```html
+<!-- jsdelivr (最新) -->
+<script src="https://cdn.jsdelivr.net/npm/danoniplus/js/danoni_main.min.js" charset="UTF-8">
+<!-- jsdelivr (v40の最新) -->
+<script src="https://cdn.jsdelivr.net/npm/danoniplus@40/js/danoni_main.min.js" charset="UTF-8">
+<!-- jsdelivr (v40.5の最新) -->
+<script src="https://cdn.jsdelivr.net/npm/danoniplus@40.5/js/danoni_main.min.js" charset="UTF-8">
+<!-- jsdelivr (バージョン固定) -->
+<script src="https://cdn.jsdelivr.net/npm/danoniplus@40.5.4/js/danoni_main.min.js" charset="UTF-8">
+
+<!-- UNPKG (最新) -->
+<script src="https://unpkg.com/danoniplus/js/danoni_main.min.js" charset="UTF-8">
+<!-- UNPKG (v40の最新) -->
+<script src="https://unpkg.com/danoniplus@40/js/danoni_main.min.js" charset="UTF-8">
+<!-- UNPKG (v40.5の最新) -->
+<script src="https://unpkg.com/danoniplus@40.5/js/danoni_main.min.js" charset="UTF-8">
+<!-- UNPKG (バージョン固定) -->
+<script src="https://unpkg.com/danoniplus@40.5.4/js/danoni_main.min.js" charset="UTF-8">
+```
+
 ## 動作確認バージョン
 - [v27.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.1.0)以降で利用可能です。
+- jsdelivrを利用する場合は[v40.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v40.4.0)以降、UNPKGを利用する場合は[v40.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v40.5.4)以降が必要です。
 
 ## ページ作成者
 - ティックル
