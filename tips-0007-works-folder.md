@@ -40,10 +40,10 @@
 ```
 ```html
 <!-- UNPKG (最新, v40の最新, v40.5の最新, バージョン固定) -->
-<script src="https://unpkg.com/danoniplus/js/danoni_main.min.js" charset="UTF-8">
-<script src="https://unpkg.com/danoniplus@40/js/danoni_main.min.js" charset="UTF-8">
-<script src="https://unpkg.com/danoniplus@40.5/js/danoni_main.min.js" charset="UTF-8">
-<script src="https://unpkg.com/danoniplus@40.5.4/js/danoni_main.min.js" charset="UTF-8">
+<script src="https://unpkg.com/danoniplus/js/danoni_main.js" charset="UTF-8">
+<script src="https://unpkg.com/danoniplus@40/js/danoni_main.js" charset="UTF-8">
+<script src="https://unpkg.com/danoniplus@40.5/js/danoni_main.js" charset="UTF-8">
+<script src="https://unpkg.com/danoniplus@40.5.4/js/danoni_main.js" charset="UTF-8">
 ```
 
 ## 動作確認バージョン
