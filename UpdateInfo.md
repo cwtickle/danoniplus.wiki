@@ -18,10 +18,11 @@
 - CDNとしてjsdelivr, UNPKGをリモート対象に追加
 - リモート指定のとき、デフォルトのスキンファイル以外はリモートのファイルを取得しないよう変更
 - リモート接続時の画像ファイルについて、カスタム分は自サーバーから取得するよう変更
+- カスタムJS・CSSファイル、画像ファイルにおいて条件付きで外部リモートからの指定を許可するよう変更
 
 ### 💡 Feature Updates
 
-- [v40.5.2](https://github.com/cwtickle/danoniplus/releases/tag/v40.5.2) / [v40.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v40.4.0) / [v40.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v40.3.0) / [v40.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v40.2.0) / [v40.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v40.1.0) / [**v40.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v40.0.0)
+- [v40.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v40.6.0) / [v40.5.2](https://github.com/cwtickle/danoniplus/releases/tag/v40.5.2) / [v40.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v40.4.0) / [v40.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v40.3.0) / [v40.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v40.2.0) / [v40.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v40.1.0) / [**v40.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v40.0.0)
 
 ### 📔 Documentation
 
