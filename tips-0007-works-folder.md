@@ -46,6 +46,35 @@
 <script src="https://unpkg.com/danoniplus@40.5.4/js/danoni_main.js" charset="UTF-8">
 ```
 
+### jsdelivrのCDNを使ったファイルの動的更新
+
+- jsdelivrのCDNを使って、動的にバージョンを変えることができます。
+- 下記のファイルを danoni_main.js として保存・上書きし、jsフォルダ上に「version.txt」を用意します。
+
+```javascript
+// バージョン情報を取得してスクリプトタグを生成
+const randTime = Date.now();
+fetch(`../js/version.txt?${randTime}`)
+  .then(response => response.text())
+  .then(version => {
+    const script = document.createElement('script');
+    script.src = `https://cdn.jsdelivr.net/npm/danoniplus@${version}/js/danoni_main.min.js`;
+    document.head.appendChild(script); // スクリプトをヘッダーに追加
+    console.log(`Loaded version: ${version}`);
+  })
+  .catch(error => {
+    console.error('Failed to load version:', error);
+  });
+```
+
+#### version.txt
+
+- version.txtには、バージョン名を「x.y.z」の形式で指定します。
+```
+40.5.4
+```
+
+
 ## 動作確認バージョン
 - [v27.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.1.0)以降で利用可能です。
 - jsdelivrを利用する場合は[v40.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v40.4.0)以降、UNPKGを利用する場合は[v40.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v40.5.4)以降が必要です。
