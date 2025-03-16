@@ -6,13 +6,13 @@
 [^ Back to Update Info](./UpdateInfo#-v40-changelog)
 
 | **v40** | [**v39 ->**](./Changelog-v39)  
-(**🔖 [11 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av40)** )
+(**🔖 [12 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av40)** )
 
 ## 🔃 Files changed (v40)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v40.5.4/danoni_main.js)      | **v40.5.4**  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v40.6.0/danoni_main.js)      | **v40.6.0**  |
 | /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v40.5.2/danoni_constants.js) | [v40.5.2](./Changelog-latest#v4052-2025-03-12)  |
 
 <details>
@@ -29,6 +29,19 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v40.6.0 ([2025-03-16](https://github.com/cwtickle/danoniplus/releases/tag/v40.6.0))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v40.6.0/total)](https://github.com/cwtickle/danoniplus/archive/v40.6.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v40.6.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v40.6.0...master#files_bucket)
+
+- ⭐ カスタムJS・CSSファイル、画像ファイルにおいて条件付きで外部リモートからの指定を許可するよう変更 ( PR [#1828](https://github.com/cwtickle/danoniplus/pull/1828) )
+- 🛠️ 外部参照を許可するドメインを変更 ( PR [#1826](https://github.com/cwtickle/danoniplus/pull/1826) )
+- 🛠️ 前提条件表示で、keyRetryX, keyTitleBackX を keyCtrlX のようにキーコードの横にキー名を併記するよう変更 ( PR [#1827](https://github.com/cwtickle/danoniplus/pull/1827) )
+- 🛠️ 前提条件表示で、値が「ON」のときの表示をブール値の表示と同様に変更 ( PR [#1827](https://github.com/cwtickle/danoniplus/pull/1827) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v40.6.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v40.5.4...v40.6.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v40.6.0)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v40.6.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v40.6.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v40.6.0/js/danoni_main.js)
 
 ## v40.5.4 ([2025-03-14](https://github.com/cwtickle/danoniplus/releases/tag/v40.5.4))
 
