@@ -137,7 +137,7 @@ const g_dataSetObj = {
 |\$txt|列の上部に表示するテキスト。割り当てキー名を表示します。<br>1つのキーに対して複数ある場合でも表示は1種類のみです。<br>また、区切り文字の関係でカンマが使えないためカンマは除去します。|
 |\$conv1|範囲内のノート位置変換を行うルーチン。ミラー配置のみ自動生成します。<br>既存のシャッフルグループを使って、シャッフルグループ間でミラーになるように設定します。<br>複数あれば、複数分自動生成されます。|
 
-<img src="https://github.com/user-attachments/assets/a2d92a93-e04a-4305-b4b0-5a44d4a1f99f" width="70%">
+<img src="https://github.com/user-attachments/assets/a2d92a93-e04a-4305-b4b0-5a44d4a1f99f" width="80%">
 
 ## 更新履歴
 
