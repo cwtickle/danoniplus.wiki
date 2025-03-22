@@ -11,12 +11,12 @@
 ## 共通
 
 - 前提条件画面で表示するオブジェクトの一覧は`g_settings.preconditions`で管理しています。
-- ver40.6.0時点のリストは次の通りです。カスタムJS側で追加も可能です。
+- ver40.7.0時点のリストは次の通りです。カスタムJS側で追加も可能です。
 
 ```javascript
 g_settings.preconditions = [
     `g_rootObj`, `g_headerObj`, `g_keyObj`, `g_scoreObj`, `g_workObj`,
-    `g_detailObj`, `g_stateObj`, `g_attrObj`, `g_editorTmp`,
+    `g_detailObj`, `g_stateObj`, `g_attrObj`, `g_editorTmp`, `g_editorTmp2`,
 ];
 ```
 
@@ -86,7 +86,7 @@ const g_dataSetObj = {
 <img src="https://github.com/user-attachments/assets/5cb1e038-7b7e-4522-8676-eefb92d06e84" width="50%">
 
 
-## 外部エディター用カスタムキー定義 (g_editorTmp)
+## カスタムキー定義 / Dancing☆Onigiriエディター (CW Edition対応)
 
 - g_editorTmpオブジェクトにて、Dancing☆Onigiri エディター(CW Edition対応)で使える定義フォーマットを自動生成します。
 
@@ -119,13 +119,32 @@ const g_dataSetObj = {
 
 <img src="https://github.com/user-attachments/assets/1e7fefe0-3695-486e-a702-a481e961d05a" width="90%">
 
+
+## カスタムキー定義 / ダンおに譜面作成エディタ ver3
+
+- g_editorTmp2オブジェクトにて、ダンおに譜面作成エディタ ver3で使える定義フォーマットを自動生成します。
+
+### 基本仕様
+
+- カスタムキーが複数ある場合は複数分出力されるので、切り取って使うことを想定しています。
+- 出力時の文字コードはUTF-8です。エディターのテンプレートファイルがANSI（SHIFT-JIS）のため、ファイル保存時はANSI（SHIFT-JIS）に変換して保存してください。
+
+|項目|自動生成仕様|
+|----|----|
+|\$key|カスタムキー定義のキー数。keyNameXで設定している名前ではありません。|
+|\$map|レーンごとの色。最大7つまで指定可能なため、7つを超えた場合は0から振り直します。<br>また、CW Editionと異なりおにぎりが0相当（CW Editonは2）のため、<br>0～2に限り1, 2, 0の順に割り当てます。|
+|\$pos|列の幅。デフォルトは24で、矢印以外が指定された場合に28に設定します。<br>※stepRtnXの値を参照して決定しています。|
+|\$txt|列の上部に表示するテキスト。割り当てキー名を表示します。<br>1つのキーに対して複数ある場合でも表示は1種類のみです。<br>また、区切り文字の関係でカンマが使えないためカンマは除去します。|
+|\$conv1|範囲内のノート位置変換を行うルーチン。ミラー配置のみ自動生成します。<br>既存のシャッフルグループを使って、シャッフルグループ間でミラーになるように設定します。<br>複数あれば、複数分自動生成されます。|
+
 ## 更新履歴
 
 |Version|変更内容|
 |----|----|
+|[v40.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v40.7.0)|・ダンおに譜面作成エディタ ver3のカスタムキー定義を自動生成する機能を追加<br>・Dancing☆Onigiri エディター(CW Edition対応)についてカスタムキー定義のorderGroupsの自動生成に対応|
 |[v40.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v40.6.0)|・keyRetryX, keyTitleBackX について実際の割り当てキーを表示する設定を追加<br>・値が「ON」を検知して装飾する設定を追加|
 |[v40.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v40.3.1)|・配列のセット表示の設定を追加|
-|[v40.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v40.3.0)|・エディターのカスタムキー定義を自動生成する機能を追加|
+|[v40.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v40.3.0)|・Dancing☆Onigiriエディター (CW Edition対応)のカスタムキー定義を自動生成する機能を追加|
 |[v40.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v40.2.0)|・ブール値を検知して装飾する設定を追加<br>・スクロール方向の表示の装飾設定を追加|
 |[v40.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v40.0.0)|・配列長が100以上のときに配列要素ごとに表示する設定を追加|
 |[v39.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v39.7.0)|・カラーコード部分に実際の色を表示する設定を追加<br>・キーコードに実際の割り当てキーを表示する設定を追加|
