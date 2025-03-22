@@ -9,6 +9,17 @@
 - 基本的にJSON形式でフォーマットして表示しますが、画面表示時は装飾を入れています。
 
 ## 共通
+
+- 前提条件画面で表示するオブジェクトの一覧は`g_settings.preconditions`で管理しています。
+- ver40.6.0時点のリストは次の通りです。カスタムJS側で追加も可能です。
+
+```javascript
+g_settings.preconditions = [
+    `g_rootObj`, `g_headerObj`, `g_keyObj`, `g_scoreObj`, `g_workObj`,
+    `g_detailObj`, `g_stateObj`, `g_attrObj`, `g_editorTmp`,
+];
+```
+
 ### オブジェクト
 
 - `"プロパティ名": {内容}`の形式で表示します。
