@@ -1,6 +1,6 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/AboutFrameProcessing) | Japanese** 
 
-| [< オブジェクト構成・ボタン](./DOM) | **疑似フレーム処理仕様** | [カスタムjs(スキンjs)による処理割込み >](./AboutCustomJs) |
+| [< オブジェクト表示仕様](./AboutObjectViewing) | **疑似フレーム処理仕様** | [カスタムjs(スキンjs)による処理割込み >](./AboutCustomJs) |
 
 # 擬似フレーム処理仕様
 - Dancing☆Onigiri (CW Edition)では旧Flashでのフレーム処理を再現するため、  
@@ -59,4 +59,4 @@ setTimeoutの仕様で、処理が遅れていても4msはウェイトが入り�
 |[v23.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.0.0)|・音楽再生位置の調整により、疑似的に0.1フレーム単位のAdjustmentが使えるよう拡張|
 |[v1.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|・初期実装|
 
-| [< オブジェクト構成・ボタン](./DOM) | **疑似フレーム処理仕様** | [カスタムjs(スキンjs)による処理割込み >](./AboutCustomJs) |
+| [< オブジェクト表示仕様](./AboutObjectViewing) | **疑似フレーム処理仕様** | [カスタムjs(スキンjs)による処理割込み >](./AboutCustomJs) |
