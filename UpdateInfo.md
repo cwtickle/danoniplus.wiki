@@ -29,6 +29,7 @@
 - [ID一覧](./IdReferenceIndex)
 - [オブジェクト一覧](./ObjectReferenceIndex)
 - [カスタム関数の定義](./AboutCustomFunction)
+- [オブジェクト表示仕様](./AboutObjectViewing)
 - [アップグレードガイド](./MigrationGuide)
 
 ## ⭐ v39 ([Changelog](./Changelog-v39))
