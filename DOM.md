@@ -1,6 +1,6 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/DOM) | Japanese** 
 
-| [< オブジェクト一覧](./ObjectReferenceIndex) | **オブジェクト構成・ボタン** | [疑似フレーム処理仕様 >](./AboutFrameProcessing) |
+| [< オブジェクト一覧](./ObjectReferenceIndex) | **オブジェクト構成・ボタン** | [オブジェクト表示仕様 >](./AboutObjectViewing) |
 
 # オブジェクト構成・ボタン
 Dancing☆Onigiri(CW Edition)では、  
@@ -114,4 +114,4 @@ jは矢印番号、kはその矢印が何番目の矢印かを表します。
 |Gitter|Twitterの代わりに投稿可能なGitterを別タブで表示します。|
 |Retry|もう一度同じ設定でプレイします。|
 
-| [< オブジェクト一覧](./ObjectReferenceIndex) | **オブジェクト構成・ボタン** | [疑似フレーム処理仕様 >](./AboutFrameProcessing) |
+| [< オブジェクト一覧](./ObjectReferenceIndex) | **オブジェクト構成・ボタン** | [オブジェクト表示仕様 >](./AboutObjectViewing) |
