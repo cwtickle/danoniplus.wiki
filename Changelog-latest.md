@@ -6,14 +6,14 @@
 [^ Back to Update Info](./UpdateInfo#-v40-changelog)
 
 | **v40** | [**v39 ->**](./Changelog-v39)  
-(**🔖 [13 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av40)** )
+(**🔖 [14 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av40)** )
 
 ## 🔃 Files changed (v40)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v40.7.0/danoni_main.js)      | **v40.7.0**  |
-| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v40.7.0/danoni_constants.js) | **v40.7.0**  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v40.7.1/danoni_main.js)      | **v40.7.1**  |
+| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v40.7.0/danoni_constants.js) | [v40.7.0](./Changelog-latest#v4070-2025-03-22)  |
 
 <details>
 <summary>Changed file list before v39</summary>
@@ -29,6 +29,16 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v40.7.1 ([2025-03-24](https://github.com/cwtickle/danoniplus/releases/tag/v40.7.1))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v40.7.1/total)](https://github.com/cwtickle/danoniplus/archive/v40.7.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v40.7.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v40.7.1...master#files_bucket)
+
+- 🛠️ 初期ロード方法をwindow.onloadからreadyStateをチェックする方法に変更 ( PR [#1834](https://github.com/cwtickle/danoniplus/pull/1834) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v40.7.1)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v40.7.0...v40.7.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v40.7.1)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v40.7.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v40.7.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v40.7.1/js/danoni_main.js)
 
 ## v40.7.0 ([2025-03-22](https://github.com/cwtickle/danoniplus/releases/tag/v40.7.0))
 
