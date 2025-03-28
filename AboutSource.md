@@ -1,6 +1,6 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/AboutSource) | Japanese** 
 
-| [< 作品データのWeb公開方法](./forParaFlaUser) | **ソースの構成** | [オンラインイベント(祭り)への参加ガイドライン >](./HowToJoinEvents) |
+| [< 作品データのWeb公開方法](./HowToFileUpload) | **ソースの構成** | [オンラインイベント(祭り)への参加ガイドライン >](./HowToJoinEvents) |
 
 # ソースの構成
 Dancing☆Onigiri(CW Edition)ソースの各ファイルの詳細説明です。  
@@ -27,7 +27,7 @@ Dancing☆Onigiri(CW Edition)ソースの各ファイルの詳細説明です。
 |img|aaShadow.svg(png)|*|AAキャラクタの裏側描画用。フリーズアローで使う。|
 |js|---|*|Dancing☆Onigiri(CW Edition)のソースの多くはここで記載されている。<br>danoni_main.jsは必須。他のcustomファイルは作品別に設定を分けたり、名前を変えたりできる。[譜面ヘッダー#customjs](dos-h0019-customjs)にて設定が可能。|
 |js|lib/danoni_constants.js|*|定数管理ファイル。danoni_main.jsとセットで更新される場合がある。|
-|js|lib/danoni_legacy_function.js||過去互換関数。customで利用していない限りは不要。|
+|js|lib/legacy_functions.js||過去互換関数。customで利用していない限りは不要。|
 |js|lib/danoni_localbinary.js||ローカル起動用のデフォルト画像セット。<br>このファイルはサーバーにアップする必要はありません。|
 |js|danoni_main.js|*|メインソース。danoni_main.cssとセットで使用。<br>ライブラリのような位置づけで、通常このファイルがバージョンアップのたびに差し替えられる。<br>改造したいときは、下記customファイルの利用を推奨。|
 |js|template/danoni_setting.js||ユーザ共通設定。<br>ver3.0.0より追加。作品共通で設定する項目に使用する。<br>使用するときはjs/直下に配置する。|
@@ -47,4 +47,4 @@ Dancing☆Onigiri(CW Edition)ソースの各ファイルの詳細説明です。
 |skin|danoni_skin_blank.css||スキン2つ目テンプレート|
 |skin|danoni_skin_blank.js||スキン2つ目拡張テンプレート|
 
-| [< 作品データのWeb公開方法](./forParaFlaUser) | **ソースの構成** | [オンラインイベント(祭り)への参加ガイドライン >](./HowToJoinEvents) |
+| [< 作品データのWeb公開方法](./HowToFileUpload) | **ソースの構成** | [オンラインイベント(祭り)への参加ガイドライン >](./HowToJoinEvents) |
