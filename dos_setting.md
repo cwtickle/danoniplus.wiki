@@ -21,7 +21,7 @@
 |[プレイ画面制御](dos-s0007-viewControl) [:pencil:](dos-s0007-viewControl/_edit)|**wordAutoReverse** (Reverse時の歌詞の自動反転制御設定)<br>**unStockCategories** (フェードイン前のデータを保持しない種別の設定)<br>**stockForceDelList** (フェードイン前のデータを保持しないパターンの設定)<br>**scAreaWidth** (ショートカットキーエリアの横幅拡張設定)<br>**playingLayout** (プレイ画面の表示レイアウト)<br>**playingX / playingY** (ゲーム表示エリアのX, Y座標)<br>**playingWidth / playingHeight** (ゲーム表示エリアの横幅、高さ)|
 |[リザルトデータ](dos-s0008-resultVals) [:pencil:](dos-s0008-resultVals/_edit)|**resultFormat** (リザルトデータのフォーマット設定)<br>**resultVals** (リザルトデータ用のカスタム変数群)<br>**resultValsView** (リザルトデータ用のカスタム変数の画像表示設定)|
 |[ラベルテキスト・メッセージ](dos-s0009-labelUpdate) [:pencil:](dos-s0009-labelUpdate/_edit)|**lblName** (ラベルテキスト設定)<br>**msg** (オンマウステキスト、確認メッセージ定義設定)<br> **lblRenames** (設定名の上書き可否設定)|
-|[カスタムキー定義](dos-s0010-customKeys) [:pencil:](dos-s0010-customKeys/_edit)|**keysData** (共通カスタムキー定義)<br>**keysDataLib** (ライブラリ用カスタムキー定義)|
+|[カスタムキー定義](dos-s0010-customKeys) [:pencil:](dos-s0010-customKeys/_edit)|**keysDataLocal** (共通カスタムキー定義)<br>**keysDataLib** (ライブラリ用カスタムキー定義)|
 
 
 ## 更新履歴（共通）
