@@ -77,6 +77,7 @@ end;
 
 |Version|変更内容|
 |----|----|
+|[v38.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v38.3.1)|・フリーズアローの末尾付近に矢印がいる場合の判定不具合を修正 [#1744](https://github.com/cwtickle/danoniplus/pull/1744)|
 |[v35.4.3](https://github.com/cwtickle/danoniplus/releases/tag/v35.4.3)|・フリーズアローの終点と次のフリーズアローの始点が近い場合の判定不具合を修正 [#1627](https://github.com/cwtickle/danoniplus/pull/1627)|
 |[v33.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.2)|・フリーズアローの終点と次のフリーズアローの始点が近い場合の判定不具合を修正 [#1530](https://github.com/cwtickle/danoniplus/pull/1530)|
 |[v32.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.5.0)|・空押し判定実装|
