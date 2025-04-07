@@ -6,6 +6,127 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases)をご覧ください。
 - 更新情報の概要については[更新情報(UpdateInfo)](./UpdateInfo)もご覧ください。
 
+## ⭐ v40 -> v41
+ReleasesのFiles Changedの項目を参照してください。
+
+### 1. g_scoreObj, g_workObjのプロパティの動的削除
+
+- ver41.0.0より、作品中で使っていない機能のプロパティは動的に削除されるようになります。
+
+#### g_scoreObjの動的削除プロパティ
+
+- acolorData
+- acolorDummyData
+
+#### g_workObjの動的削除プロパティ (未使用時のみ)
+
+##### i) 色変化
+
+- mkColor
+- mkColorCd
+- mkColorShadow
+- mkColorShadowCd
+- mkFColorNormal
+- mkFColorNormalCd
+- mkFColorNormalBar
+- mkFColorNormalBarCd
+- mkFColorNormalShadow
+- mkFColorNormalShadowCd
+- mkFColorHit
+- mkFColorHitCd
+- mkFColorHitBar
+- mkFColorHitBarCd
+- mkFColorHitShadow
+- mkFColorHitShadowCd
+- mkArrowColorChangeAll
+- mkFrzColorChangeAll
+
+##### ii) スクロール変化
+
+- mkScrollchArrow
+- mkScrollchStep
+- mkScrollchArrowDir
+- mkScrollchStepDir
+- mkScrollchArrowLayer
+- mkScrollchStepLayer
+
+##### iii) 矢印・フリーズアローモーション
+
+- mkArrowCssMotion
+- mkArrowCssMotionName
+- mkFrzCssMotion
+- mkFrzCssMotionName
+
+##### iv) ダミーノーツ全般
+
+- mkDummyArrow
+- mkDummyFrzArrow
+- mkDummyFrzLength
+- mkDummyColor
+- mkDummyColorCd
+- mkDummyColorShadow
+- mkDummyColorShadowCd
+- mkDummyScrollchArrow
+- mkDummyScrollchStep
+- mkDummyScrollchArrowDir
+- mkDummyScrollchStepDir
+- mkDummyScrollchArrowLayer
+- mkDummyScrollchStepLayer
+- mkDummyFColorNormal
+- mkDummyFColorNormalCd
+- mkDummyFColorNormalBar
+- mkDummyFColorNormalBarCd
+- mkDummyFColorNormalShadow
+- mkDummyFColorNormalShadowCd
+- mkDummyFColorHit
+- mkDummyFColorHitCd
+- mkDummyFColorHitBar
+- mkDummyFColorHitBarCd
+- mkDummyFColorHitShadow
+- mkDummyFColorHitShadowCd
+- mkDummyArrowCssMotion
+- mkDummyArrowCssMotionName
+- mkDummyFrzCssMotion
+- mkDummyFrzCssMotionName
+- mkDummyArrowColorChangeAll
+- mkDummyFrzColorChangeAll
+- dummyArrowColors
+- dummyArrowShadowColors
+- dummyFrzNormalColors
+- dummyFrzNormalBarColors
+- dummyFrzHitColors
+- dummyFrzHitBarColors
+- dummyFrzNormalShadowColors
+- dummyFrzHitShadowColors
+- dummyArrowColorsAll
+- dummyArrowShadowColorsAll
+- dummyFrzNormalColorsAll
+- dummyFrzNormalBarColorsAll
+- dummyFrzHitColorsAll
+- dummyFrzHitBarColorsAll
+- dummyFrzNormalShadowColorsAll
+- dummyFrzHitShadowColorsAll
+- dummyArrowCssMotions
+- dummyFrzCssMotions
+- dummyFrzArrowCssMotions
+
+#### 🛠 修正事項
+
+- 基本的に影響はないと思いますが、カスタムJSで上記の変数を使っている場合、影響を受ける可能性があります。
+- 上記プロパティに対してfor文などを行っていないか確認してください。
+- 共通的に使っているカスタムJSの場合、下記のようにチェックを行うことで回避は可能です。
+
+```javascript
+if (g_workObj.mkDummyArrow) {
+    // 存在する場合の処理
+}
+
+// ?.を使うことで、undefinedの場合は処理を終了できる
+g_workObj.mkDummyArrow?.forEach(val => {
+    // 存在する場合の処理
+});
+```
+
 ## ⭐ v39 -> v40
 ReleasesのFiles Changedの項目を参照してください。
 
