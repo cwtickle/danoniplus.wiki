@@ -8,6 +8,27 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
+## ⭐ v41 ([Changelog](./Changelog-latest))
+
+- 選曲機能を実装
+- musicTitle（楽曲情報）の仕様を拡張し、BPMの表記に対応
+- musicNo, startFrame, fadeFrame, endFrameの改行区切りに対応
+- tuning（製作者表示）の複数名義表示に対応
+- 選曲モード時、楽曲データごとにローカルストレージのキーを変えるように変更
+- 選曲モード時、1楽曲での製作者が複数の場合はmakerView（譜面の製作者表示）が有効でなくても自動で有効にするよう変更 
+- 選曲モード時の楽曲別のコメント表示が行える機能を実装
+- 選曲変更時のカスタムJS差し込み処理を追加
+
+### 💡 Feature Updates
+
+- [**v41.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v41.0.0)
+
+### 📔 Documentation
+
+- [ID一覧](./IdReferenceIndex)
+- [カスタム関数の定義](./AboutCustomFunction)
+- [アップグレードガイド](./MigrationGuide)
+
 ## ⭐ v40 ([Changelog](./Changelog-v40))
 
 - デバッグ用に主要オブジェクトの中身を表示する画面を実装
