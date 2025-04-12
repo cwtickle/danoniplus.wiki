@@ -3,7 +3,7 @@
 [^ Back to All Version List (Security Policy)](https://github.com/cwtickle/danoniplus/security/policy)  
 [^ Back to Update Info](./UpdateInfo#-v39-changelog)
 
-[**<- v40**](./Changelog-latest) | **v39** | [**v38 ->**](./Changelog-v38)  
+[**<- v40**](./Changelog-v40) | **v39** | [**v38 ->**](./Changelog-v38)  
 (**🔖 [17 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av39)** )
 
 ## 🔃 Files changed (v39)
@@ -37,7 +37,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v39.8.3)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v39.8.2...v39.8.3#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v39.8.3)
 > / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v39.8.3.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v39.8.3.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v39.8.3/js/danoni_main.js)
-> / 🎣 [**v40.3.0**](./Changelog-latest#v4030-2025-03-08)
+> / 🎣 [**v40.3.0**](./Changelog-v40#v4030-2025-03-08)
 
 ----
 
@@ -239,4 +239,4 @@
 
 <img src="https://github.com/user-attachments/assets/91b0f3de-f6e8-400c-a177-6c6e2344819c" width="50%"><img src="https://github.com/user-attachments/assets/bfb9138f-24bc-4a36-938a-72a845e148fc" width="50%">
 
-[**<- v40**](./Changelog-latest) | **v39** | [**v38 ->**](./Changelog-v38)
+[**<- v40**](./Changelog-v40) | **v39** | [**v38 ->**](./Changelog-v38)

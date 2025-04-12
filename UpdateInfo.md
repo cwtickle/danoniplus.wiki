@@ -8,7 +8,7 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
-## ⭐ v40 ([Changelog](./Changelog-latest))
+## ⭐ v40 ([Changelog](./Changelog-v40))
 
 - デバッグ用に主要オブジェクトの中身を表示する画面を実装
 - カスタムキー定義を複数定義できるよう変更
