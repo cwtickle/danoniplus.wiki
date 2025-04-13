@@ -2,7 +2,7 @@
 
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [クレジット関連、共通設定](dos_header#-クレジット関連共通設定)
 
-| [<- difData](dos-h0002-difData) | **packageName** | [dosNo ->](dos-h0098-dosNo) |
+| [<- difData](./dos-h0002-difData) | **packageName** | [dosNo ->](./dos-h0098-dosNo) |
 
 ## packageName
 - 選曲モードで使用するパッケージ名
@@ -39,4 +39,4 @@
 |----|----|
 |[v41.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v41.0.0)|・初回実装|
 
-| [<- difData](dos-h0002-difData) | **packageName** | [dosNo ->](dos-h0098-dosNo) |
+| [<- difData](./dos-h0002-difData) | **packageName** | [dosNo ->](./dos-h0098-dosNo) |
