@@ -27,11 +27,11 @@
 <img src="https://github.com/user-attachments/assets/07721ae2-d45a-4c53-ae1a-552d9383b60b" width="50%">
 
 ### 関連項目
-- [**musicTitle**](dos-h0001-musicTitle) 楽曲／楽曲クレジット
-- [**difData**](dos-h0002-difData) 譜面情報 
-- [dosNo](dos-h0098-dosNo) 譜面に割り当てる譜面ファイル番号及び譜面番号の設定
-- [**musicUrl**](dos-h0011-musicUrl) 楽曲ファイル名
-- [musicNo](dos-h0012-musicNo) 楽曲ファイルと譜面の対応付け
+- [**musicTitle**](./dos-h0001-musicTitle) [:pencil:](./dos-h0001-musicTitle/_edit) 楽曲／楽曲クレジット
+- [**difData**](./dos-h0002-difData) [:pencil:](./dos-h0002-difData/_edit) 譜面情報 
+- [dosNo](./dos-h0098-dosNo) [:pencil:](./dos-h0098-dosNo/_edit) 譜面に割り当てる譜面ファイル番号及び譜面番号の設定
+- [**musicUrl**](./dos-h0011-musicUrl) [:pencil:](./dos-h0011-musicUrl/_edit) 楽曲ファイル名
+- [musicNo](./dos-h0012-musicNo) [:pencil:](./dos-h0012-musicNo/_edit) 楽曲ファイルと譜面の対応付け
 
 ### 更新履歴
 
