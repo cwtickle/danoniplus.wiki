@@ -100,6 +100,11 @@ Changelog-v29#v2941-2023-01-28
 参照先の Pull Request の番号をリンクさせる。
 <img src="https://user-images.githubusercontent.com/44026291/222433483-6bc95de6-72a4-4ecb-b13d-51ac554bbc69.png" width="60%">
 
+- カスタムJS等で利用する方向けに、「Functions &amp; Variables Changed」に追加・変更した関数を掲載する。
+- 中身の変更については触れず、引数の改廃があったときに記載するようにしている。
+
+<img src="https://github.com/user-attachments/assets/8d8cb715-2af3-4ead-9c4a-a739e1e9c871" width="60%">
+
 - 今回の更新で留意が必要な点を「Remarks」として記載する。  
 あらかじめ元となるPull Requestに仕様や変更理由を記入しておくと、そのまま利用しやすい。
 
@@ -269,5 +274,66 @@ https://github.com/cwtickle/danoniplus-docs/issues/1
 - (Nothing)
 ```
 <img src="https://user-images.githubusercontent.com/44026291/226219288-9a312f9e-eb43-4fbb-931d-3bd05d44a1bd.png" width="70%">
+
+## その他
+### 17. GitLab Wikiへの転記
+
+- GitHub Wikiのバックアップ先として、GitLab Wikiが使えるようにしている。  
+上記でWikiを修正した対象に対して、GitLab wikiにも反映する。
+- なお、GitHub Wikiと文法や機能が異なる箇所があるため、そのまま転記はできない。
+
+#### 相違点1. リンク全般
+- GitHub Wikiでは階層が使えないため、リポジトリを分けることで対応している。
+- GitLab Wikiでは階層を利用しているため、他のページへのリンクではカレントパス(`./`)が必須。
+
+##### GitHub Wiki
+Ja：https://github.com/cwtickle/danoniplus/wiki/
+En：https://github.com/cwtickle/danoniplus-docs/wiki/
+
+##### GitLab Wiki
+Ja：https://gitlab.com/cwtickle/danonicw/-/wikis/Ja/
+En：https://gitlab.com/cwtickle/danonicw/-/wikis/En/
+
+#### 相違点2. 編集時リンク
+- GitHub Wikiでは`/_edit`, GitLab Wikiでは`/edit` のように違いがある。  
+使用する場合は注意が必要。
+
+#### 相違点3. 自動階層表示
+- 2025.4現在では、GitLab Wikiでのみ自由に自動階層表示ができる。  
+利便性のため一部ページにて使用している。
+
+```
+[[_TOC_]]
+```
+
+#### 相違点4. ダウンロードモジュールの配置先、提供方式
+- GitHubではzip, tar.gz形式での提供。GitLabではzip, tar.gz, bz2, tar形式での提供と違いがあり、  
+ダウンロードパスも異なる。主にChangelogで区分けしている。
+- Tree, Diffsのページも異なるため、それに合わせて修正している。
+
+#### 相違点5. Security Policy
+- GitHubではリポジトリ内にSecurity Policyがいるが、  
+GitLabで同じパスは利用できない（ミラーとしての利用のため、極力GitLabのサイトを利用）。
+- このため、GitLab用のページを専用に用意している。
+
+### 18. npmへの登録
+- 本リポジトリは、リリースごとにnpmへの登録を行っている。
+- ルートパスに移動した後、以下のコマンドにて登録処理を実行している。
+
+```cmd
+npm publish --access=public
+```
+
+- 過去バージョンをリリースする際は、タグをつける必要がある。  
+テスト版をリリースする際もタグをつけた方が良い。
+
+```cmd
+npm publish --access=public --tag=legacy
+```
+
+### 19. プレビューサイトへの登録
+- プレビューサイトへのデータ反映のため、上で作成したリリースからモジュールをzip形式で取得。
+- WinSCPを使ってzipをWeb上で解凍し、`/v(メジャーバージョン名)/_preview/`配下に解凍したフォルダを配置すると表示される。  
+※danonicw-v(バージョン名) のフォルダで配置する必要がある。
 
 | [< ライフサイクルポリシー](./LifecyclePolicy) | **リリースまでの流れ** || [Ruffleの使い方 >](./Ruffle) |
