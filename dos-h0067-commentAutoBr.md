@@ -2,7 +2,7 @@
 
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [タイトル・結果画面の初期設定](dos_header#%EF%B8%8F-タイトル結果画面の初期設定)
 
-| [<- commentVal](dos-h0066-commentVal) | **commentAutoBr** | [commentExternal ->](dos-h0068-commentExternal) |
+| [<- commentVal / commentVal*N*](dos-h0066-commentVal) | **commentAutoBr** | [commentExternal ->](dos-h0068-commentExternal) |
 
 ## commentAutoBr
 - コメント表示時に改行タグを自動挿入する設定
@@ -37,4 +37,4 @@ commentAutoBrをfalseに設定してください。<br>
 |----|----|
 |[v15.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.2.0)|・初回実装|
 
-| [<- commentVal](dos-h0066-commentVal) | **commentAutoBr** | [commentExternal ->](dos-h0068-commentExternal) |
+| [<- commentVal / commentVal*N*](dos-h0066-commentVal) | **commentAutoBr** | [commentExternal ->](dos-h0068-commentExternal) |
