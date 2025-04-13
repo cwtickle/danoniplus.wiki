@@ -12,6 +12,15 @@
 |musicNo=0$0$1|        // 1，2譜面目: 1曲目(a.mp3), 3譜面目: 2曲目(b.mp3) 
 
 |musicUrl=a.mp3$b.mp3| // 1曲目: a.mp3, 2曲目: b.mp3
+
+// 改行区切りで指定する例
+|musicNo=
+0
+1
+2$2$2$2$2
+3$3$3$3$3$3$3$3$3
+4
+|
 ```
 ### 説明
 譜面毎にどの曲を対象にするか指定します。"$"区切り。  
@@ -26,6 +35,7 @@ musicTitle, musicUrlと連動しており、1曲目＝0, 2曲目＝1, 3曲目＝
 
 |Version|変更内容|
 |----|----|
+|[v41.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v41.0.0)|・$区切りの代わりに改行区切りに対応|
 |[v4.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v4.0.0)|・初回実装|
 
 | [<- musicUrl](dos-h0011-musicUrl) | **musicNo** | [musicFolder ->](dos-h0013-musicFolder) |
