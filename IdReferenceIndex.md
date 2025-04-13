@@ -32,7 +32,7 @@
   - maskTitleSprite*N*
 
 ## タイトル画面（選曲モード）
-<img src="https://github.com/user-attachments/assets/4379af8f-e7b0-47c6-b10f-e6e0ac3a1767" width="100%">
+<img src="https://github.com/user-attachments/assets/d9547fe2-74cc-4542-85df-1b63642c55ea" width="100%">
 
 - divBack
 - backTitleSprite - 背景モーション(タイトル)
