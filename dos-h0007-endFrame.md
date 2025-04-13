@@ -35,6 +35,7 @@ ver13.6.0以降は疑似タイマー表記(`分:秒.差分フレーム数`)に�
 
 |Version|変更内容|
 |----|----|
+|[v41.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v41.0.0)|・"$"区切りの代わりに改行区切りに対応|
 |[v13.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v13.6.0)|・疑似タイマー表記に対応|
 |[v1.10.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.10.0)|・"$"区切りで譜面別に指定できるように変更（従来の使い方も可能）|
 |[v1.0.0<br>(v0.42.0)](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|・初回実装|
