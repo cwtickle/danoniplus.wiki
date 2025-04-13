@@ -279,7 +279,7 @@ https://github.com/cwtickle/danoniplus-docs/issues/1
 ### 17. GitLab Wikiへの転記
 
 - GitHub Wikiのバックアップ先として、GitLab Wikiが使えるようにしている。  
-上記でWikiを修正した対象に対して、GitLab wikiにも反映する。
+上記でWikiを修正した対象に対して、GitLab Wikiにも反映する。
 - なお、GitHub Wikiと文法や機能が異なる箇所があるため、そのまま転記はできない。
 
 #### 相違点1. リンク全般
