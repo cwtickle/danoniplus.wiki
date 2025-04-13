@@ -12,6 +12,11 @@
 ```
 |tuning=ティックル,https://cw7.sakura.ne.jp/|
 |tuningEn=tickle,https://cw7.sakura.ne.jp/|
+
+|tuning=
+ティックル,https://...
+製作者A,https://...
+|
 ```
 ### 説明
 製作者名及び製作者のホームページを指定します。  
@@ -55,6 +60,7 @@ if (g_headerObj.creatorUrl === location.href) {
 
 |Version|変更内容|
 |----|----|
+|[v41.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v41.0.0)|・"$", 改行区切りで製作者別に指定できるように変更|
 |[v29.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v29.2.0)|・言語別の設定に対応|
 |[v1.0.0<br>(v0.40.0)](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|・初回実装|
 
