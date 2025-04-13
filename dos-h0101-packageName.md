@@ -5,7 +5,7 @@
 | [<- difData](./dos-h0002-difData) | **packageName** | [dosNo ->](./dos-h0098-dosNo) |
 
 ## packageName
-- 選曲モードで使用するパッケージ名
+- 選曲モード及びパッケージ名の設定
 
 ### 使い方
 ```
