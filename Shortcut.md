@@ -16,6 +16,8 @@
 
 ### GameTitle (Music Selection) / 選曲画面
 
+- 下記の他、マウスドラッグにて前後の楽曲へ移動できます。
+
 <img src="https://github.com/user-attachments/assets/ae6a7c44-e36e-4da6-a6cb-5fc98d10b655" width="70%">
 
 |対応キー|操作|
