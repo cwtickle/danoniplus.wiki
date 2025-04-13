@@ -48,4 +48,4 @@ ver41.0.0より選曲モード導入に伴い、楽曲別のコメントを入�
 |[v24.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v24.2.1)|・言語別の設定に対応|
 |[v15.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.2.0)|・初回実装|
 
-| [<- keyTitleBack](dos-h0040-keyTitleBack) || **commentVal** | [commentAutoBr ->](dos-h0067-commentAutoBr) |
+| [<- keyTitleBack](dos-h0040-keyTitleBack) || **commentVal / commentVal*N*** | [commentAutoBr ->](dos-h0067-commentAutoBr) |
