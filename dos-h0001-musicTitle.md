@@ -16,12 +16,20 @@
 
 |musicTitleJa=クレマ,木下たまき,https://...|
 |musicTitleEn=Cllema,Kinoshita Tamaki,https://...|
+
+|musicTitle=
+Destiny,Silvia,https://cw7.sakura.ne.jp/rdart/?artistId=11,,120-145
+Destiny -Precious memories-,,,,145
+JEWELS -more brightness mix-<br>(radio edit),Y.W,https://cw7.sakura.ne.jp/rdart/?artistId=2,,190
+R176,Cranky,https://cw7.sakura.ne.jp/rdart/?artistId=1,,190
+Careless Prince Came Back<br>from the Adventure - Web Style -,ASK,https://cw7.sakura.ne.jp/rdart/?artistId=20,,180
+|
 ```
+
 ### 説明
 楽曲情報を記述します。  
 カンマ区切りで、「曲名」「アーティスト名」「アーティストのサイトURL」を指定します。  
 また、ver4.0.0以降は"$"区切り(ver27.5.0以降は改行区切りも可能)で2曲目以降を指定できます。
-
 
 曲名やアーティスト名にカンマなどの特殊文字があるときは、[譜面データにおける特殊文字の取り扱い](./SpecialCharacters)に従って文字の置き換えが必要です。  
 ver34.1.0以降は、カンマ+半角スペースがセットになっている場合に限り、通常のカンマとして扱うようになりました。
@@ -85,6 +93,7 @@ ver34.1.0以降は、カンマ+半角スペースがセットになっている�
 
 |Version|変更内容|
 |----|----|
+|[v41.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v41.0.0)|・5番目の項目としてBPM項目を追加|
 |[v34.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v34.1.0)|・カンマ＋半角スペースの組合せで曲名・アーティスト名のみ区切り文字としてではなく通常のカンマが使えるよう変更|
 |[v29.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v29.1.0)|・言語別の設定に対応|
 |[v27.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.5.0)|・$区切りの代替として改行区切りに対応|
