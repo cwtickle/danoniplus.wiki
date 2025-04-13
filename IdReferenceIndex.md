@@ -3,7 +3,7 @@
 | [< 実行時エラー一覧](./ErrorList) || **ID一覧** | [オブジェクト一覧 >](./ObjectReferenceIndex) |
 
 # IDリファレンス
-- Base Version: [**v40.0.1**](./Changelog-v40#4001-2025-03-01)  
+- Base Version: [**v41.0.0**](./Changelog-latest#4100-2025-04-12)  
 
 ## タイトル画面（通常モード）
 <img src="./wiki/id01_title.png" width="100%">
@@ -119,6 +119,7 @@
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/df9a60ff-c38d-407d-885f-3a04ca071b67" width="65%">
 
 - divBack
+- lblMusicInfo
 - lblTitle
 - optionsprite - 設定描画エリア
   - difficultySprite
