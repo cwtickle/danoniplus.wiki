@@ -3,7 +3,7 @@
 
 [Home](./) &gt; [譜面ヘッダー仕様](./dos_header) &gt; [楽曲・譜面情報](./dos_header#-楽曲譜面情報)
 
-| [<- difData](./dos-h0002-difData) | **dosNo** | [musicUrl ->](./dos-h0011-musicUrl) |
+| [<- packageName](./dos-h0101-packageName) | **dosNo** | [musicUrl ->](./dos-h0011-musicUrl) |
 
 ## dosNo
 - 譜面に割り当てる譜面ファイル番号及び譜面番号の設定  
@@ -53,4 +53,4 @@
 |----|----|
 |[v34.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v34.6.0)|・初回実装|
 
-| [<- difData](./dos-h0002-difData) | **dosNo** | [musicUrl ->](./dos-h0011-musicUrl) |
+| [<- packageName](./dos-h0101-packageName) | **dosNo** | [musicUrl ->](./dos-h0011-musicUrl) |
