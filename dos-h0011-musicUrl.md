@@ -13,6 +13,12 @@
 |musicUrl=PetitMagie.js|
 |musicUrl=rainbow.mp3$rainbow2.js|
 |musicUrl=(..)PetitMagie.mp3|  // 作品ページと同じフォルダを参照
+
+|musicUrl=
+0001_rainbow.mp3
+0002_destiny.ogg
+0003_J219.js
+|
 ```
 ### 説明
 1. 楽曲ファイル本体(mp3/wav/ogg)を指定する場合
