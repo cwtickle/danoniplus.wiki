@@ -3,7 +3,15 @@
 # ゲーム画面の説明（拡張設定）
 
 - 主要機能については [ゲーム画面の説明](./AboutGameSystem) をご覧ください。
-- このページでは、v39から使用できる「Data Management」「Ex-Settings」について説明します。
+- このページでは、v39以降に追加された画面について説明します。
+
+## GameTitle (Music Selection) / 選曲画面
+
+- 複数の楽曲からなる作品の場合、タイトル画面の代わりに表示されます。
+- 上下キーもしくは「↑」「↓」ボタンで選曲、「Random」ボタンでランダムに選曲します。
+- 「>」ボタンもしくはEnterで設定画面へ移動します。
+
+<img src="https://github.com/user-attachments/assets/54a8c1d3-da4f-4a0c-8e0b-ec7c44721af8" width="70%">
 
 ## Data Management / データ管理
 
