@@ -3,7 +3,7 @@
 | [< ID一覧](./IdReferenceIndex) | **オブジェクト一覧** | [オブジェクト構成・ボタン >](./DOM) |
 
 # オブジェクトリファレンス
-- Base Version: [**v40.0.1**](./Changelog-v40#4001-2025-03-01)
+- Base Version: [**v41.0.0**](./Changelog-latest#4100-2025-04-12)
 
 ## 主要オブジェクト
 - [g_rootObj](./obj-v0001-g_rootObj) [:pencil:](./obj-v0001-g_rootObj/_edit)
@@ -47,14 +47,21 @@
 - g_setEffect
 - g_effectFunc
 - g_keycons
-- g_typeLists
 - g_graphColorObj
 - g_settingBtnObj
 - [g_judgObj](./obj-v0028-g_judgObj) [:pencil:](./obj-v0028-g_judgObj/_edit)
 - g_judgPosObj
+- g_judgRanges
+- g_templateObj
+- g_pointAllocation
+- g_autoPlaysBase
 - g_posObj
 - g_diffObj
 - g_imgObj 
+- g_defaultSets
+- g_imgInitList
+- g_imgExtensions
+- g_typeLists
 - g_cssObj
 - g_windowObj
 - g_windowAlign
@@ -62,11 +69,15 @@
 - [**g_workObj**](./obj-v0027-g_workObj) [:pencil:](./obj-v0027-g_workObj/_edit)
 - [**g_customJsObj / g_skinJsObj**](./AboutCustomFunction) [:pencil:](./AboutCustomFunction/_edit)
 - g_dfColorObj / g_dfColorBaseObj
+- g_editorTmp / g_editorTmp2 / g_editorTmp2Template
 
 ## 画面定義関数
 1. [タイトル前処理](./dsp-m0001-initialControl)
+    - hasRemoteDomain (_path)
+    - isLocalMusicFile (_scoreId)
+    - waitUntilLoaded ()
     - initialControl ()
-        - loadLocalStorage ()
+        - loadLocalStorage (_musicId)
         - getScoreDetailData (_scoreId)
             - storeBaseData (_scoreId, _scoreObj, _keyCtrlPtn)
                 - **calcLevel** (_scoreObj)
@@ -76,10 +87,15 @@
     - **headerConvert** (_dosObj)
     - getDifSelectorUse (_headerFlg, _viewLists)
 1. [タイトル表示](./dsp-m0002-titleInit)
-    - titleInit ()
+    - titleInit (_musicId)
        - getLinkSiz (_name)
        - createCreditBtn (_id, _text, _url)
     - flowTitleTimeline ()
+    - externalWebTitle ()
+    - drawBackArrow (_scoreId)
+    - drawTitle (_titleName)
+    - getCreatorInfo (_creatorList)
+    - changeMSelect (_num, _initFlg)
 1. データ管理画面
     - dataMgtInit ()
 1. 前提条件画面
@@ -136,8 +152,8 @@
 - [resetGaugeSetting (_scoreId)](./fnc-c0011-loadChartFile#resetcolorsetting--resetgaugesetting)
 - copySetColor(_baseObj, _scoreId)
 - [makeWarningWindow (_text, { resetFlg, backBtnUse })](./fnc-c0013-makeWarningWindow) [:pencil:](./fnc-c0013-makeWarningWindow/_edit)
-- [makeInfoWindow (_text, _animationName, { _backColor, _x, _y }](./fnc-c0012-makeInfoWindow) [:pencil:](./fnc-c0012-makeInfoWindow/_edit)
-  - setWindowStyle (_text, _bkColor, _textColor, _align, { _x, _y }
+- [makeInfoWindow (_text, _animationName, { _backColor, _textColor, _pointerEvents }](./fnc-c0012-makeInfoWindow) [:pencil:](./fnc-c0012-makeInfoWindow/_edit)
+  - setWindowStyle (_text, _bkColor, _textColor, _align, { _x, _y, _w }
 - [**setShortcutEvent** (_displayName, _func, { displayFlg, dfEvtFlg })](./fnc-c0035-setShortcutEvent) [:pencil:](./fnc-c0035-setShortcutEvent/_edit)
   - [createScTextCommon (_displayName)](./fnc-c0034-createScTextCommon) [:pencil:](./fnc-c0034-createScTextCommon/_edit)
     - [**createScText** (_obj, _settingLabel, { displayName, dfLabel, targetLabel, x })](./fnc-c0008-createScText) [:pencil:](./fnc-c0008-createScText/_edit)
@@ -177,7 +193,7 @@
 - sortObjectByKeys (_obj)
 - getIndent (_level)
 - viewKeyStorage (_name, _key)
-- formatObject (_obj, _indent, {seen, colorFmt, key}, _parent)
+- formatObject (_obj, _indent, {colorFmt, rootKey})
 - makeDedupliArray (_array1, ..._arrays)
 - **copyArray2d** (_array2d)
 - **sumData** (_array)
@@ -207,6 +223,9 @@
 - preloadImgFile (_imgPath, { directory = ``, syncBackPath = true }
 - getImageUrlPath (_str)
 - reviseCssText (_str)
+- reloadImgCustomObj (_name, _baseDir, _exp)
+- resetImgs (_baseDir, _exp)
+- reloadImgObj ()
 
 #### 色・グラデーション設定
 - [**checkLightOrDark** (_colorStr)](./fnc-c0041-checkLightOrDark) [:pencil:](./fnc-c0041-checkLightOrDark/_edit)
