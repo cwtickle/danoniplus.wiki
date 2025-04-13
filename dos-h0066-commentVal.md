@@ -2,7 +2,7 @@
 
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [タイトル・結果画面の初期設定](dos_header#%EF%B8%8F-タイトル結果画面の初期設定)
 
-| [<- keyTitleBack](dos-h0040-keyTitleBack) || **commentVal** | [commentAutoBr ->](dos-h0067-commentAutoBr) |
+| [<- keyTitleBack](dos-h0040-keyTitleBack) || **commentVal / commentVal*N*** | [commentAutoBr ->](dos-h0067-commentAutoBr) |
 
 ## commentVal / commentVal*N*
 - タイトル画面で表示するコメントの設定
