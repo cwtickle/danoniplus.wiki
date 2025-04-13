@@ -15,9 +15,10 @@
 |safeMode|OFF|セーフモード(ONで読込時にローカルストレージ情報を使用しない)|
 
 ## 作品別
-- キー：作品URL (http://...)  
+- キー：作品URL (https://.../.html?musicId=x)  
     - URLパラメーターの`scoreId`は無視される。
     - それ以外のURLパラメーターはURLの一部と見なされ、区別される。
+    - `?musicId=x`の部分は選曲モードのみ適用。楽曲別に保存されるようになっている。
 - 設定値
     - ここでいうカスタムキーは、譜面側で定義した「keyExtraList」に掲載のあるキーを指します。  
 共通設定ファイルの[共通カスタムキー定義 (g_presetObj.keysData)](./dos-s0010-customKeys)に掲載のキーは対象外です。
@@ -104,6 +105,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v41.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v41.0.0)|・作品別のキーについて、選曲モード用に区別できるよう変更|
 |[v39.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v39.6.0)|・ロケール(共通)設定にセーフモードを追加|
 |[v36.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v36.2.0)|・highscoresにFast/Slow、ランク等の情報を追加|
 |[v31.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.5.0)|・highscoresの管理キーに別キーモード時のキーとMirror可否の設定を追加|
