@@ -4,7 +4,7 @@
 
 | [<- keyTitleBack](dos-h0040-keyTitleBack) || **commentVal** | [commentAutoBr ->](dos-h0067-commentAutoBr) |
 
-## commentVal
+## commentVal / commentVal*N*
 - タイトル画面で表示するコメントの設定
 
 ### 使い方
@@ -23,7 +23,10 @@ ver26.1.0からは{g_detailObj.toolDif[0].tool}のように定義済み変数も
 htmlタグも使えますが、シングルクォートなどの特殊文字は[譜面データ中の特殊文字の取り扱い](SpecialCharacters)に従って置き換えてください。  
 なお、区切り文字の関係でダブルクォートは必須ではありません。
 
-ver26.1.0からは定義済み変数が使えるようになりました。中括弧内の文字列が定義済み変数に置き換えられます。
+ver26.1.0からは定義済み変数が使えるようになりました。中括弧内の文字列が定義済み変数に置き換えられます。  
+
+ver41.0.0より選曲モード導入に伴い、楽曲別のコメントを入力できる**comment*N***を追加しました。
+*N*の部分は数字が入り、musicNoで指定した曲番号に対応した曲に対するコメントが指定できます。使い方はcommentValと同じです。
 
 #### 言語別設定 (ver24.2.1以降)
 
@@ -40,6 +43,7 @@ ver26.1.0からは定義済み変数が使えるようになりました。中�
 
 |Version|変更内容|
 |----|----|
+|[v41.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v41.0.0)|・楽曲別のコメント設定を行う**comment*N***を実装|
 |[v26.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v26.1.0)|・定義済み変数を埋め込みできるように変更|
 |[v24.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v24.2.1)|・言語別の設定に対応|
 |[v15.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.2.0)|・初回実装|
