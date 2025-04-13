@@ -5,7 +5,7 @@
 # IDリファレンス
 - Base Version: [**v40.0.1**](./Changelog-v40#4001-2025-03-01)  
 
-## タイトル画面
+## タイトル画面（通常モード）
 <img src="./wiki/id01_title.png" width="100%">
 
 - divBack
@@ -30,6 +30,10 @@
 - btnComment [[lbl.comment](obj-v0015-g_lblNameObj#ページタイトル)] - コメントエリアの表示有無ボタン
 - maskTitleSprite - マスクモーション(タイトル)
   - maskTitleSprite*N*
+
+## タイトル画面（選曲モード）
+<img src="https://github.com/user-attachments/assets/4379af8f-e7b0-47c6-b10f-e6e0ac3a1767" width="100%">
+
 
 ## データ管理画面
 <img src="https://github.com/user-attachments/assets/40eb2cc8-70b1-4674-8343-e81be09c3fdf" width="65%">
