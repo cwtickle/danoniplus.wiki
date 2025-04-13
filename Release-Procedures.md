@@ -287,12 +287,12 @@ https://github.com/cwtickle/danoniplus-docs/issues/1
 - GitLab Wikiでは階層を利用しているため、他のページへのリンクではカレントパス(`./`)が必須。
 
 ##### GitHub Wiki
-Ja：https://github.com/cwtickle/danoniplus/wiki/
-En：https://github.com/cwtickle/danoniplus-docs/wiki/
+- Ja：https://github.com/cwtickle/danoniplus/wiki/
+- En：https://github.com/cwtickle/danoniplus-docs/wiki/
 
 ##### GitLab Wiki
-Ja：https://gitlab.com/cwtickle/danonicw/-/wikis/Ja/
-En：https://gitlab.com/cwtickle/danonicw/-/wikis/En/
+- Ja：https://gitlab.com/cwtickle/danonicw/-/wikis/Ja/
+- En：https://gitlab.com/cwtickle/danonicw/-/wikis/En/
 
 #### 相違点2. 編集時リンク
 - GitHub Wikiでは`/_edit`, GitLab Wikiでは`/edit` のように違いがある。  
