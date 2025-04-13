@@ -28,6 +28,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v41.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v41.0.0)|・"$"区切りの代わりに改行区切りに対応|
 |[v32.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.1.0)|・"$"区切りで譜面別に指定できるように変更（従来の使い方も可能）|
 |[v1.0.0<br>(v0.42.0)](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|・初回実装|
 
