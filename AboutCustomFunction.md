@@ -34,12 +34,13 @@ ver25.3.0より導入され、既存の関数もここで定義される形式�
 |preTitle|タイトル画面（初期）表示前|-||
 |title|タイトル画面（初期）表示後|customTitleInit||
 |titleEnterFrame|タイトル画面（フレーム毎）|customTitleInitEnterFrame||
-|dataMgt|データ管理画面（初期）|||
-|precondition|デバッグ確認画面（初期）|||
+|musicSelect|選曲変更時（選曲モード時のみ）|-|_musicIdxNum|
+|dataMgt|データ管理画面（初期）|-||
+|precondition|デバッグ確認画面（初期）|-||
 |option|主要設定画面（初期）|customOptionInit||
 |difficulty|主要設定画面（難易度選択時）|customSetDifficulty|_initFlg, _canLoadDifInfoFlg|
 |settingsDisplay|Display設定画面（初期）|customSettingsDisplayInit||
-|exSetting|拡張設定画面（初期）|||
+|exSetting|拡張設定画面（初期）|-||
 |keyconfig|キーコンフィグ画面（初期）|customKeyConfigInit||
 |preloading|ロード開始時|customPreloadingInit||
 |loading|ロード画面|customLoadingInit||
@@ -67,6 +68,12 @@ ver25.3.0より導入され、既存の関数もここで定義される形式�
 |引数名|内容|
 |----|----|
 |_difFrame|ジャストのタイミングからのフレーム数（正負あり）|
+
+### g_customJsObj.musicSelect (選曲変更時)で使える引数
+
+|引数名|内容|
+|----|----|
+|_musicIdxNum|楽曲ID|
 
 ### g_customJsObj.difficulty (難易度選択時)で使える引数
 
@@ -106,6 +113,7 @@ ver25.3.0より導入され、既存の関数もここで定義される形式�
 
 |Version|変更内容|
 |----|----|
+|[v41.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v41.0.0)|・選曲モード時の選曲変更時処理に対する割込み処理を追加<br>　(g_customJsObj.musicSelect)|
 |[v40.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v40.0.0)|・デバッグ確認画面の割込み処理を追加<br>　(g_customJsObj.precondition)|
 |[v39.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v39.5.0)|・データ管理画面の割込み処理を追加<br>　(g_customJsObj.dataMgt)|
 |[v39.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v39.0.0)|・拡張設定画面の割込み処理を追加<br>　(g_customJsObj.exSetting)<br>・矢印／フリーズアロー生成時の割込み処理を追加<br>　(g_customJsObj.makeArrow, makeFrzArrow)|
