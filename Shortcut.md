@@ -14,6 +14,17 @@
 |<kbd>/ ?</kbd> or <kbd>F1</kbd>|ゲーム画面の説明（外部リンク）<br>About game system (external link)|
 |<kbd>Enter</kbd> or <kbd>NumEnter</kbd>|次の画面へ<br>Transition to the next screen|
 
+### GameTitle (Music Selection) / 選曲画面
+
+<img src="https://github.com/user-attachments/assets/ae6a7c44-e36e-4da6-a6cb-5fc98d10b655" width="70%">
+
+|対応キー|操作|
+|----|----|
+|<kbd>↑</kbd>|前の楽曲へ移動<br>Go to previous music|
+|<kbd>↓</kbd>|次の楽曲へ移動<br>Go to next music|
+|<kbd>/ ?</kbd> or <kbd>F1</kbd>|ゲーム画面の説明（外部リンク）<br>About game system (external link)|
+|<kbd>Enter</kbd> or <kbd>NumEnter</kbd>|次の画面へ<br>Transition to the next screen|
+
 ## Data Management / データ管理画面
 
 <img src="https://github.com/user-attachments/assets/99d5274e-c84e-4a1f-8a44-01f182cd4cf2" width="70%">
