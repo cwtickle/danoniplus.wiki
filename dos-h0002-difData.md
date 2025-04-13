@@ -3,7 +3,7 @@
 
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [楽曲・譜面情報](dos_header#-楽曲譜面情報)
 
-| [<- musicTitle](dos-h0001-musicTitle) | **difData** | [dosNo ->](dos-h0098-dosNo) |
+| [<- musicTitle](./dos-h0001-musicTitle) | **difData** | [packageName ->](./dos-h0101-packageName) |
 
 ## difData
 - 譜面情報の設定
@@ -62,4 +62,4 @@
 |[v8.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v8.2.0)|・譜面別の制作者表示に対応|
 |[v1.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|・初回実装|
 
-| [<- musicTitle](dos-h0001-musicTitle) | **difData** | [dosNo ->](dos-h0098-dosNo) |
+| [<- musicTitle](./dos-h0001-musicTitle) | **difData** | [packageName ->](./dos-h0101-packageName) |
