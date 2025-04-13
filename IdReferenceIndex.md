@@ -34,6 +34,41 @@
 ## タイトル画面（選曲モード）
 <img src="https://github.com/user-attachments/assets/4379af8f-e7b0-47c6-b10f-e6e0ac3a1767" width="100%">
 
+- divBack
+- backTitleSprite - 背景モーション(タイトル)
+  - backTitleSprite*N*
+- lblTitle
+- lblWarning - 警告メッセージエリア
+- btnMusicSelect-3
+- btnMusicSelect-2
+- btnMusicSelect-1
+- btnMusicSelect1
+- btnMusicSelect2
+- btnMusicSelect3
+- keyTitleSprite
+  - btnKeyTitle*N*
+- lblMusicSelect
+- lblMusicSelectDetail
+- btnStart [[lbl.clickHere](obj-v0015-g_lblNameObj#ページタイトル)] - スタートボタン
+  - scStart
+- btnMusicSelectPrev
+- btnMusicSelectNext
+- btnMusicSelectRandom
+- lblMusicCnt
+- lblComment [[commentVal](dos-h0066-commentVal)] - コメントエリア
+- mSelectTitleSprite
+  - lblArrow
+  - lblmusicTitle [[musicTitle](dos-h0001-musicTitle)] - 曲名
+    - lblmusicTitle1 - 曲名(1行目)
+    - lblmusicTitle2 - 曲名(2行目)
+- btnReset - ローカルストレージのデータ管理遷移ボタン
+- btnReload - リロードボタン
+- btnHelp - ゲーム画面説明へのリンクボタン
+- lnkVersion [[releaseDate](dos-h0036-releaseDate)]- バージョン番号、GitHubリンク
+- lnkComparison - セキュリティポリシーリンク
+- maskTitleSprite - マスクモーション(タイトル)
+  - maskTitleSprite*N*
+
 
 ## データ管理画面
 <img src="https://github.com/user-attachments/assets/40eb2cc8-70b1-4674-8343-e81be09c3fdf" width="65%">
