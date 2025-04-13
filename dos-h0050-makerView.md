@@ -15,7 +15,8 @@
 譜面別の制作者表示を設定画面・結果画面に表示するかどうかを設定できます。  
 また有効化(true)することで、譜面別データ(LocalStorage)のハイスコアキー項目に制作者名を付加できるようになります。  
 
-デフォルトは`false`(表示しない)です。
+デフォルトは`false`(表示しない)です。  
+選曲モードのときは、`difData`にて製作者が複数ある場合、`false`であっても自動で`true`にします。
 
 |値|既定|内容|
 |----|----|----|
@@ -31,6 +32,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v41.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v41.0.0)|・選曲モードのとき、`difData`にて製作者が複数ある場合`false`であっても自動で`true`にするよう変更|
 |[v8.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v8.2.0)|・初回実装|
 
 | [<- tuning](dos-h0017-tuning) | **makerView** | [hashTag ->](dos-h0018-hashTag) |
