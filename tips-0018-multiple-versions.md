@@ -5,9 +5,46 @@
 
 # 複数バージョンのファイル切り替え
 - customjsを多用している場合、バージョンが上がると動かず、元に戻したいときがあります。 
+
+## 方法1: CDNを使った切り替え方法
+
+- jsDelivrのCDNを使ってバージョンを切り替える方法です。ver40.4.0以降で使用できます。
+- 自サイトにアップロードしている danoni_main.js を danoni_main_local.js にリネームし、  
+danoni_main.jsに以下を記述します。
+- URLクエリに`?v=40.7.2`のように指定することでバージョンを切り替えます。
+- デフォルトのバージョン名は`js`フォルダ配下に「version.txt」を作り、  
+その中に「41.0.1」のように適用するバージョン名を格納します。
+
+```javascript
+// URLクエリのキーから値を取得
+const getQueryParamVal_local = _name => {
+    const param = new URL(location.href).searchParams.get(_name);
+    return param !== null ? decodeURIComponent(param.replace(/\+/g, ` `)) : null;
+};
+
+// バージョン情報を取得してスクリプトタグを生成
+// jsフォルダに「version.txt」をバージョン名入りで格納しておく
+const randTime = Date.now();
+fetch(`../js/version.txt?${randTime}`)
+  .then(response => response.text())
+  .then(version => {
+    const script = document.createElement('script');
+    const tmpVersion = getQueryParamVal_local('v') || version;
+    script.src = `https://cdn.jsdelivr.net/npm/danoniplus@${tmpVersion}/js/danoni_main.min.js`;
+    script.onerror = () => {
+        const script = document.createElement('script');
+        script.src = `../js/danoni_main_local.js`;
+        document.head.appendChild(script);
+    };
+    document.head.appendChild(script); // スクリプトをヘッダーに追加
+    console.log(`Loaded version: ${tmpVersion}`);
+  });
+```
+
+## 方法2: 自サイト側で切り替える方法 (.htaccess利用)
+
 - あらかじめサブフォルダに一式を退避しておき、.htaccessの設定で参照先を切り替えることでファイルの切り替えができます。
 
-## 使い方
 ### フォルダ階層
 ```
 [danoni]
