@@ -10,7 +10,7 @@
 ## 方法1: CDNを使った切り替え方法
 
 - jsDelivrのCDNを使ってバージョンを切り替える方法です。ver40.4.0以降で使用できます。
-- 自サイトにアップロードしている danoni_main.js を danoni_main_local.js にリネームし、  
+- 自サイトにアップロードしている danoni_main.js を danoni_main_local.js にリネームします。  
 danoni_main.js を以下の内容に置き換えます。
 
 ```javascript
