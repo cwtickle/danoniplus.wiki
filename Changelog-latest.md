@@ -34,7 +34,8 @@
 
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.0.2/total)](https://github.com/cwtickle/danoniplus/archive/v41.0.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.0.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.0.2...master#files_bucket)
 
-- 🐞 ゲージ設定の許容ミス数が表示されない問題を修正 ( PR [#1843](https://github.com/cwtickle/danoniplus/pull/1843) ) <- :boom: [**v39.4.1**](./Changelog-v39#v3941-2025-02-11)
+- 🛠️ 選曲画面の曲詳細部分の高さ修正 ( PR [#1843](https://github.com/cwtickle/danoniplus/pull/1843) ) <- :boom: [**v39.4.1**](./Changelog-v39#v3941-2025-02-11)
+- 🐞 **C)** ゲージ設定の許容ミス数が表示されない問題を修正 ( PR [#1843](https://github.com/cwtickle/danoniplus/pull/1843) ) <- :boom: [**v39.4.1**](./Changelog-v39#v3941-2025-02-11)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v41.0.2)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v41.0.1...v41.0.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v41.0.2)
@@ -44,7 +45,7 @@
 
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.0.1/total)](https://github.com/cwtickle/danoniplus/archive/v41.0.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.0.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.0.1...master#files_bucket)
 
-- 🐞 通常モードのとき、difDataで製作者名を含む場合にタイトル画面のMaker表記が想定と異なることがある問題を修正 ( PR [#1841](https://github.com/cwtickle/danoniplus/pull/1841) ) <- :boom: [**v41.0.0**](./Changelog-latest#v4100-2025-04-12)
+- 🐞 **C)** 通常モードのとき、difDataで製作者名を含む場合にタイトル画面のMaker表記が想定と異なることがある問題を修正 ( PR [#1841](https://github.com/cwtickle/danoniplus/pull/1841) ) <- :boom: [**v41.0.0**](./Changelog-latest#v4100-2025-04-12)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v41.0.1)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v41.0.0...v41.0.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v41.0.1)
