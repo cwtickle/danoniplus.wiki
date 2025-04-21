@@ -376,4 +376,41 @@ Type1～4では、左側のカラーパレットを使用することでグル�
    Result--CopyResult-->Result;
 ```
 
+### 設定画面詳細
+
+```mermaid
+ graph LR;
+   GameTitle--ClickHere-->Settings;
+   Settings--">"-->Display;
+   Display--">"-->ExSettings;
+   ExSettings--">"-->Settings;
+   Settings--Back-->GameTitle;
+   Display--Back-->GameTitle;
+   ExSettings--Back-->GameTitle;
+   Settings--KeyConfig-->KeyConfig;
+   Display--KeyConfig-->KeyConfig;
+   ExSettings--KeyConfig-->KeyConfig;
+   Settings--PLAY-->Main;
+   Display--PLAY-->Main;
+   ExSettings--PLAY-->Main;
+   KeyConfig--PLAY-->Main;
+   Settings--"i"-->VelocityGraph;
+   VelocityGraph--Density-->DensityGraph;
+   VelocityGraph--DifLevel-->DifficultyLevel;
+   VelocityGraph--Highscore-->HighscoreView;
+   VelocityGraph--"i"-->Settings;
+   DensityGraph--Velocity-->VelocityGraph;
+   DensityGraph--DifLevel-->DifficultyLevel;
+   DensityGraph--Highscore-->HighscoreView;
+   DensityGraph--"i"-->Settings;
+   DifficultyLevel--Velocity-->VelocityGraph;
+   DifficultyLevel--Density-->DensityGraph;
+   DifficultyLevel--Highscore-->HighscoreView;
+   DifficultyLevel--"i"-->Settings;
+   HighscoreView--Velocity-->VelocityGraph;
+   HighscoreView--Density-->DensityGraph;
+   HighscoreView--DifLevel-->DifficultyLevel;
+   HighscoreView--"i"-->Settings;
+```
+
 | [< 用途別アクセスマップ](./AccessMap) | **ゲーム画面の説明** | [ゲーム内ショートカット >](./Shortcut) |
