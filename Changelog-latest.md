@@ -34,7 +34,7 @@
 
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.0.2/total)](https://github.com/cwtickle/danoniplus/archive/v41.0.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.0.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.0.2...master#files_bucket)
 
-- 🛠️ 選曲画面の曲詳細部分の高さ修正 ( PR [#1843](https://github.com/cwtickle/danoniplus/pull/1843) ) <- :boom: [**v39.4.1**](./Changelog-v39#v3941-2025-02-11)
+- 🛠️ 選曲画面の曲詳細部分の高さ修正 ( PR [#1843](https://github.com/cwtickle/danoniplus/pull/1843) ) 
 - 🐞 **C)** ゲージ設定の許容ミス数が表示されない問題を修正 ( PR [#1843](https://github.com/cwtickle/danoniplus/pull/1843) ) <- :boom: [**v39.4.1**](./Changelog-v39#v3941-2025-02-11)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v41.0.2)
