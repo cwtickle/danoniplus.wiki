@@ -4,13 +4,13 @@
 [^ Back to Update Info](./UpdateInfo#-v39-changelog)
 
 [**<- v40**](./Changelog-v40) | **v39** | [**v38 ->**](./Changelog-v38)  
-(**🔖 [17 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av39)** )
+(**🔖 [18 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av39)** )
 
 ## 🔃 Files changed (v39)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.8.3/danoni_main.js)      | **v39.8.3**  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.8.4/danoni_main.js)      | **v39.8.4**  |
 | /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.8.1/danoni_constants.js) | [v39.8.1](./Changelog-v39#v3981-2025-02-22) |
 | /skin     | danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css                                                                            | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.0.0/skin_css.zip)          | [v39.0.0](./Changelog-v39#v3900-2025-02-01) |
 | /css      | danoni_main.css                                                                                                                                        | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.0.0/danoni_main.css)       | [v39.0.0](./Changelog-v39#v3900-2025-02-01) |
@@ -27,6 +27,17 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v39.8.4 ([2025-04-21](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.4))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v39.8.4/total)](https://github.com/cwtickle/danoniplus/archive/v39.8.4.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v39.8.4/support/v39?style=social)](https://github.com/cwtickle/danoniplus/compare/v39.8.4...support/v39#files_bucket)
+
+- 🐞 **C)** ゲージ設定の許容ミス数が表示されない問題を修正 ( PR [#1843](https://github.com/cwtickle/danoniplus/pull/1843) ) <- :boom: [**v39.4.1**](./Changelog-v39#v3941-2025-02-11)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v39.8.4)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v39.8.3...v39.8.4#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v39.8.4)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v39.8.4.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v39.8.4.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v39.8.4/js/danoni_main.js)
+> / 🎣 [**v41.0.2**](./Changelog-latest#v4102-2025-04-21)
 
 ## v39.8.3 ([2025-03-08](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.3))
 
