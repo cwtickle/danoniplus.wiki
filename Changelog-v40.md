@@ -129,7 +129,7 @@
 
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v40.4.0/total)](https://github.com/cwtickle/danoniplus/archive/v40.4.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v40.4.0/support/v40?style=social)](https://github.com/cwtickle/danoniplus/compare/v40.4.0...support/v40#files_bucket)
 
-- ⭐ CDNとしてjsdelivrをリモート対象に追加 ( PR [#1813](https://github.com/cwtickle/danoniplus/pull/1813) )
+- ⭐ CDNとしてjsDelivrをリモート対象に追加 ( PR [#1813](https://github.com/cwtickle/danoniplus/pull/1813) )
 - ⭐ リモート指定のとき、デフォルトのスキンファイル以外はリモートのファイルを取得しないよう変更 ( PR [#1813](https://github.com/cwtickle/danoniplus/pull/1813) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v40.4.0)
