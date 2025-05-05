@@ -2,7 +2,7 @@
 
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [楽曲・譜面情報](dos_header#-楽曲譜面情報)
 
-| [<- musicNo](dos-h0012-musicNo) | **musicFolder** | [dummyId ->](dos-h0042-dummyId) |
+| [<- musicGroup](./dos-h0102-musicGroup) | **musicFolder** | [dummyId ->](dos-h0042-dummyId) |
 
 ## musicFolder
 - 楽曲ファイルの格納先の設定
@@ -25,4 +25,4 @@
 |[v19.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v19.3.0)|・カレントディレクトリ指定に対応|
 |[v1.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|・初回実装|
 
-| [<- musicNo](dos-h0012-musicNo) | **musicFolder** | [dummyId ->](dos-h0042-dummyId) |
+| [<- musicGroup](./dos-h0102-musicGroup) | **musicFolder** | [dummyId ->](dos-h0042-dummyId) |
