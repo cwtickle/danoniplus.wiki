@@ -18,10 +18,11 @@
 - 選曲モード時、1楽曲での製作者が複数の場合はmakerView（譜面の製作者表示）が有効でなくても自動で有効にするよう変更 
 - 選曲モード時の楽曲別のコメント表示が行える機能を実装
 - 選曲変更時のカスタムJS差し込み処理を追加
+- 選曲モードで複数楽曲を部分的にまとめる機能を実装
 
 ### 💡 Feature Updates
 
-- [**v41.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v41.0.0)
+- [v41.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v41.1.0) / [**v41.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v41.0.0)
 
 ### 📔 Documentation
 
