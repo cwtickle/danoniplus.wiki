@@ -6,13 +6,13 @@
 [^ Back to Update Info](./UpdateInfo#-v40-changelog)
 
 | **v41** | [**v40 ->**](./Changelog-v40)  
-(**🔖 [4 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av41)** )
+(**🔖 [5 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av41)** )
 
 ## 🔃 Files changed (v41)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v41.0.3/danoni_main.js)      | **v41.0.3**  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v41.1.0/danoni_main.js)      | **v41.1.0**  |
 | /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v41.0.2/danoni_constants.js) | [v41.0.2](./Changelog-latest#v4102-2025-04-21)  |
 
 <details>
@@ -29,6 +29,19 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v41.1.0 ([2025-05-05](https://github.com/cwtickle/danoniplus/releases/tag/v41.1.0))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.1.0/total)](https://github.com/cwtickle/danoniplus/archive/v41.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.1.0...master#files_bucket)
+
+- ⭐ 選曲モードで複数楽曲を部分的にまとめる機能を実装 ( PR [#1848](https://github.com/cwtickle/danoniplus/pull/1848) )
+- 🛠️ 選曲モードで複数楽曲がまとまっている場合に、設定画面で表示する楽曲名・BPMを切り替えるよう変更 ( PR [#1848](https://github.com/cwtickle/danoniplus/pull/1848) )
+- 🛠️ 選曲モードで楽曲別のコメント欄のスクロールがあるとき、楽曲を切り替えないよう変更 ( PR [#1848](https://github.com/cwtickle/danoniplus/pull/1848) )
+- 🐞 **C)** 選曲モード時、選曲スクロールに合わせてブラウザもスクロールする問題を修正 ( PR [#1847](https://github.com/cwtickle/danoniplus/pull/1847) ) <- :boom: [**v41.0.0**](./Changelog-latest#v4100-2025-04-12)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v41.1.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v41.0.3...v41.1.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v41.1.0)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.1.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.1.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v41.1.0/js/danoni_main.js)
 
 ## v41.0.3 ([2025-04-27](https://github.com/cwtickle/danoniplus/releases/tag/v41.0.3))
 
