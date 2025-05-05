@@ -2,7 +2,7 @@
 
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [クレジット関連、共通設定](dos_header#-クレジット関連共通設定)
 
-| [<- difData](./dos-h0012-musicNo) | **musicGroup** | [dosNo ->](./dos-h0013-musicFolder) |
+| [<- musicNo](./dos-h0012-musicNo) | **musicGroup** | [musicFolder ->](./dos-h0013-musicFolder) |
 
 ## musicGroup
 - 選曲モード時の楽曲グループ設定
@@ -45,4 +45,4 @@
 |----|----|
 |[v41.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v41.1.0)|・初回実装|
 
-| [<- difData](./dos-h0012-musicNo) | **musicGroup** | [dosNo ->](./dos-h0013-musicFolder) |
+| [<- musicNo](./dos-h0012-musicNo) | **musicGroup** | [musicFolder ->](./dos-h0013-musicFolder) |
