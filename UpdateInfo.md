@@ -19,10 +19,11 @@
 - 選曲モード時の楽曲別のコメント表示が行える機能を実装
 - 選曲変更時のカスタムJS差し込み処理を追加
 - 選曲モードで複数楽曲を部分的にまとめる機能を実装
+- 選曲画面時にBGMを流す処理を実装
 
 ### 💡 Feature Updates
 
-- [v41.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v41.1.0) / [**v41.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v41.0.0)
+- [**v41.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v41.2.0) / [v41.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v41.1.0) / [**v41.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v41.0.0)
 
 ### 📔 Documentation
 
@@ -30,7 +31,7 @@
 - [ゲーム内で使用できるショートカット](./Shortcut)
 - [ID一覧](./IdReferenceIndex)
 - [オブジェクト一覧](./ObjectReferenceIndex)
-- 譜面ヘッダー仕様 ( [musicTitle](./dos-h0001-musicTitle) / [packageName](./dos-h0101-packageName) / [musicGroup](./dos-h0102-musicGroup) / [musicNo](./dos-h0012-musicNo) / [blankFrame](./dos-h0006-blankFrame) / [endFrame](./dos-h0007-endFrame) / [fadeFrame](./dos-h0008-fadeFrame) / [commentVal*N*](./dos-h0066-commentVal) / [tuning](./dos-h0017-tuning) / [makerView](./dos-h0050-makerView) )
+- 譜面ヘッダー仕様 ( [musicTitle](./dos-h0001-musicTitle) / [packageName](./dos-h0101-packageName) / [musicGroup](./dos-h0102-musicGroup) / [musicUrl](./dos-h0011-musicUrl) / [musicNo](./dos-h0012-musicNo) / [blankFrame](./dos-h0006-blankFrame) / [endFrame](./dos-h0007-endFrame) / [fadeFrame](./dos-h0008-fadeFrame) / [commentVal*N*](./dos-h0066-commentVal) / [tuning](./dos-h0017-tuning) / [makerView](./dos-h0050-makerView) )
 - [作品URLのクエリパラメーター仕様](./QueryParameter)
 - [ローカルストレージ仕様](./LocalStorage)
 - [カスタム関数の定義](./AboutCustomFunction)
