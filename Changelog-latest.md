@@ -6,14 +6,14 @@
 [^ Back to Update Info](./UpdateInfo#-v41-changelog)
 
 | **v41** | [**v40 ->**](./Changelog-v40)  
-(**🔖 [5 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av41)** )
+(**🔖 [6 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av41)** )
 
 ## 🔃 Files changed (v41)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v41.1.0/danoni_main.js)      | **v41.1.0**  |
-| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v41.0.2/danoni_constants.js) | [v41.0.2](./Changelog-latest#v4102-2025-04-21)  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v41.2.0/danoni_main.js)      | **v41.2.0**  |
+| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v41.2.0/danoni_constants.js) | **v41.2.0**  |
 
 <details>
 <summary>Changed file list before v40</summary>
@@ -29,6 +29,19 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v41.2.0 ([2025-05-09](https://github.com/cwtickle/danoniplus/releases/tag/v41.2.0))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.2.0/total)](https://github.com/cwtickle/danoniplus/archive/v41.2.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.2.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.2.0...master#files_bucket)
+
+- ⭐ 選曲画面時にBGMを流す処理を実装 ( PR [#1850](https://github.com/cwtickle/danoniplus/pull/1850), [#1851](https://github.com/cwtickle/danoniplus/pull/1851), [#1852](https://github.com/cwtickle/danoniplus/pull/1852), [#1853](https://github.com/cwtickle/danoniplus/pull/1853) )
+- 🛠️ AudioPlayerクラスに経過時間を取得するgetter（elapsedTime）, close関数を追加 ( PR [#1850](https://github.com/cwtickle/danoniplus/pull/1850) )
+- 🛠️ 選曲ランダムに対してショートカットキーを追加 ( PR [#1853](https://github.com/cwtickle/danoniplus/pull/1853) )
+- 🐞 **C)** ランダム選曲が機能していないことがある問題を修正 ( PR [#1850](https://github.com/cwtickle/danoniplus/pull/1850) ) <- :boom: [**v41.1.0**](./Changelog-latest#v4110-2025-05-05)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v41.2.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v41.1.0...v41.2.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v41.2.0)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.2.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.2.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v41.2.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v41.2.0/js/lib/danoni_constants.js)
 
 ## v41.1.0 ([2025-05-05](https://github.com/cwtickle/danoniplus/releases/tag/v41.1.0))
 
