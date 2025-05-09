@@ -37,7 +37,7 @@
 - 🐞 **C)** 設定画面で表示する曲名のエスケープ文字が残ってしまう問題を修正 ( PR [#1855](https://github.com/cwtickle/danoniplus/pull/1855) ) <- :boom: [**v41.0.0**](./Changelog-latest#v4100-2025-04-12)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v41.2.1)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v41.1.0...v41.2.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v41.2.1)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v41.2.0...v41.2.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v41.2.1)
 > / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.2.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.2.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v41.2.1/js/danoni_main.js)
 
 ## v41.2.0 ([2025-05-09](https://github.com/cwtickle/danoniplus/releases/tag/v41.2.0))
