@@ -15,8 +15,8 @@
 |musicUrl=(..)PetitMagie.mp3|  // 作品ページと同じフォルダを参照
 
 |musicUrl=
-0001_rainbow.mp3
-0002_destiny.ogg
+0001_rainbow.mp3,0:50-1:00
+0002_destiny.ogg,1:12-1:40
 0003_J219.js
 |
 ```
@@ -57,6 +57,9 @@ function musicInit(){
 ver4.0.0以降、"$"区切り(ver27.5.0以降は改行区切りも可能)で複数曲指定できるようになりました。  
 musicTitleの"$"区切り、musicNoの番号と連動します。
 
+選曲モード（packageNameを設定している）時はカンマで繋いでBGMを流す区間指定ができます。
+`x:xx-x:xx`の形式で指定。デフォルトは`0:00-0:20`で、開始時間だけ指定した場合は自動的に開始時間から20秒間に設定されます。
+
 ### 関連項目
 - [**musicTitle**](dos-h0001-musicTitle) [:pencil:](dos-h0001-musicTitle/_edit) 楽曲／楽曲クレジット
 - [**difData**](dos-h0002-difData) [:pencil:](dos-h0002-difData/_edit) 譜面情報 
@@ -68,6 +71,7 @@ musicTitleの"$"区切り、musicNoの番号と連動します。
 
 |Version|変更内容|
 |----|----|
+|[v41.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v41.2.0)|・選曲モードのBGMの区間指定に対応（カンマ区切りの2要素目）|
 |[v27.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.5.0)|・$区切りの代替として改行区切りに対応|
 |[v10.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v10.0.0)|・`(..)`を先頭に指定することで作品ページと同じフォルダを参照するように変更|
 |[v4.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v4.0.0)|・"$"区切りで複数曲指定できるように変更|
