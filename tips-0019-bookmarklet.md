@@ -66,6 +66,37 @@ javascript:(function(){g_customJsObj.main.push(()=>{document.getElementById("inf
 javascript:(function(){Object.keys(g_customJsObj).forEach(k=>g_customJsObj[k]=[]);titleInit()})();
 ```
 
+## スコアアタック用にベーススコアを計算 (from: すずめ)
+
+### 概要
+
+- 作品の結果画面を表示した状態で使うと、ベーススコアを表示します。
+
+### ブックマークレット
+```javascript
+javascript:!function(){if(null==g_resultObj)alert("ダンおにページではないか、非対応作品です");else if(null==g_resultObj.fast||null==g_resultObj.slow||null==g_fullArrows)alert("非対応作品です");else{let l=g_resultObj,t=3*(l.ii+l.kita)+2*l.shakin+l.matari,e=(t/g_fullArrows/3*100).toFixed(2);alert(`ExScore:${t} (ｲｲ:${l.ii}/ｼｬｷﾝ:${l.shakin}/ﾏﾀｰﾘ:${l.matari}/ｷﾀｰ:${l.kita})\nBase:${e}pt`)}}();void(0);
+```
+
+## 作品情報を取得・Dancing☆Onigiri作品一覧へ反映 (from: goe)
+
+### 概要
+
+- 作品本体のページと、Dancing☆Onigiri作品一覧の登録ページにて実行すると、  
+作品情報取得から作品情報登録までの作業を省略化できます。
+
+### ブックマークレット
+
+#### 作品取得用
+```javascript
+javascript:(function(){const json = {music: g_headerObj.musicTitle,url: document.location.href,artist: g_headerObj.artistName,score: [],};const endFrame = (g_headerObj.endFrame?.length > 1) ? Math.max(...g_headerObj.endFrame) : g_headerObj.endFrame;json.length = endFrame ? endFrame.isNaN ? endFrame : transFrameToTimer(endFrame) : ``;  g_detailObj.arrowCnt.forEach((arrows, id) => {const arrow = arrows.reduce((total, arrow) => total + arrow, 0);const freeze = g_detailObj.frzCnt[id].reduce((total, arrow) => total + arrow, 0);json.score[id] = {key: g_headerObj.keyLabels[id],name: g_headerObj.difLabels[id],notes: arrow + freeze,tool: g_detailObj.toolDif[id].tool.replace(`*`, ``),push3: g_detailObj.toolDif[id].push3cnt ? 1 : 0,}  });  const listener = e => {    e.clipboardData.setData(`text/plain`, JSON.stringify(json));e.preventDefault();document.removeEventListener(`copy`, listener);  };  document.addEventListener(`copy`, listener);  document.execCommand(`copy`);})()
+```
+
+#### 作品一覧の登録ページにて貼り付け
+- アーティスト情報を検索後に貼り付ける必要があります。
+```javascript
+javascript:(function(){let json = prompt(`%E8%B2%BC%E3%82%8A%E4%BB%98%E3%81%91%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84`, ``);json = JSON.parse(json);document.getElementsByName(`artistName`)[0].value = json.artist;document.getElementsByName(`musicName`)[0].value = json.music;document.getElementsByName(`times`)[0].value = json.length;document.getElementsByName(`url`)[0].value = json.url;document.getElementsByName(`password`)[0].value = `danoni`;json.score.forEach((data, id) => {document.getElementsByName(`keys${id + 1}`)[0].value = data.key;document.getElementsByName(`scoreName${id + 1}`)[0].value = data.name;document.getElementsByName(`tooldif${id + 1}`)[0].value = data.tool;document.getElementsByName(`arrowNum${id + 1}`)[0].value = data.notes;document.getElementsByName(`push3flg${id + 1}`)[1].checked = data.push3 ? true: false;  });})()
+```
+
 ## ページ作成者
 - ティックル
 
