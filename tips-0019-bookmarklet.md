@@ -77,6 +77,16 @@ javascript:(function(){Object.keys(g_customJsObj).forEach(k=>g_customJsObj[k]=[]
 javascript:!function(){if(null==g_resultObj)alert("ダンおにページではないか、非対応作品です");else if(null==g_resultObj.fast||null==g_resultObj.slow||null==g_fullArrows)alert("非対応作品です");else{let l=g_resultObj,t=3*(l.ii+l.kita)+2*l.shakin+l.matari,e=(t/g_fullArrows/3*100).toFixed(2);alert(`ExScore:${t} (ｲｲ:${l.ii}/ｼｬｷﾝ:${l.shakin}/ﾏﾀｰﾘ:${l.matari}/ｷﾀｰ:${l.kita})\nBase:${e}pt`)}}();void(0);
 ```
 
+## 辛判定表示 (from: すずめ)
+
+### 概要
+
+- Fast/Slow値を使って辛判定換算のスコアを取得します。
+
+### ブックマークレット
+
+- [ダンおに 辛判定換算スコア計算bookmarklet](https://suzume.kirara.st/kara/)
+
 ## 作品情報を取得・Dancing☆Onigiri作品一覧へ反映 (from: goe)
 
 ### 概要
