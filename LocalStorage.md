@@ -13,6 +13,7 @@
 |----|----|----|
 |locale|Ja|言語(Ja: 日本語, En: 英語)|
 |safeMode|OFF|セーフモード(ONで読込時にローカルストレージ情報を使用しない)|
+|bgmVolume|50|選曲画面でのBGM音量(％単位)|
 
 ## 作品別
 - キー：作品URL (https://.../.html?musicId=x)  
@@ -105,6 +106,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v41.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v41.3.0)|・ロケール(共通)設定に選曲用BGM音量を追加|
 |[v41.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v41.0.0)|・作品別のキーについて、選曲モード用に区別できるよう変更|
 |[v39.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v39.6.0)|・ロケール(共通)設定にセーフモードを追加|
 |[v36.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v36.2.0)|・highscoresにFast/Slow、ランク等の情報を追加|
