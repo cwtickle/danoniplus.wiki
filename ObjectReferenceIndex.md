@@ -95,6 +95,8 @@
     - drawBackArrow (_scoreId)
     - drawTitle (_titleName)
     - getCreatorInfo (_creatorList)
+    - pauseBGM ()
+    - playBGM (_num, _currentLoopNum)
     - changeMSelect (_num, _initFlg)
 1. データ管理画面
     - dataMgtInit ()
@@ -151,6 +153,8 @@
 - [resetColorSetting (_scoreId)](./fnc-c0011-loadChartFile#resetcolorsetting--resetgaugesetting)
 - [resetGaugeSetting (_scoreId)](./fnc-c0011-loadChartFile#resetcolorsetting--resetgaugesetting)
 - copySetColor(_baseObj, _scoreId)
+- getMusicUrl (_scoreId)
+- getFullMusicUrl (_musicUrl)
 - [makeWarningWindow (_text, { resetFlg, backBtnUse })](./fnc-c0013-makeWarningWindow) [:pencil:](./fnc-c0013-makeWarningWindow/_edit)
 - [makeInfoWindow (_text, _animationName, { _backColor, _textColor, _pointerEvents }](./fnc-c0012-makeInfoWindow) [:pencil:](./fnc-c0012-makeInfoWindow/_edit)
   - setWindowStyle (_text, _bkColor, _textColor, _align, { _x, _y, _w }
