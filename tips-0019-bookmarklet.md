@@ -54,6 +54,18 @@ javascript:(function(){if(document.getElementById("preventJourney")){return;}let
 javascript:(function(){g_customJsObj.main.push(()=>{document.getElementById("infoSprite").appendChild(makeCounterSymbol("lblExScore",g_headerObj.playingWidth-110+(g_workObj.nonDefaultSc?g_headerObj.scAreaWidth:0),"exscore",13,0)),document.getElementById("infoSprite").appendChild(makeCounterSymbol("lblMaxDiff",g_headerObj.playingWidth-110+(g_workObj.nonDefaultSc?g_headerObj.scAreaWidth:0),"maxdiff",14,0)),document.getElementById("lblMaxDiff").style.color="#ff6666",document.getElementById("lblMaxDiff").style.fontSize="12px"});const calc=()=>{let e=3*g_resultObj.ii+3*g_resultObj.kita+2*g_resultObj.shakin+g_resultObj.matari,t=(g_resultObj.ii+g_resultObj.shakin+g_resultObj.matari+g_resultObj.shobon+g_resultObj.uwan+g_resultObj.kita+g_resultObj.iknai)*3,l="MAX"+(t>e?"-":"+")+(t-e);return[e,l]};g_customJsObj.mainEnterFrame.push(()=>{let[e,t]=calc();document.getElementById("lblExScore").textContent=e,document.getElementById("lblMaxDiff").textContent=t}),g_customJsObj.result.push(()=>{let[e,t]=calc(),l=260;g_stateObj.excessive===C_FLG_ON&&(l=360),multiAppend(document.getElementById("resultWindow"),makeCssResultSymbol("lblExScore",l+90,g_cssObj.common_kita,6,"ExScore"),makeCssResultSymbol("lblExScoreS",l,g_cssObj.score,7,e,C_ALIGN_RIGHT),makeCssResultSymbol("lblMaxDiff",l,g_cssObj.score,8,t,C_ALIGN_RIGHT)),document.getElementById("lblMaxDiff").style.color="#ff6666",document.getElementById("lblMaxDiff").style.fontSize="12px"})})()
 ```
 
+## カスタムJSを無効化 (from: すずめ)
+
+### 概要
+
+- ソースバージョンアップにより動作しなくなった作品を、カスタムJSを無効にすることで遊べるようにします。
+- 作品によっては想定しない問題が発生することがあります。
+
+### ブックマークレット
+```javascript
+javascript:(function(){Object.keys(g_customJsObj).forEach(k=>g_customJsObj[k]=[]);titleInit()})();
+```
+
 ## ページ作成者
 - ティックル
 
