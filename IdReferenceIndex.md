@@ -56,6 +56,11 @@
 - btnMusicSelectRandom
 - lblMusicCnt
 - lblComment [[commentVal](dos-h0066-commentVal)] - コメントエリア
+- lblBgmVolume
+- btnBgmMute
+- btnBgmVolume
+- btnBgmVolumeL
+- btnBgmVolumeR
 - mSelectTitleSprite
   - lblArrow
   - lblmusicTitle [[musicTitle](dos-h0001-musicTitle)] - 曲名
