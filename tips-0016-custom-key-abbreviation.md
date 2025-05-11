@@ -34,6 +34,8 @@
 |keyRetryX|リトライキー|BackSpace|
 |keyTitleBackX|タイトルバックキー|Delete|
 |appendX|既存キーのパターン追記設定|false (追記しない)|
+|layerGroupX|レーン別に割り当てる階層番号|0|
+|layerTransX|階層別のCSS Transition設定|(空)|
 
 ### 1-1. 部分無指定
 #### 使用できるカスタム定義変数
