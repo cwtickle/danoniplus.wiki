@@ -6,13 +6,13 @@
 [^ Back to Update Info](./UpdateInfo#-v41-changelog)
 
 | **v41** | [**v40 ->**](./Changelog-v40)  
-(**🔖 [8 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av41)** )
+(**🔖 [9 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av41)** )
 
 ## 🔃 Files changed (v41)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v41.3.0/danoni_main.js)      | **v41.3.0**  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v41.3.1/danoni_main.js)      | **v41.3.1**  |
 | /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v41.2.0/danoni_constants.js) | [v41.2.0](./Changelog-latest#v4120-2025-05-09)  |
 
 <details>
@@ -29,6 +29,16 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v41.3.1 ([2025-05-15](https://github.com/cwtickle/danoniplus/releases/tag/v41.3.1))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.3.1/total)](https://github.com/cwtickle/danoniplus/archive/v41.3.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.3.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.3.1...master#files_bucket)
+
+- 🐞 **C)** 楽曲情報（musicTitle）の定義数以上のmusicNoを指定した場合に、BPMが取得できない問題を修正 ( PR [#1860](https://github.com/cwtickle/danoniplus/pull/1860) ) <- :boom: [**v41.0.0**](./Changelog-latest#v4100-2025-04-12)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v41.3.1)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v41.3.0...v41.3.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v41.3.1)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.3.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.3.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v41.3.1/js/danoni_main.js)<br>❤️ izkdic
 
 ## v41.3.0 ([2025-05-10](https://github.com/cwtickle/danoniplus/releases/tag/v41.3.0))
 
