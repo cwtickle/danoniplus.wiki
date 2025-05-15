@@ -29,7 +29,7 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
-<!--
+
 ## v41.3.2 ([2025-05-15](https://github.com/cwtickle/danoniplus/releases/tag/v41.3.2))
 
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.3.2/total)](https://github.com/cwtickle/danoniplus/archive/v41.3.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.3.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.3.2...master#files_bucket)
@@ -39,7 +39,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v41.3.2)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v41.3.0...v41.3.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v41.3.2)
 > / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.3.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.3.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v41.3.2/js/danoni_main.js)<br>❤️ izkdic
--->
+
 ## v41.3.0 ([2025-05-10](https://github.com/cwtickle/danoniplus/releases/tag/v41.3.0))
 
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.3.0/total)](https://github.com/cwtickle/danoniplus/archive/v41.3.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.3.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.3.0...master#files_bucket)
