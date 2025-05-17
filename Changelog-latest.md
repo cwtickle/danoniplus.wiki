@@ -34,7 +34,7 @@
 
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.4.0/total)](https://github.com/cwtickle/danoniplus/archive/v41.4.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.4.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.4.0...master#files_bucket)
 
-- 🛠️ 必要以上にキャッシュクリアを行わないよう処理を見直し ( PR [#1864](https://github.com/cwtickle/danoniplus/pull/1860), [#1862](https://github.com/cwtickle/danoniplus/pull/1864) )
+- 🛠️ 必要以上にキャッシュクリアを行わないよう処理を見直し ( PR [#1864](https://github.com/cwtickle/danoniplus/pull/1864) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v41.4.0)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v41.3.2...v41.4.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v41.4.0)
