@@ -23,7 +23,7 @@
 
 ### 💡 Feature Updates
 
-- [v41.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v41.4.0) / [v41.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v41.3.0) / [**v41.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v41.2.0) / [v41.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v41.1.0) / [**v41.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v41.0.0)
+- [v41.4.1](https://github.com/cwtickle/danoniplus/releases/tag/v41.4.1) / [v41.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v41.3.0) / [**v41.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v41.2.0) / [v41.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v41.1.0) / [**v41.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v41.0.0)
 
 ### 📔 Documentation
 
