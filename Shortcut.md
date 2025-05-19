@@ -25,8 +25,8 @@
 |<kbd>↑</kbd>|前の楽曲へ移動<br>Go to previous music|
 |<kbd>↓</kbd>|次の楽曲へ移動<br>Go to next music|
 |<kbd>R</kbd>|ランダム選曲<br>Random selection|
-|<kbd>←</kbd>|音量を上げる<br>Turn up the volume|
-|<kbd>→</kbd>|音量を下げる<br>Turn down the volume|
+|<kbd>→</kbd>|音量を上げる<br>Turn up the volume|
+|<kbd>←</kbd>|音量を下げる<br>Turn down the volume|
 |<kbd>M</kbd>|ミュートの切り替え<br>Toggle mute|
 |<kbd>/ ?</kbd> or <kbd>F1</kbd>|ゲーム画面の説明（外部リンク）<br>About game system (external link)|
 |<kbd>Enter</kbd> or <kbd>NumEnter</kbd>|次の画面へ<br>Transition to the next screen|
