@@ -33,7 +33,7 @@
 
 ## Data Management / データ管理画面
 
-<img src="https://github.com/user-attachments/assets/99d5274e-c84e-4a1f-8a44-01f182cd4cf2" width="70%">
+<img src="https://github.com/user-attachments/assets/945dc623-c3fc-416f-9820-3b078f6e307c" width="70%">
 
 |対応キー|操作|
 |----|----|
