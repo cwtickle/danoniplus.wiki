@@ -45,12 +45,12 @@
 
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/843a6677-2371-42b8-ab46-fb91b9c04291" width="50%">
 
-- ここで使用している「danoni_main.js」「danoni_main.css」等は「cwtickle.github.io」にあるファイルを使用しています。  
+- ここで使用している「danoni_main.js」「danoni_main.css」等は「cdn.jsdelivr.net」にあるファイルを使用しています。  
 バージョンが上がるごとに自動で更新されますので、カスタムJs等を使っている場合はご注意ください。  
 また、ネットワーク不可の環境では使用できませんので、その場合はソース一式を別途ダウンロードしてください。
 - ダウンロードしたhtmlファイル中の下記を修正することでネットワーク接続無しでも利用することができます。
 ```html
-<script src="https://cwtickle.github.io/danoniplus/js/danoni_main.js" charset="UTF-8"></script>
+<script src="https://cdn.jsdelivr.net/npm/danoniplus/js/danoni_main.js" charset="UTF-8"></script>
 ```
 
 ### 読込後イメージ
