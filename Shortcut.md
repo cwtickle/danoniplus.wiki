@@ -18,7 +18,7 @@
 
 - 下記の他、マウスホイールにて前後の楽曲へ移動できます。
 
-<img src="https://github.com/user-attachments/assets/c89c42c6-b8b6-4acf-a765-825043ecd7cb" width="70%">
+<img src="https://github.com/user-attachments/assets/5c489f84-21c5-47bb-8832-2a92a1776d4e" width="70%">
 
 |対応キー|操作|
 |----|----|
