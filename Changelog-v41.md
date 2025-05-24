@@ -32,8 +32,8 @@
 
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.4.2/total)](https://github.com/cwtickle/danoniplus/archive/v41.4.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.4.2/support/v41?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.4.2...support/v41#files_bucket)
 
-- 🐞 **C)** アシスト時、アシスト対象のレーンの矢印・フリーズアローが表示されない問題を修正 ( PR [#1868](https://github.com/cwtickle/danoniplus/pull/1868) )
-- 🐞 **C)** 設定画面のBPM表記でundefinedになることがある問題を修正 ( PR [#1868](https://github.com/cwtickle/danoniplus/pull/1868) )
+- 🐞 **C)** アシスト時、アシスト対象のレーンの矢印・フリーズアローが表示されない問題を修正 ( PR [#1868](https://github.com/cwtickle/danoniplus/pull/1868) ) <- :boom: [**v41.0.0**](./Changelog-v41#v4100-2025-04-12)
+- 🐞 **C)** 設定画面のBPM表記でundefinedになることがある問題を修正 ( PR [#1868](https://github.com/cwtickle/danoniplus/pull/1868) ) <- :boom: [**v41.0.0**](./Changelog-v41#v4100-2025-04-12)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v41.4.2)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v41.4.1...v41.4.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v41.4.2)
