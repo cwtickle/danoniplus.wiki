@@ -44,7 +44,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v42.0.0)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v41.4.1...v42.0.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v42.0.0)
-> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.0.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v42.0.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v42.0.0/js/lib/danoni_constants.js)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.0.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v42.0.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v42.0.0/js/lib/danoni_constants.js)<br>❤️ SKB, izkdic, すずめ, apoi, goe
 
 | **v42** | [**v41 ->**](./Changelog-v41)
 
