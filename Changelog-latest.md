@@ -32,7 +32,7 @@
 
 ## v42.0.0 ([2025-05-24](https://github.com/cwtickle/danoniplus/releases/tag/v42.0.0))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v42.0.0/total)](https://github.com/cwtickle/danoniplus/archive/v42.0.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.0.0/support/v41?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.0.0...master#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v42.0.0/total)](https://github.com/cwtickle/danoniplus/archive/v42.0.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.0.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.0.0...master#files_bucket)
 
 - ⭐ 既定キーに9h, 9d, 11j, 12ikeyを追加 ( PR [#1868](https://github.com/cwtickle/danoniplus/pull/1868), [#1869](https://github.com/cwtickle/danoniplus/pull/1869), [#1870](https://github.com/cwtickle/danoniplus/pull/1870) ) 
 - ⭐ 11key, 11Lkeyの別キーモードに11ikeyを追加 ( PR [#1868](https://github.com/cwtickle/danoniplus/pull/1868) ) 
