@@ -41,14 +41,14 @@ ReleasesのFiles Changedの項目を参照してください。
 - difDataがhimsiyauzになっている場合、ソースの内部変換処理で自動で「9h」に変更されますが、  
 カスタムキーの略記指定である「himsiyauz_0」は今後使用できなくなります。
 - また、キーマッピング順も他キーに準拠して変更となっているため、  
-別キーモードで設定している場合は削除するか、posXの定義を変える必要があります。
+別キーモードで設定している場合は削除するかcharaXの定義を変える必要があります。
 
 #### 🛠 修正事項
 
 - カスタムキーの略記指定である「himsiyauz_0」は「9h_0」に変更のうえ、  
-従来のposXのマッピングを下記のように変更する必要があります（9key系の場合）。
+従来のcharaXのマッピングを下記のように変更する必要があります（9key系の場合）。
 
-|ー|別キー定義でのposX指定|
+|ー|別キー定義でのcharaX指定|
 |----|----|
 |変更前|space,sright,sup,right,left,sleft,down,sdown,up|
 |変更後|left,sleft,sdown,sright,down,up,right,space,sup|
