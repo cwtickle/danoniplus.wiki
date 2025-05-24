@@ -3,7 +3,7 @@
 [^ Back to All Version List (Security Policy)](https://github.com/cwtickle/danoniplus/security/policy)  
 [^ Back to Update Info](./UpdateInfo#-v40-changelog)
 
-[**<- v41**](./Changelog-latest) | **v40** | [**v39 ->**](./Changelog-v39)  
+[**<- v41**](./Changelog-v41) | **v40** | [**v39 ->**](./Changelog-v39)  
 (**🔖 [16 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av40)** )
 
 ## 🔃 Files changed (v40)
@@ -37,7 +37,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v40.7.3)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v40.7.2...v40.7.3#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v40.7.3)
 > / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v40.7.3.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v40.7.3.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v40.7.3/js/danoni_main.js)
-> / 🎣 [**v41.0.2**](./Changelog-latest#v4102-2025-04-21)
+> / 🎣 [**v41.0.2**](./Changelog-v41#v4102-2025-04-21)
 
 ## v40.7.2 ([2025-04-12](https://github.com/cwtickle/danoniplus/releases/tag/v40.7.2))
 
@@ -48,7 +48,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v40.7.2)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v40.7.1...v40.7.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v40.7.2)
 > / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v40.7.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v40.7.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v40.7.2/js/danoni_main.js)
-> / 🎣 [**v41.0.0**](./Changelog-latest#v4100-2025-04-12)
+> / 🎣 [**v41.0.0**](./Changelog-v41#v4100-2025-04-12)
 
 ## v40.7.1 ([2025-03-24](https://github.com/cwtickle/danoniplus/releases/tag/v40.7.1))
 
@@ -210,5 +210,5 @@
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v39.8.2...v40.0.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v40.0.0)
 > / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v40.0.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v40.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v40.0.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v40.0.0/js/lib/danoni_constants.js)
 
-[**<- v41**](./Changelog-latest) | **v40** | [**v39 ->**](./Changelog-v39)
+[**<- v41**](./Changelog-v41) | **v40** | [**v39 ->**](./Changelog-v39)
 

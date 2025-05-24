@@ -8,7 +8,7 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
-## ⭐ v41 ([Changelog](./Changelog-latest))
+## ⭐ v41 ([Changelog](./Changelog-v41))
 
 - 選曲機能を実装
 - musicTitle（楽曲情報）の仕様を拡張し、BPMの表記に対応

@@ -1,0 +1,164 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/Changelog-v41) | Japanese**
+
+[^ Back to All Version List (Security Policy)](https://github.com/cwtickle/danoniplus/security/policy)  
+[^ Back to Update Info](./UpdateInfo#-v41-changelog)
+
+[**<- v42**](./Changelog-latest) | **v41** | [**v40 ->**](./Changelog-v40)  
+(**🔖 [11 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av41)** )
+
+## 🔃 Files changed (v41)
+
+| Directory | FileName            |                                                                                            | Last Updated |
+| --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v41.4.2/danoni_main.js)      | **v41.4.2**  |
+| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v41.2.0/danoni_constants.js) | [v41.2.0](./Changelog-v41#v4120-2025-05-09)  |
+
+<details>
+<summary>Changed file list before v40</summary>
+
+| Directory | FileName                                                                                                                                               |                                                                                              | Last Updated                                   |
+| --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------- | ---------------------------------------------- |
+| /js/lib   | danoni_localbinary.js                                                                                                                                  | [📥](https://github.com/cwtickle/danoniplus/releases/download/v15.1.0/danoni_localbinary.js) | [v15.1.0](./Changelog-v15#v1510-2020-05-21)    |
+| /skin     | danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css                                                                            | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.0.0/skin_css.zip)          | [v39.0.0](./Changelog-v39#v3900-2025-02-01) |
+| /css      | danoni_main.css                                                                                                                                        | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.0.0/danoni_main.css)       | [v39.0.0](./Changelog-v39#v3900-2025-02-01) |
+| /img      | aaShadow.svg<br>arrow.svg<br>arrowShadow.svg<br>borderline.svg<br>c.svg<br>cursor.svg<br>giko.svg<br>iyo.svg<br>monar.svg<br>morara.svg<br>onigiri.svg | [📥](https://github.com/cwtickle/danoniplus/releases/download/v15.1.0/img.zip)               | [v15.1.0](./Changelog-v15#v1510-2020-05-21)    |
+
+</details>
+
+⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
+( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v41.4.2 ([2025-05-23](https://github.com/cwtickle/danoniplus/releases/tag/v41.4.2))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.4.2/total)](https://github.com/cwtickle/danoniplus/archive/v41.4.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.4.2/support/v41?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.4.2...support/v41#files_bucket)
+
+- 🐞 **C)** アシスト時、アシスト対象のレーンの矢印・フリーズアローが表示されない問題を修正 ( PR [#1868](https://github.com/cwtickle/danoniplus/pull/1868) )
+- 🐞 **C)** 設定画面のBPM表記でundefinedになることがある問題を修正 ( PR [#1868](https://github.com/cwtickle/danoniplus/pull/1868) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v41.4.2)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v41.4.1...v41.4.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v41.4.2)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.4.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.4.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v41.4.2/js/danoni_main.js)
+> / 🎣 **v42.0.0** <!--[**v42.0.0**](./Changelog-latest#v4200-2025-05-24)-->
+
+----
+
+## v41.4.1 ([2025-05-17](https://github.com/cwtickle/danoniplus/releases/tag/v41.4.1))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.4.1/total)](https://github.com/cwtickle/danoniplus/archive/v41.4.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.4.1/support/v41?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.4.1...support/v41#files_bucket)
+
+- 🛠️ 必要以上にキャッシュクリアを行わないよう処理を見直し ( PR [#1864](https://github.com/cwtickle/danoniplus/pull/1864), [#1866](https://github.com/cwtickle/danoniplus/pull/1866) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v41.4.1)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v41.3.2...v41.4.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v41.4.1)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.4.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.4.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v41.4.1/js/danoni_main.js)
+
+## v41.3.2 ([2025-05-15](https://github.com/cwtickle/danoniplus/releases/tag/v41.3.2))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.3.2/total)](https://github.com/cwtickle/danoniplus/archive/v41.3.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.3.2/support/v41?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.3.2...support/v41#files_bucket)
+
+- 🐞 **C)** 楽曲情報（musicTitle）の定義数以上のmusicNoを指定した場合に、BPMが取得できない問題を修正 ( PR [#1860](https://github.com/cwtickle/danoniplus/pull/1860), [#1862](https://github.com/cwtickle/danoniplus/pull/1862) ) <- :boom: [**v41.0.0**](./Changelog-v41#v4100-2025-04-12)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v41.3.2)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v41.3.0...v41.3.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v41.3.2)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.3.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.3.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v41.3.2/js/danoni_main.js)<br>❤️ izkdic
+
+## v41.3.0 ([2025-05-10](https://github.com/cwtickle/danoniplus/releases/tag/v41.3.0))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.3.0/total)](https://github.com/cwtickle/danoniplus/archive/v41.3.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.3.0/support/v41?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.3.0...support/v41#files_bucket)
+
+- 🛠️ 選曲画面のBGM音量のローカル保存に対応 ( PR [#1858](https://github.com/cwtickle/danoniplus/pull/1858) )
+- 🐞 **C)** 選曲画面のBGMが設定画面以降に流れてしまうことがある問題を修正 ( PR [#1857](https://github.com/cwtickle/danoniplus/pull/1857) ) <- :boom: [**v41.2.0**](./Changelog-v41#v4120-2025-05-09)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v41.3.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v41.2.1...v41.3.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v41.3.0)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.3.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.3.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v41.3.0/js/danoni_main.js)
+
+## v41.2.1 ([2025-05-09](https://github.com/cwtickle/danoniplus/releases/tag/v41.2.1))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.2.1/total)](https://github.com/cwtickle/danoniplus/archive/v41.2.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.2.1/support/v41?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.2.1...support/v41#files_bucket)
+
+- 🐞 **C)** 設定画面で表示する曲名のエスケープ文字が残ってしまう問題を修正 ( PR [#1855](https://github.com/cwtickle/danoniplus/pull/1855) ) <- :boom: [**v41.0.0**](./Changelog-v41#v4100-2025-04-12)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v41.2.1)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v41.2.0...v41.2.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v41.2.1)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.2.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.2.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v41.2.1/js/danoni_main.js)
+
+## v41.2.0 ([2025-05-09](https://github.com/cwtickle/danoniplus/releases/tag/v41.2.0))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.2.0/total)](https://github.com/cwtickle/danoniplus/archive/v41.2.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.2.0/support/v41?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.2.0...support/v41#files_bucket)
+
+- ⭐ 選曲画面時にBGMを流す処理を実装 ( PR [#1850](https://github.com/cwtickle/danoniplus/pull/1850), [#1851](https://github.com/cwtickle/danoniplus/pull/1851), [#1852](https://github.com/cwtickle/danoniplus/pull/1852), [#1853](https://github.com/cwtickle/danoniplus/pull/1853) )
+- 🛠️ AudioPlayerクラスに経過時間を取得するgetter（elapsedTime）, close関数を追加 ( PR [#1850](https://github.com/cwtickle/danoniplus/pull/1850) )
+- 🛠️ 選曲ランダムに対してショートカットキーを追加 ( PR [#1853](https://github.com/cwtickle/danoniplus/pull/1853) )
+- 🐞 **C)** ランダム選曲が機能していないことがある問題を修正 ( PR [#1850](https://github.com/cwtickle/danoniplus/pull/1850) ) <- :boom: [**v41.1.0**](./Changelog-v41#v4110-2025-05-05)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v41.2.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v41.1.0...v41.2.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v41.2.0)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.2.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.2.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v41.2.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v41.2.0/js/lib/danoni_constants.js)
+
+## v41.1.0 ([2025-05-05](https://github.com/cwtickle/danoniplus/releases/tag/v41.1.0))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.1.0/total)](https://github.com/cwtickle/danoniplus/archive/v41.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.1.0/support/v41?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.1.0...support/v41#files_bucket)
+
+- ⭐ 選曲モードで複数楽曲を部分的にまとめる機能を実装 ( PR [#1848](https://github.com/cwtickle/danoniplus/pull/1848) )
+- 🛠️ 選曲モードで複数楽曲がまとまっている場合に、設定画面で表示する楽曲名・BPMを切り替えるよう変更 ( PR [#1848](https://github.com/cwtickle/danoniplus/pull/1848) )
+- 🛠️ 選曲モードで楽曲別のコメント欄のスクロールがあるとき、楽曲を切り替えないよう変更 ( PR [#1848](https://github.com/cwtickle/danoniplus/pull/1848) )
+- 🐞 **C)** 選曲モード時、選曲スクロールに合わせてブラウザもスクロールする問題を修正 ( PR [#1847](https://github.com/cwtickle/danoniplus/pull/1847) ) <- :boom: [**v41.0.0**](./Changelog-v41#v4100-2025-04-12)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v41.1.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v41.0.3...v41.1.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v41.1.0)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.1.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.1.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v41.1.0/js/danoni_main.js)
+
+## v41.0.3 ([2025-04-27](https://github.com/cwtickle/danoniplus/releases/tag/v41.0.3))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.0.3/total)](https://github.com/cwtickle/danoniplus/archive/v41.0.3.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.0.3/support/v41?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.0.3...support/v41#files_bucket)
+
+- 🐞 **C)** 通常モードで製作者情報が省略されたときにデフォルトの製作者URLが取得できない問題を修正 ( PR [#1845](https://github.com/cwtickle/danoniplus/pull/1845) ) <- :boom: [**v41.0.0**](./Changelog-v41#v4100-2025-04-12)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v41.0.3)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v41.0.2...v41.0.3#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v41.0.3)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.0.3.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.0.3.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v41.0.3/js/danoni_main.js)<br>:heart: goe (@goe0)
+
+## v41.0.2 ([2025-04-21](https://github.com/cwtickle/danoniplus/releases/tag/v41.0.2))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.0.2/total)](https://github.com/cwtickle/danoniplus/archive/v41.0.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.0.2/support/v41?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.0.2...support/v41#files_bucket)
+
+- 🛠️ 選曲画面の曲詳細部分の高さ修正 ( PR [#1843](https://github.com/cwtickle/danoniplus/pull/1843) ) 
+- 🐞 **C)** ゲージ設定の許容ミス数が表示されない問題を修正 ( PR [#1843](https://github.com/cwtickle/danoniplus/pull/1843) ) <- :boom: [**v39.4.1**](./Changelog-v39#v3941-2025-02-11)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v41.0.2)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v41.0.1...v41.0.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v41.0.2)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.0.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.0.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v41.0.2/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v41.0.2/js/lib/danoni_constants.js)
+
+## v41.0.1 ([2025-04-16](https://github.com/cwtickle/danoniplus/releases/tag/v41.0.1))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.0.1/total)](https://github.com/cwtickle/danoniplus/archive/v41.0.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.0.1/support/v41?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.0.1...support/v41#files_bucket)
+
+- 🐞 **C)** 通常モードのとき、difDataで製作者名を含む場合にタイトル画面のMaker表記が想定と異なることがある問題を修正 ( PR [#1841](https://github.com/cwtickle/danoniplus/pull/1841) ) <- :boom: [**v41.0.0**](./Changelog-v41#v4100-2025-04-12)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v41.0.1)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v41.0.0...v41.0.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v41.0.1)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.0.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.0.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v41.0.1/js/danoni_main.js)
+
+## v41.0.0 ([2025-04-12](https://github.com/cwtickle/danoniplus/releases/tag/v41.0.0))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.0.0/total)](https://github.com/cwtickle/danoniplus/archive/v41.0.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.0.0/support/v41?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.0.0...support/v41#files_bucket)
+
+- ⭐ 選曲機能を実装 ( PR [#1839](https://github.com/cwtickle/danoniplus/pull/1839) ) 
+- ⭐ musicTitle（楽曲情報）の仕様を拡張し、BPMの表記に対応 ( PR [#1839](https://github.com/cwtickle/danoniplus/pull/1839) )
+- ⭐ musicNo, startFrame, fadeFrame, endFrameの改行区切りに対応 ( PR [#1839](https://github.com/cwtickle/danoniplus/pull/1839) ) 
+- ⭐ tuning（製作者表示）の複数名義表示に対応 ( PR [#1839](https://github.com/cwtickle/danoniplus/pull/1839) ) 
+- ⭐ 選曲モード時、楽曲データごとにローカルストレージのキーを変えるように変更 ( PR [#1839](https://github.com/cwtickle/danoniplus/pull/1839) ) 
+- ⭐ 選曲モード時、1楽曲での製作者が複数の場合はmakerView（譜面の製作者表示）が有効でなくても自動で有効にするよう変更 ( PR [#1839](https://github.com/cwtickle/danoniplus/pull/1839) ) 
+- ⭐ 選曲モード時の楽曲別のコメント表示が行える機能を実装 ( PR [#1839](https://github.com/cwtickle/danoniplus/pull/1839) ) 
+- ⭐ 選曲変更時のカスタムJS差し込み処理を追加 ( PR [#1839](https://github.com/cwtickle/danoniplus/pull/1839) )
+- 🛠️ リモート対象のドメインを追加 ( PR [#1836](https://github.com/cwtickle/danoniplus/pull/1836) )
+- 🛠️ 不要なプロパティを動的に削除、コードの整理 ( PR [#1837](https://github.com/cwtickle/danoniplus/pull/1837), [#1838](https://github.com/cwtickle/danoniplus/pull/1838) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v41.0.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v40.7.1...v41.0.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v41.0.0)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.0.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v41.0.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v41.0.0/js/lib/danoni_constants.js)
+
+[**<- v42**](./Changelog-latest) | **v41** | [**v40 ->**](./Changelog-v40)
+
+| [< 更新を終了したバージョンの不具合情報](./DeprecatedVersionBugs) | **Changelog** || [譜面ヘッダー仕様 >](./dos_header) |
