@@ -258,6 +258,8 @@ https://github.com/suzme/danoni-9t
 ```
 
 ## 12ikey
+⇒ ver42より標準実装されたため、指定不要になりました。
+
 <img src="https://user-images.githubusercontent.com/44026291/221349966-82a28036-ecb6-405d-82c2-4be089a501b5.png" width="80%">
 
 ### 譜面データ本体
