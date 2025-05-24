@@ -8,6 +8,20 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
+## ⭐ v42 ([Changelog](./Changelog-latest))
+
+- 既定キーに9h, 9d, 11j, 12ikeyを追加
+- 11key, 11Lkeyの別キーモードに11ikeyを追加
+- 12keyの別キーモードに12ikeyを追加
+
+### 💡 Feature Updates
+
+- [**v42.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v42.0.0)
+
+### 📔 Documentation
+
+- [アップグレードガイド](./MigrationGuide)
+
 ## ⭐ v41 ([Changelog](./Changelog-v41))
 
 - 選曲機能を実装
