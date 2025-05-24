@@ -53,6 +53,38 @@ ReleasesのFiles Changedの項目を参照してください。
 |変更前|space,sright,sup,right,left,sleft,down,sdown,up|
 |変更後|left,sleft,sdown,sright,down,up,right,space,sup|
 
+### 3. フォントサイズ取得関数を変更
+
+- 従来関数`getFontSize`を更新し、`getFontSize2`関数を新設しました。
+- 従来関数は`legacy_functions.js`へ移動しています。
+
+#### 🛠 修正事項
+
+- 新関数の定義内容は次の通りです。
+```javascript
+/**
+ * 指定した横幅に合ったフォントサイズを取得
+ * @param {string} _str 
+ * @param {number} _maxWidth 
+ * @param {string} [object.font=getBasicFont()]
+ * @param {number} [object.maxSiz=14]
+ * @param {number} [object.minSiz=5]
+ * @returns {number}
+ */
+const getFontSize2 = (_str, _maxWidth, { font = getBasicFont(), maxSiz = 14, minSiz = 5 } = {})
+```
+
+- 従来関数の_fontがオブジェクト引数に変わったことで、従来より指定しやすくなっています。
+- 関数を置き換える場合は、次のように変更します。
+```javascript
+// 変更前
+getFontSize(`文字列`, 500, getBasicFont(), 30);
+
+// 変更後
+getFontSize2(`文字列`, 500, {maxSiz: 30});
+```
+- 従来関数の利用を続ける場合は、`legacy_functions.js`を `/js/lib/`フォルダに入れてください。
+
 ## ⭐ v40 -> v41
 ReleasesのFiles Changedの項目を参照してください。
 
