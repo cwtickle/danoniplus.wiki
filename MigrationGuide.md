@@ -50,8 +50,8 @@ ReleasesのFiles Changedの項目を参照してください。
 
 |ー|別キー定義でのcharaX指定|
 |----|----|
-|変更前|space,sright,sup,right,left,sleft,down,sdown,up|
-|変更後|left,sleft,sdown,sright,down,up,right,space,sup|
+|変更前 (HIMS1YAUZ)|space,sright,sup,right,left,sleft,down,sdown,up|
+|変更後 (1YUIAZSHM)|left,sleft,sdown,sright,down,up,right,space,sup|
 
 ### 3. フォントサイズ取得関数を変更
 
