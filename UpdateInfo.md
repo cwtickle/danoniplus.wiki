@@ -20,6 +20,7 @@
 
 ### 📔 Documentation
 
+- [別キーモード仕様](./AnotherKeysMode)
 - [アップグレードガイド](./MigrationGuide)
 
 ## ⭐ v41 ([Changelog](./Changelog-v41))
