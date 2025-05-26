@@ -296,16 +296,6 @@ Type1～4では、左側のカラーパレットを使用することでグル�
 
 <img src="https://user-images.githubusercontent.com/44026291/226273587-7804ca76-c1a5-490b-9f29-d8f370217d08.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/226273658-7afdc349-4e0c-4ae8-9d70-2f30eb80ab5f.png" width="45%">
 
-|キー数<br>Keys|対応している別キー<br>Another Keys|
-|----|----|
-|7key|7ikey, 12key(下段)|
-|8key|12key(下段)|
-|9Akey|9Bkey, 11ikey|
-|9Bkey|9Akey|
-|11key|11Lkey, 12key|
-|11Lkey|11key, 12key|
-|11Wkey|12key|
-
 ### KeySwitch (コンフィグキーの切り替え)
 主にキー変化する作品や一部のキー限定で、右側のボタンでそれぞれのキーの切り替えが可能です。
 
