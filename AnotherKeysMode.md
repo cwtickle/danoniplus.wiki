@@ -10,11 +10,16 @@
 |----|----|
 |7key|7ikey, 12key(下段)|
 |8key|12key(下段)|
-|9Akey|9Bkey, 11ikey|
-|9Bkey|9Akey|
-|11key|11Lkey, 12key|
-|11Lkey|11key, 12key|
+|9Akey|9Bkey, 11ikey, 9ikey, 9dkey, 9hkey|
+|9Bkey|9Akey, 11ikey, 9ikey, 9dkey, 9hkey|
+|9ikey|9Akey, 9Bkey, 11ikey, 9dkey, 9hkey|
+|9dkey|9Akey, 9Bkey, 11ikey, 9ikey, 9hkey|
+|9hkey|9Akey, 9Bkey, 11ikey, 9ikey, 9dkey|
+|11key|11Lkey, 11ikey, 12key|
+|11Lkey|11key, 11ikey, 12key|
 |11Wkey|12key|
+|12key|12ikey|
+|12ikey|12key|
 
 ## 別キーモード中の保存項目
 - 本来のキーの設定を上書きしないよう、一部の設定に制限が掛かります。
@@ -50,6 +55,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v42.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v42.0.0)|・9d, 9h, 12ikeyの追加に伴い9key系、12keyの別キーモードを追加<br>・11/11Lkeyにおいて11ikeyを別キーとして追加|
 |[v31.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.5.0)|・別キーモードにおいてハイスコア及び一部の設定保存に対応|
 |[v23.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.0)|・7keyにおいて7ikeyを別キーとして遊べるよう変更|
 |[v19.4.1](https://github.com/cwtickle/danoniplus/releases/tag/v19.4.1)|・8keyにおいて12keyを別キーとして遊べるよう変更|
