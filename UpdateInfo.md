@@ -13,10 +13,11 @@
 - 既定キーに9h, 9d, 11j, 12ikeyを追加
 - 11key, 11Lkeyの別キーモードに11ikeyを追加
 - 12keyの別キーモードに12ikeyを追加
+- jsファイルのルートパス指定に対応
 
 ### 💡 Feature Updates
 
-- [**v42.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v42.0.0)
+- [v42.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v42.1.0) / [**v42.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v42.0.0)
 
 ### 📔 Documentation
 
