@@ -52,13 +52,24 @@
 - 下記のファイルを danoni_main.js として保存・上書きし、jsフォルダ上に「version.txt」を用意します。
 
 ```javascript
+const getQueryParamVal_local = _name => {
+    const param = new URL(location.href).searchParams.get(_name);
+    return param !== null ? decodeURIComponent(param.replace(/\+/g, ` `)) : null;
+};
+
 // バージョン情報を取得してスクリプトタグを生成
 const randTime = Date.now();
 fetch(`../js/version.txt?${randTime}`)
   .then(response => response.text())
   .then(version => {
     const script = document.createElement('script');
-    script.src = `https://cdn.jsdelivr.net/npm/danoniplus@${version}/js/danoni_main.min.js`;
+    const tmpVersion = getQueryParamVal_local('v') || version;
+    script.src = `https://cdn.jsdelivr.net/npm/danoniplus@${tmpVersion}/js/danoni_main.min.js`;
+    script.onerror = () => {
+        const script = document.createElement('script');
+        script.src = `../js/danoni_main_local.js`;
+        document.head.appendChild(script);
+    };
     document.head.appendChild(script); // スクリプトをヘッダーに追加
     console.log(`Loaded version: ${version}`);
   })
