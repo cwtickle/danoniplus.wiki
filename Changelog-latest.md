@@ -34,7 +34,7 @@
 
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v42.1.0/total)](https://github.com/cwtickle/danoniplus/archive/v42.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.1.0...master#files_bucket)
 
-- ⭐ jsファイルのルートパス指定に対応 ( PR [#1873](https://github.com/cwtickle/danoniplus/pull/1873](https://github.com/cwtickle/danoniplus/pull/1873) )
+- ⭐ jsファイルのルートパス指定に対応 ( PR [#1873](https://github.com/cwtickle/danoniplus/pull/1873) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v42.1.0)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v42.0.0...v42.1.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v42.1.0)
