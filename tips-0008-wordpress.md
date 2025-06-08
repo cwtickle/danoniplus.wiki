@@ -49,12 +49,22 @@ wp_enqueue_script('Main-Script','https://xxxx/danoni/js/danoni_main.js');
 - プレビューもしくは公開するとページが表示されます。
 <img src="https://user-images.githubusercontent.com/44026291/179143879-688a9dd0-cac7-4bee-9736-fe4bb3ed48d0.png" width="80%">
 
-### 補足
+### 補足1 : 画面崩れ対策 (ver28.2.1以降は不要)
 - WordPressの設定によっては折り返しが利いてしまい画面が崩れることがあります。  
 その場合は、`<div id="canvas-frame"></div>`の部分を下記に置き換えてみてください。
 - ver28.2.1以降はcss側に同様の記述があるため、`style="white-space: nowrap;"`の記載は不要です。
 ```html
 <div id="canvas-frame" style="white-space: nowrap;"></div>
+```
+
+### 補足2: CDN (jsDelivrなど)を使う場合
+- [このページ](./tips-0007-works-folder)を使ってCDNのjsファイルを利用する場合、  
+version.txtを参照する部分についてはWordPressではカレントパスがページによって変わってしまうため、  
+絶対パスを指定する必要があります。
+- また、ver42.1.1以降で使用できる「jsRootUrl」を実際にjsファイルやmusicファイルがある場所に指定する必要があります。
+
+```html
+<input type="hidden" name="jsRootUrl" id="jsRootUrl" value="https://xxxx/danoni/js/">
 ```
 
 ## 動作確認バージョン
