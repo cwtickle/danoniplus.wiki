@@ -6,13 +6,13 @@
 [^ Back to Update Info](./UpdateInfo#-v42-changelog)
 
 | **v42** | [**v41 ->**](./Changelog-v41)  
-(**🔖 [3 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av42)** )
+(**🔖 [4 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av42)** )
 
 ## 🔃 Files changed (v42)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v42.1.1/danoni_main.js)      | **v42.1.1**  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v42.1.2/danoni_main.js)      | **v42.1.2**  |
 | /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v42.0.0/danoni_constants.js) | [v42.0.0](./Changelog-latest#v4200-2025-05-24)  |
 
 <details>
@@ -29,6 +29,17 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v42.1.2 ([2025-06-08](https://github.com/cwtickle/danoniplus/releases/tag/v42.1.2))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v42.1.2/total)](https://github.com/cwtickle/danoniplus/archive/v42.1.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.1.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.1.2...master#files_bucket)
+
+- 🛠️ 絵文字を直接ソースコード上に表示しないよう改善 ( PR [#1877](https://github.com/cwtickle/danoniplus/pull/1877) )
+- 🛠️ 確認のためだけに作成しているCanvas要素を使いまわすよう変更 ( PR [#1877](https://github.com/cwtickle/danoniplus/pull/1877) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v42.1.2)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v42.1.1...v42.1.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v42.1.2)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.1.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.1.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v42.1.2/js/danoni_main.js)
 
 ## v42.1.1 ([2025-06-08](https://github.com/cwtickle/danoniplus/releases/tag/v42.1.1))
 
