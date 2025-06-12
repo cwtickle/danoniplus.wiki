@@ -71,6 +71,7 @@ musicTitleの"$"区切り、musicNoの番号と連動します。
 
 |Version|変更内容|
 |----|----|
+|[v42.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v42.1.1)|・音楽データのカレントパス指定時の基準ディレクトリを、他のJS/CSSファイル同様に厳密に取得するよう変更|
 |[v41.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v41.2.0)|・選曲モードのBGMの区間指定に対応（カンマ区切りの2要素目）|
 |[v27.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.5.0)|・$区切りの代替として改行区切りに対応|
 |[v10.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v10.0.0)|・`(..)`を先頭に指定することで作品ページと同じフォルダを参照するように変更|
