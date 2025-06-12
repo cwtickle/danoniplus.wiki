@@ -39,9 +39,9 @@
 - Dancing☆Onigiri (CW Edition)では、譜面中に[hashTag](./dos-h0018-hashTag)項目を入れるだけでOKです。  
 ※イベントのハッシュタグ名はイベントにより異なります。
 ```
-|hashTag=#festa7_24w|
-|hashTag=#kirizma #festa7_24w|　※キリズマの場合
-|hashTag=#punpane #festa7_24w|　※パンパネの場合
+|hashTag=#festa7_25|
+|hashTag=#kirizma #festa7_25|　※キリズマの場合
+|hashTag=#punpane #festa7_25|　※パンパネの場合
 ```
 
 ### 5. 本体のバージョンアップを行う
@@ -92,7 +92,7 @@
 - 作品修正期間にて飛び入り作品を事前に受け付ける場合があります。イベントページを確認してください。
 - 投稿時のテンプレートを参考に記載します。ハッシュタグ部分はイベントにより異なります。
 ```
-【#danoni #festa7_24w】
+【#danoni #festa7_25】
 曲名：
 作曲者名：
 譜面作成：
