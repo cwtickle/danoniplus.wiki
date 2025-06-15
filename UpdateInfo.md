@@ -17,7 +17,7 @@
 
 ### 💡 Feature Updates
 
-- [v42.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v42.1.0) / [**v42.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v42.0.0)
+- [v42.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v42.2.0) / [v42.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v42.1.0) / [**v42.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v42.0.0)
 
 ### 📔 Documentation
 
