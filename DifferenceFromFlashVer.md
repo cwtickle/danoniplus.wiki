@@ -172,7 +172,7 @@
 |キー別譜面フィルター|:heavy_check_mark:|:x:|:x:|
 |速度変更 (Speed)|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |速度モーション変更 (Motion)|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
-|ステップエリア変更 (StepArea)|:warning:<br>(Flatのみ)|:heavy_check_mark:|:x:|
+|ステップエリア変更 (StepArea)|:heavy_check_mark:|:heavy_check_mark:|:x:|
 |リバース (Reverse)|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |スクロール拡張 (Scroll)|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |画面内の非表示化 (Dark)|:heavy_check_mark:<br>(複数個別指定可)|:warning:<br>(パターン指定のみ)|:x:|
@@ -182,12 +182,17 @@
 |ミラー、ランダム (Shuffle)|:heavy_check_mark:|:heavy_check_mark:|:x:|
 |ミラー、ランダム範囲の部分変更|:heavy_check_mark:|:x:|:x:|
 |判定キャラクタの位置 (JudgePos)|:x:|:heavy_check_mark:|:x:|
-|判定幅の設定 (JudgeRange)|:x:|:heavy_check_mark:|:x:|
+|判定幅の設定 (JudgeRange)|:heavy_check_mark:|:heavy_check_mark:|:x:|
 |Fast/Slow表示 (TimingCheck)|:heavy_check_mark:|:heavy_check_mark:|:x:|
 |空押し判定有無 (Pgya)|:heavy_check_mark:|:heavy_check_mark:|:x:|
+|画面揺れ (Shaking)|:heavy_check_mark:|:x:|:x:|
+|矢印の各種エフェクト (Effect)|:heavy_check_mark:|:x:|:x:|
+|カモフラージュ (Camoufrage)|:heavy_check_mark:|:x:|:x:|
+|矢印位置入れ替え (Swapping)|:heavy_check_mark:|:x:|:x:|
 |矢印色調整 (ColorType)|:heavy_check_mark:|:heavy_check_mark:|:x:|
 |矢印色の部分変更|:heavy_check_mark:|:x:|:x:|
 |矢印色のカスタマイズ|:heavy_check_mark:|:x:|:x:|
+|矢印ノーツ変更 (ImgType)|:heavy_check_mark:|:x:|:x:|
 
 ## オプション（環境設定）
 
