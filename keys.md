@@ -396,7 +396,7 @@ W,E,D3/D4,R,Space,U,I,D8/D9,O,S,D,F,V,B,N,J,K,L|
 
 |Version|変更内容|
 |----|----|
-|[v39.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v39.1.0)|・レーンごとの階層グループ指定(layerGroupX), 階層別のCSS Transition設定(layerTransX)を追加|
+|[v39.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v39.1.0)|・レーンごとの階層グループ指定(layerGroupX), 階層別のCSS Transition設定(layerTransX)を追加<br>※不具合の関係で使用できるのは v42.2.4/v41.4.5/v40.7.4/v39.8.5 以降|
 |[v37.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.6.0)|・keyNameXでキー単位名を指定できる機能を追加|
 |[v35.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v35.4.0)|・ステップゾーンを強制Flat化する設定(flatModeX)を追加<br>・charaXの略記拡張設定仕様を一部変更|
 |[v35.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v35.3.0)|・posX, colorX, shuffleX, stepRtnXの略記指定を他の設定にも拡張|
