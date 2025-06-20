@@ -34,7 +34,7 @@
 
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v42.2.4/total)](https://github.com/cwtickle/danoniplus/archive/v42.2.4.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.2.4/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.2.4...master#files_bucket)
 
-- 🐞 **C)** カスタムキーで定義する階層グループが実質機能していない問題を修正 ( PR [#1890](https://github.com/cwtickle/danoniplus/pull/1890) ) <- :boom: [**v39.1.0**](./Changelog-v39#v3910-2025-02-04)
+- 🐞 **B)** カスタムキーで定義する階層グループが実質機能していない問題を修正 ( PR [#1890](https://github.com/cwtickle/danoniplus/pull/1890) ) <- :boom: [**v39.1.0**](./Changelog-v39#v3910-2025-02-04)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v42.2.4)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v42.2.3...v42.2.4#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v42.2.4)
