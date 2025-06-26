@@ -48,6 +48,23 @@ addTransform(`mainSprite`, `frzReturn`, `rotate(15deg)`);
 
 ```
 
+### 参考）danoni_main.js で予約済みのtransition ID
+
+- データ管理上は対象ID＋transition IDで一意。
+他に影響しないようにするのであれば被らない名前にする必要がある。
+- ただし、transitionを更新していくような場合は同じtransition IDを使い回すこともある。
+
+|対象ID|transition ID|用途|
+|----|----|----|
+|keyconSprite|root|キーコンフィグ画面で表示される矢印群のスケール|
+|mainSprite|root|プレイ画面（ステップゾーン、矢印等）の初期スケール|
+|mainSprite|playWindow|PlayWindow設定時に適用するTransition|
+|mainSprite|frzReturn|FrzReturn設定時に適用するTransition|
+|mainSprite*N*|mainSprite*N*|階層別の初期Transition|
+|mainSprite*N*|stepArea|StepArea設定時に適用するTransition|
+|mainSprite*N*|scrollch|階層変更時に適用するTransition|
+
+
 # addTempTransform
 ### 概要
 
