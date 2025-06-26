@@ -25,6 +25,7 @@
 
 - [別キーモード仕様](./AnotherKeysMode)
 - [アップグレードガイド](./MigrationGuide)
+- [スクロール反転・階層移動 (scrollch_data)](./dos-e0007-scrollchData)
 
 ## ⭐ v41 ([Changelog](./Changelog-v41))
 
