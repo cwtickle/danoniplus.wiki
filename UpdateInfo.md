@@ -14,10 +14,12 @@
 - 11key, 11Lkeyの別キーモードに11ikeyを追加
 - 12keyの別キーモードに12ikeyを追加
 - jsファイルのルートパス指定に対応
+- StepArea設定において多層レイヤーに対応
+- スクロール反転・階層変更においてTransition指定に対応
 
 ### 💡 Feature Updates
 
-- [v42.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v42.2.0) / [v42.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v42.1.0) / [**v42.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v42.0.0)
+- [**v42.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v42.3.0) / [v42.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v42.2.0) / [v42.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v42.1.0) / [**v42.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v42.0.0)
 
 ### 📔 Documentation
 
