@@ -110,7 +110,7 @@
 
 #### キー別のキーアシスト機能利用可否
 
-|種類<br>Parameter|5key|9A, 11i, 17, 23key|Others|
+|種類<br>Parameter|5key|9A, 9d, 11i, 17, 23key|Others|
 |----|----|----|----|
 |ALL|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |Onigiri|:heavy_check_mark:|||
