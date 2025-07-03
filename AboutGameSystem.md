@@ -71,15 +71,16 @@
 
 #### キー別のスクロール機能利用可否
 
-|種類<br>Parameter|5, 17*key|7, 7i, 8, 9A, 9B, 9i*, 11ikey|12key|13key|11, 11L, 11W, 14, 14i, 15A, 15B, 16ikey|23key|
-|----|----|----|----|----|----|----|
-|Reverse|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
-|Cross|:heavy_check_mark:|:heavy_check_mark:||:heavy_check_mark:||:heavy_check_mark:|
-|Split|:heavy_check_mark:|:heavy_check_mark:|||||
-|Alternate|:heavy_check_mark:|:heavy_check_mark:|||||
+|種類<br>Parameter|5, 12i, 17*key|7, 7i, 8, 9A, 9B, 9i*, 9d, 11ikey|11jkey|12key|13key|9h, 11, 11L, 11W, 14, 14i, 15A, 15B, 16ikey|23key|
+|----|----|----|----|----|----|----|----|
+|Reverse|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|Cross|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:||:heavy_check_mark:||:heavy_check_mark:|
+|Split|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|||||
+|Alternate|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|||||
 |Twist||:heavy_check_mark:|:heavy_check_mark:|||:heavy_check_mark:|
 |Asymmetry||:heavy_check_mark:||||:heavy_check_mark:|
-|Flat|||:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
+|AA-Split|||:heavy_check_mark:|||||
+|Flat||||:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 
 - 17keyは**KeyPattern: 1**のみCross/Split/Alternateが使用可能です。  
 - 9ikeyは**KeyPattern: 2**のみCross/Split/Alternate/Twist/Asymmetryが使用可能です。  
