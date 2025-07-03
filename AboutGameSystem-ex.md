@@ -93,7 +93,7 @@ X/Y/Z軸のいずれかに360度回転します。
 |Random|条件合致時にX軸/Y軸/Z軸のいずれかにランダムに回転します。|
 |XY-Axis|条件合致時にX-Y軸回転します。|
 |XZ-Axis|条件合致時にX-Z軸回転します。|
-|XY-Axis|条件合致時にY-Z軸回転します。|
+|YZ-Axis|条件合致時にY-Z軸回転します。|
 |Random+|条件合致時にX軸/Y軸/Z軸/X-Y軸/X-Z軸/Y-Z軸のいずれかにランダムに回転します。|
 
 <img src="https://github.com/user-attachments/assets/5651a637-c88f-40af-a4a4-b6c43b579b86" width="45%"><img src="https://github.com/user-attachments/assets/53a6dc09-b643-48e8-aa69-b735ce417b10" width="45%">
