@@ -34,6 +34,9 @@
 1. [Neocities](https://neocities.org/)
     - ＜容量：1GB / 利用料：無料 / CGI：利用不可 / PHP：利用不可＞
     - 広告なし。英語ですが、htmlの作成補助が充実しています。
+1. [Dancing Onigiri .net](https://www.dan-oni.net/)
+    - ＜容量：要相談 / 利用料：無料＞
+    - 霜村ぺぺさんが個人で立てているサーバー。ダンおに用途限定。
 
 <details>
 <summary>サービス受付終了、新規受付終了しているサーバー</summary>
