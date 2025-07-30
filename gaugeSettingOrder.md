@@ -9,7 +9,7 @@
 - 汎用ゲージかつゲージ初期設定(Original or Normal)で無い場合
     - ゲージ個別設定(gaugeXXX) > 共通設定(g_presetObj.gaugeCustom) > 基本設定(g_gaugeOptionObj)
 - 汎用ゲージかつゲージ初期設定(Original or Normal)の場合
-    - ゲージ個別設定(gaugeXXX) > 共通設定(g_presetObj.gaugeCustom) > 譜面ヘッダー(difData) > 基本設定(g_gaugeOptionObj)
+    - ゲージ個別設定(gaugeXXX) > 共通設定(g_presetObj.gauge) > 譜面ヘッダー(difData) > 基本設定(g_gaugeOptionObj)
 
 ### 2. ゲージ設定を変更した場合の挙動
 - Difficultyを変更した場合
