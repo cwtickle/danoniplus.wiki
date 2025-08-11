@@ -143,7 +143,9 @@
 また、[Click Here!]->[Play]と進んで、指定した楽曲ファイルが読み込まれていることを確認します。  
 
 5. 準備物の[Dancing☆Onigiriエディター]を開いて、譜面を作成します。  
-   - 作り方はエディター内のヘルプを参照してください。[こことか。](http://cw7.sakura.ne.jp/gift/editor/editorhelp.html)  
+   - 作り方はエディター内のヘルプを参照してください。
+     - CW Edition対応エディタ: [Wiki](https://github.com/superkuppabros/danoni-editor/wiki)
+     - Flash版: [ヘルプ](http://cw7.sakura.ne.jp/gift/editor/editorhelp.html)  
    - Flash版を作ったことがある方は、この手順は全く同じです。  
    - 手順にある「dos.txt」は、上記の譜面データ本体に相当します。  
 swfファイルはFlash版のみの話なので、上記のhtmlファイルがあればOKです。  
