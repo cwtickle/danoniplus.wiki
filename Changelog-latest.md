@@ -6,13 +6,13 @@
 [^ Back to Update Info](./UpdateInfo#-v42-changelog)
 
 | **v42** | [**v41 ->**](./Changelog-v41)  
-(**🔖 [11 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av42)** )
+(**🔖 [12 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av42)** )
 
 ## 🔃 Files changed (v42)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v42.3.1/danoni_main.js)      | **v42.3.1**  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v42.4.0/danoni_main.js)      | **v42.4.0**  |
 | /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v42.3.0/danoni_constants.js) | [v42.3.0](./Changelog-latest#v4230-2025-06-26)  |
 
 <details>
@@ -29,6 +29,18 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v42.4.0 ([2025-08-21](https://github.com/cwtickle/danoniplus/releases/tag/v42.4.0))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v42.4.0/total)](https://github.com/cwtickle/danoniplus/archive/v42.4.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.4.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.4.0...master#files_bucket)
+
+- ⭐ 1譜面目のみに適用する初期色設定（setColor1/frzColor1）の実装 ( PR [#1897](https://github.com/cwtickle/danoniplus/pull/1897) )
+- 🛠️ コードの整理 ( PR [#1896](https://github.com/cwtickle/danoniplus/pull/1896), [#1897](https://github.com/cwtickle/danoniplus/pull/1897) )
+- 🐞 **B)** 譜面ファイル分割時にゲージ設定が想定通りにならない問題を修正 ( PR [#1898](https://github.com/cwtickle/danoniplus/pull/1898) ) <- :boom: [**v38.0.0**](./Changelog-v38#v3800-2024-11-04)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v42.4.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v42.3.1...v42.4.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v42.4.0)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.4.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.4.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v42.4.0/js/danoni_main.js)
 
 ## v42.3.1 ([2025-06-28](https://github.com/cwtickle/danoniplus/releases/tag/v42.3.1))
 
