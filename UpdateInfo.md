@@ -16,13 +16,16 @@
 - jsファイルのルートパス指定に対応
 - StepArea設定において多層レイヤーに対応
 - スクロール反転・階層変更においてTransition指定に対応
+- 1譜面目のみに適用する初期色設定（setColor1/frzColor1）の実装
+- 譜面番号固定時に分割したファイル側からも初期色が定義できるよう変更
 
 ### 💡 Feature Updates
 
-- [**v42.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v42.3.0) / [v42.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v42.2.0) / [v42.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v42.1.0) / [**v42.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v42.0.0)
+- [v42.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.0) / [**v42.4.0**](https://github.com/cwtickle/danoniplus/releases/tag/v42.4.0) / [**v42.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v42.3.0) / [v42.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v42.2.0) / [v42.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v42.1.0) / [**v42.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v42.0.0)
 
 ### 📔 Documentation
 
+- 譜面ヘッダー仕様 ( [setColor](./dos-h0003-setColor) / [frzColor](./dos-h0004-frzColor) )
 - [別キーモード仕様](./AnotherKeysMode)
 - [アップグレードガイド](./MigrationGuide)
 - [スクロール反転・階層移動 (scrollch_data)](./dos-e0007-scrollchData)
