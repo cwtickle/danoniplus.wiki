@@ -11,7 +11,7 @@
 また、最終パッチバージョン以前のバージョンでは、ここに掲載している以外の別の不具合が残っている可能性があります。  
 
 ## v38
-- (現状なし)
+- 譜面ファイル分割時にゲージ設定が想定通りにならない ⇒ ( [v42.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v42.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1898) )
 
 ## v37
 - (現状なし)
