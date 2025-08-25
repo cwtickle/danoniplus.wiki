@@ -6,14 +6,14 @@
 [^ Back to Update Info](./UpdateInfo#-v42-changelog)
 
 | **v42** | [**v41 ->**](./Changelog-v41)  
-(**🔖 [13 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av42)** )
+(**🔖 [14 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av42)** )
 
 ## 🔃 Files changed (v42)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v42.5.0/danoni_main.js)      | **v42.5.0**  |
-| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v42.5.0/danoni_constants.js) | **v42.5.0**  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v42.5.1/danoni_main.js)      | **v42.5.1**  |
+| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v42.5.0/danoni_constants.js) | [v42.5.0](./Changelog-latest#v4250-2025-08-22)  |
 
 <details>
 <summary>Changed file list before v41</summary>
@@ -29,6 +29,16 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v42.5.1 ([2025-08-25](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.1))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v42.5.1/total)](https://github.com/cwtickle/danoniplus/archive/v42.5.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.1...master#files_bucket)
+
+- 🐞 **C)** 個別色変化先に初期色が含まれていると色変化が意図しないタイミングになる問題を修正（暫定） ( PR [#1902](https://github.com/cwtickle/danoniplus/pull/1902) ) <- :boom: [**v36.1.0**](./Changelog-v36#v3610-2024-04-18)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v42.5.1)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v42.5.0...v42.5.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v42.5.1)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.5.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.5.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v42.5.1/js/danoni_main.js)<br>❤️ FUJI
 
 ## v42.5.0 ([2025-08-22](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.0))
 
