@@ -34,7 +34,7 @@
 
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v42.5.1/total)](https://github.com/cwtickle/danoniplus/archive/v42.5.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.1...master#files_bucket)
 
-- 🐞 **C)** 個別色変化先に初期色が含まれていると色変化が意図しないタイミングになる問題を修正（暫定） ( PR [#1902](https://github.com/cwtickle/danoniplus/pull/1902) ) <- :boom: [**v36.1.0**](./Changelog-v36#v3610-2024-04-18)
+- 🐞 **B)** 個別色変化先に初期色が含まれていると色変化が意図しないタイミングになる問題を修正（暫定） ( PR [#1902](https://github.com/cwtickle/danoniplus/pull/1902) ) <- :boom: [**v36.1.0**](./Changelog-v36#v3610-2024-04-18)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v42.5.1)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v42.5.0...v42.5.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v42.5.1)
