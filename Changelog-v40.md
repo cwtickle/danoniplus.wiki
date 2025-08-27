@@ -4,13 +4,13 @@
 [^ Back to Update Info](./UpdateInfo#-v40-changelog)
 
 [**<- v41**](./Changelog-v41) | **v40** | [**v39 ->**](./Changelog-v39)  
-(**🔖 [19 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av40)** )
+(**🔖 [20 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av40)** )
 
 ## 🔃 Files changed (v40)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v40.7.6/danoni_main.js)      | **v40.7.6**  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v40.7.7/danoni_main.js)      | **v40.7.7**  |
 | /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v40.7.0/danoni_constants.js) | [v40.7.0](./Changelog-v40#v4070-2025-03-22)  |
 
 <details>
@@ -28,11 +28,22 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
+## v40.7.7 ([2025-08-27](https://github.com/cwtickle/danoniplus/releases/tag/v40.7.7))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v40.7.7/total)](https://github.com/cwtickle/danoniplus/archive/v40.7.7.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v40.7.7/support/v40?style=social)](https://github.com/cwtickle/danoniplus/compare/v40.7.7...support/v40#files_bucket)
+
+- 🐞 **C)** 全体色変化と個別色変化が短いスパンで変わるとき、前の色に戻ることがある問題を修正 ( PR [#1905](https://github.com/cwtickle/danoniplus/pull/1905), Issue [#1904](https://github.com/cwtickle/danoniplus/pull/1904) ) <- :boom: [**v36.1.0**](./Changelog-v36#v3610-2024-04-18)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v40.7.7)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v40.7.6...v40.7.7#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v40.7.7)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v40.7.7.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v40.7.7.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v40.7.7/js/danoni_main.js)
+> / 🎣 [**v42.5.2**](./Changelog-latest#v4252-2025-08-27)
+
 ## v40.7.6 ([2025-08-25](https://github.com/cwtickle/danoniplus/releases/tag/v40.7.6))
 
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v40.7.6/total)](https://github.com/cwtickle/danoniplus/archive/v40.7.6.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v40.7.6/support/v40?style=social)](https://github.com/cwtickle/danoniplus/compare/v40.7.6...support/v40#files_bucket)
 
-- 🐞 **C)** 個別色変化先に初期色が含まれていると色変化が意図しないタイミングになる問題を修正（暫定） ( PR [#1902](https://github.com/cwtickle/danoniplus/pull/1902) ) <- :boom: [**v36.1.0**](./Changelog-v36#v3610-2024-04-18)
+- 🐞 **B)** 個別色変化先に初期色が含まれていると色変化が意図しないタイミングになる問題を修正（暫定） ( PR [#1902](https://github.com/cwtickle/danoniplus/pull/1902) ) <- :boom: [**v36.1.0**](./Changelog-v36#v3610-2024-04-18)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v40.7.6)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v40.7.5...v40.7.6#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v40.7.6)
