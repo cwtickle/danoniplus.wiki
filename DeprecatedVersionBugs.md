@@ -11,13 +11,16 @@
 また、最終パッチバージョン以前のバージョンでは、ここに掲載している以外の別の不具合が残っている可能性があります。  
 
 ## v38
+- 全体色変化と個別色変化が短いスパンで変わるとき、前の色に戻ることがある ⇒ ( [v42.5.2](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1905) )
 - 個別色変化先に初期色が含まれていると、意図しないタイミングで色変化してしまう ⇒ ( [v42.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1902) )
 - 譜面ファイル分割時にゲージ設定が想定通りにならない ⇒ ( [v42.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v42.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1898) )
 
 ## v37
+- 全体色変化と個別色変化が短いスパンで変わるとき、前の色に戻ることがある ⇒ ( [v42.5.2](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1905) )
 - 個別色変化先に初期色が含まれていると、意図しないタイミングで色変化してしまう ⇒ ( [v42.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1902) )
 
 ## v36
+- 全体色変化と個別色変化が短いスパンで変わるとき、前の色に戻ることがある ⇒ ( [v42.5.2](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1905) )
 - 個別色変化先に初期色が含まれていると、意図しないタイミングで色変化してしまう ⇒ ( [v42.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1902) )
 - キーパターン違いで対象のキーアシストがいない場合、キーパターン変更時に止まることがある ⇒ ( [v39.8.2](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1786) )
 - キーパターンが別キーモードで、デフォルトの曲中ショートカットが異なる場合に曲中ショートカットキーが変わらない ⇒ ( [v39.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v39.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1773) )
