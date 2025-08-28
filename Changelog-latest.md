@@ -118,7 +118,7 @@
 
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v42.2.2/total)](https://github.com/cwtickle/danoniplus/archive/v42.2.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.2.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.2.2...master#files_bucket)
 
-- 🐞 **C)** 選曲画面で楽曲フェードアウト中にカーソル移動すると、再生されたままになることがある問題を修正 ( PR [#1886](https://github.com/cwtickle/danoniplus/pull/1886) ) <- :boom: [**v41.2.0**](./Changelog-v41#v4120-2025-05-09)
+- 🐞 **A)** 選曲画面で楽曲フェードアウト中にカーソル移動すると、再生されたままになることがある問題を修正 ( PR [#1886](https://github.com/cwtickle/danoniplus/pull/1886) ) <- :boom: [**v41.2.0**](./Changelog-v41#v4120-2025-05-09)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v42.2.2)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v42.2.1...v42.2.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v42.2.2)
