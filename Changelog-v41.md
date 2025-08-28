@@ -87,7 +87,7 @@
 
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.4.3/total)](https://github.com/cwtickle/danoniplus/archive/v41.4.3.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.4.3/support/v41?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.4.3...support/v41#files_bucket)
 
-- 🐞 **C)** 選曲画面で楽曲フェードアウト中にカーソル移動すると、再生されたままになることがある問題を修正 ( PR [#1886](https://github.com/cwtickle/danoniplus/pull/1886) ) <- :boom: [**v41.2.0**](./Changelog-v41#v4120-2025-05-09)
+- 🐞 **A)** 選曲画面で楽曲フェードアウト中にカーソル移動すると、再生されたままになることがある問題を修正 ( PR [#1886](https://github.com/cwtickle/danoniplus/pull/1886) ) <- :boom: [**v41.2.0**](./Changelog-v41#v4120-2025-05-09)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v41.4.3)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v41.4.2...v41.4.3#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v41.4.3)
@@ -133,7 +133,7 @@
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.3.0/total)](https://github.com/cwtickle/danoniplus/archive/v41.3.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.3.0/support/v41?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.3.0...support/v41#files_bucket)
 
 - 🛠️ 選曲画面のBGM音量のローカル保存に対応 ( PR [#1858](https://github.com/cwtickle/danoniplus/pull/1858) )
-- 🐞 **C)** 選曲画面のBGMが設定画面以降に流れてしまうことがある問題を修正 ( PR [#1857](https://github.com/cwtickle/danoniplus/pull/1857) ) <- :boom: [**v41.2.0**](./Changelog-v41#v4120-2025-05-09)
+- 🐞 **A)** 選曲画面のBGMが設定画面以降に流れてしまうことがある問題を修正 ( PR [#1857](https://github.com/cwtickle/danoniplus/pull/1857) ) <- :boom: [**v41.2.0**](./Changelog-v41#v4120-2025-05-09)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v41.3.0)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v41.2.1...v41.3.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v41.3.0)
