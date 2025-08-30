@@ -107,6 +107,36 @@ javascript:(function(){const json = {music: g_headerObj.musicTitle,url: document
 javascript:(function(){let json = prompt(`%E8%B2%BC%E3%82%8A%E4%BB%98%E3%81%91%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84`, ``);json = JSON.parse(json);document.getElementsByName(`artistName`)[0].value = json.artist;document.getElementsByName(`musicName`)[0].value = json.music;document.getElementsByName(`times`)[0].value = json.length;document.getElementsByName(`url`)[0].value = json.url;document.getElementsByName(`password`)[0].value = `danoni`;json.score.forEach((data, id) => {document.getElementsByName(`keys${id + 1}`)[0].value = data.key;document.getElementsByName(`scoreName${id + 1}`)[0].value = data.name;document.getElementsByName(`tooldif${id + 1}`)[0].value = data.tool;document.getElementsByName(`arrowNum${id + 1}`)[0].value = data.notes;document.getElementsByName(`push3flg${id + 1}`)[1].checked = data.push3 ? true: false;  });})()
 ```
 
+## イベントへの作品提出用テンプレート作成
+### 概要
+
+- 多鍵祭などのイベント提出時、ダンおにのurlを開いた状態で実行すると作品提出内容をクリップボードにコピーします。
+
+### ブックマークレット
+```javascript
+javascript:(function(){copyTextToClipboard(`=== 作品提出 ===\r\n作品名 ${unEscapeHtml(g_headerObj.musicSelectUse ? g_headerObj.packageNames.join(` `):g_headerObj.musicTitle)}\r\n作曲者名 ${g_headerObj.musicSelectUse ? `多数`:unEscapeHtml(g_headerObj.artistName)}\r\n[ ${g_headerObj.musicSelectUse ? ``:g_headerObj.artistUrl||g_headerObj.artistUrls[0]} ]\r\n作品URL ${location.href}\r\n楽曲の長さ ${makeDedupliArray(g_detailObj.playingFrameWithBlank.map(a=>transFrameToTimer(a))).join(`,`)}\r\nコメント：\r\n\r\n(キー数 ${g_headerObj.keyLists})\r\n===========\r\n${g_headerObj.hashTag}\r\n`, `提出用フォーマットコピー完了`);})();
+```
+
+## ページ内のリンク先確認用
+### 概要
+
+- ページ内のリンク先を一覧化して参照できるようにします。
+
+### ブックマークレット
+```javascript
+javascript:(function() {   const links = document.querySelectorAll('a');   const result = Array.from(links)     .map(link => {       const text = link.textContent.trim().replace(/\s+/g, ' ');       const href = link.href;       return `"${text}" "${href}"`;     })     .filter(item => item !== '"" ""')     .join('\n');   const newWin = window.open('', '_blank');   newWin.document.write('<pre>' + result + '</pre>'); })();
+```
+
+## 作品ページを別窓で表示
+### 概要
+
+- 作品ページを800x600のサイズで別窓で開き直します。
+
+### ブックマークレット
+```javascript
+javascript:!function(){let e=(screen.width-800)/2,$=(screen.height-600)/2,t=location.href;window.open(t,"_blank",`width=800,height=600,left=${e},top=${$},resizable=yes,scrollbars=yes`),setTimeout(()=>{window.close()},1e3)}();
+```
+
 ## ページ作成者
 - ティックル
 
