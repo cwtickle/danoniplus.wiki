@@ -4,13 +4,13 @@
 [^ Back to Update Info](./UpdateInfo#-v41-changelog)
 
 [**<- v42**](./Changelog-latest) | **v41** | [**v40 ->**](./Changelog-v40)  
-(**🔖 [17 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av41)** )
+(**🔖 [18 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av41)** )
 
 ## 🔃 Files changed (v41)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v41.4.8/danoni_main.js)      | **v41.4.8**  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v41.4.9/danoni_main.js)      | **v41.4.9**  |
 | /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v41.2.0/danoni_constants.js) | [v41.2.0](./Changelog-v41#v4120-2025-05-09)  |
 
 <details>
@@ -27,6 +27,18 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v41.4.9 ([2025-08-31](https://github.com/cwtickle/danoniplus/releases/tag/v41.4.9))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.4.9/total)](https://github.com/cwtickle/danoniplus/archive/v41.4.9.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.4.9/support/v41?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.4.9...support/v41#files_bucket)
+
+- 🐞 **C)** musicNoの指定が無い場合にmusicTitleの4番目要素の値が反映されてしまう問題を修正 ( PR [#1907](https://github.com/cwtickle/danoniplus/pull/1907) ) <- :boom: [**v41.3.2**](./Changelog-v41#v4132-2025-05-15)
+- 🐞 **C)** 通常モード時にURLにscoreId=Xが指定されていた場合で、musicTitleの4番目要素の値が無視されることがある問題を修正 ( PR [#1907](https://github.com/cwtickle/danoniplus/pull/1907) ) <- :boom: [**v41.3.2**](./Changelog-v41#v4132-2025-05-15)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v41.4.9)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v41.4.8...v41.4.9#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v41.4.9)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.4.9.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.4.9.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v41.4.9/js/danoni_main.js)
+> / 🎣 [**v42.5.3**](./Changelog-latest#v4253-2025-08-31)
 
 ## v41.4.8 ([2025-08-27](https://github.com/cwtickle/danoniplus/releases/tag/v41.4.8))
 
