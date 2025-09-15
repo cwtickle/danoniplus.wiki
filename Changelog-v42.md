@@ -203,5 +203,3 @@
 > / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.0.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v42.0.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v42.0.0/js/lib/danoni_constants.js)<br>❤️ SKB, izkdic, すずめ, apoi, goe
 
 [**<- v43**](./Changelog-latest) | **v42** | [**v41 ->**](./Changelog-v41)
-
-| [< 更新を終了したバージョンの不具合情報](./DeprecatedVersionBugs) | **Changelog** || [譜面ヘッダー仕様 >](./dos_header) |
