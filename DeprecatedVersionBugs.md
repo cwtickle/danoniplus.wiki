@@ -10,6 +10,9 @@
 このため、バージョン固有の不具合については未調査です。ご注意ください。
 また、最終パッチバージョン以前のバージョンでは、ここに掲載している以外の別の不具合が残っている可能性があります。  
 
+## v39
+- (現状なし)
+
 ## v38
 - 全体色変化と個別色変化が短いスパンで変わるとき、前の色に戻ることがある ⇒ ( [v42.5.2](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1905) )
 - 個別色変化先に初期色が含まれていると、意図しないタイミングで色変化してしまう ⇒ ( [v42.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1902) )
@@ -31,6 +34,9 @@
 - Hudden+/Sudden+でHitPosition変更時、フィルター用のバーと実際に隠れる位置がずれる ⇒ ( [v39.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v39.0.0) / [Fix](https://gitlab.com/cwtickle/danoniplus/compare/v36.6.10...v36.6.11) )
 - フリーズアロー移動中のフリーズアロー長の計算誤り、フリーズアローの末尾付近に矢印がいる場合の判定不具合 ⇒ ( [v38.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v38.3.1), [Fix](https://github.com/cwtickle/danoniplus/pull/1744) )
 - 加算するモーションフレーム数の計算方法に問題があり、Motionオプションによってはステップゾーン上の位置からずれることがある ⇒ ( [v38.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v38.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1734) )
+
+## v34
+- (現状なし)
 
 ## v33
 - キーパターン違いで対象のキーアシストがいない場合、キーパターン変更時に止まることがある ⇒ ( [v39.8.2](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1786) )
