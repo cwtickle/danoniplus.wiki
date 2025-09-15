@@ -8,7 +8,7 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
-## ⭐ v42 ([Changelog](./Changelog-latest))
+## ⭐ v42 ([Changelog](./Changelog-v42))
 
 - 既定キーに9h, 9d, 11j, 12ikeyを追加
 - 11key, 11Lkeyの別キーモードに11ikeyを追加
