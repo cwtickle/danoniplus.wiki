@@ -8,6 +8,18 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
+## ⭐ v43 ([Changelog](./Changelog-latest))
+
+- 譜面毎の空押し設定に対応
+
+### 💡 Feature Updates
+
+- [**v43.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v43.0.0)
+
+### 📔 Documentation
+
+- 譜面ヘッダー仕様 ( [settingUse](./dos-h0035-settingUse) )
+
 ## ⭐ v42 ([Changelog](./Changelog-v42))
 
 - 既定キーに9h, 9d, 11j, 12ikeyを追加
