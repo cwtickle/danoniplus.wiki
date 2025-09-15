@@ -17,6 +17,7 @@
 |autoPlayUse=false|
 |gaugeUse=false|
 |excessiveUse=false|
+|excessiveUse=false,ON$true,OFF|  // Excessiveのみ譜面別・初期設定が可能(v43以降)
 |appearanceUse=false|
 
 |playWindowUse=false|
@@ -58,10 +59,10 @@ settingUseという設定があるわけではなく、実際には各項目別�
 |judgRangeUse|JudgRange|`true`: JudgRangeを有効化<br>`false`: JudgRangeを無効化|
 |autoRetryUse|AutoRetry|`true`: AutoRetryを有効化<br>`false`: AutoRetryを無効化|
 
-|値|既定|内容|
-|----|----|----|
-|false||設定変更不可|
-|true|*|設定変更可|
+|番号|設定例|内容|既定値|
+|----|----|----|----|
+|1|false|設定変更可・不可設定 (true: 設定変更可, false: 設定変更不可)|true|
+|2|OFF|設定の初期値 (ON, OFF)　※Excessiveのみ適用可|OFF|
 
 ### 使用例
 
@@ -99,6 +100,7 @@ g_presetObj.settingUse = {
 
 |Version|変更内容|
 |----|----|
+|[v43.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v43.0.0)|・Excessiveについて、拡張設定を追加|
 |[v39.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v39.0.0)|・PlayWindow, StepArea, FrzReturn, Shaking, Effect, Camoufrage, Swapping, JudgRange, AutoRetryの利用有無設定を追加|
 |[v37.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.5.0)|・Reverseの利用有無設定を追加|
 |[v32.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.5.0)|・空判定設定実装に伴い、Excessiveの利用有無設定を追加|
