@@ -32,7 +32,7 @@
 
 ## v43.0.0 ([2025-09-15](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.3))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v42.5.3/total)](https://github.com/cwtickle/danoniplus/archive/v42.5.3.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.3/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.3...master#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v43.0.0/total)](https://github.com/cwtickle/danoniplus/archive/v43.0.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v43.0.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v43.0.0...master#files_bucket)
 
 - ⭐ 譜面毎の空押し設定に対応 ( PR [#1910](https://github.com/cwtickle/danoniplus/pull/1910) )
 
