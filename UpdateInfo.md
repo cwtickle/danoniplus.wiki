@@ -19,7 +19,7 @@
 ### 📔 Documentation
 
 - 譜面ヘッダー仕様 ( [settingUse](./dos-h0035-settingUse) / [excessiveJdgUse](./dos-h0093-excessiveJdgUse) )
-- [アップグレードガイド](./MigrationGuide) )
+- [アップグレードガイド](./MigrationGuide)
 
 ## ⭐ v42 ([Changelog](./Changelog-v42))
 
