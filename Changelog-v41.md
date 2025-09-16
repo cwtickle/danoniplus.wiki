@@ -238,5 +238,3 @@
 > / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.0.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v41.0.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v41.0.0/js/lib/danoni_constants.js)
 
 [**<- v42**](./Changelog-v42) | **v41** | [**v40 ->**](./Changelog-v40)
-
-| [< 更新を終了したバージョンの不具合情報](./DeprecatedVersionBugs) | **Changelog** || [譜面ヘッダー仕様 >](./dos_header) |
