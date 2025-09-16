@@ -6,14 +6,14 @@
 [^ Back to Update Info](./UpdateInfo#-v43-changelog)
 
 | **v43** | [**v42 ->**](./Changelog-v42)  
-(**🔖 [1 Release](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av43)** )
+(**🔖 [2 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av43)** )
 
 ## 🔃 Files changed (v43)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v43.0.0/danoni_main.js)      | **v43.0.0**  |
-| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v43.0.0/danoni_constants.js) | **v43.0.0**  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v43.0.1/danoni_main.js)      | **v43.0.1**  |
+| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v43.0.1/danoni_constants.js) | **v43.0.1**  |
 
 <details>
 <summary>Changed file list before v42</summary>
@@ -29,6 +29,17 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v43.0.1 ([2025-09-16](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.3))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v43.0.1/total)](https://github.com/cwtickle/danoniplus/archive/v43.0.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v43.0.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v43.0.1...master#files_bucket)
+
+- 🐞 **B)** 画面切り替え時にExcessiveボタンの表示がおかしくなる問題を修正 ( PR [#1912](https://github.com/cwtickle/danoniplus/pull/1912) ) <- :boom: [**v43.0.0**](./Changelog-latest#v4300-2025-09-15)
+- 🐞 **B)** プレイ後に設定したExcessive設定が初期値に戻ってしまう問題を修正 ( PR [#1912](https://github.com/cwtickle/danoniplus/pull/1912) ) <- :boom: [**v43.0.0**](./Changelog-latest#v4300-2025-09-15)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v43.0.1)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v43.0.0...v43.0.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v43.0.1)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v43.0.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v43.0.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v43.0.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v43.0.1/js/lib/danoni_constants.js)
 
 ## v43.0.0 ([2025-09-15](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.3))
 
