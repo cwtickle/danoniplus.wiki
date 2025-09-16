@@ -9,6 +9,21 @@
 ## ⭐ v42 -> v43
 ReleasesのFiles Changedの項目を参照してください。
 
+### 1. Excessiveボタンの仕様変更
+
+- 設定画面のExcessiveボタンは、有効化・無効化によらず`lnkExcessive`というラベルで管理されていました。
+- v43より、無効化時のラベルを`lblExcessive`と区別するようになり、ボタンを`lnkExcessive`というidで管理するよう変更になっています。
+- これらのラベル・ボタンのdisplay属性は次の通りです。
+
+|id名|ボタン無効化<br>かつOFF|ボタン無効化<br>かつON|ボタン有効化|
+|----|----|----|----|
+|lblExcessive|**NONE**|INHERIT|INHERIT|
+|lnkExcessive|**NONE**|**NONE**|INHERIT|
+
+#### 🛠 修正事項
+
+`lnkExcessive`を直接操作している場合、必要に応じて処理を変える必要があります。
+
 ## ⭐ v41 -> v42
 ReleasesのFiles Changedの項目を参照してください。
 
