@@ -3,7 +3,7 @@
 | [< 実行時エラー一覧](./ErrorList) || **ID一覧** | [オブジェクト一覧 >](./ObjectReferenceIndex) |
 
 # IDリファレンス
-- Base Version: [**v41.3.0**](./Changelog-v41#4130-2025-05-10)  
+- Base Version: [**v43.0.0**](./Changelog-latest#4300-2025-09-15)  
 
 ## タイトル画面（通常モード）
 <img src="./wiki/id01_title.png" width="100%">
@@ -197,6 +197,7 @@
     - lnkGaugeR
     - lnkGaugeL
     - scGauge
+    - lblExcessive
     - lnkExcessive - 空押し判定の有効/無効設定
   - adjustmentSprite
     - lblAdjustment [[lbl.Adjustment](obj-v0015-g_lblNameObj#設定画面ラベル)]
