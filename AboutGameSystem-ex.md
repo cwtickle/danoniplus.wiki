@@ -77,6 +77,7 @@
 |2Step|スクロール方向が同一になり、片側が段違いで流れてきます。|
 |Mismatched /<br>R-Mismatched|スクロールの向きが上下で異なる方向に流れます。|
 |X-Flower|中央を境に左右から矢印が降ってきます。|
+|Alt-Crossing|矢印が降ってくる方向がレーンごとに変わります。|
 
 <img src="https://github.com/user-attachments/assets/6dd10f0d-d797-4549-89ad-7230e5b3cb3e" width="45%"><img src="https://github.com/user-attachments/assets/2acbb2a6-c22d-40fd-863c-78ef4ffc7d06" width="45%">
 
@@ -106,7 +107,10 @@ X/Y/Z軸のいずれかに360度回転します。
 |OFF|デフォルト。何もしません。|
 |Horizontal|ステップゾーン及び矢印を左右に揺らします。|
 |Vertical|ステップゾーン及び矢印を上下に揺らします。|
+|X-Horizontal|ステップゾーン及び矢印を左右に揺らしますが、スクロール方向が逆の場合は逆方向に揺れます。|
+|X-Vertical|ステップゾーン及び矢印を上下に揺らしますが、スクロール方向が逆の場合は逆方向に揺れます。|
 |Drunk|画面全体を上下左右にランダムに揺らします。|
+|S-Drunk|Drunkの動作に加えて、X-HorizontalやX-Verticalの要素がランダムに発生します。|
 
 <img src="https://github.com/user-attachments/assets/356b4eb6-41ba-43e9-a176-8c729c2c67cc" width="45%">
 
