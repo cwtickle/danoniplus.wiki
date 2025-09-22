@@ -11,13 +11,16 @@
 ## ⭐ v43 ([Changelog](./Changelog-latest))
 
 - 譜面毎の空押し設定に対応
+- Shaking設定にX-Horizontal、X-Vertical、S-Drunkを追加
+- StepArea設定にAlt-Crossingを追加
 
 ### 💡 Feature Updates
 
-- [**v43.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v43.0.0)
+- [**v43.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v43.1.0) / [**v43.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v43.0.0)
 
 ### 📔 Documentation
 
+- [ゲーム画面の説明（拡張設定）](./AboutGameSystem-ex)
 - 譜面ヘッダー仕様 ( [settingUse](./dos-h0035-settingUse) / [excessiveJdgUse](./dos-h0093-excessiveJdgUse) )
 - [アップグレードガイド](./MigrationGuide)
 
