@@ -13,10 +13,11 @@
 - 譜面毎の空押し設定に対応
 - Shaking設定にX-Horizontal、X-Vertical、S-Drunkを追加
 - StepArea設定にAlt-Crossingを追加
+- 古いキー定義のハイスコアの引継ぎに対応
 
 ### 💡 Feature Updates
 
-- [**v43.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v43.1.0) / [**v43.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v43.0.0)
+- [v43.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.0) / [**v43.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v43.1.0) / [**v43.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v43.0.0)
 
 ### 📔 Documentation
 
