@@ -37,7 +37,7 @@
 - 🛠️ ノーツ数依存のときの回復、ダメージ値を厳密に計算するよう変更 ( PR [#1923](https://github.com/cwtickle/danoniplus/pull/1923) )
 - 🛠️ ノーツ数依存のゲージ設定表示を小数第二位まで表示するように変更 ( PR [#1924](https://github.com/cwtickle/danoniplus/pull/1924) )
 - 🛠️ 選曲画面中の再生処理のコード整理 ( PR [#1925](https://github.com/cwtickle/danoniplus/pull/1925) )
-- 🐞 **A)** 環境により数フレーム曲再生がずれる問題を改善 ( PR [#1926](https://github.com/cwtickle/danoniplus/pull/1926) ) <- :boom: [**v2.7.0**](./Changelog-v2#v270-2019-02-15)
+- 🐞 **A)** 環境により数フレーム曲再生がずれる問題を改善 ( PR [#1926](https://github.com/cwtickle/danoniplus/pull/1926), [#1928](https://github.com/cwtickle/danoniplus/pull/1928) ) <- :boom: [**v2.7.0**](./Changelog-v2#v270-2019-02-15)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v43.2.2)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v43.2.0...v43.2.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v43.2.2)
