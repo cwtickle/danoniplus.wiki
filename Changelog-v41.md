@@ -10,7 +10,7 @@
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v41.4.11/danoni_main.js)      | **v41.4.11**  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v41.4.12/danoni_main.js)      | **v41.4.12**  |
 | /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v41.4.10/danoni_constants.js) | [v41.4.10](./Changelog-v41#v41410-2025-09-21)  |
 
 <details>
@@ -28,16 +28,16 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
-## v41.4.11 ([2025-12-30](https://github.com/cwtickle/danoniplus/releases/tag/v41.4.11))
+## v41.4.12 ([2025-12-30](https://github.com/cwtickle/danoniplus/releases/tag/v41.4.12))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.4.11/total)](https://github.com/cwtickle/danoniplus/archive/v41.4.11.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.4.11/support/v41?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.4.11...support/v41#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.4.12/total)](https://github.com/cwtickle/danoniplus/archive/v41.4.12.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.4.12/support/v41?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.4.12...support/v41#files_bucket)
 
-- 🐞 **A)** 環境により数フレーム曲再生がずれる問題を改善 ( PR [#1926](https://github.com/cwtickle/danoniplus/pull/1926) ) <- :boom: [**v2.7.0**](./Changelog-v2#v270-2019-02-15)
+- 🐞 **A)** 環境により数フレーム曲再生がずれる問題を改善 ( PR [#1926](https://github.com/cwtickle/danoniplus/pull/1926), [#1928](https://github.com/cwtickle/danoniplus/pull/1928) ) <- :boom: [**v2.7.0**](./Changelog-v2#v270-2019-02-15)
 
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v41.4.11)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v41.4.10...v41.4.11#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v41.4.11)
-> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.4.11.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.4.11.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v41.4.11/js/danoni_main.js)
-> / 🎣 [**v43.2.1**](./Changelog-latest#v4321-2025-12-30)
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v41.4.12)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v41.4.10...v41.4.12#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v41.4.12)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.4.12.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.4.12.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v41.4.12/js/danoni_main.js)
+> / 🎣 [**v43.2.2**](./Changelog-latest#v4322-2025-12-30)
 
 ## v41.4.10 ([2025-09-21](https://github.com/cwtickle/danoniplus/releases/tag/v41.4.10))
 
