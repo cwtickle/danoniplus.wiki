@@ -12,7 +12,7 @@
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v43.2.1/danoni_main.js)      | **v43.2.1**  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v43.2.2/danoni_main.js)      | **v43.2.2**  |
 | /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v43.1.1/danoni_constants.js) | [v43.1.1](./Changelog-latest#v4311-2025-09-21)  |
 
 <details>
@@ -30,18 +30,18 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
-## v43.2.1 ([2025-12-30](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.1))
+## v43.2.2 ([2025-12-30](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v43.2.1/total)](https://github.com/cwtickle/danoniplus/archive/v43.2.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v43.2.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v43.2.1...master#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v43.2.2/total)](https://github.com/cwtickle/danoniplus/archive/v43.2.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v43.2.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v43.2.2...master#files_bucket)
 
 - 🛠️ ノーツ数依存のときの回復、ダメージ値を厳密に計算するよう変更 ( PR [#1923](https://github.com/cwtickle/danoniplus/pull/1923) )
 - 🛠️ ノーツ数依存のゲージ設定表示を小数第二位まで表示するように変更 ( PR [#1924](https://github.com/cwtickle/danoniplus/pull/1924) )
 - 🛠️ 選曲画面中の再生処理のコード整理 ( PR [#1925](https://github.com/cwtickle/danoniplus/pull/1925) )
 - 🐞 **A)** 環境により数フレーム曲再生がずれる問題を改善 ( PR [#1926](https://github.com/cwtickle/danoniplus/pull/1926) ) <- :boom: [**v2.7.0**](./Changelog-v2#v270-2019-02-15)
 
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v43.2.1)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v43.2.0...v43.2.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v43.2.1)
-> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v43.2.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v43.2.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v43.2.1/js/danoni_main.js)
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v43.2.2)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v43.2.0...v43.2.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v43.2.2)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v43.2.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v43.2.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v43.2.2/js/danoni_main.js)
 
 ## v43.2.0 ([2025-12-28](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.0))
 
