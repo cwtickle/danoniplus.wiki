@@ -14,14 +14,17 @@
 - Shaking設定にX-Horizontal、X-Vertical、S-Drunkを追加
 - StepArea設定にAlt-Crossingを追加
 - 古いキー定義のハイスコアの引継ぎに対応
+- ゲージ推移グラフを追加
 
 ### 💡 Feature Updates
 
-- [v43.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.0) / [**v43.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v43.1.0) / [**v43.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v43.0.0)
+- [**v43.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v43.3.0) / [v43.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.0) / [**v43.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v43.1.0) / [**v43.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v43.0.0)
 
 ### 📔 Documentation
 
 - [ゲーム画面の説明（拡張設定）](./AboutGameSystem-ex)
+- [ゲーム内で使用できるショートカット](./Shortcut)
+- [ID一覧](./IdReferenceIndex)
 - 譜面ヘッダー仕様 ( [settingUse](./dos-h0035-settingUse) / [excessiveJdgUse](./dos-h0093-excessiveJdgUse) )
 - [アップグレードガイド](./MigrationGuide)
 
