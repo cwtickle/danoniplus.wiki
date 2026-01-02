@@ -3,7 +3,7 @@
 | [< 実行時エラー一覧](./ErrorList) || **ID一覧** | [オブジェクト一覧 >](./ObjectReferenceIndex) |
 
 # IDリファレンス
-- Base Version: [**v43.0.0**](./Changelog-latest#4300-2025-09-15)  
+- Base Version: [**v43.3.0**](./Changelog-latest#4330-2026-01-02)  
 
 ## タイトル画面（通常モード）
 <img src="./wiki/id01_title.png" width="100%">
@@ -642,6 +642,9 @@
   - lblAutoView - Autoプレイ時に`(No Record)`を表示
 - lblResultPre - Clear/Failed表示（モーション付き）
 - lblResultPre2 - Clear/Failed表示（固定）
+- btnGaugeTransition
+- gaugeTransitionWindow
+  - graphGaugeTransition
 - btnBack [[lbl.b_back](obj-v0015-g_lblNameObj#画面移動系ボタン)]
   - scBack
 - btnCopy [[lbl.b_copy](obj-v0015-g_lblNameObj#画面移動系ボタン)] - リザルトデータをクリップボードへコピーするボタン
