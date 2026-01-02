@@ -244,6 +244,7 @@
 |<kbd>X</kbd>|結果をX (Twitter)へ投稿<br>Post the results to X (Twitter)|
 |<kbd>D</kbd>|結果をDiscordへ投稿（リンクのみ）<br>Post the results to Discord server (link only)|
 |<kbd>P</kbd>|結果をSNS投稿用の画像として作成しクリップボードへコピー<br>Create the result as an image for SNS posting and copy it to the clipboard|
+|<kbd>I</kbd>|ゲージ推移グラフの表示を切替<br>Switch gauge transition graph display|
 |<kbd>Shift</kbd>+<kbd>P</kbd>|SNS投稿用の画像を表示（コピー可能）<br>Display images for SNS posting (can be copied)|
 |<kbd>Backspace</kbd>|リトライ(MacOS/iPadでは<kbd>Delete</kbd>)<br>Play again (<kbd>Delete</kbd> in MacOS, iPad)|
 
@@ -255,6 +256,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v43.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v43.3.0)|・結果画面のゲージ推移グラフの表示を切り替えるショートカットキーを追加|
 |[v41.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v41.2.0)|・選曲画面の音量変更、ミュート切替、ランダム選曲用のショートカットキーを追加|
 |[v41.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v41.0.0)|・選曲画面追加に伴い、各種ショートカットキーを追加|
 |[v39.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v39.5.0)|・データ管理画面追加に伴い、各種ショートカットキーを追加|
