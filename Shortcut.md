@@ -246,10 +246,10 @@
 |<kbd>P</kbd>|結果をSNS投稿用の画像として作成しクリップボードへコピー<br>Create the result as an image for SNS posting and copy it to the clipboard|
 |<kbd>Shift</kbd>+<kbd>P</kbd>|SNS投稿用の画像を表示（コピー可能）<br>Display images for SNS posting (can be copied)|
 |<kbd>I</kbd>|ゲージ推移グラフの表示を切替<br>Switch gauge transition graph display|
-|<kbd>←</kbd>|ゲージ推移グラフ表示時、時間表示の縦線を左に1秒単位でスライド<br>When displaying the gauge transition graph, slide the vertical time axis to the left in one-second increments.|
-|<kbd>Shift</kbd>+<kbd>←</kbd>|ゲージ推移グラフ表示時、時間表示の縦線を左に10秒単位でスライド<br>When displaying the gauge transition graph, slide the vertical time axis to the left in 10-second increments.|
-|<kbd>→</kbd>|ゲージ推移グラフ表示時、時間表示の縦線を右に1秒単位でスライド<br>When displaying the gauge transition graph, slide the vertical time axis to the right in one-second increments.|
-|<kbd>Shift</kbd>+<kbd>→</kbd>|ゲージ推移グラフ表示時、時間表示の縦線を右に10秒単位でスライド<br>When displaying the gauge transition graph, slide the vertical time axis to the right in 10-second increments.|
+|<kbd>←</kbd>|ゲージ推移グラフ表示時、時間表示の縦線を左に1秒単位でスライド<br>When displaying the gauge transition graph, <br>slide the vertical time axis to the left in one-second increments.|
+|<kbd>Shift</kbd>+<kbd>←</kbd>|ゲージ推移グラフ表示時、時間表示の縦線を左に10秒単位でスライド<br>When displaying the gauge transition graph,  <br>slide the vertical time axis to the left in 10-second increments.|
+|<kbd>→</kbd>|ゲージ推移グラフ表示時、時間表示の縦線を右に1秒単位でスライド<br>When displaying the gauge transition graph, <br> slide the vertical time axis to the right in one-second increments.|
+|<kbd>Shift</kbd>+<kbd>→</kbd>|ゲージ推移グラフ表示時、時間表示の縦線を右に10秒単位でスライド<br>When displaying the gauge transition graph,  <br>slide the vertical time axis to the right in 10-second increments.|
 |<kbd>Backspace</kbd>|リトライ(MacOS/iPadでは<kbd>Delete</kbd>)<br>Play again (<kbd>Delete</kbd> in MacOS, iPad)|
 
 ### 関連項目
