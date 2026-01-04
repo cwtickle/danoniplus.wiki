@@ -3,7 +3,7 @@
 | [< 実行時エラー一覧](./ErrorList) || **ID一覧** | [オブジェクト一覧 >](./ObjectReferenceIndex) |
 
 # IDリファレンス
-- Base Version: [**v43.3.0**](./Changelog-latest#4330-2026-01-02)  
+- Base Version: [**v43.4.0**](./Changelog-latest#4340-2026-01-04)  
 
 ## タイトル画面（通常モード）
 <img src="./wiki/id01_title.png" width="100%">
@@ -645,6 +645,8 @@
 - btnGaugeTransition
 - gaugeTransitionWindow
   - graphGaugeTransition
+  - btnGaugeTrL
+  - btnGaugeTrR
 - btnBack [[lbl.b_back](obj-v0015-g_lblNameObj#画面移動系ボタン)]
   - scBack
 - btnCopy [[lbl.b_copy](obj-v0015-g_lblNameObj#画面移動系ボタン)] - リザルトデータをクリップボードへコピーするボタン
