@@ -16,10 +16,11 @@
 - 古いキー定義のハイスコアの引継ぎに対応
 - ゲージ推移グラフを追加
 - PlayWindow設定の「Slope」「R-Slope」「SideScroll」「R-SideScroll」の仕様変更
+- 速度グラフ上に合計速度を表示する機能を追加
 
 ### 💡 Feature Updates
 
-- [v43.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v43.5.0) / [v43.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v43.4.0) / [**v43.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v43.3.0) / [v43.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.0) / [**v43.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v43.1.0) / [**v43.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v43.0.0)
+- [**v43.6.0**](https://github.com/cwtickle/danoniplus/releases/tag/v43.6.0) / [v43.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v43.5.0) / [v43.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v43.4.0) / [**v43.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v43.3.0) / [v43.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.0) / [**v43.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v43.1.0) / [**v43.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v43.0.0)
 
 ### 📔 Documentation
 
