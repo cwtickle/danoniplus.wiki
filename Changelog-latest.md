@@ -6,14 +6,14 @@
 [^ Back to Update Info](./UpdateInfo#-v43-changelog)
 
 | **v43** | [**v42 ->**](./Changelog-v42)  
-(**🔖 [8 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av43)** )
+(**🔖 [9 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av43)** )
 
 ## 🔃 Files changed (v43)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v43.5.0/danoni_main.js)      | **v43.5.0**  |
-| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v43.5.0/danoni_constants.js) | **v43.5.0**  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v43.6.0/danoni_main.js)      | **v43.6.0**  |
+| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v43.6.0/danoni_constants.js) | **v43.6.0**  |
 
 <details>
 <summary>Changed file list before v42</summary>
@@ -29,6 +29,17 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v43.6.0 ([2026-01-23](https://github.com/cwtickle/danoniplus/releases/tag/v43.6.0))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v43.6.0/total)](https://github.com/cwtickle/danoniplus/archive/v43.6.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v43.6.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v43.6.0...master#files_bucket)
+
+- ⭐ 速度グラフ上に合計速度を表示する機能を追加 ( PR [#1936](https://github.com/cwtickle/danoniplus/pull/1936), [#1937](https://github.com/cwtickle/danoniplus/pull/1937) )
+- 🛠️ 設定画面の子画面でグラフの重ね表示に対応 ( PR [#1937](https://github.com/cwtickle/danoniplus/pull/1937) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v43.6.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v43.5.0...v43.6.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v43.6.0)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v43.6.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v43.6.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v43.6.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v43.6.0/js/lib/danoni_constants.js)
 
 ## v43.5.0 ([2026-01-12](https://github.com/cwtickle/danoniplus/releases/tag/v43.5.0))
 
