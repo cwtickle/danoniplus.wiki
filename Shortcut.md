@@ -86,6 +86,8 @@
 |<kbd>3</kbd> or <kbd>Num3</kbd>|譜面レベル、矢印数情報(DifLevel)を表示<br>View difficulty calculated value|
 |<kbd>4</kbd> or <kbd>Num4</kbd>|ハイスコア(HighScore)を表示<br>View highscore|
 |<kbd>Q</kbd>|譜面詳細データ切替 (密度 -> 速度 -> ツール値 -> ハイスコア -> 画面非表示)<br>Next charts detail data (Chart density graph -> Velocity change graph -> Difficulty calculated value -> Highscore -> screen non-display)|
+|<kbd>, &lt;</kbd>|速度変化グラフで現在速度カーソルを左へ移動<br>Move the current velocity cursor to the left on the velocity graph|
+|<kbd>. &gt;</kbd>|速度変化グラフで現在速度カーソルを右へ移動<br>Move the current velocity cursor to the right on the velocity graph|
 |<kbd>P</kbd>|譜面詳細データ出力<br>Output charts detail data|
 |<kbd>C</kbd>|ハイスコアデータをクリップボードへコピー<br>Copy the highscore result to the clipboard|
 |<kbd>Z</kbd>|セーブ有無切替<br>Switch with or without save|
@@ -260,6 +262,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v43.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v43.6.0)|・速度変化グラフの現在速度を切り替えるショートカットキーを追加|
 |[v43.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v43.4.0)|・結果画面のゲージ推移グラフの時間表示をスライドするショートカットキーを追加|
 |[v43.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v43.3.0)|・結果画面のゲージ推移グラフの表示を切り替えるショートカットキーを追加|
 |[v41.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v41.2.0)|・選曲画面の音量変更、ミュート切替、ランダム選曲用のショートカットキーを追加|
