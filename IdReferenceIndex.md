@@ -3,7 +3,7 @@
 | [< 実行時エラー一覧](./ErrorList) || **ID一覧** | [オブジェクト一覧 >](./ObjectReferenceIndex) |
 
 # IDリファレンス
-- Base Version: [**v43.4.0**](./Changelog-latest#4340-2026-01-04)  
+- Base Version: [**v43.6.0**](./Changelog-latest#4360-2026-01-23)  
 
 ## タイトル画面（通常モード）
 <img src="./wiki/id01_title.png" width="100%">
@@ -235,6 +235,7 @@
       - scHighScoreG
     - detailSpeed - 速度変化グラフ描画エリア
       - graphSpeed
+      - graphSpeed2
       - lblspeedS [[lbl.s_speed](obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
       - dataspeedS
       - lblboostS [[lbl.s_boost](obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
@@ -245,6 +246,14 @@
       - dataavgDspeed
       - lblavgDboost [[lbl.s_avgDboost](obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
       - dataavgDboost
+      - lblSpdHeader
+      - lblSpdBase
+      - lblSpdOverall
+      - lblSpdBoost
+      - lblSpdTotal
+      - lblSpdFrame
+      - btnSpdCursorL
+      - btnSpdCursorR
     - detailDensity - 譜面密度グラフ描画エリア
       - graphDensity
       - lblAPM [[lbl.s_apm](obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
