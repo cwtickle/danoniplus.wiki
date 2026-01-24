@@ -6,14 +6,14 @@
 [^ Back to Update Info](./UpdateInfo#-v43-changelog)
 
 | **v43** | [**v42 ->**](./Changelog-v42)  
-(**🔖 [9 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av43)** )
+(**🔖 [10 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av43)** )
 
 ## 🔃 Files changed (v43)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v43.6.0/danoni_main.js)      | **v43.6.0**  |
-| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v43.6.0/danoni_constants.js) | **v43.6.0**  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v43.6.1/danoni_main.js)      | **v43.6.1**  |
+| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v43.6.0/danoni_constants.js) | [v43.6.0](./Changelog-latest#v4360-2026-01-23)  |
 
 <details>
 <summary>Changed file list before v42</summary>
@@ -29,6 +29,16 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v43.6.1 ([2026-01-24](https://github.com/cwtickle/danoniplus/releases/tag/v43.6.1))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v43.6.1/total)](https://github.com/cwtickle/danoniplus/archive/v43.6.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v43.6.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v43.6.1...master#files_bucket)
+
+- 🐞 **C)** ハイスコアデータのCopyResultでフリーズアロー数が取得できない問題を修正 ( PR [#1939](https://github.com/cwtickle/danoniplus/pull/1939) ) <- :boom: [**v36.2.0**](./Changelog-v36#v3620-2024-05-01)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v43.6.1)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v43.6.0...v43.6.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v43.6.1)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v43.6.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v43.6.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v43.6.1/js/danoni_main.js)
 
 ## v43.6.0 ([2026-01-23](https://github.com/cwtickle/danoniplus/releases/tag/v43.6.0))
 
