@@ -6,13 +6,13 @@
 [^ Back to Update Info](./UpdateInfo#-v43-changelog)
 
 | **v43** | [**v42 ->**](./Changelog-v42)  
-(**🔖 [10 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av43)** )
+(**🔖 [11 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av43)** )
 
 ## 🔃 Files changed (v43)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v43.6.1/danoni_main.js)      | **v43.6.1**  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v43.6.2/danoni_main.js)      | **v43.6.2**  |
 | /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v43.6.0/danoni_constants.js) | [v43.6.0](./Changelog-latest#v4360-2026-01-23)  |
 
 <details>
@@ -29,6 +29,18 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v43.6.2 ([2026-01-25](https://github.com/cwtickle/danoniplus/releases/tag/v43.6.2))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v43.6.2/total)](https://github.com/cwtickle/danoniplus/archive/v43.6.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v43.6.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v43.6.2...master#files_bucket)
+
+- 🛠️ グラフ処理周りのコード整理 ( PR [#1941](https://github.com/cwtickle/danoniplus/pull/1941) )
+- 🛠️ 選曲画面用と通常用の音楽再生変数を分離 ( PR [#1942](https://github.com/cwtickle/danoniplus/pull/1942) )
+- 🛠️ AudioPlayerクラスにmutedメソッドを追加、volumeメソッドのgetter/setterを修正 ( PR [#1942](https://github.com/cwtickle/danoniplus/pull/1942) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v43.6.2)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v43.6.1...v43.6.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v43.6.2)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v43.6.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v43.6.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v43.6.2/js/danoni_main.js)
 
 ## v43.6.1 ([2026-01-24](https://github.com/cwtickle/danoniplus/releases/tag/v43.6.1))
 
