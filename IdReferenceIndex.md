@@ -3,7 +3,7 @@
 | [< 実行時エラー一覧](./ErrorList) || **ID一覧** | [オブジェクト一覧 >](./ObjectReferenceIndex) |
 
 # IDリファレンス
-- Base Version: [**v43.6.0**](./Changelog-latest#4360-2026-01-23)  
+- Base Version: [**v43.6.2**](./Changelog-latest#4362-2026-01-25)  
 
 ## タイトル画面（通常モード）
 <img src="./wiki/id01_title.png" width="100%">
@@ -654,6 +654,7 @@
 - btnGaugeTransition
 - gaugeTransitionWindow
   - graphGaugeTransition
+  - graphGaugeTransition2
   - btnGaugeTrL
   - btnGaugeTrR
 - btnBack [[lbl.b_back](obj-v0015-g_lblNameObj#画面移動系ボタン)]
