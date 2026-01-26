@@ -4,13 +4,13 @@
 [^ Back to Update Info](./UpdateInfo#-v41-changelog)
 
 [**<- v42**](./Changelog-v42) | **v41** | [**v40 ->**](./Changelog-v40)  
-(**🔖 [22 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av41)** )
+(**🔖 [23 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av41)** )
 
 ## 🔃 Files changed (v41)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v41.4.14/danoni_main.js)      | **v41.4.14**  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v41.4.15/danoni_main.js)      | **v41.4.15**  |
 | /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v41.4.10/danoni_constants.js) | [v41.4.10](./Changelog-v41#v41410-2025-09-21)  |
 
 <details>
@@ -27,6 +27,17 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v41.4.15 ([2026-01-26](https://github.com/cwtickle/danoniplus/releases/tag/v41.4.15))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v41.4.15/total)](https://github.com/cwtickle/danoniplus/archive/v41.4.15.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v41.4.15/support/v41?style=social)](https://github.com/cwtickle/danoniplus/compare/v41.4.15...support/v41#files_bucket)
+
+- 🐞 **C)** データ管理画面内で選曲画面のBGMが流れる問題を修正 ( PR [#1944](https://github.com/cwtickle/danoniplus/pull/1944) ) <- :boom: [**v41.2.0**](./Changelog-v41#v4120-2025-05-09)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v41.4.15)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v41.4.14...v41.4.15#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v41.4.15)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.4.15.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.4.15.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v41.4.15/js/danoni_main.js)
+> / 🎣 [**v43.6.3**](./Changelog-latest#v4363-2026-01-26)
 
 ## v41.4.14 ([2026-01-25](https://github.com/cwtickle/danoniplus/releases/tag/v41.4.14))
 
