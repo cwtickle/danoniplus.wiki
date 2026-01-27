@@ -32,6 +32,18 @@ https://github.com/ruffle-rs/ruffle/releases/
 ※下記のキャプチャは2021/06時点のものです。今後、変わる可能性があります。
 <img src="./wiki/ruffle4.png" width="80%">
 
+## サーバー側(作品公開元)で準備する場合 (UNPKG)
+- 公式サイトからダウンロード不要で、Flash作品のHTMLページに下記を記載することで対応ができます。   
+（ダンおに作品は文字コードをShift-JISにしていることが多いので、charsetも念のため指定しておきます）
+
+```html
+<head>
+// 省略
+<script src="https://unpkg.com/@ruffle-rs/ruffle" charset="UTF-8"></script>
+</head>
+```
+- キャッシュが利いていない限り最新に追従します。何らかの理由で特定のバージョン以下で動作させたいといった場合はSelf-Hostedの方法をお試しください。
+
 ## サーバー側(作品公開元)で準備する場合 (Self-Hosted)
 - RuffleではWebAssemblyを利用しているため、.wasm のファイルを利用できるようにする設定が必要です。
 - .htaccess が触れるレンタルサーバの場合は、.htaccessに以下を追加すれば可能です。
