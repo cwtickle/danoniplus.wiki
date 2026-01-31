@@ -6,13 +6,13 @@
 [^ Back to Update Info](./UpdateInfo#-v43-changelog)
 
 | **v43** | [**v42 ->**](./Changelog-v42)  
-(**🔖 [12 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av43)** )
+(**🔖 [13 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av43)** )
 
 ## 🔃 Files changed (v43)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v43.6.3/danoni_main.js)      | **v43.6.3**  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v43.6.4/danoni_main.js)      | **v43.6.4**  |
 | /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v43.6.0/danoni_constants.js) | [v43.6.0](./Changelog-latest#v4360-2026-01-23)  |
 
 <details>
@@ -29,6 +29,16 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v43.6.4 ([2026-01-31](https://github.com/cwtickle/danoniplus/releases/tag/v43.6.4))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v43.6.4/total)](https://github.com/cwtickle/danoniplus/archive/v43.6.4.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v43.6.4/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v43.6.4...master#files_bucket)
+
+- 🐞 **C)** 選曲画面でAudioからAudioPlayerに切り替えたときにAudioのイベントリスナーが削除されない問題を修正 ( PR [#1946](https://github.com/cwtickle/danoniplus/pull/1946) ) <- :boom: [**v41.2.0**](./Changelog-v41#v4120-2025-05-09)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v43.6.4)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v43.6.3...v43.6.4#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v43.6.4)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v43.6.4.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v43.6.4.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v43.6.4/js/danoni_main.js)
 
 ## v43.6.3 ([2026-01-26](https://github.com/cwtickle/danoniplus/releases/tag/v43.6.3))
 
