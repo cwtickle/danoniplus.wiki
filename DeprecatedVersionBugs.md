@@ -10,6 +10,9 @@
 このため、バージョン固有の不具合については未調査です。ご注意ください。
 また、最終パッチバージョン以前のバージョンでは、ここに掲載している以外の別の不具合が残っている可能性があります。  
 
+## v41
+- (現状なし)
+
 ## v40
 - ハイスコアデータのCopyResultでフリーズアロー数が取得できない ⇒ ( [v43.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v43.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1939) )
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
