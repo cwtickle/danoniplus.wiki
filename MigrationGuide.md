@@ -6,6 +6,9 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases)をご覧ください。
 - 更新情報の概要については[更新情報(UpdateInfo)](./UpdateInfo)もご覧ください。
 
+## ⭐ v43 -> v44
+ReleasesのFiles Changedの項目を参照してください。
+
 ## ⭐ v42 -> v43
 ReleasesのFiles Changedの項目を参照してください。
 
