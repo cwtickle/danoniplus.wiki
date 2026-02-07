@@ -73,6 +73,7 @@ ParaFla版をベースとしているため、ほとんどの項目はそのま�
 - [jdgPosReset](dos-h0065-jdgPosReset) [:pencil:](dos-h0065-jdgPosReset/_edit) 判定キャラクタ位置のリセット設定(Background:OFF時)
 - [bottomWordSet](dos-h0059-bottomWordSet) [:pencil:](dos-h0059-bottomWordSet/_edit) 下側の歌詞表示位置をステップゾーン位置に連動させる設定
 - [wordAutoReverse](dos-h0069-wordAutoReverse) ([🔧](dos-s0007-viewControl#reverse時の歌詞の自動反転制御設定-g_presetobjwordautoreverse)) [:pencil:](dos-h0069-wordAutoReverse/_edit) Reverse時に歌詞表示を条件付きで反転させる設定
+- [stretchYRate](dos-h0103-stretchYRate) [:pencil:](dos-h0103-stretchYRate/_edit) 矢印描画時間の引き伸ばし設定
 
 ### ライフゲージ・判定関連の設定
 - [maxLifeVal](dos-h0045-maxLifeVal) [:pencil:](dos-h0045-maxLifeVal/_edit) ライフの上限値
