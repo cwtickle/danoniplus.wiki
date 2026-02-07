@@ -2,7 +2,7 @@
 
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [プレイ時の初期設定](dos_header#-プレイ時の初期設定) &gt; [ライフゲージ・判定関連の設定](dos_header#ライフゲージ判定関連の設定)
 
-| [<- wordAutoReverse](dos-h0069-wordAutoReverse) || **maxLifeVal** | [frzStartjdgUse ->](dos-h0037-frzStartjdgUse) |
+| [<- stretchYRate](dos-h0103-stretchYRate) || **maxLifeVal** | [frzStartjdgUse ->](dos-h0037-frzStartjdgUse) |
 
 ## maxLifeVal
 - ライフの上限値設定
@@ -24,4 +24,4 @@
 |----|----|
 |[v6.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v6.5.0)|・初回実装|
 
-| [<- wordAutoReverse](dos-h0069-wordAutoReverse) || **maxLifeVal** | [frzStartjdgUse ->](dos-h0037-frzStartjdgUse) |
+| [<- stretchYRate](dos-h0103-stretchYRate) || **maxLifeVal** | [frzStartjdgUse ->](dos-h0037-frzStartjdgUse) |
