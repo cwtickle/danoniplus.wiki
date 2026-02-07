@@ -37,7 +37,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v39.8.12)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v39.8.11...v39.8.12#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v39.8.12)
 > / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v39.8.12.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v39.8.12.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v39.8.12/js/danoni_main.js)
-> / 🎣 [**v43.6.1**](./Changelog-latest#v4361-2026-01-24)
+> / 🎣 [**v43.6.1**](./Changelog-v43#v4361-2026-01-24)
 
 ## v39.8.11 ([2025-12-30](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.11))
 
@@ -48,7 +48,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v39.8.11)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v39.8.9...v39.8.11#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v39.8.11)
 > / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v39.8.11.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v39.8.11.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v39.8.11/js/danoni_main.js)
-> / 🎣 [**v43.2.2**](./Changelog-latest#v4322-2025-12-30)
+> / 🎣 [**v43.2.2**](./Changelog-v43#v4322-2025-12-30)
 
 ## v39.8.9 ([2025-09-21](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.9))
 
@@ -59,7 +59,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v39.8.9)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v39.8.8...v39.8.9#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v39.8.9)
 > / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v39.8.9.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v39.8.9.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v39.8.9/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v39.8.9/js/lib/danoni_constants.js)
-> / 🎣 [**v43.1.1**](./Changelog-latest#v4311-2025-09-21)
+> / 🎣 [**v43.1.1**](./Changelog-v43#v4311-2025-09-21)
 
 ## v39.8.8 ([2025-08-27](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.8))
 

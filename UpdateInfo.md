@@ -8,7 +8,7 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
-## ⭐ v43 ([Changelog](./Changelog-latest))
+## ⭐ v43 ([Changelog](./Changelog-v43))
 
 - 譜面毎の空押し設定に対応
 - Shaking設定にX-Horizontal、X-Vertical、S-Drunkを追加
