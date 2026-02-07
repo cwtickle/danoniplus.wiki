@@ -18,6 +18,8 @@
 - [**v44.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v44.0.0)
 
 ### 📔 Documentation
+- [ゲーム画面の説明](./AboutGameSystem)
+- 譜面ヘッダー仕様 ( [stretchYRate](./dos-h0103-stretchYRate) )
 
 ## ⭐ v43 ([Changelog](./Changelog-v43))
 
