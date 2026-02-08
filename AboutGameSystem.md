@@ -73,7 +73,7 @@
 
 #### キー別のスクロール機能利用可否
 
-|種類<br>Parameter|5, 12i, 17*key|7, 7i, 8, 9A, 9B, 9i*, 9d, 11ikey|11jkey|12key|13key|9h, 11, 11L, 11W, 14, 14i, 15A, 15B, 16ikey|23key|
+|種類<br>Parameter|5, 12i, 17*key|7, 7i, 8, 9A, 9B, 9i*, 9d, 11ikey|11jkey|12key|13key*|9h, 11*, 11L, 11W, 14, 14i, 15A, 15B, 16ikey|23key|
 |----|----|----|----|----|----|----|----|
 |Reverse|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 |Cross|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:||:heavy_check_mark:||:heavy_check_mark:|
@@ -85,7 +85,7 @@
 |Flat||||:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|
 
 - 17keyは**KeyPattern: 1**のみCross/Split/Alternateが使用可能です。  
-- 9ikeyは**KeyPattern: 2**のみCross/Split/Alternate/Twist/Asymmetryが使用可能です。  
+- 9ikey, 11key, 13keyは**KeyPattern: 2**のみCross/Split/Alternate/Twist/Asymmetryが使用可能です。  
 
 ### Shuffle (ミラー、ランダム)
 譜面を左右反転したり、ランダムにします。  
