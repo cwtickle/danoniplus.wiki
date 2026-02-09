@@ -49,7 +49,7 @@
 
 <img src="https://github.com/user-attachments/assets/6f9aea59-8e05-42ae-a3d6-7f598a7f015d" width="70%">
 
-<img width="90%" alt="image" src="https://github.com/user-attachments/assets/f402714e-a92b-4dfd-86b3-86a128d3e508" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/f402714e-a92b-4dfd-86b3-86a128d3e508" />
 
 ## 更新履歴
 
