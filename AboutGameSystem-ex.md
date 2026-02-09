@@ -61,9 +61,11 @@
 |----|----|
 |Default|デフォルト。回転等の設定は行いません。|
 |Stairs /<br>R-Stairs|ステップゾーン・矢印が階段状になるように表示します。|
-|Slope /<br>R-Slope|ステップゾーン・矢印がStairs / R-Stairsより急になるように表示します。<br>※heightVariable（高さ可変設定）が有効の場合のみ指定できます。|
+|Slope /<br>R-Slope|ステップゾーン・矢印がStairs / R-Stairsより急になるように表示します。※|
 |Distorted /<br>R-Distorted|ステップゾーン・矢印が歪んだ状態で表示します。|
-|SideScroll /<br>R-SideScroll|矢印が横スクロールで流れてきます。<br>※heightVariable（高さ可変設定）が有効の場合のみ指定できます。|
+|SideScroll /<br>R-SideScroll|矢印が横スクロールで流れてきます。※|
+
+※ ver43.4.0以前ではheightVariable（高さ可変設定）が有効の場合のみ指定できます。
 
 <img src="https://github.com/user-attachments/assets/48fd0ede-b0ca-493a-9c4c-9ce6e4d511e5" width="45%"><img src="https://github.com/user-attachments/assets/af340c0b-aa2b-4aee-adce-4e6ff8b62419" width="45%">
 
