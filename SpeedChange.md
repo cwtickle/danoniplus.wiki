@@ -55,6 +55,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v44.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.0.0)|・従来の「Fountain」を「Magnet」に名称変更<br>・新たに描画時間の長い「Fountain」を新設|
 |[v38.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v38.1.0)|・Motionに「Compress」「Fountain」を追加|
 |[v28.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.4.0)|・Motionの軌道加算分の計算式を変更<br>・Motionに「Hi-Boost」を追加|
 |[v23.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.1)|・Motion「Boost」の軌道計算式を変更|
