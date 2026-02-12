@@ -29,11 +29,11 @@
 ```
 // 表示順の都合で、11Lkey(上段)→11key(上段)→7key(下段)→9Ckey(上段)の順に指定しています
 |color11D=3,3,3,3,4,4,4,4,0,1,0,2,0,1,0,3,3,3,3,2,4,4,4,4|
-|chara11D=4A_s,4A_t,7,4A_a,aspace,4A_b|
+|chara11D=s>4A,t>4A,7,a>4A,aspace,b>4A|
 |stepRtn11D=4A,4A,0,-45,-90,onigiri,90,135,180,4A,onigiri,4A|
 |keyCtrl11D=4W,4A,S,D,F,Space,J,K,L,4W,Space,4A|
 ```
-- |charaXX=4A_s| -> sleft, sdown, sup, sright / |charaXX=4A_t| -> tleft, tdown, tup, tright
+- |charaXX=s>4A| -> sleft, sdown, sup, sright / |charaXX=t>4A| -> tleft, tdown, tup, tright
 - |charaXX=7| -> left, leftdia, down, space, up, rightdia, right
 - |stepRtnXX=4A| -> 0, -90, 90, 180
 - |keyCtrlXX=4A| -> Left, Down, Up, Right / |keyCtrlXX=4W| -> W, E, 3/4, R
