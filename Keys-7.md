@@ -23,7 +23,7 @@
 ## キー特有のオプション
 ### Scroll
 
-|Pattern|Image|
+|Pattern|1 / 2|
 |----|----|
 |Cross|<img src="https://github.com/cwtickle/danoniplus/assets/44026291/638d1e1e-bc42-4f78-9ac3-d0a52f827dd1" width="50%">|
 |Split|<img src="https://github.com/cwtickle/danoniplus/assets/44026291/37707ff2-eb28-4c0c-b4e3-a601837d8078" width="50%">|
