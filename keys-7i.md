@@ -2,10 +2,10 @@
 - 難易度表 :link: : [通常](http://dodl4.g3.xrea.com/normal7i/)
 - メジャー多鍵データベース :link: : [7ikey](https://apoi108.sakura.ne.jp/danoni/danoni_all_list/?key=7i)
 
-<img src="./keyimg/key7i_02.png" width="40%">
-<img src="./keyimg/key7i_03.png" width="40%">
+<img src="./key7i_02.png" width="40%">
+<img src="./key7i_03.png" width="40%">
 
-<img src="./keyimg/key7i_01.png" width="40%">
+<img src="./key7i_01.png" width="40%">
 
 ## 概要
 - ギコ、おにぎり、ぃょぅと矢印キーから成るキー。初出は**2007年**。
