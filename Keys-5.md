@@ -25,11 +25,11 @@
 ## キー特有のオプション
 ### Scroll
 
-|Pattern|Image|
-|----|----|
-|Cross|<img src="https://github.com/cwtickle/danoniplus/assets/44026291/904d73a1-baac-4fcf-9a02-51bd59462195" width="50%">|
-|Split|<img src="https://github.com/cwtickle/danoniplus/assets/44026291/41d84684-7b07-45d6-be09-ac6007d5bd1d" width="50%">|
-|Alternate|<img src="https://github.com/cwtickle/danoniplus/assets/44026291/d38a2d47-61ad-4926-a50d-2fdf269a807e" width="50%">|
+|Pattern|1|2|3|
+|----|----|----|----|
+|Cross|<img src="https://github.com/cwtickle/danoniplus/assets/44026291/904d73a1-baac-4fcf-9a02-51bd59462195" width="30%">|<img width="30%" alt="image" src="https://github.com/user-attachments/assets/bc61109f-e6d3-4e67-993f-d68d4d25abba" />||
+|Split|<img src="https://github.com/cwtickle/danoniplus/assets/44026291/41d84684-7b07-45d6-be09-ac6007d5bd1d" width="30%">|<img width="30%" alt="image" src="https://github.com/user-attachments/assets/6b3dda6a-da31-4c09-981a-7abe987dd766" />||
+|Alternate|<img src="https://github.com/cwtickle/danoniplus/assets/44026291/d38a2d47-61ad-4926-a50d-2fdf269a807e" width="30%">|<img width="30%" alt="image" src="https://github.com/user-attachments/assets/1f12425a-d37a-4757-96cf-a7ec790591fc" />||
 
 ### AutoPlay
 
