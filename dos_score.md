@@ -18,6 +18,23 @@
 - 複数譜面（2譜面目以降）の場合、`_data`の前に数字を入れることで区別します。
 - left2_data, down2_data なら2譜面目、left3_data, down3_data なら3譜面目といった具合です。
 
+## 矢印とフリーズアローのデータ名の関係
+- 矢印のデータ名（例. left_data）について"frz"を先頭につけ、最初の文字を大文字にしたものがフリーズアローのデータ名になります  
+（例. frzLeft_data）。
+- 基本的にはこのルールに則っていれば、初めてのデータ名でも利用できます。
+- その他の例外ルールは g_escapeStr.frzName に記載しています。
+```javascript
+const g_escapeStr = {
+    // --- 省略
+    frzName: [
+        [`leftdia`, `frzLdia`], [`rightdia`, `frzRdia`],
+        [`left`, `frzLeft`], [`down`, `frzDown`], [`up`, `frzUp`], [`right`, `frzRight`],
+        [`space`, `frzSpace`], [`iyo`, `frzIyo`], [`gor`, `frzGor`], [`oni`, `foni`],
+    ],
+    // --- 省略
+};
+```
+
 ## キー別のデータ名（標準搭載キー）
 - ここでは譜面本体の仕様を記述しています。  
 Noは上から下、左から右になるように割り振っています。パターン1基準。  
