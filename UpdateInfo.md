@@ -13,10 +13,11 @@
 - 矢印描画時間の引き伸ばし設定を追加
 - Motion: Compress, Fountainの仕様変更、Magnetオプションの追加
 - 11, 13keyにおいて横一列のキーパターンを追加
+- DisplayのSpeed設定で速度変化の強弱をつけるオプションを追加
 
 ### 💡 Feature Updates
 
-- [v44.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.1.0) / [**v44.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v44.0.0)
+- [v44.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.2.0) / [v44.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.1.0) / [**v44.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v44.0.0)
 
 ### 📔 Documentation
 - [ゲーム画面の説明](./AboutGameSystem)
