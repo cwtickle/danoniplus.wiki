@@ -6,14 +6,14 @@
 [^ Back to Update Info](./UpdateInfo#-v44-changelog)
 
 | **v44** | [**v43 ->**](./Changelog-v43)  
-(**🔖 [3 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av44)** )
+(**🔖 [4 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av44)** )
 
 ## 🔃 Files changed (v44)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v44.1.1/danoni_main.js)      | **v44.1.1**  |
-| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v44.1.1/danoni_constants.js) | **v44.1.1**  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v44.2.0/danoni_main.js)      | **v44.2.0**  |
+| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v44.2.0/danoni_constants.js) | **v44.2.0**  |
 
 <details>
 <summary>Changed file list before v43</summary>
@@ -29,6 +29,18 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v44.2.0 ([2026-02-18](https://github.com/cwtickle/danoniplus/releases/tag/v44.2.0))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v44.2.0/total)](https://github.com/cwtickle/danoniplus/archive/v44.2.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.2.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.2.0...master#files_bucket)
+
+- ⭐ DisplayのSpeed設定で速度変化の強弱をつけるオプションを追加 ( PR [#1954](https://github.com/cwtickle/danoniplus/pull/1954) )
+- 🛠️ Displayオプションで、StepZone以外についても結果画面のON/OFF以外の表示に対応 ( PR [#1954](https://github.com/cwtickle/danoniplus/pull/1954) )
+- 🐞 Displayオプションで右クリック操作時にundefinedが表示される問題を修正 ( PR [#1954](https://github.com/cwtickle/danoniplus/pull/1954) ) <- :boom: [**v35.4.1**](./Changelog-v35#v3541-2024-02-23)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v44.2.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v44.1.1...v44.2.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v44.2.0)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v44.2.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v44.2.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v44.2.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v44.2.0/js/lib/danoni_constants.js)
 
 ## v44.1.1 ([2026-02-15](https://github.com/cwtickle/danoniplus/releases/tag/v44.1.1))
 
