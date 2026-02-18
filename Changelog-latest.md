@@ -36,7 +36,7 @@
 
 - ⭐ DisplayのSpeed設定で速度変化の強弱をつけるオプションを追加 ( PR [#1954](https://github.com/cwtickle/danoniplus/pull/1954) )
 - 🛠️ Displayオプションで、StepZone以外についても結果画面のON/OFF以外の表示に対応 ( PR [#1954](https://github.com/cwtickle/danoniplus/pull/1954) )
-- 🐞 Displayオプションで右クリック操作時にundefinedが表示される問題を修正 ( PR [#1954](https://github.com/cwtickle/danoniplus/pull/1954) ) <- :boom: [**v35.4.1**](./Changelog-v35#v3541-2024-02-23)
+- 🐞 **C)** Displayオプションで右クリック操作時にundefinedが表示される問題を修正 ( PR [#1954](https://github.com/cwtickle/danoniplus/pull/1954) ) <- :boom: [**v35.4.1**](./Changelog-v35#v3541-2024-02-23)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v44.2.0)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v44.1.1...v44.2.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v44.2.0)
