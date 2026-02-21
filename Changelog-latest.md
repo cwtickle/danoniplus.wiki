@@ -34,9 +34,10 @@
 
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v44.4.0/total)](https://github.com/cwtickle/danoniplus/archive/v44.4.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.4.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.4.0...master#files_bucket)
 
-- ⭐ FrzReturn設定適用時、回転に奥行きを付けるよう変更 ( PR [#1957](https://github.com/cwtickle/danoniplus/pull/1957) )
-- 🛠️ ゲージ設定における許容ミス数をテーブル上に収まるように変更 ( PR [#1956](https://github.com/cwtickle/danoniplus/pull/1956) )
-- 🛠️ ゲージ設定の詳細が記載されているテーブルのマウスオーバーを許可するよう変更 ( PR [#1956](https://github.com/cwtickle/danoniplus/pull/1956) )
+- ⭐ 階層グループが複数あるときのAppearance用のフィルターバーの切り替えで、フィルター位置が変わらないよう変更 ( PR [#1960](https://github.com/cwtickle/danoniplus/pull/1960) )
+- ⭐ スクロールが片方にしか存在しない場合に、フィルターバーを必要以上に表示しないよう変更 ( PR [#1960](https://github.com/cwtickle/danoniplus/pull/1960) )
+- ⭐ Appearanceフィルター変更時のカスタム関数を追加 ( PR [#1960](https://github.com/cwtickle/danoniplus/pull/1960) )
+- 🛠️ CDNの参照先がわかるようにバージョン名にCDN名を追記するよう変更 ( PR [#1959](https://github.com/cwtickle/danoniplus/pull/1959) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v44.4.0)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v44.3.0...v44.4.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v44.4.0)
