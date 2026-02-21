@@ -50,6 +50,7 @@ ver25.3.0より導入され、既存の関数もここで定義される形式�
 |makeFrzArrow|フリーズアロー生成時|-|_attrs, _arrowName, _name, _arrowCnt|
 |dummyArrow|ダミー矢印判定時|customJudgeDummyArrow||
 |dummyFrz|ダミーフリーズアロー判定時|customJudgeDummyFrz||
+|appearanceFilter|Appearanceフィルター動作時|-|_topNum, _bottomNum|
 |judg_ii|判定時（イイ）|customJudgeIi|_difFrame|
 |judg_shakin|判定時（シャキン）|customJudgeShakin|_difFrame|
 |judg_matari|判定時（マターリ）|customJudgeMatari|_difFrame|
@@ -91,6 +92,13 @@ ver25.3.0より導入され、既存の関数もここで定義される形式�
 |_name|矢印の種類。arrowかdummyArrowが入る。|
 |_arrowCnt|作成した矢印の連番|
 
+### g_customJsObj.appearanceFilter (Appearanaceフィルター変更時)で使える引数
+
+|引数名|内容|
+|----|----|
+|_topNum|上部のフィルターに対応するmainSpriteの番号|
+|_bottomNum|下部のフィルターに対応するmainSpriteの番号|
+
 
 ## g_skinJsObj
 - スキンjsで定義した関数を格納しているオブジェクトです。  
@@ -113,6 +121,7 @@ ver25.3.0より導入され、既存の関数もここで定義される形式�
 
 |Version|変更内容|
 |----|----|
+|[v44.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.4.0)|・Appearanceフィルター変更時の割込み処理を追加<br>　(g_customJsObj.appearanceFilter)|
 |[v41.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v41.0.0)|・選曲モード時の選曲変更時処理に対する割込み処理を追加<br>　(g_customJsObj.musicSelect)|
 |[v40.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v40.0.0)|・デバッグ確認画面の割込み処理を追加<br>　(g_customJsObj.precondition)|
 |[v39.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v39.5.0)|・データ管理画面の割込み処理を追加<br>　(g_customJsObj.dataMgt)|
