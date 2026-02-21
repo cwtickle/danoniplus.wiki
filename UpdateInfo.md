@@ -27,6 +27,7 @@
 - [ゲーム画面の説明](./AboutGameSystem)
 - 譜面ヘッダー仕様 ( [stretchYRate](./dos-h0103-stretchYRate) )
 - [速度変化・Motionオプション仕様](./SpeedChange)
+- [カスタム関数の定義](./AboutCustomFunction)
 
 ## ⭐ v43 ([Changelog](./Changelog-v43))
 
