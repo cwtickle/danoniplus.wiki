@@ -6,14 +6,14 @@
 [^ Back to Update Info](./UpdateInfo#-v44-changelog)
 
 | **v44** | [**v43 ->**](./Changelog-v43)  
-(**🔖 [7 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av44)** )
+(**🔖 [8 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av44)** )
 
 ## 🔃 Files changed (v44)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v44.4.1/danoni_main.js)      | **v44.4.1**  |
-| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v44.4.0/danoni_constants.js) | [v44.4.0](./Changelog-latest#v4440-2026-02-21)  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v44.5.0/danoni_main.js)      | **v44.5.0**  |
+| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v44.5.0/danoni_constants.js) | **v44.5.0**  |
 
 <details>
 <summary>Changed file list before v43</summary>
@@ -29,6 +29,18 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v44.5.0 ([2026-02-23](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.0))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v44.5.0/total)](https://github.com/cwtickle/danoniplus/archive/v44.5.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.5.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.5.0...master#files_bucket)
+
+- ⭐ 設定内容のサマリーを確認できる機能を追加 ( PR [#1966](https://github.com/cwtickle/danoniplus/pull/1966) )
+- 🛠️ Hidden+/Sudden+/Hid&Sud+のとき、フィルターロック時に限りフィルター位置を結果画面へ反映するよう変更 ( PR [#1965](https://github.com/cwtickle/danoniplus/pull/1965) )
+- 🐞 **C)** Appearanceフィルター位置がX-Flower/Alt-Crossingの場合のみ想定と異なる問題を修正 ( PR [#1964](https://github.com/cwtickle/danoniplus/pull/1964) ) <- :boom: [**v44.4.1**](./Changelog-latest#v4441-2026-02-21)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v44.5.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v44.4.1...v44.5.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v44.5.0)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v44.5.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v44.5.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v44.5.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v44.5.0/js/lib/danoni_constants.js)
 
 ## v44.4.1 ([2026-02-21](https://github.com/cwtickle/danoniplus/releases/tag/v44.4.1))
 
