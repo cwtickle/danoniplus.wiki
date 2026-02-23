@@ -6,14 +6,14 @@
 [^ Back to Update Info](./UpdateInfo#-v44-changelog)
 
 | **v44** | [**v43 ->**](./Changelog-v43)  
-(**🔖 [8 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av44)** )
+(**🔖 [9 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av44)** )
 
 ## 🔃 Files changed (v44)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v44.5.0/danoni_main.js)      | **v44.5.0**  |
-| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v44.5.0/danoni_constants.js) | **v44.5.0**  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v44.5.1/danoni_main.js)      | **v44.5.1**  |
+| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v44.5.0/danoni_constants.js) | [v44.5.0](./Changelog-latest#v4450-2026-02-23)  |
 
 <details>
 <summary>Changed file list before v43</summary>
@@ -29,6 +29,18 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v44.5.1 ([2026-02-23](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.1))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v44.5.1/total)](https://github.com/cwtickle/danoniplus/archive/v44.5.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.5.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.5.1...master#files_bucket)
+
+- 🛠️ 譜面明細画面表示時に設定内容のサマリー表示を自動的にOFFにするよう変更 ( PR [#1969](https://github.com/cwtickle/danoniplus/pull/1969) )
+- 🐞 **C)** 明背景時に設定内容のサマリー表示が見えない問題を修正 ( PR [#1969](https://github.com/cwtickle/danoniplus/pull/1969) ) <- :boom: [**v44.5.0**](./Changelog-latest#v4450-2026-02-23)
+- 🐞 **C)** 明背景のとき、Excessiveのボタンが二重に表示される問題を修正 ( PR [#1969](https://github.com/cwtickle/danoniplus/pull/1969) ) <- :boom: [**v43.0.0**](./Changelog-v43#v4300-2025-09-15)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v44.5.1)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v44.5.0...v44.5.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v44.5.1)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v44.5.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v44.5.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v44.5.1/js/danoni_main.js)
 
 ## v44.5.0 ([2026-02-23](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.0))
 
