@@ -26,6 +26,8 @@
 
 ### 📔 Documentation
 - [ゲーム画面の説明](./AboutGameSystem)
+- [ゲーム内で使用できるショートカット](./Shortcut)
+- [ID一覧](./IdReferenceIndex)
 - 譜面ヘッダー仕様 ( [stretchYRate](./dos-h0103-stretchYRate) )
 - [速度変化・Motionオプション仕様](./SpeedChange)
 - [カスタム関数の定義](./AboutCustomFunction)
