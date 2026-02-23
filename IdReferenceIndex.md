@@ -3,7 +3,7 @@
 | [< 実行時エラー一覧](./ErrorList) || **ID一覧** | [オブジェクト一覧 >](./ObjectReferenceIndex) |
 
 # IDリファレンス
-- Base Version: [**v43.6.2**](./Changelog-v43#4362-2026-01-25)  
+- Base Version: [**v44.5.1**](./Changelog-latest#4451-2026-02-23)  
 
 ## タイトル画面（通常モード）
 <img src="./wiki/id01_title.png" width="100%">
@@ -339,6 +339,14 @@
   - scSave
 - btnReset - ローカルストレージのデータ管理遷移ボタン
 - btnPrecond
+- btnSettingSummary
+- settingSumSprite
+  - lblSummaryHeader
+  - lblSummaryEnvironment
+  - lblSummaryDifInfo
+  - lblSummaryPlaystyleInfo
+  - lblSummaryDisplayInfo
+  - lblSummaryDisplay2Info
 
 ## Display画面
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/f98c6277-65c0-459e-979d-730a53e67953" width="100%">
@@ -411,6 +419,14 @@
   - scSave
 - btnReset - ローカルストレージのデータ管理遷移ボタン
 - btnPrecond
+- btnSettingSummary
+- settingSumSprite
+  - lblSummaryHeader
+  - lblSummaryEnvironment
+  - lblSummaryDifInfo
+  - lblSummaryPlaystyleInfo
+  - lblSummaryDisplayInfo
+  - lblSummaryDisplay2Info
 
 ## 拡張設定画面 (Ex-Settings)
 
@@ -484,6 +500,14 @@
   - scSave
 - btnReset - ローカルストレージのデータ管理遷移ボタン
 - btnPrecond
+- btnSettingSummary
+- settingSumSprite
+  - lblSummaryHeader
+  - lblSummaryEnvironment
+  - lblSummaryDifInfo
+  - lblSummaryPlaystyleInfo
+  - lblSummaryDisplayInfo
+  - lblSummaryDisplay2Info
 
 ## キーコンフィグ画面
 <img src="https://user-images.githubusercontent.com/44026291/226300303-dc94b7fa-37ce-4740-8c94-8eb38d1f7738.png" width="70%">  
