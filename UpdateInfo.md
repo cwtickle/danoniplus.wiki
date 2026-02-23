@@ -18,10 +18,11 @@
 - 階層グループが複数あるときのAppearance用のフィルターバーの切り替えで、フィルター位置が変わらないよう変更
 - スクロールが片方にしか存在しない場合に、フィルターバーを必要以上に表示しないよう変更
 - Appearanceフィルター変更時のカスタム関数を追加
+- 設定内容のサマリーを確認できる機能を追加
 
 ### 💡 Feature Updates
 
-- [v44.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.4.0) / [v44.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.3.0) / [v44.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.2.0) / [v44.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.1.0) / [**v44.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v44.0.0)
+- [v44.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.0) / [v44.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.4.0) / [v44.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.3.0) / [v44.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.2.0) / [v44.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.1.0) / [**v44.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v44.0.0)
 
 ### 📔 Documentation
 - [ゲーム画面の説明](./AboutGameSystem)
