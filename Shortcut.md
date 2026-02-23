@@ -95,6 +95,7 @@
 |<kbd>Space</kbd>|キーコンフィグ画面へ<br>Go to the key config screen|
 |<kbd>Enter</kbd> or <kbd>NumEnter</kbd>|次の画面へ<br>Go to next screen|
 |<kbd>Tab</kbd>|設定画面（Display）へ<br>Go to display setting screen|
+|<kbd>U</kbd>|設定内容のサマリーを表示<br>Toggle showing/hiding the settings summary|
 
 #### 廃止されたショートカットキー 
 
@@ -124,6 +125,7 @@
 |<kbd>Escape</kbd>|前の画面へ(もしくは<kbd>Shift</kbd>+<kbd>Tab</kbd>)<br>Go to the previous screen (can also use <kbd>Shift</kbd>+<kbd>Tab</kbd>)|
 |<kbd>Space</kbd>|キーコンフィグ画面へ<br>Go to the key config screen|
 |<kbd>Tab</kbd>|設定画面（Display）へ<br>Go to display setting screen|
+|<kbd>U</kbd>|設定内容のサマリーを表示<br>Toggle showing/hiding the settings summary|
 
 ## Display Settings / 画面の見え方
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/ba7e292a-f6c2-4326-b0a9-3af45ad585b3" width="70%">
@@ -170,6 +172,7 @@
 |<kbd>Space</kbd>|キーコンフィグ画面へ<br>Go to the key config screen|
 |<kbd>Enter</kbd> or <kbd>NumEnter</kbd>|次の画面へ<br>Go to next screen|
 |<kbd>Tab</kbd>|拡張設定画面（Ex-Settings）へ<br>Go to expansion settings screen|
+|<kbd>U</kbd>|設定内容のサマリーを表示<br>Toggle showing/hiding the settings summary|
 
 ## Ex-Settings / 拡張設定
 
@@ -200,6 +203,7 @@
 |<kbd>Space</kbd>|キーコンフィグ画面へ<br>Go to the key config screen|
 |<kbd>Enter</kbd> or <kbd>NumEnter</kbd>|次の画面へ<br>Go to next screen|
 |<kbd>Tab</kbd>|設定画面（Settings）へ<br>Go to settings screen|
+|<kbd>U</kbd>|設定内容のサマリーを表示<br>Toggle showing/hiding the settings summary|
 
 ## KeyConfig / キーコンフィグ（矢印に対応するキーの割り当て）
 <img src="https://github.com/cwtickle/danoniplus-docs/assets/44026291/5ca98f40-2872-4276-aa27-83d1a3110d88" width="70%">
@@ -262,6 +266,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v44.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.0)|・設定内容のサマリーの表示・非表示を切り替えるショートカットキーを追加|
 |[v43.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v43.6.0)|・速度変化グラフの現在速度を切り替えるショートカットキーを追加|
 |[v43.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v43.4.0)|・結果画面のゲージ推移グラフの時間表示をスライドするショートカットキーを追加|
 |[v43.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v43.3.0)|・結果画面のゲージ推移グラフの表示を切り替えるショートカットキーを追加|
