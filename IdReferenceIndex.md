@@ -343,8 +343,11 @@
 - settingSumSprite
   - lblSummaryHeader
   - lblSummaryEnvironment
+  - lblSummaryDifHeader
   - lblSummaryDifInfo
+  - lblSummaryPlaystyleHeader
   - lblSummaryPlaystyleInfo
+  - lblSummaryDisplayHeader
   - lblSummaryDisplayInfo
   - lblSummaryDisplay2Info
 
@@ -423,8 +426,11 @@
 - settingSumSprite
   - lblSummaryHeader
   - lblSummaryEnvironment
+  - lblSummaryDifHeader
   - lblSummaryDifInfo
+  - lblSummaryPlaystyleHeader
   - lblSummaryPlaystyleInfo
+  - lblSummaryDisplayHeader
   - lblSummaryDisplayInfo
   - lblSummaryDisplay2Info
 
@@ -504,8 +510,11 @@
 - settingSumSprite
   - lblSummaryHeader
   - lblSummaryEnvironment
+  - lblSummaryDifHeader
   - lblSummaryDifInfo
+  - lblSummaryPlaystyleHeader
   - lblSummaryPlaystyleInfo
+  - lblSummaryDisplayHeader
   - lblSummaryDisplayInfo
   - lblSummaryDisplay2Info
 
