@@ -6,13 +6,13 @@
 [^ Back to Update Info](./UpdateInfo#-v44-changelog)
 
 | **v44** | [**v43 ->**](./Changelog-v43)  
-(**🔖 [11 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av44)** )
+(**🔖 [12 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av44)** )
 
 ## 🔃 Files changed (v44)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v44.5.3/danoni_main.js)      | **v44.5.3**  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v44.5.4/danoni_main.js)      | **v44.5.4**  |
 | /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v44.5.2/danoni_constants.js) | [v44.5.2](./Changelog-latest#v4452-2026-02-23)  |
 
 <details>
@@ -30,9 +30,21 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
+## v44.5.4 ([2026-02-26](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v44.5.4/total)](https://github.com/cwtickle/danoniplus/archive/v44.5.4.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.5.4/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.5.4...support/v44#files_bucket)
+
+- 🐞 **C)** 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる問題を修正 ( PR [#1977](https://github.com/cwtickle/danoniplus/pull/1977) ) <- :boom: [**v11.0.0**](./Changelog-v11#v1100-2019-12-14)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v44.5.4)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v44.5.4)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v44.5.4.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v44.5.4.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v44.5.4/js/danoni_main.js)
+
+---
+
 ## v44.5.3 ([2026-02-24](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v44.5.3/total)](https://github.com/cwtickle/danoniplus/archive/v44.5.3.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.5.3/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.5.3...master#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v44.5.3/total)](https://github.com/cwtickle/danoniplus/archive/v44.5.3.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.5.3/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.5.3...support/v44#files_bucket)
 
 - 🐞 **C)** g_presetObj.lblRenamesのページ名プロパティが未指定の場合に元の名前が表示される問題を修正 ( PR [#1975](https://github.com/cwtickle/danoniplus/pull/1975) ) <- :boom: [**v20.3.1**](./Changelog-v20#v2031-2021-02-24)
 
@@ -42,7 +54,7 @@
 
 ## v44.5.2 ([2026-02-23](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.2))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v44.5.2/total)](https://github.com/cwtickle/danoniplus/archive/v44.5.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.5.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.5.2...master#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v44.5.2/total)](https://github.com/cwtickle/danoniplus/archive/v44.5.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.5.2/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.5.2...support/v44#files_bucket)
 
 - 🛠️ 設定サマリー表示のレイアウト調整、上下にドラッグ可能な要素に変更 ( PR [#1973](https://github.com/cwtickle/danoniplus/pull/1973) )
 - 🛠️ 設定サマリー表示にキーパターンを追加 ( PR [#1971](https://github.com/cwtickle/danoniplus/pull/1971) )
@@ -53,7 +65,7 @@
 
 ## v44.5.1 ([2026-02-23](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.1))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v44.5.1/total)](https://github.com/cwtickle/danoniplus/archive/v44.5.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.5.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.5.1...master#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v44.5.1/total)](https://github.com/cwtickle/danoniplus/archive/v44.5.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.5.1/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.5.1...support/v44#files_bucket)
 
 - 🛠️ 譜面明細画面表示時に設定内容のサマリー表示を自動的にOFFにするよう変更 ( PR [#1969](https://github.com/cwtickle/danoniplus/pull/1969) )
 - 🐞 **C)** 明背景時に設定内容のサマリー表示が見えない問題を修正 ( PR [#1969](https://github.com/cwtickle/danoniplus/pull/1969) ) <- :boom: [**v44.5.0**](./Changelog-latest#v4450-2026-02-23)
@@ -65,7 +77,7 @@
 
 ## v44.5.0 ([2026-02-23](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.0))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v44.5.0/total)](https://github.com/cwtickle/danoniplus/archive/v44.5.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.5.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.5.0...master#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v44.5.0/total)](https://github.com/cwtickle/danoniplus/archive/v44.5.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.5.0/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.5.0...support/v44#files_bucket)
 
 - ⭐ 設定内容のサマリーを確認できる機能を追加 ( PR [#1966](https://github.com/cwtickle/danoniplus/pull/1966) )
 - 🛠️ Hidden+/Sudden+/Hid&Sud+のとき、フィルターロック時に限りフィルター位置を結果画面へ反映するよう変更 ( PR [#1965](https://github.com/cwtickle/danoniplus/pull/1965) )
@@ -77,7 +89,7 @@
 
 ## v44.4.1 ([2026-02-21](https://github.com/cwtickle/danoniplus/releases/tag/v44.4.1))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v44.4.1/total)](https://github.com/cwtickle/danoniplus/archive/v44.4.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.4.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.4.1...master#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v44.4.1/total)](https://github.com/cwtickle/danoniplus/archive/v44.4.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.4.1/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.4.1...support/v44#files_bucket)
 
 - 🛠️ Appearanceフィルターバーの位置設定を相対指定方法に変更 ( PR [#1962](https://github.com/cwtickle/danoniplus/pull/1962) )
 
@@ -87,7 +99,7 @@
 
 ## v44.4.0 ([2026-02-21](https://github.com/cwtickle/danoniplus/releases/tag/v44.4.0))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v44.4.0/total)](https://github.com/cwtickle/danoniplus/archive/v44.4.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.4.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.4.0...master#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v44.4.0/total)](https://github.com/cwtickle/danoniplus/archive/v44.4.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.4.0/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.4.0...support/v44#files_bucket)
 
 - ⭐ 階層グループが複数あるときのAppearance用のフィルターバーの切り替えで、フィルター位置が変わらないよう変更 ( PR [#1960](https://github.com/cwtickle/danoniplus/pull/1960) )
 - ⭐ スクロールが片方にしか存在しない場合に、フィルターバーを必要以上に表示しないよう変更 ( PR [#1960](https://github.com/cwtickle/danoniplus/pull/1960) )
@@ -100,7 +112,7 @@
 
 ## v44.3.0 ([2026-02-20](https://github.com/cwtickle/danoniplus/releases/tag/v44.3.0))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v44.3.0/total)](https://github.com/cwtickle/danoniplus/archive/v44.3.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.4.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.3.0...master#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v44.3.0/total)](https://github.com/cwtickle/danoniplus/archive/v44.3.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.4.0/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.3.0...support/v44#files_bucket)
 
 - ⭐ FrzReturn設定適用時、回転に奥行きを付けるよう変更 ( PR [#1957](https://github.com/cwtickle/danoniplus/pull/1957) )
 - 🛠️ ゲージ設定における許容ミス数をテーブル上に収まるように変更 ( PR [#1956](https://github.com/cwtickle/danoniplus/pull/1956) )
@@ -112,7 +124,7 @@
 
 ## v44.2.0 ([2026-02-18](https://github.com/cwtickle/danoniplus/releases/tag/v44.2.0))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v44.2.0/total)](https://github.com/cwtickle/danoniplus/archive/v44.2.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.2.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.2.0...master#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v44.2.0/total)](https://github.com/cwtickle/danoniplus/archive/v44.2.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.2.0/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.2.0...support/v44#files_bucket)
 
 - ⭐ DisplayのSpeed設定で速度変化の強弱をつけるオプションを追加 ( PR [#1954](https://github.com/cwtickle/danoniplus/pull/1954) )
 - 🛠️ Displayオプションで、StepZone以外についても結果画面のON/OFF以外の表示に対応 ( PR [#1954](https://github.com/cwtickle/danoniplus/pull/1954) )
@@ -124,7 +136,7 @@
 
 ## v44.1.1 ([2026-02-15](https://github.com/cwtickle/danoniplus/releases/tag/v44.1.1))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v44.1.1/total)](https://github.com/cwtickle/danoniplus/archive/v44.1.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.1.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.1.1...master#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v44.1.1/total)](https://github.com/cwtickle/danoniplus/archive/v44.1.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.1.1/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.1.1...support/v44#files_bucket)
 
 - 🛠️ 12key, 14key, 8key(下段12key)において下段の色を交換するカラーグループを追加 ( PR [#1952](https://github.com/cwtickle/danoniplus/pull/1952) )
 
@@ -134,7 +146,7 @@
 
 ## v44.1.0 ([2026-02-08](https://github.com/cwtickle/danoniplus/releases/tag/v44.1.0))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v44.1.0/total)](https://github.com/cwtickle/danoniplus/archive/v44.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.1.0...master#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v44.1.0/total)](https://github.com/cwtickle/danoniplus/archive/v44.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.1.0/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.1.0...support/v44#files_bucket)
 
 - ⭐ 11, 13keyにおいて横一列のキーパターンを追加 ( PR [#1950](https://github.com/cwtickle/danoniplus/pull/1950) )
 
@@ -144,7 +156,7 @@
 
 ## v44.0.0 ([2026-02-07](https://github.com/cwtickle/danoniplus/releases/tag/v44.0.0))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v44.0.0/total)](https://github.com/cwtickle/danoniplus/archive/v44.0.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.0.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.0.0...master#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v44.0.0/total)](https://github.com/cwtickle/danoniplus/archive/v44.0.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.0.0/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.0.0...support/v44#files_bucket)
 
 - ⭐ 矢印描画時間の引き伸ばし設定を追加 ( PR [#1948](https://github.com/cwtickle/danoniplus/pull/1948) )
 - ⭐ Motion: Compress, Fountainの仕様変更、Magnetオプションの追加 ( PR [#1948](https://github.com/cwtickle/danoniplus/pull/1948) )
