@@ -8,7 +8,7 @@
 | **v45** | [**v44 ->**](./Changelog-v44)  
 (**🔖 [2 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av45)** )
 
-## 🔃 Files changed (v44)
+## 🔃 Files changed (v45)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
