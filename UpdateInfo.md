@@ -8,7 +8,7 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
-## ⭐ v44 ([Changelog](./Changelog-latest))
+## ⭐ v44 ([Changelog](./Changelog-v44))
 
 - 矢印描画時間の引き伸ばし設定を追加
 - Motion: Compress, Fountainの仕様変更、Magnetオプションの追加
