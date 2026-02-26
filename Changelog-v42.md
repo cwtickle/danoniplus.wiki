@@ -38,7 +38,7 @@
 - 🐞 **C)** 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる問題を修正 ( PR [#1977](https://github.com/cwtickle/danoniplus/pull/1977) ) <- :boom: [**v11.0.0**](./Changelog-v11#v1100-2019-12-14)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v42.5.13)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v42.5.11...v42.5.13#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v42.5.13)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v42.5.12...v42.5.13#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v42.5.13)
 > / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.5.13.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.5.13.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v42.5.13/js/danoni_main.js)
 > / 🎣 [**v44.5.4**](./Changelog-v44#v4454-2026-02-26)
 
