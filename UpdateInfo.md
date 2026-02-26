@@ -8,6 +8,21 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
+## ⭐ v45 ([Changelog](./Changelog-latest))
+
+- addTransform関数に引数「priority」を追加し、priorityの値によって挿入順を変更できるよう対応
+- delTransform, rotateXY関数を追加
+- 矢印・フリーズアローの移動について座標移動からtransformでの移動に変更
+
+### 💡 Feature Updates
+
+- [**v45.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v45.1.0) / [**v45.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v45.0.0)
+
+### 📔 Documentation
+
+- [ID一覧](./IdReferenceIndex)
+- [アップグレードガイド](./MigrationGuide)
+
 ## ⭐ v44 ([Changelog](./Changelog-v44))
 
 - 矢印描画時間の引き伸ばし設定を追加
