@@ -32,7 +32,7 @@
 
 ## v45.1.0 ([2026-02-26](https://github.com/cwtickle/danoniplus/releases/tag/v45.1.0))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v45.1.0/total)](https://github.com/cwtickle/danoniplus/archive/v45.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v45.1.0/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v45.1.0...support/v44#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v45.1.0/total)](https://github.com/cwtickle/danoniplus/archive/v45.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v45.1.0/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v45.1.0...master#files_bucket)
 
 - ⭐ 矢印・フリーズアローの移動について座標移動からtransformでの移動に変更 ( PR [#1981](https://github.com/cwtickle/danoniplus/pull/1981) )
 
@@ -42,7 +42,7 @@
 
 ## v45.0.0 ([2026-02-26](https://github.com/cwtickle/danoniplus/releases/tag/v45.0.0))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v45.0.0/total)](https://github.com/cwtickle/danoniplus/archive/v45.0.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v45.0.0/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v45.0.0...support/v44#files_bucket)
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v45.0.0/total)](https://github.com/cwtickle/danoniplus/archive/v45.0.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v45.0.0/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v45.0.0...master#files_bucket)
 
 - ⭐ addTransform関数に引数「priority」を追加し、priorityの値によって挿入順を変更できるよう対応 ( PR [#1979](https://github.com/cwtickle/danoniplus/pull/1979) )
 - ⭐ delTransform, rotateXY関数を追加 ( PR [#1979](https://github.com/cwtickle/danoniplus/pull/1979) )
