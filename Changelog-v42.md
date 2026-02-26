@@ -4,13 +4,13 @@
 [^ Back to Update Info](./UpdateInfo#-v42-changelog)
 
 [**<- v43**](./Changelog-v43) | **v42** | [**v41 ->**](./Changelog-v41)  
-(**🔖 [24 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av42)** )
+(**🔖 [25 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av42)** )
 
 ## 🔃 Files changed (v42)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v42.5.12/danoni_main.js)      | **v42.5.12**  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v42.5.13/danoni_main.js)      | **v42.5.13**  |
 | /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v42.5.4/danoni_constants.js) | [v42.5.4](./Changelog-v42#v4254-2025-09-21)  |
 
 <details>
@@ -27,6 +27,20 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## [Warning] 更新終了後の不具合情報
+- [更新を終了したバージョンの不具合情報#v42](./DeprecatedVersionBugs#v42) を参照
+
+## v42.5.13 ([2026-02-26](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.13))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v42.5.13/total)](https://github.com/cwtickle/danoniplus/archive/v42.5.13.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.13/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.13...support/v42#files_bucket)
+
+- 🐞 **C)** 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる問題を修正 ( PR [#1977](https://github.com/cwtickle/danoniplus/pull/1977) ) <- :boom: [**v11.0.0**](./Changelog-v11#v1100-2019-12-14)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v42.5.13)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v42.5.11...v42.5.13#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v42.5.13)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.5.13.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v42.5.13.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v42.5.13/js/danoni_main.js)
+> / 🎣 [**v44.5.4**](./Changelog-v44#v4454-2026-02-26)
 
 ## v42.5.12 ([2026-02-24](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.12))
 
