@@ -24,6 +24,7 @@
 - [アップグレードガイド](./MigrationGuide)
 - 譜面ヘッダー仕様 ( [settingUse](./dos-h0035-settingUse) / [displayUse](./dos-h0057-displayUse) )
 - 共通設定ファイル仕様 ( [オプション有効化](./dos-s0006-settingUse) )
+- オブジェクト一覧 ( [addTransform](./fnc-c0047-addTransform) / [addXY](./fnc-c0048-addXY) )
 
 ## ⭐ v44 ([Changelog](./Changelog-v44))
 
