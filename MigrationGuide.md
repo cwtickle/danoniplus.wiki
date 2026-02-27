@@ -6,6 +6,102 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases)をご覧ください。
 - 更新情報の概要については[更新情報(UpdateInfo)](./UpdateInfo)もご覧ください。
 
+## ⭐ v44 -> v45
+ReleasesのFiles Changedの項目を参照してください。
+
+### 1. Display設定のVelocity項目のID変更
+
+- Speed設定とDisplay設定のVelocityの項目の無効化設定の重複回避のため、Display設定側のID周りを変更しました。
+
+#### ID
+
+|変更前|変更後|内容|
+|----|----|----|
+|lnkspeed|lnkvelocity|Display設定内のVelocity設定ボタン|
+|lnkspeedR|lnkvelocityR|Display設定内のVelocity拡張設定ボタン|
+
+#### g_lblNameObj
+
+|変更前|変更後|内容|
+|----|----|----|
+|u_Speed|u_Velocity|Display設定内のVelocity設定の名前|
+|rd_Speed|rd_Velocity|結果画面で表示するDisplay設定内のVelocity設定の値|
+
+#### g_stateObj
+
+|変更前|変更後|内容|
+|----|----|----|
+|d_speed|d_velocity|Display設定内のVelocity設定（状態制御）|
+
+#### g_settings
+
+|変更前|変更後|内容|
+|----|----|----|
+|d_speeds|d_velocitys|Display設定内のVelocity拡張設定管理用配列|
+|displayNum.speed|displayNum.velocity|Display設定内のVelocity拡張設定の配列インディクス位置|
+
+#### g_presetObj.settingUse
+
+|変更前|変更後|内容|
+|----|----|----|
+|speed|velocity|Display設定内のVelocity拡張の初期設定（danoni_setting.js）|
+
+#### 譜面ヘッダー
+
+|変更前|変更後|内容|
+|----|----|----|
+|speedUse|velocityUse|Display設定内のVelocity拡張の初期設定（作品毎）|
+
+#### 🛠 修正事項
+
+- 上記に関係する設定・変数を使っている場合、変更後のものに差し替えてください。
+
+
+### 2. 矢印・フリーズアローの移動方法・階層変更
+
+- 矢印・フリーズアローの移動方法を`#id.style.top`を更新する方法から  
+`#id.style.transform`を更新する方法に変わりました。
+- 矢印・フリーズアローモーション（Effect）と合わせる関係でdivの階層を1層増やしています。
+- 従来のid名はそのままです。
+
+#### 変更前
+```
+arrowRoot
+  - arrShadow (矢印の影部分)
+
+frzRoot
+  - frzBarX_Y (フリーズアローバー)
+  - frzTopRootX_Y
+    - frzTopShadowX_Y (フリーズアローの先頭矢印の影部分)
+    - frzTopX_Y (フリーズアローの先頭矢印)
+  - frzBtmRootX_Y
+    - frzBtmShadowX_Y (フリーズアローの後矢印の影部分)　※座標影響を受けるid
+    - frzBtmX_Y (フリーズアローの後矢印)　※座標影響を受けるid
+```
+
+#### 変更後
+```
+arrowRoot (ID名: "arrow" + X_Y)
+  - **arrowSubRoot** (アニメーション制御用, ID名: "sub" + "arrow" + X_Y)
+    - arrShadow (矢印の影部分)
+
+frzRoot (ID名: "frz" + X_Y)
+  - **frzSubRoot** (アニメーション制御用, ID名: "sub" + "frz" + X_Y)
+    - frzBarX_Y (フリーズアローバー)
+    - frzTopRootX_Y
+      - frzTopShadowX_Y (フリーズアローの先頭矢印の影部分)
+      - frzTopX_Y (フリーズアローの先頭矢印)
+    - frzBtmRootX_Y
+      - frzBtmShadowX_Y (フリーズアローの後矢印の影部分)　※座標影響を受けるid
+      - frzBtmX_Y (フリーズアローの後矢印)　※座標影響を受けるid
+```
+
+#### 🛠 修正事項
+
+- 親子関係の参照を行っている場合、修正が必要です。
+- また、`#id.style.transform`を使用することにより従来の`#id.style.top`では値取得ができないため、  
+代わりに`g_attrObj[arrowRoot or frzRoot の id名].y` より取得する必要があります。
+
 ## ⭐ v43 -> v44
 ReleasesのFiles Changedの項目を参照してください。
 
