@@ -75,8 +75,8 @@ frzRoot
     - frzTopShadowX_Y (フリーズアローの先頭矢印の影部分)
     - frzTopX_Y (フリーズアローの先頭矢印)
   - frzBtmRootX_Y
-    - frzBtmShadowX_Y (フリーズアローの後矢印の影部分)　※座標影響を受けるid
-    - frzBtmX_Y (フリーズアローの後矢印)　※座標影響を受けるid
+    - frzBtmShadowX_Y (フリーズアローの後矢印の影部分)
+    - frzBtmX_Y (フリーズアローの後矢印)
 ```
 
 #### 変更後
@@ -92,8 +92,8 @@ frzRoot (ID名: "frz" + X_Y)
       - frzTopShadowX_Y (フリーズアローの先頭矢印の影部分)
       - frzTopX_Y (フリーズアローの先頭矢印)
     - frzBtmRootX_Y
-      - frzBtmShadowX_Y (フリーズアローの後矢印の影部分)　※座標影響を受けるid
-      - frzBtmX_Y (フリーズアローの後矢印)　※座標影響を受けるid
+      - frzBtmShadowX_Y (フリーズアローの後矢印の影部分)
+      - frzBtmX_Y (フリーズアローの後矢印)
 ```
 
 #### 🛠 修正事項
