@@ -112,6 +112,36 @@ frzRoot (ID名: "frz" + X_Y)
 
 - キリズマを利用している方はver2.3.0以降の「kstyle.js」を「js」フォルダに適用してください。
 
+### 4. addX / addY / addXY の関数仕様変更
+
+- div要素のtransform属性を管理する関数群について、引数の仕様が変わっています。
+- addX / addY / addXY 関数に存在する _overwrite 引数は、v45よりオブジェクト引数に変わっているため、注意が必要です。
+- また、addX / addY / addXY 関数についてはこれまで、最終的に`#id.style.top`に反映していましたが、  
+v45からは`#id.style.transform(translateX もしくは translateY)`に反映するようになっています。  
+通常時は問題ありませんが、回転等が掛かっているとtransform属性の適用順によっては、位置が変わることがあります。
+
+#### 🛠 修正事項
+
+1. addX / addY / addXY 関数で _overwrite引数を使用している場合は、オブジェクト引数表記に直してください。
+```javascript
+addX(`mainSprite`, `test`, 50, true);                 // addXの場合は4番目が_overwrite引数。これが廃止になっています（addXYは5番目）
+addX(`mainSprite`, `test`, 50, { overwrite: true });  // 上記の場合、このように直します
+```
+
+2. 位置がずれる場合は、オブジェクト引数のpriorityの値を小さくして回転前に座標を変更する方法にするか、  
+座標を回転考慮後の値に変更する必要があります。  
+座標変換する場合、座標変換用の関数として、rotateXYという関数を用意しています。
+
+```javascript
+// ずらす補正値がX=100で、その前に60度回転している場合
+const [x, y] = rotateXY(100, 0, 60);  // X方向に100, Y方向に0, 回転が60度
+// ⇒ x =50.000000000000014, y =86.60254037844386
+
+// 変換した値をaddX, addYに適用する
+addX(`mainSprite`, `testX`, x);
+addY(`mainSprite`, `testY`, y);
+```
+
 ## ⭐ v43 -> v44
 ReleasesのFiles Changedの項目を参照してください。
 
