@@ -26,7 +26,7 @@ g_transforms['mainSprite'] = new Map([
 |_id|string|*|オブジェクトラベルに設定されているid名|
 |_transformId|string|*|識別子。id別のtransformは、この単位で管理する。|
 |_transform|string|*|CSSのtransform形式で指定。複数ある場合は半角スペースを入れる。|
-|_priority|number||優先順設定。値が小さいほど前に配置する。既定は1000。同一の場合は挿入順になる。|
+|_priority|number||優先順設定。値が小さいほど前に配置する。既定は1000。<br>同一の場合は挿入順になる。|
 
 ### 返却値
 - なし (指定された_idに合致するオブジェクトのtransform属性を更新)
