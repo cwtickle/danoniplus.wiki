@@ -102,6 +102,15 @@ frzRoot (ID名: "frz" + X_Y)
 - また、`#id.style.transform`を使用することにより従来の`#id.style.top`では値取得ができないため、  
 代わりに`g_attrObj[arrowRoot or frzRoot の id名].y` より取得する必要があります。
 
+### 3. キリズマ用カスタムJSの変更
+
+- 2.の変更に伴い、キリズマ用のカスタムJSにも変更があります。
+- [Kirizma (CW Edition)](https://github.com/cwtickle/kirizma-cw)のver2.3.0以降を適用すれば対応可能です。
+
+#### 🛠 修正事項
+
+- キリズマを利用している方はver2.3.0以降の「kstyle.js」を「js」フォルダに適用してください。
+
 ## ⭐ v43 -> v44
 ReleasesのFiles Changedの項目を参照してください。
 
