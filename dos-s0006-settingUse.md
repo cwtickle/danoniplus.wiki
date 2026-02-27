@@ -13,6 +13,7 @@ Displayオプションの場合は、`(無効化の設定),(初期値)`の順に
 使い方は譜面ヘッダー：[settingUse](dos-h0035-settingUse)や[displayUse](dos-h0057-displayUse)をご確認ください。
 ```javascript
 g_presetObj.settingUse = {
+        speed: `true`,
 	motion: `true`,
 	scroll: `true`,
 	reverse: `true`,
@@ -29,7 +30,7 @@ g_presetObj.settingUse = {
 	score: `true`,
 	musicInfo: `false,ON`, // 複数指定の場合はこのようにカンマを入れて繋げる
 	filterLine: `true`,
-	speed: `true`,
+	velocity: `true`,
 	color: `true`,
 	lyrics: `true`,
 	background: `true`,
@@ -52,6 +53,7 @@ g_presetObj.settingUse = {
 
 |Version|変更内容|
 |----|----|
+|[v45.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.0.0)|・オプション有効化設定 (g_presetObj.settingUse)について<br>　speed, velocityを追加|
 |[v39.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v39.0.0)|・オプション有効化設定 (g_presetObj.settingUse)について<br>　PlayWindow, StepArea, FrzReturn, Shaking, Effect, Camoufrage, Swapping, JudgRange, AutoRetryの設定有無を追加|
 |[v37.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.5.0)|・オプション有効化設定 (g_presetObj.settingUse)について<br>　Reverseの設定有無を追加|
 |[v32.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.5.0)|・オプション有効化設定 (g_presetObj.settingUse)について<br>　Excessiveの設定有無を追加|
