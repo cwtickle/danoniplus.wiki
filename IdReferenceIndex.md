@@ -396,7 +396,7 @@
       - scmusicInfo
     - lnkfilterLine [[lbl.d_FilterLine](obj-v0015-g_lblNameObj#設定画面display画面)]
       - scfilterLine
-    - lnkvelocity [[lbl.d_Speed](obj-v0015-g_lblNameObj#設定画面display画面)]
+    - lnkvelocity [[lbl.d_Velocity](obj-v0015-g_lblNameObj#設定画面display画面)]
       - scvelocity
     - lnkvelocityR
     - lnkcolor [[lbl.d_Color](obj-v0015-g_lblNameObj#設定画面display画面)]
