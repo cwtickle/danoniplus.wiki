@@ -13,10 +13,11 @@
 - addTransform関数に引数「priority」を追加し、priorityの値によって挿入順を変更できるよう対応
 - delTransform, rotateXY関数を追加
 - 矢印・フリーズアローの移動について座標移動からtransformでの移動に変更
+- キー別の設定で移動ロック、初期位置リセット機能の実装
 
 ### 💡 Feature Updates
 
-- [**v45.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v45.1.0) / [**v45.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v45.0.0)
+- [v45.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.2.0) / [**v45.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v45.1.0) / [**v45.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v45.0.0)
 
 ### 📔 Documentation
 
@@ -25,6 +26,7 @@
 - 譜面ヘッダー仕様 ( [settingUse](./dos-h0035-settingUse) / [displayUse](./dos-h0057-displayUse) )
 - 共通設定ファイル仕様 ( [オプション有効化](./dos-s0006-settingUse) )
 - オブジェクト一覧 ( [addTransform](./fnc-c0047-addTransform) / [addXY](./fnc-c0048-addXY) )
+- [キー数仕様](./keys)
 
 ## ⭐ v44 ([Changelog](./Changelog-v44))
 
