@@ -41,6 +41,7 @@ settingUseという設定があるわけではなく、実際には各項目別�
 
 |譜面ヘッダー名|制御対象|値と概要|
 |----|----|----|
+|speedUse|Speed|`true`: Speedを有効化<br>`false`: Speedを無効化|
 |motionUse|Motion|`true`: Motionを有効化<br>`false`: Motionを無効化|
 |scrollUse|Scroll|`true`: Scrollを有効化<br>`false`: Scrollを無効化 (Reverseは無効化しない)|
 |reverseUse|Reverse|`true`: Reverseを有効化<br>`false`: Reverseを無効化|
@@ -76,6 +77,7 @@ settingUseという設定があるわけではなく、実際には各項目別�
 
 ```javascript
 g_presetObj.settingUse = {
+	speed: `true`,
 	motion: `true`,
 	scroll: `true`,
 	reverse: `true`,
@@ -100,6 +102,7 @@ g_presetObj.settingUse = {
 
 |Version|変更内容|
 |----|----|
+|[v45.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.0.0)|・Speedの利用有無設定を追加|
 |[v43.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v43.0.0)|・Excessiveについて、拡張設定を追加|
 |[v39.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v39.0.0)|・PlayWindow, StepArea, FrzReturn, Shaking, Effect, Camoufrage, Swapping, JudgRange, AutoRetryの利用有無設定を追加|
 |[v37.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.5.0)|・Reverseの利用有無設定を追加|
