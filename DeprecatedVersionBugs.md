@@ -15,17 +15,20 @@
 
 ## v41
 - getTransform関数の定義に誤りがあり、利用できない ⇒ ( [v44.5.5](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.5) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.4...v44.5.5) )
+- 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - g_presetObj.lblRenamesのページ名プロパティが未指定の場合に元の名前が表示される ⇒ ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
 - Displayオプションで右クリック操作時にundefinedが表示される ⇒ ( [v44.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.2.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1954) )
 
 ## v40
 - getTransform関数の定義に誤りがあり、利用できない ⇒ ( [v44.5.5](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.5) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.4...v44.5.5) )
+- 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - g_presetObj.lblRenamesのページ名プロパティが未指定の場合に元の名前が表示される ⇒ ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
 - Displayオプションで右クリック操作時にundefinedが表示される ⇒ ( [v44.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.2.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1954) )
 - ハイスコアデータのCopyResultでフリーズアロー数が取得できない ⇒ ( [v43.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v43.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1939) )
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 
 ## v38
+- 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - g_presetObj.lblRenamesのページ名プロパティが未指定の場合に元の名前が表示される ⇒ ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
 - Displayオプションで右クリック操作時にundefinedが表示される ⇒ ( [v44.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.2.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1954) )
 - ハイスコアデータのCopyResultでフリーズアロー数が取得できない ⇒ ( [v43.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v43.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1939) )
@@ -35,6 +38,7 @@
 - 譜面ファイル分割時にゲージ設定が想定通りにならない ⇒ ( [v42.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v42.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1898) )
 
 ## v37
+- 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - g_presetObj.lblRenamesのページ名プロパティが未指定の場合に元の名前が表示される ⇒ ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
 - Displayオプションで右クリック操作時にundefinedが表示される ⇒ ( [v44.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.2.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1954) )
 - ハイスコアデータのCopyResultでフリーズアロー数が取得できない ⇒ ( [v43.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v43.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1939) )
@@ -43,6 +47,7 @@
 - 個別色変化先に初期色が含まれていると、意図しないタイミングで色変化してしまう ⇒ ( [v42.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1902) )
 
 ## v36
+- 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - g_presetObj.lblRenamesのページ名プロパティが未指定の場合に元の名前が表示される ⇒ ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
 - Displayオプションで右クリック操作時にundefinedが表示される ⇒ ( [v44.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.2.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1954) )
 - ハイスコアデータのCopyResultでフリーズアロー数が取得できない ⇒ ( [v43.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v43.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1939) )
@@ -53,6 +58,7 @@
 - キーパターンが別キーモードで、デフォルトの曲中ショートカットが異なる場合に曲中ショートカットキーが変わらない ⇒ ( [v39.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v39.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1773) )
 
 ## v35
+- 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - g_presetObj.lblRenamesのページ名プロパティが未指定の場合に元の名前が表示される ⇒ ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
 - Displayオプションで右クリック操作時にundefinedが表示される ⇒ ( [v44.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.2.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1954) )
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
@@ -63,10 +69,12 @@
 - 加算するモーションフレーム数の計算方法に問題があり、Motionオプションによってはステップゾーン上の位置からずれることがある ⇒ ( [v38.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v38.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1734) )
 
 ## v34
+- 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - g_presetObj.lblRenamesのページ名プロパティが未指定の場合に元の名前が表示される ⇒ ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 
 ## v33
+- 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - g_presetObj.lblRenamesのページ名プロパティが未指定の場合に元の名前が表示される ⇒ ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - キーパターン違いで対象のキーアシストがいない場合、キーパターン変更時に止まることがある ⇒ ( [v39.8.2](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1786) )
@@ -81,6 +89,7 @@
 - ダミーフリーズアローヒット時に、開始矢印の塗りつぶし色が消えてしまう ⇒ ( [v37.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v37.0.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1680) )
 
 ## v32
+- 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - g_presetObj.lblRenamesのページ名プロパティが未指定の場合に元の名前が表示される ⇒ ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - キーパターン違いで対象のキーアシストがいない場合、キーパターン変更時に止まることがある ⇒ ( [v39.8.2](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1786) )
@@ -98,6 +107,7 @@
 - フリーズアローの終点と始点が近いとき、キーを押しても次のフリーズアローが反応しないことがある ⇒ ( [v35.4.3](https://github.com/cwtickle/danoniplus/releases/tag/v35.4.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1627) )
 
 ## v31
+- 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - g_presetObj.lblRenamesのページ名プロパティが未指定の場合に元の名前が表示される ⇒ ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - キーパターン違いで対象のキーアシストがいない場合、キーパターン変更時に止まることがある ⇒ ( [v39.8.2](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1786) )
@@ -114,6 +124,7 @@
 - HitPosition設定が機能していない ⇒ ( [v34.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v34.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1579) )
 
 ## v30
+- 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - g_presetObj.lblRenamesのページ名プロパティが未指定の場合に元の名前が表示される ⇒ ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - キーパターン違いで対象のキーアシストがいない場合、キーパターン変更時に止まることがある ⇒ ( [v39.8.2](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1786) )
@@ -132,6 +143,7 @@
 - フリーズアローの終点と次のフリーズアローの始点が近い場合に先のフリーズアローで枠内NG判定を出すと、後のフリーズアローが反応しなくなる場合がある ⇒ ( [v33.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1530) )
 
 ## v29
+- 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - g_presetObj.lblRenamesのページ名プロパティが未指定の場合に元の名前が表示される ⇒ ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - キーパターン違いで対象のキーアシストがいない場合、キーパターン変更時に止まることがある ⇒ ( [v39.8.2](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1786) )
@@ -140,6 +152,7 @@
 - 加算するモーションフレーム数の計算方法に問題があり、Motionオプションによってはステップゾーン上の位置からずれることがある ⇒ ( [v38.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v38.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1734) )
 
 ## v28
+- 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - g_presetObj.lblRenamesのページ名プロパティが未指定の場合に元の名前が表示される ⇒ ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - キーパターン違いで対象のキーアシストがいない場合、キーパターン変更時に止まることがある ⇒ ( [v39.8.2](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1786) )
@@ -153,6 +166,7 @@
 - 譜面リストで、上下キーを使って選択した譜面がキー数違いのときにキーコンフィグ画面へ移動すると画面が止まる ⇒ ( [v31.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.1), [v31.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.6.0) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1446), [Fix2](https://github.com/cwtickle/danoniplus/pull/1470) )
 
 ## v27
+- 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - g_presetObj.lblRenamesのページ名プロパティが未指定の場合に元の名前が表示される ⇒ ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - キーパターン違いで対象のキーアシストがいない場合、キーパターン変更時に止まることがある ⇒ ( [v39.8.2](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1786) )
@@ -167,6 +181,7 @@
 - カスタムキー定義におけるdivXが未定義のとき、ステップゾーンが横に並ばない ⇒ ( [v30.2.3](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1414) )
 
 ## v26
+- 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - g_presetObj.lblRenamesのページ名プロパティが未指定の場合に元の名前が表示される ⇒ ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - キーパターン違いで対象のキーアシストがいない場合、キーパターン変更時に止まることがある ⇒ ( [v39.8.2](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1786) )
@@ -183,6 +198,7 @@
 - Motionオプションを使用し、フリーズアローについてタイミングをずらして押したとき、そのズレの中にストップが含まれていると、処理が止まる可能性がある ⇒ ( [v29.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1366) )
 
 ## v25
+- 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - g_presetObj.lblRenamesのページ名プロパティが未指定の場合に元の名前が表示される ⇒ ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - キーパターン違いで対象のキーアシストがいない場合、キーパターン変更時に止まることがある ⇒ ( [v39.8.2](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1786) )
@@ -201,6 +217,7 @@
 - フリーズアローを強制削除した場合の判定関数の引数が判定対象の差分フレーム数になっていない ⇒ ( [v28.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1343) )
 
 ## v24
+- 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - g_presetObj.lblRenamesのページ名プロパティが未指定の場合に元の名前が表示される ⇒ ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - キーパターン違いで対象のキーアシストがいない場合、キーパターン変更時に止まることがある ⇒ ( [v39.8.2](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1786) )
@@ -210,6 +227,7 @@
 - Chrome系のブラウザで右シフトキーを使ったショートカットが動作しない ⇒ ( [v34.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v34.5.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1593) )
 
 ## v23
+- 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - g_presetObj.lblRenamesのページ名プロパティが未指定の場合に元の名前が表示される ⇒ ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - キーパターン違いで対象のキーアシストがいない場合、キーパターン変更時に止まることがある ⇒ ( [v39.8.2](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1786) )
@@ -226,6 +244,7 @@
 - 重複するID名があり、デザインをカスタムjs側から変更することができない場合がある ⇒ ( [v27.8.1](https://github.com/cwtickle/danoniplus/releases/tag/v27.8.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1300) )
 
 ## v22
+- 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - g_presetObj.lblRenamesのページ名プロパティが未指定の場合に元の名前が表示される ⇒ ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - キーパターン違いで対象のキーアシストがいない場合、キーパターン変更時に止まることがある ⇒ ( [v39.8.2](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1786) )
@@ -241,6 +260,7 @@
 - 9Akeyでキーパターン移動中に9Bkeyを通過すると9Akey(Pattern: 1)の配色がおかしくなる ⇒ ( [v24.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v24.5.1) ) ※実装方法が異なるため、同様の修正が困難
 
 ## v21
+- 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - g_presetObj.lblRenamesのページ名プロパティが未指定の場合に元の名前が表示される ⇒ ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - キーパターン違いで対象のキーアシストがいない場合、キーパターン変更時に止まることがある ⇒ ( [v39.8.2](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1786) )
@@ -255,6 +275,7 @@
 - 重複するID名があり、デザインをカスタムjs側から変更することができない場合がある ⇒ ( [v27.8.1](https://github.com/cwtickle/danoniplus/releases/tag/v27.8.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1300) )
 
 ## v20
+- 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - g_presetObj.lblRenamesのページ名プロパティが未指定の場合に元の名前が表示される ⇒ ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - キーパターン違いで対象のキーアシストがいない場合、キーパターン変更時に止まることがある ⇒ ( [v39.8.2](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1786) )
@@ -277,6 +298,7 @@
 - 遅めにフリーズアローを押し始めると、終端の直後に次のフリーズアローが存在する場合にのみ、最後まで押し切ってもイクナイ判定となってしまう ⇒ ( [v23.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1110) )
 
 ## v19
+- 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - キーパターン違いで対象のキーアシストがいない場合、キーパターン変更時に止まることがある ⇒ ( [v39.8.2](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1786) )
 - キーパターンが別キーモードで、デフォルトの曲中ショートカットが異なる場合に曲中ショートカットキーが変わらない ⇒ ( [v39.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v39.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1773) )
@@ -289,6 +311,7 @@
 - フリーズアローを強制削除した場合の判定関数の引数が判定対象の差分フレーム数になっていない ⇒ ( [v28.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1343) )
 
 ## v18
+- 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - キーパターン違いで対象のキーアシストがいない場合、キーパターン変更時に止まることがある ⇒ ( [v39.8.2](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1786) )
 - キーパターンが別キーモードで、デフォルトの曲中ショートカットが異なる場合に曲中ショートカットキーが変わらない ⇒ ( [v39.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v39.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1773) )
@@ -310,6 +333,7 @@
 - 空の矢印データを含む譜面にS-Randomをかけるとフルコン演出が早まって表示される ⇒ ( [v21.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1044) )
 
 ## v17
+- 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - キーパターン違いで対象のキーアシストがいない場合、キーパターン変更時に止まることがある ⇒ ( [v39.8.2](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1786) )
 - キーパターンが別キーモードで、デフォルトの曲中ショートカットが異なる場合に曲中ショートカットキーが変わらない ⇒ ( [v39.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v39.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1773) )
@@ -331,6 +355,7 @@
 - 空の矢印データを含む譜面にS-Randomをかけるとフルコン演出が早まって表示される ⇒ ( [v21.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1044) )
 
 ## v16
+- 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - キーパターン違いで対象のキーアシストがいない場合、キーパターン変更時に止まることがある ⇒ ( [v39.8.2](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1786) )
 - キーパターンが別キーモードで、デフォルトの曲中ショートカットが異なる場合に曲中ショートカットキーが変わらない ⇒ ( [v39.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v39.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1773) )
@@ -352,6 +377,7 @@
 - 空の矢印データを含む譜面にS-Randomをかけるとフルコン演出が早まって表示される ⇒ ( [v21.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1044) )
 
 ## v15
+- 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - キーパターン違いで対象のキーアシストがいない場合、キーパターン変更時に止まることがある ⇒ ( [v39.8.2](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1786) )
 - キーパターンが別キーモードで、デフォルトの曲中ショートカットが異なる場合に曲中ショートカットキーが変わらない ⇒ ( [v39.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v39.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1773) )
@@ -380,6 +406,7 @@ ColorTypeの挙動により、Display:Colorの切り替えができてしまう 
 speed_changeが優先されてしまう ⇒ ( [v18.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.1.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/884) )
 
 ## v14
+- 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - キーパターンが別キーモードで、デフォルトの曲中ショートカットが異なる場合に曲中ショートカットキーが変わらない ⇒ ( [v39.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v39.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1773) )
 - フリーズアロー移動中のフリーズアロー長の計算誤り、フリーズアローの末尾付近に矢印がいる場合の判定不具合 ⇒ ( [v38.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v38.3.1), [Fix](https://github.com/cwtickle/danoniplus/pull/1744) )
@@ -398,6 +425,7 @@ speed_changeが優先されてしまう ⇒ ( [v18.1.0](https://github.com/cwtic
 - 遅めにフリーズアローを押し始めると、終端の直後に次のフリーズアローが存在する場合にのみ、最後まで押し切ってもイクナイ判定となってしまう ⇒ ( [v23.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1110) )
 
 ## v13
+- 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - キーパターンが別キーモードで、デフォルトの曲中ショートカットが異なる場合に曲中ショートカットキーが変わらない ⇒ ( [v39.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v39.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1773) )
 - フリーズアロー移動中のフリーズアロー長の計算誤り、フリーズアローの末尾付近に矢印がいる場合の判定不具合 ⇒ ( [v38.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v38.3.1), [Fix](https://github.com/cwtickle/danoniplus/pull/1744) )
@@ -428,6 +456,7 @@ speed_changeが優先されてしまう ⇒ ( [v18.1.0](https://github.com/cwtic
 - リトライ時に稀に早回しになる ⇒ ( [v16.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v16.2.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/810) )
 
 ## v12
+- 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - キーパターンが別キーモードで、デフォルトの曲中ショートカットが異なる場合に曲中ショートカットキーが変わらない ⇒ ( [v39.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v39.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1773) )
 - フリーズアロー移動中のフリーズアロー長の計算誤り、フリーズアローの末尾付近に矢印がいる場合の判定不具合 ⇒ ( [v38.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v38.3.1), [Fix](https://github.com/cwtickle/danoniplus/pull/1744) )
@@ -463,6 +492,7 @@ speed_changeが優先されてしまう ⇒ ( [v18.1.0](https://github.com/cwtic
 - 特殊キーの後に通常キーの譜面があると譜面選択ができなくなる ⇒ ( [v15.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/729) )
 
 ## v11
+- 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - キーパターンが別キーモードで、デフォルトの曲中ショートカットが異なる場合に曲中ショートカットキーが変わらない ⇒ ( [v39.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v39.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1773) )
 - フリーズアロー移動中のフリーズアロー長の計算誤り、フリーズアローの末尾付近に矢印がいる場合の判定不具合 ⇒ ( [v38.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v38.3.1), [Fix](https://github.com/cwtickle/danoniplus/pull/1744) )
