@@ -82,11 +82,11 @@ frzRoot
 #### 変更後
 ```
 arrowRoot (ID名: "arrow" + X_Y)
-  - **arrowSubRoot** (アニメーション制御用, ID名: "sub" + "arrow" + X_Y)
+  - arrowSubRoot (アニメーション制御用, ID名: "sub" + "arrow" + X_Y)
     - arrShadow (矢印の影部分)
 
 frzRoot (ID名: "frz" + X_Y)
-  - **frzSubRoot** (アニメーション制御用, ID名: "sub" + "frz" + X_Y)
+  - frzSubRoot (アニメーション制御用, ID名: "sub" + "frz" + X_Y)
     - frzBarX_Y (フリーズアローバー)
     - frzTopRootX_Y
       - frzTopShadowX_Y (フリーズアローの先頭矢印の影部分)
