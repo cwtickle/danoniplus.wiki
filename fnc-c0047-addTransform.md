@@ -26,6 +26,7 @@ g_transforms['mainSprite'] = new Map([
 |_id|string|*|オブジェクトラベルに設定されているid名|
 |_transformId|string|*|識別子。id別のtransformは、この単位で管理する。|
 |_transform|string|*|CSSのtransform形式で指定。複数ある場合は半角スペースを入れる。|
+|_priority|number||優先順設定。値が小さいほど前に配置する。既定は1000。同一の場合は挿入順になる。|
 
 ### 返却値
 - なし (指定された_idに合致するオブジェクトのtransform属性を更新)
@@ -52,18 +53,32 @@ addTransform(`mainSprite`, `frzReturn`, `rotate(15deg)`);
 
 - データ管理上は対象ID＋transition IDで一意。
 他に影響しないようにするのであれば被らない名前にする必要がある。
-- ただし、transitionを更新していくような場合は同じtransition IDを使い回すこともある。
+- ただし、transitionを更新していくような場合は同じtransition IDを使い回す。
 
-|対象ID|transition ID|用途|
-|----|----|----|
-|keyconSprite|root|キーコンフィグ画面で表示される矢印群のスケール|
-|mainSprite|root|プレイ画面（ステップゾーン、矢印等）の初期スケール|
-|mainSprite|playWindow|PlayWindow設定時に適用するTransition|
-|mainSprite|frzReturn|FrzReturn設定時に適用するTransition|
-|mainSprite*N*|mainSprite*N*|階層別の初期Transition|
-|mainSprite*N*|stepArea|StepArea設定時に適用するTransition|
-|mainSprite*N*|scrollch|階層変更時に適用するTransition|
-
+|対象ID|transition ID|優先度|用途|
+|----|----|----|----|
+|keyconSprite|root||キーコンフィグ画面で表示される矢印群のスケール|
+|backSprite*N*|root|10|階層別の初期Transition|
+|mainSprite|main|0|プレイ画面（ステップ、矢印関係）の初期位置|
+|mainSprite|playWindow|100|PlayWindow設定時に適用するTransition|
+|mainSprite|frzReturn|120|FrzReturn設定時に適用するTransition|
+|mainSprite|ShakingX|130|Shaking設定時に適用するTransition(X座標)|
+|mainSprite|ShakingY|130|Shaking設定時に適用するTransition(Y座標)|
+|mainSprite|root|200|プレイ画面（ステップ、矢印関係）の初期スケール|
+|mainSprite*N*|mainSprite*N*|10|階層別の初期Transition|
+|mainSprite*N*|scrollch|10|階層変更時に適用するTransition|
+|mainSprite*N*|stepArea|110|StepArea設定時に適用するTransition|
+|*arrowNameN*_*Cnt*|root|1000 (Default)|矢印の初期位置(Y座標)|
+|*frzNameN*_*Cnt*|root|1000 (Default)|矢印の初期位置(Y座標)|
+|filterBar*N*|appearance|10|Appearanceフィルターバーの位置|
+|filterView|appearance|10|Appearanceフィルターバーのパーセント表示|
+|infoSprite|main|0|プレイ画面（ライフゲージ、スコア）の初期位置|
+|infoSprite|ShakingX|130|Shaking設定時に適用するTransition(X座標)|
+|infoSprite|ShakingY|130|Shaking設定時に適用するTransition(Y座標)|
+|judgeSprite|main|0|プレイ画面（判定表示）の初期位置|
+|judgeSprite|ShakingX|130|Shaking設定時に適用するTransition(X座標)|
+|judgeSprite|ShakingY|130|Shaking設定時に適用するTransition(Y座標)|
+|maskSprite*N*|root|10|階層別の初期Transition|
 
 # addTempTransform
 ### 概要
@@ -82,4 +97,5 @@ addTransform(`mainSprite`, `frzReturn`, `rotate(15deg)`);
 
 |Version|変更内容|
 |----|----|
+|[v45.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.0.0)|・addTransformの引数に _priority を追加|
 |[v39.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v39.1.0)|・初期実装|
