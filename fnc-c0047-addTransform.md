@@ -73,8 +73,8 @@ addTransform(`mainSprite`, `frzReturn`, `rotate(15deg)`);
 |filterBar*N*|appearance|10|Appearanceフィルターバーの位置|
 |filterView|appearance|10|Appearanceフィルターバーのパーセント表示|
 |infoSprite|main|0|プレイ画面（ライフゲージ、スコア）の初期位置|
-|infoSprite|ShakingX|130|Shaking設定時に適用するTransition(X座標)|
-|infoSprite|ShakingY|130|Shaking設定時に適用するTransition(Y座標)|
+|infoSprite|shakingX|130|Shaking設定時に適用するTransition(X座標)|
+|infoSprite|shakingY|130|Shaking設定時に適用するTransition(Y座標)|
 |judgeSprite|main|0|プレイ画面（判定表示）の初期位置|
 |judgeSprite|ShakingX|130|Shaking設定時に適用するTransition(X座標)|
 |judgeSprite|ShakingY|130|Shaking設定時に適用するTransition(Y座標)|
