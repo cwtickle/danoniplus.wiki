@@ -3,7 +3,7 @@
 | [< 実行時エラー一覧](./ErrorList) || **ID一覧** | [オブジェクト一覧 >](./ObjectReferenceIndex) |
 
 # IDリファレンス
-- Base Version: [**v44.5.2**](./Changelog-v44#4452-2026-02-23)  
+- Base Version: [**v45.1.0**](./Changelog-latest#4510-2026-02-26)  
 
 ## タイトル画面（通常モード）
 <img src="./wiki/id01_title.png" width="100%">
@@ -396,8 +396,9 @@
       - scmusicInfo
     - lnkfilterLine [[lbl.d_FilterLine](obj-v0015-g_lblNameObj#設定画面display画面)]
       - scfilterLine
-    - lnkspeed [[lbl.d_Speed](obj-v0015-g_lblNameObj#設定画面display画面)]
-      - scspeed
+    - lnkvelocity [[lbl.d_Speed](obj-v0015-g_lblNameObj#設定画面display画面)]
+      - scvelocity
+    - lnkvelocityR
     - lnkcolor [[lbl.d_Color](obj-v0015-g_lblNameObj#設定画面display画面)]
       - sccolor
     - lnklyrics [[lbl.d_Lyrics](obj-v0015-g_lblNameObj#設定画面display画面)]
@@ -603,16 +604,18 @@
       - stepBar - Flat時のステップゾーンの代わり
     - arrowSprite*N*
       - *arrowNameN*_*Cnt* - 矢印本体
-        - *arrowName*Shadow*N*_*Cnt*
-        - *arrowName*Top*N*_*Cnt*
+        - sub*arrowNameN*_*Cnt*
+          - *arrowName*Shadow*N*_*Cnt*
+          - *arrowName*Top*N*_*Cnt*
       - *frzNameN*_*Cnt* - フリーズアロー本体
-        - *frzName*Bar*N*_*Cnt*
-        - *frzName*TopRoot*N*_*Cnt*
-          - *frzName*TopShadow*N*_*Cnt*
-          - *frzName*Top*N*_*Cnt*
-        - *frzName*BtmRoot*N*_*Cnt*
-          - *frzName*BtmShadow*N*_*Cnt*
-          - *frzName*Btm*N*_*Cnt*
+        - sub*frzNameN*_*Cnt*
+          - *frzName*Bar*N*_*Cnt*
+          - *frzName*TopRoot*N*_*Cnt*
+            - *frzName*TopShadow*N*_*Cnt*
+            - *frzName*Top*N*_*Cnt*
+          - *frzName*BtmRoot*N*_*Cnt*
+            - *frzName*BtmShadow*N*_*Cnt*
+            - *frzName*Btm*N*_*Cnt*
     - frzHitSprite*N*
       - frzHit*N* - フリーズアローヒット部分
         - frzHitShadow*N*
@@ -696,7 +699,7 @@
   - scCopy
 - btnTweet [[lbl.b_tweet](obj-v0015-g_lblNameObj#画面移動系ボタン)] - Twitterへリザルトデータを転送するボタン
   - scTweet
-- btnGitter [[lbl.b_gitter](obj-v0015-g_lblNameObj#画面移動系ボタン)] - Gitter（得点報告用）へのリンクボタン　※ver18.8.0より
+- btnGitter [[lbl.b_gitter](obj-v0015-g_lblNameObj#画面移動系ボタン)] - Discord（得点報告用）へのリンクボタン　※ver18.8.0より
   - scGitter
 - btnRetry [[lbl.b_retry](obj-v0015-g_lblNameObj#画面移動系ボタン)] - リトライボタン
   - scRetry
