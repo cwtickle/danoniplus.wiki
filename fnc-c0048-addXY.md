@@ -114,6 +114,6 @@ addY(`mainSprite`, `addOption2`, 30, { overwrite: true });
 
 |Version|変更内容|
 |----|----|
-|[v45.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.0.0)|・overwrite属性をオブジェクト引数へ移動、更新先をtransform属性に変更|
+|[v45.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.0.0)|・overwrite引数をオブジェクト引数へ移動、更新先をtransform属性に変更|
 |[v39.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v39.4.0)|・初期実装 (addX, addY, delX, delY)|
 |[v39.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v39.3.0)|・初期実装 (addXY, delXY)|
