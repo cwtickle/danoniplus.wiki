@@ -18,6 +18,8 @@ pos<b>11</b>_<b>0</b>
 |----|----|----|
 |keyNameX|キー数の名前|キー数の名前。未指定時はXになる。|
 |minWidthX|最小横幅|該当キーが確保する最小の横幅をピクセル単位で指定。デフォルトは600px。|
+|movLockX|移動制御|該当キーが速度設定等に応じたスクロールを**しない**かどうかを指定。デフォルトは`false`（する）。|
+|initManualX|初期位置制御|該当キーがステップゾーン位置に応じた初期位置に合わせた位置指定を**しない**かどうかを指定。デフォルトは`false`（する）。<br>movLockXが`true`でないと機能しません。|
 |keyCtrlX_Y|キーコンフィグ|各ステップに対応するキー名を指定。多次元配列で表現する。同じステップに対して複数のキーを割り当てることも可能。|
 |charaX_Y|読込変数の接頭辞|left_data, down_dataなどの _dataより前の文字列を表す。|
 |colorX_Y|矢印色の割り当て|譜面データ内「setColor」で記載のカラーコードを割り振る。<br>通常0～4が利用可能で、それぞれ「setColor」を配列にした場合の番号に対応した色が初期色として割り当てられる。|
@@ -97,7 +99,7 @@ pos<b>11</b>_<b>0</b>
 - キー名とキー単位名の順に指定します。間はカンマで区切ります。(ver37.6.0以降)
 - キー単位名は省略も可能です。
 
-### minWidthX
+### minWidthX, movLockX, initManualX
 - 区切り文字無し。具体的な値をそのまま指定します。
 
 ### appendX
@@ -396,6 +398,7 @@ W,E,D3/D4,R,Space,U,I,D8/D9,O,S,D,F,V,B,N,J,K,L|
 
 |Version|変更内容|
 |----|----|
+|[v45.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.2.0)|・movLockX, initManualXを追加|
 |[v39.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v39.1.0)|・レーンごとの階層グループ指定(layerGroupX), 階層別のCSS Transition設定(layerTransX)を追加<br>※不具合の関係で使用できるのは v42.2.4/v41.4.5/v40.7.4/v39.8.5 以降|
 |[v37.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.6.0)|・keyNameXでキー単位名を指定できる機能を追加|
 |[v35.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v35.4.0)|・ステップゾーンを強制Flat化する設定(flatModeX)を追加<br>・charaXの略記拡張設定仕様を一部変更|
