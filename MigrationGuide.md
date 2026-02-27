@@ -19,6 +19,7 @@ ReleasesのFiles Changedの項目を参照してください。
 |----|----|----|
 |lnkspeed|lnkvelocity|Display設定内のVelocity設定ボタン|
 |lnkspeedR|lnkvelocityR|Display設定内のVelocity拡張設定ボタン|
+|scspeed|scvelocity|Display設定内のVelocityのショートカット表示|
 
 #### g_lblNameObj
 
