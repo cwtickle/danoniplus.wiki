@@ -112,7 +112,16 @@ frzRoot (ID名: "frz" + X_Y)
 
 - キリズマを利用している方はver2.3.0以降の「kstyle.js」を「js」フォルダに適用してください。
 
-### 4. addX / addY / addXY の関数仕様変更
+### 4. Punching◇Panels用カスタムJSの変更
+
+- 2.の変更に伴い、Punching◇Panels（パンパネ）用のカスタムJSにも変更があります。
+- [Punching◇Panels](https://github.com/cwtickle/punching-panels)のver1.6.0以降を適用すれば対応可能です。
+
+#### 🛠 修正事項
+
+- Punching◇Panels（パンパネ）を利用している方はver1.6.0以降の「pstyle.js」を「js」フォルダに適用してください。
+
+### 5. addX / addY / addXY の関数仕様変更
 
 - div要素のtransform属性を管理する関数群について、引数の仕様が変わっています。
 - addX / addY / addXY 関数に存在する _overwrite 引数は、v45よりオブジェクト引数に変わっているため、注意が必要です。
