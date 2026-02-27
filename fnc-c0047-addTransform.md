@@ -62,8 +62,8 @@ addTransform(`mainSprite`, `frzReturn`, `rotate(15deg)`);
 |mainSprite|main|0|プレイ画面（ステップ、矢印関係）の初期位置|
 |mainSprite|playWindow|100|PlayWindow設定時に適用するTransition|
 |mainSprite|frzReturn|120|FrzReturn設定時に適用するTransition|
-|mainSprite|ShakingX|130|Shaking設定時に適用するTransition(X座標)|
-|mainSprite|ShakingY|130|Shaking設定時に適用するTransition(Y座標)|
+|mainSprite|shakingX|130|Shaking設定時に適用するTransition(X座標)|
+|mainSprite|shakingY|130|Shaking設定時に適用するTransition(Y座標)|
 |mainSprite|root|200|プレイ画面（ステップ、矢印関係）の初期スケール|
 |mainSprite*N*|mainSprite*N*|10|階層別の初期Transition|
 |mainSprite*N*|scrollch|10|階層変更時に適用するTransition|
@@ -76,8 +76,8 @@ addTransform(`mainSprite`, `frzReturn`, `rotate(15deg)`);
 |infoSprite|shakingX|130|Shaking設定時に適用するTransition(X座標)|
 |infoSprite|shakingY|130|Shaking設定時に適用するTransition(Y座標)|
 |judgeSprite|main|0|プレイ画面（判定表示）の初期位置|
-|judgeSprite|ShakingX|130|Shaking設定時に適用するTransition(X座標)|
-|judgeSprite|ShakingY|130|Shaking設定時に適用するTransition(Y座標)|
+|judgeSprite|shakingX|130|Shaking設定時に適用するTransition(X座標)|
+|judgeSprite|shakingY|130|Shaking設定時に適用するTransition(Y座標)|
 |maskSprite*N*|root|10|階層別の初期Transition|
 
 # addTempTransform
