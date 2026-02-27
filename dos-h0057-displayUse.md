@@ -4,7 +4,7 @@
 
 | [<- settingUse](dos-h0035-settingUse) | **displayUse** | [displayChainOFF ->](dos-h0064-displayChainOFF) |
 
-## displayUse<br>(stepZone, judgment, fastSlow, lifeGauge, score, musicInfo, filterLine, speed, color, lyrics, background, arrowEffect, special)
+## displayUse<br>(stepZone, judgment, fastSlow, lifeGauge, score, musicInfo, filterLine, velocity, color, lyrics, background, arrowEffect, special)
 - Display項目の利用有無, 初期値設定
 - 共通設定 ⇒ [g_presetObj.settingUse](dos-s0006-settingUse#オプション有効化設定-g_presetobjsettinguse)
 
@@ -17,7 +17,7 @@
 |scoreUse=false|
 |musicInfoUse=false,ON| <- ボタン無効, 初期値ON
 |filterLineUse=false|
-|speedUse=false|
+|velocityUse=false|
 |colorUse=false|
 |lyricsUse=false|
 |backgroundUse=false|
@@ -57,7 +57,7 @@ g_presetObj.settingUse = {
 	score: `true`,
 	musicInfo: `false,ON`, // 複数指定の場合はこのようにカンマを入れて繋げる
 	filterLine: `true`,
-	speed: `true`,
+	velocity: `true`,
 	color: `true`,
 	lyrics: `true`,
 	background: `true`,
@@ -81,6 +81,7 @@ g_presetObj.settingUse = {
 
 |Version|変更内容|
 |----|----|
+|[v45.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.0.0)|・名称重複のため、speedUseをvelocityUseに変更|
 |[v14.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v14.0.2)|・displayUseの2要素目（ボタンの初期値設定）を追加|
 |[v13.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v13.5.0)|・Display:FilterLine追加に伴う項目追加|
 |[v13.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v13.4.0)|・Display:Judgmentの種別細分化に伴う項目追加|
