@@ -15,25 +15,30 @@
 |_typeId|string|*|識別子。id別のX, Y座標差分は、この単位で管理する。|
 |_x|number|*|X座標差分|
 |_y|number|*|Y座標差分|
-|_overwrite|boolean||上書きフラグ。デフォルトは`false`(座標設定を上書きしない)|
+
+### オブジェクト引数
+
+|overwrite|boolean||上書きフラグ。デフォルトは`false`(座標設定を上書きしない)|
+|priority|number||優先順設定。値が小さいほど前に配置する。既定は1000。<br>同一の場合は挿入順になる。|
 
 ### 返却値
-- なし (指定された_idに合致するオブジェクトのtop, left属性を更新)
+- なし (指定された_idに合致するオブジェクトのtransform属性(translateX, translateY)を更新)  
+※ ver44以前は、オブジェクトのtop, left属性ヘ反映
 
 ### 使用例
 
 ```javascript
 addXY(`mainSprite0`, `test`, 0, 15);
-// mainSprite0 の left = 0px, top = 15px
+// mainSprite0 の translateX = 0px, translateY = 15px
 
 addXY(`mainSprite0`, `test`, 0, 30);
-// mainSprite0 の left = 0px, top = 30px
+// mainSprite0 の translateX = 0px, translateY = 30px
 
 addXY(`mainSprite0`, `test2`, 0, 20);
-// mainSprite0 の left = 0px, top = 50px (30px + 20px)
+// mainSprite0 の translateX = 0px, translateY = 50px (30px + 20px)
 
-addXY(`mainSprite0`, `test3`, 10, 0, true);
-// mainSprite0 の left = 10px, top = 0px　※上書きフラグがついているためリセット
+addXY(`mainSprite0`, `test3`, 10, 0, { overwrite: true });
+// mainSprite0 の translateX = 10px, translateY = 0px　※上書きフラグがついているためリセット
 ```
 
 # addX / addY
@@ -48,25 +53,29 @@ addXY(`mainSprite0`, `test3`, 10, 0, true);
 |_id|string|*|オブジェクトラベルに設定されているid名|
 |_typeId|string|*|識別子。id別のX, Y座標差分は、この単位で管理する。|
 |_x (_y)|number|*|X座標 (Y座標)差分|
-|_overwrite|boolean||上書きフラグ。デフォルトは`false`(座標設定を上書きしない)|
+
+### オブジェクト引数
+
+|overwrite|boolean||上書きフラグ。デフォルトは`false`(座標設定を上書きしない)|
+|priority|number||優先順設定。値が小さいほど前に配置する。既定は1000。<br>同一の場合は挿入順になる。|
 
 ### 返却値
-- なし (指定された_idに合致するオブジェクトのtopもしくはleft属性を更新)
+- なし (指定された_idに合致するオブジェクトのtranslateXもしくはtranslateY属性を更新)
 
 ### 使用例
 
 ```javascript
 addX(`mainSprite`, `addOption`, 30);
-// mainSprite の left = 30px
+// mainSprite の translateX = 30px
 
 addY(`mainSprite`, `addOption`, 70);
-// mainSprite の top = 70px
+// mainSprite の translateY = 70px
 
 addY(`mainSprite`, `addOption2`, 30);
-// mainSprite の top = 100px (70px + 30px)
+// mainSprite の translateY = 100px (70px + 30px)
 
-addY(`mainSprite`, `addOption2`, 30, true);
-// mainSprite の top = 30px ※上書きフラグがついているためリセット
+addY(`mainSprite`, `addOption2`, 30, { overwrite: true });
+// mainSprite の translateY = 30px ※上書きフラグがついているためリセット
 ```
 
 # delXY
@@ -83,7 +92,7 @@ addY(`mainSprite`, `addOption2`, 30, true);
 |_typeId|string|*|識別子。id別のX, Y座標差分は、この単位で管理する。|
 
 ### 返却値
-- なし (指定された_idに合致するオブジェクトのtop, left属性を更新)
+- なし (指定された_idに合致するオブジェクトのtranslateX, translateY属性を更新)
 
 # delX / delY
 ### 概要
@@ -98,12 +107,13 @@ addY(`mainSprite`, `addOption2`, 30, true);
 |_typeId|string|*|識別子。id別のX, Y座標差分は、この単位で管理する。|
 
 ### 返却値
-- なし (指定された_idに合致するオブジェクトのtopもしくはleft属性を更新)
+- なし (指定された_idに合致するオブジェクトのtranslateXもしくはtranslateY属性を更新)
 
 
 ## 更新履歴
 
 |Version|変更内容|
 |----|----|
+|[v45.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.0.0)|・overwrite属性をオブジェクト引数へ移動、更新先をtransform属性に変更|
 |[v39.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v39.4.0)|・初期実装 (addX, addY, delX, delY)|
 |[v39.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v39.3.0)|・初期実装 (addXY, delXY)|
