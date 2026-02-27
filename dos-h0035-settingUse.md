@@ -10,6 +10,7 @@
 
 ### 使い方
 ```
+|speedUse=false| ※v45.0.0以降で利用可
 |motionUse=false|
 |scrollUse=false|
 |reverseUse=false|
