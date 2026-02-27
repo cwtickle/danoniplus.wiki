@@ -93,9 +93,23 @@ addTransform(`mainSprite`, `frzReturn`, `rotate(15deg)`);
 |_id|string|*|オブジェクトラベルに設定されているid名|
 |_transform|string|*|CSSのtransform形式で指定。複数ある場合は半角スペースを入れる。|
 
+# delTransform
+### 概要
+
+- idに適用されているtransformから、対象のtransformIdに合致したtransform要素だけを削除する関数。
+- データは g_transforms[_id] にtransformId別で管理されているため、削除した要素を除いた状態でtransform属性を組み直します。
+
+### 引数（括弧内はデフォルト値）
+
+|引数|型|必須|指定内容|
+|----|----|----|----|
+|_id|string|*|オブジェクトラベルに設定されているid名|
+|_transformId|string|*|string|*|識別子|
+
+
 ## 更新履歴
 
 |Version|変更内容|
 |----|----|
-|[v45.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.0.0)|・addTransformの引数に _priority を追加|
+|[v45.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.0.0)|・addTransformの引数に _priority を追加<br>・delTransformを実装|
 |[v39.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v39.1.0)|・初期実装|
