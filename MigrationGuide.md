@@ -161,7 +161,26 @@ addX(`mainSprite`, `testX`, x);
 addY(`mainSprite`, `testY`, y);
 ```
 
-### 6. 「classic」「classic-thin」「note」のノーツスキンデフォルト化
+### 6. 矢印・フリーズアローモーションを使っている場合の注意点
+
+- 2.の階層変更に伴い、矢印・フリーズアローモーションはarrowRoot/frzRootではなく  
+一層下のarrowSubRoot/frzSubRootに変わっています。
+- arrowRoot/frzRootの座標を維持しながら、arrowSubRoot/frzSubRoot内でモーションを行う形になるため  
+矢印・フリーズアローモーション内のアニメーションでtranslateX/translateYを行うと、想定からずれることになります。
+- 上位のarrowRoot/frzRootの座標をリセットする場合、現状はキー別の設定になりますが2.で定義されている movLockX と initManualX を利用することで簡易的な回避が可能です。
+
+#### 🛠 修正事項
+
+- 該当する作品がある場合、譜面設定に以下を追加します。
+- ver45.2.1時点では、キー別の設定しか存在しないため下記の方法となりますが、今後譜面別の設定が追加となる場合までの暫定策となります。
+
+```
+|keyExtraList=7|  // 対象の譜面のキーを指定（この例では7key）
+|movLock7=true|
+|initManual7=true|
+```
+
+### 7. 「classic」「classic-thin」「note」のノーツスキンデフォルト化
 
 - 共通設定ファイル（danoni_setting.js）をそのまま使う分には問題ありませんが、v45からの共通設定ファイルテンプレートより、「classic」「classic-thin」「note」がデフォルトで読込するようになりました。
 
