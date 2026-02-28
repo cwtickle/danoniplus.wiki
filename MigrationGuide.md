@@ -161,6 +161,14 @@ addX(`mainSprite`, `testX`, x);
 addY(`mainSprite`, `testY`, y);
 ```
 
+### 6. 「classic」「classic-thin」「note」のノーツスキンデフォルト化
+
+- 共通設定ファイル（danoni_setting.js）をそのまま使う分には問題ありませんが、v45からの共通設定ファイルテンプレートより、「classic」「classic-thin」「note」がデフォルトで読込するようになりました。
+
+#### 🛠 修正事項
+
+- テンプレートを利用する場合は、「img」フォルダを他のフォルダと同じように丸ごとアップロードすれば問題ありません。何らか問題があって、外したい場合は`g_presetObj.imageSets`から変更が可能です。
+
 ## ⭐ v43 -> v44
 ReleasesのFiles Changedの項目を参照してください。
 
