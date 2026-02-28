@@ -4,14 +4,14 @@
 [^ Back to Update Info](./UpdateInfo#-v43-changelog)
 
 [**<- v44**](./Changelog-v44) | **v43** | [**v42 ->**](./Changelog-v42)  
-(**🔖 [18 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av43)** )
+(**🔖 [19 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av43)** )
 
 ## 🔃 Files changed (v43)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v43.6.9/danoni_main.js)      | **v43.6.9**  |
-| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v43.6.9/danoni_constants.js) | **v43.6.9**  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v43.6.10/danoni_main.js)      | **v43.6.10**  |
+| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v43.6.10/danoni_constants.js) | **v43.6.10**  |
 
 <details>
 <summary>Changed file list before v42</summary>
@@ -27,6 +27,17 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v43.6.10 ([2026-02-28](https://github.com/cwtickle/danoniplus/releases/tag/v43.6.10))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v43.6.10/total)](https://github.com/cwtickle/danoniplus/archive/v43.6.10.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v43.6.10/support/v43?style=social)](https://github.com/cwtickle/danoniplus/compare/v43.6.10...support/v43#files_bucket)
+
+- 🛠️ Adjustmentの設定幅を±30frameから±90frameへ拡大 ( PR [#1987](https://github.com/cwtickle/danoniplus/pull/1987) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v43.6.10)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v43.6.9...v43.6.10#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v43.6.10)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v43.6.10.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v43.6.10.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v43.6.10/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v43.6.10/js/lib/danoni_constants.js)
+> / 🎣 [**v45.2.1**](./Changelog-latest#v4521-2026-02-28)
 
 ## v43.6.9 ([2026-02-27](https://github.com/cwtickle/danoniplus/releases/tag/v43.6.9))
 
