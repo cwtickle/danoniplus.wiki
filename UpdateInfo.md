@@ -14,10 +14,11 @@
 - delTransform, rotateXY関数を追加
 - 矢印・フリーズアローの移動について座標移動からtransformでの移動に変更
 - キー別の設定で移動ロック、初期位置リセット機能の実装
+- 矢印・フリーズアローモーションで移動ロック・初期位置制御できる設定を追加
 
 ### 💡 Feature Updates
 
-- [v45.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.2.0) / [**v45.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v45.1.0) / [**v45.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v45.0.0)
+- [v45.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.3.0) / [v45.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.2.0) / [**v45.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v45.1.0) / [**v45.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v45.0.0)
 
 ### 📔 Documentation
 
@@ -27,6 +28,7 @@
 - 共通設定ファイル仕様 ( [オプション有効化](./dos-s0006-settingUse) )
 - オブジェクト一覧 ( [addTransform](./fnc-c0047-addTransform) / [addXY](./fnc-c0048-addXY) )
 - [キー数仕様](./keys)
+- 譜面エフェクト仕様 ( [矢印・フリーズアローモーション](./dos-e0005-motionData) )
 
 ## ⭐ v44 ([Changelog](./Changelog-v44))
 
