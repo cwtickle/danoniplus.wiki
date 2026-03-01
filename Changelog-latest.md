@@ -6,14 +6,14 @@
 [^ Back to Update Info](./UpdateInfo#-v45-changelog)
 
 | **v45** | [**v44 ->**](./Changelog-v44)  
-(**🔖 [5 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av45)** )
+(**🔖 [6 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av45)** )
 
 ## 🔃 Files changed (v45)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v45.2.1/danoni_main.js)      | **v45.2.1**  |
-| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v45.2.1/danoni_constants.js) | **v45.2.1**  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v45.3.0/danoni_main.js)      | **v45.3.0**  |
+| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v45.3.0/danoni_constants.js) | **v45.3.0**  |
 
 <details>
 <summary>Changed file list before v44</summary>
@@ -29,6 +29,18 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v45.3.0 ([2026-03-01](https://github.com/cwtickle/danoniplus/releases/tag/v45.3.0))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v45.3.0/total)](https://github.com/cwtickle/danoniplus/archive/v45.3.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v45.3.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v45.3.0...master#files_bucket)
+
+- ⭐ 矢印・フリーズアローモーションで移動ロック・初期位置制御できる設定を追加 ( PR [#1989](https://github.com/cwtickle/danoniplus/pull/1989) )
+- 🛠️ calcDataTiming関数の引数仕様変更 ( PR [#1989](https://github.com/cwtickle/danoniplus/pull/1989) )
+- 🛠️ 移動ロック・初期位置制御について相互の依存関係を解除 ( PR [#1989](https://github.com/cwtickle/danoniplus/pull/1989) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v45.3.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v45.2.1...v45.3.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v45.3.0)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v45.3.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v45.3.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v45.3.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v45.3.0/js/lib/danoni_constants.js)
 
 ## v45.2.1 ([2026-02-28](https://github.com/cwtickle/danoniplus/releases/tag/v45.2.1))
 
