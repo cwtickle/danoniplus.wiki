@@ -14,7 +14,9 @@
 ```
 |arrowMotion_data=
 300,20,toRight,toLeft
-900,20,none
+900,20,
+1000,20,move,move-rev,movLock,initManual
+1800,20
 |
 |frzMotion_data=
 300,20,toRight,toLeft
@@ -35,6 +37,8 @@
 |2|ColorNo|20|矢印やフリーズアローなど、変更する対象オブジェクト（矢印番号）を指定。後述します。|
 |3|styleName|toRight|animation属性を記載したCSSクラス名（上スクロール用）※|
 |4|styleName|toLeft|animation属性を記載したCSSクラス名（下スクロール用）※|
+|5|movLock|movLock|移動をCSSクラスに任せる場合、「movLock」を指定します。<br>デフォルトは空で、SpeedやMotion設定に応じたスクロールが行われます。|
+|6|initManual|initManual|初期位置をCSSクラスに任せる場合、「initManual」を指定します。<br>デフォルトは空で、ステップゾーン位置に応じた初期位置を設定します。|
 
 ※省略可能です。モーションを消す場合は`none`を指定するか、空にします。  
 　3番目のCSSクラス名を指定し、4番目のCSSクラス名を省略した場合は、  
@@ -78,6 +82,7 @@ ver21以降は20個以上のキーに対応しました。
 
 |Version|変更内容|
 |----|----|
+|[v45.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.3.0)|・5番目, 6番目の要素として移動ロック・初期位置制御を追加|
 |[v34.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v34.0.0)|・他譜面のデータを参照しつつ、個別の矢印・フリーズアローモーションを組み合わせる機能を追加|
 |[v31.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.2.0)|・他の矢印、フリーズアローモーションのデータ名を指定することでそのデータ名の設定を参照する機能を追加|
 |[v26.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v26.0.0)|・ダミー矢印／フリーズアローのモーション変化に対応（使い方は通常と同じ）|
