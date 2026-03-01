@@ -97,21 +97,12 @@ frzRoot (ID名: "frz" + X_Y)
       - frzBtmX_Y (フリーズアローの後矢印)
 ```
 
-- 相対位置指定に変わったため、既存の矢印・フリーズアローの座標を上書きしたい場合は  
-キー別の設定ではありますが、`movLockX`と`initManualX`という設定で対応が可能です。
-- 矢印・フリーズアローモーションはそのまま使えます。
-
-|設定|内容|
-|----|----|
-|movLockX|`true`にすると、矢印・フリーズアローの移動を無効化する|
-|initManualX|`true`にすると、矢印・フリーズアローの初期位置を(x=0, y=0)に戻す|
-
 #### 🛠 修正事項
 
 - 親子関係の参照を行っている場合、修正が必要です。
 - また、`#id.style.transform`を使用することにより従来の`#id.style.top`では値取得ができないため、  
 代わりに`g_attrObj[arrowRoot or frzRoot の id名].y` より取得する必要があります。
-- 座標を上書きしている場合は必要に応じて、`movLockX`と`initManualX`の適用を検討してください。
+- 座標を上書きしている場合は必要に応じて、`movLockX`と`initManualX`、もしくは矢印・フリーズアローモーションの拡張設定を行ってください（項番6）。
 
 ### 3. キリズマ用カスタムJSの変更
 
@@ -167,17 +158,27 @@ addY(`mainSprite`, `testY`, y);
 一層下のarrowSubRoot/frzSubRootに変わっています。
 - arrowRoot/frzRootの座標を維持しながら、arrowSubRoot/frzSubRoot内でモーションを行う形になるため  
 矢印・フリーズアローモーション内のアニメーションでtranslateX/translateYを行うと、想定からずれることになります。
-- 上位のarrowRoot/frzRootの座標をリセットする場合、現状はキー別の設定になりますが2.で定義されている movLockX と initManualX を利用することで簡易的な回避が可能です。
+- 上位のarrowRoot/frzRootの座標をリセットする場合、下記の方法で対応が可能です。
 
 #### 🛠 修正事項
 
-- 該当する作品がある場合、譜面設定に以下を追加します。
-- ver45.2.1時点では、キー別の設定しか存在しないため下記の方法となりますが、今後譜面別の設定が追加となる場合までの暫定策となります。
+- 該当する作品がある場合、ver45.3.0以降では矢印・フリーズアローモーションの5・6番目に「movLock」「initManual」を追記します。
+```
+|arrowMotion_data=
+0,20,move,move-rev,movLock,initManual
+|
+```
+
+- 特定のキー全般で適用したい場合は、カスタムキー定義にて対応可能です（ver45.2.0以降）。
+
+|設定|内容|
+|----|----|
+|movLockX|`true`にすると、矢印・フリーズアローの移動を無効化する|
+|initManualX|`true`にすると、矢印・フリーズアローの初期位置を(x=0, y=0)に戻す|
 
 ```
-|keyExtraList=7|  // 対象の譜面のキーを指定（この例では7key）
-|movLock7=true|
-|initManual7=true|
+|movLock18p=true|
+|initManual8p=true|
 ```
 
 ### 7. 「classic」「classic-thin」「note」のノーツスキンデフォルト化
