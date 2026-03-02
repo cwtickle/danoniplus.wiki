@@ -34,7 +34,7 @@
 
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v45.3.1/total)](https://github.com/cwtickle/danoniplus/archive/v45.3.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v45.3.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v45.3.1...master#files_bucket)
 
-- 🛠️ 未使用のg_keyObjのプロパティを削除 ( PR [#1991](https://github.com/cwtickle/danoniplus/pull/1991) )
+- 🛠️ 未使用のg_keyObjプロパティの動的削除対象に未使用キーの「movLockX」「initManualX」を追加 ( PR [#1991](https://github.com/cwtickle/danoniplus/pull/1991) )
 - 🛠️ Shakingオプションの描画を60fpsから30fpsに変更 ( PR [#1992](https://github.com/cwtickle/danoniplus/pull/1992) )
 - 🐞 **C)** 前提条件画面の矢印・フリーズアローモーションの配列セット長を修正 ( PR [#1993](https://github.com/cwtickle/danoniplus/pull/1993) ) <- :boom: [**v45.3.0**](./Changelog-latest#v4530-2026-03-01)
 
