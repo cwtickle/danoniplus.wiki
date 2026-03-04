@@ -25,6 +25,7 @@
 ### 📔 Documentation
 
 - [ゲーム画面の説明（拡張設定）](./AboutGameSystem-ex)
+- [ゲーム内で使用できるショートカット](./Shortcut)
 - [ID一覧](./IdReferenceIndex)
 - [アップグレードガイド](./MigrationGuide)
 - 譜面ヘッダー仕様 ( [settingUse](./dos-h0035-settingUse) / [displayUse](./dos-h0057-displayUse) )
