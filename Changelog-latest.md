@@ -6,14 +6,14 @@
 [^ Back to Update Info](./UpdateInfo#-v45-changelog)
 
 | **v45** | [**v44 ->**](./Changelog-v44)  
-(**🔖 [7 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av45)** )
+(**🔖 [8 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av45)** )
 
 ## 🔃 Files changed (v45)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v45.3.1/danoni_main.js)      | **v45.3.1**  |
-| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v45.3.1/danoni_constants.js) | **v45.3.1**  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v45.4.0/danoni_main.js)      | **v45.4.0**  |
+| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v45.4.0/danoni_constants.js) | **v45.4.0**  |
 
 <details>
 <summary>Changed file list before v44</summary>
@@ -29,6 +29,21 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v45.4.0 ([2026-03-04](https://github.com/cwtickle/danoniplus/releases/tag/v45.4.0))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v45.4.0/total)](https://github.com/cwtickle/danoniplus/archive/v45.4.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v45.4.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v45.4.0...master#files_bucket)
+
+- ⭐ Shaking設定にH-Drunkを追加、S-Drunkの仕様変更 ( PR [#1995](https://github.com/cwtickle/danoniplus/pull/1995) )
+- ⭐ FrzReturn設定に拡張設定を追加 ( PR [#1996](https://github.com/cwtickle/danoniplus/pull/1996), [#1998](https://github.com/cwtickle/danoniplus/pull/1998), [#1999](https://github.com/cwtickle/danoniplus/pull/1999), [#2000](https://github.com/cwtickle/danoniplus/pull/2000) )
+- 🛠️ Shaking設定のS-Drunkについて瞬間移動のような動きをする部分を改善 ( PR [#1995](https://github.com/cwtickle/danoniplus/pull/1995) )
+- 🛠️ PlayWindow設定のボタンを通常系とReverse系に分離 ( PR [#1996](https://github.com/cwtickle/danoniplus/pull/1996) )
+- 🛠️ ショートカットキーで右シフトキーに対応できていないパターンを追加 ( PR [#1997](https://github.com/cwtickle/danoniplus/pull/1997) )
+- 🛠️ Ex-Settings画面の各種設定名の設定サマリー及び結果画面でのカスタム表示に対応 ( PR [#2000](https://github.com/cwtickle/danoniplus/pull/2000) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v45.4.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v45.3.1...v45.4.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v45.4.0)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v45.4.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v45.4.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v45.4.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v45.4.0/js/lib/danoni_constants.js)
 
 ## v45.3.1 ([2026-03-02](https://github.com/cwtickle/danoniplus/releases/tag/v45.3.1))
 
