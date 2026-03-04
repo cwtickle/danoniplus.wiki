@@ -182,10 +182,12 @@
 |----|----|
 |<kbd>P</kbd>|PlayWindow (右回り / Next item)|
 |<kbd>Shift</kbd>+<kbd>P</kbd>|PlayWindow (左回り / Previous item)|
+|<kbd>R</kbd>|PlayWindow (拡張設定 / Expanded setting)|
 |<kbd>S</kbd>|StepArea (右回り / Next item)|
 |<kbd>Shift</kbd>+<kbd>S</kbd>|StepArea (左回り / Previous item)|
 |<kbd>F</kbd>|FrzReturn (右回り / Next item)|
 |<kbd>Shift</kbd>+<kbd>F</kbd>|FrzReturn (左回り / Previous item)|
+|<kbd>D</kbd>|FrzReturn (拡張設定 / Expanded setting)|
 |<kbd>H</kbd>|Shaking (右回り / Next item)|
 |<kbd>Shift</kbd>+<kbd>H</kbd>|Shaking (左回り / Previous item)|
 |<kbd>E</kbd>|Effect (右回り / Next item)|
@@ -266,6 +268,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v45.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.4.0)|・Ex-Settings画面のPlayWindow, FrzReturnの拡張設定に対するショートカットキーを追加|
 |[v44.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.0)|・設定内容のサマリーの表示・非表示を切り替えるショートカットキーを追加|
 |[v43.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v43.6.0)|・速度変化グラフの現在速度を切り替えるショートカットキーを追加|
 |[v43.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v43.4.0)|・結果画面のゲージ推移グラフの時間表示をスライドするショートカットキーを追加|
