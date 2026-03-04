@@ -126,6 +126,7 @@ X/Y/Z軸のいずれかに360度回転します。
 |X-Vertical|ステップゾーン及び矢印を上下に揺らしますが、スクロール方向が逆の場合は逆方向に揺れます。|
 |Drunk|画面全体を上下左右にランダムに揺らします。|
 |S-Drunk|Drunkの動作に加えて、X-HorizontalやX-Verticalの要素がランダムに発生します。|
+|H-Drunk|Drunk, S-Drunkの動作がさらに激しくなり、加えて回転の要素がランダムに発生します。|
 
 <img src="https://github.com/user-attachments/assets/356b4eb6-41ba-43e9-a176-8c729c2c67cc" width="45%">
 
