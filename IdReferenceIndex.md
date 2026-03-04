@@ -3,7 +3,7 @@
 | [< 実行時エラー一覧](./ErrorList) || **ID一覧** | [オブジェクト一覧 >](./ObjectReferenceIndex) |
 
 # IDリファレンス
-- Base Version: [**v45.1.0**](./Changelog-latest#4510-2026-02-26)  
+- Base Version: [**v45.4.0**](./Changelog-latest#4540-2026-03-04)  
 
 ## タイトル画面（通常モード）
 <img src="./wiki/id01_title.png" width="100%">
@@ -446,6 +446,8 @@
     - lnkPlayWindowR
     - lnkPlayWindowL
     - scPlayWindow
+    - lnkPlayWindowType
+      - scPlayWindowType
   - stepAreaSprite
     - lblStepArea
     - lnkStepArea
@@ -458,6 +460,8 @@
     - lnkFrzReturnR
     - lnkFrzReturnL
     - scFrzReturn
+    - lnkFrzReturnType
+      - scFrzReturnType
   - shakingSprite
     - lblShaking
     - lnkShaking
