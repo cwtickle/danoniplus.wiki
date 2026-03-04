@@ -15,13 +15,16 @@
 - 矢印・フリーズアローの移動について座標移動からtransformでの移動に変更
 - キー別の設定で移動ロック、初期位置リセット機能の実装
 - 矢印・フリーズアローモーションで移動ロック・初期位置制御できる設定を追加
+- Shaking設定にH-Drunkを追加、S-Drunkの仕様変更
+- FrzReturn設定に拡張設定を追加
 
 ### 💡 Feature Updates
 
-- [v45.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.3.0) / [v45.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.2.0) / [**v45.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v45.1.0) / [**v45.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v45.0.0)
+- [**v45.4.0**](https://github.com/cwtickle/danoniplus/releases/tag/v45.4.0) / [v45.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.3.0) / [v45.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.2.0) / [**v45.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v45.1.0) / [**v45.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v45.0.0)
 
 ### 📔 Documentation
 
+- [ゲーム画面の説明（拡張設定）](./AboutGameSystem-ex)
 - [ID一覧](./IdReferenceIndex)
 - [アップグレードガイド](./MigrationGuide)
 - 譜面ヘッダー仕様 ( [settingUse](./dos-h0035-settingUse) / [displayUse](./dos-h0057-displayUse) )
