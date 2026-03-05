@@ -34,6 +34,7 @@
 - オブジェクト一覧 ( [addTransform](./fnc-c0047-addTransform) / [addXY](./fnc-c0048-addXY) )
 - [キー数仕様](./keys)
 - 譜面エフェクト仕様 ( [矢印・フリーズアローモーション](./dos-e0005-motionData) )
+- [カスタム関数の定義](./AboutCustomFunction)
 
 ## ⭐ v44 ([Changelog](./Changelog-v44))
 
