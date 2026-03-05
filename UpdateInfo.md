@@ -17,10 +17,11 @@
 - 矢印・フリーズアローモーションで移動ロック・初期位置制御できる設定を追加
 - Shaking設定にH-Drunkを追加、S-Drunkの仕様変更
 - FrzReturn設定に拡張設定を追加
+- 設定サマリー表示更新時のカスタムJSに対応
 
 ### 💡 Feature Updates
 
-- [**v45.4.0**](https://github.com/cwtickle/danoniplus/releases/tag/v45.4.0) / [v45.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.3.0) / [v45.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.2.0) / [**v45.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v45.1.0) / [**v45.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v45.0.0)
+- [v45.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.0) / [**v45.4.0**](https://github.com/cwtickle/danoniplus/releases/tag/v45.4.0) / [v45.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.3.0) / [v45.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.2.0) / [**v45.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v45.1.0) / [**v45.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v45.0.0)
 
 ### 📔 Documentation
 
