@@ -4,14 +4,14 @@
 [^ Back to Update Info](./UpdateInfo#-v44-changelog)
 
 [**<- v45**](./Changelog-latest) | **v44** | [**v43 ->**](./Changelog-v43)  
-(**🔖 [14 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av44)** )
+(**🔖 [15 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av44)** )
 
 ## 🔃 Files changed (v44)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v44.5.6/danoni_main.js)      | **v44.5.6**  |
-| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v44.5.6/danoni_constants.js) | **v44.5.6**  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v44.5.7/danoni_main.js)      | **v44.5.7**  |
+| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v44.5.7/danoni_constants.js) | **v44.5.7**  |
 
 <details>
 <summary>Changed file list before v43</summary>
@@ -27,6 +27,18 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v44.5.7 ([2026-03-06](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.7))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v44.5.7/total)](https://github.com/cwtickle/danoniplus/archive/v44.5.7.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.5.7/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.5.7...support/v44#files_bucket)
+
+- 🛠️ ショートカットキーで右シフトキーに対応できていなかったパターンを追加 ( PR [#1997](https://github.com/cwtickle/danoniplus/pull/1997) )
+- 🐞 **C)** judgeRecovery内のFrzReturnのステータス条件式誤りを修正 ( PR [#1996](https://github.com/cwtickle/danoniplus/pull/1996) ) <- :boom: [**v39.0.0**](./Changelog-v39#v3900-2025-02-01)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v44.5.7)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v44.5.6...v44.5.7#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v44.5.7)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v44.5.7.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v44.5.7.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v44.5.7/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v44.5.7/js/lib/danoni_constants.js)
+> / 🎣 [**v45.4.0**](./Changelog-latest#v4540-2026-03-05)
 
 ## v44.5.6 ([2026-02-28](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.6))
 
