@@ -6,14 +6,14 @@
 [^ Back to Update Info](./UpdateInfo#-v45-changelog)
 
 | **v45** | [**v44 ->**](./Changelog-v44)  
-(**🔖 [9 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av45)** )
+(**🔖 [10 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av45)** )
 
 ## 🔃 Files changed (v45)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v45.5.0/danoni_main.js)      | **v45.5.0**  |
-| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v45.5.0/danoni_constants.js) | **v45.5.0**  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v45.5.1/danoni_main.js)      | **v45.5.1**  |
+| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v45.5.0/danoni_constants.js) | [v45.5.0](./Changelog-latest#v4550-2026-03-05)  |
 
 <details>
 <summary>Changed file list before v44</summary>
@@ -29,6 +29,17 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v45.5.1 ([2026-03-06](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.1))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v45.5.1/total)](https://github.com/cwtickle/danoniplus/archive/v45.5.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v45.5.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v45.5.1...master#files_bucket)
+
+- 🛠️ Fadein, Excessiveの値を変更するごとに設定サマリー表示に結果を反映するように変更 ( PR [#2005](https://github.com/cwtickle/danoniplus/pull/2005) )
+- 🐞 **C)** 譜面を切り替えたときに設定をリセットする箇所が設定サマリー表示に反映されない問題を修正 ( PR [#2005](https://github.com/cwtickle/danoniplus/pull/2005) ) <- :boom: [**v44.5.0**](./Changelog-v44#v4450-2026-02-23)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v45.5.1)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v45.5.0...v45.5.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v45.5.1)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v45.5.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v45.5.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v45.5.1/js/danoni_main.js)
 
 ## v45.5.0 ([2026-03-05](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.0))
 
