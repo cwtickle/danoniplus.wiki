@@ -8,7 +8,7 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
-## ⭐ v45 ([Changelog](./Changelog-latest))
+## ⭐ v45 ([Changelog](./Changelog-v45))
 
 - addTransform関数に引数「priority」を追加し、priorityの値によって挿入順を変更できるよう対応
 - delTransform, rotateXY関数を追加

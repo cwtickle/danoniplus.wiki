@@ -1,0 +1,160 @@
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/Changelog-v45) | Japanese**
+
+[^ Back to All Version List (Security Policy)](https://github.com/cwtickle/danoniplus/security/policy)  
+[^ Back to Update Info](./UpdateInfo#-v45-changelog)
+
+[**<- v46**](./Changelog-latest) | **v45** | [**v44 ->**](./Changelog-v44)  
+(**🔖 [11 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av45)** )
+
+## 🔃 Files changed (v45)
+
+| Directory | FileName            |                                                                                            | Last Updated |
+| --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v45.5.2/danoni_main.js)      | **v45.5.2**  |
+| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v45.5.2/danoni_constants.js) | **v45.5.2**  |
+
+<details>
+<summary>Changed file list before v44</summary>
+
+| Directory | FileName                                                                                                                                               |                                                                                              | Last Updated                                   |
+| --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------- | ---------------------------------------------- |
+| /js/lib   | danoni_localbinary.js                                                                                                                                  | [📥](https://github.com/cwtickle/danoniplus/releases/download/v15.1.0/danoni_localbinary.js) | [v15.1.0](./Changelog-v15#v1510-2020-05-21)    |
+| /skin     | danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css                                                                            | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.0.0/skin_css.zip)          | [v39.0.0](./Changelog-v39#v3900-2025-02-01) |
+| /css      | danoni_main.css                                                                                                                                        | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.0.0/danoni_main.css)       | [v39.0.0](./Changelog-v39#v3900-2025-02-01) |
+| /img      | aaShadow.svg<br>arrow.svg<br>arrowShadow.svg<br>borderline.svg<br>c.svg<br>cursor.svg<br>giko.svg<br>iyo.svg<br>monar.svg<br>morara.svg<br>onigiri.svg | [📥](https://github.com/cwtickle/danoniplus/releases/download/v15.1.0/img.zip)               | [v15.1.0](./Changelog-v15#v1510-2020-05-21)    |
+
+</details>
+
+⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
+( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v45.5.2 ([2026-03-10](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.2))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v45.5.2/total)](https://github.com/cwtickle/danoniplus/archive/v45.5.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v45.5.2/support/v45?style=social)](https://github.com/cwtickle/danoniplus/compare/v45.5.2...support/v45#files_bucket)
+
+- 🛠️ ロード画面周りのコード整理 ( PR [#2007](https://github.com/cwtickle/danoniplus/pull/2007) )
+- 🐞 **C)** StepArea設定によってAppearanceフィルター位置が正しくないことがある問題を修正 ( PR [#2008](https://github.com/cwtickle/danoniplus/pull/2008) ) <- :boom: [**v39.0.0**](./Changelog-v39#v3900-2025-02-01)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v45.5.2)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v45.5.1...v45.5.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v45.5.2)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v45.5.2.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v45.5.2.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v45.5.2/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v45.5.2/js/lib/danoni_constants.js)
+
+## v45.5.1 ([2026-03-06](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.1))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v45.5.1/total)](https://github.com/cwtickle/danoniplus/archive/v45.5.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v45.5.1/support/v45?style=social)](https://github.com/cwtickle/danoniplus/compare/v45.5.1...support/v45#files_bucket)
+
+- 🛠️ Fadein, Excessiveの値を変更するごとに設定サマリー表示に結果を反映するように変更 ( PR [#2005](https://github.com/cwtickle/danoniplus/pull/2005) )
+- 🐞 **C)** 譜面を切り替えたときに設定をリセットする箇所が設定サマリー表示に反映されない問題を修正 ( PR [#2005](https://github.com/cwtickle/danoniplus/pull/2005) ) <- :boom: [**v44.5.0**](./Changelog-v44#v4450-2026-02-23)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v45.5.1)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v45.5.0...v45.5.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v45.5.1)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v45.5.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v45.5.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v45.5.1/js/danoni_main.js)
+
+## v45.5.0 ([2026-03-05](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.0))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v45.5.0/total)](https://github.com/cwtickle/danoniplus/archive/v45.5.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v45.5.0/support/v45?style=social)](https://github.com/cwtickle/danoniplus/compare/v45.5.0...support/v45#files_bucket)
+
+- ⭐ 設定サマリー表示更新時のカスタムJSに対応 ( PR [#2003](https://github.com/cwtickle/danoniplus/pull/2003) )
+- 🛠️ 設定サマリー表示においてハイスコア更新可否を表示 ( PR [#2003](https://github.com/cwtickle/danoniplus/pull/2003) )
+- 🛠️ 設定サマリー表示について、必要箇所以外のinnerHTMLをtextContentに変更 ( PR [#2003](https://github.com/cwtickle/danoniplus/pull/2003) )
+- 🛠️ 設定サマリー表示について、明背景時のみ不透明度を高くするよう変更 ( PR [#2003](https://github.com/cwtickle/danoniplus/pull/2003) )
+- 🐞 **C)** 譜面明細画面のVelocity表示がSpeedになっている問題を修正 ( PR [#2002](https://github.com/cwtickle/danoniplus/pull/2002) ) <- :boom: [**v45.0.0**](./Changelog-v45#v4500-2026-02-26)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v45.5.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v45.4.0...v45.5.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v45.5.0)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v45.5.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v45.5.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v45.5.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v45.5.0/js/lib/danoni_constants.js)
+
+## v45.4.0 ([2026-03-04](https://github.com/cwtickle/danoniplus/releases/tag/v45.4.0))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v45.4.0/total)](https://github.com/cwtickle/danoniplus/archive/v45.4.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v45.4.0/support/v45?style=social)](https://github.com/cwtickle/danoniplus/compare/v45.4.0...support/v45#files_bucket)
+
+- ⭐ Shaking設定にH-Drunkを追加、S-Drunkの仕様変更 ( PR [#1995](https://github.com/cwtickle/danoniplus/pull/1995) )
+- ⭐ FrzReturn設定に拡張設定を追加 ( PR [#1996](https://github.com/cwtickle/danoniplus/pull/1996), [#1998](https://github.com/cwtickle/danoniplus/pull/1998), [#1999](https://github.com/cwtickle/danoniplus/pull/1999), [#2000](https://github.com/cwtickle/danoniplus/pull/2000) )
+- 🛠️ Shaking設定のS-Drunkについて瞬間移動のような動きをする部分を改善 ( PR [#1995](https://github.com/cwtickle/danoniplus/pull/1995) )
+- 🛠️ PlayWindow設定のボタンを通常系とReverse系に分離 ( PR [#1996](https://github.com/cwtickle/danoniplus/pull/1996) )
+- 🛠️ ショートカットキーで右シフトキーに対応できていないパターンを追加 ( PR [#1997](https://github.com/cwtickle/danoniplus/pull/1997) )
+- 🛠️ Ex-Settings画面の各種設定名の設定サマリー及び結果画面でのカスタム表示に対応 ( PR [#2000](https://github.com/cwtickle/danoniplus/pull/2000) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v45.4.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v45.3.1...v45.4.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v45.4.0)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v45.4.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v45.4.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v45.4.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v45.4.0/js/lib/danoni_constants.js)
+
+## v45.3.1 ([2026-03-02](https://github.com/cwtickle/danoniplus/releases/tag/v45.3.1))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v45.3.1/total)](https://github.com/cwtickle/danoniplus/archive/v45.3.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v45.3.1/support/v45?style=social)](https://github.com/cwtickle/danoniplus/compare/v45.3.1...support/v45#files_bucket)
+
+- 🛠️ 未使用のg_keyObjプロパティの動的削除対象に未使用キーの「movLockX」「initManualX」を追加 ( PR [#1991](https://github.com/cwtickle/danoniplus/pull/1991) )
+- 🛠️ Shakingオプションの描画を60fpsから30fpsに変更 ( PR [#1992](https://github.com/cwtickle/danoniplus/pull/1992) )
+- 🐞 **C)** 前提条件画面の矢印・フリーズアローモーションの配列セット長を修正 ( PR [#1993](https://github.com/cwtickle/danoniplus/pull/1993) ) <- :boom: [**v45.3.0**](./Changelog-v45#v4530-2026-03-01)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v45.3.1)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v45.3.0...v45.3.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v45.3.1)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v45.3.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v45.3.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v45.3.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v45.3.1/js/lib/danoni_constants.js)
+
+## v45.3.0 ([2026-03-01](https://github.com/cwtickle/danoniplus/releases/tag/v45.3.0))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v45.3.0/total)](https://github.com/cwtickle/danoniplus/archive/v45.3.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v45.3.0/support/v45?style=social)](https://github.com/cwtickle/danoniplus/compare/v45.3.0...support/v45#files_bucket)
+
+- ⭐ 矢印・フリーズアローモーションで移動ロック・初期位置制御できる設定を追加 ( PR [#1989](https://github.com/cwtickle/danoniplus/pull/1989) )
+- 🛠️ calcDataTiming関数の引数仕様変更 ( PR [#1989](https://github.com/cwtickle/danoniplus/pull/1989) )
+- 🛠️ 移動ロック・初期位置制御について相互の依存関係を解除 ( PR [#1989](https://github.com/cwtickle/danoniplus/pull/1989) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v45.3.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v45.2.1...v45.3.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v45.3.0)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v45.3.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v45.3.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v45.3.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v45.3.0/js/lib/danoni_constants.js)
+
+## v45.2.1 ([2026-02-28](https://github.com/cwtickle/danoniplus/releases/tag/v45.2.1))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v45.2.1/total)](https://github.com/cwtickle/danoniplus/archive/v45.2.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v45.2.1/support/v45?style=social)](https://github.com/cwtickle/danoniplus/compare/v45.2.1...support/v45#files_bucket)
+
+- 🛠️ Adjustmentの設定幅を±30frameから±90frameへ拡大 ( PR [#1987](https://github.com/cwtickle/danoniplus/pull/1987) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v45.2.1)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v45.2.0...v45.2.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v45.2.1)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v45.2.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v45.2.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v45.2.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v45.2.1/js/lib/danoni_constants.js)
+
+## v45.2.0 ([2026-02-27](https://github.com/cwtickle/danoniplus/releases/tag/v45.2.0))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v45.2.0/total)](https://github.com/cwtickle/danoniplus/archive/v45.2.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v45.2.0/support/v45?style=social)](https://github.com/cwtickle/danoniplus/compare/v45.2.0...support/v45#files_bucket)
+
+- ⭐ キー別の設定で移動ロック、初期位置リセット機能の実装 ( PR [#1985](https://github.com/cwtickle/danoniplus/pull/1985) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v45.2.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v45.1.1...v45.2.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v45.2.0)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v45.2.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v45.2.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v45.2.0/js/danoni_main.js)
+
+## v45.1.1 ([2026-02-27](https://github.com/cwtickle/danoniplus/releases/tag/v45.1.1))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v45.1.1/total)](https://github.com/cwtickle/danoniplus/archive/v45.1.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v45.1.1/support/v45?style=social)](https://github.com/cwtickle/danoniplus/compare/v45.1.1...support/v45#files_bucket)
+
+- 🛠️ 座標位置の取得が不要な処理をaddX/addYからaddTransformに変更 ( PR [#1983](https://github.com/cwtickle/danoniplus/pull/1983) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v45.1.1)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v45.1.0...v45.1.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v45.1.1)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v45.1.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v45.1.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v45.1.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v45.1.1/js/lib/danoni_constants.js)
+
+## v45.1.0 ([2026-02-26](https://github.com/cwtickle/danoniplus/releases/tag/v45.1.0))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v45.1.0/total)](https://github.com/cwtickle/danoniplus/archive/v45.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v45.1.0/support/v45?style=social)](https://github.com/cwtickle/danoniplus/compare/v45.1.0...support/v45#files_bucket)
+
+- ⭐ 矢印・フリーズアローの移動について座標移動からtransformでの移動に変更 ( PR [#1981](https://github.com/cwtickle/danoniplus/pull/1981) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v45.1.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v45.0.0...v45.1.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v45.1.0)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v45.1.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v45.1.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v45.1.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v45.1.0/js/lib/danoni_constants.js)
+
+## v45.0.0 ([2026-02-26](https://github.com/cwtickle/danoniplus/releases/tag/v45.0.0))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v45.0.0/total)](https://github.com/cwtickle/danoniplus/archive/v45.0.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v45.0.0/support/v45?style=social)](https://github.com/cwtickle/danoniplus/compare/v45.0.0...support/v45#files_bucket)
+
+- ⭐ addTransform関数に引数「priority」を追加し、priorityの値によって挿入順を変更できるよう対応 ( PR [#1979](https://github.com/cwtickle/danoniplus/pull/1979) )
+- ⭐ delTransform, rotateXY関数を追加 ( PR [#1979](https://github.com/cwtickle/danoniplus/pull/1979) )
+- 🛠️ addX, addY, addXY関数の引数を変更し、addTransformと連動する仕様に変更 ( PR [#1979](https://github.com/cwtickle/danoniplus/pull/1979) )
+- 🛠️ 共通設定ファイルのテンプレートで「classic」「classic-thin」「note」をデフォルト有効化に変更 ( PR [#1978](https://github.com/cwtickle/danoniplus/pull/1978) )
+- 🛠️ Speed設定とDisplay設定のVelocityの項目の無効化設定が同一になっている問題を解消 ( PR [#1977](https://github.com/cwtickle/danoniplus/pull/1977) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v45.0.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v45.0.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v45.0.0)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v45.0.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v45.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v45.0.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v45.0.0/js/lib/danoni_constants.js)
+
+[**<- v46**](./Changelog-latest) | **v45** | [**v44 ->**](./Changelog-v44)  
