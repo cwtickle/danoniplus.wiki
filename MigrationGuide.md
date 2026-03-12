@@ -6,6 +6,28 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases)をご覧ください。
 - 更新情報の概要については[更新情報(UpdateInfo)](./UpdateInfo)もご覧ください。
 
+## ⭐ v45 -> v46
+ReleasesのFiles Changedの項目を参照してください。
+
+### 1. setSetting関数の引数仕様変更
+
+- setSetting（設定項目の変更を制御）の引数仕様について、「unitName」と「roundNum」がオブジェクト引数に変更になりました。
+- 引数順序が変わっているため、直接使用している場合は修正が必要です。
+- また新たなオブジェクト引数として「maxSiz」が追加になり、ボタンに表示するテキストの最大フォントサイズを指定できるようになりました。  
+枠にはみ出る場合は、自動で縮小されるようになります。
+
+```javascript
+// 変更前
+setSetting(0, `speed`, ` ${g_lblNameObj.multi}`);
+// 変更後
+setSetting(0, `speed`, { unitName: ` ${g_lblNameObj.multi}` });
+```
+
+#### 🛠 修正事項
+
+- setSetting関数をカスタムJSで直接利用しており、「unitName」と「roundNum」もしくは既存のオブジェクト引数を利用している場合は上記を参考に修正してください。
+
+
 ## ⭐ v44 -> v45
 ReleasesのFiles Changedの項目を参照してください。
 
