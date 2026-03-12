@@ -54,7 +54,7 @@
 <img src="https://github.com/user-attachments/assets/e400e4e7-9208-4bd0-84f4-27d22be2d54d" width="70%">
 
 
-### PlayWindow
+### PlayWindow (画面ウィンドウの回転・歪み)
 - ステップゾーン及び矢印の位置を全体的に回転する設定です。
 
 |種類<br>Paramater|内容<br>Description|
@@ -69,7 +69,7 @@
 
 <img src="https://github.com/user-attachments/assets/48fd0ede-b0ca-493a-9c4c-9ce6e4d511e5" width="45%"><img src="https://github.com/user-attachments/assets/af340c0b-aa2b-4aee-adce-4e6ff8b62419" width="45%">
 
-### StepArea
+### StepArea (ステップゾーンの配置)
 - ステップゾーンの位置を変更します。
 
 |種類<br>Paramater|内容<br>Description|
@@ -83,7 +83,7 @@
 
 <img src="https://github.com/user-attachments/assets/6dd10f0d-d797-4549-89ad-7230e5b3cb3e" width="45%"><img src="https://github.com/user-attachments/assets/2acbb2a6-c22d-40fd-863c-78ef4ffc7d06" width="45%">
 
-### FrzReturn
+### FrzReturn (フリーズアローギミック)
 - フリーズアロー到達時もしくは矢印の回復判定が100の倍数に達するごとに、
 X/Y/Z軸のいずれかに360度回転します。
 
@@ -101,7 +101,7 @@ X/Y/Z軸のいずれかに360度回転します。
 
 <img src="https://github.com/user-attachments/assets/5651a637-c88f-40af-a4a4-b6c43b579b86" width="45%"><img src="https://github.com/user-attachments/assets/53a6dc09-b643-48e8-aa69-b735ce417b10" width="45%">
 
-#### FrzReturnType
+#### FrzReturnType (ギミックの種類)
 
 - ver45.4.0からは、回転量を調整する拡張設定が使用できます。
 
@@ -114,7 +114,7 @@ X/Y/Z軸のいずれかに360度回転します。
 |±120°|0° ⇒ 120° ⇒ 0 °または 0° ⇒ -120° ⇒ 0° の軌道で回転<br>（イージングあり、約80frame）|
 |Pendulum|0° ⇒ -60° ⇒ 60° ⇒ 0°<br>または 0° ⇒ -70° ⇒ 70° ⇒ 0°<br>または 0° ⇒ -80° ⇒ 80° ⇒ 0°の軌道で回転<br>（イージングあり、約100frame）|
 
-### Shaking
+### Shaking (画面ウィンドウの揺れ)
 - ステップゾーン及び矢印、画面全体を揺らす設定です。
 
 |種類<br>Paramater|内容<br>Description|
@@ -130,7 +130,7 @@ X/Y/Z軸のいずれかに360度回転します。
 
 <img src="https://github.com/user-attachments/assets/356b4eb6-41ba-43e9-a176-8c729c2c67cc" width="45%">
 
-### Effect
+### Effect (矢印の特殊エフェクト)
 - 矢印・フリーズアローにエフェクトをかけます。  
 ※矢印・フリーズアローモーションが設定されている場合は、設定してもOFFに戻されます。  
 ※この設定を有効にした場合、DisplayのArrowEffect設定が強制的にONに変わります。
@@ -147,7 +147,7 @@ X/Y/Z軸のいずれかに360度回転します。
 
 <img src="https://github.com/user-attachments/assets/c19ea05b-8dd6-49fe-afd6-d1ec6302aeec" width="45%"><img src="https://github.com/user-attachments/assets/07773aa6-0938-4bcd-9adc-12956a88c5f0" width="45%">
 
-### Camoufrage
+### Camoufrage (他の矢印への擬態)
 - 矢印・フリーズアローの見た目が他の矢印・フリーズアローの色／形状に擬態します。
 
 |種類<br>Paramater|内容<br>Description|
@@ -162,7 +162,7 @@ X/Y/Z軸のいずれかに360度回転します。
 ※1　ImgTypeが「Note」の場合は自動で「OFF」になります。  
 ※2　ImgTypeが「Note」の場合は自動で「Color」になります。
 
-#### CamoufrageType
+#### CamoufrageType (フリーズアローの擬態設定)
 
 |種類<br>Paramater|内容<br>Description|
 |----|----|
@@ -170,7 +170,7 @@ X/Y/Z軸のいずれかに360度回転します。
 
 <img src="https://github.com/user-attachments/assets/63c6092f-9f65-4c5d-9cf0-904256e83f9b" width="45%">
 
-### Swapping
+### Swapping (ステップゾーン位置の反転・入れ替え)
 - ステップゾーンの位置をグループ単位で入れ替えます。
 
 |種類<br>Paramater|内容<br>Description|
@@ -181,7 +181,7 @@ X/Y/Z軸のいずれかに360度回転します。
 
 <img src="https://github.com/user-attachments/assets/ae701662-193e-4b2e-9728-5a1116502f3a" width="45%">
 
-### JudgRange
+### JudgRange (判定の厳しさの設定)
 - 判定の許容範囲を設定します。
 
 |種類<br>Paramater|内容<br>Description|
@@ -191,7 +191,7 @@ X/Y/Z軸のいずれかに360度回転します。
 |Hard|Normalより全体的に厳しい判定範囲です。|
 |ExHard|Hardより全体的に厳しい判定範囲です。|
 
-### AutoRetry
+### AutoRetry (ミス時の自動リトライ設定)
 - ミスやマターリを出したときに自動でリトライを行う設定です。
 
 |種類<br>Paramater|内容<br>Description|
