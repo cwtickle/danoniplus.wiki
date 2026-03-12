@@ -3,7 +3,7 @@
 | [< 実行時エラー一覧](./ErrorList) || **ID一覧** | [オブジェクト一覧 >](./ObjectReferenceIndex) |
 
 # IDリファレンス
-- Base Version: [**v45.4.0**](./Changelog-v45#4540-2026-03-04)  
+- Base Version: [**v46.0.0**](./Changelog-latest#4600-2026-03-12)  
 
 ## タイトル画面（通常モード）
 <img src="./wiki/id01_title.png" width="100%">
@@ -480,6 +480,8 @@
     - lnkCamoufrageR
     - lnkCamoufrageL
     - scCamoufrage
+    - lnkCamoufrageType
+      - scCamoufrageType
   - swappingSprite
     - lblSwapping
     - lnkSwapping
