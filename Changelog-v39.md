@@ -4,14 +4,14 @@
 [^ Back to Update Info](./UpdateInfo#-v39-changelog)
 
 [**<- v40**](./Changelog-v40) | **v39** | [**v38 ->**](./Changelog-v38)  
-(**🔖 [31 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av39)** )
+(**🔖 [32 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av39)** )
 
 ## 🔃 Files changed (v39)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.8.18/danoni_main.js)      | **v39.8.18**  |
-| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.8.18/danoni_constants.js) | **v39.8.18**  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.8.19/danoni_main.js)      | **v39.8.19**  |
+| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.8.18/danoni_constants.js) | [v39.8.18](./Changelog-v39#v39818-2026-03-06)  |
 | /skin     | danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css                                                                            | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.0.0/skin_css.zip)          | [v39.0.0](./Changelog-v39#v3900-2025-02-01) |
 | /css      | danoni_main.css                                                                                                                                        | [📥](https://github.com/cwtickle/danoniplus/releases/download/v39.0.0/danoni_main.css)       | [v39.0.0](./Changelog-v39#v3900-2025-02-01) |
 
@@ -27,6 +27,17 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v39.8.19 ([2026-03-12](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.19))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v39.8.19/total)](https://github.com/cwtickle/danoniplus/archive/v39.8.19.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v39.8.19/support/v39?style=social)](https://github.com/cwtickle/danoniplus/compare/v39.8.19...support/v39#files_bucket)
+
+- 🐞 **C)** ハイスコア表示でのCopyResultでExcessiveが前回のものを取得してしまう問題を修正 ( PR [#2014](https://github.com/cwtickle/danoniplus/pull/2014) ) <- :boom: [**v36.2.0**](./Changelog-v36#v3620-2024-05-01)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v39.8.19)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v39.8.18...v39.8.19#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v39.8.19)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v39.8.19.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v39.8.19.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v39.8.19/js/danoni_main.js)
+> / 🎣 [**v46.0.0**](./Changelog-latest#v4600-2026-03-12)
 
 ## v39.8.18 ([2026-03-06](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.18))
 
