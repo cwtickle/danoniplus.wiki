@@ -194,6 +194,7 @@
 |<kbd>Shift</kbd>+<kbd>E</kbd>|Effect (左回り / Previous item)|
 |<kbd>C</kbd>|Camoufrage (右回り / Next item)|
 |<kbd>Shift</kbd>+<kbd>C</kbd>|Camoufrage (左回り / Previous item)|
+|<kbd>G</kbd>|Camoufrage (拡張設定 / Expanded setting)|
 |<kbd>W</kbd>|Swapping (右回り / Next item)|
 |<kbd>Shift</kbd>+<kbd>W</kbd>|Swapping (左回り / Previous item)|
 |<kbd>J</kbd>|JudgRange (右回り / Next item)|
@@ -268,6 +269,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v46.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.0.0)|・Ex-Settings画面のCamoufrageの拡張設定に対するショートカットキーを追加|
 |[v45.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.4.0)|・Ex-Settings画面のPlayWindow, FrzReturnの拡張設定に対するショートカットキーを追加|
 |[v44.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.0)|・設定内容のサマリーの表示・非表示を切り替えるショートカットキーを追加|
 |[v43.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v43.6.0)|・速度変化グラフの現在速度を切り替えるショートカットキーを追加|
