@@ -159,7 +159,7 @@ X/Y/Z軸のいずれかに360度回転します。
 |Color+Arrow|矢印とフリーズアローの色・矢印形状が他のものに擬態します。※2|
 |Color+Step+Arrow|矢印とフリーズアローの色・矢印形状・ステップゾーンのすべてが他のものに擬態します。※2|
 
-※1　ImgTypeが「Note」の場合は自動で「OFF」になります。
+※1　ImgTypeが「Note」の場合は自動で「OFF」になります。  
 ※2　ImgTypeが「Note」の場合は自動で「Color」になります。
 
 #### CamoufrageType
