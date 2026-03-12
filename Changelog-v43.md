@@ -38,7 +38,7 @@
 - 🐞 **C)** ハイスコア表示でのCopyResultでExcessiveが前回のものを取得してしまう問題を修正 ( PR [#2014](https://github.com/cwtickle/danoniplus/pull/2014) ) <- :boom: [**v36.2.0**](./Changelog-v36#v3620-2024-05-01)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v43.6.12)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v43.6.10...v43.6.12#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v43.6.12)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v43.6.11...v43.6.12#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v43.6.12)
 > / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v43.6.12.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v43.6.12.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v43.6.12/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v43.6.12/js/lib/danoni_constants.js)
 > / 🎣 [**v46.0.0**](./Changelog-latest#v4600-2026-03-12)
 
