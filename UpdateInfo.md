@@ -8,6 +8,21 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
+## ⭐ v46 ([Changelog](./Changelog-latest))
+
+- Camoufrage設定に拡張設定を追加 
+
+### 💡 Feature Updates
+
+- [**v46.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v46.0.0)
+
+### 📔 Documentation
+
+- [ゲーム画面の説明（拡張設定）](./AboutGameSystem-ex)
+- [ゲーム内で使用できるショートカット](./Shortcut)
+- [ID一覧](./IdReferenceIndex)
+- [アップグレードガイド](./MigrationGuide)
+
 ## ⭐ v45 ([Changelog](./Changelog-v45))
 
 - addTransform関数に引数「priority」を追加し、priorityの値によって挿入順を変更できるよう対応
