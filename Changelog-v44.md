@@ -195,6 +195,12 @@
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v44.1.1...v44.2.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v44.2.0)
 > / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v44.2.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v44.2.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v44.2.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v44.2.0/js/lib/danoni_constants.js)
 
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/4bf87b93-d1f3-4c33-a595-0c928111d83e" />
+
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/a5453e48-6dee-4c37-8a2b-120c678fd4c4" /><img width="50%" alt="image" src="https://github.com/user-attachments/assets/f0f1f44f-3764-40c7-88ed-c96ff6c05efa" />
+
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/edce758b-e354-4361-838d-1851e3bff4b9" /><img width="50%" alt="image" src="https://github.com/user-attachments/assets/8a13017f-293f-4081-a604-385748b6d2bf" />
+
 ## v44.1.1 ([2026-02-15](https://github.com/cwtickle/danoniplus/releases/tag/v44.1.1))
 
 [![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v44.1.1/total)](https://github.com/cwtickle/danoniplus/archive/v44.1.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.1.1/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.1.1...support/v44#files_bucket)
