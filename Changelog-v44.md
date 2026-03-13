@@ -234,4 +234,6 @@
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v43.6.4...v44.0.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v44.0.0)
 > / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v44.0.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v44.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v44.0.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v44.0.0/js/lib/danoni_constants.js)
 
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/58aee573-ac0e-44d9-91b2-f38786d594af" />
+
 [**<- v45**](./Changelog-v45) | **v44** | [**v43 ->**](./Changelog-v43)  
