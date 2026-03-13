@@ -310,4 +310,8 @@
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v40.7.1...v41.0.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v41.0.0)
 > / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.0.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v41.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v41.0.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v41.0.0/js/lib/danoni_constants.js)
 
+<img src="https://github.com/user-attachments/assets/2640ac3f-9bc0-427c-8b47-a5c9140e7f61" width="50%"><img src="https://github.com/user-attachments/assets/27d46719-bb53-44fa-9e28-a5fad30fcd37" width="50%">
+
+<img src="https://github.com/user-attachments/assets/dcb75016-b80f-4a9c-a939-fbbea353f091" width="50%"><img src="https://github.com/user-attachments/assets/09a971dd-ac70-4ecc-a38d-ff9621c33474" width="50%">
+
 [**<- v42**](./Changelog-v42) | **v41** | [**v40 ->**](./Changelog-v40)
