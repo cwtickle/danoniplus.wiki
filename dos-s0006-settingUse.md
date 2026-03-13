@@ -43,6 +43,7 @@ g_presetObj.settingUse = {
 	shaking : `true`,
 	effect : `true`,
 	camoufrage : `true`,
+	camoufrageType : `true`,
 	swapping : `true`,
 	judgRange : `true`,
 	autoRetry : `true`,
@@ -53,6 +54,7 @@ g_presetObj.settingUse = {
 
 |Version|変更内容|
 |----|----|
+|[v46.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.0.0)|・オプション有効化設定 (g_presetObj.settingUse)について<br>　Camoufrageの拡張設定 (camoufrageType)を追加|
 |[v45.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.0.0)|・オプション有効化設定 (g_presetObj.settingUse)について<br>　speed, velocityを追加|
 |[v39.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v39.0.0)|・オプション有効化設定 (g_presetObj.settingUse)について<br>　PlayWindow, StepArea, FrzReturn, Shaking, Effect, Camoufrage, Swapping, JudgRange, AutoRetryの設定有無を追加|
 |[v37.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.5.0)|・オプション有効化設定 (g_presetObj.settingUse)について<br>　Reverseの設定有無を追加|
