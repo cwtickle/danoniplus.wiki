@@ -27,6 +27,7 @@
 |shakingUse=false|
 |effectUse=false|
 |camoufrageUse=false|
+|camoufrageTypeUse=false|
 |swappingUse=false|
 |judgRangeUse=false|
 |autoRetryUse=false|
@@ -57,6 +58,7 @@ settingUseという設定があるわけではなく、実際には各項目別�
 |shakingUse|Shaking|`true`: Shakingを有効化<br>`false`: Shakingを無効化|
 |effectUse|Effect|`true`: Effectを有効化<br>`false`: Effectを無効化|
 |camoufrageUse|Camoufrage|`true`: Camoufrageを有効化<br>`false`: Camoufrageを無効化|
+|camoufrageTypeUse|Camoufrage(拡張設定)|`true`: Camoufrage(拡張設定)を有効化<br>`false`: Camoufrage(拡張設定)を無効化|
 |swappingUse|Swapping|`true`: Swappingを有効化<br>`false`: Swappingを無効化|
 |judgRangeUse|JudgRange|`true`: JudgRangeを有効化<br>`false`: JudgRangeを無効化|
 |autoRetryUse|AutoRetry|`true`: AutoRetryを有効化<br>`false`: AutoRetryを無効化|
@@ -103,6 +105,7 @@ g_presetObj.settingUse = {
 
 |Version|変更内容|
 |----|----|
+|[v46.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.0.0)|・Camoufrageの拡張設定の利用有無設定を追加|
 |[v45.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.0.0)|・Speedの利用有無設定を追加|
 |[v43.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v43.0.0)|・Excessiveについて、拡張設定を追加|
 |[v39.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v39.0.0)|・PlayWindow, StepArea, FrzReturn, Shaking, Effect, Camoufrage, Swapping, JudgRange, AutoRetryの利用有無設定を追加|
