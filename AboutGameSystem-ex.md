@@ -171,13 +171,14 @@ X/Y/Z軸のいずれかに360度回転します。
 <img src="https://github.com/user-attachments/assets/63c6092f-9f65-4c5d-9cf0-904256e83f9b" width="45%">
 
 ### Swapping (ステップゾーン位置の反転・入れ替え)
-- ステップゾーンの位置をグループ単位で入れ替えます。
+- ステップゾーンの位置を入れ替える設定です。
 
 |種類<br>Paramater|内容<br>Description|
 |----|----|
 |OFF|デフォルト。何もしません。|
 |Mirror|ステップゾーンの位置がグループ単位で反転して表示されます。|
 |X-Mirror|ステップゾーンの位置の中央部のみグループ単位で反転して表示します。<br>5keyの場合、いわゆる「OldStyle」と同じになります。|
+|Mirror+|ステップゾーンの位置をグループに関係なく全体的に反転します。|
 
 <img src="https://github.com/user-attachments/assets/ae701662-193e-4b2e-9728-5a1116502f3a" width="45%">
 
