@@ -11,10 +11,12 @@
 ## ⭐ v46 ([Changelog](./Changelog-latest))
 
 - Camoufrage設定に拡張設定を追加 
+- Swapping時に入れ替えしているステップゾーンに色を付けるよう変更
+- Swapping設定に「Mirror+」を追加
 
 ### 💡 Feature Updates
 
-- [**v46.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v46.0.0)
+- [v46.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.1.0) / [**v46.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v46.0.0)
 
 ### 📔 Documentation
 
