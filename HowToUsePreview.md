@@ -5,6 +5,7 @@
 # プレビューサイトの使い方
 - [Dancing☆Onigiri Preview 🔗 ](https://danonicw.skr.jp/)から譜面を作成したりデバッグを行うことができます。
 - 作品を公開する場合は、[作品データのWeb公開方法](./HowToFileUpload)を参考にしてみてください。
+- [プレビューサイトの使い方 (実例)](./HowToUsePreview-Example) も参照するとわかりやすいかと思います。
 
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/e0845266-44cc-4219-ad0a-1f25d5d36554" width="75%">
 
