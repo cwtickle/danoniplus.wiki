@@ -59,7 +59,8 @@
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/cbf3d969-25dc-4dd1-8236-f650863db622" />
 
-- 続いてその下にある「Music File / 楽曲ファイル」に [BoisterousBeeDance.mp3](https://github.com/user-attachments/files/26051746/BoisterousBeeDance.mp3) をダウンロードして、アップロードします。
+- 続いてその下にある「Music File / 楽曲ファイル」に  
+ [BoisterousBeeDance.mp3](https://github.com/user-attachments/files/26051746/BoisterousBeeDance.mp3) をダウンロードして、アップロードします。
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/730724d2-697c-4efc-9453-cf9cad9f6c11" />
 
