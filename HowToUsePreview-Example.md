@@ -20,7 +20,7 @@
 |setColor=#9999ff,#ffffcc,#ffffff,#ffccff,#ff9999|
 |frzColor=#00ffff,#6600ff,#cccc33,#999933$#00ffcc,#339999,#cccc33,#999933$#00ffff,#6600ff,#cccc33,#999933$#cc99ff,#9966ff,#cccc33,#999933$#ff99cc,#ff6699,#cccc33,#999933|
 |startFrame=0|
-|musicUrl=0391_BoisterousBeeDance.mp3|
+|musicUrl=BoisterousBeeDance.mp3|
 |releaseDate=2025-05-03|
 |customFont=Merriweather|titlefont=Merriweather|
 
