@@ -110,9 +110,9 @@
 
 - 続いて、楽曲ファイルをドラッグ＆ドロップで入れます。下記の表示になったことを確認して、「LOAD」ボタンを押してください。
 
-<img width="30%" alt="image" src="https://github.com/user-attachments/assets/f1364949-2629-4e46-b067-0d9ce0b0ae97" />
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/f1364949-2629-4e46-b067-0d9ce0b0ae97" />
 
-<img width="983" height="90450%" alt="image" src="https://github.com/user-attachments/assets/c7c30b0d-60b4-47be-8c24-f219e1b234a5" />
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/c7c30b0d-60b4-47be-8c24-f219e1b234a5" />
 
 - 譜面が表示されたことを確認します。
 - 1コマが16分を表し、下から上に向かって時間経過します。「Enter」を押すとそのタイミングで楽曲が流れます。再度「Enter」で止まります。
