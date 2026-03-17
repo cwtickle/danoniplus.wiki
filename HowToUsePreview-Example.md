@@ -15,7 +15,7 @@
 
 ### 譜面データ（コピーしてプレビューサイトに貼り付けて使います）
 ```
-|musicTitle=Boisterous Bee Dance,tickle w/ Suno AI,https://cw7.sakura.ne.jp/rdart/?artistId=1822,,230|
+|musicTitle=Boisterous Bee Dance,tickle w/ Suno AI,https://suno.com/@cwtickle,,230|
 |difData=7,Easy,3.5,70,2,10$7,Normal,3.5,70,2,14$7,Hard,3.5,70,2,20|
 |setColor=#9999ff,#ffffcc,#ffffff,#ffccff,#ff9999|
 |frzColor=#00ffff,#6600ff,#cccc33,#999933$#00ffcc,#339999,#cccc33,#999933$#00ffff,#6600ff,#cccc33,#999933$#cc99ff,#9966ff,#cccc33,#999933$#ff99cc,#ff6699,#cccc33,#999933|
@@ -155,7 +155,7 @@
 ### 1行目：musicTitle （楽曲情報）
 - 曲名、楽曲提供者名、楽曲提供者名のアドレス、（空白）、BPMの順に指定します。
 ```
-|musicTitle=Boisterous Bee Dance,tickle w/ Suno AI,https://cw7.sakura.ne.jp/rdart/?artistId=1822,,230|
+|musicTitle=Boisterous Bee Dance,tickle w/ Suno AI,https://suno.com/@cwtickle,,230|
 ```
 
 ### 2行目：difData （譜面情報）
