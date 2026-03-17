@@ -1,5 +1,7 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/HowToUsePreview-Example) | Japanese** 
 
+[^ プレビューサイトの使い方 へ戻る](./HowToUsePreview)
+
 # プレビューサイトの使い方 (実例)
 
 - [Dancing☆Onigiri Preview 🔗 ](https://danonicw.skr.jp/) を使った実例です。
