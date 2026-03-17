@@ -141,6 +141,7 @@
 <img width="50%" alt="image" src="https://github.com/user-attachments/assets/16108c58-40ec-49a7-93fe-5956cf8aa317" /><img width="50%" alt="image" src="https://github.com/user-attachments/assets/3c2d924d-c114-4e14-9628-8ebe4d094499" />
 
 - この状態でhtmlファイルをダブルクリックすると、ダンおにが起動しプレイできるようになります。
-- ファイルをサーバーにアップロードするときは、今回作成したフォルダごとアップロードすれば、遊べるようになります。
+- ファイルをサーバーにアップロードするときは、  
+今回作成したフォルダごとアップロードすれば、遊べるようになります。
 
 <img width="70%" alt="image" src="https://github.com/user-attachments/assets/f3bba5e3-f5d9-4113-84f6-820ecab97b3c" />
