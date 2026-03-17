@@ -214,5 +214,5 @@
 
 - [プレビューサイトの使い方](./HowToUsePreview)
 - [譜面の作成概要](./HowtoMake) -> プレビューサイトを使用しない従来の作成方法です
-- [作品データのWeb公開方法](./HowToFileUpload)
 - [エディターを利用した譜面作成の流れ (@superkuppabros/danoni-editor)](https://github.com/superkuppabros/danoni-editor/wiki/%E8%AD%9C%E9%9D%A2%E4%BD%9C%E6%88%90%E3%81%AE%E6%B5%81%E3%82%8C)
+- [作品データのWeb公開方法](./HowToFileUpload)
