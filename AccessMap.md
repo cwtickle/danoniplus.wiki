@@ -35,9 +35,10 @@
 
 ## Dancing☆Onigiriを作る
 ### 作り方を知りたい、公開したい
-- [譜面の作成概要](HowtoMake) ／ [ソースの構成](AboutSource)
+- 譜面の作成概要([従来版](./HowtoMake) ／ [プレビューサイト版](./HowToUsePreview-Example))
 - [エディターを使った譜面作成の流れ](https://github.com/superkuppabros/danoni-editor/wiki/%E8%AD%9C%E9%9D%A2%E4%BD%9C%E6%88%90%E3%81%AE%E6%B5%81%E3%82%8C) ／ [エディター操作早見表](https://github.com/superkuppabros/danoni-editor/wiki/%E6%93%8D%E4%BD%9C%E6%97%A9%E8%A6%8B%E8%A1%A8)
-- [作品データのWeb公開方法](HowToFileUpload) ／ [作品URLのクエリパラメーター仕様](QueryParameter)
+- [作品データのWeb公開方法](./HowToFileUpload) ／ [作品URLのクエリパラメーター仕様](./QueryParameter)
+- [ソースの構成](./AboutSource) ／ [プレビューサイトの使い方・仕様](./HowToUsePreview)
 
 ### Flash作品を移植したい、違いを知りたい
 - [ParaFla!ユーザ向け移行概要](forParaFlaUser) ／ [Flash版との機能差異](DifferenceFromFlashVer)
