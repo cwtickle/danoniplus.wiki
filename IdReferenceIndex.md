@@ -597,17 +597,16 @@
 - backSprite - 背景モーション(メイン)
   - backSprite*N*
 - mainSprite
-  - filterBar*N* - Appearance用の境界線フィルター
-  - borderBar*N* - 矢印描画（最大）境界線フィルター
   - filterView - Appearance(Hidden+/Sudden+)の表示率
   - mainSprite*N*
+    - filterBar*N* - Appearance用の境界線フィルター
     - stepSprite*N*
       - stepRoot*N* - ステップゾーン
         - stepShadow*N* - 本体の影部分
         - step*N* - 本体
         - stepDiv*N* - 空打ち時のオブジェクト
         - stepHit*N* - ヒット時のオブジェクト
-      - stepBar - Flat時のステップゾーンの代わり
+      - stepBar*N* - Flat時のステップゾーンの代わり
     - arrowSprite*N*
       - *arrowNameN*_*Cnt* - 矢印本体
         - sub*arrowNameN*_*Cnt*
