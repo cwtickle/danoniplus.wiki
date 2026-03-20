@@ -4,14 +4,14 @@
 [^ Back to Update Info](./UpdateInfo#-v45-changelog)
 
 [**<- v46**](./Changelog-latest) | **v45** | [**v44 ->**](./Changelog-v44)  
-(**🔖 [14 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av45)** )
+(**🔖 [15 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av45)** )
 
 ## 🔃 Files changed (v45)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v45.5.5/danoni_main.js)      | **v45.5.5**  |
-| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v45.5.5/danoni_constants.js) | **v45.5.5**  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v45.5.6/danoni_main.js)      | **v45.5.6**  |
+| /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v45.5.5/danoni_constants.js) | [v45.5.5](./Changelog-v45#v4555-2026-03-15)  |
 
 <details>
 <summary>Changed file list before v44</summary>
@@ -27,6 +27,17 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v45.5.6 ([2026-03-20](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.6))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v45.5.6/total)](https://github.com/cwtickle/danoniplus/archive/v45.5.6.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v45.5.6/support/v45?style=social)](https://github.com/cwtickle/danoniplus/compare/v45.5.6...support/v45#files_bucket)
+
+- 🐞 **C)** Swapping設定でStepAreaの一部設定のときに表示がおかしくなる問題を修正 ( PR [#2027](https://github.com/cwtickle/danoniplus/pull/2027) ) <- :boom: [**v39.0.0**](./Changelog-v39#v3900-2025-02-01)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v45.5.6)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v45.5.5...v45.5.6#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v45.5.6)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v45.5.6.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v45.5.6.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v45.5.6/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v45.5.6/js/lib/danoni_constants.js)
+> / 🎣 [**v46.2.1**](./Changelog-latest#v4621-2026-03-20)
 
 ## v45.5.5 ([2026-03-15](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.5))
 
