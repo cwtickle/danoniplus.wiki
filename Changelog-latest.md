@@ -6,13 +6,13 @@
 [^ Back to Update Info](./UpdateInfo#-v46-changelog)
 
 | **v46** | [**v45 ->**](./Changelog-v45)  
-(**🔖 [4 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av46)** )
+(**🔖 [5 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av46)** )
 
 ## 🔃 Files changed (v46)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v46.2.0/danoni_main.js)      | **v46.2.0**  |
+| /js       | danoni_main.js      | [📥](https://github.com/cwtickle/danoniplus/releases/download/v46.2.1/danoni_main.js)      | **v46.2.1**  |
 | /js/lib   | danoni_constants.js | [📥](https://github.com/cwtickle/danoniplus/releases/download/v46.1.0/danoni_constants.js) | [v46.1.0](./Changelog-latest#v4610-2026-03-15)  |
 
 <details>
@@ -29,6 +29,16 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v46.2.1 ([2026-03-20](https://github.com/cwtickle/danoniplus/releases/tag/v46.2.1))
+
+[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v46.2.1/total)](https://github.com/cwtickle/danoniplus/archive/v46.2.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v46.2.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v46.2.1...master#files_bucket)
+
+- 🐞 **C)** Swapping設定でStepAreaの一部設定のときに表示がおかしくなる問題を修正 ( PR [#2027](https://github.com/cwtickle/danoniplus/pull/2027) ) <- :boom: [**v39.0.0**](./Changelog-v39#v3900-2025-02-01)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v46.2.1)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v46.2.0...v46.2.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v46.2.1)
+> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v46.2.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v46.2.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v46.2.1/js/danoni_main.js)
 
 ## v46.2.0 ([2026-03-19](https://github.com/cwtickle/danoniplus/releases/tag/v46.2.0))
 
