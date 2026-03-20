@@ -15,16 +15,19 @@
 ※ 座標計算方法が異なるため、同様の修正は不可。リンク先は参考
 
 ## v43
+- Swapping設定でStepAreaの一部設定もしくはシャッフルグループが上下に跨るときに表示がおかしくなる ⇒ ( [v45.5.6](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.6) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.5...v44.5.6) )
 - StepAreaの一部設定でAppearanceフィルター位置が正しくないことがある ⇒ ( [v45.5.2](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2008) )  
 ※ 座標計算方法が異なるため、同様の修正は不可。リンク先は参考
 
 ## v42
+- Swapping設定でStepAreaの一部設定もしくはシャッフルグループが上下に跨るときに表示がおかしくなる ⇒ ( [v45.5.6](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.6) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.5...v44.5.6) )
 - ハイスコア表示でのCopyResultでExcessiveが前回のものを取得してしまう ⇒ ( [v46.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.0.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/2014) )
 - StepAreaの一部設定でAppearanceフィルター位置が正しくないことがある ⇒ ( [v45.5.2](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2008) )  
 ※ 座標計算方法が異なるため、同様の修正は不可。リンク先は参考
 - getTransform関数の定義に誤りがあり、利用できない ⇒ ( [v44.5.5](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.5) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.4...v44.5.5) )
 
 ## v41
+- Swapping設定でStepAreaの一部設定もしくはシャッフルグループが上下に跨るときに表示がおかしくなる ⇒ ( [v45.5.6](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.6) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.5...v44.5.6) )
 - ハイスコア表示でのCopyResultでExcessiveが前回のものを取得してしまう ⇒ ( [v46.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.0.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/2014) )
 - StepAreaの一部設定でAppearanceフィルター位置が正しくないことがある ⇒ ( [v45.5.2](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2008) )  
 ※ 座標計算方法が異なるため、同様の修正は不可。リンク先は参考
@@ -34,6 +37,7 @@
 - Displayオプションで右クリック操作時にundefinedが表示される ⇒ ( [v44.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.2.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1954) )
 
 ## v40
+- Swapping設定でStepAreaの一部設定もしくはシャッフルグループが上下に跨るときに表示がおかしくなる ⇒ ( [v45.5.6](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.6) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.5...v44.5.6) )
 - ハイスコア表示でのCopyResultでExcessiveが前回のものを取得してしまう ⇒ ( [v46.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.0.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/2014) )
 - StepAreaの一部設定でAppearanceフィルター位置が正しくないことがある ⇒ ( [v45.5.2](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2008) )  
 ※ 座標計算方法が異なるため、同様の修正は不可。リンク先は参考
