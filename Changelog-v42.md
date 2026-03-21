@@ -33,7 +33,7 @@
 
 ## v42.5.13 ([2026-02-26](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.13))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.13/)](https://github.com/cwtickle/danoniplus/archive/v42.5.13.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.13/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.13...support/v42#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.13/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v42.5.13/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.13/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.13...support/v42#files_bucket)
 
 - 🐞 **C)** 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる問題を修正 ( PR [#1977](https://github.com/cwtickle/danoniplus/pull/1977) ) <- :boom: [**v11.0.0**](./Changelog-v11#v1100-2019-12-14)
 
@@ -44,7 +44,7 @@
 
 ## v42.5.12 ([2026-02-24](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.12))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.12/)](https://github.com/cwtickle/danoniplus/archive/v42.5.12.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.12/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.12...support/v42#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.12/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v42.5.12/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.12/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.12...support/v42#files_bucket)
 
 - 🐞 **C)** g_presetObj.lblRenamesのページ名プロパティが未指定の場合に元の名前が表示される問題を修正 ( PR [#1975](https://github.com/cwtickle/danoniplus/pull/1975) ) <- :boom: [**v20.3.1**](./Changelog-v20#v2031-2021-02-24)
 
@@ -55,7 +55,7 @@
 
 ## v42.5.11 ([2026-02-18](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.11))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.11/)](https://github.com/cwtickle/danoniplus/archive/v42.5.11.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.11/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.11...support/v42#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.11/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v42.5.11/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.11/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.11...support/v42#files_bucket)
 
 - 🐞 **C)** Displayオプションで右クリック操作時にundefinedが表示される問題を修正 ( PR [#1954](https://github.com/cwtickle/danoniplus/pull/1954) ) <- :boom: [**v35.4.1**](./Changelog-v35#v3541-2024-02-23)
 
@@ -66,7 +66,7 @@
 
 ## v42.5.10 ([2026-01-31](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.10))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.10/)](https://github.com/cwtickle/danoniplus/archive/v42.5.10.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.10/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.10...support/v42#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.10/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v42.5.10/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.10/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.10...support/v42#files_bucket)
 
 - 🐞 **C)** 選曲画面でAudioからAudioPlayerに切り替えたときにAudioのイベントリスナーが削除されない問題を修正 ( PR [#1946](https://github.com/cwtickle/danoniplus/pull/1946) ) <- :boom: [**v41.2.0**](./Changelog-v41#v4120-2025-05-09)
 
@@ -77,7 +77,7 @@
 
 ## v42.5.9 ([2026-01-26](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.9))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.9/)](https://github.com/cwtickle/danoniplus/archive/v42.5.9.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.9/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.9...support/v42#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.9/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v42.5.9/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.9/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.9...support/v42#files_bucket)
 
 - 🐞 **C)** データ管理画面内で選曲画面のBGMが流れる問題を修正 ( PR [#1944](https://github.com/cwtickle/danoniplus/pull/1944) ) <- :boom: [**v41.2.0**](./Changelog-v41#v4120-2025-05-09)
 
@@ -88,7 +88,7 @@
 
 ## v42.5.8 ([2026-01-25](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.8))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.8/)](https://github.com/cwtickle/danoniplus/archive/v42.5.8.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.8/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.8...support/v42#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.8/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v42.5.8/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.8/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.8...support/v42#files_bucket)
 
 - 🛠️ 選曲画面中の再生処理のコード整理 ( PR [#1925](https://github.com/cwtickle/danoniplus/pull/1925) )
 - 🛠️ 選曲画面用と通常用の音楽再生変数を分離 ( PR [#1942](https://github.com/cwtickle/danoniplus/pull/1942) )
@@ -101,7 +101,7 @@
 
 ## v42.5.7 ([2026-01-24](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.7))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.7/)](https://github.com/cwtickle/danoniplus/archive/v42.5.7.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.7/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.7...support/v42#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.7/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v42.5.7/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.7/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.7...support/v42#files_bucket)
 
 - 🐞 **C)** ハイスコアデータのCopyResultでフリーズアロー数が取得できない問題を修正 ( PR [#1939](https://github.com/cwtickle/danoniplus/pull/1939) ) <- :boom: [**v36.2.0**](./Changelog-v36#v3620-2024-05-01)
 
@@ -112,7 +112,7 @@
 
 ## v42.5.6 ([2025-12-30](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.6))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.6/)](https://github.com/cwtickle/danoniplus/archive/v42.5.6.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.6/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.6...support/v42#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.6/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v42.5.6/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.6/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.6...support/v42#files_bucket)
 
 - 🐞 **A)** 環境により数フレーム曲再生がずれる問題を改善 ( PR [#1926](https://github.com/cwtickle/danoniplus/pull/1926), [#1928](https://github.com/cwtickle/danoniplus/pull/1928) ) <- :boom: [**v2.7.0**](./Changelog-v2#v270-2019-02-15)
 
@@ -123,7 +123,7 @@
 
 ## v42.5.4 ([2025-09-21](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.4))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.4/)](https://github.com/cwtickle/danoniplus/archive/v42.5.4.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.4/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.4...support/v42#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.4/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v42.5.4/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.4/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.4...support/v42#files_bucket)
 
 - 🛠️ g_lblNameObjにStepAreaの設定値を追加 ( PR [#1918](https://github.com/cwtickle/danoniplus/pull/1918) )
 
@@ -136,7 +136,7 @@
 
 ## v42.5.3 ([2025-08-31](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.3))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.3/)](https://github.com/cwtickle/danoniplus/archive/v42.5.3.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.3/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.3...support/v42#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.3/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v42.5.3/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.3/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.3...support/v42#files_bucket)
 
 - 🐞 **C)** musicNoの指定が無い場合にmusicTitleの4番目要素の値が反映されてしまう問題を修正 ( PR [#1907](https://github.com/cwtickle/danoniplus/pull/1907) ) <- :boom: [**v41.3.2**](./Changelog-v41#v4132-2025-05-15)
 - 🐞 **C)** 通常モード時にURLにscoreId=Xが指定されていた場合で、musicTitleの4番目要素の値が無視されることがある問題を修正 ( PR [#1907](https://github.com/cwtickle/danoniplus/pull/1907) ) <- :boom: [**v41.3.2**](./Changelog-v41#v4132-2025-05-15)
@@ -147,7 +147,7 @@
 
 ## v42.5.2 ([2025-08-27](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.2))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.2/)](https://github.com/cwtickle/danoniplus/archive/v42.5.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.2/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.2...support/v42#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.2/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v42.5.2/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.2/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.2...support/v42#files_bucket)
 
 - 🐞 **C)** 全体色変化と個別色変化が短いスパンで変わるとき、前の色に戻ることがある問題を修正 ( PR [#1905](https://github.com/cwtickle/danoniplus/pull/1905), Issue [#1904](https://github.com/cwtickle/danoniplus/pull/1904) ) <- :boom: [**v36.1.0**](./Changelog-v36#v3610-2024-04-18)
 
@@ -157,7 +157,7 @@
 
 ## v42.5.1 ([2025-08-25](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.1))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.1/)](https://github.com/cwtickle/danoniplus/archive/v42.5.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.1/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.1...support/v42#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v42.5.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.1/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.1...support/v42#files_bucket)
 
 - 🐞 **B)** 個別色変化先に初期色が含まれていると色変化が意図しないタイミングになる問題を修正（暫定） ( PR [#1902](https://github.com/cwtickle/danoniplus/pull/1902) ) <- :boom: [**v36.1.0**](./Changelog-v36#v3610-2024-04-18)
 
@@ -167,7 +167,7 @@
 
 ## v42.5.0 ([2025-08-22](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.0))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.0/)](https://github.com/cwtickle/danoniplus/archive/v42.5.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.0/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.0...support/v42#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.5.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v42.5.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.5.0/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.5.0...support/v42#files_bucket)
 
 - ⭐ 譜面番号固定時に分割したファイル側からも初期色が定義できるよう変更 ( PR [#1900](https://github.com/cwtickle/danoniplus/pull/1900) )
 
@@ -177,7 +177,7 @@
 
 ## v42.4.0 ([2025-08-21](https://github.com/cwtickle/danoniplus/releases/tag/v42.4.0))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.4.0/)](https://github.com/cwtickle/danoniplus/archive/v42.4.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.4.0/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.4.0...support/v42#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.4.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v42.4.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.4.0/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.4.0...support/v42#files_bucket)
 
 - ⭐ 1譜面目のみに適用する初期色設定（setColor1/frzColor1）の実装 ( PR [#1897](https://github.com/cwtickle/danoniplus/pull/1897) )
 - 🛠️ コードの整理 ( PR [#1896](https://github.com/cwtickle/danoniplus/pull/1896), [#1897](https://github.com/cwtickle/danoniplus/pull/1897) )
@@ -189,7 +189,7 @@
 
 ## v42.3.1 ([2025-06-28](https://github.com/cwtickle/danoniplus/releases/tag/v42.3.1))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.3.1/)](https://github.com/cwtickle/danoniplus/archive/v42.3.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.3.1/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.3.1...support/v42#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.3.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v42.3.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.3.1/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.3.1...support/v42#files_bucket)
 
 - 🛠️ レイヤー違いで同一スクロールになっている階層を一部のオプションでは同一と見做すよう変更 ( PR [#1894](https://github.com/cwtickle/danoniplus/pull/1894) )
 
@@ -199,7 +199,7 @@
 
 ## v42.3.0 ([2025-06-26](https://github.com/cwtickle/danoniplus/releases/tag/v42.3.0))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.3.0/)](https://github.com/cwtickle/danoniplus/archive/v42.3.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.3.0/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.3.0...support/v42#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.3.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v42.3.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.3.0/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.3.0...support/v42#files_bucket)
 
 - ⭐ StepArea設定において多層レイヤーに対応 ( PR [#1892](https://github.com/cwtickle/danoniplus/pull/1892) )
 - ⭐ スクロール反転・階層変更においてTransition指定に対応 ( PR [#1892](https://github.com/cwtickle/danoniplus/pull/1892) )
@@ -212,7 +212,7 @@
 
 ## v42.2.4 ([2025-06-20](https://github.com/cwtickle/danoniplus/releases/tag/v42.2.4))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.2.4/)](https://github.com/cwtickle/danoniplus/archive/v42.2.4.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.2.4/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.2.4...support/v42#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.2.4/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v42.2.4/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.2.4/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.2.4...support/v42#files_bucket)
 
 - 🐞 **B)** カスタムキーで定義する階層グループが実質機能していない問題を修正 ( PR [#1890](https://github.com/cwtickle/danoniplus/pull/1890) ) <- :boom: [**v39.1.0**](./Changelog-v39#v3910-2025-02-04)
 
@@ -224,7 +224,7 @@
 
 ## v42.2.3 ([2025-06-20](https://github.com/cwtickle/danoniplus/releases/tag/v42.2.3))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.2.3/)](https://github.com/cwtickle/danoniplus/archive/v42.2.3.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.2.3/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.2.3...support/v42#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.2.3/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v42.2.3/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.2.3/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.2.3...support/v42#files_bucket)
 
 - 🛠️ 曲個別と作品全体のコメントの共存ができるよう変更 ( PR [#1888](https://github.com/cwtickle/danoniplus/pull/1888) )
 - 🐞 **C)** 選曲モード時に作品全体のコメントを有効にすると、ボタンだけが表示される問題を修正 ( PR [#1888](https://github.com/cwtickle/danoniplus/pull/1888) ) <- :boom: [**v41.0.0**](./Changelog-v41#v4100-2025-04-12)
@@ -237,7 +237,7 @@
 
 ## v42.2.2 ([2025-06-18](https://github.com/cwtickle/danoniplus/releases/tag/v42.2.2))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.2.2/)](https://github.com/cwtickle/danoniplus/archive/v42.2.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.2.2/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.2.2...support/v42#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.2.2/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v42.2.2/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.2.2/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.2.2...support/v42#files_bucket)
 
 - 🐞 **A)** 選曲画面で楽曲フェードアウト中にカーソル移動すると、再生されたままになることがある問題を修正 ( PR [#1886](https://github.com/cwtickle/danoniplus/pull/1886) ) <- :boom: [**v41.2.0**](./Changelog-v41#v4120-2025-05-09)
 
@@ -247,7 +247,7 @@
 
 ## v42.2.1 ([2025-06-17](https://github.com/cwtickle/danoniplus/releases/tag/v42.2.1))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.2.1/)](https://github.com/cwtickle/danoniplus/archive/v42.2.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.2.1/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.2.1...support/v42#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.2.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v42.2.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.2.1/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.2.1...support/v42#files_bucket)
 
 - 🛠️ 9key系のデフォルトの最小横幅を本来必要な横幅長に変更 ( PR [#1883](https://github.com/cwtickle/danoniplus/pull/1883) )
 - 🛠️ 未使用プロパティを削除 ( PR [#1884](https://github.com/cwtickle/danoniplus/pull/1884) )
@@ -258,7 +258,7 @@
 
 ## v42.2.0 ([2025-06-15](https://github.com/cwtickle/danoniplus/releases/tag/v42.2.0))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.2.0/)](https://github.com/cwtickle/danoniplus/archive/v42.2.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.2.0/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.2.0...support/v42#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.2.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v42.2.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.2.0/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.2.0...support/v42#files_bucket)
 
 - 🛠️ キー別の最小横幅の算出方法を見直し ( PR [#1880](https://github.com/cwtickle/danoniplus/pull/1880), [#1881](https://github.com/cwtickle/danoniplus/pull/1881) )
 - 🛠️ 絵文字管理用オブジェクトを作成 ( PR [#1879](https://github.com/cwtickle/danoniplus/pull/1879) )
@@ -269,7 +269,7 @@
 
 ## v42.1.2 ([2025-06-08](https://github.com/cwtickle/danoniplus/releases/tag/v42.1.2))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.1.2/)](https://github.com/cwtickle/danoniplus/archive/v42.1.2.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.1.2/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.1.2...support/v42#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.1.2/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v42.1.2/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.1.2/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.1.2...support/v42#files_bucket)
 
 - 🛠️ 絵文字を直接ソースコード上に表示しないよう改善 ( PR [#1877](https://github.com/cwtickle/danoniplus/pull/1877) )
 - 🛠️ 確認のためだけに作成しているCanvas要素を使いまわすよう変更 ( PR [#1877](https://github.com/cwtickle/danoniplus/pull/1877) )
@@ -280,7 +280,7 @@
 
 ## v42.1.1 ([2025-06-08](https://github.com/cwtickle/danoniplus/releases/tag/v42.1.1))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.1.1/)](https://github.com/cwtickle/danoniplus/archive/v42.1.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.1.1/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.1.1...support/v42#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.1.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v42.1.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.1.1/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.1.1...support/v42#files_bucket)
 
 - 🛠️ 音楽データの読み込みパスの仕様を他のファイルと統一 ( PR [#1875](https://github.com/cwtickle/danoniplus/pull/1875) )
 
@@ -290,7 +290,7 @@
 
 ## v42.1.0 ([2025-06-07](https://github.com/cwtickle/danoniplus/releases/tag/v42.1.0))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.1.0/)](https://github.com/cwtickle/danoniplus/archive/v42.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.1.0/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.1.0...support/v42#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.1.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v42.1.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.1.0/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.1.0...support/v42#files_bucket)
 
 - ⭐ jsファイルのルートパス指定に対応 ( PR [#1873](https://github.com/cwtickle/danoniplus/pull/1873) )
 
@@ -300,7 +300,7 @@
 
 ## v42.0.0 ([2025-05-24](https://github.com/cwtickle/danoniplus/releases/tag/v42.0.0))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.0.0/)](https://github.com/cwtickle/danoniplus/archive/v42.0.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.0.0/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.0.0...support/v42#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v42.0.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v42.0.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v42.0.0/support/v42?style=social)](https://github.com/cwtickle/danoniplus/compare/v42.0.0...support/v42#files_bucket)
 
 - ⭐ 既定キーに9h, 9d, 11j, 12ikeyを追加 ( PR [#1868](https://github.com/cwtickle/danoniplus/pull/1868), [#1869](https://github.com/cwtickle/danoniplus/pull/1869), [#1870](https://github.com/cwtickle/danoniplus/pull/1870) ) 
 - ⭐ 11key, 11Lkeyの別キーモードに11ikeyを追加 ( PR [#1868](https://github.com/cwtickle/danoniplus/pull/1868) ) 
