@@ -32,17 +32,17 @@
 
 ## v46.2.1 ([2026-03-20](https://github.com/cwtickle/danoniplus/releases/tag/v46.2.1))
 
-[![GitHub Releases (by Release)](https://badgen.net/https/dl-danoniplus.qu7-52m.workers.dev/api/danoniplus/v46.2.1?nocache=1)](https://github.com/cwtickle/danoniplus/archive/v46.2.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v46.2.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v46.2.1...master#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v46.2.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.2.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v46.2.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v46.2.1...master#files_bucket)
 
 - 🐞 **C)** Swapping設定でStepAreaの一部設定のときに表示がおかしくなる問題を修正 ( PR [#2027](https://github.com/cwtickle/danoniplus/pull/2027) ) <- :boom: [**v39.0.0**](./Changelog-v39#v3900-2025-02-01)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v46.2.1)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v46.2.0...v46.2.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v46.2.1)
-> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v46.2.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v46.2.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v46.2.1/js/danoni_main.js)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.2.1/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.2.1/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v46.2.1/js/danoni_main.js)
 
 ## v46.2.0 ([2026-03-19](https://github.com/cwtickle/danoniplus/releases/tag/v46.2.0))
 
-[![GitHub Releases (by Release)](https://badgen.net/https/dl-danoniplus.qu7-52m.workers.dev/api/danoniplus/v46.2.0/?nocache=1)](https://github.com/cwtickle/danoniplus/archive/v46.2.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v46.2.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v46.2.0...master#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v46.2.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.2.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v46.2.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v46.2.0...master#files_bucket)
 
 - 🛠️ Swapping設定のグループ間入れ替え方法を一部変更 ( PR [#2022](https://github.com/cwtickle/danoniplus/pull/2022) )
 - 🛠️ Swapping設定で入れ替えた内容がオリジナルと同一の場合、OFFに戻す仕様に変更 ( PR [#2023](https://github.com/cwtickle/danoniplus/pull/2023) )
@@ -50,11 +50,11 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v46.2.0)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v46.1.0...v46.2.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v46.2.0)
-> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v46.2.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v46.2.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v46.2.0/js/danoni_main.js)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.2.0/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.2.0/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v46.2.0/js/danoni_main.js)
 
 ## v46.1.0 ([2026-03-15](https://github.com/cwtickle/danoniplus/releases/tag/v46.1.0))
 
-[![GitHub Releases (by Release)](https://badgen.net/https/dl-danoniplus.qu7-52m.workers.dev/api/danoniplus/v46.1.0/?nocache=1)](https://github.com/cwtickle/danoniplus/archive/v46.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v46.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v46.1.0...master#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v46.1.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.1.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v46.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v46.1.0...master#files_bucket)
 
 - ⭐ Swapping時に入れ替えしているステップゾーンに色を付けるよう変更 ( PR [#2018](https://github.com/cwtickle/danoniplus/pull/2018) )
 - ⭐ Swapping設定に「Mirror+」を追加 ( PR [#2020](https://github.com/cwtickle/danoniplus/pull/2020) )
@@ -63,23 +63,23 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v46.1.0)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v46.0.1...v46.1.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v46.1.0)
-> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v46.1.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v46.1.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v46.1.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v46.1.0/js/lib/danoni_constants.js)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.1.0/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.1.0/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v46.1.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v46.1.0/js/lib/danoni_constants.js)
 
 <img width="50%" alt="image" src="https://github.com/user-attachments/assets/ec47759e-bdb5-4b16-8e07-8aa0c6a2aaae" /><img width="50%" alt="image" src="https://github.com/user-attachments/assets/391ae541-fc52-4746-8a38-565fc7463bb5" />
 
 ## v46.0.1 ([2026-03-14](https://github.com/cwtickle/danoniplus/releases/tag/v46.0.1))
 
-[![GitHub Releases (by Release)](https://badgen.net/https/dl-danoniplus.qu7-52m.workers.dev/api/danoniplus/v46.0.1/?nocache=1)](https://github.com/cwtickle/danoniplus/archive/v46.0.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v46.0.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v46.0.1...master#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v46.0.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.0.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v46.0.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v46.0.1...master#files_bucket)
 
 - 🐞 **C)** Reverse設定のマウスオーバー時に他の設定の説明が入り込む問題を修正 ( PR [#2016](https://github.com/cwtickle/danoniplus/pull/2016) ) <- :boom: [**v45.4.0**](./Changelog-v45#v4540-2026-03-04)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v46.0.1)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v46.0.0...v46.0.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v46.0.1)
-> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v46.0.1.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v46.0.1.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v46.0.1/js/danoni_main.js)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.0.1/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.0.1/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v46.0.1/js/danoni_main.js)
 
 ## v46.0.0 ([2026-03-12](https://github.com/cwtickle/danoniplus/releases/tag/v46.0.0))
 
-[![GitHub Releases (by Release)](https://badgen.net/https/dl-danoniplus.qu7-52m.workers.dev/api/danoniplus/v46.0.0/?nocache=1)](https://github.com/cwtickle/danoniplus/archive/v46.0.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v46.0.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v46.0.0...master#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v46.0.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.0.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v46.0.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v46.0.0...master#files_bucket)
 
 - ⭐ Camoufrage設定に拡張設定を追加 ( PR [#2010](https://github.com/cwtickle/danoniplus/pull/2010), [#2011](https://github.com/cwtickle/danoniplus/pull/2011) )
 - 🛠️ 拡張設定周りのコード整理 ( PR [#2010](https://github.com/cwtickle/danoniplus/pull/2010), [#2011](https://github.com/cwtickle/danoniplus/pull/2011), [#2012](https://github.com/cwtickle/danoniplus/pull/2012), [#2013](https://github.com/cwtickle/danoniplus/pull/2013) )
@@ -88,7 +88,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v46.0.0)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v45.5.2...v46.0.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v46.0.0)
-> / 📥 **Download** ( [zip](https://github.com/cwtickle/danoniplus/archive/refs/tags/v46.0.0.zip) / [tar.gz](https://github.com/cwtickle/danoniplus/archive/refs/tags/v46.0.0.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v46.0.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v46.0.0/js/lib/danoni_constants.js)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.0.0/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.0.0/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v46.0.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v46.0.0/js/lib/danoni_constants.js)
 
 <img width="50%" alt="image" src="https://github.com/user-attachments/assets/4064cc9c-1ea8-49bf-b9c2-5ffecc9f5b83" /><img width="50%" alt="image" src="https://github.com/user-attachments/assets/7673111b-b8b3-41be-bf99-b21793c2a872" />
 
