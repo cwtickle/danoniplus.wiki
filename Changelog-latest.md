@@ -32,7 +32,7 @@
 
 ## v46.2.1 ([2026-03-20](https://github.com/cwtickle/danoniplus/releases/tag/v46.2.1))
 
-[![GitHub Releases (by Release)](https://badgen.net/https/dl-danoniplus.qu7-52m.workers.dev/api/danoniplus/v46.2.1)](https://github.com/cwtickle/danoniplus/archive/v46.2.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v46.2.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v46.2.1...master#files_bucket)
+[![GitHub Releases (by Release)](https://badgen.net/https/dl-danoniplus.qu7-52m.workers.dev/api/danoniplus/v46.2.1?nocache=1)](https://github.com/cwtickle/danoniplus/archive/v46.2.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v46.2.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v46.2.1...master#files_bucket)
 
 - 🐞 **C)** Swapping設定でStepAreaの一部設定のときに表示がおかしくなる問題を修正 ( PR [#2027](https://github.com/cwtickle/danoniplus/pull/2027) ) <- :boom: [**v39.0.0**](./Changelog-v39#v3900-2025-02-01)
 
@@ -42,7 +42,7 @@
 
 ## v46.2.0 ([2026-03-19](https://github.com/cwtickle/danoniplus/releases/tag/v46.2.0))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v46.2.0/total)](https://github.com/cwtickle/danoniplus/archive/v46.2.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v46.2.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v46.2.0...master#files_bucket)
+[![GitHub Releases (by Release)](https://badgen.net/https/dl-danoniplus.qu7-52m.workers.dev/api/danoniplus/v46.2.0/?nocache=1)](https://github.com/cwtickle/danoniplus/archive/v46.2.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v46.2.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v46.2.0...master#files_bucket)
 
 - 🛠️ Swapping設定のグループ間入れ替え方法を一部変更 ( PR [#2022](https://github.com/cwtickle/danoniplus/pull/2022) )
 - 🛠️ Swapping設定で入れ替えた内容がオリジナルと同一の場合、OFFに戻す仕様に変更 ( PR [#2023](https://github.com/cwtickle/danoniplus/pull/2023) )
@@ -54,7 +54,7 @@
 
 ## v46.1.0 ([2026-03-15](https://github.com/cwtickle/danoniplus/releases/tag/v46.1.0))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v46.1.0/total)](https://github.com/cwtickle/danoniplus/archive/v46.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v46.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v46.1.0...master#files_bucket)
+[![GitHub Releases (by Release)](https://badgen.net/https/dl-danoniplus.qu7-52m.workers.dev/api/danoniplus/v46.1.0/?nocache=1)](https://github.com/cwtickle/danoniplus/archive/v46.1.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v46.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v46.1.0...master#files_bucket)
 
 - ⭐ Swapping時に入れ替えしているステップゾーンに色を付けるよう変更 ( PR [#2018](https://github.com/cwtickle/danoniplus/pull/2018) )
 - ⭐ Swapping設定に「Mirror+」を追加 ( PR [#2020](https://github.com/cwtickle/danoniplus/pull/2020) )
@@ -69,7 +69,7 @@
 
 ## v46.0.1 ([2026-03-14](https://github.com/cwtickle/danoniplus/releases/tag/v46.0.1))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v46.0.1/total)](https://github.com/cwtickle/danoniplus/archive/v46.0.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v46.0.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v46.0.1...master#files_bucket)
+[![GitHub Releases (by Release)](https://badgen.net/https/dl-danoniplus.qu7-52m.workers.dev/api/danoniplus/v46.0.1/?nocache=1)](https://github.com/cwtickle/danoniplus/archive/v46.0.1.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v46.0.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v46.0.1...master#files_bucket)
 
 - 🐞 **C)** Reverse設定のマウスオーバー時に他の設定の説明が入り込む問題を修正 ( PR [#2016](https://github.com/cwtickle/danoniplus/pull/2016) ) <- :boom: [**v45.4.0**](./Changelog-v45#v4540-2026-03-04)
 
@@ -79,7 +79,7 @@
 
 ## v46.0.0 ([2026-03-12](https://github.com/cwtickle/danoniplus/releases/tag/v46.0.0))
 
-[![GitHub Releases (by Release)](https://img.shields.io/github/downloads/cwtickle/danoniplus/v46.0.0/total)](https://github.com/cwtickle/danoniplus/archive/v46.0.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v46.0.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v46.0.0...master#files_bucket)
+[![GitHub Releases (by Release)](https://badgen.net/https/dl-danoniplus.qu7-52m.workers.dev/api/danoniplus/v46.0.0/?nocache=1)](https://github.com/cwtickle/danoniplus/archive/v46.0.0.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v46.0.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v46.0.0...master#files_bucket)
 
 - ⭐ Camoufrage設定に拡張設定を追加 ( PR [#2010](https://github.com/cwtickle/danoniplus/pull/2010), [#2011](https://github.com/cwtickle/danoniplus/pull/2011) )
 - 🛠️ 拡張設定周りのコード整理 ( PR [#2010](https://github.com/cwtickle/danoniplus/pull/2010), [#2011](https://github.com/cwtickle/danoniplus/pull/2011), [#2012](https://github.com/cwtickle/danoniplus/pull/2012), [#2013](https://github.com/cwtickle/danoniplus/pull/2013) )
