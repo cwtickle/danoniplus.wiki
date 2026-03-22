@@ -377,13 +377,13 @@
 / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v1.0.1/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v1.0.1/archive.tar.gz) )
 
 ## v1.0.0 ([2018-11-25](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1))
-[![support](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v1.0.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/7fb6b90/archive.zip?real=v1.0.0) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/7fb6b90/support/v1?style=social&label=Commits%20since%20v1.0.0)](https://github.com/cwtickle/danoniplus/compare/7fb6b90...support/v1#files_bucket)
+[![support](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v1.0.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v1.0.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/7fb6b90/support/v1?style=social&label=Commits%20since%20v1.0.0)](https://github.com/cwtickle/danoniplus/compare/7fb6b90...support/v1#files_bucket)
 - ⭐️ Clear, Failed条件及び結果画面のモーションを追加 ( PR [#109](https://github.com/cwtickle/danoniplus/pull/109) )
 - ⭐️ Gaugeオプションの実装 ( PR [#109](https://github.com/cwtickle/danoniplus/pull/109) )
 - 🐞 IE11でゲーム開始直後に止まる問題を修正 ( PR [#108](https://github.com/cwtickle/danoniplus/pull/108) ) <- :boom: **initial**
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/7fb6b90)
 / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/f03b2ca...7fb6b90#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v1.0.0)
-/ 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/7fb6b90/archive.zip?real=v1.0.0) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/7fb6b90/archive.tar.gz?real=v1.0.0) )
+/ 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v1.0.0/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v1.0.0/archive.tar.gz) )
 
 [**<- v2**](Changelog-v2) | **v1** | [**v0 ->**](Changelog-v0)
