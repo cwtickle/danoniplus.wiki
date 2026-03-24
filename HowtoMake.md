@@ -8,10 +8,9 @@
 - ブラウザ ([Chromeブラウザ](https://www.google.co.jp/chrome/)推奨です。）  
 ※必要に応じて、[ローカルでのプレイ方法](HowToLocalPlay)も参考にしてください。
 
-- Dancing☆Onigiri(CW Edition)ソース一式  
-(GitHubの[Releases](https://github.com/cwtickle/danoniplus/releases), もしくは`git clone`にてダウンロード)
-  - Releasesからダウンロードする場合は、  
-「download@バージョン名」のアイコンもしくは「Source code(zip)」を押すと一式がダウンロードできます。
+- Dancing☆Onigiri(CW Edition)ソース一式    
+[![Download](https://dl-danoniplus.qu7-52m.workers.dev/dl-button/danoniplus/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/latest/archive.zip)
+
 - Dancing☆Onigiriエディター　※いずれかを利用します。
   - [Dancing☆Onigiri エディター(CW Edition 対応)](https://superkuppabros.github.io/danoni-editor/)
   - [気分転換にRPG](http://www.kt-rpg.sakura.ne.jp/)   (利用の際はテンプレートファイルの置き換えを推奨)
