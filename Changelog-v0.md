@@ -307,30 +307,35 @@
 ----
 
 ### v0.39.x (2018-10-27)
+[![support](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v0.39.x/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v0.39.x/archive.zip)
 - 速度変化（個別加速）を実装
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/7f94775) / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/69a56a0...7f94775)
  / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v0.39.x) / 📃 [**Main source**](https://github.com/cwtickle/danoniplus/raw/7f94775/js/danoni_main.js)
 
 ### v0.38.x (2018-10-27)
+[![support](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v0.38.x/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v0.38.x/archive.zip)
 - パーフェクト演出（暫定）を追加
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/69a56a0) / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/a47b359...69a56a0)
  / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v0.38.x) / 📃 [**Main source**](https://github.com/cwtickle/danoniplus/raw/69a56a0/js/danoni_main.js)
 
 ### v0.37.x (2018-10-27)
+[![support](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v0.37.x/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v0.37.x/archive.zip)
 - オートプレイ実装、ステップゾーンの挙動を一部見直し、AAのフリーズアローを実装
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/a47b359) / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/f230661...a47b359)
  / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v0.37.x) / 📃 [**Main source**](https://github.com/cwtickle/danoniplus/raw/a47b359/js/danoni_main.js)
 
 ### v0.36.x (2018-10-27)
+[![support](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v0.36.x/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v0.36.x/archive.zip)
 - 判定キャラクタを追加
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/f230661) / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/88e39c8...f230661)
  / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v0.36.x) / 📃 [**Main source**](https://github.com/cwtickle/danoniplus/raw/f230661/js/danoni_main.js)
 
 ### v0.35.x (2018-10-26)
+[![support](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v0.35.x/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v0.35.x/archive.zip)
 - 11W, 15Akeyを追加、Enterキーによる画面移動・Shift+Delによる強制終了実装
 - スコア計算式修正、9ikeyのキーコンのデフォルトをオリジナルに戻す
 
@@ -338,6 +343,7 @@
  / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v0.35.x) / 📃 [**Main source**](https://github.com/cwtickle/danoniplus/raw/88e39c8/js/danoni_main.js)
 
 ### v0.34.x (2018-10-24)
+[![support](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v0.34.x/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v0.34.x/archive.zip)
 - 結果スコア実装（暫定）、ランク表示を暫定で追加
 - フリーズアロー失敗判定が多重になる不具合を修正
 
@@ -345,42 +351,49 @@
  / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v0.34.x) / 📃 [**Main source**](https://github.com/cwtickle/danoniplus/raw/f3c91de/js/danoni_main.js)
 
 ### v0.33.x (2018-10-24)
+[![support](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v0.33.x/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v0.33.x/archive.zip)
 - 17key、9ikeyのステップゾーン配置に対応
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/9dcce95) / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/fc2aea9...9dcce95)
  / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v0.33.x) / 📃 [**Main source**](https://github.com/cwtickle/danoniplus/raw/9dcce95/js/danoni_main.js)
 
 ### v0.32.x (2018-10-24)
+[![support](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v0.32.x/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v0.32.x/archive.zip)
 - 曲時間表示追加、譜面データからのフェードイン・アウト実装
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/fc2aea9) / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/936f6f1...fc2aea9)
  / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v0.32.x) / 📃 [**Main source**](https://github.com/cwtickle/danoniplus/raw/fc2aea9/js/danoni_main.js)
 
 ### v0.31.x (2018-10-22)
+[![support](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v0.31.x/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v0.31.x/archive.zip)
 - フリーズアローの実装
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/936f6f1) / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/4fd2bc8...936f6f1)
  / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v0.31.x) / 📃 [**Main source**](https://github.com/cwtickle/danoniplus/raw/936f6f1/js/danoni_main.js)
 
 ### v0.29.x (2018-10-21)
+[![support](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v0.29.x/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v0.29.x/archive.zip)
 - Speed/Adjustmentに対して逆回しボタン（右クリック操作）を追加
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/4fd2bc8) / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/50ceba1...4fd2bc8)
  / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v0.29.x) / 📃 [**Main source**](https://github.com/cwtickle/danoniplus/raw/4fd2bc8/js/danoni_main.js)
 
 ### v0.28.x (2018-10-21)
+[![support](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v0.28.x/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v0.28.x/archive.zip)
 - 音楽の再生が不安定な事象を改善、曲中リトライ・タイトルバックに対応
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/50ceba1) / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/936422e...50ceba1)
  / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v0.28.x) / 📃 [**Main source**](https://github.com/cwtickle/danoniplus/raw/50ceba1/js/danoni_main.js)
 
 ### v0.27.x (2018-10-21)
+[![support](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v0.27.x/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v0.27.x/archive.zip)
 - フェードイン（譜面データから指定）に対応
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/936422e) / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/dc8de48...936422e)
  / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v0.27.x) / 📃 [**Main source**](https://github.com/cwtickle/danoniplus/raw/936422e/js/danoni_main.js)
 
 ### v0.26.x (2018-10-21)
+[![support](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v0.26.x/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v0.26.x/archive.zip)
 - 歌詞表示に対応、速度変化の不具合を修正
 - Tweetリンク実装、プレイ中の曲名表示実装
 - タイトルの曲名文字サイズの調整
@@ -389,6 +402,7 @@
  / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v0.26.x) / 📃 [**Main source**](https://github.com/cwtickle/danoniplus/raw/dc8de48/js/danoni_main.js)
 
 ### v0.25.x (2018-10-20)
+[![support](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v0.25.x/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v0.25.x/archive.zip)
 - 楽曲再生同期の仮実装、Boost/Brake実装
 - 矢印判定の実装、判定用表示の追加
 - サンプルをhtml5用に置き換え、リザルト画面一部実装
