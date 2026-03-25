@@ -3,7 +3,7 @@
 | [< 実行時エラー一覧](./ErrorList) || **ID一覧** | [オブジェクト一覧 >](./ObjectReferenceIndex) |
 
 # IDリファレンス
-- Base Version: [**v46.0.0**](./Changelog-latest#4600-2026-03-12)  
+- Base Version: [**v46.3.0**](./Changelog-latest#4630-2026-03-25)  
 
 ## タイトル画面（通常モード）
 <img src="./wiki/id01_title.png" width="100%">
@@ -630,6 +630,8 @@
   - lifeBackObj - ライフ背景オブジェクト
   - lifeBar - ライフゲージ本体
   - lifeBorderObj - ライフのノルマライン
+  - lifeBackFrzObj - FrzReturn用のライフ背景。FrzReturn有効時のみ作成
+  - lifeBarFrz - FrzReturn用のライフ本体。FrzReturn有効時のみ作成
 - judgeSprite
   - wordSprite - 歌詞表示エリア
     - lblword*N*
