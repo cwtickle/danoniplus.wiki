@@ -6,14 +6,14 @@
 [^ Back to Update Info](./UpdateInfo#-v46-changelog)
 
 | **v46** | [**v45 ->**](./Changelog-v45)  
-(**🔖 [6 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av46)** )
+(**🔖 [7 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av46)** )
 
 ## 🔃 Files changed (v46)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.3.0/danoni_main.js)      | **v46.3.0**  |
-| /js/lib   | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.3.0/danoni_constants.js) | **v46.3.0**  |
+| /js       | danoni_main.js      | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.4.0/danoni_main.js)      | **v46.4.0**  |
+| /js/lib   | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.4.0/danoni_constants.js) | **v46.4.0**  |
 
 <details>
 <summary>Changed file list before v45</summary>
@@ -29,6 +29,20 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v46.4.0 ([2026-03-26](https://github.com/cwtickle/danoniplus/releases/tag/v46.4.0))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v46.4.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.4.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v46.4.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v46.4.0...master#files_bucket)
+
+- 🛠️ 座標系のオブジェクト結合処理の見直し ( PR [#2034](https://github.com/cwtickle/danoniplus/pull/2034), [#2035](https://github.com/cwtickle/danoniplus/pull/2035) )
+- 🛠️ ライフゲージ周りのコード整理 ( PR [#2034](https://github.com/cwtickle/danoniplus/pull/2034) )
+- 🛠️ FrzReturn用ゲージのサイズ調整 ( PR [#2033](https://github.com/cwtickle/danoniplus/pull/2033) )
+- 🛠️ shuffleUse=groupのときのキーコンフィグ画面のメッセージを変更 ( PR [#2036](https://github.com/cwtickle/danoniplus/pull/2036) )
+- 🐞 **C)** プレイ画面ショートカットキー変更時に割り当て不可の組合せが反応してしまうことがある問題を修正 ( PR [#2036](https://github.com/cwtickle/danoniplus/pull/2036) ) <- :boom: [**v38.3.0**](./Changelog-v38#v3830-2025-01-08)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v46.4.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v46.3.0...v46.4.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v46.4.0)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.4.0/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.4.0/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v46.4.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v46.4.0/js/lib/danoni_constants.js)
 
 ## v46.3.0 ([2026-03-25](https://github.com/cwtickle/danoniplus/releases/tag/v46.3.0))
 
