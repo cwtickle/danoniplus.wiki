@@ -4,13 +4,13 @@
 [^ Back to Update Info](./UpdateInfo#-v39-changelog)
 
 [**<- v40**](./Changelog-v40) | **v39** | [**v38 ->**](./Changelog-v38)  
-(**🔖 [33 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av39)** )
+(**🔖 [34 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av39)** )
 
 ## 🔃 Files changed (v39)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v39.8.20/danoni_main.js)      | **v39.8.20**  |
+| /js       | danoni_main.js      | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v39.8.21/danoni_main.js)      | **v39.8.21**  |
 | /js/lib   | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v39.8.18/danoni_constants.js) | [v39.8.18](./Changelog-v39#v39818-2026-03-06)  |
 | /skin     | danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css                                                                            | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v39.0.0/skin_css.zip)          | [v39.0.0](./Changelog-v39#v3900-2025-02-01) |
 | /css      | danoni_main.css                                                                                                                                        | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v39.0.0/danoni_main.css)       | [v39.0.0](./Changelog-v39#v3900-2025-02-01) |
@@ -27,6 +27,18 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v39.8.21 ([2026-03-26](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.21))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v39.8.21/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v39.8.21/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v39.8.21/support/v39?style=social)](https://github.com/cwtickle/danoniplus/compare/v39.8.21...support/v39#files_bucket)
+
+- 🛠️ shuffleUse=groupのときのキーコンフィグ画面のメッセージを変更 ( PR [#2036](https://github.com/cwtickle/danoniplus/pull/2036) )
+- 🐞 **C)** プレイ画面ショートカットキー変更時に割り当て不可の組合せが反応してしまうことがある問題を修正 ( PR [#2036](https://github.com/cwtickle/danoniplus/pull/2036) ) <- :boom: [**v38.3.0**](./Changelog-v38#v3830-2025-01-08)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v39.8.21)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v39.8.20...v39.8.21#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v39.8.21)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v39.8.21/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v39.8.21/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v39.8.21/js/danoni_main.js)
+> / 🎣 [**v46.4.0**](./Changelog-latest#v4640-2026-03-26)
 
 ## v39.8.20 ([2026-03-20](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.20))
 
