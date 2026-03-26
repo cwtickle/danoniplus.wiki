@@ -4,13 +4,13 @@
 [^ Back to Update Info](./UpdateInfo#-v45-changelog)
 
 [**<- v46**](./Changelog-latest) | **v45** | [**v44 ->**](./Changelog-v44)  
-(**🔖 [15 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av45)** )
+(**🔖 [16 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av45)** )
 
 ## 🔃 Files changed (v45)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v45.5.6/danoni_main.js)      | **v45.5.6**  |
+| /js       | danoni_main.js      | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v45.5.7/danoni_main.js)      | **v45.5.76**  |
 | /js/lib   | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v45.5.5/danoni_constants.js) | [v45.5.5](./Changelog-v45#v4555-2026-03-15)  |
 
 <details>
@@ -27,6 +27,18 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v45.5.7 ([2026-03-26](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.7))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v45.5.7/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v45.5.7/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v45.5.7/support/v45?style=social)](https://github.com/cwtickle/danoniplus/compare/v45.5.7...support/v45#files_bucket)
+
+- 🛠️ shuffleUse=groupのときのキーコンフィグ画面のメッセージを変更 ( PR [#2036](https://github.com/cwtickle/danoniplus/pull/2036) )
+- 🐞 **C)** プレイ画面ショートカットキー変更時に割り当て不可の組合せが反応してしまうことがある問題を修正 ( PR [#2036](https://github.com/cwtickle/danoniplus/pull/2036) ) <- :boom: [**v38.3.0**](./Changelog-v38#v3830-2025-01-08)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v45.5.7)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v45.5.6...v45.5.7#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v45.5.7)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v45.5.7/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v45.5.7/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v45.5.7/js/danoni_main.js)
+> / 🎣 [**v46.4.0**](./Changelog-latest#v4640-2026-03-26)
 
 ## v45.5.6 ([2026-03-20](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.6))
 
