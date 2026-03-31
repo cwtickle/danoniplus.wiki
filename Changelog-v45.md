@@ -4,14 +4,14 @@
 [^ Back to Update Info](./UpdateInfo#-v45-changelog)
 
 [**<- v46**](./Changelog-latest) | **v45** | [**v44 ->**](./Changelog-v44)  
-(**🔖 [16 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av45)** )
+(**🔖 [17 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av45)** )
 
 ## 🔃 Files changed (v45)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v45.5.7/danoni_main.js)      | **v45.5.76**  |
-| /js/lib   | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v45.5.5/danoni_constants.js) | [v45.5.5](./Changelog-v45#v4555-2026-03-15)  |
+| /js       | danoni_main.js      | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v45.5.8/danoni_main.js)      | **v45.5.8**  |
+| /js/lib   | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v45.5.8/danoni_constants.js) | **v45.5.8**  |
 
 <details>
 <summary>Changed file list before v44</summary>
@@ -27,6 +27,17 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v45.5.8 ([2026-03-31](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.8))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v45.5.8/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v45.5.8/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v45.5.8/support/v45?style=social)](https://github.com/cwtickle/danoniplus/compare/v45.5.8...support/v45#files_bucket)
+
+- 🛠️ Reverse設定とEx-Settingで使用するReverseの変数を内部的に分離 ( PR [#2044](https://github.com/cwtickle/danoniplus/pull/2044) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v45.5.8)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v45.5.7...v45.5.8#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v45.5.8)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v45.5.8/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v45.5.8/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v45.5.8/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v45.5.8/js/lib/danoni_constants.js)
+> / 🎣 [**v46.5.2**](./Changelog-latest#v4652-2026-03-31)
 
 ## v45.5.7 ([2026-03-26](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.7))
 
