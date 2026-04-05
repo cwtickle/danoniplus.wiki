@@ -35,7 +35,7 @@
 - 🛠️ ローカルストレージに保存されているColorTypeの読み込み部分のコードを見直し ( PR [#2047](https://github.com/cwtickle/danoniplus/pull/2047) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v45.5.9)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v45.5.7...v45.5.9#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v45.5.9)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v45.5.8...v45.5.9#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v45.5.9)
 > / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v45.5.9/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v45.5.9/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v45.5.9/js/danoni_main.js)
 > / 🎣 [**v46.5.3**](./Changelog-latest#v4653-2026-04-05)
 
