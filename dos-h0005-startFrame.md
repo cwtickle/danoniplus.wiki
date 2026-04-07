@@ -3,7 +3,7 @@
 
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [プレイ時間制御・譜面位置調整](dos_header#-プレイ時間制御譜面位置調整)
 
-| [<- dummyId](dos-h0042-dummyId) || **startFrame** | [blankFrame ->](dos-h0006-blankFrame) |
+| [<- difCustomLink](dos-h0105-difCustomLink) || **startFrame** | [blankFrame ->](dos-h0006-blankFrame) |
 
 ## startFrame
 - プレイ開始フレーム数（譜面別）の設定
@@ -40,4 +40,4 @@ ver13.6.0以降は疑似タイマー表記(`分:秒.差分フレーム数`)に�
 |[v3.11.0](https://github.com/cwtickle/danoniplus/releases/tag/v3.11.0)|・"$"区切りで譜面毎にstartFrameを設定できるように変更|
 |[v1.0.0<br>(v0.42.0)](https://github.com/cwtickle/danoniplus/releases/tag/v1.0.1)|・初回実装|
 
-| [<- dummyId](dos-h0042-dummyId) || **startFrame** | [blankFrame ->](dos-h0006-blankFrame) |
+| [<- difCustomLink](dos-h0105-difCustomLink) || **startFrame** | [blankFrame ->](dos-h0006-blankFrame) |
