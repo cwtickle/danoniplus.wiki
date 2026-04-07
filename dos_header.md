@@ -21,8 +21,8 @@ ParaFla版をベースとしているため、ほとんどの項目はそのま�
 - [musicGroup](dos-h0102-musicGroup) [:pencil:](dos-h0102-musicGroup/_edit) 選曲モード時の楽曲グループ設定
 - [musicFolder](dos-h0013-musicFolder) [:pencil:](dos-h0013-musicFolder/_edit) 楽曲ファイルの格納先
 - [dummyId](dos-h0042-dummyId) (◇) [:pencil:](dos-h0042-dummyId/_edit) ダミー譜面に割り当てる譜面番号の指定
-- [difColor](dos-h0104-difColor) (◇) [:pencil:](dos-h0104-difColor/_edit) 選曲画面で使用する難易度別の色
-- [difCustomLink](dos-h0105-difCustomLink) (◇) [:pencil:](dos-h0105-difCustomLink/_edit) 選曲画面の譜面からリンクできるURLの設定
+- [difColor](dos-h0104-difColor) [:pencil:](dos-h0104-difColor/_edit) 選曲画面で使用する難易度別の色
+- [difCustomLink](dos-h0105-difCustomLink) [:pencil:](dos-h0105-difCustomLink/_edit) 選曲画面の譜面からリンクできるURLの設定
 
 ## ⏳ プレイ時間制御・譜面位置調整
 - [startFrame](dos-h0005-startFrame) (◇, ★) [:pencil:](dos-h0005-startFrame/_edit) プレイ開始フレーム数
