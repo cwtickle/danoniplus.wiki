@@ -3,7 +3,7 @@
 | [< 実行時エラー一覧](./ErrorList) || **ID一覧** | [オブジェクト一覧 >](./ObjectReferenceIndex) |
 
 # IDリファレンス
-- Base Version: [**v46.3.0**](./Changelog-latest#4630-2026-03-25)  
+- Base Version: [**v46.6.0**](./Changelog-latest#4660-2026-04-07)  
 
 ## タイトル画面（通常モード）
 <img src="./wiki/id01_title.png" width="100%">
@@ -55,6 +55,11 @@
 - btnMusicSelectNext
 - btnMusicSelectRandom
 - lblMusicCnt
+- lblCommentM
+  - lblDifNameInfoM
+  - lblDiffiInfoM
+  - lblNotesInfoM
+  - lblCommentInfoM
 - lblComment [[commentVal](dos-h0066-commentVal)] - コメントエリア
 - lblBgmVolume
 - btnBgmMute
