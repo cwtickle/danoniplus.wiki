@@ -1,6 +1,6 @@
-**[English](https://github.com/cwtickle/danoniplus-docs/wiki/dos-h0042-dummyId) | Japanese** 
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/dos-h0104-difColor) | Japanese** 
 
-[Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [楽曲・譜面情報](dos_header#-楽曲譜面情報)
+[Home](./) &gt; [譜面ヘッダー仕様](./dos_header) &gt; [楽曲・譜面情報](./dos_header#-楽曲譜面情報)
 
 | [<- dummyId](./dos-h0042-dummyId) | **difColor** | [difCustomLink ->](dos-h0105-difCustomLink) |
 
