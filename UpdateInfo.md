@@ -30,7 +30,7 @@
 - [ゲーム内で使用できるショートカット](./Shortcut)
 - [ID一覧](./IdReferenceIndex)
 - [アップグレードガイド](./MigrationGuide)
-- 譜面ヘッダー仕様 ( [settingUse](./dos-h0035-settingUse) )
+- 譜面ヘッダー仕様 ( [settingUse](./dos-h0035-settingUse) / [difData](./dos-h0002-difData) / [packageName](./dos-h0101-packageName) / [difColor](./dos-h0104-difColor) / [difCustomLink](./dos-h0105-difCustomLink) )
 - 共通設定ファイル仕様 ( [オプション有効化](./dos-s0006-settingUse) )
 
 ## ⭐ v45 ([Changelog](./Changelog-v45))
