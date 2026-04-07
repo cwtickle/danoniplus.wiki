@@ -21,6 +21,20 @@
 
 <img width="60%" alt="image" src="https://github.com/user-attachments/assets/66cf48e4-b0f7-4f0e-8540-dfe5690ee3e1" />
 
+### 補足
+- ここで設定した内容は内部的には`g_headerObj.difColorList`に格納され、下記の形式で保存されます。
+- カスタムJSにてこのデータを利用して他の画面への色付けが可能です。
+```javascript
+g_headerObj.difColorList = [
+    {threshold: 5, color: ``},
+    {threshold: 10, color: `#9999ff`},
+    {threshold: 15, color: `#ff9999`},
+    {threshold: 20, color: `#ffff00`},
+    {threshold: 25, color: `#cc99ff`},
+    {threshold: Infinity, color: ``},
+];
+```
+
 ### 関連項目
 - [**difData**](dos-h0002-difData) [:pencil:](dos-h0002-difData/_edit) 譜面情報 
 
