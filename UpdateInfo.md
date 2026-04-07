@@ -15,10 +15,14 @@
 - Swapping設定に「Mirror+」を追加
 - FrzReturn設定のときに矢印をトリガーに回転するタイミングを視覚化するゲージを追加
 - カスタム関数内でエラーが発生した場合にメイン処理を極力止めないように変更
+- 選曲画面で楽曲別コメントの上部に譜面情報を追加
+- 選曲画面について難易度配色の機能を追加
+- 選曲画面について譜面別のカスタムリンク機能を追加
+- 選曲画面でBGM利用フラグを追加、BGMをデフォルトOFFに変更
 
 ### 💡 Feature Updates
 
-- [**v46.5.0**](https://github.com/cwtickle/danoniplus/releases/tag/v46.5.0) / [v46.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.4.0) / [v46.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.3.0) / [v46.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.2.0) / [v46.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.1.0) / [**v46.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v46.0.0)
+- [**v46.6.0**](https://github.com/cwtickle/danoniplus/releases/tag/v46.6.0) / [**v46.5.0**](https://github.com/cwtickle/danoniplus/releases/tag/v46.5.0) / [v46.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.4.0) / [v46.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.3.0) / [v46.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.2.0) / [v46.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.1.0) / [**v46.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v46.0.0)
 
 ### 📔 Documentation
 
