@@ -11,7 +11,7 @@
 ```
 |difCustomLink=
 4,https://xxxx.ne.jp/danonitest/x003_musicSelectTest.html?scoreId=4
-5,https://xxxx.ne.jp/danonitest/x003_musicSelectTest.html?scoreId=5
+5,./x003_musicSelectTest.html?scoreId=5
 |
 ```
 ### 説明
