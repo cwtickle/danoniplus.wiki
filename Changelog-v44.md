@@ -28,7 +28,7 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
-## v44.5.14 ([2026-04-05](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.14))
+## v44.5.14 ([2026-04-10](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.14))
 
 [![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v44.5.14/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.5.14/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.5.14/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.5.14...support/v44#files_bucket)
 
