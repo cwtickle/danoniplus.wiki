@@ -28,15 +28,15 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
-## v44.5.13 ([2026-04-05](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.13))
+## v44.5.14 ([2026-04-05](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.14))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v44.5.13/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.5.13/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.5.13/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.5.13...support/v44#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v44.5.14/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.5.14/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.5.14/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.5.14...support/v44#files_bucket)
 
 - 🛠️ ゲージ推移グラフの描画についてグラフの上端・下端が収まるよう調整、描画方法見直し ( PR [#2054](https://github.com/cwtickle/danoniplus/pull/2054) )
 
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v44.5.13)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v44.5.12...v44.5.13#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v44.5.13)
-> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.5.13/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.5.13/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v44.5.13/js/danoni_main.js)
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v44.5.14)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v44.5.13...v44.5.14#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v44.5.14)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.5.14/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.5.14/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v44.5.14/js/danoni_main.js)
 > / 🎣 [**v46.6.1**](./Changelog-latest#v4661-2026-04-10)
 
 ## v44.5.13 ([2026-04-05](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.13))
