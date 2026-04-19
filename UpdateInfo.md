@@ -8,6 +8,21 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
+## ⭐ v47 ([Changelog](./Changelog-latest))
+
+- 譜面明細画面に譜面内容を表示する機能を追加
+
+### 💡 Feature Updates
+
+- [**v47.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v47.0.0)
+
+### 📔 Documentation
+
+- [ゲーム画面の説明](./AboutGameSystem)
+- [ゲーム内で使用できるショートカット](./Shortcut)
+- [ID一覧](./IdReferenceIndex)
+- [アップグレードガイド](./MigrationGuide)
+
 ## ⭐ v46 ([Changelog](./Changelog-v46))
 
 - Camoufrage設定に拡張設定を追加 
