@@ -8,7 +8,7 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
-## ⭐ v46 ([Changelog](./Changelog-latest))
+## ⭐ v46 ([Changelog](./Changelog-v46))
 
 - Camoufrage設定に拡張設定を追加 
 - Swapping時に入れ替えしているステップゾーンに色を付けるよう変更
