@@ -6,6 +6,22 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases)をご覧ください。
 - 更新情報の概要については[更新情報(UpdateInfo)](./UpdateInfo)もご覧ください。
 
+## ⭐ v46 -> v47
+ReleasesのFiles Changedの項目を参照してください。
+
+### 1. 譜面明細画面「MiniMap」の追加
+
+- 譜面明細画面に譜面内容を表示する「MiniMap」が追加になりました。
+- scoreDetailUse (chartDetailUse)を設定して表示範囲を制限している場合、新たに「MiniMap」を指定することで譜面内容表示が可能になります。
+
+#### 🛠 修正事項
+
+- scoreDetailUse (chartDetailUse)を設定して表示範囲を制限している場合で、譜面内容表示は許可したい場合、  
+「MiniMap」を追加してください。
+```
+|scoreDetailUse=Density,MiniMap|
+```
+
 ## ⭐ v45 -> v46
 ReleasesのFiles Changedの項目を参照してください。
 
