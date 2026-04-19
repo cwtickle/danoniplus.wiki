@@ -197,6 +197,14 @@ Dancing☆Onigiri (CW Edition)の場合、
 
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/708c1cad-63f1-46d9-a1e6-ffb6ebc6a75e" width="50%">
 
+### MiniMap / 譜面ミニマップ表示
+
+- 譜面内容をエディター形式で表示します。
+- 「MapScroll」ボタンをクリックで上下を入れ替えます。
+- フェードインの設定に応じて表示位置が連動するようになっています。
+
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/b254e764-8726-40ba-9687-46696692e636" /><img width="50%" alt="image" src="https://github.com/user-attachments/assets/1f130a48-c346-4320-a12b-790c83eee093" />
+
 ## Display Settings / 画面の見え方
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/baf1e9ad-dea6-4fb8-a4d6-87616606b74b" width="70%">
 
