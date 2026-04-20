@@ -85,11 +85,13 @@
 |<kbd>2</kbd> or <kbd>Num2</kbd>|速度変化グラフ(Velocity)を表示<br>View velocity change graph|
 |<kbd>3</kbd> or <kbd>Num3</kbd>|譜面レベル、矢印数情報(DifLevel)を表示<br>View difficulty calculated value|
 |<kbd>4</kbd> or <kbd>Num4</kbd>|ハイスコア(HighScore)を表示<br>View highscore|
-|<kbd>Q</kbd>|譜面詳細データ切替 (密度 -> 速度 -> ツール値 -> ハイスコア -> 画面非表示)<br>Next charts detail data (Chart density graph -> Velocity change graph -> Difficulty calculated value -> Highscore -> screen non-display)|
+|<kbd>5</kbd> or <kbd>Num5</kbd>|譜面ミニマップ(Minimap)を表示<br>View chart minimap|
+|<kbd>Q</kbd>|譜面詳細データ切替 (密度 -> 速度 -> ツール値 -> ハイスコア -> 譜面ミニマップ -> 画面非表示)<br>Next charts detail data (Chart density graph -> Velocity change graph -> Difficulty calculated value -> Highscore -> MiniMap -> screen non-display)|
 |<kbd>, &lt;</kbd>|速度変化グラフで現在速度カーソルを左へ移動<br>Move the current velocity cursor to the left on the velocity graph|
 |<kbd>. &gt;</kbd>|速度変化グラフで現在速度カーソルを右へ移動<br>Move the current velocity cursor to the right on the velocity graph|
 |<kbd>P</kbd>|譜面詳細データ出力<br>Output charts detail data|
 |<kbd>C</kbd>|ハイスコアデータをクリップボードへコピー<br>Copy the highscore result to the clipboard|
+|<kbd>X</kbd>|譜面ミニマップのスクロール方向を反転<br>Reverse the scroll direction of the chart minimap|
 |<kbd>Z</kbd>|セーブ有無切替<br>Switch with or without save|
 |<kbd>Escape</kbd>|前の画面へ(もしくは<kbd>Shift</kbd>+<kbd>Tab</kbd>)<br>Go to the previous screen (can also use <kbd>Shift</kbd>+<kbd>Tab</kbd>)|
 |<kbd>Space</kbd>|キーコンフィグ画面へ<br>Go to the key config screen|
@@ -119,9 +121,11 @@
 |<kbd>2</kbd> or <kbd>Num2</kbd>|速度変化グラフ(Velocity)を表示<br>View velocity change graph|
 |<kbd>3</kbd> or <kbd>Num3</kbd>|譜面レベル、矢印数情報(DifLevel)を表示<br>View difficulty calculated value|
 |<kbd>4</kbd> or <kbd>Num4</kbd>|ハイスコア(HighScore)を表示<br>View highscore|
-|<kbd>Q</kbd>|譜面詳細データ切替 (密度 -> 速度 -> ツール値 -> ハイスコア -> 画面非表示)<br>Next charts detail data (Chart density graph -> Velocity change graph -> Difficulty calculated value -> Highscore -> screen non-display)|
+|<kbd>5</kbd> or <kbd>Num5</kbd>|譜面ミニマップ(Minimap)を表示<br>View chart minimap|
+|<kbd>Q</kbd>|譜面詳細データ切替 (密度 -> 速度 -> ツール値 -> ハイスコア -> 譜面ミニマップ -> 画面非表示)<br>Next charts detail data (Chart density graph -> Velocity change graph -> Difficulty calculated value -> Highscore -> MiniMap -> screen non-display)|
 |<kbd>P</kbd>|譜面詳細データ出力<br>Output charts detail data|
 |<kbd>C</kbd>|ハイスコアデータをクリップボードへコピー<br>Copy the highscore result to the clipboard|
+|<kbd>X</kbd>|譜面ミニマップのスクロール方向を反転<br>Reverse the scroll direction of the chart minimap|
 |<kbd>Escape</kbd>|前の画面へ(もしくは<kbd>Shift</kbd>+<kbd>Tab</kbd>)<br>Go to the previous screen (can also use <kbd>Shift</kbd>+<kbd>Tab</kbd>)|
 |<kbd>Space</kbd>|キーコンフィグ画面へ<br>Go to the key config screen|
 |<kbd>Tab</kbd>|設定画面（Display）へ<br>Go to display setting screen|
@@ -269,6 +273,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v47.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v47.0.0)|・譜面明細画面の譜面ミニマップ表示に対するショートカットキーを追加|
 |[v46.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.0.0)|・Ex-Settings画面のCamoufrageの拡張設定に対するショートカットキーを追加|
 |[v45.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.4.0)|・Ex-Settings画面のPlayWindow, FrzReturnの拡張設定に対するショートカットキーを追加|
 |[v44.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.0)|・設定内容のサマリーの表示・非表示を切り替えるショートカットキーを追加|
