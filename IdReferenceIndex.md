@@ -3,7 +3,7 @@
 | [< 実行時エラー一覧](./ErrorList) || **ID一覧** | [オブジェクト一覧 >](./ObjectReferenceIndex) |
 
 # IDリファレンス
-- Base Version: [**v46.6.0**](./Changelog-v46#4660-2026-04-07)  
+- Base Version: [**v47.0.0**](./Changelog-latest#4700-2026-04-19)  
 
 ## タイトル画面（通常モード）
 <img src="./wiki/id01_title.png" width="100%">
@@ -238,6 +238,10 @@
       - scToolDifG
     - lnkHighScoreG - ハイスコア表示切替ボタン
       - scHighScoreG
+    - lnkMiniMapG - 譜面ミニマップ表示切替ボタン
+      - scMiniMapG
+    - lnkMiniMapRev - 譜面ミニマップ反転ボタン
+      - scMiniMapRev
     - detailSpeed - 速度変化グラフ描画エリア
       - graphSpeed
       - graphSpeed2
@@ -321,6 +325,9 @@
       - lblHAnother
       - lnkResetHighScore - Resetボタン [[lbl.s_resetResult](./obj-v0015-g_lblNameObj)]
       - lnkHighScore - CopyResultボタン [[lbl.s_result](./obj-v0015-g_lblNameObj)]
+    - detailMiniMap - 譜面ミニマップ表示エリア
+      - detailMiniMapHeader
+      - detailMiniMapSub
   - difList - 譜面選択用セレクター(右側)
     - dif*N*
   - difCover - 譜面選択用セレクター(左側)
