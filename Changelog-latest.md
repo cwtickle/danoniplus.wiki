@@ -38,7 +38,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v47.0.1)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v47.0.0...v47.0.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v47.0.1)
-> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.0.1/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.0.1/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v47.0.1/js/danoni_main.js)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.0.1/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.0.1/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v47.0.1/js/danoni_main.js)<br>:heart: izkdic
 
 ## v47.0.0 ([2026-04-19](https://github.com/cwtickle/danoniplus/releases/tag/v47.0.0))
 
@@ -49,7 +49,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v47.0.0)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v46.7.0...v47.0.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v47.0.0)
-> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.0.0/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.0.0/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v47.0.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v47.0.0/js/lib/danoni_constants.js)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.0.0/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.0.0/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v47.0.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v47.0.0/js/lib/danoni_constants.js)<br>:heart: ★ぞろり★
 
 <img width="50%" alt="image" src="https://github.com/user-attachments/assets/b254e764-8726-40ba-9687-46696692e636" /><img width="50%" alt="image" src="https://github.com/user-attachments/assets/1f130a48-c346-4320-a12b-790c83eee093" />
 
