@@ -12,10 +12,11 @@
 
 - 譜面明細画面に譜面内容を表示する機能を追加
 - カスタムキーが未定義の場合に強制的にデフォルトキーに戻すことで処理を続行させるように変更
+- 譜面切り替え時に現在のスクロール位置（割合）を保持するよう変更
 
 ### 💡 Feature Updates
 
-- [v47.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v47.1.0) / [**v47.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v47.0.0)
+- [v47.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v47.2.0) / [v47.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v47.1.0) / [**v47.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v47.0.0)
 
 ### 📔 Documentation
 
