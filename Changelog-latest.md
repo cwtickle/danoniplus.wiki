@@ -38,7 +38,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v47.2.0)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v47.1.1...v47.2.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v47.2.0)
-> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.2.0/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.2.0/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v47.2.0/js/danoni_main.js)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.2.0/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.2.0/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v47.2.0/js/danoni_main.js)<br>:heart: chip
 
 ## v47.1.1 ([2026-04-22](https://github.com/cwtickle/danoniplus/releases/tag/v47.1.1))
 
