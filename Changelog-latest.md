@@ -35,7 +35,7 @@
 [![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v47.3.2/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.3.2/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v47.3.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v47.3.2...master#files_bucket)
 
 - ⭐ 速度変化(逆走)により矢印の生成・到達の順序が崩れた場合への対応 ( PR [#2078](https://github.com/cwtickle/danoniplus/pull/2078), [#2079](https://github.com/cwtickle/danoniplus/pull/2079) )
-- 🛠️ Canvasの解像度を上げて見やすくするよう変更 ( PR [#2073](https://github.com/cwtickle/danoniplus/pull/2073), [#2074](https://github.com/cwtickle/danoniplus/pull/2074) )
+- 🛠️ Canvasの解像度を上げて各種グラフが見やすくするよう変更 ( PR [#2073](https://github.com/cwtickle/danoniplus/pull/2073), [#2074](https://github.com/cwtickle/danoniplus/pull/2074) )
 - 🛠️ ウィンドウの高さが変わったときに譜面ミニマップの高さも連動して変わるよう変更 ( PR [#2075](https://github.com/cwtickle/danoniplus/pull/2075) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v47.3.2)
