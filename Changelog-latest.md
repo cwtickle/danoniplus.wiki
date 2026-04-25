@@ -6,14 +6,14 @@
 [^ Back to Update Info](./UpdateInfo#-v47-changelog)
 
 | **v47** | [**v46 ->**](./Changelog-v46)  
-(**🔖 [5 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av47)** )
+(**🔖 [6 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av47)** )
 
 ## 🔃 Files changed (v47)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.2.0/danoni_main.js)      | **v47.2.0**  |
-| /js/lib   | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.1.0/danoni_constants.js) | [v47.1.0](./Changelog-latest#v4710-2026-04-21)  |
+| /js       | danoni_main.js      | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.3.2/danoni_main.js)      | **v47.3.2**  |
+| /js/lib   | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.3.2/danoni_constants.js) | **v47.3.2**  |
 
 <details>
 <summary>Changed file list before v46</summary>
@@ -29,6 +29,18 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v47.3.2 ([2026-04-25](https://github.com/cwtickle/danoniplus/releases/tag/v47.3.2))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v47.3.2/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.3.2/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v47.3.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v47.3.2...master#files_bucket)
+
+- ⭐ 速度変化(逆走)により矢印の生成・到達の順序が崩れた場合への対応 ( PR [#2078](https://github.com/cwtickle/danoniplus/pull/2078), [#2079](https://github.com/cwtickle/danoniplus/pull/2079) )
+- 🛠️ Canvasの解像度を上げて見やすくするよう変更 ( PR [#2073](https://github.com/cwtickle/danoniplus/pull/2073), [#2074](https://github.com/cwtickle/danoniplus/pull/2074) )
+- 🛠️ ウィンドウの高さが変わったときに譜面ミニマップの高さも連動して変わるよう変更 ( PR [#2075](https://github.com/cwtickle/danoniplus/pull/2075) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v47.3.2)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v47.2.0...v47.3.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v47.3.2)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.3.2/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.3.2/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v47.3.2/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v47.3.2/js/lib/danoni_constants.js)<br>:heart: apoi
 
 ## v47.2.0 ([2026-04-22](https://github.com/cwtickle/danoniplus/releases/tag/v47.2.0))
 
