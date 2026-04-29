@@ -6,14 +6,14 @@
 [^ Back to Update Info](./UpdateInfo#-v47-changelog)
 
 | **v47** | [**v46 ->**](./Changelog-v46)  
-(**🔖 [7 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av47)** )
+(**🔖 [8 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av47)** )
 
 ## 🔃 Files changed (v47)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.4.0/danoni_main.js)      | **v47.4.0**  |
-| /js/lib   | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.3.2/danoni_constants.js) | [v47.3.2](./Changelog-latest#v4732-2026-04-25)  |
+| /js       | danoni_main.js      | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.4.1/danoni_main.js)      | **v47.4.1**  |
+| /js/lib   | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.4.1/danoni_constants.js) | **v47.4.1**  |
 
 <details>
 <summary>Changed file list before v46</summary>
@@ -29,6 +29,18 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v47.4.1 ([2026-04-29](https://github.com/cwtickle/danoniplus/releases/tag/v47.4.1))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v47.4.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.4.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v47.4.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v47.4.1...master#files_bucket)
+
+- 🛠️ 譜面ミニマップ周りの表示改善 ( PR [#2084](https://github.com/cwtickle/danoniplus/pull/2084), [#2086](https://github.com/cwtickle/danoniplus/pull/2086) )
+- 🛠️ 譜面明細画面のレイアウト調整 ( PR [#2085](https://github.com/cwtickle/danoniplus/pull/2085), [#2086](https://github.com/cwtickle/danoniplus/pull/2086) )
+- 🛠️ プレイ画面周りのコード整理 ( PR [#2087](https://github.com/cwtickle/danoniplus/pull/2087) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v47.4.1)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v47.4.0...v47.4.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v47.4.1)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.4.1/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.4.1/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v47.4.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v47.4.1/js/lib/danoni_constants.js)
 
 ## v47.4.0 ([2026-04-26](https://github.com/cwtickle/danoniplus/releases/tag/v47.4.0))
 
