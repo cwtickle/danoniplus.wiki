@@ -137,7 +137,6 @@
 |<kbd>Shift</kbd>+<kbd>D</kbd>|Difficulty (左回り / Previous item)|
 |<kbd>↑</kbd>|前の譜面明細へ<br>Previous chart detail|
 |<kbd>↓</kbd>|次の譜面明細へ<br>Next chart detail|
-|<kbd>Enter</kbd> or <kbd>NumEnter</kbd>|譜面セレクターを閉じる<br>Close the charts list|
 |<kbd>I</kbd>|譜面詳細データ開閉 (密度グラフ、速度グラフ、ツール値)<br>View charts detail data (chart density graph, velocity change graph and difficulty calculated value)|
 |<kbd>1</kbd> or <kbd>Num1</kbd>|譜面密度グラフ(Density)を表示<br>View chart density graph|
 |<kbd>2</kbd> or <kbd>Num2</kbd>|速度変化グラフ(Velocity)を表示<br>View velocity change graph|
@@ -297,7 +296,7 @@
 
 |Version|変更内容|
 |----|----|
-|[v47.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v47.5.0)|・譜面明細画面のショートカット表示上のページを分離|
+|[v47.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v47.5.0)|・譜面明細子画面のショートカット表示上のページを分離|
 |[v47.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v47.0.0)|・譜面明細画面の譜面ミニマップ表示に対するショートカットキーを追加|
 |[v46.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.0.0)|・Ex-Settings画面のCamoufrageの拡張設定に対するショートカットキーを追加|
 |[v45.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.4.0)|・Ex-Settings画面のPlayWindow, FrzReturnの拡張設定に対するショートカットキーを追加|
