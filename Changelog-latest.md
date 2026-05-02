@@ -79,7 +79,7 @@
 
 [![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v47.2.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.2.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v47.2.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v47.2.0...master#files_bucket)
 
-- ⭐ 譜面切り替え時に現在のスクロール位置（割合）を保持するよう変更 ( PR [#2070](https://github.com/cwtickle/danoniplus/pull/2070) )
+- ⭐ 譜面ミニマップ表示で譜面切り替え時に現在のスクロール位置（割合）を保持するよう変更 ( PR [#2070](https://github.com/cwtickle/danoniplus/pull/2070) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v47.2.0)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v47.1.1...v47.2.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v47.2.0)
