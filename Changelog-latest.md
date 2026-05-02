@@ -6,14 +6,14 @@
 [^ Back to Update Info](./UpdateInfo#-v47-changelog)
 
 | **v47** | [**v46 ->**](./Changelog-v46)  
-(**🔖 [8 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av47)** )
+(**🔖 [9 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av47)** )
 
 ## 🔃 Files changed (v47)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.4.1/danoni_main.js)      | **v47.4.1**  |
-| /js/lib   | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.4.1/danoni_constants.js) | **v47.4.1**  |
+| /js       | danoni_main.js      | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.5.0/danoni_main.js)      | **v47.5.0**  |
+| /js/lib   | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.5.0/danoni_constants.js) | **v47.5.0**  |
 
 <details>
 <summary>Changed file list before v46</summary>
@@ -29,6 +29,17 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v47.5.0 ([2026-05-02](https://github.com/cwtickle/danoniplus/releases/tag/v47.5.0))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v47.5.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.5.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v47.5.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v47.5.0...master#files_bucket)
+
+- 🛠️ プレイ画面時にオートプレイであることがわかる表示を追加 ( PR [#2089](https://github.com/cwtickle/danoniplus/pull/2089) )
+- 🛠️ 譜面明細子画面を内部的にページとして分離 ( PR [#2090](https://github.com/cwtickle/danoniplus/pull/2090) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v47.5.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v47.4.1...v47.5.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v47.5.0)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.5.0/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.5.0/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v47.5.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v47.5.0/js/lib/danoni_constants.js)
 
 ## v47.4.1 ([2026-04-29](https://github.com/cwtickle/danoniplus/releases/tag/v47.4.1))
 
