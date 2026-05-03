@@ -59,7 +59,7 @@ g_presetObj.overrideExtension = `svg`;
 stepRtnX_Yで設定する名前に使用することができる（＝キャラクタとして利用可能）。
 
 なお、`ball`と指定した場合、下記の画像を準備する必要があります。  
-- ball.svg, ballShadow.svg, ballStepHit.svg (g_presetOverrideExtension を pngにすれば、pngに変更可)
+- ball.svg, ballShadow.svg, ballStepHit.svg (g_presetObj.overrideExtension を pngにすれば、pngに変更可)
 
 ```javascript
 g_presetObj.customImageList = [`ball`, `square`];
