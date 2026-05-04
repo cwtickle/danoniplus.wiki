@@ -15,6 +15,7 @@
 ※ 座標計算方法が異なるため、同様の修正は不可。リンク先は参考
 
 ## v43
+- Excessive設定の初期値誤りが発生する可能性がある ⇒ ( [v47.5.2](https://github.com/cwtickle/danoniplus/releases/tag/v47.5.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2095) )
 - キーコンフィグ画面でプレイ画面ショートカットキー変更時に割り当て不可の組合せが反応してしまうことがある ⇒ ( [v46.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/2036) )
 - Swapping設定でStepAreaの一部設定もしくはシャッフルグループが上下に跨るときに表示がおかしくなる ⇒ ( [v45.5.6](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.6) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.5...v44.5.6) )
 - StepAreaの一部設定でAppearanceフィルター位置が正しくないことがある ⇒ ( [v45.5.2](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2008) )  
