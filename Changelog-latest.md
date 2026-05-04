@@ -6,14 +6,14 @@
 [^ Back to Update Info](./UpdateInfo#-v47-changelog)
 
 | **v47** | [**v46 ->**](./Changelog-v46)  
-(**🔖 [10 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av47)** )
+(**🔖 [11 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av47)** )
 
 ## 🔃 Files changed (v47)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.5.1/danoni_main.js)      | **v47.5.1**  |
-| /js/lib   | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.5.0/danoni_constants.js) | [v47.5.0](./Changelog-latest#v4750-2026-05-02)  |
+| /js       | danoni_main.js      | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.5.2/danoni_main.js)      | **v47.5.2**  |
+| /js/lib   | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.5.2/danoni_constants.js) | **v47.5.2**  |
 
 <details>
 <summary>Changed file list before v46</summary>
@@ -29,6 +29,18 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v47.5.2 ([2026-05-04](https://github.com/cwtickle/danoniplus/releases/tag/v47.5.2))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v47.5.2/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.5.2/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v47.5.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v47.5.2...master#files_bucket)
+
+- 🛠️ 設定項目のマウスオーバー時のメッセージに補足情報を追記 ( PR [#2095](https://github.com/cwtickle/danoniplus/pull/2095) )
+- 🛠️ Excessive設定のショートカットキー表示追加 ( PR [#2095](https://github.com/cwtickle/danoniplus/pull/2095) )
+- 🐞 **C)** Excessive設定の初期値誤りが発生する可能性がある問題を修正 ( PR [#2095](https://github.com/cwtickle/danoniplus/pull/2095) ) <- :boom: [**v43.0.0**](./Changelog-v43#v4300-2025-09-15)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v47.5.2)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v47.5.1...v47.5.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v47.5.2)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.5.2/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.5.2/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v47.5.2/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v47.5.2/js/lib/danoni_constants.js)
 
 ## v47.5.1 ([2026-05-03](https://github.com/cwtickle/danoniplus/releases/tag/v47.5.1))
 
