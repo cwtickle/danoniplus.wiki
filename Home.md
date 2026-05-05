@@ -25,6 +25,16 @@ The source published here is its **HTML5 (HTML Living Standard)** version.
 Compared to the previous version, we have made various enhancements. Click [here](DifferenceFromFlashVer) for details.
 
 ## プレイ方法, 譜面作成方法 / How to Play, How to Make
+
+リズムに合わせてやってくる矢印・フリーズアローを、ステップゾーン上で押すリズムゲームです。  
+キーボードを使って遊びます。
+
+タイミング良くキーボードを押すと(・∀・)ｲｲ!!や(ﾟ∀ﾟ)ｷﾀｰ!!となり、ライフが上がります。  
+一方、タイミングを外すと(´・ω・\`)ｼｮﾎﾞｰﾝ、(\`Д´)ｳﾜｧﾝ、(・A・)ｲｸﾅｲとなり、ライフが下がります。  
+ゲーム終了までにライフゲージのライフが残っているか、ノルマ以上であればゲームクリアです。  
+
+![HowtoPlay](http://cw7.sakura.ne.jp/danoni/wiki/howtoplay1.png)  
+
 詳細については右メニュー、[用途別アクセスマップ](AccessMap)もご覧ください。  
 See also the sidebars for details.
 
