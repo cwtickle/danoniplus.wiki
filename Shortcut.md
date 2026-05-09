@@ -87,8 +87,6 @@
 |<kbd>4</kbd> or <kbd>Num4</kbd>|ハイスコア(HighScore)を表示<br>View highscore|
 |<kbd>5</kbd> or <kbd>Num5</kbd>|譜面ミニマップ(Minimap)を表示<br>View chart minimap|
 |<kbd>Q</kbd>|譜面詳細データ切替 (密度 -> 速度 -> ツール値 -> ハイスコア -> 譜面ミニマップ -> 画面非表示)<br>Next charts detail data (Chart density graph -> Velocity change graph -> Difficulty calculated value -> Highscore -> MiniMap -> screen non-display)|
-|<kbd>, &lt;</kbd>|速度変化グラフで現在速度カーソルを左へ移動<br>Move the current velocity cursor to the left on the velocity graph|
-|<kbd>. &gt;</kbd>|速度変化グラフで現在速度カーソルを右へ移動<br>Move the current velocity cursor to the right on the velocity graph|
 |<kbd>P</kbd>|譜面詳細データ出力<br>Output charts detail data|
 |<kbd>C</kbd>|ハイスコアデータをクリップボードへコピー<br>Copy the highscore result to the clipboard|
 |<kbd>X</kbd>|譜面ミニマップのスクロール方向を反転<br>Reverse the scroll direction of the chart minimap|
@@ -144,6 +142,8 @@
 |<kbd>4</kbd> or <kbd>Num4</kbd>|ハイスコア(HighScore)を表示<br>View highscore|
 |<kbd>5</kbd> or <kbd>Num5</kbd>|譜面ミニマップ(Minimap)を表示<br>View chart minimap|
 |<kbd>Q</kbd>|譜面詳細データ切替 (密度 -> 速度 -> ツール値 -> ハイスコア -> 譜面ミニマップ -> 画面非表示)<br>Next charts detail data (Chart density graph -> Velocity change graph -> Difficulty calculated value -> Highscore -> MiniMap -> screen non-display)|
+|<kbd>, &lt;</kbd>|速度変化グラフで現在速度カーソルを左へ移動<br>Move the current velocity cursor to the left on the velocity graph|
+|<kbd>. &gt;</kbd>|速度変化グラフで現在速度カーソルを右へ移動<br>Move the current velocity cursor to the right on the velocity graph|
 |<kbd>P</kbd>|譜面詳細データ出力<br>Output charts detail data|
 |<kbd>C</kbd>|ハイスコアデータをクリップボードへコピー<br>Copy the highscore result to the clipboard|
 |<kbd>X</kbd>|譜面ミニマップのスクロール方向を反転<br>Reverse the scroll direction of the chart minimap|
