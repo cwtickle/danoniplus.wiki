@@ -16,10 +16,12 @@
 - 速度変化(逆走)により矢印の生成・到達の順序が崩れた場合への対応
 - 速度変化（個別加速）について矢印個別に速度を持たせる方法に変更
 - 譜面明細子画面を内部的にページとして分離
+- キーコンフィグ画面にキーボードマッププレビューを追加
+- Swapping設定のX-MirrorをInnerSwapに変更、OuterSwapを追加
 
 ### 💡 Feature Updates
 
-- [v47.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v47.5.0) / [v47.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v47.4.0) / [v47.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v47.3.2) / [v47.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v47.2.0) / [v47.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v47.1.0) / [**v47.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v47.0.0)
+- [**v47.6.0**](https://github.com/cwtickle/danoniplus/releases/tag/v47.6.0) / [v47.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v47.5.0) / [v47.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v47.4.0) / [v47.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v47.3.2) / [v47.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v47.2.0) / [v47.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v47.1.0) / [**v47.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v47.0.0)
 
 ### 📔 Documentation
 
