@@ -3,7 +3,7 @@
 | [< 実行時エラー一覧](./ErrorList) || **ID一覧** | [オブジェクト一覧 >](./ObjectReferenceIndex) |
 
 # IDリファレンス
-- Base Version: [**v47.0.0**](./Changelog-latest#4700-2026-04-19)  
+- Base Version: [**v47.6.0**](./Changelog-latest#4760-2026-05-12)  
 
 ## タイトル画面（通常モード）
 <img src="./wiki/id01_title.png" width="100%">
@@ -588,6 +588,10 @@
   - pickfrzBar*N*
 - lblKey
 - key*N*
+- btnKbPreview
+- kbPreviewArea
+  - kbCanvasBase
+  - kbCanvasMap
 - btnBack
   - scBack
 - lblPattern [[lbl.KeyPattern](obj-v0015-g_lblNameObj#キーコンフィグ画面)]
