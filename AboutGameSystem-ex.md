@@ -176,8 +176,9 @@ X/Y/Z軸のいずれかに360度回転します。
 |種類<br>Paramater|内容<br>Description|
 |----|----|
 |OFF|デフォルト。何もしません。|
+|InnerSwap<br>(X-Mirror)|ステップゾーンの位置の中央部のみグループ単位で反転して表示します。<br>5keyの場合、いわゆる「OldStyle」と同じになります。|
+|OuterSwap|ステップゾーンの位置の外側のみグループ単位で反転して表示します。|
 |Mirror|ステップゾーンの位置がグループ単位で反転して表示されます。|
-|X-Mirror|ステップゾーンの位置の中央部のみグループ単位で反転して表示します。<br>5keyの場合、いわゆる「OldStyle」と同じになります。|
 |Mirror+|ステップゾーンの位置をグループに関係なく全体的に反転します。|
 
 <img src="https://github.com/user-attachments/assets/ae701662-193e-4b2e-9728-5a1116502f3a" width="45%">
