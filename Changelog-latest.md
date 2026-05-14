@@ -6,13 +6,13 @@
 [^ Back to Update Info](./UpdateInfo#-v47-changelog)
 
 | **v47** | [**v46 ->**](./Changelog-v46)  
-(**🔖 [15 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av47)** )
+(**🔖 [16 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av47)** )
 
 ## 🔃 Files changed (v47)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.6.2/danoni_main.js)      | **v47.6.2**  |
+| /js       | danoni_main.js      | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.6.3/danoni_main.js)      | **v47.6.3**  |
 | /js/lib   | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.6.1/danoni_constants.js) | [v47.6.1](./Changelog-latest#v4761-2026-05-13)  |
 
 <details>
@@ -29,6 +29,17 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v47.6.3 ([2026-05-15](https://github.com/cwtickle/danoniplus/releases/tag/v47.6.3))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v47.6.3/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.6.3/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v47.6.3/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v47.6.3...master#files_bucket)
+
+- 🛠️ キーボードマッププレビューのキー名を一部正式名に変更 ( PR [#2110](https://github.com/cwtickle/danoniplus/pull/2110) )
+- 🐞 **C)** 状況によりキーボードマッププレビューがセンタリングされない問題を修正 ( PR [#2110](https://github.com/cwtickle/danoniplus/pull/2110) ) <- :boom: [**v47.6.0**](./Changelog-latest#v4760-2026-05-12)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v47.6.3)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v47.6.2...v47.6.3#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v47.6.3)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.6.3/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.6.3/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v47.6.3/js/danoni_main.js)
 
 ## v47.6.2 ([2026-05-14](https://github.com/cwtickle/danoniplus/releases/tag/v47.6.2))
 
