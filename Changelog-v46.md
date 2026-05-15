@@ -4,13 +4,13 @@
 [^ Back to Update Info](./UpdateInfo#-v46-changelog)
 
 [**<- v47**](./Changelog-latest) | **v46** | [**v45 ->**](./Changelog-v45)  
-(**🔖 [16 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av46)** )
+(**🔖 [17 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av46)** )
 
 ## 🔃 Files changed (v46)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.7.1/danoni_main.js)      | **v46.7.1**  |
+| /js       | danoni_main.js      | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.7.2/danoni_main.js)      | **v46.7.2**  |
 | /js/lib   | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.7.0/danoni_constants.js) | [v46.7.0](./Changelog-v46#v4670-2026-04-13)  |
 
 <details>
@@ -27,6 +27,17 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v46.7.2 ([2026-05-15](https://github.com/cwtickle/danoniplus/releases/tag/v46.7.2))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v46.7.2/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.7.2/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v46.7.2/support/v46?style=social)](https://github.com/cwtickle/danoniplus/compare/v46.7.2...support/v46#files_bucket)
+
+- 🛠️ キーコンフィグ画面のミニボタンのborderを非表示化 ( PR [#2112](https://github.com/cwtickle/danoniplus/pull/2112) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v46.7.2)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v46.7.1...v46.7.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v46.7.2)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.7.2/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.7.2/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v46.7.2/js/danoni_main.js)
+> / 🎣 [**v47.6.4**](./Changelog-latest#v4764-2026-05-15)
 
 ## v46.7.1 ([2026-05-04](https://github.com/cwtickle/danoniplus/releases/tag/v46.7.1))
 
