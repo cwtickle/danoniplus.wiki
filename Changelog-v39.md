@@ -4,13 +4,13 @@
 [^ Back to Update Info](./UpdateInfo#-v39-changelog)
 
 [**<- v40**](./Changelog-v40) | **v39** | [**v38 ->**](./Changelog-v38)  
-(**🔖 [35 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av39)** )
+(**🔖 [36 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av39)** )
 
 ## 🔃 Files changed (v39)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v39.8.22/danoni_main.js)      | **v39.8.22**  |
+| /js       | danoni_main.js      | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v39.8.23/danoni_main.js)      | **v39.8.23**  |
 | /js/lib   | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v39.8.18/danoni_constants.js) | [v39.8.18](./Changelog-v39#v39818-2026-03-06)  |
 | /skin     | danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css                                                                            | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v39.0.0/skin_css.zip)          | [v39.0.0](./Changelog-v39#v3900-2025-02-01) |
 | /css      | danoni_main.css                                                                                                                                        | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v39.0.0/danoni_main.css)       | [v39.0.0](./Changelog-v39#v3900-2025-02-01) |
@@ -27,6 +27,17 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v39.8.23 ([2026-05-15](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.23))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v39.8.23/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v39.8.23/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v39.8.23/support/v39?style=social)](https://github.com/cwtickle/danoniplus/compare/v39.8.23...support/v39#files_bucket)
+
+- 🛠️ キーコンフィグ画面のミニボタンのborderを非表示化 ( PR [#2112](https://github.com/cwtickle/danoniplus/pull/2112) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v39.8.23)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v39.8.22...v39.8.23#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v39.8.23)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v39.8.23/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v39.8.23/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v39.8.23/js/danoni_main.js)
+> / 🎣 [**v47.6.4**](./Changelog-latest#v4764-2026-05-15)
 
 ## v39.8.22 ([2026-04-05](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.22))
 
