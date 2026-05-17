@@ -6,7 +6,7 @@
 [^ Back to Update Info](./UpdateInfo#-v48-changelog)
 
 | **v48** | [**v47 ->**](./Changelog-v47)  
-(**🔖 [17 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av48)** )
+(**🔖 [1 Release](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av48)** )
 
 ## 🔃 Files changed (v47)
 
