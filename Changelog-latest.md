@@ -41,7 +41,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v48.0.0)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v47.6.4...v48.0.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v48.0.0)
-> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.0.0/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.0.0/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v48.0.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v48.0.0/js/lib/danoni_constants.js)[🔴](https://github.com/cwtickle/danoniplus/blob/v48.0.0/css/danoni_main.css)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.0.0/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.0.0/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v48.0.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v48.0.0/js/lib/danoni_constants.js)[🔴](https://github.com/cwtickle/danoniplus/blob/v48.0.0/css/danoni_main.css)<br>:heart: apoi, FUJI
 
 | **v48** | [**v47 ->**](./Changelog-v47)  
 
