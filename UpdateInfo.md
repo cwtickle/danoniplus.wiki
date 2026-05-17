@@ -8,6 +8,21 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
+## ⭐ v48 ([Changelog](./Changelog-latest))
+
+- 判定系のカスタム関数の引数にレーン番号を追加
+- 色変化(ncolor_data)の0フレーム時の色をキーコンフィグ画面に一部反映する仕様を追加
+- 譜面明細子画面、FrzReturn用ゲージのCSSカスタムプロパティを分離
+
+### 💡 Feature Updates
+
+- [**v48.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v48.0.0)
+
+### 📔 Documentation
+
+- [ID一覧](./IdReferenceIndex)
+- [アップグレードガイド](./MigrationGuide)
+
 ## ⭐ v47 ([Changelog](./Changelog-v47))
 
 - 譜面明細画面に譜面内容を表示する機能を追加
