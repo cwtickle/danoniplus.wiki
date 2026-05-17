@@ -6,6 +6,69 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases)をご覧ください。
 - 更新情報の概要については[更新情報(UpdateInfo)](./UpdateInfo)もご覧ください。
 
+## ⭐ v47 -> v48
+ReleasesのFiles Changedの項目を参照してください。
+
+### 1. 判定系のカスタム関数の引数にレーン番号を追加
+
+- 判定系のカスタム関数の引数にレーン番号を追加しています。
+
+#### 判定時で使える引数
+
+|引数名|内容|
+|----|----|
+|_difFrame|ジャストのタイミングからのフレーム数（正負あり）|
+|_j|レーン番号|
+
+#### 判定用カスタム関数
+
+|プロパティ名|内容|従来関数|指定可能引数|
+|----|----|----|----|
+|judg_ii|判定時（イイ）|customJudgeIi|_difFrame, _j|
+|judg_shakin|判定時（シャキン）|customJudgeShakin|_difFrame, _j|
+|judg_matari|判定時（マターリ）|customJudgeMatari|_difFrame, _j|
+|judg_shobon|判定時（ショボーン）|customJudgeShobon|_difFrame, _j|
+|judg_uwan|判定時（ウワァン）|customJudgeUwan|_difFrame, _j|
+|judg_kita|判定時（キター）|customJudgeKita|_difFrame, _j|
+|judg_iknai|判定時（イクナイ）|customJudgeIknai|_difFrame, _j|
+|judg_frzHit|通常フリーズアローヒット時|-|_difFrame, _j|
+|judg_dummyFrzHit|ダミーフリーズアローヒット時|-|_difFrame, _j|
+
+#### 🛠 修正事項
+
+- 追加した引数を追加しなくてもそのまま動作しますが、必要に応じて追加してください。
+
+
+### 2. 譜面明細子画面、FrzReturn用ゲージのCSSカスタムプロパティを分離
+
+- 下記のCSSクラスを追加しています。
+
+```css
+.life_frzNormal {
+	background: var(--life-frz-normal, var(--main-stepShobon, #ccccff));
+}
+.life_frzActive {
+	background: var(--life-frz-active, var(--main-stepMatari, #ff9966));
+}
+.common_auto {
+	color: var(--common-auto, var(--common-kita, #ffff99));
+}
+.common_shuffle {
+	color: var(--settings-shuffle-x, var(--common-iknai, #99ff66));
+}
+.common_assist {
+	color: var(--settings-assist-x, var(--common-kita, #ffff99));
+}
+.common_another {
+	color: var(--settings-another-x, var(--common-ii, #66ffff));
+}
+```
+
+#### 🛠 修正事項
+
+- そのままでも動作します。独自スキンを使っている場合は追加したカスタムプロパティをスキンファイル側で定義すれば、別の色に変えることができます。
+
+
 ## ⭐ v46 -> v47
 ReleasesのFiles Changedの項目を参照してください。
 
