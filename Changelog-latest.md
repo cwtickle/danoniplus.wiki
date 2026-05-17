@@ -8,7 +8,7 @@
 | **v48** | [**v47 ->**](./Changelog-v47)  
 (**🔖 [1 Release](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av48)** )
 
-## 🔃 Files changed (v47)
+## 🔃 Files changed (v48)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
@@ -18,7 +18,7 @@
 | /skin     | danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css   | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.0.0/skin_css.zip)          | **v48.0.0** |
 
 <details>
-<summary>Changed file list before v46</summary>
+<summary>Changed file list before v47</summary>
 
 | Directory | FileName                                                                                                                                               |                                                                                              | Last Updated                                   |
 | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------- | ---------------------------------------------- |
