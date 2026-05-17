@@ -3,7 +3,7 @@
 [^ Back to All Version List (Security Policy)](https://github.com/cwtickle/danoniplus/security/policy)  
 [^ Back to Update Info](./UpdateInfo#-v46-changelog)
 
-[**<- v47**](./Changelog-latest) | **v46** | [**v45 ->**](./Changelog-v45)  
+[**<- v47**](./Changelog-v47) | **v46** | [**v45 ->**](./Changelog-v45)  
 (**🔖 [17 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av46)** )
 
 ## 🔃 Files changed (v46)
@@ -37,7 +37,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v46.7.2)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v46.7.1...v46.7.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v46.7.2)
 > / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.7.2/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.7.2/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v46.7.2/js/danoni_main.js)
-> / 🎣 [**v47.6.4**](./Changelog-latest#v4764-2026-05-15)
+> / 🎣 [**v47.6.4**](./Changelog-v47#v4764-2026-05-15)
 
 ## v46.7.1 ([2026-05-04](https://github.com/cwtickle/danoniplus/releases/tag/v46.7.1))
 
@@ -48,7 +48,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v46.7.1)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v46.7.0...v46.7.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v46.7.1)
 > / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.7.1/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.7.1/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v46.7.1/js/danoni_main.js)
-> / 🎣 [**v47.5.2**](./Changelog-latest#v4752-2026-05-04)
+> / 🎣 [**v47.5.2**](./Changelog-v47#v4752-2026-05-04)
 
 ---
 
@@ -232,4 +232,4 @@
 
 <img width="50%" alt="image" src="https://github.com/user-attachments/assets/4064cc9c-1ea8-49bf-b9c2-5ffecc9f5b83" /><img width="50%" alt="image" src="https://github.com/user-attachments/assets/7673111b-b8b3-41be-bf99-b21793c2a872" />
 
-[**<- v47**](./Changelog-latest) | **v46** | [**v45 ->**](./Changelog-v45)  
+[**<- v47**](./Changelog-v47) | **v46** | [**v45 ->**](./Changelog-v45)  

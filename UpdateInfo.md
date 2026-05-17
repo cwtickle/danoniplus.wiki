@@ -8,7 +8,7 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
-## ⭐ v47 ([Changelog](./Changelog-latest))
+## ⭐ v47 ([Changelog](./Changelog-v47))
 
 - 譜面明細画面に譜面内容を表示する機能を追加
 - カスタムキーが未定義の場合に強制的にデフォルトキーに戻すことで処理を続行させるように変更
