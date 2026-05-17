@@ -28,6 +28,9 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
+## [Warning] 更新終了後の不具合情報
+- [更新を終了したバージョンの不具合情報#v39](./DeprecatedVersionBugs#v39) を参照
+
 ## v39.8.23 ([2026-05-15](https://github.com/cwtickle/danoniplus/releases/tag/v39.8.23))
 
 [![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v39.8.23/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v39.8.23/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v39.8.23/support/v39?style=social)](https://github.com/cwtickle/danoniplus/compare/v39.8.23...support/v39#files_bucket)
