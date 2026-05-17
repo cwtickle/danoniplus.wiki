@@ -52,15 +52,15 @@ ver25.3.0より導入され、既存の関数もここで定義される形式�
 |dummyArrow|ダミー矢印判定時|customJudgeDummyArrow||
 |dummyFrz|ダミーフリーズアロー判定時|customJudgeDummyFrz||
 |appearanceFilter|Appearanceフィルター動作時|-|_topNum, _bottomNum|
-|judg_ii|判定時（イイ）|customJudgeIi|_difFrame|
-|judg_shakin|判定時（シャキン）|customJudgeShakin|_difFrame|
-|judg_matari|判定時（マターリ）|customJudgeMatari|_difFrame|
-|judg_shobon|判定時（ショボーン）|customJudgeShobon|_difFrame|
-|judg_uwan|判定時（ウワァン）|customJudgeUwan|_difFrame|
-|judg_kita|判定時（キター）|customJudgeKita|_difFrame|
-|judg_iknai|判定時（イクナイ）|customJudgeIknai|_difFrame|
-|judg_frzHit|通常フリーズアローヒット時|-|_difFrame|
-|judg_dummyFrzHit|ダミーフリーズアローヒット時|-|_difFrame|
+|judg_ii|判定時（イイ）|customJudgeIi|_difFrame, _j|
+|judg_shakin|判定時（シャキン）|customJudgeShakin|_difFrame, _j|
+|judg_matari|判定時（マターリ）|customJudgeMatari|_difFrame, _j|
+|judg_shobon|判定時（ショボーン）|customJudgeShobon|_difFrame, _j|
+|judg_uwan|判定時（ウワァン）|customJudgeUwan|_difFrame, _j|
+|judg_kita|判定時（キター）|customJudgeKita|_difFrame, _j|
+|judg_iknai|判定時（イクナイ）|customJudgeIknai|_difFrame, _j|
+|judg_frzHit|通常フリーズアローヒット時|-|_difFrame, _j|
+|judg_dummyFrzHit|ダミーフリーズアローヒット時|-|_difFrame, _j|
 |mainEnterFrame|プレイ画面（フレーム毎）|customMainEnterFrame||
 |result|結果画面（初期）|customResultInit||
 |resultEnterFrame|結果画面（フレーム毎）|customResultEnterFrame||
@@ -70,6 +70,7 @@ ver25.3.0より導入され、既存の関数もここで定義される形式�
 |引数名|内容|
 |----|----|
 |_difFrame|ジャストのタイミングからのフレーム数（正負あり）|
+|_j|レーン番号|
 
 ### g_customJsObj.musicSelect (選曲変更時)で使える引数
 
@@ -122,6 +123,7 @@ ver25.3.0より導入され、既存の関数もここで定義される形式�
 
 |Version|変更内容|
 |----|----|
+|[v48.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v48.0.0)|・判定系カスタム関数にレーン番号を追加|
 |[v45.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.0)|・設定サマリー表示の割込み処理を追加<br>　(g_customJsObj.settingSummary)|
 |[v44.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.4.0)|・Appearanceフィルター変更時の割込み処理を追加<br>　(g_customJsObj.appearanceFilter)|
 |[v41.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v41.0.0)|・選曲モード時の選曲変更時処理に対する割込み処理を追加<br>　(g_customJsObj.musicSelect)|
