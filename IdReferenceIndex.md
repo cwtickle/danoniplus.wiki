@@ -3,7 +3,7 @@
 | [< 実行時エラー一覧](./ErrorList) || **ID一覧** | [オブジェクト一覧 >](./ObjectReferenceIndex) |
 
 # IDリファレンス
-- Base Version: [**v47.6.0**](./Changelog-v47#4760-2026-05-12)  
+- Base Version: [**v48.1.0**](./Changelog-latest#4800-2026-05-20)  
 
 ## タイトル画面（通常モード）
 <img src="./wiki/id01_title.png" width="100%">
@@ -423,6 +423,8 @@
       - scspecial
 - sdDesc - Display画面の説明エリア
 - scMsg - Display画面の注意点表示エリア
+- btnDisplayPreview
+  - scDisplayPreview
 - btnBack [[lbl.b_back](obj-v0015-g_lblNameObj#画面移動系ボタン)]
   - scBack
 - btnKeyConfig [[lbl.b_keyConfig](obj-v0015-g_lblNameObj#画面移動系ボタン)]
@@ -446,6 +448,32 @@
   - lblSummaryDisplayHeader
   - lblSummaryDisplayInfo
   - lblSummaryDisplay2Info
+- displayPreviewOverlay
+  - lblDisplayPreview
+  - btnDisplayPreview2
+  - lblDisplayPreviewMsg
+  - previewFrame
+    - previewDisableBox_StepZone
+    - previewDisableBox_StepZone_Rev
+    - previewStep*N*
+    - previewStepR*N*
+    - previewDisableBox_Judgment
+    - previewGrp_jdgJ
+      - previewChara_jdgJ
+      - previewCombo_jdgJ
+      - previewDiff_jdgJ
+      - lblHandle_jdgJ
+    - previewGrp_jdgFJ
+      - previewChara_jdgFJ
+      - previewCombo_jdgFJ
+      - previewDiff_jdgFJ
+      - lblHandle_jdgFJ
+    - previewDisableBox_LifeGauge
+    - previewLifeBack
+    - previewLifeBar
+    - previewLifeNum
+    - previewDisableBox_Score
+    - previewScore*N*
 
 ## 拡張設定画面 (Ex-Settings)
 
