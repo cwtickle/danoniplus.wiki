@@ -13,10 +13,13 @@
 - 判定系のカスタム関数の引数にレーン番号を追加
 - 色変化(ncolor_data)の0フレーム時の色をキーコンフィグ画面に一部反映する仕様を追加
 - 譜面明細子画面、FrzReturn用ゲージのCSSカスタムプロパティを分離
+- Display設定のプレビュー機能を追加、判定位置を変更する機能を実装
+- Display設定の一部機能（Judgment/FastSlow, Background/Lyrics）を統合
+- Opacity設定について、Hidden+/Sudden+のフィルターバーを対象から除外するよう変更
 
 ### 💡 Feature Updates
 
-- [**v48.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v48.0.0)
+- [**v48.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.0) / [**v48.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v48.0.0)
 
 ### 📔 Documentation
 
