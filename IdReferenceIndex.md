@@ -453,27 +453,30 @@
   - btnDisplayPreview2
   - lblDisplayPreviewMsg
   - previewFrame
-    - previewDisableBox_StepZone
-    - previewDisableBox_StepZone_Rev
-    - previewStep*N*
-    - previewStepR*N*
-    - previewDisableBox_Judgment
-    - previewGrp_jdgJ
-      - previewChara_jdgJ
-      - previewCombo_jdgJ
-      - previewDiff_jdgJ
-      - lblHandle_jdgJ
-    - previewGrp_jdgFJ
-      - previewChara_jdgFJ
-      - previewCombo_jdgFJ
-      - previewDiff_jdgFJ
-      - lblHandle_jdgFJ
-    - previewDisableBox_LifeGauge
-    - previewLifeBack
-    - previewLifeBar
-    - previewLifeNum
-    - previewDisableBox_Score
-    - previewScore*N*
+    - previewDisableBox_StepZone (\*A)
+    - previewDisableBox_StepZone_Rev (\*A)
+    - previewStep*N* (\*B)
+    - previewStepR*N* (\*B)
+    - previewDisableBox_Judgment (\*A)
+    - previewGrp_jdgJ (\*B)
+      - previewChara_jdgJ (\*B)
+      - previewCombo_jdgJ (\*B)
+      - previewDiff_jdgJ (\*B)
+      - lblHandle_jdgJ (\*B)
+    - previewGrp_jdgFJ (\*B)
+      - previewChara_jdgFJ (\*B)
+      - previewCombo_jdgFJ (\*B)
+      - previewDiff_jdgFJ (\*B)
+      - lblHandle_jdgFJ (\*B)
+    - previewDisableBox_LifeGauge (\*A)
+    - previewLifeBack (\*B)
+    - previewLifeBar (\*B)
+    - previewLifeNum (\*B)
+    - previewDisableBox_Score (\*A)
+    - previewScore*N* (\*B)
+
+\*A : 設定無効化時に表示  
+\*B : 設定有効化時に表示
 
 ## 拡張設定画面 (Ex-Settings)
 
