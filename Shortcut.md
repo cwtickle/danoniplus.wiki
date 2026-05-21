@@ -44,8 +44,8 @@
 |<kbd>Escape</kbd>|前の画面へ(もしくは<kbd>Shift</kbd>+<kbd>Tab</kbd>)<br>Go to the previous screen (can also use <kbd>Shift</kbd>+<kbd>Tab</kbd>)|
 
 ## Settings / 設定画面
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/6495b8cf-5c55-4e75-98ce-c3e5106ce6c5" width="70%">
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/f685887a-e020-4783-8a09-2d7d586ccf3d" width="45%"><img src="https://github.com/cwtickle/danoniplus/assets/44026291/84f8551d-6968-4df1-8173-d05e7eaa4f1f" width="45%">
+
+<img width="70%" alt="image" src="https://github.com/user-attachments/assets/355f8880-9aec-4357-86a7-8219d6b4bb8f" />
 
 |対応キー|操作|
 |----|----|
@@ -129,6 +129,8 @@
 
 ### 設定 - 譜面明細子画面
 
+<img width="45%" alt="image" src="https://github.com/user-attachments/assets/4d34eac0-1b35-4161-a231-f00f76ea050c" /><img width="45%" alt="image" src="https://github.com/user-attachments/assets/9887f47e-7fe0-427a-986e-702b73c8fac1" />
+
 |対応キー|操作|
 |----|----|
 |<kbd>D</kbd>|Difficulty (右回り / Next item)|
@@ -155,7 +157,8 @@
 
 
 ## Display Settings / 画面の見え方
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/ba7e292a-f6c2-4326-b0a9-3af45ad585b3" width="70%">
+
+<img width="70%" alt="image" src="https://github.com/user-attachments/assets/18ad6f98-4793-43cc-a443-c497f7eb68d2" />
 
 |対応キー|操作|
 |----|----|
@@ -200,6 +203,8 @@
 
 ### Display Preview
 
+<img width="70%" alt="image" src="https://github.com/user-attachments/assets/1581d08d-1ca4-4b64-b1d1-1ef69cbcb76b" />
+
 |対応キー|操作|
 |----|----|
 |<kbd>P</kbd>|プレビューを閉じる<br>Closed preview|
@@ -210,7 +215,7 @@
 
 ## Ex-Settings / 拡張設定
 
-<img src="https://github.com/user-attachments/assets/d6692f8e-b080-41e2-9ff8-57c41cfbbcf3" width="70%">
+<img width="70%" alt="image" src="https://github.com/user-attachments/assets/d589b428-3cad-4cb7-a7aa-ef2b6ce2d9f5" />
 
 |対応キー|操作|
 |----|----|
@@ -243,7 +248,8 @@
 |<kbd>U</kbd>|設定内容のサマリーを表示<br>Toggle showing/hiding the settings summary|
 
 ## KeyConfig / キーコンフィグ（矢印に対応するキーの割り当て）
-<img src="https://github.com/cwtickle/danoniplus-docs/assets/44026291/5ca98f40-2872-4276-aa27-83d1a3110d88" width="70%">
+
+<img width="70%" alt="image" src="https://github.com/user-attachments/assets/c4017dde-ecd5-4693-b942-460f33939e69" />
 
 |対応キー|操作|
 |----|----|
