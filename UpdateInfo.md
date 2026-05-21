@@ -24,6 +24,8 @@
 ### 📔 Documentation
 
 - [ID一覧](./IdReferenceIndex)
+- 譜面ヘッダー仕様 ( [displayUse](./dos-h0057-displayUse) )
+- 共通設定ファイル仕様 ( [オプション有効化](./dos-s0006-settingUse) )
 - [アップグレードガイド](./MigrationGuide)
 
 ## ⭐ v47 ([Changelog](./Changelog-v47))
