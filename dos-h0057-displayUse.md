@@ -4,7 +4,7 @@
 
 | [<- settingUse](dos-h0035-settingUse) | **displayUse** | [displayChainOFF ->](dos-h0064-displayChainOFF) |
 
-## displayUse<br>(stepZone, judgment, fastSlow, lifeGauge, score, musicInfo, filterLine, velocity, color, lyrics, background, arrowEffect, special)
+## displayUse<br>(stepZone, judgment, lifeGauge, score, musicInfo, filterLine, velocity, color, background, arrowEffect, special)
 - Display項目の利用有無, 初期値設定
 - 共通設定 ⇒ [g_presetObj.settingUse](dos-s0006-settingUse#オプション有効化設定-g_presetobjsettinguse)
 
@@ -12,14 +12,14 @@
 ```
 |stepZoneUse=false|
 |judgmentUse=false|
-|fastSlowUse=false|
+|fastSlowUse=false| <- v48.1.0以降は廃止
 |lifeGaugeUse=true,OFF| <- ボタン有効, 初期値OFF
 |scoreUse=false|
 |musicInfoUse=false,ON| <- ボタン無効, 初期値ON
 |filterLineUse=false|
 |velocityUse=false|
 |colorUse=false|
-|lyricsUse=false|
+|lyricsUse=false| <- v48.1.0以降は廃止
 |backgroundUse=false|
 |arrowEffectUse=false|
 |specialUse=false|
@@ -52,14 +52,12 @@ v14より、カンマ区切りで2番目の要素を指定できます。
 g_presetObj.settingUse = {
 	stepZone: `true`,
 	judgment: `true`,
-	fastSlow: `true`,
 	lifeGauge: `true,OFF`, // 複数指定の場合はこのようにカンマを入れて繋げる
 	score: `true`,
 	musicInfo: `false,ON`, // 複数指定の場合はこのようにカンマを入れて繋げる
 	filterLine: `true`,
 	velocity: `true`,
 	color: `true`,
-	lyrics: `true`,
 	background: `true`,
 	arrowEffect: `true`,
 	special: `true`,
@@ -81,6 +79,7 @@ g_presetObj.settingUse = {
 
 |Version|変更内容|
 |----|----|
+|[v48.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.0)|・機能統合により、fastSlowUse/lyricsUseを廃止|
 |[v45.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.0.0)|・名称重複のため、speedUseをvelocityUseに変更|
 |[v14.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v14.0.2)|・displayUseの2要素目（ボタンの初期値設定）を追加|
 |[v13.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v13.5.0)|・Display:FilterLine追加に伴う項目追加|
