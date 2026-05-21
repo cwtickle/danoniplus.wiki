@@ -198,6 +198,16 @@
 |<kbd>Tab</kbd>|拡張設定画面（Ex-Settings）へ<br>Go to expansion settings screen|
 |<kbd>U</kbd>|設定内容のサマリーを表示<br>Toggle showing/hiding the settings summary|
 
+### Display Preview
+
+|対応キー|操作|
+|----|----|
+|<kbd>P</kbd>|プレビューを閉じる<br>Closed preview|
+|<kbd>Escape</kbd>|前の画面へ(もしくは<kbd>Shift</kbd>+<kbd>Tab</kbd>)<br>Go to the previous screen (can also use <kbd>Shift</kbd>+<kbd>Tab</kbd>)|
+|<kbd>Space</kbd>|キーコンフィグ画面へ<br>Go to the key config screen|
+|<kbd>Enter</kbd> or <kbd>NumEnter</kbd>|次の画面へ<br>Go to next screen|
+|<kbd>Tab</kbd>|拡張設定画面（Ex-Settings）へ<br>Go to expansion settings screen|
+
 ## Ex-Settings / 拡張設定
 
 <img src="https://github.com/user-attachments/assets/d6692f8e-b080-41e2-9ff8-57c41cfbbcf3" width="70%">
