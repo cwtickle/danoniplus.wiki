@@ -137,6 +137,8 @@
 
 ### FrzReturn用ゲージ
 
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/c1a4d3d1-2b6d-49d6-89e9-88bfe4398b25" /><img width="50%" alt="image" src="https://github.com/user-attachments/assets/03f8b246-b793-49a2-8a48-ff3bc4842453" />
+
 |カスタムプロパティ名|スタイル適用先|設定属性|備考|
 |----|----|----|----|
 |--life-frz-normal|.life_frzNormal|background|未指定時は`--main-stepShobon`の色を適用|
