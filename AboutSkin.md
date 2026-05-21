@@ -77,6 +77,8 @@
 |--settings-border-gaugeTable-x|.settings_gaugeDivCover|border-image|ゲージ詳細の枠色、slice以外の設定|
 |--settings-maxArrowCnts-x|.settings_maxArrowCnts|color|譜面明細子画面(DifLevel)のレーン別矢印数の最大値の色<br>(未指定時は`--common-uwan`の色を適用)|
 |--settings-minArrowCnts-x|.settings_minArrowCnts|color|譜面明細子画面(DifLevel)のレーン別矢印数の最小値の色<br>(未指定時は`--common-ii`の色を適用)|
+|--settings-assist-x|.common_assist|color|譜面明細子画面(HighScore)のアシストの色<br>(未指定時は`--common-kita`の色を適用)|
+|--settings-another-x|.common_another|color|譜面明細子画面(HighScore)の別キーモードの色<br>(未指定時は`----common-ii`の色を適用)|
 
 ### キーコンフィグ画面
 ```
@@ -132,6 +134,13 @@
 |--life-background|.life_Background|background||
 |--life-bg-border|.life_BorderColor|background||
 |--life-color-border-x|.life_BorderColor|color||
+
+### FrzReturn用ゲージ
+
+|カスタムプロパティ名|スタイル適用先|設定属性|備考|
+|----|----|----|----|
+|--life-frz-normal|.life_frzNormal|background|未指定時は`--main-stepShobon`の色を適用|
+|--life-frz-active|.life_frzActive|background|未指定時は`--main-stepMatari`の色を適用|
 
 ### 判定・結果画面
 ```
@@ -308,6 +317,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v48.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v48.0.0)|・FrzReturn用ゲージ、譜面明細子画面(ハイスコア)の色を追加|
 |[v39.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v39.0.0)|・PlayWindow, StepArea, FrzReturn, Shaking, Effect, Camoufrage, Swapping, JudgRange, AutoRetry設定の先頭文字色を追加|
 |[v36.4.1](https://github.com/cwtickle/danoniplus/releases/tag/v36.4.1)|・Discordリンクのオンマウスの色(`--button-bgHover-discord`)を追加|
 |[v36.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v36.4.0)|・キーコンフィグのColorGr./ShuffleGr./StepRtnGr.の色(`--keyconfig-colorGr-x`, `--keyconfig-shuffleGr-x``--keyconfig-stepRtnGr-x`)を追加|
