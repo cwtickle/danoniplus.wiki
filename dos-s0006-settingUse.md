@@ -25,14 +25,12 @@ g_presetObj.settingUse = {
 
 	stepZone: `true`,
 	judgment: `true`,
-	fastSlow: `true`,
 	lifeGauge: `true,OFF`, // 複数指定の場合はこのようにカンマを入れて繋げる
 	score: `true`,
 	musicInfo: `false,ON`, // 複数指定の場合はこのようにカンマを入れて繋げる
 	filterLine: `true`,
 	velocity: `true`,
 	color: `true`,
-	lyrics: `true`,
 	background: `true`,
 	arrowEffect: `true`,
 	special: `true`,
@@ -54,6 +52,7 @@ g_presetObj.settingUse = {
 
 |Version|変更内容|
 |----|----|
+|[v48.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.0)|・オプション有効化設定 (g_presetObj.settingUse)について<br>　機能統合によりfastSlow, lyricsを削除|
 |[v46.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.0.0)|・オプション有効化設定 (g_presetObj.settingUse)について<br>　Camoufrageの拡張設定 (camoufrageType)を追加|
 |[v45.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.0.0)|・オプション有効化設定 (g_presetObj.settingUse)について<br>　speed, velocityを追加|
 |[v39.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v39.0.0)|・オプション有効化設定 (g_presetObj.settingUse)について<br>　PlayWindow, StepArea, FrzReturn, Shaking, Effect, Camoufrage, Swapping, JudgRange, AutoRetryの設定有無を追加|
