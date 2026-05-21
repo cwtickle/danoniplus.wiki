@@ -163,28 +163,24 @@
 |<kbd>Shift</kbd>+(<kbd>1</kbd> or <kbd>Num1</kbd>)|Display - StepZone (拡張設定用)|
 |<kbd>2</kbd> or <kbd>Num2</kbd>|Display - Judgment|
 |<kbd>Shift</kbd>+(<kbd>2</kbd> or <kbd>Num2</kbd>)|Display - Judgment (拡張設定用)|
-|<kbd>3</kbd> or <kbd>Num3</kbd>|Display - FastSlow|
-|<kbd>Shift</kbd>+(<kbd>3</kbd> or <kbd>Num3</kbd>)|Display - FastSlow (拡張設定用)|
-|<kbd>4</kbd> or <kbd>Num4</kbd>|Display - LifeGauge|
-|<kbd>Shift</kbd>+(<kbd>4</kbd> or <kbd>Num4</kbd>)|Display - LifeGauge (拡張設定用)|
-|<kbd>5</kbd> or <kbd>Num5</kbd>|Display - Score|
-|<kbd>Shift</kbd>+(<kbd>5</kbd> or <kbd>Num5</kbd>)|Display - Score (拡張設定用)|
-|<kbd>6</kbd> or <kbd>Num6</kbd>|Display - MusicInfo|
-|<kbd>Shift</kbd>+(<kbd>6</kbd> or <kbd>Num6</kbd>)|Display - MusicInfo (拡張設定用)|
-|<kbd>7</kbd> or <kbd>Num7</kbd>|Display - FilterLine|
-|<kbd>Shift</kbd>+(<kbd>7</kbd> or <kbd>Num7</kbd>)|Display - FilterLine (拡張設定用)|
-|<kbd>8</kbd> or <kbd>Num8</kbd>|Display - Velocity|
-|<kbd>Shift</kbd>+(<kbd>8</kbd> or <kbd>Num8</kbd>)|Display - Velocity (拡張設定用)|
-|<kbd>9</kbd> or <kbd>Num9</kbd>|Display - Color|
-|<kbd>Shift</kbd>+(<kbd>9</kbd> or <kbd>Num9</kbd>)|Display - Color (拡張設定用)|
-|<kbd>0</kbd> or <kbd>Num0</kbd>|Display - Lyrics|
-|<kbd>Shift</kbd>+(<kbd>0</kbd> or <kbd>Num0</kbd>)|Display - Lyrics (拡張設定用)|
-|<kbd>+</kbd> or <kbd>Num+</kbd>|Display - Background|
-|<kbd>Shift</kbd>+(<kbd>+</kbd> or <kbd>Num+</kbd>)|Display - Background (拡張設定用)|
-|<kbd>-</kbd> or <kbd>Num-</kbd>|Display - ArrowEffect|
-|<kbd>Shift</kbd>+(<kbd>-</kbd> or <kbd>Num-</kbd>)|Display - ArrowEffect (拡張設定用)|
-|<kbd>/</kbd> or <kbd>Num/</kbd>|Display - Special|
-|<kbd>Shift</kbd>+(<kbd>/</kbd> or <kbd>Num/</kbd>)|Display - Special (拡張設定用)|
+|<kbd>3</kbd> or <kbd>Num3</kbd>|Display - LifeGauge|
+|<kbd>Shift</kbd>+(<kbd>3</kbd> or <kbd>Num3</kbd>)|Display - LifeGauge (拡張設定用)|
+|<kbd>4</kbd> or <kbd>Num4</kbd>|Display - Score|
+|<kbd>Shift</kbd>+(<kbd>4</kbd> or <kbd>Num4</kbd>)|Display - Score (拡張設定用)|
+|<kbd>5</kbd> or <kbd>Num6</kbd>|Display - MusicInfo|
+|<kbd>Shift</kbd>+(<kbd>5</kbd> or <kbd>Num5</kbd>)|Display - MusicInfo (拡張設定用)|
+|<kbd>6</kbd> or <kbd>Num6</kbd>|Display - FilterLine|
+|<kbd>Shift</kbd>+(<kbd>6</kbd> or <kbd>Num6</kbd>)|Display - FilterLine (拡張設定用)|
+|<kbd>7</kbd> or <kbd>Num7</kbd>|Display - Velocity|
+|<kbd>Shift</kbd>+(<kbd>7</kbd> or <kbd>Num7</kbd>)|Display - Velocity (拡張設定用)|
+|<kbd>8</kbd> or <kbd>Num8</kbd>|Display - Color|
+|<kbd>Shift</kbd>+(<kbd>8</kbd> or <kbd>Num8</kbd>)|Display - Color (拡張設定用)|
+|<kbd>9</kbd> or <kbd>Num9</kbd>|Display - Background|
+|<kbd>Shift</kbd>+(<kbd>9</kbd> or <kbd>Num9</kbd>)|Display - Background (拡張設定用)|
+|<kbd>0</kbd> or <kbd>Num0</kbd>|Display - ArrowEffect|
+|<kbd>Shift</kbd>+(<kbd>0</kbd> or <kbd>Num0</kbd>)|Display - ArrowEffect (拡張設定用)|
+|<kbd>+</kbd> or <kbd>Num+</kbd>|Display - Special|
+|<kbd>Shift</kbd>+(<kbd>+</kbd> or <kbd>Num+</kbd>)|Display - Special (拡張設定用)|
 |<kbd>A</kbd>|Appearance (右回り / Next item)|
 |<kbd>Shift</kbd>+<kbd>A</kbd>|Appearance (左回り / Previous item)|
 |<kbd>L</kbd>|Appearance (Hidden+/Sudden+/Hid&Sud+ のロックボタン / Lock button)|
@@ -194,6 +190,7 @@
 |<kbd>T</kbd>|HitPosition (左回り、1刻み / Previous item, every 1px)|
 |<kbd>Shift</kbd>+<kbd>B</kbd>|HitPosition (右回り、5刻み / Next item, every 5px)|
 |<kbd>Shift</kbd>+<kbd>T</kbd>|HitPosition (左回り、5刻み / Previous item, every 5px)|
+|<kbd>P</kbd>|プレビュー表示<br>Display preview|
 |<kbd>Z</kbd>|セーブ有無切替<br>Switch with or without save|
 |<kbd>Escape</kbd>|前の画面へ(もしくは<kbd>Shift</kbd>+<kbd>Tab</kbd>)<br>Go to the previous screen (can also use <kbd>Shift</kbd>+<kbd>Tab</kbd>)|
 |<kbd>Space</kbd>|キーコンフィグ画面へ<br>Go to the key config screen|
@@ -296,6 +293,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v48.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.0)|・Display画面のプレビュー表示用のショートカットキーを追加、プレビュー用のページを分離<br>・Display設定の一部機能統合に伴い、割り当てキーを変更|
 |[v47.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v47.5.0)|・譜面明細子画面のショートカット表示上のページを分離|
 |[v47.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v47.0.0)|・譜面明細画面の譜面ミニマップ表示に対するショートカットキーを追加|
 |[v46.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.0.0)|・Ex-Settings画面のCamoufrageの拡張設定に対するショートカットキーを追加|
