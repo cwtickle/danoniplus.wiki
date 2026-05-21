@@ -398,8 +398,6 @@
     - lnkstepZoneR
     - lnkjudgment [[lbl.d_Judgment](obj-v0015-g_lblNameObj#設定画面display画面)]
       - scjudgment
-    - lnkfastSlow [[lbl.d_FastSlow](obj-v0015-g_lblNameObj#設定画面display画面)]
-      - scfastSlow
     - lnklifeGauge [[lbl.d_LifeGauge](obj-v0015-g_lblNameObj#設定画面display画面)]
       - sclifeGauge
     - lnkscore [[lbl.d_Score](obj-v0015-g_lblNameObj#設定画面display画面)]
@@ -413,8 +411,6 @@
     - lnkvelocityR
     - lnkcolor [[lbl.d_Color](obj-v0015-g_lblNameObj#設定画面display画面)]
       - sccolor
-    - lnklyrics [[lbl.d_Lyrics](obj-v0015-g_lblNameObj#設定画面display画面)]
-      - sclyrics
     - lnkbackground [[lbl.d_Background](obj-v0015-g_lblNameObj#設定画面display画面)]
       - scbackground
     - lnkarrowEffect [[lbl.d_ArrowEffect](obj-v0015-g_lblNameObj#設定画面display画面)]
