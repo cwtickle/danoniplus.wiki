@@ -42,7 +42,7 @@ v14より、カンマ区切りで2番目の要素を指定できます。
 
 ### 使用例
 
-![dos-h0057-01.png](./wiki/dos-h0057-01.png)
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/a4bcf776-3caa-4219-9322-7b7c9ea00339" />
 
 ### 補足
 - danoni_setting.jsの`g_presetObj.settingUse`で作品共通に指定できます。  
