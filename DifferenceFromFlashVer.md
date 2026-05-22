@@ -249,12 +249,12 @@
 
 |画面名|CW Edition<br>(GitHub)|ParaFla! ver 5.34x<br>(おにぎり☆ぼっくす)|Flash MX ver2<br>(祭'05)|
 |----|----|----|----|
-|Title|<img src="./wiki/disp/01A_title.png" width="100%">|<img src="./wiki/disp/01B_title.png" width="100%">|<img src="./wiki/disp/01C_title.png" width="100%">|
-|Settings|<img width="70%" alt="image" src="https://github.com/user-attachments/assets/5f507aeb-f6e1-4b9f-951e-b31877dc2335" />|<img src="./wiki/disp/02B_settings.png" width="100%">|<img src="./wiki/disp/02C_settings.png" width="100%">|
-|Extra<br>Settings|<img width="70%" alt="image" src="https://github.com/user-attachments/assets/23347d42-0bc9-4c43-8d96-3d511cfd76d1" />|<img src="./wiki/disp/03B_settingsplus.png" width="100%">||
-|Extra<br>Settings|<img width="70%" alt="image" src="https://github.com/user-attachments/assets/adcc1fe2-1554-474c-af74-4b8217c7863d" />|||
-|KeyConfig|<img width="70%" alt="image" src="https://github.com/user-attachments/assets/53186b24-be4d-4dd9-83e1-e1f51901cde1" />|<img src="./wiki/disp/04B_keyconfig.png" width="100%">|<img src="./wiki/disp/04C_keyconfig.png" width="100%">|
-|Main|<img src="./wiki/disp/05A_main.png" width="100%">|<img src="./wiki/disp/05B_main.png" width="100%">|<img src="./wiki/disp/05C_main.png" width="100%">|
-|Result|<img width="70%" alt="image" src="https://github.com/user-attachments/assets/d1395d43-cad0-4375-abd6-19507fcd202f" />|<img src="./wiki/disp/06B_result.png" width="100%">|<img src="./wiki/disp/06C_result.png" width="100%">|
+|Title|<img src="./wiki/disp/01A_title.png" width="50%">|<img src="./wiki/disp/01B_title.png" width="100%">|<img src="./wiki/disp/01C_title.png" width="100%">|
+|Settings|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/5f507aeb-f6e1-4b9f-951e-b31877dc2335" />|<img src="./wiki/disp/02B_settings.png" width="100%">|<img src="./wiki/disp/02C_settings.png" width="100%">|
+|Extra<br>Settings|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/23347d42-0bc9-4c43-8d96-3d511cfd76d1" />|<img src="./wiki/disp/03B_settingsplus.png" width="100%">||
+|Extra<br>Settings|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/adcc1fe2-1554-474c-af74-4b8217c7863d" />|||
+|KeyConfig|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/53186b24-be4d-4dd9-83e1-e1f51901cde1" />|<img src="./wiki/disp/04B_keyconfig.png" width="100%">|<img src="./wiki/disp/04C_keyconfig.png" width="100%">|
+|Main|<img src="./wiki/disp/05A_main.png" width="50%">|<img src="./wiki/disp/05B_main.png" width="100%">|<img src="./wiki/disp/05C_main.png" width="100%">|
+|Result|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/d1395d43-cad0-4375-abd6-19507fcd202f" />|<img src="./wiki/disp/06B_result.png" width="100%">|<img src="./wiki/disp/06C_result.png" width="100%">|
 
 | [< ローカルでのプレイ方法](./HowToLocalPlay) | **Flash版との機能差異** || [譜面の作成概要 >](./HowtoMake) |
