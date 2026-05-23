@@ -4,7 +4,7 @@
 
 | [<- displayUse](dos-h0057-displayUse) | **displayChainOFF** | [transKeyUse ->](dos-h0024-transKeyUse) |
 
-## displayChainOFF<br>(stepZone, judgment, lifeGauge, score, musicInfo, filterLine, speed, color, background, arrowEffect, special)
+## displayChainOFF<br>(stepZone, judgment, lifeGauge, score, musicInfo, filterLine, velocity, color, background, arrowEffect, special)
 - Display項目の連動OFF設定
 
 ### 使い方
@@ -15,7 +15,7 @@
 |scoreChainOFF=|
 |musicInfoChainOFF=|
 |filterLineChainOFF=|
-|speedChainOFF=|
+|velocityChainOFF=|
 |colorChainOFF=|
 |backgroundChainOFF=judgment|
 |arrowEffectChainOFF=|
@@ -46,6 +46,7 @@ Displayオプションの設定をONにしたときに、
 |Version|変更内容|
 |----|----|
 |[v48.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.0)|・FastSlow, Lyricsの機能統合により、fastSlowChainOFF, lyricsChainOFFを削除|
+|[v45.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.0.0)|・名称変更により、speedChainOFFをvelocityChainOFFに変更|
 |[v14.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v14.0.2)|・初回実装|
 
 | [<- displayUse](dos-h0057-displayUse) | **displayChainOFF** | [transKeyUse ->](dos-h0024-transKeyUse) |
