@@ -10,6 +10,9 @@
 このため、バージョン固有の不具合については未調査です。ご注意ください。
 また、最終パッチバージョン以前のバージョンでは、ここに掲載している以外の別の不具合が残っている可能性があります。  
 
+## v45
+- (現状なし)
+
 ## v44
 - StepAreaの一部設定でAppearanceフィルター位置が正しくないことがある ⇒ ( [v45.5.2](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2008) )  
 ※ 座標計算方法が異なるため、同様の修正は不可。リンク先は参考
