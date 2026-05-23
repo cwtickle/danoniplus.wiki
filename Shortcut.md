@@ -158,7 +158,7 @@
 
 ## Display Settings / 画面の見え方
 
-<img width="70%" alt="image" src="https://github.com/user-attachments/assets/18ad6f98-4793-43cc-a443-c497f7eb68d2" />
+<img width="70%" alt="image" src="https://github.com/user-attachments/assets/aa299063-e481-452d-b5ab-07f79f0bdbe0" />
 
 |対応キー|操作|
 |----|----|
@@ -172,18 +172,18 @@
 |<kbd>Shift</kbd>+(<kbd>4</kbd> or <kbd>Num4</kbd>)|Display - Score (拡張設定用)|
 |<kbd>5</kbd> or <kbd>Num6</kbd>|Display - MusicInfo|
 |<kbd>Shift</kbd>+(<kbd>5</kbd> or <kbd>Num5</kbd>)|Display - MusicInfo (拡張設定用)|
-|<kbd>6</kbd> or <kbd>Num6</kbd>|Display - FilterLine|
-|<kbd>Shift</kbd>+(<kbd>6</kbd> or <kbd>Num6</kbd>)|Display - FilterLine (拡張設定用)|
-|<kbd>7</kbd> or <kbd>Num7</kbd>|Display - Velocity|
-|<kbd>Shift</kbd>+(<kbd>7</kbd> or <kbd>Num7</kbd>)|Display - Velocity (拡張設定用)|
-|<kbd>8</kbd> or <kbd>Num8</kbd>|Display - Color|
-|<kbd>Shift</kbd>+(<kbd>8</kbd> or <kbd>Num8</kbd>)|Display - Color (拡張設定用)|
-|<kbd>9</kbd> or <kbd>Num9</kbd>|Display - Background|
-|<kbd>Shift</kbd>+(<kbd>9</kbd> or <kbd>Num9</kbd>)|Display - Background (拡張設定用)|
-|<kbd>0</kbd> or <kbd>Num0</kbd>|Display - ArrowEffect|
-|<kbd>Shift</kbd>+(<kbd>0</kbd> or <kbd>Num0</kbd>)|Display - ArrowEffect (拡張設定用)|
-|<kbd>+</kbd> or <kbd>Num+</kbd>|Display - Special|
-|<kbd>Shift</kbd>+(<kbd>+</kbd> or <kbd>Num+</kbd>)|Display - Special (拡張設定用)|
+|<kbd>+</kbd> or <kbd>Num+</kbd>|Display - FilterLine|
+|<kbd>Shift</kbd>+(<kbd>+</kbd> or <kbd>Num+</kbd>)|Display - FilterLine (拡張設定用)|
+|<kbd>6</kbd> or <kbd>Num6</kbd>|Display - Velocity|
+|<kbd>Shift</kbd>+(<kbd>6</kbd> or <kbd>Num6</kbd>)|Display - Velocity (拡張設定用)|
+|<kbd>7</kbd> or <kbd>Num7</kbd>|Display - Color|
+|<kbd>Shift</kbd>+(<kbd>7</kbd> or <kbd>Num7</kbd>)|Display - Color (拡張設定用)|
+|<kbd>8</kbd> or <kbd>Num8</kbd>|Display - Background|
+|<kbd>Shift</kbd>+(<kbd>8</kbd> or <kbd>Num8</kbd>)|Display - Background (拡張設定用)|
+|<kbd>9</kbd> or <kbd>Num9</kbd>|Display - ArrowEffect|
+|<kbd>Shift</kbd>+(<kbd>9</kbd> or <kbd>Num9</kbd>)|Display - ArrowEffect (拡張設定用)|
+|<kbd>0</kbd> or <kbd>Num0</kbd>|Display - Special|
+|<kbd>Shift</kbd>+(<kbd>0</kbd> or <kbd>Num0</kbd>)|Display - Special (拡張設定用)|
 |<kbd>A</kbd>|Appearance (右回り / Next item)|
 |<kbd>Shift</kbd>+<kbd>A</kbd>|Appearance (左回り / Previous item)|
 |<kbd>L</kbd>|Appearance (Hidden+/Sudden+/Hid&Sud+ のロックボタン / Lock button)|
