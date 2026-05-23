@@ -4,39 +4,37 @@
 
 | [<- displayUse](dos-h0057-displayUse) | **displayChainOFF** | [transKeyUse ->](dos-h0024-transKeyUse) |
 
-## displayChainOFF<br>(stepZone, judgment, fastSlow, lifeGauge, score, musicInfo, filterLine, speed, color, lyrics, background, arrowEffect, special)
+## displayChainOFF<br>(stepZone, judgment, lifeGauge, score, musicInfo, filterLine, speed, color, background, arrowEffect, special)
 - Display項目の連動OFF設定
 
 ### 使い方
 ```
 |stepZoneChainOFF=|
 |judgmentChainOFF=|
-|fastSlowChainOFF=|
 |lifeGaugeChainOFF=|
 |scoreChainOFF=|
 |musicInfoChainOFF=|
 |filterLineChainOFF=|
 |speedChainOFF=|
 |colorChainOFF=|
-|lyricsChainOFF=|
-|backgroundChainOFF=judgment,fastSlow|
+|backgroundChainOFF=judgment|
 |arrowEffectChainOFF=|
-|specialChainOFF=judgment,fastSlow|
+|specialChainOFF=judgment|
 ```
 
 ### 説明
 Displayオプションの設定をONにしたときに、  
 連動して設定をOFFにする他のDisplayオプションを指定します。  
-上記の場合、「Background」をONにすると「Judgment」「FastSlow」がOFFになります。  
+上記の場合、「Background」をONにすると「Judgment」がOFFになります。  
 逆にOFFにした場合、上記の例では「Background」「Special」の両方がOFFになれば  
-「Judgment」「FastSlow」がONになります。  
+「Judgment」がONになります。  
 
 ボタンの無効化設定は行いません。  
 また、下記のようにお互いを打ち消したり、同一のものを指定する設定は行えません。
 ```
 |stepZoneChainOFF=judgment|
 |judgmentChainOFF=stepZone| <- お互いを打ち消す設定は行えない
-|fastSlowChainOFF=fastSlow| <- 同一値の指定もNG
+|colorChainOFF=color| <- 同一値の指定もNG
 ```
 
 ### 関連項目
@@ -47,6 +45,7 @@ Displayオプションの設定をONにしたときに、
 
 |Version|変更内容|
 |----|----|
+|[v48.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.0)|・FastSlow, Lyricsの機能統合により、fastSlowChainOFF, lyricsChainOFFを削除|
 |[v14.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v14.0.2)|・初回実装|
 
 | [<- displayUse](dos-h0057-displayUse) | **displayChainOFF** | [transKeyUse ->](dos-h0024-transKeyUse) |
