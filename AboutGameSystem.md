@@ -207,7 +207,7 @@ Dancing☆Onigiri (CW Edition)の場合、
 
 ## Display Settings / 画面の見え方
 
-<img width="50%" alt="image" src="https://github.com/user-attachments/assets/da79c59c-3b13-4033-9ecb-b3ee2f27bf48" /><img width="50%" alt="image" src="https://github.com/user-attachments/assets/7b02b512-372e-44f7-8327-703251cd4005" />
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/9b5ea2ea-42a1-4567-8e75-03905a782680" /><img width="50%" alt="image" src="https://github.com/user-attachments/assets/7b02b512-372e-44f7-8327-703251cd4005" />
 
 ### Display (オブジェクト等の表示／非表示)
 プレイ画面上に存在するものの表示／非表示を切り替えます。  
