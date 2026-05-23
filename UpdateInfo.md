@@ -51,6 +51,7 @@
 - [ゲーム画面の説明](./AboutGameSystem)
 - [ゲーム内で使用できるショートカット](./Shortcut)
 - [ID一覧](./IdReferenceIndex)
+- 譜面ヘッダー仕様 ( [scoreDetailUse](./dos-h0060-scoreDetailUse) )
 - [アップグレードガイド](./MigrationGuide)
 
 ## ⭐ v46 ([Changelog](./Changelog-v46))
