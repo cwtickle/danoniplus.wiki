@@ -243,8 +243,10 @@ Dancing☆Onigiri (CW Edition)の場合、
 
 <img src="https://user-images.githubusercontent.com/44026291/193053461-47c77dc3-4509-4a6e-923f-1f8e1a440b16.png" width="45%"><img src="https://user-images.githubusercontent.com/44026291/193053721-93c59089-daf0-47ed-9192-3c0ab0b21ff0.png" width="45%">
 
-### Opacity (判定キャラクタ、Hidden+/Sudden+の境界線表示の透明度)
-判定キャラクタ、コンボ数、Fast/Slow、Hidden+/Sudden+の境界線表示の透明度を設定します。
+### Opacity (判定キャラクタの透明度)
+判定キャラクタ、コンボ数、Fast/Slowの透明度を設定します。
+
+※ver48.0.0以前はHidden+/Sudden+の境界線表示の透明度も設定
 
 ### HitPosition (矢印・フリーズアローのヒット位置調整)
 矢印・フリーズアローを押すとき、早押し・遅押し傾向にある場合にこの数値を変更すると判定位置を変更することができます。  
