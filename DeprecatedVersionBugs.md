@@ -11,13 +11,14 @@
 また、最終パッチバージョン以前のバージョンでは、ここに掲載している以外の別の不具合が残っている可能性があります。  
 
 ## v45
-- (現状なし)
+- keyGroupOrderで指定した部分キーが空のときに無限ループが発生する ⇒ ( [v48.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2126) )
 
 ## v44
 - StepAreaの一部設定でAppearanceフィルター位置が正しくないことがある ⇒ ( [v45.5.2](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2008) )  
 ※ 座標計算方法が異なるため、同様の修正は不可。リンク先は参考
 
 ## v43
+- keyGroupOrderで指定した部分キーが空のときに無限ループが発生する ⇒ ( [v48.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2126) )
 - Excessive設定の初期値誤りが発生する可能性がある ⇒ ( [v47.5.2](https://github.com/cwtickle/danoniplus/releases/tag/v47.5.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2095) )
 - キーコンフィグ画面でプレイ画面ショートカットキー変更時に割り当て不可の組合せが反応してしまうことがある ⇒ ( [v46.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/2036) )
 - Swapping設定でStepAreaの一部設定もしくはシャッフルグループが上下に跨るときに表示がおかしくなる ⇒ ( [v45.5.6](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.6) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.5...v44.5.6) )
@@ -25,6 +26,7 @@
 ※ 座標計算方法が異なるため、同様の修正は不可。リンク先は参考
 
 ## v42
+- keyGroupOrderで指定した部分キーが空のときに無限ループが発生する ⇒ ( [v48.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2126) )
 - キーコンフィグ画面でプレイ画面ショートカットキー変更時に割り当て不可の組合せが反応してしまうことがある ⇒ ( [v46.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/2036) )
 - Swapping設定でStepAreaの一部設定もしくはシャッフルグループが上下に跨るときに表示がおかしくなる ⇒ ( [v45.5.6](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.6) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.5...v44.5.6) )
 - ハイスコア表示でのCopyResultでExcessiveが前回のものを取得してしまう ⇒ ( [v46.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.0.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/2014) )
@@ -33,6 +35,7 @@
 - getTransform関数の定義に誤りがあり、利用できない ⇒ ( [v44.5.5](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.5) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.4...v44.5.5) )
 
 ## v41
+- keyGroupOrderで指定した部分キーが空のときに無限ループが発生する ⇒ ( [v48.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2126) )
 - キーコンフィグ画面でプレイ画面ショートカットキー変更時に割り当て不可の組合せが反応してしまうことがある ⇒ ( [v46.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/2036) )
 - Swapping設定でStepAreaの一部設定もしくはシャッフルグループが上下に跨るときに表示がおかしくなる ⇒ ( [v45.5.6](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.6) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.5...v44.5.6) )
 - ハイスコア表示でのCopyResultでExcessiveが前回のものを取得してしまう ⇒ ( [v46.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.0.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/2014) )
@@ -44,6 +47,7 @@
 - Displayオプションで右クリック操作時にundefinedが表示される ⇒ ( [v44.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.2.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1954) )
 
 ## v40
+- keyGroupOrderで指定した部分キーが空のときに無限ループが発生する ⇒ ( [v48.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2126) )
 - キーコンフィグ画面でプレイ画面ショートカットキー変更時に割り当て不可の組合せが反応してしまうことがある ⇒ ( [v46.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/2036) )
 - Swapping設定でStepAreaの一部設定もしくはシャッフルグループが上下に跨るときに表示がおかしくなる ⇒ ( [v45.5.6](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.6) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.5...v44.5.6) )
 - ハイスコア表示でのCopyResultでExcessiveが前回のものを取得してしまう ⇒ ( [v46.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.0.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/2014) )
@@ -57,10 +61,12 @@
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 
 ## v39
+- keyGroupOrderで指定した部分キーが空のときに無限ループが発生する ⇒ ( [v48.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2126) )
 - StepAreaの一部設定でAppearanceフィルター位置が正しくないことがある ⇒ ( [v45.5.2](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2008) )  
 ※ 座標計算方法が異なるため、同様の修正は不可。リンク先は参考
 
 ## v38
+- keyGroupOrderで指定した部分キーが空のときに無限ループが発生する ⇒ ( [v48.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2126) )
 - キーコンフィグ画面でプレイ画面ショートカットキー変更時に割り当て不可の組合せが反応してしまうことがある ⇒ ( [v46.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/2036) )
 - ハイスコア表示でのCopyResultでExcessiveが前回のものを取得してしまう ⇒ ( [v46.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.0.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/2014) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
@@ -73,6 +79,7 @@
 - 譜面ファイル分割時にゲージ設定が想定通りにならない ⇒ ( [v42.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v42.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1898) )
 
 ## v37
+- keyGroupOrderで指定した部分キーが空のときに無限ループが発生する ⇒ ( [v48.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2126) )
 - ハイスコア表示でのCopyResultでExcessiveが前回のものを取得してしまう ⇒ ( [v46.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.0.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/2014) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - g_presetObj.lblRenamesのページ名プロパティが未指定の場合に元の名前が表示される ⇒ ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
@@ -83,6 +90,7 @@
 - 個別色変化先に初期色が含まれていると、意図しないタイミングで色変化してしまう ⇒ ( [v42.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1902) )
 
 ## v36
+- keyGroupOrderで指定した部分キーが空のときに無限ループが発生する ⇒ ( [v48.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2126) )
 - ハイスコア表示でのCopyResultでExcessiveが前回のものを取得してしまう ⇒ ( [v46.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.0.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/2014) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - g_presetObj.lblRenamesのページ名プロパティが未指定の場合に元の名前が表示される ⇒ ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
@@ -95,6 +103,7 @@
 - キーパターンが別キーモードで、デフォルトの曲中ショートカットが異なる場合に曲中ショートカットキーが変わらない ⇒ ( [v39.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v39.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1773) )
 
 ## v35
+- keyGroupOrderで指定した部分キーが空のときに無限ループが発生する ⇒ ( [v48.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2126) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - g_presetObj.lblRenamesのページ名プロパティが未指定の場合に元の名前が表示される ⇒ ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
 - Displayオプションで右クリック操作時にundefinedが表示される ⇒ ( [v44.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.2.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1954) )
