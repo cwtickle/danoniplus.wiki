@@ -49,7 +49,7 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v48.1.1)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v48.1.0...v48.1.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v48.1.1)
-> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.1.1/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.1.1/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v48.1.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v48.1.1/js/lib/danoni_constants.js)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.1.1/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.1.1/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v48.1.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v48.1.1/js/lib/danoni_constants.js)<br>:heart: MFV2 ( @MFV2 ), ★ぞろり★
 
 ## v48.1.0 ([2026-05-20](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.0))
 
