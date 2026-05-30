@@ -16,10 +16,13 @@
 - Display設定のプレビュー機能を追加、判定位置を変更する機能を実装
 - Display設定の一部機能（Judgment/FastSlow, Background/Lyrics）を統合
 - Opacity設定について、Hidden+/Sudden+のフィルターバーを対象から除外するよう変更
+- Display設定のプレビュー用にカスタム関数を追加
+- プレイ画面にゲージ設定名を表示するよう変更
+- Display設定のプレビューにゲージ設定名とFrzReturn用ゲージの表示を追加
 
 ### 💡 Feature Updates
 
-- [**v48.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.0) / [**v48.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v48.0.0)
+- [**v48.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v48.2.0) / [**v48.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.0) / [**v48.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v48.0.0)
 
 ### 📔 Documentation
 
