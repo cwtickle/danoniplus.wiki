@@ -33,6 +33,7 @@
 - 共通設定ファイル仕様 ( [オプション有効化](./dos-s0006-settingUse) )
 - [アップグレードガイド](./MigrationGuide)
 - [スキンファイル仕様](./AboutSkin)
+- [カスタム関数の定義](./AboutCustomFunction)
 
 ## ⭐ v47 ([Changelog](./Changelog-v47))
 
