@@ -40,6 +40,7 @@ ver25.3.0より導入され、既存の関数もここで定義される形式�
 |option|主要設定画面（初期）|customOptionInit||
 |difficulty|主要設定画面（難易度選択時）|customSetDifficulty|_initFlg, _canLoadDifInfoFlg|
 |settingsDisplay|Display設定画面（初期）|customSettingsDisplayInit||
+|displayPreview|Display設定のプレビュー|-||
 |exSetting|拡張設定画面（初期）|-||
 |settingSummary|設定サマリー表示|-||
 |keyconfig|キーコンフィグ画面（初期）|customKeyConfigInit||
@@ -123,6 +124,7 @@ ver25.3.0より導入され、既存の関数もここで定義される形式�
 
 |Version|変更内容|
 |----|----|
+|[v48.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v48.2.0)|・Display設定のプレビューでの割込み処理を追加<br>　(g_customJsObj.displayPreview)|
 |[v48.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v48.0.0)|・判定系カスタム関数にレーン番号を追加|
 |[v45.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.0)|・設定サマリー表示の割込み処理を追加<br>　(g_customJsObj.settingSummary)|
 |[v44.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.4.0)|・Appearanceフィルター変更時の割込み処理を追加<br>　(g_customJsObj.appearanceFilter)|
