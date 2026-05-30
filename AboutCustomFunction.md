@@ -40,7 +40,7 @@ ver25.3.0より導入され、既存の関数もここで定義される形式�
 |option|主要設定画面（初期）|customOptionInit||
 |difficulty|主要設定画面（難易度選択時）|customSetDifficulty|_initFlg, _canLoadDifInfoFlg|
 |settingsDisplay|Display設定画面（初期）|customSettingsDisplayInit||
-|displayPreview|Display設定のプレビュー|-||
+|displayPreview|Display設定のプレビュー|-|_parent, _playingWidth, _playingHeight|
 |exSetting|拡張設定画面（初期）|-||
 |settingSummary|設定サマリー表示|-||
 |keyconfig|キーコンフィグ画面（初期）|customKeyConfigInit||
@@ -85,6 +85,14 @@ ver25.3.0より導入され、既存の関数もここで定義される形式�
 |----|----|
 |_initFlg|初期表示時に`true`が入るフラグ|
 |_canLoadDifInfoFlg|譜面初期情報ロード許可フラグ<br>初期化したくない場合は`false`を指定。|
+
+### g_customJsObj.displayPreview で使える引数
+
+|引数名|内容|
+|----|----|
+|_parent|Display設定のプレビューの親要素|
+|_playingWidth|プレイ画面の横幅|
+|_playingHeight|プレイ画面の高さ|
 
 ### g_customJsObj.makeArrow / makeFrzArrowで使える引数
 
