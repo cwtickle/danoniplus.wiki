@@ -3,7 +3,7 @@
 | [< 実行時エラー一覧](./ErrorList) || **ID一覧** | [オブジェクト一覧 >](./ObjectReferenceIndex) |
 
 # IDリファレンス
-- Base Version: [**v48.1.0**](./Changelog-latest#4800-2026-05-20)  
+- Base Version: [**v48.2.0**](./Changelog-latest#4820-2026-05-30)  
 
 ## タイトル画面（通常モード）
 <img src="./wiki/id01_title.png" width="100%">
@@ -469,7 +469,17 @@
     - previewLifeBar (\*B)
     - previewLifeNum (\*B)
     - previewDisableBox_Score (\*A)
+    - previewDisableBox_FrzReturnBar (\*A)
     - previewScore*N* (\*B)
+    - previewFrzLifeBack (\*B)
+    - previewFrzLifeBar (\*B)
+    - previewDisableBox_MusicInfo (\*A)
+    - previewDisableBox_GaugeName (\*A)
+    - previewCredit (\*B)
+    - previewDifName (\*B)
+    - previewTime1 (\*B)
+    - previewTime2 (\*B)
+    - previewGauge (\*B)
 
 \*A : 設定無効化時に表示  
 \*B : 設定有効化時に表示
@@ -670,6 +680,7 @@
         - frzHitTop*N*
 - infoSprite
   - lblLife - ライフ（数字）
+  - lblGaugeMode
   - lifeBackObj - ライフ背景オブジェクト
   - lifeBar - ライフゲージ本体
   - lifeBorderObj - ライフのノルマライン
