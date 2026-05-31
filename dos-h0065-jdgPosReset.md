@@ -2,7 +2,7 @@
 
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [プレイ時の初期設定](dos_header#-プレイ時の初期設定) &gt; [プレイ画面位置の設定](dos_header#プレイ画面位置の設定)
 
-| [<- arrowJdgY / frzJdgY](dos-h0058-jdgY) | **jdgPosReset** | [bottomWordSet ->](dos-h0059-bottomWordSet) |
+| [<- arrowJdgX/Y, frzJdgX/Y, shortcutX/Y](dos-h0058-jdgY) | **jdgPosReset** | [bottomWordSet ->](dos-h0059-bottomWordSet) |
 
 ## jdgPosReset
 - 判定キャラクタ位置のリセット設定(Background:OFF時)
@@ -21,7 +21,7 @@ Backgroundの表示がOFFのときに[arrowJdgY / frzJdgY](dos-h0058-jdgY)を初
 |true|*|初期化する (Background:OFF時、判定位置をデフォルトに戻す)|
 
 ### 関連項目
-- [arrowJdgY / frzJdgY](dos-h0058-jdgY) [:pencil:](dos-h0058-jdgY/_edit) 判定キャラクタのY座標位置
+- [arrowJdgX/Y, frzJdgX/Y, shortcutX/Y](dos-h0058-jdgY) [:pencil:](dos-h0058-jdgY/_edit) 判定キャラクタのY座標位置
 
 ### 更新履歴
 
@@ -29,4 +29,4 @@ Backgroundの表示がOFFのときに[arrowJdgY / frzJdgY](dos-h0058-jdgY)を初
 |----|----|
 |[v15.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v15.2.0)|・初回実装|
 
-| [<- arrowJdgY / frzJdgY](dos-h0058-jdgY) | **jdgPosReset** | [bottomWordSet ->](dos-h0059-bottomWordSet) |
+| [<- arrowJdgX/Y, frzJdgX/Y, shortcutX/Y](dos-h0058-jdgY) | **jdgPosReset** | [bottomWordSet ->](dos-h0059-bottomWordSet) |
