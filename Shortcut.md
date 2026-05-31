@@ -208,6 +208,7 @@
 |対応キー|操作|
 |----|----|
 |<kbd>P</kbd>|プレビューを閉じる<br>Closed preview|
+|<kbd>R</kbd>|判定キャラクタ、ショートカット表示の位置をリセット<br>Reset the display positions of the judgment characters and shortcuts.|
 |<kbd>Escape</kbd>|前の画面へ(もしくは<kbd>Shift</kbd>+<kbd>Tab</kbd>)<br>Go to the previous screen (can also use <kbd>Shift</kbd>+<kbd>Tab</kbd>)|
 |<kbd>Space</kbd>|キーコンフィグ画面へ<br>Go to the key config screen|
 |<kbd>Enter</kbd> or <kbd>NumEnter</kbd>|次の画面へ<br>Go to next screen|
@@ -309,6 +310,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v48.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v48.3.0)|・Display画面のプレビュー表示で判定キャラクタ、ショートカット表示位置をリセットするショートカットキーを追加|
 |[v48.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.0)|・Display画面のプレビュー表示用のショートカットキーを追加、プレビュー用のページを分離<br>・Display設定の一部機能統合に伴い、割り当てキーを変更|
 |[v47.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v47.5.0)|・譜面明細子画面のショートカット表示上のページを分離|
 |[v47.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v47.0.0)|・譜面明細画面の譜面ミニマップ表示に対するショートカットキーを追加|
