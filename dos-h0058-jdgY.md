@@ -4,16 +4,18 @@
 
 | [<- stepYR](dos-h0049-stepYR) | **arrowJdgY / frzJdgY** | [jdgPosReset ->](dos-h0065-jdgPosReset) |
 
-## arrowJdgY, frzJdgY
-- 判定キャラクタのY座標位置の設定
+## arrowJdgX, arrowJdgY, frzJdgX, frzJdgY, shortcutX, shortcutY
+- 判定キャラクタ, ショートカット表示のX/Y座標位置差分の設定
 
 ### 使い方
 ```
 |arrowJdgY=10|
 |frzJdgY=10|
+|shortcutX=-300|
+|shortcutY=-30|
 ```
 ### 説明
-判定キャラクタ(矢印、フリーズアロー)のY座標位置を、現在位置を基準に変更します。  
+判定キャラクタ(矢印、フリーズアロー)やショートカット表示のX/Y座標位置を、現在位置を基準に変更します。  
 デフォルトはそれぞれ`0px`です。
 
 <img src="https://user-images.githubusercontent.com/44026291/168832182-bbcaef19-da10-4852-9c41-d7358d3978ac.png" width="70%">
@@ -29,6 +31,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v48.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v48.3.0)|・arrowJdgX, frzJdgX, shortcutX, shortcutYを実装|
 |[v11.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v11.0.0)|・初回実装|
 
 | [<- stepYR](dos-h0049-stepYR) | **arrowJdgY / frzJdgY** | [jdgPosReset ->](dos-h0065-jdgPosReset) |
