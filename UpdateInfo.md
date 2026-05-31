@@ -19,10 +19,13 @@
 - Display設定のプレビュー用にカスタム関数を追加
 - プレイ画面にゲージ設定名を表示するよう変更
 - Display設定のプレビューにゲージ設定名とFrzReturn用ゲージの表示を追加
+- ショートカット表示をDisplay設定のプレビューで調整できる機能を実装
+- ショートカット表示の初期位置及び判定キャラクタのX座標を制御する譜面ヘッダーを追加
+- ローカルストレージにDisplay設定のプレビューで調整した座標を追加
 
 ### 💡 Feature Updates
 
-- [**v48.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v48.2.0) / [**v48.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.0) / [**v48.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v48.0.0)
+- [**v48.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v48.3.0) / [**v48.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v48.2.0) / [**v48.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.0) / [**v48.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v48.0.0)
 
 ### 📔 Documentation
 
