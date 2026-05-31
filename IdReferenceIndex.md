@@ -3,7 +3,7 @@
 | [< 実行時エラー一覧](./ErrorList) || **ID一覧** | [オブジェクト一覧 >](./ObjectReferenceIndex) |
 
 # IDリファレンス
-- Base Version: [**v48.2.0**](./Changelog-latest#4820-2026-05-30)  
+- Base Version: [**v48.3.0**](./Changelog-latest#4820-2026-05-30)  
 
 ## タイトル画面（通常モード）
 <img src="./wiki/id01_title.png" width="100%">
@@ -480,6 +480,11 @@
     - previewTime1 (\*B)
     - previewTime2 (\*B)
     - previewGauge (\*B)
+    - previewScGroup
+      - lblRetry
+      - lblRetrySc
+      - lblTitleBack
+      - lblTitleBackSc
 
 \*A : 設定無効化時に表示  
 \*B : 設定有効化時に表示
