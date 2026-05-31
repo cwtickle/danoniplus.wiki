@@ -60,7 +60,7 @@ fetch(`../js/version.txt?${randTime}`)
 
 ```html
 <script src="../js/danoni_main.js"></script>
-<!-- <script src="../js/danoni_main.css"></script>  ここの記述を外す -->
+<!-- <link rel="stylesheet" type="text/css" href="../css/danoni_main.css">  ここの記述を外す -->
 ```
 
 ## 方法2: 自サイト側で切り替える方法 (.htaccess利用)
