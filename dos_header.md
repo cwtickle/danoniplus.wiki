@@ -71,7 +71,7 @@ ParaFla版をベースとしているため、ほとんどの項目はそのま�
 - [scArea](dos-h0096-scArea) ([🔧](dos-s0007-viewControl#ショートカットキーエリアの横幅拡張設定-g_presetobjscareawidth)[🔧](dos-s0007-viewControl#プレイ画面の表示レイアウト-g_presetobjplayinglayout)) [:pencil:](dos-h0096-scArea/_edit) ショートカットキー表示の横幅拡張設定
 - [stepY](dos-h0014-stepY) [:pencil:](dos-h0014-stepY/_edit) ステップゾーンのY座標位置
 - [stepYR](dos-h0049-stepYR) [:pencil:](dos-h0049-stepYR/_edit) ステップゾーン(下)のY座標現位置からの差分
-- [arrowJdgX / arrowJdgY / frzJdgX / frzJdgY / shortcutX / shortcutY](dos-h0058-jdgY) [:pencil:](dos-h0058-jdgY/_edit) 判定キャラクタ/ショートカット表示のX/Y座標位置
+- [arrowJdgX/Y, frzJdgX/Y, shortcutX/Y](dos-h0058-jdgY) [:pencil:](dos-h0058-jdgY/_edit) 判定キャラクタ/ショートカット表示のX/Y座標位置
 - [jdgPosReset](dos-h0065-jdgPosReset) [:pencil:](dos-h0065-jdgPosReset/_edit) 判定キャラクタ位置のリセット設定(Background:OFF時)
 - [bottomWordSet](dos-h0059-bottomWordSet) [:pencil:](dos-h0059-bottomWordSet/_edit) 下側の歌詞表示位置をステップゾーン位置に連動させる設定
 - [wordAutoReverse](dos-h0069-wordAutoReverse) ([🔧](dos-s0007-viewControl#reverse時の歌詞の自動反転制御設定-g_presetobjwordautoreverse)) [:pencil:](dos-h0069-wordAutoReverse/_edit) Reverse時に歌詞表示を条件付きで反転させる設定
