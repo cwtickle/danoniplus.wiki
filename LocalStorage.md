@@ -24,28 +24,32 @@
     - ここでいうカスタムキーは、譜面側で定義した「keyExtraList」に掲載のあるキーを指します。  
 共通設定ファイルの[共通カスタムキー定義 (g_presetObj.keysData)](./dos-s0010-customKeys)に掲載のキーは対象外です。
 
+### Environments
+
 |キー|設定値の例|補足|
 |----|----|----|
 |adjustment|0|作品別のAdjustmentの初期値|
 |volume|75|作品別のVolume(音量)の初期値|
-|highscores|7k-Normal:<br>{ii:700, shakin:20, matari:3, ...}<br>11k-Hard:<br>{ii:1100, shakin:15, matari:2, ...}|譜面別のハイスコア情報を判定数別とスコアに分けて格納。<br>キー数＋譜面名(＋制作者名※)で区別しているため、<br>この組み合わせで重複が起こらないよう譜面名を決める必要がある<br>※譜面ヘッダー：[makerView](./dos-h0050-makerView)=trueを指定した場合のみ|
-|reverseX|ON|カスタムキー(Xkey)におけるReverseの初期値|
-|keyCtrlX|37, 40, (38,0), 39, 83, 68, 70, 32, 74, 75, 76|カスタムキー(Xkey)におけるキーコンフィグの初期値|
-|keyCtrlPtnX|0|カスタムキー(Xkey)におけるベースとするキーコンフィグパターン|
-|colorX|[3, 3, 3, 3, 0, 1, 0, 2, 0, 1, 0]|カスタムキー(Xkey)におけるレーンごとの色番号指定用配列|
-|shuffleX|[0, 0, 0, 0, 1, 1, 1, 2, 3, 3, 3]|カスタムキー(Xkey)におけるレーンごとのシャッフル番号指定用配列|
-|setColorX|["#ffffff", "#ccccff", "#99ccff", "#ffccff", "#ffcccc"]|カスタムキー(Xkey)における色番号毎の矢印色|
-|setShadowColorX|["#66666660", "#6666ff60", "#3366cc60", "#99339960", "#99333360"]|カスタムキー(Xkey)における色番号毎の矢印色（影矢印）|
-|frzColorX|[<br>　["#cccccc","#999999","#cccc33","#999933"],<br>　["#ff66e3","#0011ff","#cccc33","#999933"],<br>　["#66ffff","#6600ff","#cccc33","#999933"],<br>　["#cc99cc","#ff99ff","#cccc33","#999933"],<br>　["#ff6666","#ff9999","#cccc33","#999933"]<br>]|カスタムキー(Xkey)における色番号毎のフリーズアロー色（通常時の本体・帯、ヒット時の本体・帯）|
-|frzShadowColorX|ー|カスタムキー(Xkey)における色番号毎のフリーズアロー色（影矢印）※枠だけあるが現状未使用|
 |appearance|Visible|Appearanceの初期値|
 |opacity|100|Opacityの初期値|
 |hitPosition|0|hitPositionの初期値|
 |colorType|Default|ColorTypeの初期値|
+|arrowJdgX|0|判定キャラクタ位置（矢印）のX座標差分|
+|arrowJdgY|0|判定キャラクタ位置（矢印）のY座標差分|
+|frzJdgX|0|判定キャラクタ位置（フリーズアロー）のX座標差分|
+|frzJdgY|0|判定キャラクタ位置（フリーズアロー）のY座標差分|
+|shortcutX|0|ショートカット表示のX座標差分|
+|shortcutY|0|ショートカット表示のY座標差分|
 
-### ハイスコア(highscores)詳細
+### highscores (ハイスコア)
 - ハイスコアの管理キー: "キー数(別キーモード時のキー数)-譜面名-アシスト情報-Mirror利用可否-制作者名"  
 ※制作者名は譜面ヘッダー: makerView の指定があった場合のみ。
+
+|キー|設定値の例|補足|
+|----|----|----|
+|highscores|7k-Normal:<br>{ii:700, shakin:20, matari:3, ...}<br>11k-Hard:<br>{ii:1100, shakin:15, matari:2, ...}|譜面別のハイスコア情報を判定数別とスコアに分けて格納。<br>キー数＋譜面名(＋制作者名※)で区別しているため、<br>この組み合わせで重複が起こらないよう譜面名を決める必要がある<br>※譜面ヘッダー：[makerView](./dos-h0050-makerView)=trueを指定した場合のみ|
+
+#### 詳細
 
 |キー|設定値の例|補足|
 |----|----|----|
@@ -72,6 +76,20 @@
 |allPerfect||APランプ (trueでランプ有効)|
 |clearLamps|Normal, Hard|クリアランプリスト (ゲージごと、配列で管理)|
 |（カスタム変数）||ハイスコア時のカスタム変数値 (g_presetObj.resultVals で設定した変数)<br>※画面に表示できるのは `resultValsView` で指定した変数のみ|
+
+### CustomKey (カスタムキー)
+
+|キー|設定値の例|補足|
+|----|----|----|
+|reverseX|ON|カスタムキー(Xkey)におけるReverseの初期値|
+|keyCtrlX|37, 40, (38,0), 39, 83, 68, 70, 32, 74, 75, 76|カスタムキー(Xkey)におけるキーコンフィグの初期値|
+|keyCtrlPtnX|0|カスタムキー(Xkey)におけるベースとするキーコンフィグパターン|
+|colorX|[3, 3, 3, 3, 0, 1, 0, 2, 0, 1, 0]|カスタムキー(Xkey)におけるレーンごとの色番号指定用配列|
+|shuffleX|[0, 0, 0, 0, 1, 1, 1, 2, 3, 3, 3]|カスタムキー(Xkey)におけるレーンごとのシャッフル番号指定用配列|
+|setColorX|["#ffffff", "#ccccff", "#99ccff", "#ffccff", "#ffcccc"]|カスタムキー(Xkey)における色番号毎の矢印色|
+|setShadowColorX|["#66666660", "#6666ff60", "#3366cc60", "#99339960", "#99333360"]|カスタムキー(Xkey)における色番号毎の矢印色（影矢印）|
+|frzColorX|[<br>　["#cccccc","#999999","#cccc33","#999933"],<br>　["#ff66e3","#0011ff","#cccc33","#999933"],<br>　["#66ffff","#6600ff","#cccc33","#999933"],<br>　["#cc99cc","#ff99ff","#cccc33","#999933"],<br>　["#ff6666","#ff9999","#cccc33","#999933"]<br>]|カスタムキー(Xkey)における色番号毎のフリーズアロー色（通常時の本体・帯、ヒット時の本体・帯）|
+|frzShadowColorX|ー|カスタムキー(Xkey)における色番号毎のフリーズアロー色（影矢印）※枠だけあるが現状未使用|
 
 #### 作品別 (廃止項目)
 
@@ -106,6 +124,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v48.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v48.3.0)|・作品別のキーについて、判定キャラクタ位置とショートカット表示位置を追加|
 |[v41.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v41.3.0)|・ロケール(共通)設定に選曲用BGM音量を追加|
 |[v41.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v41.0.0)|・作品別のキーについて、選曲モード用に区別できるよう変更|
 |[v39.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v39.6.0)|・ロケール(共通)設定にセーフモードを追加|
