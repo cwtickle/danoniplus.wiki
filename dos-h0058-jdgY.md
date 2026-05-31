@@ -32,6 +32,6 @@
 |Version|変更内容|
 |----|----|
 |[v48.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v48.3.0)|・arrowJdgX, frzJdgX, shortcutX, shortcutYを実装|
-|[v11.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v11.0.0)|・初回実装|
+|[v11.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v11.0.0)|・初回実装 (arrowJdgY, frzJdgY)|
 
 | [<- stepYR](dos-h0049-stepYR) | **arrowJdgX/Y, frzJdgX/Y, shortcutX/Y** | [jdgPosReset ->](dos-h0065-jdgPosReset) |
