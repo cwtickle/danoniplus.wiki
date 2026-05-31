@@ -21,7 +21,7 @@ Backgroundの表示がOFFのときに[arrowJdgY / frzJdgY](dos-h0058-jdgY)を初
 |true|*|初期化する (Background:OFF時、判定位置をデフォルトに戻す)|
 
 ### 関連項目
-- [arrowJdgX/Y, frzJdgX/Y, shortcutX/Y](dos-h0058-jdgY) [:pencil:](dos-h0058-jdgY/_edit) 判定キャラクタのY座標位置
+- [arrowJdgX/Y, frzJdgX/Y, shortcutX/Y](dos-h0058-jdgY) [:pencil:](dos-h0058-jdgY/_edit) 判定キャラクタのX/Y座標位置
 
 ### 更新履歴
 
