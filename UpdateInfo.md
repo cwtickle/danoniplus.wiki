@@ -22,10 +22,12 @@
 - ショートカット表示をDisplay設定のプレビューで調整できる機能を実装
 - ショートカット表示の初期位置及び判定キャラクタのX座標を制御する譜面ヘッダーを追加
 - ローカルストレージにDisplay設定のプレビューで調整した座標を追加
+- Display設定のプレビューでOpacity, HitPositionの内容を可視化するように変更
+- 背景の明暗に合わせてDisplay設定のプレビューが変わるように変更
 
 ### 💡 Feature Updates
 
-- [**v48.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v48.3.0) / [**v48.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v48.2.0) / [**v48.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.0) / [**v48.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v48.0.0)
+- [v48.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v48.4.0) / [**v48.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v48.3.0) / [**v48.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v48.2.0) / [**v48.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.0) / [**v48.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v48.0.0)
 
 ### 📔 Documentation
 
