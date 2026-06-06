@@ -6,9 +6,9 @@
 ### 1. ゲージ優先度
 - カスタムゲージの場合
     - ゲージ個別設定(gaugeXXX) > 共通設定(g_presetObj.gaugeCustom)
-- 汎用ゲージかつゲージ初期設定(Original or Normal)で無い場合
+- 汎用ゲージかつゲージ初期設定(Original, Light, Normal, Easy)で無い場合
     - ゲージ個別設定(gaugeXXX) > 共通設定(g_presetObj.gaugeCustom) > 基本設定(g_gaugeOptionObj)
-- 汎用ゲージかつゲージ初期設定(Original or Normal)の場合
+- 汎用ゲージかつゲージ初期設定(Original, Light, Normal, Easy)の場合
     - ゲージ個別設定(gaugeXXX) > 共通設定(g_presetObj.gaugeCustom) > 譜面ヘッダー(difData) > 共通設定(g_presetObj.gauge) > 基本設定(g_gaugeOptionObj)
 
 ### 2. ゲージ設定を変更した場合の挙動
@@ -57,7 +57,7 @@ g_gaugeOptionObj = { clearBorder: [], rcvBorder: [], dmgBorder: [], initBorder: 
 - カスタムゲージの場合
     - 譜面ヘッダー: `customGaugeX`の2要素目が「F」なら固定、「V」なら変動。  
 内部変数としては `g_gaugeOptionObj.varCustom[譜面番号]` で定義され、「OFF」なら固定、「ON」なら変動。
-- ライフ制ゲージ群の場合　※4. とは異なる。「Original, Light, Heavy, SuddenDeath」の1セット。
+- ライフ制ゲージ群の場合　※4. とは異なる。「Original, Light, Heavy, SuddenDeath, Practice, Light」の1セット。
     - `g_gaugeOptionObj.varSurvival[譜面番号]` の値が「OFF」なら固定、「ON」なら変動。
 - ノルマ制ゲージ群の場合　※4. とは異なる。「Normal, Easy, Hard, SuddenDeath」の1セット。
     - `g_gaugeOptionObj.varBorder[譜面番号]` の値が「OFF」なら固定、「ON」なら変動。
