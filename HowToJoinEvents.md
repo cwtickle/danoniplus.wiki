@@ -34,14 +34,14 @@
 - 演出など細かい設定については[アクセスマップ](./AccessMap)や右のメニューが便利です。
 - 困ったときは[Dancing☆OnigiriのDiscordサーバー](https://discord.gg/TegbHFY7zg)へ行けば、何かヒントが得られるかもしれません。
 
-### 4. 作品のハッシュタグを設定する （※多鍵祭 '26では不要です）
+### 4. 作品のハッシュタグを設定する
 - イベント開催作品であることを区別できるよう、通常イベントでは得点報告時に特定のハッシュタグをつけるようアナウンスされます。
 - Dancing☆Onigiri (CW Edition)では、譜面中に[hashTag](./dos-h0018-hashTag)項目を入れるだけでOKです。  
 ※イベントのハッシュタグ名はイベントにより異なります。
 ```
-|hashTag=#festa7_25w|
-|hashTag=#kirizma #festa7_25w|　※キリズマの場合
-|hashTag=#punpane #festa7_25w|　※パンパネの場合
+|hashTag=#festa7_26|
+|hashTag=#kirizma #festa7_26|　※キリズマの場合
+|hashTag=#punpane #festa7_26|　※パンパネの場合
 ```
 
 ### 5. 本体のバージョンアップを行う
