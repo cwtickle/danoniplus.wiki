@@ -21,7 +21,7 @@
 
 |設定名|削除対象|削除項目|
 |----|----|----|
-|Environment|作品別|Adjustment, Volume, Appearance, Opacity, HitPosition, ColorType|
+|Environment|作品別|Adjustment, Volume, Appearance, Opacity, HitPosition, ColorType,<br>矢印・フリーズアロー判定位置, ショートカット表示位置|
 |Highscores|作品別|全譜面のハイスコア情報（譜面個別はSettings画面より）|
 |CustomKey|作品別|作品側で定義しているカスタムキー情報（データ整理用。通常はKeyDataからの個別消去を推奨）|
 |Others|作品別|上記以外のカスタム保存情報|
