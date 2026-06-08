@@ -52,14 +52,6 @@
 - X型の配置が両サイドについたキー。  
 代替キーが多く、柔軟なキー運びが求められそうなキーです。
 
-## 11jkey
-[ 多鍵DB : [11jkey](https://apoi108.sakura.ne.jp/danoni/ta/?keys=11j) ]
-
-<img src="./wiki/keys/key11j.png" width="80%">
-
-- Tab＋9Akey＋Enterが特徴の11jkey。  
-左右にEnterの要素が加わり、左手もダイナミックな表現ができるようになっています。
-
 ## 12Lkey
 [ 多鍵DB : [12Lkey](https://apoi108.sakura.ne.jp/danoni/ta/?keys=12L) ]
 
@@ -70,16 +62,6 @@
 
 - 12keyを左右反転したキー。  
 おにぎり位置が反転している点が12keyとは異なります。
-
-## 12ikey
-[ 多鍵DB : [12ikey](https://apoi108.sakura.ne.jp/danoni/ta/?keys=12i) ]
-
-<img src="./wiki/keyimg/key12i_01.png" width="40%">
-
-<img src="./wiki/keys/key12i.png" width="80%">
-
-- 突如として登場した、ファンクションキーを使った横一列のキー。  
-真ん中の4つのキーを左右で取り合いながらプレイします。
 
 ## 13ikey
 [ 多鍵DB : [13ikey](https://apoi108.sakura.ne.jp/danoni/ta/?keys=13i) ]
