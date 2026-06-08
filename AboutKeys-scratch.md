@@ -27,6 +27,14 @@ Enterは小指で取れる位置にあり、7key右側（J K L）との同時押
 Enter要素は無いですが、分類的に近い表現ができるのでスクラッチ型に分類しています。  
 斜めの要素が加わることで、また一味違った構成が楽しめます。  
 
+## 11jkey
+[ 多鍵DB : [11jkey](https://apoi108.sakura.ne.jp/danoni/ta/?keys=11j) ]
+
+<img src="./wiki/keys/key11j.png" width="80%">
+
+- Tab＋9Akey＋Enterが特徴の11jkey。  
+左右にEnterの要素が加わり、左手もダイナミックな表現ができるようになっています。
+
 ----
 
 ### Special Thanks
