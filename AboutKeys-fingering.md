@@ -72,6 +72,16 @@
 - D(ギコ)とK(イヨウ)を中心に4keyが並び、おにぎりが真ん中にある変則11keyです。  
 キー配置が独特で、必要に応じて手を傾けたりする動作が入ることからこの分類としました。  
 
+## 12ikey
+[ 多鍵DB : [12ikey](https://apoi108.sakura.ne.jp/danoni/ta/?keys=12i) ]
+
+<img src="./wiki/keyimg/key12i_01.png" width="40%">
+
+<img src="./wiki/keys/key12i.png" width="80%">
+
+- 突如として登場した、ファンクションキーを使った横一列のキー。  
+真ん中の4つのキーを左右で取り合いながらプレイします。
+
 ## 17key
 [ 多鍵DB : [17key](http://apoi108.sakura.ne.jp/danoni/ta/?keys=17) ]
 
