@@ -16,11 +16,11 @@
 - おにぎり位置は右、左、中央から選択できる。
 - Pattern: 3では、両手プレイ用に初期のキー割り当てが変わるようになっている。
 
-|Pattern|Default Key Config (Ja/En)|
-|----|----|
-|1|<img src="https://github.com/cwtickle/danoniplus/assets/44026291/d8b21bbd-7143-4c56-aa53-c8c8c8bc5783" width="40%">|
-|2|<img src="https://github.com/cwtickle/danoniplus/assets/44026291/aea89a2d-b2eb-4ed4-b5b3-7fd143f76c30" width="40%">|
-|3|<img src="https://github.com/cwtickle/danoniplus/assets/44026291/4d783255-566d-400c-a822-6e52bb2b8230" width="40%">|
+|Pattern|Default Key Config (Ja/En)|Keyboard Map|
+|----|----|----|
+|1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/2d57536b-1138-4c06-bd95-bc59674df465" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/10b47ccc-7c66-4645-822d-380422f74d4e" />|
+|2|<img width="100%" src="https://github.com/user-attachments/assets/fbe4446a-34b0-457c-b07a-1d279a26a2f0" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/909ded27-2428-4d60-9c1d-a5ff3a222549" />|
+|3|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/af2e69a3-24db-40f5-8266-692ef1740ae1" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/1ced4029-d802-4212-aa25-ac466fcd7985" />|
 
 ## キー特有のオプション
 ### Scroll
