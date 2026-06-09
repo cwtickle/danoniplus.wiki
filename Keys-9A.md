@@ -29,11 +29,11 @@
 
 ### カラーグループオプション
 
-<img width="50%" alt="image" src="https://github.com/user-attachments/assets/cd304db5-552e-44d0-a8e9-fc5014c603be" />
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/cd304db5-552e-44d0-a8e9-fc5014c603be" />
 
 ### シャッフルグループオプション
 
-<img width="50%" alt="image" src="https://github.com/user-attachments/assets/0030b267-2260-455a-beae-968ed8041346" />
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/0030b267-2260-455a-beae-968ed8041346" />
 
 
 ## キー特有のオプション
