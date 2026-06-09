@@ -41,4 +41,4 @@
 
 |Pattern|Image|
 |----|----|
-|AA|<img width="60%" alt="image" src="https://github.com/user-attachments/assets/429c4fc7-b4ab-42f5-ae41-8ce6c291eb7c" />|
+|AA|<img width="70%" alt="image" src="https://github.com/user-attachments/assets/429c4fc7-b4ab-42f5-ae41-8ce6c291eb7c" />|
