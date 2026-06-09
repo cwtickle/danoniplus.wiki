@@ -1,3 +1,5 @@
+
+
 # 7key
 - 難易度表 :link: : [通常](http://dodl4.g3.xrea.com/normal7/) / [発狂](http://dodl4.g3.xrea.com/insane7/)
 - メジャー多鍵データベース :link: : [7key](https://apoi108.sakura.ne.jp/danoni/danoni_all_list/?key=7)
@@ -5,20 +7,17 @@
 <img src="https://raw.githubusercontent.com/wiki/cwtickle/danoniplus/wiki/keyimg/key7_01.png" width="40%">
 
 ## 概要
-- おにぎりを中央に、左右に3つずつ並ぶキー。初出は**2005年**。
+- おにぎりを中央に、左右に3つずつ並ぶキーが7keyです。
+- おにぎりは階段の一部にも、5keyのような裏打ち、強調にも使用できるためいろんな使い方ができます。
+- 3つ押し以上の同時押しがきれいに嵌りやすく、使い方によって譜面を軽くも重くもできる幅広さがあります。
 
 ## キーパターン
 - CW Editionでは、7ikey/12keyの別キーモードに対応。
 
-|Pattern|Default Key Config (Ja/En)|
-|----|----|
-|1|<img src="https://github.com/cwtickle/danoniplus/assets/44026291/bb8c4428-51e1-4a48-967e-11137fcbef4d" width="40%">|
-|2|<img src="https://github.com/cwtickle/danoniplus/assets/44026291/b079a8ae-e0da-428c-af77-94d408cf0faf" width="40%">|
-|3<br>【7i】|<img src="https://github.com/cwtickle/danoniplus/assets/44026291/6b61b2fb-88c7-4879-bd94-6735ceb2533a" width="40%">|
-|4<br>【12】|<img src="https://github.com/cwtickle/danoniplus/assets/44026291/fa15aff3-ce11-4028-82d3-b7a435928c97" width="50%">|
-|5<br>【12】|<img src="https://github.com/cwtickle/danoniplus/assets/44026291/63c729fc-a098-44e5-a6ff-1047870e1fc5" width="50%">|
-|6<br>【12】|<img src="https://github.com/cwtickle/danoniplus/assets/44026291/df96111d-ca56-4cb6-b258-d9a2e79101a5" width="50%">|
-|7<br>【12】|<img src="https://github.com/cwtickle/danoniplus/assets/44026291/275934df-2843-492d-807a-3575904deea9" width="50%">|
+|Pattern|Default Key Config (Ja/En)|Keyboard Map|
+|----|----|----|
+|1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/7cdf789c-028d-4b99-8385-66aff716a69f" />|<img width="100%" height="1014" alt="image" src="https://github.com/user-attachments/assets/4af4d36a-e662-4d7a-8941-c2ef16eb76ea" />|
+|2|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/68064328-b2ee-4bff-a24f-fd2edeaead0b" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/636dd591-8eb5-460b-abb3-7c70dfc83154" />|
 
 ## キー特有のオプション
 ### Scroll
