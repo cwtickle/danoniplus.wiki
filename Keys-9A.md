@@ -4,7 +4,7 @@
 
 # 9Akey
 - 難易度表 :link: : [通常](http://dodl4.g3.xrea.com/normal9A/)
-- メジャー多鍵データベース :link: : [7ikey](https://apoi108.sakura.ne.jp/danoni/danoni_all_list/?key=9A)
+- メジャー多鍵データベース :link: : [9Akey](https://apoi108.sakura.ne.jp/danoni/danoni_all_list/?key=9A)
 
 <img src="./wiki/keyimg/key9A_01.png" width="50%">
 
