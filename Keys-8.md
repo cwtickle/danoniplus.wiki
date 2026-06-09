@@ -23,7 +23,7 @@
 |Pattern|Default Key Config (Ja/En)|Keyboard Map|
 |----|----|----|
 |1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/332cd900-5d05-46c4-bde9-066fa0bc4d2e" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/bb2fea7c-4d41-4fb9-997c-db80458ffccf" />|
-|2|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/022d12fb-37f4-452e-b8ad-0b803f6b8dcc" />|<img width="1226" height="1019" alt="image" src="https://github.com/user-attachments/assets/9358f11e-0ec5-438c-b30a-6fc8f756a840" />|
+|2|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/022d12fb-37f4-452e-b8ad-0b803f6b8dcc" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/9358f11e-0ec5-438c-b30a-6fc8f756a840" />|
 
 ## キー特有のオプション
 ### Scroll
