@@ -32,6 +32,8 @@
 ## キー特有のオプション
 ### Scroll
 
+※画面右下の表記はカスタムJSで実装したもので、標準にはありません。
+
 |Pattern|Image|
 |----|----|
 |Cross|<img width="60%" alt="image" src="https://github.com/user-attachments/assets/6e86ba52-0b90-49e1-a7d5-a4b99207e87c" />|
