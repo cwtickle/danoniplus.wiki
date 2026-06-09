@@ -27,11 +27,11 @@
 
 ### シャッフルグループオプション
 
-<img width="60%" alt="image" src="https://github.com/user-attachments/assets/7ee084c7-dd70-4f99-99c5-fa82da23b7a0" />
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/157988ab-89f0-45e3-a547-ee9455cc144a" />
 
 ### シェイプグループオプション
 
-<img width="60%" alt="image" src="https://github.com/user-attachments/assets/58eaffde-fd39-4f89-9882-2c2a1dd3204b" />
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/ace62799-edc8-4673-81a0-1320ccf3bdef" />
 
 ## キー特有のオプション
 ### Scroll
@@ -48,5 +48,5 @@
 
 |Pattern|Image|
 |----|----|
-|Left|<img width="50%" height="479" alt="image" src="https://github.com/user-attachments/assets/83ad6e5f-1eb2-4b46-ba12-e4cccc62b7f0" />|
+|Left|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/83ad6e5f-1eb2-4b46-ba12-e4cccc62b7f0" />|
 |Right|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/0e49a514-095c-42e5-9411-3421dfe3785d" />|
