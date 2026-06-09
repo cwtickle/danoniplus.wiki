@@ -1,5 +1,5 @@
 # 7ikey
-- 難易度表 :link: : [通常](http://dodl4.g3.xrea.com/normal7i/)
+- 難易度表 :link: : [通常](http://dodl4.g3.xrea.com/normal7i/) / [発狂](http://dodl4.g3.xrea.com/insane7i/)
 - メジャー多鍵データベース :link: : [7ikey](https://apoi108.sakura.ne.jp/danoni/danoni_all_list/?key=7i)
 
 <img src="./wiki/keyimg/key7i_02.png" width="40%">
@@ -13,15 +13,9 @@
 ## キーパターン
 - CW Editionでは、7key/12keyの別キーモードに対応。
 
-|Pattern|Default Key Config (Ja/En)|
-|----|----|
-|1|<img src="https://github.com/cwtickle/danoniplus/assets/44026291/075a6b41-8cbb-4723-aaaa-fa26e6ee3d15" width="40%">|
-|2<br>【7】|<img src="https://github.com/cwtickle/danoniplus/assets/44026291/1fb926ec-d67a-4cf2-b6a3-912c639ee8f1" width="40%">|
-|3<br>【7】|<img src="https://github.com/cwtickle/danoniplus/assets/44026291/efd9a1d4-aad7-4daa-bfc3-1a6566703535" width="40%">|
-|4<br>【12】|<img src="https://github.com/cwtickle/danoniplus/assets/44026291/6023aecc-46ed-4cd4-a1e5-03454a422fd2" width="50%">|
-|5<br>【12】|<img src="https://github.com/cwtickle/danoniplus/assets/44026291/2e70cb04-c83f-4b86-a24e-4c20dedfc24f" width="50%">|
-|6<br>【12】|<img src="https://github.com/cwtickle/danoniplus/assets/44026291/dad40f33-f61c-4cde-8652-778e56fbd2d0" width="50%">|
-|7<br>【12】|<img src="https://github.com/cwtickle/danoniplus/assets/44026291/c88abf0e-28ad-4ce3-b50f-c82ebae8ccda" width="50%">|
+|Pattern|Default Key Config (Ja/En)|Keyboard Map|
+|----|----|----|
+|1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/bd9a75cd-ed33-4a04-82cc-00690eb5f99d" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/2157e025-22c5-45b2-b8a7-3b8ad607285f" />|
 
 ## キー特有のオプション
 ### Scroll
