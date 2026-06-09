@@ -16,7 +16,7 @@
 
 |Pattern|Default Key Config (Ja/En)|Keyboard Map|
 |----|----|----|
-|1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/7cdf789c-028d-4b99-8385-66aff716a69f" />|<img width="100%" height="1014" alt="image" src="https://github.com/user-attachments/assets/4af4d36a-e662-4d7a-8941-c2ef16eb76ea" />|
+|1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/7cdf789c-028d-4b99-8385-66aff716a69f" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/4af4d36a-e662-4d7a-8941-c2ef16eb76ea" />|
 |2|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/68064328-b2ee-4bff-a24f-fd2edeaead0b" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/636dd591-8eb5-460b-abb3-7c70dfc83154" />|
 
 ## キー特有のオプション
