@@ -36,3 +36,9 @@
 |Alternate|<img width="60%" alt="image" src="https://github.com/user-attachments/assets/cdb57701-2578-47fd-a3b2-dbfad629a513" />|
 |Twist|<img width="60%" alt="image" src="https://github.com/user-attachments/assets/3d901d08-39c7-44e0-a427-9265e2ab1121" />|
 |Asymmetry|<img width="60%" alt="image" src="https://github.com/user-attachments/assets/1dced459-b6f4-423d-bfa3-a36a0daa9a5b" />|
+
+### AutoPlay
+
+|Pattern|Image|
+|----|----|
+|AA|<img width="60%" alt="image" src="https://github.com/user-attachments/assets/429c4fc7-b4ab-42f5-ae41-8ce6c291eb7c" />|
