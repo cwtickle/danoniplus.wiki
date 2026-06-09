@@ -48,5 +48,5 @@
 
 |Pattern|Image|
 |----|----|
-|Left|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/83ad6e5f-1eb2-4b46-ba12-e4cccc62b7f0" />|
-|Right|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/0e49a514-095c-42e5-9411-3421dfe3785d" />|
+|Left|<img width="60%" alt="image" src="https://github.com/user-attachments/assets/83ad6e5f-1eb2-4b46-ba12-e4cccc62b7f0" />|
+|Right|<img width="60%" alt="image" src="https://github.com/user-attachments/assets/0e49a514-095c-42e5-9411-3421dfe3785d" />|
