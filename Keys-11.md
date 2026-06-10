@@ -1,0 +1,46 @@
+
+[^ 多鍵の種類とキー別の機能 へ戻る](./AboutKeyMode)
+
+[5key](./Keys-5) | [7key](./Keys-7) | [7ikey](./Keys-7i) | [8key](./Keys-8) | [9Akey](./Keys-9A) | [9Bkey](./Keys-9B) | [9dkey](./Keys-9d) | [11ikey](./Keys-11i) | [11jkey](./Keys-11j) | [12ikey](./Keys-12il) | [17key](./Keys-17)   
+[9ikey](./Keys-9i) | [9hkey](./Keys-9h) | **11key** | [11Lkey](./Keys-11L) | [11Wkey](./Keys-11W) | [12key](./Keys-12) | [13key](./Keys-13) | [14key](./Keys-14) | [14ikey](./Keys-14i) | [15Akey](./Keys-15A) | [15Bkey](./Keys-15B) | [16ikey](./Keys-16i) | [23key](./Keys-23)  
+
+# 11key
+- 難易度表 :link: : [通常](http://dodl4.g3.xrea.com/normal11/) / [発狂](http://dodl4.g3.xrea.com/insane11/)
+- メジャー多鍵データベース :link: : [11key](https://apoi108.sakura.ne.jp/danoni/danoni_all_list/?key=11)
+
+<img src="./wiki/keyimg/key11_01.jpg" width="40%">
+<img src="./wiki/keyimg/key11_02.png" width="40%">
+
+## 概要
+
+- 5keyと7keyを組み合わせたような形を持つのが11keyです。  
+- 双方の表現がどちらもできるため、場面に応じて5keyや7keyを切り替えるといった表現もできます。  
+- 5key部（矢印キー）と7keyの右側（J K L）を右手で処理する「右手移動」、  
+5key部と7keyの右側の両方を取る「左手移動」や「クロス移動」によってダイナミックな表現が可能なのが大きな特徴です。   
+
+### 補足: Movレベルについて
+
+- 難易度表など一部のサイトでは、難易度とは別にA～Gの記号がついています。  
+これはMovレベルと呼ばれ、指移動型キーの持つ手の移動／Alt成分を難易度とは別に表記したものです。  
+譜面の難しさには依存せず、指移動型キーのテクニックが必要かどうかが重視されます。
+
+## 仕様
+
+- 最小横幅: **650px**
+- ステップ間距離: 55px
+
+## キーパターン
+- CW Editionでは、11L, 11i, 12keyの別キーモードに対応。
+
+|Pattern|Default Key Config (Ja/En)|Keyboard Map|
+|----|----|----|
+|1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/3df8a109-10c6-46fc-bd84-8d73e3dde8a5" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/18506c44-5d43-4ec0-879b-8f348d2a60bf" />|
+|2|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/276720db-729b-44d7-81b6-303d8cbfd88e" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/11465b0c-a772-4cf7-b4a4-f106300226ad" />|
+
+## キー特有のオプション
+### Scroll
+
+|Pattern|KeyPattern: 1|2|
+|----|----|----|
+|Flat|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/e0f921b5-c8fa-4cc7-b015-46cd36e9f822" />|
+|Cross|-|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/88e3f4ae-5b08-471f-87d3-5b672a98f47e" />|
