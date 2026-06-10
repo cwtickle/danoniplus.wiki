@@ -37,6 +37,10 @@
 |1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/3df8a109-10c6-46fc-bd84-8d73e3dde8a5" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/18506c44-5d43-4ec0-879b-8f348d2a60bf" />|
 |2|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/276720db-729b-44d7-81b6-303d8cbfd88e" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/11465b0c-a772-4cf7-b4a4-f106300226ad" />|
 
+### シャッフルグループオプション
+
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/cd2fd42e-b45e-4cc2-94ea-ae92560123e7" />
+
 ## キー特有のオプション
 ### Scroll
 
