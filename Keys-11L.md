@@ -1,3 +1,4 @@
+[**English**](https://github.com/cwtickle/danoniplus-docs/wiki/Keys-11L) | **Japanese**
 
 [^ 多鍵の種類とキー別の機能 へ戻る](./AboutKeyMode)
 
