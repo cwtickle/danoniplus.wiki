@@ -30,7 +30,7 @@
 ## キー特有のオプション
 ### Scroll
 
-|Pattern|1|KeyPattern:2|
+|Pattern|1|KeyPattern: 2|
 |----|----|----|
 |Cross|-|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/c2d86776-2045-4f88-a80d-e9df837afb34" />|
 |Split|-|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/3ccef2e4-8e58-414b-9786-0eec17827bbf" />|
