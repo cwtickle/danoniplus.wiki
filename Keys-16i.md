@@ -30,4 +30,4 @@
 
 |Pattern|KeyPattern: 1|
 |----|----|
-|Flat|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/7a1bf860-6fb9-486e-a051-71bd5c7c8fee" />|
+|Flat|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/7a1bf860-6fb9-486e-a051-71bd5c7c8fee" />|
