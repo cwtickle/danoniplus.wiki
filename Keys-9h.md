@@ -29,6 +29,6 @@
 ## キー特有のオプション
 ### Scroll
 
-|Pattern|Image|
+|Pattern|KeyPattern: 1|
 |----|----|
 |Flat|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/e5bb1f74-b8b5-4b04-b61b-18e5fc7a9b64" />|
