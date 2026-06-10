@@ -27,6 +27,7 @@
 
 ## キー特有のオプション
 ### Scroll
+- CW Editionでは、9A, 9B, 9i, 9d, 11ikeyの別キーモードに対応。
 
 |Pattern|Image|
 |----|----|
