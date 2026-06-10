@@ -20,6 +20,7 @@
 - ステップ間距離: 55px （KeyPattern: 2のみ **52.5px**）
 
 ## キーパターン
+- CW Editionでは、9A, 9B, 9d, 9h, 11ikeyの別キーモードに対応。
 
 |Pattern|Default Key Config (Ja/En)|Keyboard Map|
 |----|----|----|
