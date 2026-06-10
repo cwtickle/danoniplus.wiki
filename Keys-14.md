@@ -31,7 +31,7 @@
 
 ### カラーグループオプション
 
-<img width="60%" alt="image" src="https://github.com/user-attachments/assets/052765f0-b50b-4446-a104-bc5a157ff752" />
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/fb30f6d8-7bb3-4085-adc6-ca51a24b6abe" />
 
 ## キー特有のオプション
 ### Scroll
