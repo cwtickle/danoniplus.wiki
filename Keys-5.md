@@ -7,7 +7,7 @@
 
 # 5key
 - 難易度表 :link: : [片手通常](http://dodl4.g3.xrea.com/normal5s/) / [両手通常](http://dodl4.g3.xrea.com/normal5d/) / [片手発狂](http://dodl4.g3.xrea.com/insane5s/) / [両手発狂](http://dodl4.g3.xrea.com/insane5d/) 
-- メジャー多鍵データベース :link: : [5key](https://apoi108.sakura.ne.jp/danoni/danoni_all_list/?key=5)
+- メジャー多鍵データベース :link: : [片手5key](https://apoi108.sakura.ne.jp/danoni/danoni_all_list/?key=5-1) / [両手5key](https://apoi108.sakura.ne.jp/danoni/danoni_all_list/?key=5-2)
 
 <img src="https://raw.githubusercontent.com/wiki/cwtickle/danoniplus/wiki/keyimg/key5_02.png" width="40%">
 <img src="https://raw.githubusercontent.com/wiki/cwtickle/danoniplus/wiki/keyimg/key5_03.png" width="40%">
