@@ -20,6 +20,7 @@
 - ステップ間距離: 55px
 
 ## キーパターン
+- CW Editionでは、9A, 9B, 9i, 9d, 11ikeyの別キーモードに対応。
 
 |Pattern|Default Key Config (Ja/En)|Keyboard Map|
 |----|----|----|
@@ -27,7 +28,6 @@
 
 ## キー特有のオプション
 ### Scroll
-- CW Editionでは、9A, 9B, 9i, 9d, 11ikeyの別キーモードに対応。
 
 |Pattern|Image|
 |----|----|
