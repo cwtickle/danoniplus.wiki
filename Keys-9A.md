@@ -41,7 +41,7 @@
 ## キー特有のオプション
 ### Scroll
 
-|Pattern|Image|
+|Pattern|KeyPattern: 1/2|
 |----|----|
 |Cross|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/061dacb2-155d-4a8d-8d40-70ac2adab0a0" />|
 |Split|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/bdb39e89-3b0c-4008-9471-891c3f2a172d" />|
