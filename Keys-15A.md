@@ -27,7 +27,7 @@
 
 ### シャッフルグループオプション
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/2a71586c-505a-4193-b6f7-1c7719d84382" />
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/2a71586c-505a-4193-b6f7-1c7719d84382" />
 
 ## キー特有のオプション
 ### Scroll
