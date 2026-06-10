@@ -34,7 +34,7 @@
 
 ※画面右下の表記はカスタムJSで実装したもので、標準にはありません。
 
-|Pattern|Image|
+|Pattern|KeyPattern: 1|
 |----|----|
 |Cross|<img width="60%" alt="image" src="https://github.com/user-attachments/assets/6e86ba52-0b90-49e1-a7d5-a4b99207e87c" />|
 |Split|<img width="60%" alt="image" src="https://github.com/user-attachments/assets/7006c770-69dc-4a24-8334-1ecb0f1b2b05" />|
