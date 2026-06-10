@@ -34,7 +34,7 @@
 ## キー特有のオプション
 ### Scroll
 
-|Pattern|Image|
+|Pattern|KeyPattern: 1|
 |----|----|
 |Cross|<img src="https://github.com/cwtickle/danoniplus/assets/44026291/e66c5138-27e1-4205-a2f2-cc1d4c0591e2" width="50%">|
 |Split|<img src="https://github.com/cwtickle/danoniplus/assets/44026291/53c81032-7216-4147-822c-47eeaad29da1" width="50%">|
