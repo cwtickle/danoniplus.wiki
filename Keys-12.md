@@ -8,8 +8,8 @@
 - 難易度表 :link: : [通常](http://dodl4.g3.xrea.com/normal12/) / [発狂](http://dodl4.g3.xrea.com/insane12/)
 - 多鍵データベース :link: : [12key](https://apoi108.sakura.ne.jp/danoni/ta/?keys=12)
 
-<img src="./wiki/keyimg/key12_01.png" width="40%">
-<img src="./wiki/keyimg/key12_02.png" width="40%">
+<img src="./wiki/keyimg/key12_01.png" width="45%">
+<img src="./wiki/keyimg/key12_02.png" width="45%">
 
 ## 概要
 
