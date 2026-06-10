@@ -7,7 +7,7 @@
 - 種類によって特徴が異なるため、多種多様なプレイが楽しめます。
 - カスタムキー定義により、独自のキーを作り出すこともできます。
 
-<img src="https://raw.githubusercontent.com/wiki/cwtickle/danoniplus/wiki/keyimg/key5_02.png" width="30%">
+<img src="https://raw.githubusercontent.com/wiki/cwtickle/danoniplus/wiki/keyimg/key5_02.png" width="25%">
 <img src="./wiki/keyimg/key11L_01.png" width="30%">
 <img src="./wiki/keyimg/key23_02.png" width="40%">
 
