@@ -42,5 +42,9 @@
 
 |Pattern|KeyPattern: 1|2|
 |----|----|----|
-|Flat|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/e0f921b5-c8fa-4cc7-b015-46cd36e9f822" />|
+|Flat|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/e0f921b5-c8fa-4cc7-b015-46cd36e9f822" />|-|
 |Cross|-|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/88e3f4ae-5b08-471f-87d3-5b672a98f47e" />|
+|Split|-|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/eb3bfd5a-700b-4d9e-ab6b-dee5da8139ed" />|
+|Alternate|-|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/4b0f90f6-8aaa-4b3f-9d2f-82315927eda9" />|
+|Twist|-|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/b3891415-5c0a-4282-a55b-5f84a6cffd0d" />|
+|Asymmetry|-|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/3619e806-ded2-405e-9c9b-b2263f3ba553" />|
