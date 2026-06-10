@@ -1,3 +1,4 @@
+[**English**](https://github.com/cwtickle/danoniplus-docs/wiki/AboutKeyMode) | **Japanese**
 
 | [< ゲーム内ショートカット](./Shortcut) | **多鍵の種類とキー別の機能** | [ローカルでのプレイ方法 >](./HowToLocalPlay) |
 
