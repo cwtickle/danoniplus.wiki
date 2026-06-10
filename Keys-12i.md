@@ -20,6 +20,7 @@
 - ステップ間距離: **50px**
 
 ## キーパターン
+- CW Editionでは、12keyの別キーモードに対応。
 
 |Pattern|Default Key Config (Ja/En)|Keyboard Map|
 |----|----|----|
