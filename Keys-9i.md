@@ -30,10 +30,10 @@
 ## キー特有のオプション
 ### Scroll
 
-|Pattern|KeyPattern:2 のみ|
-|----|----|
-|Cross|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/c2d86776-2045-4f88-a80d-e9df837afb34" />|
-|Split|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/3ccef2e4-8e58-414b-9786-0eec17827bbf" />|
-|Alternate|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/4e079afb-23d1-4fd6-b700-32efc2dbea1f" />|
-|Twist|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/e0403f49-dcc0-4e98-b72d-7d40ff96e5fb" />|
-|Asymmetry|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/39c2eae4-39cf-41bc-88fe-9e3948a66e5b" />|
+|Pattern|1|KeyPattern:2|
+|----|----|----|
+|Cross|-|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/c2d86776-2045-4f88-a80d-e9df837afb34" />|
+|Split|-|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/3ccef2e4-8e58-414b-9786-0eec17827bbf" />|
+|Alternate|-|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/4e079afb-23d1-4fd6-b700-32efc2dbea1f" />|
+|Twist|-|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/e0403f49-dcc0-4e98-b72d-7d40ff96e5fb" />|
+|Asymmetry|-|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/39c2eae4-39cf-41bc-88fe-9e3948a66e5b" />|
