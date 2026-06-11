@@ -42,4 +42,5 @@
 
 |Pattern|Image|
 |----|----|
-|AA|<img width="70%" alt="image" src="https://github.com/user-attachments/assets/429c4fc7-b4ab-42f5-ae41-8ce6c291eb7c" />|
+|Left|<img width="1490" height="472" alt="image" src="https://github.com/user-attachments/assets/dfdcf313-ce56-4baf-8500-4f1342688604" />|
+|Right|<img width="1502" height="466" alt="image" src="https://github.com/user-attachments/assets/3c4130fe-806d-43cd-8266-ee7177da299c" />|
