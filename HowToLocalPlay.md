@@ -1,6 +1,6 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/HowToLocalPlay) | Japanese** 
 
-| [< 多鍵の種類について](./AboutKeys-fingering) | **ローカルでのプレイ方法** | [Flash版との機能差異 >](./DifferenceFromFlashVer) |
+| [< 多鍵の種類とキー別の機能](./AboutKeyMode) | **ローカルでのプレイ方法** | [Flash版との機能差異 >](./DifferenceFromFlashVer) |
 
 # ローカルでのプレイ方法
 - Chrome 79より、ローカル上での画像読込に制限が入り、  
@@ -116,4 +116,4 @@ Chromeの画面を全て閉じます。
 
 例）C:/danoni/sample/danoni1.html
 
-| [< 多鍵の種類について](./AboutKeys-fingering) | **ローカルでのプレイ方法** | [Flash版との機能差異 >](./DifferenceFromFlashVer) |
+| [< 多鍵の種類とキー別の機能](./AboutKeyMode) | **ローカルでのプレイ方法** | [Flash版との機能差異 >](./DifferenceFromFlashVer) |
