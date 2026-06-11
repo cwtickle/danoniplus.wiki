@@ -44,6 +44,6 @@
 - 下記のように、あるキーモードを別のキーモードとして遊ぶこともできます。
 - プレイスタイルが多種存在するDancing☆Onigiri (CW Edition)ならではの特徴と言えます。
 
-<img src="https://github.com/cwtickle/danoniplus/assets/44026291/8ee66d83-1783-4a55-972d-f1ee5b79d875" width="70%">
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/8ee66d83-1783-4a55-972d-f1ee5b79d875" width="60%">
 
 | [< ゲーム内ショートカット](./Shortcut) | **多鍵の種類とキー別の機能** | [ローカルでのプレイ方法 >](./HowToLocalPlay) |
