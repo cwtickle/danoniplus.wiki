@@ -12,6 +12,8 @@
 <img src="./wiki/keyimg/key11L_01.png" width="30%">
 <img src="./wiki/keyimg/key23_02.png" width="40%">
 
+-> [従来の多鍵の説明ページはこちら](./AboutKeys-fingering)
+
 ## CW Edition標準実装キー
 
 ### シングルスクロールのキー
