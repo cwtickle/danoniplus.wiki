@@ -33,4 +33,17 @@
 
 ⇒ 実例については [カスタムキーテンプレート](./tips-0004-extrakeys) をご覧ください。
 
+## 補足: キーパターンについて
+
+- キー定義によっては、複数のキーパターンが用意されていることがあります。
+- キーパターンには割り当てされるキーが違うものや、ステップゾーンの配置が異なるものも存在します。
+- そのキー定義を遊びやすくするために拡張されたものです。あるキーパターンでは難しくても、別のキーパターンでは遊びやすいといったこともあるので、自分の好きなキーパターンを探してみるのもいいでしょう。
+
+<img width="40%" alt="image" src="https://github.com/user-attachments/assets/2d57536b-1138-4c06-bd95-bc59674df465" /><img width="40%" src="https://github.com/user-attachments/assets/fbe4446a-34b0-457c-b07a-1d279a26a2f0" />
+
+- 下記のように、あるキーモードを別のキーモードとして遊ぶこともできます。
+- プレイスタイルが多種存在するDancing☆Onigiri (CW Edition)ならではの特徴と言えます。
+
+<img src="https://github.com/cwtickle/danoniplus/assets/44026291/8ee66d83-1783-4a55-972d-f1ee5b79d875" width="70%">
+
 | [< ゲーム内ショートカット](./Shortcut) | **多鍵の種類とキー別の機能** | [ローカルでのプレイ方法 >](./HowToLocalPlay) |
