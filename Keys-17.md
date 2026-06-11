@@ -26,16 +26,16 @@
 
 |Pattern|Default Key Config (Ja/En)|Keyboard Map|
 |----|----|----|
-|1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/8fdd6822-33a4-4dc8-b47b-57accae95f6f" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/b20f201e-433d-4cb0-b72d-1ce62f252ad2" />|
-|2|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/638d7cf2-8441-4f61-b0f9-9b1640a83f7a" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/0289f6ef-f74b-4d10-96a2-2ef45f677ead" />|
+|1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/d4aa4c9b-9d3e-4006-9193-a87116c6afe3" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/b20f201e-433d-4cb0-b72d-1ce62f252ad2" />|
+|2|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/06bc4464-0791-4cb0-94dd-c4d695535624" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/0289f6ef-f74b-4d10-96a2-2ef45f677ead" />|
 
 ### カラーグループオプション
 
-<img width="50%" alt="image" src="https://github.com/user-attachments/assets/078dda3d-194b-4d99-82ac-47e3f84263ad" /><img width="50%" alt="image" src="https://github.com/user-attachments/assets/089016a9-b67f-4a40-be49-0e5192cc6d5a" />
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/3ca9610f-5ed0-48f7-a6dd-dd27f61a3e61" /><img width="50%" alt="image" src="https://github.com/user-attachments/assets/3d13f383-00ab-476d-842d-533400a2f56c" />
 
-<img width="50%" alt="image" src="https://github.com/user-attachments/assets/4db57100-156e-41a1-81da-ce48cf1cbf19" /><img width="50%" alt="image" src="https://github.com/user-attachments/assets/3ef2bf6c-59d2-40a7-95cb-289f19eebd3b" />
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/79f4cc55-5a63-45b3-8f50-5ddec34e711f" /><img width="50%" alt="image" src="https://github.com/user-attachments/assets/8f4e1133-53bb-456e-b0a1-f3fd136a2dd9" />
 
-<img width="50%" alt="image" src="https://github.com/user-attachments/assets/0064263b-661c-45c2-bdfc-cd303f8950b4" /><img width="50%" alt="image" src="https://github.com/user-attachments/assets/910dd773-88d3-4ba6-8d4c-ae61f7d15af0" />
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/24c7c970-c02c-44b5-a732-a0050df6461d" /><img width="50%" alt="image" src="https://github.com/user-attachments/assets/0ead6827-ac3b-4693-8f61-cb0d5c6c9884" />
 
 
 ### シャッフルグループオプション
