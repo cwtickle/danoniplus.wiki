@@ -28,3 +28,7 @@
 - 基本的に違う種類のレーンが複数あることが特徴で、途中で手を移動したり伸ばしたりする必要があります。
 
 [9ikey](./Keys-9i) | [9hkey](./Keys-9h) | [11key](./Keys-11) | [11Lkey](./Keys-11L) | [11Wkey](./Keys-11W) | [12key](./Keys-12) | [13key](./Keys-13) | [14key](./Keys-14i) | [14ikey](./Keys-14i) | [15Akey](./Keys-15A) | [15Bkey](./Keys-15B) | [16ikey](./Keys-16i) | [23key](./Keys-23)  
+
+## カスタムキー
+
+⇒ 実例については [カスタムキーテンプレート](./tips-0004-extrakeys) をご覧ください。
