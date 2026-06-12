@@ -38,6 +38,8 @@
 |1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/531613e1-59ce-4bd6-99bd-68951be4f722" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/8854083e-8780-493a-87f7-27c5d992e57a" />|
 
 ### シャッフルグループオプション
+- 11Lkeyも11keyと同様、そのままMirrorなどを行うと移動難易度が上がってしまうため、それを緩和するためのシャッフルグループオプションがあります。
+- Shuffleオプションでは、基本的に同じ番号のレーン同士でシャッフルします。
 
 <img width="60%" alt="image" src="https://github.com/user-attachments/assets/7ea7c2fd-4226-4077-a883-b7ee3578566b" />
 
