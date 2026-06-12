@@ -32,6 +32,8 @@
 
 ## キーパターン
 - CW Editionでは、11L, 11i, 12keyの別キーモードに対応。
+- KeyPattern: 1は5key部分と7key部分でスクロール方向が異なるため、移動タイミングがわかりやすい。
+- KeyPattern: 2は同じスクロール方向である分見切りやすそうに見えるが、移動タイミングは慣れないとわかりにくい。
 
 |Pattern|Default Key Config (Ja/En)|Keyboard Map|
 |----|----|----|
