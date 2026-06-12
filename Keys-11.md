@@ -41,6 +41,8 @@
 |2|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/276720db-729b-44d7-81b6-303d8cbfd88e" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/11465b0c-a772-4cf7-b4a4-f106300226ad" />|
 
 ### シャッフルグループオプション
+- 11keyの場合、単純にMirrorを行うと移動難易度が上がってしまうため、それを緩和するためのシャッフルグループオプションが用意されています。
+- Shuffleオプションでは、基本的に同じ番号のレーン同士でシャッフルします。
 
 <img width="60%" alt="image" src="https://github.com/user-attachments/assets/cd2fd42e-b45e-4cc2-94ea-ae92560123e7" />
 
