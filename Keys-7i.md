@@ -43,3 +43,11 @@
 |Twist|<img src="https://github.com/cwtickle/danoniplus/assets/44026291/6a144fce-ebaf-46c7-804a-d76f8e936604" width="50%">|
 |Asymmetry|<img src="https://github.com/cwtickle/danoniplus/assets/44026291/fbfaeafd-5dcb-4378-9e1e-52437c69ad22" width="50%">|
 
+
+## 関連する多鍵（次へのステップ）
+
+|Related keymodes|Description|
+|----|----|
+|[7key](./Keys-7)| 7ikeyと似ています。キーボードのほぼ真ん中を使うスタイルです。 |
+|[9ikey](./Keys-9i)| 7ikeyのアスキーアートが3種類から5種類に増えたスタイルです。<br>上下スクロールのスタイルですが7ikeyのような遊び方もできます。 |
+|[11key](./Keys-11)| 5keyと7keyが合体したような多鍵。手の移動を伴うスタイルが特徴です。<br>7ikeyのスキルも活かせます。 |
