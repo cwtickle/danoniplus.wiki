@@ -44,3 +44,9 @@
 |----|----|
 |Left|<img width="60%" alt="image" src="https://github.com/user-attachments/assets/dfdcf313-ce56-4baf-8500-4f1342688604" />|
 |Right|<img width="60%" alt="image" src="https://github.com/user-attachments/assets/3c4130fe-806d-43cd-8266-ee7177da299c" />|
+
+## 関連する多鍵（次へのステップ）
+
+|Related keymodes|Description|
+|----|----|
+|[12ikey](./Keys-12i)| 9dkeyと同じく内側を左右で取り合う多鍵です。9dkeyよりもキーの数が増えています。 |
