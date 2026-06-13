@@ -51,3 +51,11 @@
 |Pattern|Image|
 |----|----|
 |Onigiri|<img src="https://github.com/cwtickle/danoniplus/assets/44026291/d57da3f1-6ca4-4303-b6c0-9cd9dedce580" width="40%">|
+
+## 関連する多鍵（次へのステップ）
+
+|Related keymodes|Description|
+|----|----|
+|[7key](./Keys-7) | KeyPattern: 3(両手5key)を横に拡張した多鍵です。 |
+|[7ikey](./Keys-7i)| おにぎりの代わりにZ, X, Cの3つのキーを使う多鍵です。 |
+|[11key](./Keys-11)| 5keyと7keyが合体したような多鍵です。 |
