@@ -40,3 +40,9 @@
 |Pattern|KeyPattern: 1|
 |----|----|
 |Flat|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/00d97b6b-88d1-4dd2-8c12-691dc5dc749a" />|
+
+## 関連する多鍵（次へのステップ）
+
+|Related keymodes|Description|
+|----|----|
+|[15Bkey](./Keys-15B)| 11Wkeyほど上段のキー間が離れておらず、9Akeyが乗ったような構成です。 |
