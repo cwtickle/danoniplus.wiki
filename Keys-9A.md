@@ -56,3 +56,10 @@
 |----|----|
 |Left|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/ea3d2b32-25ab-4393-aaec-24d3f6e50257" />|
 |Right|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/8d16f187-ed9a-4f00-9775-c81ef8eaba06" />|
+
+## 関連する多鍵（次へのステップ）
+
+|Related keymodes|Description|
+|----|----|
+|[9Bkey](./Keys-9B)| 9Akeyに似ていますがE, Iの代わりに横に広がっており、小指を使うスタイルです。|
+|[11ikey](./Keys-11i)| 9Akeyの下側(X/C, M/&lt;)が拡張した多鍵です。 |
