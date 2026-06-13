@@ -43,3 +43,8 @@
 |Alternate|-|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/f353ac89-bce5-469c-9e6b-bcb7a68195d9" />|
 |Twist|-|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/535a4ef1-7913-4519-a17a-85e120c76224" />|
 |Asymmetry|-|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/3f179a22-4423-4bb2-8e96-df98d598d728" />|
+
+---
+
+[5key](./Keys-5) | [7key](./Keys-7) | [7ikey](./Keys-7i) | [8key](./Keys-8) | [9Akey](./Keys-9A) | [9Bkey](./Keys-9B) | [9dkey](./Keys-9d) | [11ikey](./Keys-11i) | [11jkey](./Keys-11j) | [12ikey](./Keys-12i) | [17key](./Keys-17)   
+[9ikey](./Keys-9i) | [9hkey](./Keys-9h) | [11key](./Keys-11) | [11Lkey](./Keys-11L) | [11Wkey](./Keys-11W) | [12key](./Keys-12) | **13key** | [14key](./Keys-14) | [14ikey](./Keys-14i) | [15Akey](./Keys-15A) | [15Bkey](./Keys-15B) | [16ikey](./Keys-16i) | [23key](./Keys-23)  
