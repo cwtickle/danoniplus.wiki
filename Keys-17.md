@@ -58,3 +58,9 @@
 |Cross|<img width="70%" alt="image" src="https://github.com/user-attachments/assets/813774b5-1233-4a60-9202-fe341c69aec9" />|-|
 |Split|<img width="70%" alt="image" src="https://github.com/user-attachments/assets/157df467-323b-4136-a00c-04196364a3f0" />|-|
 |Alternate|<img width="70%" alt="image" src="https://github.com/user-attachments/assets/c57b7b59-d6c2-4346-a120-cbd4b15b806c" />|-|
+
+## 関連する多鍵（次へのステップ）
+
+|Related keymodes|Description|
+|----|----|
+|[23key](./Keys-23)| 17keyの上に9Akeyのキーが乗ったような構成です。 |
