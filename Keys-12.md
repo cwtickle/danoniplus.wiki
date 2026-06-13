@@ -47,3 +47,11 @@
 |----|----|
 |Flat|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/c982d60b-a907-440c-80e3-e8024418e29a" />|
 |Twist|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/0c00d9d0-2148-480d-bba0-2ff4cbaa4919" />|
+
+## 関連する多鍵（次へのステップ）
+
+|Related keymodes|Description|
+|----|----|
+|[14key](./Keys-14)| 12keyの上段左右にキーが2つ追加された多鍵。12key以上に自由な運指が組めます。 |
+|[17key](./Keys-17)| 12keyの下段スキル＋ダブルプレイが活かせる構成です。23keyへのステップアップとしても良し。 |
+|[23key](./Keys-23)| 12keyのダブルプレイ。12keyと17keyのプレイスキルがあるとなお良いです。 |
