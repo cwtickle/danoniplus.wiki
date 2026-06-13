@@ -46,7 +46,8 @@ See also the sidebars for details.
 ## Dancing☆Onigiriとその派生作品について / Dancing Onigiri Works
 
 Dancing☆Onigiriでは5key/7keyを中心に、さまざまなスタイルのキー種（多鍵）があります。  
-キー種によりステップゾーンに対応するキーが異なり、多様な遊び方ができることが特徴です。
+キー種によりステップゾーンに対応するキーが異なり、多様な遊び方ができることが特徴です。  
+詳細は [多鍵の種類とキー別の機能](./AboutKeyMode) をご覧ください。
 
 There are various styles of key types (multi-key) centering on 5keys and 7keys in *Dancing Onigiri*.  
 The key corresponding to the step zone differs depending on the key type, you can play in various ways.
@@ -54,10 +55,8 @@ The key corresponding to the step zone differs depending on the key type, you ca
 
 |種類|対応キー数|
 |----|----|
-|[運指型](AboutKeys-fingering)|[5key](AboutKeys-fingering#5key) / [12key](AboutKeys-fingering#12key) / [14key](AboutKeys-fingering#14key) / [11ikey](AboutKeys-fingering#11ikey) / [17key](AboutKeys-fingering#17key) / [23key](AboutKeys-fingering#23key)|
-|[バランス型](AboutKeys-balance)|[7key](AboutKeys-balance#7key) / [9Akey[ダブルプレイ]](AboutKeys-balance#9akey-ダブルプレイ) / [9Bkey](AboutKeys-balance#9bkey) / [7ikey](AboutKeys-balance#7ikey) / [9ikey](AboutKeys-balance#9ikey)|
-|[指移動型](AboutKeys-finger-movement)|[11key](AboutKeys-finger-movement#11key) / [11Lkey](AboutKeys-finger-movement#11lkey) / [13key[トリプルプレイ]](AboutKeys-finger-movement#13key-トリプルプレイ) / [15Akey](AboutKeys-finger-movement#15akey) / [15Bkey](AboutKeys-finger-movement#15Bkey) / [14ikey](AboutKeys-finger-movement#14ikey) / [16ikey](AboutKeys-finger-movement#16ikey)|
-|[スクラッチ型](AboutKeys-scratch)|[8key](AboutKeys-scratch#8key) / [11Wkey](AboutKeys-scratch#11wkey)|
+|シングルスクロール|**[5key](./Keys-5) | [7key](./Keys-7) | [7ikey](./Keys-7i) | [8key](./Keys-8) | [9Akey](./Keys-9A) | [9Bkey](./Keys-9B) | [9dkey](./Keys-9d) | [11ikey](./Keys-11i) | [11jkey](./Keys-11j) | [12ikey](./Keys-12i) | [17key](./Keys-17)**   |
+|ダブルスクロール|**[9ikey](./Keys-9i) | [9hkey](./Keys-9h) | [11key](./Keys-11) | [11Lkey](./Keys-11L) | [11Wkey](./Keys-11W) | [12key](./Keys-12) | [13key](./Keys-13) | [14key](./Keys-14i) | [14ikey](./Keys-14i) | [15Akey](./Keys-15A) | [15Bkey](./Keys-15B) | [16ikey](./Keys-16i) | [23key](./Keys-23)**|
 |[オリジナル](AboutKeys-customKeys)|(Various Keys)|
 |ダンおに以外|[Punching◇Panels (パンパネ)](https://github.com/cwtickle/punching-panels) / キリズマ|
 
