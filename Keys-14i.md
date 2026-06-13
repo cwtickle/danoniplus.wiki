@@ -38,4 +38,5 @@
 
 |Related keymodes|Description|
 |----|----|
+|[15Akey](./Keys-15A)| 14ikeyのアスキーアート3種が11Lkeyの上段になった多鍵です。 |
 |[16ikey](./Keys-16i)| 14ikeyの下段が7keyから9Bkeyになった構成です。 |
