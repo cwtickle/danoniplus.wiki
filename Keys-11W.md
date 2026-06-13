@@ -45,4 +45,5 @@
 
 |Related keymodes|Description|
 |----|----|
+|[9hkey](./Keys-9h)| 11Wkeyのように手を伸ばすような多鍵。左右非対称で変則性が強いです。 |
 |[15Bkey](./Keys-15B)| 11Wkeyほど上段のキー間が離れておらず、9Akeyが乗ったような構成です。 |
