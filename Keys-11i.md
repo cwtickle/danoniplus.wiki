@@ -51,3 +51,9 @@
 |----|----|
 |Left|<img width="60%" alt="image" src="https://github.com/user-attachments/assets/83ad6e5f-1eb2-4b46-ba12-e4cccc62b7f0" />|
 |Right|<img width="60%" alt="image" src="https://github.com/user-attachments/assets/0e49a514-095c-42e5-9411-3421dfe3785d" />|
+
+## 関連する多鍵（次へのステップ）
+
+|Related keymodes|Description|
+|----|----|
+|[9hkey](./Keys-9h)| スタイルは異なりますが、11ikeyで使ったような斜め下に押すスタイルが似ている部分もあります。<br>上下スクロールに慣れていない場合は、11Wkeyなどの多鍵を経由するのも一つの方法かもしれません。 |
