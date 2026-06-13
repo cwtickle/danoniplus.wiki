@@ -57,3 +57,8 @@
 |[11Wkey](./Keys-11W)| 11Lkeyと同じように7keyの上段にキーがあるタイプの多鍵です。 |
 |[15Akey](./Keys-15A)| 11keyと11Lkeyを合わせたような多鍵です。両方の楽しさを同意に楽しめます。 |
 |[15Bkey](./Keys-15B)| 11LkeyにU/I/8/Oのキーを加えた多鍵です。<br>15Aとは異なり、左右対称で9Akeyのような要素もあります。 |
+
+---
+
+[5key](./Keys-5) | [7key](./Keys-7) | [7ikey](./Keys-7i) | [8key](./Keys-8) | [9Akey](./Keys-9A) | [9Bkey](./Keys-9B) | [9dkey](./Keys-9d) | [11ikey](./Keys-11i) | [11jkey](./Keys-11j) | [12ikey](./Keys-12i) | [17key](./Keys-17)   
+[9ikey](./Keys-9i) | [9hkey](./Keys-9h) | [11key](./Keys-11) | **11Lkey** | [11Wkey](./Keys-11W) | [12key](./Keys-12) | [13key](./Keys-13) | [14key](./Keys-14) | [14ikey](./Keys-14i) | [15Akey](./Keys-15A) | [15Bkey](./Keys-15B) | [16ikey](./Keys-16i) | [23key](./Keys-23)  
