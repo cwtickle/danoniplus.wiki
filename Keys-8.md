@@ -38,3 +38,10 @@
 |Alternate|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/8222d1f1-5969-4568-8253-aa867ace4828" />|
 |Twist|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/95d20bd1-7364-4022-a521-4815772e76f7" />|
 |Asymmetry|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/f37e5756-9fb2-4f4b-ad91-448ea326b52e" />|
+
+## 関連する多鍵（次へのステップ）
+
+|Related keymodes|Description|
+|----|----|
+|[9Akey](./Keys-9A)| 7keyにE, Iキーが増えた多鍵です。5keyを2つ繋げた形でダブルプレイとも呼ばれます。 |
+|[11jkey](./Keys-11j)| 9AkeyにEnterキーとTabキーがついたスタイル。8keyと9Akeyを組み合わせたような多鍵です。 |
