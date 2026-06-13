@@ -44,3 +44,10 @@
 |Alternate|<img width="60%" alt="image" src="https://github.com/user-attachments/assets/22d1ba49-f7d9-47a0-b37d-2907a852c666" />|
 |Twist|<img width="60%" alt="image" src="https://github.com/user-attachments/assets/f44ca2db-b1c6-40d1-8637-95eac1382e61" />|
 |Asymmetry|<img width="60%" alt="image" src="https://github.com/user-attachments/assets/27be57fa-85f1-4b67-beeb-a6dfed3d0c76" />|
+
+## 関連する多鍵（次へのステップ）
+
+|Related keymodes|Description|
+|----|----|
+|[9Akey](./Keys-9A)| 9Bkeyに似ていますが、A/+キーの代わりにE/Iキーを使う多鍵です。|
+|[9ikey](./Keys-9i)| 左半分は9Bkeyと同じキー構成です。右側は矢印キーを使用します。<br>デフォルトが上下スクロールですが、横一列のキーパターンもあります。 |
