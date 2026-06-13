@@ -15,7 +15,8 @@
 -> [従来の多鍵の説明ページはこちら](./AboutKeys-fingering)
 
 ## CW Edition標準実装キー
-- 太字はDancing☆Onigiri 難易度表に掲載がある多鍵です。
+
+太字はDancing☆Onigiri 難易度表に掲載がある多鍵です。
 
 ### シングルスクロールのキー
 
