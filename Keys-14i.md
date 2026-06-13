@@ -33,3 +33,9 @@
 |Pattern|KeyPattern: 1|
 |----|----|
 |Flat|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/a0173c47-f5e4-4dec-8464-f5097097f8d3" />|
+
+## 関連する多鍵（次へのステップ）
+
+|Related keymodes|Description|
+|----|----|
+|[16ikey](./Keys-16i)| 14ikeyの下段が7keyから9Bkeyになった構成です。 |
