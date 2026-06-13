@@ -1,3 +1,7 @@
+**このページはリニューアルしました。[新しいページはこちらです](./AboutKeyMode)。**
+
+---
+
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/AboutKeys-balance) | Japanese** 
 
 [<- Home](./) || [運指型](AboutKeys-fingering) | [バランス型](AboutKeys-balance) | [指移動型](AboutKeys-finger-movement) | [スクラッチ型](AboutKeys-scratch) | [オリジナル](AboutKeys-customKeys)
