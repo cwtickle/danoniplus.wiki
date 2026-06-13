@@ -55,4 +55,4 @@
 |Related keymodes|Description|
 |----|----|
 |[15Akey](./Keys-15A)| 11keyと11Lkeyを合わせたような多鍵です。両方の楽しさを同意に楽しめます。 |
-|[15Bkey](./Keys-15B)| 11LkeyにU/I/8/Oのキーを加えた多鍵です。<br>15Aとは異なり、左右対照で9Akeyのような要素もあります。 |
+|[15Bkey](./Keys-15B)| 11LkeyにU/I/8/Oのキーを加えた多鍵です。<br>15Aとは異なり、左右対称で9Akeyのような要素もあります。 |
