@@ -41,3 +41,12 @@
 |Twist|<img src="https://github.com/cwtickle/danoniplus/assets/44026291/54fc65d5-73d0-483f-94bb-87e7baad6bd1" width="50%">|
 |Asymmetry|<img src="https://github.com/cwtickle/danoniplus/assets/44026291/23113dfa-96ea-4982-a356-386bb17edd6b" width="50%">|
 
+
+## 関連する多鍵（次へのステップ）
+
+|Related keymodes|Description|
+|----|----|
+|[7ikey](./Keys-7i)| 7keyと似ていますが、スペースキーを使わない分軽さを感じられる多鍵です。 |
+|[9Akey](./Keys-9A)| 7keyにE, Iキーが増えた多鍵です。5keyを2つ繋げた形でダブルプレイとも呼ばれます。 |
+|[9Bkey](./Keys-9B)| 7keyが横に広がった多鍵です。9Akeyに似ていますがこちらは小指を使います。|
+|[11key](./Keys-11)| 5keyと7keyが合体したような多鍵。手の移動を伴うスタイルが特徴です。 |
