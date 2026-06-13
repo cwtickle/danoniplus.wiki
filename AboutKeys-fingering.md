@@ -1,3 +1,7 @@
+**このページはリニューアルしました。[新しいページはこちらです](./AboutKeyMode)。**
+
+---
+
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/AboutKeys-fingering) | Japanese** 
 
 | [< ゲーム内ショートカット](./Shortcut) | **多鍵の種類について** | [ローカルでのプレイ方法 >](./HowToLocalPlay) |
