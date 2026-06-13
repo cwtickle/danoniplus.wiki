@@ -49,3 +49,10 @@
 |Pattern|KeyPattern: 1|
 |----|----|
 |Flat|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/57bb94f1-c876-45f3-822a-ae2b9e5842c6" />|
+
+## 関連する多鍵（次へのステップ）
+
+|Related keymodes|Description|
+|----|----|
+|[15Akey](./Keys-15A)| 11keyと11Lkeyを合わせたような多鍵です。両方の楽しさを同意jに楽しめます。 |
+|[15Bkey](./Keys-15B)| 11LkeyにU/I/8/Oのキーを加えた多鍵です。15Aとは異なり、左右対照で9Akeyのような要素もあります。 |
