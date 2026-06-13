@@ -66,3 +66,10 @@
 |Alternate|-|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/4b0f90f6-8aaa-4b3f-9d2f-82315927eda9" />|
 |Twist|-|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/b3891415-5c0a-4282-a55b-5f84a6cffd0d" />|
 |Asymmetry|-|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/3619e806-ded2-405e-9c9b-b2263f3ba553" />|
+
+## 関連する多鍵（次へのステップ）
+
+|Related keymodes|Description|
+|----|----|
+|[11Lkey](./Keys-11L)| 11keyの次にプレイしやすい移動タイプの多鍵です。<br>移動先のキーが11keyよりも近く、11keyとは違ったプレイングが可能です。 |
+|[13key](./Keys-13)| 11keyに対してE/Iキーが増えた多鍵です。トリプルプレイとも呼ばれます。 |
