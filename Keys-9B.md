@@ -51,3 +51,8 @@
 |----|----|
 |[9Akey](./Keys-9A)| 9Bkeyに似ていますが、A/+キーの代わりにE/Iキーを使う多鍵です。|
 |[9ikey](./Keys-9i)| 左半分は9Bkeyと同じキー構成です。右側は矢印キーを使用します。<br>デフォルトが上下スクロールですが、横一列のキーパターンもあります。 |
+
+---
+
+[5key](./Keys-5) | [7key](./Keys-7) | [7ikey](./Keys-7i) | [8key](./Keys-8) | [9Akey](./Keys-9A) | **9Bkey** | [9dkey](./Keys-9d) | [11ikey](./Keys-11i) | [11jkey](./Keys-11j) | [12ikey](./Keys-12i) | [17key](./Keys-17)   
+[9ikey](./Keys-9i) | [9hkey](./Keys-9h) | [11key](./Keys-11) | [11Lkey](./Keys-11L) | [11Wkey](./Keys-11W) | [12key](./Keys-12) | [13key](./Keys-13) | [14key](./Keys-14) | [14ikey](./Keys-14i) | [15Akey](./Keys-15A) | [15Bkey](./Keys-15B) | [16ikey](./Keys-16i) | [23key](./Keys-23)  
