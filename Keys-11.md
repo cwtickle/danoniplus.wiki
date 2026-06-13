@@ -23,7 +23,7 @@
 物理的に手を移動させる必要があります。
 - 例えば、下記のように緑枠に矢印が来た場合は上下左右キー側に、  
 赤枠に矢印が来た場合はJ K Lキー側に右手を動かします。
-- チュートリアルがわかりやすいので、[11keyチュートリアル（外部リンク）](https://apoi108.sakura.ne.jp/danoni/nfes21R/tutorial_11.html) もご覧ください。
+- チュートリアルがわかりやすいです。[11keyチュートリアル（外部リンク）](https://apoi108.sakura.ne.jp/danoni/nfes21R/tutorial_11.html) もご覧ください。
 
 <img width="90%" alt="image" src="https://github.com/user-attachments/assets/2a9458e7-da07-4e7e-88bc-f65d3df52e88" />
 
