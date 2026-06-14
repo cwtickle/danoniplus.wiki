@@ -51,6 +51,7 @@
 |----|----|
 |<kbd>D</kbd>|Difficulty (右回り / Next item)|
 |<kbd>Shift</kbd>+<kbd>D</kbd>|Difficulty (左回り / Previous item)|
+|<kbd>/ ?</kbd> or <kbd>F1</kbd>|多鍵の説明用リンク（外部リンク）<br>About keymode (external link)|
 |<kbd>L</kbd>|譜面セレクターを表示　※対応時のみ<br>View charts list|
 |<kbd>→</kbd>|Speed (右回り、0.25x刻み / Next item, every 0.25x)|
 |<kbd>←</kbd>|Speed (左回り、0.25x刻み / Previous item, every 0.25x)|
@@ -314,6 +315,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v48.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v48.5.0)|・設定画面のDifficultyで指定された多鍵のリンク表示用のショートカットキーを追加|
 |[v48.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v48.4.0)|・Display画面のプレビュー表示でHitPositionの値を変更するショートカットキーを追加|
 |[v48.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v48.3.0)|・Display画面のプレビュー表示で判定キャラクタ、ショートカット表示位置をリセットするショートカットキーを追加|
 |[v48.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.0)|・Display画面のプレビュー表示用のショートカットキーを追加、プレビュー用のページを分離<br>・Display設定の一部機能統合に伴い、割り当てキーを変更|
