@@ -37,6 +37,7 @@
 - [ID一覧](./IdReferenceIndex)
 - 譜面ヘッダー仕様 ( [displayUse](./dos-h0057-displayUse) / [displayChainOFF](./dos-h0064-displayChainOFF) / [arrowJdgX/Y, frzJdgX/Y, shortcutX/Y](./dos-h0058-jdgY) )
 - 共通設定ファイル仕様 ( [オプション有効化](./dos-s0006-settingUse) )
+- [キー数仕様](./keys)
 - [アップグレードガイド](./MigrationGuide)
 - [スキンファイル仕様](./AboutSkin)
 - [カスタム関数の定義](./AboutCustomFunction)
