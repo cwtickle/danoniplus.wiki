@@ -6,14 +6,14 @@
 [^ Back to Update Info](./UpdateInfo#-v48-changelog)
 
 | **v48** | [**v47 ->**](./Changelog-v47)  
-(**🔖 [9 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av48)** )
+(**🔖 [10 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av48)** )
 
 ## 🔃 Files changed (v48)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.4.2/danoni_main.js)      | **v48.4.2**  |
-| /js/lib   | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.4.0/danoni_constants.js) | [v48.4.0](./Changelog-latest#v4840-2026-06-02)  |
+| /js       | danoni_main.js      | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.5.0/danoni_main.js)      | **v48.5.0**  |
+| /js/lib   | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.5.0/danoni_constants.js) | **v48.5.0**  |
 | /css      | danoni_main.css     | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.0.0/danoni_main.css)       | [v48.0.0](./Changelog-latest#v4800-2026-05-17) |
 | /skin     | danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css   | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.0.0/skin_css.zip)          | [v48.0.0](./Changelog-latest#v4800-2026-05-17) |
 
@@ -29,6 +29,18 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v48.5.0 ([2026-06-14](https://github.com/cwtickle/danoniplus/releases/tag/v48.5.0))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v48.5.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.5.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v48.5.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v48.5.0...master#files_bucket)
+
+- ⭐ 設定画面のDifficulty設定の近くに選択中の譜面のキーモードの説明リンクを追加 ( PR [#2149](https://github.com/cwtickle/danoniplus/pull/2149), [#2150](https://github.com/cwtickle/danoniplus/pull/2150) )
+- 🛠️ 言語別のラベル・メッセージ処理位置を変更 ( PR [#2149](https://github.com/cwtickle/danoniplus/pull/2149) )
+- 🛠️ HTMLを直接設定不要なdiv要素を見直し・分割 ( PR [#2148](https://github.com/cwtickle/danoniplus/pull/2148) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v48.5.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v48.4.2...v48.5.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v48.5.0)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.5.0/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.5.0/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v48.5.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v48.5.0/js/lib/danoni_constants.js)
 
 ## v48.4.2 ([2026-06-06](https://github.com/cwtickle/danoniplus/releases/tag/v48.4.2))
 
