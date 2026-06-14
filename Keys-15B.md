@@ -37,6 +37,12 @@
 |----|----|
 |Flat|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/ea34245e-19f8-42cc-9f01-62f5f4520029" />|
 
+## 関連する多鍵（次へのステップ）
+
+|Related keymodes|Description|
+|----|----|
+|[23key](./Keys-23)| 15Bkeyの構成に加えてさらに下段のキーを使います。<br>段差に慣れない場合は12keyや17keyを経由するのも良いかもしれません。 |
+
 ---
 
 [5key](./Keys-5) | [7key](./Keys-7) | [7ikey](./Keys-7i) | [8key](./Keys-8) | [9Akey](./Keys-9A) | [9Bkey](./Keys-9B) | [9dkey](./Keys-9d) | [11ikey](./Keys-11i) | [11jkey](./Keys-11j) | [12ikey](./Keys-12i) | [17key](./Keys-17)   
