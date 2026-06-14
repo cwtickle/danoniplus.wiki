@@ -24,10 +24,11 @@
 - ローカルストレージにDisplay設定のプレビューで調整した座標を追加
 - Display設定のプレビューでOpacity, HitPositionの内容を可視化するように変更
 - 背景の明暗に合わせてDisplay設定のプレビューが変わるように変更
+- 設定画面のDifficulty設定の近くに選択中の譜面のキーモードの説明リンクを追加
 
 ### 💡 Feature Updates
 
-- [v48.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v48.4.0) / [**v48.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v48.3.0) / [**v48.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v48.2.0) / [**v48.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.0) / [**v48.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v48.0.0)
+- [v48.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v48.5.0) / [v48.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v48.4.0) / [**v48.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v48.3.0) / [**v48.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v48.2.0) / [**v48.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.0) / [**v48.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v48.0.0)
 
 ### 📔 Documentation
 
