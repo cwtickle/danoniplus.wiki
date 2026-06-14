@@ -3,7 +3,7 @@
 | [< 実行時エラー一覧](./ErrorList) || **ID一覧** | [オブジェクト一覧 >](./ObjectReferenceIndex) |
 
 # IDリファレンス
-- Base Version: [**v48.3.0**](./Changelog-latest#4820-2026-05-30)  
+- Base Version: [**v48.5.0**](./Changelog-latest#4850-2026-06-14)  
 
 ## タイトル画面（通常モード）
 <img src="./wiki/id01_title.png" width="100%">
@@ -138,6 +138,7 @@
     - lnkDifficultyR
     - lnkDifficultyL
     - scDifficulty
+    - btnKeymodeHelp
   - speedSprite
     - lblSpeed [[lbl.Speed](obj-v0015-g_lblNameObj#設定画面ラベル)]
     - lnkSpeed
@@ -207,6 +208,8 @@
   - adjustmentSprite
     - lblAdjustment [[lbl.Adjustment](obj-v0015-g_lblNameObj#設定画面ラベル)]
     - lnkAdjustment
+    - lnkAdjustment1 - playbackRateが1以外のときのみ表示
+    - lnkAdjustment2 - playbackRateが1以外のときのみ表示
     - lnkAdjustmentR
     - lnkAdjustmentL
     - lnkAdjustmentRR
