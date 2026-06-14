@@ -102,6 +102,16 @@ pos<b>11</b>_<b>0</b>
 ### minWidthX, movLockX, initManualX
 - 区切り文字無し。具体的な値をそのまま指定します。
 
+### keyHelpX, keyHelpJaX, keyHelpEnX
+
+- 設定画面で選択中のキーモードの説明リンクを指定します。
+- keyHelpXが共通、keyHelpJaX/keyHelpEnXが言語別の設定で、言語別の設定の方が優先されます。
+
+```
+|keyHelp27k=https://github.com/cwtickle/kirizma-cw/wiki|
+|keyHelpJa27k=https://github.com/cwtickle/kirizma-cw/wiki|
+```
+
 ### appendX
 - 既存キーに対して、キーパターンを追記する記法を使用する場合、`true`を指定します。  
 - カスタムキーの場合には通常使用しません。
@@ -398,6 +408,7 @@ W,E,D3/D4,R,Space,U,I,D8/D9,O,S,D,F,V,B,N,J,K,L|
 
 |Version|変更内容|
 |----|----|
+|[v48.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v48.5.0)|・keyHelpX, keyHelpJaX, keyHelpEnXを追加|
 |[v45.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.3.0)|・initManualXについてmovLockXを指定する前提条件を削除|
 |[v45.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.2.0)|・movLockX, initManualXを追加|
 |[v39.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v39.1.0)|・レーンごとの階層グループ指定(layerGroupX), 階層別のCSS Transition設定(layerTransX)を追加<br>※不具合の関係で使用できるのは v42.2.4/v41.4.5/v40.7.4/v39.8.5 以降|
