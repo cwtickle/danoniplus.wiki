@@ -132,6 +132,7 @@
 - [getBasicFont (_priorityFont)](./fnc-c0029-getBasicFont) — ゲーム基本フォント文字列の生成
 - [**getFontSize2** (_str, _maxWidth, { font, maxSiz, minSiz })](./fnc-c0009-getFontSize) — 幅に収まる最大フォントサイズを返す
 - getStrWidth (_str, _fontsize, _font) — 文字列の描画幅を取得
+- getStrHeight (_str, _fontsize, _font) — 文字列の描画の高さを取得
 
 ### UI要素の生成
 - [**createDivCss2Label** (_id, _text, { x, y, w, h, siz, align, ...rest }, ..._classes)](./fnc-c0002-createDivCss2Label) — テキスト付きdiv要素の生成
