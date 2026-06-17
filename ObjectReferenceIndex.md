@@ -101,6 +101,7 @@
 - **sumData** (_array) — 配列の合計値
 - fillArray (_length, _val=0) — 指定値で埋めた配列を作成
 - makeDedupliArray (_array1, ..._arrays) — 重複排除した配列を作成
+- [checkDuplicatedObjects (_obj)](./fnc-c0038-checkDuplicatedObjects) — 多重配列が存在しない場合は作成、存在する場合は重複を避けて配列を作成
 - makeBaseArray (_array, _minLength, _defaultVal) — 最小長を保証した配列作成
 - [**listMatching** (_str, _list, { prefix, suffix })](./fnc-c0006-listMatching) — 部分一致検索
 - [**fuzzyListMatching** (_str, _headerList, _footerList)](./fnc-c0039-fuzzyListMatching) — 前方・後方一致の組み合わせ検索
