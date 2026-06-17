@@ -1,4 +1,4 @@
-| [< 判定仕様](./AboutJudgment) | **ゲージ設定適用順仕様** | [Gitクライアントを使ったFork、Pull Requestの方法 >](./fork-pull-request) |
+| [< 譜面データ読込順仕様](./AboutLoadingChart) | **ゲージ設定適用順仕様** | [Gitクライアントを使ったFork、Pull Requestの方法 >](./fork-pull-request) |
 
 # ゲージ設定適用順仕様
 - 仕様が複雑なため、備忘用として記載します。
@@ -70,4 +70,4 @@ g_gaugeOptionObj = { clearBorder: [], rcvBorder: [], dmgBorder: [], initBorder: 
 - [オブジェクト一覧](./ObjectReferenceIndex) &gt; [g_headerObj](./obj-v0002-g_headerObj)
 - [オブジェクト一覧](./ObjectReferenceIndex) &gt; [g_gaugeOptionObj](./obj-v0007-g_gaugeOptionObj)
 
-| [< 判定仕様](./AboutJudgment) | **ゲージ設定適用順仕様** | [Gitクライアントを使ったFork、Pull Requestの方法 >](./fork-pull-request) |
+| [< 譜面データ読込順仕様](./AboutLoadingChart) | **ゲージ設定適用順仕様** | [Gitクライアントを使ったFork、Pull Requestの方法 >](./fork-pull-request) |
