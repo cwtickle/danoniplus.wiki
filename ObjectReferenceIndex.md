@@ -1,4 +1,4 @@
-**Japanese only**
+**[English](https://github.com/cwtickle/danoniplus-docs/wiki/ObjectReferenceIndex) | Japanese**
 
 | [< ID一覧](./IdReferenceIndex) | **オブジェクト一覧** | [オブジェクト構成・ボタン >](./DOM) |
 
