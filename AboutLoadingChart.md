@@ -22,7 +22,7 @@
 ### パターン3. 外部ファイル(.js, .txt)に譜面データがある（2ファイル目以降）
 
 - 下記の場合、musicscore.txt ⇒ 1譜面目、musicscore**2**.txt ⇒ 2譜面目, ... となります。
-- getクエリ(例. ?dos=0001_test)で指定している形式の場合は、`dos/0001_test.txt`が1譜面目、`dos/0001_test**2**.txt`が2譜面目となります。
+- getクエリ(例. ?dos=0001_test)で指定している形式の場合は、`dos/0001_test.txt`が1譜面目、`dos/0001_test2.txt`が2譜面目となります。
 ```html
 <!--// 外部dos定義 //-->
 <input type="hidden" name="externalDos" id="externalDos" value="musicscore.txt">
