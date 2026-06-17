@@ -54,6 +54,7 @@
 * [オーディオ仕様](Audio) [:pencil:](Audio/_edit)  
 * [速度変化・Motionオプション仕様](SpeedChange) [:pencil:](SpeedChange/_edit)  
 * [判定仕様](AboutJudgment) [:pencil:](AboutJudgment/_edit)
+* [譜面データ読込順仕様](AboutLoadingChart) [:pencil:](AboutLoadingChart/_edit)
 * [ゲージ設定適用順仕様](gaugeSettingOrder) [:pencil:](gaugeSettingOrder/_edit)
 * [Gitクライアントを使ったFork、Pull Requestの方法](fork-pull-request) [:pencil:](fork-pull-request/_edit)
 * [Pull Requestに上がっているソースの取得方法](fetch-source) [:pencil:](fetch-source/_edit)
