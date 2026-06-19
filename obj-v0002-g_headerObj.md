@@ -1,368 +1,403 @@
-[← オブジェクトリファレンスに戻る](ObjectReferenceIndex)  
+[← オブジェクトリファレンスに戻る](./ObjectReferenceIndex)  
 
 ## g_headerObj
 
 ### 概要
-- 初期化時に作成されるオブジェクト。`headerConvert ()`関数にて作成される。  
-譜面データのうち、譜面ヘッダーの情報を取り出して(厳密にはg_rootObjから)、必要な変換、補完処理を掛けて格納している。  
+初期化時に作成されるオブジェクト。`preheaderConvert()` および `headerConvert()` 関数にて生成される。  
+譜面データ（`g_rootObj`）のヘッダー情報を変換・補完して格納している。
+
 ```javascript
-g_headerObj.keyX = value;
+g_headerObj.keyLabels[0]; // 1譜面目のキー数
 ```
 
 ### 生成タイミング
-- タイトル画面呼び出し前 (`headerConvert ()`呼び出し時)
+- `preheaderConvert()` : タイトル画面呼び出し前（スキン・JSファイル読み込み前）
+- `headerConvert()` : スキン・カスタムJSファイル読み込み後
 
 ### 補足
-- ほとんどの項目は譜面ヘッダー項目とリンクしている。  
-- 基本的に１度定義されれば変わることはないが、一部例外がある。(下記に示す)
+- ほとんどの項目は譜面ヘッダー項目とリンクしている。
+- 基本的に一度定義されれば変わらないが、一部例外あり（`@` で示す）。
+
+---
 
 ## プロパティ
-(* :初期定義中に値が決まるプロパティ、@ :設定により置き換わる可能性のあるプロパティ)
 
-### ファイル読込関係
-- jsData (array2)
-    - 関連項目: [loadMultipleFiles](./fnc-c0044-loadMultipleFiles)
+（`*` : 初期定義中に値が決まるプロパティ、`@` : 設定により置き換わる可能性のあるプロパティ）
+
+---
+
+### ファイル読込・スキン設定
+（`preheaderConvert` で設定）
+
+- **jsData** (array2) — カスタムJS・スキンJS・カスタムCSSのファイル名とディレクトリ名
 ```javascript
-// カスタムjs, スキンjs, カスタムcssファイルのファイル名とディレクトリ名を管理
-g_headerObj.jsData = [[`danoni_custom.js`, `C:/danoniplus/js/`], [`danoni_skin_default.js`, `C:/danoniplus/skin/`]];
+g_headerObj.jsData = [
+    [`danoni_custom.js`, `../js/`],
+    [`danoni_skin_default.js`, `../skin/`]
+];
 ```
-- defaultSkinFlg (boolean)
-- syncBackPath (boolean)
+- **defaultSkinFlg** (boolean) — デフォルトスキンを使用するかどうか
+- **syncBackPath** (boolean) — 背景・マスクモーションのパス指定方法を他設定に合わせるか
+- **stepRtnUse** (boolean) — ステップ回転設定を有効にするか（常に`true`）
+- **customTitleUse** (boolean) — デフォルト曲名表示をカスタム化するか
+- **customTitleArrowUse** (boolean) — デフォルト背景矢印をカスタム化するか
+- **customBackUse** (boolean) — デフォルト背景をカスタム化するか
+- **customBackMainUse** (boolean) — メイン画面のデフォルト背景をカスタム化するか
+- **customReadyUse** (boolean) — デフォルトReady表示をカスタム化するか
 
-### 初期フォント
-- customFont (string) *
+---
 
-### オブジェクトの種類
-- imgType (array)
+### フォント設定
+- **customFont** (string) `*` — カスタムフォント名
+
+---
+
+### オブジェクト（矢印）の種類設定
+- **imgType** (array) — オブジェクト種別の定義リスト
     - 関連項目: [imgType](./dos-h0082-imgType)
 ```javascript
-// オブジェクトの種類(imgType)を定義。g_presetImageSetsと使い方は同じ
-g_headerObj.imgType[1] = {
-    name: `classic`,        // セット対象のフォルダ名：(img/classicフォルダ直下に画像一式を置く)
-    extension: `png`,       // 拡張子：`png`形式
-    rotateEnabled: true,    // 画像回転有無：true(回転有り)
-    flatStepHeight: 50,     // Flat時ステップ間隔：50(px) ※矢印サイズ
+g_headerObj.imgType[0] = {
+    name: ``,            // フォルダ名（空の場合はデフォルト）
+    extension: `svg`,    // 拡張子
+    rotateEnabled: true, // 画像回転の有無
+    flatStepHeight: 50,  // FlatBar時のステップ高さ(px)
+    remoteDir: ``,       // リモート取得先ディレクトリ
 };
 ```
+- **titleArrowNo** (number) — タイトル背景矢印に使用するimgTypeの番号
+- **titleArrowRotate** (number) — タイトル背景矢印の回転角度
 
-### タイトルの背景矢印の設定
-- titleArrowNo (number)
-- titleArrowRotate (number)
+---
 
-### 横幅自動拡張設定
-- autoSpread (boolean)
-- heightVariable (boolean)
+### ウィンドウサイズ設定
+- **autoSpread** (boolean) — キー数に合わせた横幅自動拡張の有無
+- **heightVariable** (boolean) — URLパラメータ `h` による高さ変更の許可
+
+---
 
 ### 楽曲情報
-- musicTitles (array)
-- musicTitlesForView (array)
-- musicNos (array)
+- **musicTitles** (array) — 楽曲ごとの曲名（1行表示用）
+- **musicTitlesForView** (array2) — 楽曲ごとの曲名（複数行管理用）
+- **musicNos** (array) — 譜面番号→楽曲番号のマッピング
     - 関連項目: [musicTitle](./dos-h0001-musicTitle), [musicNo](./dos-h0012-musicNo)
 ```javascript
-// musicTitlesは1行用の曲名表示、musicTitlesForViewは複数行管理
-g_headerObj.musicTitles = [`曲名1-Special-`, `曲名2`];
-g_headerObj.musicTitlesForView = [[`曲名1`,`-Special-`], [`曲名2`]];
-
-// この場合、1・2譜面目は「曲名1-Special-」、3譜面目は「曲名2」
+// 1・2譜面目は楽曲0、3譜面目は楽曲1
 g_headerObj.musicNos = [0, 0, 1];
+g_headerObj.musicTitles = [`曲名1`, `曲名2`];
+g_headerObj.musicTitlesForView = [[`曲名1`, ``], [`曲名2`, ``]];
 ```
-- artistNames (array)
-- artistName (string)
-- artistUrl (string)
+- **artistNames** (array) — 楽曲ごとのアーティスト名
+- **artistUrls** (array) — 楽曲ごとのアーティストURL
+- **bpms** (array) — 楽曲ごとのBPM表示文字列
+- **musicTitle** (string) — 単一作品用の曲名（`musicTitles[0]`）
+- **musicTitleForView** (array) — 単一作品用の複数行曲名（`musicTitlesForView[0]`）
+- **artistName** (string) — 単一作品用のアーティスト名
+- **artistUrl** (string) — 単一作品用のアーティストURL
 
-### 速度上限、下限
-- minSpeed (float)
-- maxSpeed (float)
+---
 
-### リトライ、タイトルバックのキーコード
-- keyRetry (number)
-- keyRetryDef (number)
-- keyTitleBack (number)
-- keyTitleBackDef (number)
+### 選曲機能設定
+- **packageNames** (array) — 選曲機能で使用するパッケージ名（改行区切りで複数行対応）
+- **musicSelectUse** (boolean) — 選曲機能の利用有無
+- **bgmUseFlg** (boolean) — 選曲画面でのBGM再生の有無
+- **musicGroups** (array) — 楽曲グループ化設定（`musicGroup` ヘッダーから生成）
+- **musicIdxList** (array) — 楽曲インデックスの一意リスト
 
-### フリーズアローの許容フレーム数
-- frzAttempt (number)
+---
+
+### 難易度配色・カスタムリンク
+- **difColorList** (array) — 難易度数値に応じた配色定義
+```javascript
+g_headerObj.difColorList = [
+    { threshold: Infinity, color: `` },   // デフォルト（色なし）
+    { threshold: 10, color: `rgb(100, 200, 100)` },
+];
+```
+- **difCustomLink** (array) — 譜面番号ごとの外部リンクURL（`difCustomLink` ヘッダーから生成）
+
+---
+
+### 速度上限・下限
+- **minSpeed** (float) — 速度設定の最小値
+- **maxSpeed** (float) — 速度設定の最大値
+
+---
+
+### プレイ中ショートカットキー
+- **keyRetry** (number) `@` — リトライキーのキーコード
+- **keyRetryDef** (number) — リトライキーのデフォルト値（キーコンフィグ変更前）
+- **keyRetryDef2** (number) — リトライキーのデフォルト値（譜面ヘッダー定義値）
+- **keyTitleBack** (number) `@` — タイトルバックキーのキーコード
+- **keyTitleBackDef** (number) — タイトルバックキーのデフォルト値
+- **keyTitleBackDef2** (number) — タイトルバックキーのデフォルト値（譜面ヘッダー定義値）
+
+---
+
+### フリーズアロー許容フレーム数
+- **frzAttempt** (number) — フリーズアローを離した後の許容フレーム数
+
+---
 
 ### 制作者クレジット
-- tuning (string) @
-- creatorUrl (string)
-- tuningInit (string)
+- **tuning** (string) `@` — 現在表示中の制作者名
+- **tuningInit** (string) — 制作者名の初期値
+- **tuningNames** (array) — 制作者名のリスト（複数制作者対応）
+- **tuningUrls** (array) — 制作者URLのリスト
+- **creatorUrl** (string) — 単一作品用の制作者URL（`tuningUrls[0]`）
 
-### 対応する譜面ファイル名、譜面番号
-- dosNos (array)
-- scoreNos (array)
+---
+
+### 譜面ファイル分割設定
+- **dosNos** (array) — 譜面番号に対応する分割ファイル番号
+- **scoreNos** (array) — 譜面番号に対応する譜面内番号
+
+---
 
 ### 譜面情報
-- keyLabels (array)
-- difLabels (array)
-- initSpeeds (array)
+- **keyLabels** (array) — 譜面ごとのキー数ラベル
+- **difLabels** (array) — 譜面ごとの難易度名
+- **initSpeeds** (array) — 譜面ごとの初期速度
+- **difficulties** (array) — 譜面ごとの難易度数値（`difData` の3番目の値）
+- **lifeBorders** (array) — 譜面ごとのクリアボーダー
+- **lifeRecoverys** (array) — 譜面ごとのゲージ回復量
+- **lifeDamages** (array) — 譜面ごとのゲージダメージ量
+- **lifeInits** (array) — 譜面ごとのゲージ初期値
+- **creatorNames** (array) — 譜面ごとの制作者名
+- **viewLists** (array) — 選択画面に表示する譜面番号のリスト
+- **keyLists** (array) — 使用するキー種の重複排除リスト
+- **undefinedKeyLists** (array) — 未定義のキー種リスト
+- **keyExtraList** (array) — 追加定義されたキー種リスト
+- **difSelectorUse** (boolean) — 譜面変更セレクターの利用有無
     - 関連項目: [difData](./dos-h0002-difData)
-```javascript
-g_headerObj.keyLabels = [`7`, `11L`, `12`, `12`]; // 譜面毎のキー数
-g_headerObj.difLabels = [`Normal`, `Hard`, `Extreme`, `Extra`]; // 譜面毎の名前
-g_headerObj.initSpeeds = [2, 3, 4, 4.5]; // 譜面毎の初期速度。2x, 3x, 4x, 4.5x
-```
-- lifeBorders (array)
-- lifeRecoverys (array)
-- lifeDamages (array)
-- lifeInits (array)
-- creatorNames (array)
-- keyLists (array)
-- undefinedKeyLists (array)
-- keyExtraList (array)
-- difSelectorUse (boolean)
 
-### グラデーション設定、矢印色設定
-- baseBrightFlg (boolean)
-- defaultColorgrd (array)
-    - 関連項目: [defaultColorgrd](./dos-h0061-defaultColorgrd)
+---
+
+### グラデーション・矢印色設定
+- **baseBrightFlg** (boolean) — ベース背景が明色かどうか（グラデーションの中間色決定に使用）
+- **defaultColorgrd** (array) — 自動グラデーションの設定（`[有効化フラグ, 中間色]`）
+- **colorCdPaddingUse** (boolean) — カラーコードのゼロパディング有無
+- **defaultFrzColorUse** (boolean) — フリーズアローのデフォルト色セット利用有無
+- **frzScopeFromArrowColors** (array) — 矢印色変化追随対象の設定（`Normal`/`Hit`）
+- **dfColorgrdSet** (object) — デフォルトのグラデーション設定セット
 ```javascript
-// 自動グラデーション設定。1つ目は初期有効化の有無、2つ目はグラデーション有効時の中間色
-g_headerObj.defaultColorgrd = [false, `#111111`];
+g_headerObj.dfColorgrdSet = {
+    '':      [false, `#111111`],  // 通常
+    'Type0': [true,  `#111111`],  // Type0（グラデ反転）
+};
 ```
-- colorCdPaddingUse (boolean)
-- defaultFrzColorUse (boolean)
-- frzScopeFromArrowColors (array)
-- setColorInit (array)
-- setColor (array) @
-- setColorType0 (array)
-- setColorType1 (array)
-- setColorType2 (array)
-- setColorStr (array)
-- setColorStrType0 (array)
-- setColorOrg (array)
-- setColorOrgType0 (array)
+- **setColorInit** (array) — 矢印色の初期値リスト
+- **setColor** (array) `@` — グラデーション適用後の矢印色
+- **setColorStr** (array) — 譜面ヘッダー指定の矢印色文字列
+- **setColorOrg** (array) — 矢印色から抽出した先頭カラーコード
+- **setColorType0** / **setColorType1** / **setColorType2** / **setColorType3** / **setColorType4** (array) — ColorTypeごとの矢印色
+- **setShadowColorInit** (array) — 影矢印色の初期値
+- **setShadowColor** (array) `@` — 現在の影矢印色
+- **setShadowColorStr** (array) — 譜面ヘッダー指定の影矢印色
+- **setShadowColorOrg** (array) — 影矢印色から抽出した先頭カラーコード
+- **frzColorInit** (array) — フリーズアロー色の初期値
+- **frzColor** (array2) `@` — 現在のフリーズアロー色
+- **frzColorStr** (array2) — 譜面ヘッダー指定のフリーズアロー色
+- **frzColorOrg** (array2) — フリーズアロー色から抽出した先頭カラーコード
+- **frzColorDefault** (array2) — フリーズアロー色のデフォルト値
+- **frzColorType0** 〜 **frzColorType4** (array2) — ColorTypeごとのフリーズアロー色
+- **frzShadowColorInit** (array) — フリーズアロー影色の初期値
+- **frzShadowColor** (array2) — 現在のフリーズアロー影色
+- **setDummyColor** (array) — ダミーノート用の矢印色
     - 関連項目: [グラデーション仕様](./dos-c0001-gradation)
+
+---
+
+### ライフゲージ上限
+- **maxLifeVal** (float) — ライフゲージの最大値（デフォルト: 1000）
+
+---
+
+### ダミーノート設定
+- **dummyScoreNos** (array) — ダミーノート割り当て用の譜面番号
+
+---
+
+### 音楽再生・タイミング設定
+- **blankFrame** (number) `@` — 現在の無音フレーム数
+- **blankFrameDef** (number) — 基本となる無音フレーム数（`blankFrameDefs[0]`）
+- **blankFrameDefs** (array) — 譜面別の無音フレーム数リスト
+- **startFrame** (array) — 譜面別の開始フレーム数
+- **endFrame** (array) — 譜面別の終了フレーム数
+- **fadeFrame** (array2) — 譜面別のフェードアウトフレーム設定
+- **adjustment** (array) — 譜面別のタイミング調整値
+- **playbackRate** (float) — 再生速度倍率
+
+---
+
+### 楽曲ファイル設定
+- **musicFolder** (string) — 楽曲ファイルの格納フォルダ
+- **musicUrls** (array) — 楽曲ファイルのURLリスト
+- **musicStarts** (array) — 選曲BGMの再生開始位置（秒）
+- **musicEnds** (array) — 選曲BGMの再生終了位置（秒）
+
+---
+
+### ハッシュタグ設定
+- **hashTag** (string) — X(Twitter)投稿用ハッシュタグ
+
+---
+
+### 画像・リソースの読込設定
+- **autoPreload** (boolean) `*` — 画像の自動プリロードの有無
+- **preloadImages** (array) — 追加プリロードする画像ファイルのリスト
+
+---
+
+### 初期表示・縦伸縮設定
+- **keyGroupOrder** (array2) — 初期表示する部分キーグループの設定
+- **stretchYRate** (array) — 譜面別の矢印縦伸縮率
+
+---
+
+### 最終演出・作品情報
+- **finishView** (string) — フルコンボ・パーフェクト演出の表示設定（`none` で無効）
+- **releaseDate** (string) — 作品更新日
+
+---
+
+### Ready・リザルト表示設定
+- **readyDelayFrame** (number) — Ready表示の遅延フレーム数
+- **resultDelayFrame** (number) — リザルト表示の遅延フレーム数
+- **readyAnimationFrame** (number) — Readyアニメーションの長さ（フレーム数）
+- **readyAnimationName** (string) — Readyアニメーション名
+- **readyColor** (string) — Ready文字の先頭文字色
+- **readyHtml** (string) — Ready表示を上書きするHTMLテキスト
+
+---
+
+### タイトル表示詳細設定
+- **titlesize** (string) — デフォルト曲名表示のフォントサイズ指定
+- **titlefonts** (array) — 曲名表示のフォントリスト（行ごとに指定可）
+- **titlegrds** (array) — 曲名表示のグラデーション指定
+- **titlearrowgrds** (array) — 背景矢印のグラデーション指定
+- **titlegrd** (string) — 曲名グラデーションの先頭値（`titlegrds[0]`）
+- **titlearrowgrd** (string) — 背景矢印グラデーションの先頭値
+- **titlepos** (array2) — 曲名表示の位置調整（行ごとに `[x, y]` で指定）
+- **titlelineheight** (number) — 曲名複数行時の縦間隔
+- **titleAnimationName** (array) — 曲名アニメーション名（行ごと）
+- **titleAnimationDuration** (array) — 曲名アニメーション時間（秒、行ごと）
+- **titleAnimationDelay** (array) — 曲名アニメーション遅延（秒、行ごと）
+- **titleAnimationTimingFunction** (array) — 曲名アニメーションのタイミング関数（行ごと）
+- **titleAnimationClass** (array) — 曲名アニメーションの追加CSSクラス（行ごと）
+
+---
+
+### 判定設定
+- **frzStartjdgUse** (boolean) — フリーズアロー始点で通常矢印判定を行うか
+- **excessiveJdgUse** (boolean) — 空押し判定の初期値（`excessiveJdgUses[0]`）
+- **excessiveJdgUses** (array) — 譜面別の空押し判定初期設定
+- **excessiveUses** (array) — 譜面別の空押し設定の有効化フラグ
+
+---
+
+### 制作者表示設定
+- **makerView** (boolean) `@` — 譜面名に制作者名を付加するか
+- **makerViewOrg** (boolean) — `makerView` の元の設定値（`makerView` の変更前値）
+
+---
+
+### Display設定（各項目の利用可否・初期値・連動OFF設定）
+各Displayオプションについて、以下の3種のプロパティが定義される。
+
+- **`XXXXUse`** (boolean) — ボタンの有効・無効
+- **`XXXXSet`** (switch: `ON`/`OFF`) — ボタンの初期値
+- **`XXXXChainOFF`** (array) — ONからOFFになった際に連動してOFFにする対象名リスト
+    - 関連項目: [displayUse](./dos-h0057-displayUse), [displayChainOFF](./dos-h0064-displayChainOFF)
+
+対象のDisplay項目:
+`stepZone` / `judgment` / `lifeGauge` / `score` / `musicInfo` / `filterLine` /
+`velocity` / `color` / `background` / `arrowEffect` / `special`
+
 ```javascript
-// グラデーション適用後の矢印色設定
-g_headerObj.setColor = [`linear-gradient(to right, #ffff99, #9999ff)`, `#ffff0080`, ...];
-// 譜面ヘッダーで指定した矢印色設定
-g_headerObj.setColorStr = [`#ffff99:#9999ff`, `yellow;128`, ...];
-// 譜面ヘッダーで指定した矢印色設定から先頭のカラーコードを抽出したリスト
-g_headerObj.setColorOrg = [`#ffff99`, `#ffff0080`, ...];
+// 設定例
+g_headerObj.stepZoneUse = true;              // ボタン有効
+g_headerObj.stepZoneSet = `OFF`;             // デフォルトOFF
+g_headerObj.stepZoneChainOFF = [`judgment`]; // StepZone OFFで Judgment も連動OFF
 ```
-- setShadowColorInit (array)
-- setShadowColor (array)
-- setShadowColorStr (array)
-- setShadowColorOrg (array)
-- frzColorInit (array)
-- frzColor (array2) @
-- frzColorType0 (array2)
-- frzColorType1 (array2)
-- frzColorType2 (array2)
-- frzColorStr (array2)
-- frzColorStrType0 (array2)
-- frzColorOrg (array2)
-- frzColorOrgType0 (array2)
-- frzColorDefault (array2)
-- frzShadowColorInit (array)
-- frzShadowColor (array2)
-- setDummyColor (array)
-- dfColorgrdSet (object)
+
+その他:
+- **arrowEffectUseOrg** (boolean) — `arrowEffectUse` の元の設定値
+- **arrowEffectSetFlg** (boolean) — `arrowEffectSet` が `ON` かどうか
+
+---
+
+### 別キーモード設定
+- **transKeyUse** (boolean) — 別キーパターンの使用有無
+
+---
+
+### 背景・マスク・スキン変更設定（タイトル・リザルト）
+各アニメーション種別（`back`/`mask`/`style`）について、タイトルとリザルトの両方で以下が定義される。
+
+- **`back{Title|Result|Failed}Data`** (array2) — 背景モーションデータ
+- **`back{Title|Result|Failed}MaxDepth`** (number) — 使用する最大深度
+- **`mask{Title|Result|Failed}Data`** (array2) — マスクモーションデータ
+- **`mask{Title|Result|Failed}MaxDepth`** (number) — 使用する最大深度
+- **`style{Title|Result|Failed}Data`** (array2) — スキン変更データ（CSSカスタムプロパティ切替）
+- **`style{Title|Result|Failed}MaxDepth`** (number) — 使用する最大深度（常に`1`）
+    - 関連項目: [背景・マスクモーション](./dos-e0004-animationData)
+
 ```javascript
-/* デフォルトのグラデーション設定: 1つ目:グラデ可否, 2つ目:グラデ時の中間色 */
-obj.defaultColorgrd = [false, `#eeeeee`];
-obj.dfColorgrdSet = {
-	''     : [false, `#eeeeee`],
-	'Type0': [true , `#eeeeee`],
+// 背景データの構造例（back/mask共通）
+g_headerObj.backTitleData[frame][depth] = {
+    depth: 2,
+    command: `[jump]`,        // [loop] または [jump]
+    jumpFrame: `1000:2000`,   // ジャンプ先フレーム（コロン区切りでランダム分岐）
+    maxLoop: 4,               // [jump] のループ終了回数
+    animationName: `fadeIn`,  // アニメーション名
+    htmlText: `<img ...>`,    // 表示するHTML
+};
+// スキン変更データの構造例
+g_headerObj.styleTitleData[frame][0] = {
+    depth: `--main-color`,    // CSSカスタムプロパティ名
+    styleData: `#ff0000`,     // 設定する値
 };
 ```
 
-### ライフゲージ上限
-- maxLifeVal (float)
+- **masktitleButton** (boolean) — タイトルマスクのクリックを有効にするか
+- **maskresultButton** (boolean) — リザルトマスクのクリックを有効にするか
+- **resultMotionSet** (boolean) — リザルトモーションをDisplay:BackgroundのON/OFFと連動させるか
 
-### ダミーノート割り当て用No
-- dummyScoreNos (array)
+---
 
-### 音楽再生位置、開始・終了位置の設定
-- blankFrame (number) @
-- blankFrameDef (number)
-- startFrame (array)
-- fadeFrame (array2)
-- endFrame (array)
-- adjustment (array)
-- playbackRate (float)
+### 判定位置リセット設定
+- **jdgPosReset** (boolean) — Display:Background OFF時に判定位置をリセットするか
 
-### Reverse時の歌詞表示をステップゾーン位置に追随する設定
-- bottomWordSetFlg (boolean)
+---
 
-### ウィンドウサイズ(縦)拡張時の基準速度
-- baseSpeed (number)
+### コメント表示設定
+- **commentVal** (string) — タイトル画面に表示するコメント文
+- **commentExternal** (boolean) — コメントを外部要素（`commentArea`）に出力するか
 
-### 楽曲ファイル設定
-- musicFolder (string)
-- musicUrls (array)
+---
 
-### ハッシュタグ設定
-- hashTag (string)
+### Reverse時の歌詞反転設定
+- **wordAutoReverse** (string) — Reverse時の歌詞自動反転の制御（`auto`/`ON`/`OFF`）
 
-### 画像などの読込設定
-- autoPreload (boolean) *
-- preloadImages (array)
+---
 
-### 初期表示する部分キーの設定
-- keyGroupOrder (array2)
+### プレイ画面レイアウト設定
+- **playingWidth** (number) — プレイエリアの横幅（px）
+- **playingHeight** (number) — プレイエリアの縦幅（px）
+- **playingX** (number) — プレイエリアのX座標オフセット
+- **playingY** (number) — プレイエリアのY座標オフセット
+- **customViewWidth** (number) — クレジット非表示エリアの横幅（px）
+- **scAreaWidth** (number) — ショートカット表示用の拡張エリア幅（px）
+- **playingLayout** (boolean) — ショートカット表示を右側に配置するか
+- **justFrames** (number) — Fast/Slow判定の基準フレーム数（デバッグ時: 0、通常: 1）
 
-### 最終演出設定
-- finishView (string)
+---
 
-### 作品更新日
-- releaseDate (string)
+### リザルトカスタマイズ設定
+- **resultFormat** (string) — リザルトテキストのフォーマット文字列
+- **resultValsView** (array) — リザルト画像に表示するカスタム項目のキーリスト
 
-### タイトル文字などのカスタム可否設定
-- customTitleUse (boolean)
-- customTitleArrowUse (boolean)
-- customBackUse (boolean)
-- customBackMainUse (boolean)
-- customReadyUse (boolean)
+---
 
-### Ready設定及びアニメーション、遅延設定
-- readyDelayFrame (number)
-- resultDelayFrame (number)
-- readyAnimationFrame (number)
-- readyAnimationName (string)
-- readyColor (string)
-- readyHtml (string)
-
-### デフォルトタイトルの詳細設定
-- titlesize (number)
-- titlefonts (array)
-- titlegrds (array)
-- titlearrowgrds (array)
-- titlegrd (string)
-- titlearrowgrd (string)
-- titlepos (string)
-- titlelineheight (number)
-- titleAnimationName (array)
-- titleAnimationDuration (array)
-- titleAnimationDelay (array)
-- titleAnimationTimingFunction (array)
-- titleAnimationClass (array)
-
-### フリーズアローの始点判定、空押し判定
-- frzStartjdgUse (boolean)
-- excessiveJdgUse (boolean)
-
-### 譜面名に制作者を付加する設定
-- makerView (boolean)
-
-### 各種設定の禁止可否
-- motionUse (boolean)
-- scrollUse (boolean)
-- shuffleUse (boolean)
-- autoPlayUse (boolean)
-- gaugeUse (boolean)
-- appearanceUse (boolean) 
-- stepzoneUse (boolean)
-- stepzoneSet (switch)
-- stepzoneChainOFF (array)
-    - 関連項目: [displayUse](./dos-h0057-displayUse), [displayChainOFF](./dos-h0064-displayChainOFF)
-```javascript
-g_headerObj.stepzoneUse = true;  // ボタンの有効・無効（この場合は有効）
-g_headerObj.stepzoneSet = `OFF`; // ボタンのデフォルト値（この場合はデフォルトOFF）
-
-// StepZoneのOFFに合わせて「Judgment」「FastSlow」も連動してOFFにする
-g_headerObj.stepzoneChainOFF = [`judgment`, `fastSlow`]; 
-```
-- judgmentUse (boolean) 
-- judgmentSet (switch) 
-- judgmentChainOFF (array)
-- fastSlowUse (boolean) 
-- fastSlowSet (switch) 
-- fastSlowChainOFF (array)
-- lifegaugeUse (boolean) 
-- lifegaugeSet (switch) 
-- lifegaugeChainOFF (array)
-- scoreUse (boolean) 
-- scoreSet (switch) 
-- scoreChainOFF (array)
-- musicInfoUse (boolean) 
-- musicInfoSet (switch) 
-- musicInfoChainOFF (array)
-- filterLineUse (boolean) 
-- filterLineSet (switch) 
-- filterLineChainOFF (array)
-- speedUse (boolean) 
-- speedSet (switch) 
-- speedChainOFF (array)
-- colorUse (boolean) 
-- colorSet (switch) 
-- colorChainOFF (array)
-- lyricsUse (boolean) 
-- lyricsSet (switch) 
-- lyricsChainOFF (array)
-- backgroundUse (boolean) 
-- backgroundSet (switch) 
-- backgroundChainOFF (array)
-- arrowEffectUse (boolean) 
-- arrowEffectSet (switch) 
-- arrowEffectChainOFF (array)
-- specialUse (boolean) 
-- specialSet (switch) 
-- specialChainOFF (array)
-- transKeyUse (boolean) 
-
-### 背景・マスク設定（タイトル・リザルト）
-- backTitleData (array2)
-- backTitleMaxDepth (number)
-- maskTitleData (array2)
-- maskTitleMaxDepth (number)
-    - 関連項目: [背景・マスクモーション](./dos-e0004-animationData)
-```javascript
-// フレーム、深度毎の二次元配列でタイトルモーションを管理
-g_headerObj.backTitleData[frame][depth] = {
-    depth: 2,                // 背景・マスクの深度
-    command: `[jump]`,       // 指定キーワード(タイトル・リザルトモーションのみ)
-    jumpFrame: `1000:2000`,  // [loop][jump]のとき、移動先のフレーム数（この場合は1000フレームか2000フレームのどちらかへランダム移動）
-    maxLoop: 4,              // [jump]のとき、ループ終了回数。
-    animationName: ``,       // アニメーション名。フェードイン時のアニメーション除外条件で使用。
-    htmlText: ``,            // 背景・マスクに表示する本体。タグなどもここに入る。
-}
-// タイトルモーションで使用する最大深度（この数字を元にタイトルモーション用の枠を作成）
-g_headerObj.backTitleDepth = 6;
-```
-- maskTitleButton (boolean) 
-- maskResultButton (boolean) 
-
-### 背景・マスク設定（リザルト）
-※headerConvertではなくscoreConvertで定義
-- backResultData (array2)
-- backResultMaxDepth (number)
-- maskResultData (array2)
-- maskResultMaxDepth (number)
-- backFailedData (array2)
-- backFailedMaxDepth (number)
-- maskFailedData (array2)
-- maskFailedMaxDepth (number)
-
-### カラーデータの過去データ互換設定
-- colorDataType (string)
-
-### リザルトモーションの表示可否設定
-- resultMotionSet (boolean)
-
-### 演出OFF時に判定位置をリセットする設定
-- jdgPosReset (boolean)
-
-### コメント表示関連
-- commentVal (string)
-- commentExternal (boolean)
-
-### Reverse時の歌詞の自動反転制御
-- wordAutoReverse (string)
-
-### プレイ位置調整
-- playingWidth (number)
-- playingHeight (number)
-- playingX (number)
-- playingY (number)
-- customViewWidth (number)
-- scAreaWidth (number)
-- playingLayout (boolean)
-- justFrames (number)
-
-### リザルトデータのカスタマイズ
-- resultFormat (string)
-
-### フェードイン時にそれ以前のデータを蓄積しない種別(word, back, mask)を指定
-- unStockCategories (array)
+### フェードイン時のデータ蓄積設定
+- **unStockCategories** (array) — フェードイン時にそれ以前のデータを蓄積しない種別（`word`/`back`/`mask`等）
