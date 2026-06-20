@@ -207,6 +207,40 @@ g_headerObj.dfColorgrdSet = {
 
 ---
 
+### 矢印・フリーズアロー色（譜面番号別・タイプ別）
+`resetBaseColorList()` によって動的に生成される。譜面番号 `N` に対し `N+1` を接頭辞として付与（例: 1譜面目 → `setColor1`）。初回（スコアID未指定）は接頭辞なし。
+
+各カラーグラデーションタイプ（`dfColorgrdSet` のキー: `""` / `"Type0"`）に対し以下が生成される。
+
+**矢印色（通常・影）:**
+- **`setColor{N}{Type}`** (array) — グラデーション適用後の矢印色（N: 譜面番号+1, Type: "" or "Type0"）
+- **`setColorStr{N}{Type}`** (array) — 元の矢印色文字列
+- **`setColorOrg{N}{Type}`** (array) — 先頭カラーコードのみ抽出
+- **`setColorDefault`** (array) — 生成時点のデフォルト色（`setColor` の退避）
+- **`setShadowColor{N}{Type}`** / **Str** / **Org** (array) — 影矢印色の同様セット
+- **`setShadowColorDefault`** (array)
+
+**フリーズアロー色（通常・影）:**
+- **`frzColor{N}{Type}`** (array2) — フリーズアロー色
+- **`frzColorStr{N}{Type}`** (array2) — 元のフリーズアロー色文字列
+- **`frzColorOrg{N}{Type}`** (array2) — 先頭カラーコードのみ抽出
+- **`frzColorDefault`** (array2) — 生成時点のデフォルト色（`frzColor` の退避）
+- **`frzShadowColor{N}{Type}`** / **Str** / **Org** (array2) — フリーズアロー影色の同様セット
+- **`frzShadowColorDefault`** (array2)
+
+```javascript
+// 例: 2譜面目(scoreId=1)の矢印色（Type0グラデーション適用後）
+g_headerObj.setColor2Type0;   // → string[]
+
+// 例: 初回（scoreIdなし）のフリーズアロー色（デフォルト）
+g_headerObj.frzColor;         // → string[][]
+g_headerObj.frzColorDefault;  // → string[][] (退避値)
+```
+
+> **注意:** `{N}` は `setScoreIdHeader()` の返値に依存する。スコア分割(`scoreLockFlg`)時は `dosNos` / `scoreNos` の値が使われる場合がある。カスタムJS側から参照する場合は `g_headerObj.setColor` (接頭辞なし) が最も確実。
+
+---
+
 ### ライフゲージ上限
 - **maxLifeVal** (float) — ライフゲージの最大値（デフォルト: 1000）
 
