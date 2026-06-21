@@ -21,6 +21,7 @@
 - ステップ間距離: 55px
 
 ## キーパターン
+- CW Editionでは、15Bkeyの別キーモードに対応。
 
 |Pattern|Default Key Config (Ja/En)|Keyboard Map|
 |----|----|----|
