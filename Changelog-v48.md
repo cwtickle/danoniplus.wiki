@@ -10,7 +10,7 @@
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.5.1/danoni_main.js)      | **v48.5.1**  |
+| /js       | danoni_main.js      | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.5.2/danoni_main.js)      | **v48.5.2**  |
 | /js/lib   | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.5.0/danoni_constants.js) | [v48.5.0](./Changelog-v48#v4850-2026-06-14)  |
 | /css      | danoni_main.css     | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.0.0/danoni_main.css)       | [v48.0.0](./Changelog-v48#v4800-2026-05-17) |
 | /skin     | danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css   | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.0.0/skin_css.zip)          | [v48.0.0](./Changelog-v48#v4800-2026-05-17) |
@@ -27,6 +27,18 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v48.5.2 ([2026-06-23](https://github.com/cwtickle/danoniplus/releases/tag/v48.5.2))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v48.5.2/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.5.2/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v48.5.2/support/v48?style=social)](https://github.com/cwtickle/danoniplus/compare/v48.5.2...support/v48#files_bucket)
+
+- 🐞 **C)** 設定画面のヘルプボタンにより譜面名がボタンに重なる場合がある問題を修正 ( PR [#2157](https://github.com/cwtickle/danoniplus/pull/2157) ) <- :boom: [**v48.5.0**](./Changelog-v48#v4850-2026-06-14)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v48.5.2)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v48.5.1...v48.5.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v48.5.2)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.5.2/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.5.2/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v48.5.2/js/danoni_main.js)
+
+---
 
 ## v48.5.1 ([2026-06-15](https://github.com/cwtickle/danoniplus/releases/tag/v48.5.1))
 
