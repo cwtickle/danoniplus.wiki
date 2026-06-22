@@ -28,6 +28,9 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
+## [Warning] 更新終了後の不具合情報
+- [更新を終了したバージョンの不具合情報#v46](./DeprecatedVersionBugs#v46) を参照
+
 ## v46.7.3 ([2026-05-26](https://github.com/cwtickle/danoniplus/releases/tag/v46.7.3))
 
 [![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v46.7.3/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.7.3/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v46.7.3/support/v46?style=social)](https://github.com/cwtickle/danoniplus/compare/v46.7.3...support/v46#files_bucket)
@@ -37,7 +40,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v46.7.3)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v46.7.2...v46.7.3#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v46.7.3)
 > / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.7.3/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v46.7.3/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v46.7.3/js/danoni_main.js)
-> / 🎣 [**v48.1.2**](./Changelog-latest#v4812-2026-05-26)
+> / 🎣 [**v48.1.2**](./Changelog-v48#v4812-2026-05-26)
 
 ## v46.7.2 ([2026-05-15](https://github.com/cwtickle/danoniplus/releases/tag/v46.7.2))
 

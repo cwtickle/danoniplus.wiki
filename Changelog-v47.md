@@ -3,7 +3,7 @@
 [^ Back to All Version List (Security Policy)](https://github.com/cwtickle/danoniplus/security/policy)  
 [^ Back to Update Info](./UpdateInfo#-v47-changelog)
 
-[**<- v48**](./Changelog-latest) | **v47** | [**v46 ->**](./Changelog-v46)  
+[**<- v48**](./Changelog-v48) | **v47** | [**v46 ->**](./Changelog-v46)  
 (**🔖 [18 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av47)** )
 
 ## 🔃 Files changed (v47)
@@ -37,7 +37,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v47.6.5)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v47.6.4...v47.6.5#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v47.6.5)
 > / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.6.5/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.6.5/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v47.6.5/js/danoni_main.js)
-> / 🎣 [**v48.1.2**](./Changelog-latest7#v4812-2026-05-26)
+> / 🎣 [**v48.1.2**](./Changelog-v487#v4812-2026-05-26)
 
 --- 
 
@@ -234,4 +234,4 @@
 
 <img width="70%" alt="image" src="https://github.com/user-attachments/assets/ed3d7f63-bef3-4514-8b95-429cd69d8ef2" />
 
-[**<- v48**](./Changelog-latest) | **v47** | [**v46 ->**](./Changelog-v46)  
+[**<- v48**](./Changelog-v48) | **v47** | [**v46 ->**](./Changelog-v46)  

@@ -8,7 +8,7 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
-## ⭐ v48 ([Changelog](./Changelog-latest))
+## ⭐ v48 ([Changelog](./Changelog-v48))
 
 - 判定系のカスタム関数の引数にレーン番号を追加
 - 色変化(ncolor_data)の0フレーム時の色をキーコンフィグ画面に一部反映する仕様を追加
