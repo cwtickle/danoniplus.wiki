@@ -8,6 +8,21 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
+## ⭐ v49 ([Changelog](./Changelog-latest))
+
+- キーコンフィグ画面にキー割り当てを無効にするモードを追加
+- 8key（Pattern: 2）のEnterキーをTabキーに変更
+- 譜面名の複数行・リサイズ対応
+
+### 💡 Feature Updates
+
+- [v49.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v49.0.0)
+
+### 📔 Documentation
+
+- [ID一覧](./IdReferenceIndex)
+- [アップグレードガイド](./MigrationGuide)
+
 ## ⭐ v48 ([Changelog](./Changelog-v48))
 
 - 判定系のカスタム関数の引数にレーン番号を追加
