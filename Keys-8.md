@@ -26,18 +26,18 @@
 |Pattern|Default Key Config (Ja/En)|Keyboard Map|
 |----|----|----|
 |1|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/332cd900-5d05-46c4-bde9-066fa0bc4d2e" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/bb2fea7c-4d41-4fb9-997c-db80458ffccf" />|
-|2|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/022d12fb-37f4-452e-b8ad-0b803f6b8dcc" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/9358f11e-0ec5-438c-b30a-6fc8f756a840" />|
+|2|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/58f93190-32c2-40f1-99c4-af44569ece37" />|<img width="100%" alt="image" src="https://github.com/user-attachments/assets/fdc57f0b-16df-4193-9773-88f1af800a11" />|
 
 ## キー特有のオプション
 ### Scroll
 
-|Pattern|KeyPattern: 1|
-|----|----|
-|Cross|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/07857276-2c31-414c-af11-80b4b8071856" />|
-|Split|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/e76754fb-a769-4942-81c1-be96180df7b3" />|
-|Alternate|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/8222d1f1-5969-4568-8253-aa867ace4828" />|
-|Twist|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/95d20bd1-7364-4022-a521-4815772e76f7" />|
-|Asymmetry|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/f37e5756-9fb2-4f4b-ad91-448ea326b52e" />|
+|Pattern|KeyPattern: 1|2|
+|----|----|----|
+|Cross|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/07857276-2c31-414c-af11-80b4b8071856" />|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/52386944-01d0-45e6-a355-6f1176dcbf70" />|
+|Split|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/e76754fb-a769-4942-81c1-be96180df7b3" />|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/40f95caa-26d5-4f40-97de-b18cb00a61f4" />|
+|Alternate|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/8222d1f1-5969-4568-8253-aa867ace4828" />|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/666cce0b-9e81-4aa9-8aee-b4fd5b77c7ec" />|
+|Twist|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/95d20bd1-7364-4022-a521-4815772e76f7" />|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/791506f3-873b-45d2-8d0f-8d6de60e0465" />|
+|Asymmetry|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/f37e5756-9fb2-4f4b-ad91-448ea326b52e" />|<img width="50%" alt="image" src="https://github.com/user-attachments/assets/c2b09e5b-a0c1-408f-9e0c-27718d2d3162" />|
 
 ## 関連する多鍵（次へのステップ）
 
