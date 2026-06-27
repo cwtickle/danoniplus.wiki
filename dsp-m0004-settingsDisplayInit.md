@@ -10,23 +10,29 @@
 
 ```mermaid
 flowchart TD
-    A([start])-->settingsDisplayInit-->Z([end]);
+    A([start])-->B
+    H-->Z([end]);
 
 subgraph settingsDisplayInit
+    direction TD
     B["画面クリア・背景再描画<br>clearWindow"]-->C["タイトル文字描画<br>getTitleDivLabel"]
-    C-->D-->E["ユーザカスタムイベント<br>g_customObj.settingsDisplay"]
+    C-->x1
+    y1-->E["ユーザカスタムイベント<br>g_customObj.settingsDisplay"]
     E-->F["ボタン作成処理<br>commonSettingBtn"]-->G["キー操作イベントの作成<br>setShortcutEvent"]
     G-->H["ユーザスキン設定<br>g_skinJsObj.settingsDisplay"]
-end;
 
-subgraph D["設定用ウィンドウの作成 / createSettingsDisplayWindow"]
-    x1([start])-->a1-->b1["設定用ラベル・ボタンの作成<br>createGeneralSetting"]-->y1([end])
-end;
+    subgraph D["設定用ウィンドウの作成 / createSettingsDisplayWindow"]
+        direction TD
+        x1([start])-->x2
+        y2-->b1["設定用ラベル・ボタンの作成<br>createGeneralSetting"]-->y1([end])
+    end;
 
-subgraph a1["Displayボタンの作成 / makeDisplayButton"]
-    x2([start])-->a2{"対象のDisplayボタンは有効？"}
-    a2-->|Yes| b2["ボタンの表示<br>makeSettingLblCssButton"]-->c2["ショートカット表記を表示<br>createScText"]-->y2([end])
-    a2-->|No| d2["無効化用ラベルを表示<br>makeDisabledDisplayLabel"]-->y2
+    subgraph a1["Displayボタンの作成 / makeDisplayButton"]
+        direction TD
+        x2([start])-->a2{"対象のDisplayボタンは有効？"}
+        a2-->|Yes| b2["ボタンの表示<br>makeSettingLblCssButton"]-->c2["ショートカット表記を表示<br>createScText"]-->y2([end])
+        a2-->|No| d2["無効化用ラベルを表示<br>makeDisabledDisplayLabel"]-->y2
+    end;
 end;
 
 click B "https://github.com/cwtickle/danoniplus/wiki/fnc-c0021-clearWindow" _blank;
