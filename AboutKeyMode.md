@@ -63,27 +63,32 @@ graph LR;
         9Akey
         9Bkey
         11ikey
-        13key
     end
 
     subgraph 8key系
         8key
-        9dkey
         11jkey
+    end
+
+    subgraph 9dkey系
+        9dkey
         12ikey
     end
 
     subgraph 11key系
         11key
         11Lkey
-        11Wkey
+        13key
         14ikey
         15Akey
         15Bkey
         16ikey
-        9hkey
     end
 
+    subgraph 11Wkey系
+        11Wkey
+        9hkey
+    end
     subgraph 12key系
         12key
         14key
@@ -101,7 +106,7 @@ graph LR;
     7key --> 8key
     7key --> 9Akey
     7key --> 9Bkey
-    7key --> 9dkey
+    7key ------> 9dkey
     7key ----> 11key
 
     7ikey --> 7key
@@ -109,7 +114,7 @@ graph LR;
     7ikey --> 11key
 
     8key --> 9Akey
-    8key --> 11jkey
+    8key ----> 11jkey
     
     9Akey --> 9Bkey
     9Akey --> 11ikey
@@ -118,21 +123,21 @@ graph LR;
     9Bkey --> 9Akey
     9Bkey --> 9ikey
     
-    9dkey --> 12ikey
+    9dkey ----> 12ikey
 
     %% 11key系の接続
     11key --> 11Lkey
-    11key --> 13key
-    11key --> 14ikey
+    11key ----> 13key
+    11key ----> 14ikey
     
     11Lkey --> 11Wkey
     11Lkey --> 15Akey
     11Lkey --> 15Bkey
     
-    11Wkey --> 9hkey
+    11Wkey ----> 9hkey
     11Wkey --> 15Bkey
     
-    11ikey --> 9hkey
+    11ikey ----> 9hkey
     
     14ikey --> 15Akey
     14ikey --> 16ikey
