@@ -54,14 +54,14 @@ graph LR;
 
     subgraph 5key系
         5key
+        7ikey
+        9ikey
     end
 
     subgraph 7key系
         7key
-        7ikey
         9Akey
         9Bkey
-        9ikey
         11ikey
         13key
     end
