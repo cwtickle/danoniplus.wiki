@@ -48,4 +48,102 @@
 
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/8ee66d83-1783-4a55-972d-f1ee5b79d875" width="60%">
 
+
+```mermaid
+graph LR;
+
+    subgraph 5key系
+        5key
+    end
+
+    subgraph 7key系
+        7key
+        7ikey
+        9Akey
+        9Bkey
+        9ikey
+        11ikey
+        13key
+    end
+
+    subgraph 8key系
+        8key
+        9dkey
+        11jkey
+        12ikey
+    end
+
+    subgraph 11key系
+        11key
+        11Lkey
+        11Wkey
+        13key
+        14ikey
+        15Akey
+        15Bkey
+        16ikey
+        9hkey
+    end
+
+    subgraph 12key系
+        12key
+        14key
+        17key
+        23key
+    end
+
+    %% 5keyからの派生
+    5key --> 7key
+    5key --> 7ikey
+    5key ----> 11key
+
+    %% 7key系の接続
+    7key --> 7ikey
+    7key --> 8key
+    7key --> 9Akey
+    7key --> 9Bkey
+    7key --> 9dkey
+    7key ----> 11key
+
+    7ikey --> 7key
+    7ikey --> 9ikey
+    7ikey --> 11key
+
+    8key --> 9Akey
+    8key --> 11jkey
+    
+    9Akey --> 9Bkey
+    9Akey --> 11ikey
+    9Akey --> 13key
+    
+    9Bkey --> 9Akey
+    9Bkey --> 9ikey
+    
+    9dkey --> 12ikey
+
+    %% 11key系の接続
+    11key --> 11Lkey
+    11key --> 13key
+    11key --> 14ikey
+    
+    11Lkey --> 11Wkey
+    11Lkey --> 15Akey
+    11Lkey --> 15Bkey
+    
+    11Wkey --> 9hkey
+    11Wkey --> 15Bkey
+    
+    11ikey --> 9hkey
+    
+    14ikey --> 15Akey
+    14ikey --> 16ikey
+
+    %% その他・多鍵盤系の接続
+    12key --> 14key
+    12key --> 17key
+    12key --> 23key
+    17key --> 23key
+    15Bkey ----> 23key
+```
+
 | [< ゲーム内ショートカット](./Shortcut) | **多鍵の種類とキー別の機能** | [ローカルでのプレイ方法 >](./HowToLocalPlay) |
