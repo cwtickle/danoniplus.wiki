@@ -77,7 +77,6 @@ graph LR;
         11key
         11Lkey
         11Wkey
-        13key
         14ikey
         15Akey
         15Bkey
