@@ -55,20 +55,23 @@ flowchart TD
     initialControl-->titleInit;
 
 subgraph initialControl
+    direction TD
     A([start])-->B["作品別ローカルストレージの読込<br>loadLocalStorage"]-->C["譜面データの読み込み(1ファイル目)<br>loadChartFile"]-->D["共通設定ファイルパスの取得<br>getFilePath"]-->E["共通設定ファイルの読込<br>loadScript2"]-->F["譜面ヘッダーの読込<br>(先行読込分)<br>preheaderConvert"]-->G["カスタムjs/cssファイルの読込<br>loadMultipleFiles2"]-->H["譜面ヘッダーの読込<br>(先行読込分以外全て)<br>headerConvert"]-->I["カスタムキー設定の読込<br>keysConvert"]-->J["可変ウィンドウサイズを更新<br>updateWindowSiz"]-->Q["画像ファイルの読込<br>preloadFile"]-->K["譜面詳細情報取得(1ファイル目)<br>getScoreDetailData"]
-    K.->getScoreDetailData;
+    K-.->getScoreDetailData;
     K-->L{他の外部譜面ファイル};
-    L------>|なし| M["カスタム関数の実行<br>g_customJs.preTitle"]-->Z([end]);
-    L-->|"あり"| N["譜面ファイル読込<br>(2ファイル目以降)<br>loadChartFile"]-->O["初期色やゲージ情報を取得<br>(2ファイル目以降)<br>resetColorAndGauge"]-->P["譜面詳細情報取得<br>(2ファイル目以降)<br>getScoreDetailData"];
+    L--->|なし| M["カスタム関数の実行<br>g_customJs.preTitle"]-->Z([end]);
+    L-->|あり| N["譜面ファイル読込<br>(2ファイル目以降)<br>loadChartFile"]-->O["初期色やゲージ情報を取得<br>(2ファイル目以降)<br>resetColorAndGauge"]-->P["譜面詳細情報取得<br>(2ファイル目以降)<br>getScoreDetailData"];
     P-->L;
-    P.->getScoreDetailData;
+    P-.->getScoreDetailData;
 end
 
 subgraph getScoreDetailData
+    direction TD
     a2["譜面データ分割<br>scoreConvert ※"]-->storeBaseData
 end;
 
 subgraph storeBaseData
+    direction TD
     a3["最終フレームの取得<br>getLastFrame"]-->b3["先頭フレームの取得<br>getStartFrame"]-->c3["最初の矢印のフレーム取得<br>getFirstArrowFrame"];
     c3-->d3["譜面密度グラフ用に譜面データを時間で16分割し、<br>分割単位ごとの矢印・フリーズアロー数をカウント"]-->e3["譜面難易度の計算<br>calcLevel"];
     e3-->f3["g_detailObjに譜面密度データ、矢印数、プレイ時間などを設定"];
