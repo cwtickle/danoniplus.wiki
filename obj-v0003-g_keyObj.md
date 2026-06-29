@@ -286,6 +286,7 @@ g_keyObj.chara4A_b;  // → ['bleft', 'bdown', 'bup', 'bright']
 `g_copyKeyPtn` に定義されたコピー先 → コピー元の対応に従い、`chara`, `color`, `shuffle`, `stepRtn`, `pos`, `keyCtrl`, `scrollDir` 等が未定義のとき自動コピーされる（定義済みのものは上書きされない）。
 
 ---
+---
 
 ## 補足）keysConvert 関数
 
