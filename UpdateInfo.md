@@ -16,7 +16,7 @@
 
 ### 💡 Feature Updates
 
-- [**v49.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v49.0.0)
+- [v49.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.0) / [**v49.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v49.0.0)
 
 ### 📔 Documentation
 
