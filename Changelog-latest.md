@@ -34,7 +34,7 @@
 
 [![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v49.1.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.1.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v49.1.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v49.1.1...master#files_bucket)
 
- 🐞 **B)** iPadOSかつSafariの場合のみプレイ中の音が鳴らない問題を修正 ( PR [#2163](https://github.com/cwtickle/danoniplus/pull/2163) ) <- :boom: [**v10.1.0**](./Changelog-v10#v1010-2019-11-10)
+- 🐞 **B)** iPadOSかつSafariの場合のみプレイ中の音が鳴らない問題を修正 ( PR [#2163](https://github.com/cwtickle/danoniplus/pull/2163) ) <- :boom: [**v10.1.0**](./Changelog-v10#v1010-2019-11-10)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v49.1.1)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v49.1.0...v49.1.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v49.1.1)
