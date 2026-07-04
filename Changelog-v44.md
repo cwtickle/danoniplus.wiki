@@ -4,14 +4,14 @@
 [^ Back to Update Info](./UpdateInfo#-v44-changelog)
 
 [**<- v45**](./Changelog-v45) | **v44** | [**v43 ->**](./Changelog-v43)  
-(**🔖 [25 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av44)** )
+(**🔖 [26 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av44)** )
 
 ## 🔃 Files changed (v44)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.5.17/danoni_main.js)      | **v44.5.17**  |
-| /js/lib   | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.5.10/danoni_constants.js) | [v44.5.10](./Changelog-v44#v44510-2026-03-15)  |
+| /js       | danoni_main.js      | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.5.18/danoni_main.js)      | **v44.5.18**  |
+| /js/lib   | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.5.18/danoni_constants.js) | **v44.5.18**  |
 
 <details>
 <summary>Changed file list before v43</summary>
@@ -27,6 +27,17 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v44.5.18 ([2026-07-04](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.18))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v44.5.18/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.5.18/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.5.18/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.5.18...support/v44#files_bucket)
+
+- 🐞 **B)** iPadOSかつSafariの場合のみプレイ中の音が鳴らない問題を修正 ( PR [#2163](https://github.com/cwtickle/danoniplus/pull/2163) ) <- :boom: [**v10.1.0**](./Changelog-v10#v1010-2019-11-10)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v44.5.18)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v44.5.17...v44.5.18#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v44.5.18)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.5.18/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.5.18/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v44.5.18/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v44.5.18/js/lib/danoni_constants.js)
+> / 🎣 [**v49.1.1**](./Changelog-latest#v4911-2026-07-04)
 
 ## v44.5.17 ([2026-05-26](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.17))
 
