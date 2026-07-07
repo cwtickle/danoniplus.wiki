@@ -13,10 +13,11 @@
 - キーコンフィグ画面にキー割り当てを無効にするモードを追加
 - 8key（Pattern: 2）のEnterキーをTabキーに変更
 - 譜面名の複数行・リサイズ対応
+- 楽曲読込処理と譜面データ読込処理の並列化
 
 ### 💡 Feature Updates
 
-- [v49.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.0) / [**v49.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v49.0.0)
+- [v49.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v49.2.0) / [v49.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.0) / [**v49.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v49.0.0)
 
 ### 📔 Documentation
 
