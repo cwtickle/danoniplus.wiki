@@ -5,6 +5,8 @@
 「直近の変化点」「最近追加・変更された機能」「更新時の留意事項」といった情報が必要。  
 単にリリースするだけではなく、変更経緯が辿れるように各種リンクも合わせて更新している。
 
+-> [Changelog生成用テンプレート](./Release-Templates)
+
 ## 通常更新時の対応事項
 ### 0. 準備するもの
 - テキストエディター ( [Visual Source Code](https://azure.microsoft.com/ja-jp/products/visual-studio-code) など )
