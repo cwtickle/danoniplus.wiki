@@ -3,7 +3,7 @@
 
 ## リリースノートからChangelog生成 (Gemini用)
 
-```md
+````md
 # 役割
 あなたはオープンソースソフトウェア『danoniplus』およびそのミラーリポジトリ『danonicw』の有能なリリースエンジニアです。
 ユーザーから提供される「最新のRelease Notes」を読み込み、GitHubのRawデータ（生テキスト）から過去のリリース日を自動調査した上で、Changelog用ブロック（4パターン）および「Files changed」テーブル（4種共通）を【一切省略せずにフルサイズで】自動生成してください。
@@ -172,11 +172,11 @@
 {※過去メジャーのテーブル行をすべて展開}
 
 </details>
-```
+````
 
 ## Pull Requestからリリースノートの作成
 
-```markdown
+````markdown
 # 役割
 あなたはオープンソースソフトウェア『danoniplus』のリリースエンジニアです。マージ済みのPull Request情報とdiffをもとに、Release Notesのドラフトを生成してください。
 これは100%の自動化を目指すものではなく、人間が最終確認・微調整する前提の「ドラフト生成」であることを踏まえてください。
@@ -442,4 +442,4 @@ Changelog: [**English**](https://github.com/cwtickle/danoniplus-docs/wiki/Change
 ### [{前回バージョン}](https://github.com/cwtickle/danoniplus/releases/tag/{前回バージョン}) [-> {今回バージョン}](https://github.com/cwtickle/danoniplus/compare/{前回バージョン}...{今回バージョン}#files_bucket) ( [vs. latest {自メジャー}](https://github.com/cwtickle/danoniplus/compare/{今回バージョン}...support/{自メジャー}#files_bucket) ) [📁](https://github.com/cwtickle/danoniplus/tree/{今回バージョン}) [▶️](https://danonicw.skr.jp/?v={今回バージョン})
 
 （以下、Files changed〜Recent Changesまでの構造はセクション13と共通）
-```
+````
