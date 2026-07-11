@@ -174,7 +174,7 @@
 </details>
 ````
 
-## Pull Requestからリリースノートの作成
+## Pull Requestからリリースノート(Draft)の作成
 
 ````markdown
 # 役割
@@ -194,9 +194,10 @@
 - 今回リリースのメジャー番号が「現在の最新メジャー」と一致する → **最新メジャー扱い**
   - ヘッダーは動的Releaseバッジ＋`archive.zip`リンク、commits-sinceは`master`基準、アンカーは`Changelog-latest`
 - 一致しない(今回のメジャーが現在の最新メジャーより古い) → **過去メジャー(support/vXX)扱い**
-  - ヘッダーは静的`support-vXX`バッジ＋`danoni_constants.js`直リンク、commits-sinceは`support/vXX`基準、アンカーは`Changelog-vXX`
+  - ヘッダーは静的`support-vXX`バッジ＋`archive.zip`リンク、commits-sinceは`support/vXX`基準、アンカーは`Changelog-vXX`
   - このパターンでのみ、Related Releasesが登場しうる(後述)
 - 前回バージョン名は、見出し `### [前回バージョン](...) [-> 今回バージョン](...)` の比較リンク生成に使う
+- **今回バージョンと前回バージョンでメジャー番号自体が変わる場合(例: v48.5.0→v49.0.0)は、Files changedの扱いが特殊になる(セクション7参照)**
 
 情報収集の方法(親PR+複数子PR か、単一の関連PR+diffか)は、実際に渡された情報から自然に判断する(事前の分岐選択は不要)。
 
@@ -207,6 +208,7 @@
 - 単一の関連PR(develop向け)+バックポートの場合: 関連PRの本文を取得し、対象diffをユーザーから受け取る
   - この場合、PR本文の「📝 その他コメント / Other Comments」欄も必ず確認する。原因バージョンらしき記述(例:「ver10.1.0の修正漏れ」)があれば拾う
 - diff(`.diff`形式含む)はrobots.txtでブロックされ自動取得できないため、ユーザーに貼ってもらう
+- **Files changedテーブルの生成には、前回リリースノートの本文(特にFiles changedセクション、メイン枠・参考枠とも)をユーザーから提供してもらう必要がある**
 
 ---
 
@@ -250,12 +252,33 @@
 ---
 
 # 7. Files changed
-- diffから、変更のあったファイルを確認する
-- Files changed表の対象ファイル(`danoni_main.js`、`danoni_constants.js`、`danoni_main.css`等、配布物として管理されているもの)のうち、**今回変更があったものだけ最新バージョンに更新**する
-- `SECURITY.md`、`package.json`など、配布物ではないリポジトリ管理ファイルは対象外
-- 過去バージョンのまま変更がないファイルは、既存のバージョン表記・リンクを維持する
-- 見出し `## 🔃 Files changed ({自メジャー})` の`{自メジャー}`は、**今回のリリース自体が属するメジャー**を使う(現在の最新メジャーではない。過去メジャー扱いのリリースでも自身のメジャー番号)
-- 「（参考）vXX以前の差分ファイル一覧」テーブルは、前回リリースノートの内容をそのまま引き継ぐ(今回変更がなければ変わらない)
+Files changedは「メイン枠(今回のメジャーに入ってから更新実績があるファイル)」と「参考枠({前メジャー}以前の差分ファイル一覧、今回のメジャーに入ってから一度も更新されていないファイル)」の2つのテーブルで構成される。行の追加・削除自体は基本的に起こらないが、「枠をまたぐ移動」が起こりうる。
+
+## 通常のマイナー/パッチリリースの場合(メジャーバージョンが変わらない)
+- diffで変更のあったファイルのうち:
+  - 既にメイン枠にある行 → Last Updated列を今回バージョンに更新(太字)
+  - 参考枠にあった行 → **参考枠から削除し、メイン枠へ移動**した上でLast Updatedを今回バージョンにする(太字)
+  - 変更のなかった行は、それぞれ現在の枠(メイン/参考)にそのまま留まる
+
+## メジャーバージョンが上がる場合(例: v48.5.0 → v49.0.0)
+- **メイン枠はリセットされる**。前メジャー時点でメイン枠にあったファイルも含め、今回リリースで変更が無いものは全て参考枠へ移動する
+- 今回のメジャーで実際に変更があったファイルのみが、新しいメイン枠に残る
+- 参考枠の見出しも `{前メジャー}` を今回のメジャーから1引いた数に更新する
+
+## 特殊ケース1: danoni_setting(-template).js
+- リポジトリ内の実ファイル名は `danoni_setting.js`(`/js/template/`配下)
+- 配布用(ダウンロードリンク)のファイル名は `danoni_setting-template.js`
+- 表示上は結合表記 `danoni_setting(-template).js` を用いる
+- diffで`/js/template/danoni_setting.js`の変更を検知した場合、この行が該当する(ファイル名の違いに注意)
+
+## 特殊ケース2: 複数ファイルがグループ化されている行
+- Files changedの1行が、複数の実ファイルをまとめたグループになっている場合がある(例: `/skin`行の`danoni_skin_default.css`/`danoni_skin_light.css`/`danoni_skin_skyblue.css`、`/img`行の各種svgファイル)
+- この場合、ダウンロードリンクは個別ファイルではなく圧縮ファイル(例: `skin_css.zip`、`img.zip`)を指す
+- diffでグループ内のいずれか1ファイルにでも変更があれば、その行全体(グループ全体)のLast Updatedを今回バージョンに更新する(グループを分割して一部だけ更新することはしない)
+
+## その他共通ルール
+- `SECURITY.md`、`package.json`など、配布物ではないリポジトリ管理ファイルは、そもそもFiles changedの対象外
+- 見出し `## 🔃 Files changed ({自メジャー})` の`{自メジャー}`は、今回のリリース自体が属するメジャーを使う(現在の最新メジャーではない)
 
 ---
 
@@ -297,8 +320,7 @@
 ---
 
 # 12. <details>内のセクション構成(共通ルール)
-各見出しは、該当する内容がある場合はコメントアウトを外してそのまま使用し、
-該当する内容が無い場合は見出し行ごと `<!--` `-->` で囲んで残す。
+各見出しは、該当する内容がある場合はコメントアウトを外してそのまま使用し、該当する内容が無い場合は見出し行ごと `<!--` `-->` で囲んで残す。
 
 ```markdown
 <!-- 機能追加 --> 
@@ -403,16 +425,14 @@ Changelog: [**English**](https://github.com/cwtickle/danoniplus-docs/wiki/Change
 
 |フォルダ<br>Directory|ファイル名<br>FileName||最終更新<br>Last Updated|
 |----|----|----|----|
-|/js|danoni_main.js|[:inbox_tray:](URL)|{更新ステータス}|
-|/js/lib|danoni_constants.js|[:inbox_tray:](URL)|{更新ステータス}|
-{※メイン枠、該当するファイルをすべて展開}
+{※セクション7のルールに従い、前回リリースノートのメイン枠テーブルを土台に更新・移動を反映}
 
 <details>
 <summary>（参考）{前メジャー}以前の差分ファイル一覧</summary>
 
 |フォルダ|ファイル名||最終更新|
 |----|----|----|----|
-{※前回リリースノートの内容をそのまま引き継ぎ}
+{※セクション7のルールに従い、前回リリースノートの参考枠テーブルを土台に更新・移動を反映}
 
 </details>
 
@@ -433,7 +453,7 @@ Changelog: [**English**](https://github.com/cwtickle/danoniplus-docs/wiki/Change
 ```markdown
 Changelog: [**English**](https://github.com/cwtickle/danoniplus-docs/wiki/Changelog-{自メジャー}) | [**Japanese**](https://github.com/cwtickle/danoniplus/wiki/Changelog-{自メジャー})
 
-[![support](https://img.shields.io/badge/support-{自メジャー}-lightgray)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/{今回バージョン}/danoni_constants.js)  [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/{今回バージョン}/support/{自メジャー}?style=social)](https://github.com/cwtickle/danoniplus/wiki/Changelog-{自メジャー}#{アンカー})
+[![support](https://img.shields.io/badge/support-{自メジャー}-lightgray)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/{今回バージョン}/archive.zip)  [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/{今回バージョン}/support/{自メジャー}?style=social)](https://github.com/cwtickle/danoniplus/wiki/Changelog-{自メジャー}#{アンカー})
 
 ▼ 更新用ファイルは下記 Files changed より  
 ▼ [本体更新方法](https://github.com/cwtickle/danoniplus/wiki/HowToUpdate) / [サポートバージョン](https://github.com/cwtickle/danoniplus/security/policy) / [ソース構成](https://github.com/cwtickle/danoniplus/wiki/AboutSource) / [譜面の作成概要](https://github.com/cwtickle/danoniplus/wiki/HowtoMake)  
@@ -442,4 +462,5 @@ Changelog: [**English**](https://github.com/cwtickle/danoniplus-docs/wiki/Change
 ### [{前回バージョン}](https://github.com/cwtickle/danoniplus/releases/tag/{前回バージョン}) [-> {今回バージョン}](https://github.com/cwtickle/danoniplus/compare/{前回バージョン}...{今回バージョン}#files_bucket) ( [vs. latest {自メジャー}](https://github.com/cwtickle/danoniplus/compare/{今回バージョン}...support/{自メジャー}#files_bucket) ) [📁](https://github.com/cwtickle/danoniplus/tree/{今回バージョン}) [▶️](https://danonicw.skr.jp/?v={今回バージョン})
 
 （以下、Files changed〜Recent Changesまでの構造はセクション13と共通）
+```
 ````
