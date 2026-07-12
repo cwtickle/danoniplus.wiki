@@ -10,7 +10,7 @@
 
 ### 使い方
 ```
-|customGauge=Original::F,Normal::V,Escape::V|
+|customGauge=_Original::F::Original,_Normal::V::Normal,Escape::V|
 |customGauge2=Original::F,Normal::V,Escape::V,SuddenDeath::F|
 |customGauge3=customDefault| // 共通設定ファイルより g_presetObj.gaugeList に設定されたリストを継承
 |customGauge4=survival|      // ライフ制ゲージの設定を継承
@@ -29,6 +29,10 @@
 「V」なら矢印数により変動します。  
 - ライフ制/ノルマ制の区別は各個別のゲージ設定([gaugeX](dos-h0022-gaugeX))にて行います。  
 このため、ノルマ制ながら回復/ダメージ量は固定にするといった設定が可能になります。  
+- 「ゲージ名::回復/ダメージ量設定**::表示名**」のように3要素目を指定すると、設定画面での表示名をリネームできます。  
+Original, Light, Normal, Easy は内部的に特殊なゲージのため、同名でカスタムゲージを定義すると既存の設定とかち合う場合があります。  
+3要素目を利用することで、内部名を変えつつ表示上は同じ名前にすることが可能です。  
+（例：_Original::F::Original → 内部名 _Original、表示名 Original）
 
 #### 特殊な指定方法
 - 既存のゲージ設定リストを継承する設定が可能です。
@@ -76,6 +80,7 @@ g_presetObj.gaugeCustom = {
 
 |Version|変更内容|
 |----|----|
+|[v49.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.0)|・ゲージ名定義に表示名（3要素目、省略可）を追加|
 |[v21.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.1.0)|・2譜面目以降の個別設定、既存リスト継承設定に対応|
 |[v9.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.0)|・初回実装|
 
