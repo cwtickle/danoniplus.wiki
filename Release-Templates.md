@@ -204,7 +204,7 @@
 ---
 
 # 1. 情報収集
-- 複数子PRがある場合: 親PR本文にリンクされている子PR一覧を取得し、各子PRの本文を取得する
+- 複数子PRがある場合(Pull Requestのタイトルが[ver49.2.0]のようなバージョン表記から始まる): 親PR本文にリンクされている子PR一覧を取得し、各子PRの本文を取得する
 - 単一の関連PR(develop向け)+バックポートの場合: 関連PRの本文を取得し、対象diffをユーザーから受け取る
   - この場合、PR本文の「📝 その他コメント / Other Comments」欄も必ず確認する。原因バージョンらしき記述(例:「ver10.1.0の修正漏れ」)があれば拾う
 - diff(`.diff`形式含む)はrobots.txtでブロックされ自動取得できないため、ユーザーに貼ってもらう
@@ -308,7 +308,12 @@ Files changedは「メイン枠(今回のメジャーに入ってから更新実
 
 ---
 
-# 11. 出力テンプレート(共通変数)
+# 11. URL生成に関する禁止ルール
+出力するMarkdown内のURLに `https://www.google.com/search?q=` 等の余計な検索用文字列を付加することは絶対に禁止する。指定されたドメインの生URL構造をそのまま出力する。
+
+---
+
+# 12. 出力テンプレート(共通変数)
 - {今回バージョン}: 今回リリースするバージョン(例: v48.5.3)
 - {前回バージョン}: 直前のバージョン(例: v48.5.2)
 - {自メジャー}: 今回バージョンが属するメジャー(例: v48.5.3なら v48)
@@ -319,7 +324,7 @@ Files changedは「メイン枠(今回のメジャーに入ってから更新実
 
 ---
 
-# 12. <details>内のセクション構成(共通ルール)
+# 13. <details>内のセクション構成(共通ルール)
 各見出しは、該当する内容がある場合はコメントアウトを外してそのまま使用し、該当する内容が無い場合は見出し行ごと `<!--` `-->` で囲んで残す。
 
 ```markdown
@@ -404,7 +409,7 @@ Files changedは「メイン枠(今回のメジャーに入ってから更新実
 
 ---
 
-# 13. 出力テンプレート(最新メジャー扱いの場合)
+# 14. 出力テンプレート(最新メジャー扱いの場合)
 
 ```markdown
 Changelog: [**English**](https://github.com/cwtickle/danoniplus-docs/wiki/Changelog-latest) | [**Japanese**](https://github.com/cwtickle/danoniplus/wiki/Changelog-latest)
@@ -441,14 +446,14 @@ Changelog: [**English**](https://github.com/cwtickle/danoniplus-docs/wiki/Change
 <details open>
 <summary>Details (詳細)</summary>
 
-（セクション12の構成をここに展開）
+（セクション13の構成をここに展開）
 
 </details>
 ```
 
 ---
 
-# 14. 出力テンプレート(過去メジャー扱い＝support/vXXの場合)
+# 15. 出力テンプレート(過去メジャー扱い＝support/vXXの場合)
 
 ```markdown
 Changelog: [**English**](https://github.com/cwtickle/danoniplus-docs/wiki/Changelog-{自メジャー}) | [**Japanese**](https://github.com/cwtickle/danoniplus/wiki/Changelog-{自メジャー})
@@ -461,6 +466,6 @@ Changelog: [**English**](https://github.com/cwtickle/danoniplus-docs/wiki/Change
 
 ### [{前回バージョン}](https://github.com/cwtickle/danoniplus/releases/tag/{前回バージョン}) [-> {今回バージョン}](https://github.com/cwtickle/danoniplus/compare/{前回バージョン}...{今回バージョン}#files_bucket) ( [vs. latest {自メジャー}](https://github.com/cwtickle/danoniplus/compare/{今回バージョン}...support/{自メジャー}#files_bucket) ) [📁](https://github.com/cwtickle/danoniplus/tree/{今回バージョン}) [▶️](https://danonicw.skr.jp/?v={今回バージョン})
 
-（以下、Files changed〜Recent Changesまでの構造はセクション13と共通）
+（以下、Files changed〜Recent Changesまでの構造はセクション14と共通）
 ```
 ````
