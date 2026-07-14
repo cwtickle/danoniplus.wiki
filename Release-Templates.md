@@ -1,7 +1,7 @@
 
 # リリース作成時のプロンプト
 
-## リリースノートからChangelog生成 (Gemini用)
+## リリースノートからChangelog生成 [Gemini用]
 
 ````md
 # 役割
@@ -174,7 +174,7 @@
 </details>
 ````
 
-## Pull Requestからリリースノート(Draft)の作成
+## Pull Requestからリリースノート(Draft)の作成 [Claude chat用]
 
 ````markdown
 # 役割
