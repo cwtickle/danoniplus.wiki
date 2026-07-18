@@ -12,7 +12,7 @@
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.3.0/danoni_main.js) | **v49.3.0** |
+| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.3.1/danoni_main.js) | **v49.3.1** |
 | /js/lib   | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.1.1/danoni_constants.js) | [v49.1.1](./Changelog-latest#v4911-2026-07-04)  |
 
 <details>
@@ -29,6 +29,17 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v49.3.1 ([2026-07-18](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.1))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v49.3.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.3.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v49.3.1/master?style=social)](https://github.com/cwtickle/danoniplus/wiki/Changelog-latest#v4930-2026-07-12)
+
+- 🐞 **C)** Ex-Setting画面で設定名が短い場合に、拡張ボタンの有無に応じてフォントサイズが変わるべきところ変わらなかった問題を修正 ( PR [#2174](https://github.com/cwtickle/danoniplus/pull/2174) ) <- :boom: [**v46.0.0**](./Changelog-v46#v4600-2026-03-12)
+- 🐞 **C)** 拡張設定ボタンがある場合に、設定名が長いと通常ボタン側のラベル幅に収まらない問題を修正 ( PR [#2174](https://github.com/cwtickle/danoniplus/pull/2174) ) <- :boom: [**v46.0.0**](./Changelog-v46#v4600-2026-03-12)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v49.3.1)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v49.3.0...v49.3.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v49.3.1)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.3.1/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.3.1/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v49.3.1/js/danoni_main.js)
 
 ## v49.3.0 ([2026-07-12](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.0))
 
