@@ -11,7 +11,7 @@
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
 | /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.6.7/danoni_main.js) | **v47.6.7** |
-| /js/lib   | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.6.6/danoni_constants.js) | **v47.6.6**  |
+| /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.6.6/danoni_constants.js) | [v47.6.6](./Changelog-v47#v4766-2026-07-18) |
 
 <details>
 <summary>Changed file list before v46</summary>
