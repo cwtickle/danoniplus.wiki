@@ -4,14 +4,14 @@
 [^ Back to Update Info](./UpdateInfo#-v48-changelog)
 
 [**<- v49**](./Changelog-latest) | **v48** | [**v47 ->**](./Changelog-v47)  
-(**🔖 [13 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av48)** )
+(**🔖 [14 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av48)** )
 
 ## 🔃 Files changed (v48)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js       | danoni_main.js      | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.5.3/danoni_main.js)      | **v48.5.3**  |
-| /js/lib   | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.5.3/danoni_constants.js) | **v48.5.3**  |
+| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.5.4/danoni_main.js) | **v48.5.4** |
+| /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.5.3/danoni_constants.js) | [v48.5.3](./Changelog-v48#v4853-2026-07-04) |
 | /css      | danoni_main.css     | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.0.0/danoni_main.css)       | [v48.0.0](./Changelog-v48#v4800-2026-05-17) |
 | /skin     | danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css   | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.0.0/skin_css.zip)          | [v48.0.0](./Changelog-v48#v4800-2026-05-17) |
 
@@ -27,6 +27,18 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v48.5.4 ([2026-07-18](https://github.com/cwtickle/danoniplus/releases/tag/v48.5.4))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v48.5.4/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.5.4/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v48.5.4/support/v48?style=social)](https://github.com/cwtickle/danoniplus/compare/v48.5.4...support/v48#files_bucket)
+
+- 🐞 **C)** Ex-Setting画面で設定名が短い場合に、拡張ボタンの有無に応じてフォントサイズが変わるべきところ変わらなかった問題を修正 ( PR [#2174](https://github.com/cwtickle/danoniplus/pull/2174) ) <- :boom: [**v46.0.0**](./Changelog-v46#v4600-2026-03-12)
+- 🐞 **C)** 拡張設定ボタンがある場合に、設定名が長いと通常ボタン側のラベル幅に収まらない問題を修正 ( PR [#2174](https://github.com/cwtickle/danoniplus/pull/2174) ) <- :boom: [**v46.0.0**](./Changelog-v46#v4600-2026-03-12)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v48.5.4)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v48.5.3...v48.5.4#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v48.5.4)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.5.4/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.5.4/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v48.5.4/js/danoni_main.js)
+> / 🎣 [**v49.3.1**](./Changelog-latest#v4931-2026-07-18)
 
 ## v48.5.3 ([2026-07-04](https://github.com/cwtickle/danoniplus/releases/tag/v48.5.3))
 
