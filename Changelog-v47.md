@@ -32,8 +32,8 @@
 
 [![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v47.6.7/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v47.6.7/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v47.6.7/support/v47?style=social)](https://github.com/cwtickle/danoniplus/wiki/Changelog-v47#v4767-2026-07-18)
 
-- 🐞 Ex-Setting画面で設定名が短い場合に、拡張ボタンの有無に応じてフォントサイズが変わるべきところ変わらなかった問題を修正 ( PR [#2174](https://github.com/cwtickle/danoniplus/pull/2174) )
-- 🐞 拡張設定ボタンがある場合に、設定名が長いと通常ボタン側のラベル幅に収まらない問題を修正 ( PR [#2174](https://github.com/cwtickle/danoniplus/pull/2174) )
+- 🐞 **C)** Ex-Setting画面で設定名が短い場合に、拡張ボタンの有無に応じてフォントサイズが変わるべきところ変わらなかった問題を修正 ( PR [#2174](https://github.com/cwtickle/danoniplus/pull/2174) ) <- :boom: [**v46.0.0**](./Changelog-v46#v4600-2026-04-10)
+- 🐞 **C)** 拡張設定ボタンがある場合に、設定名が長いと通常ボタン側のラベル幅に収まらない問題を修正 ( PR [#2174](https://github.com/cwtickle/danoniplus/pull/2174) ) <- :boom: [**v46.0.0**](./Changelog-v46#v4600-2026-04-10)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v47.6.7)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v47.6.6...v47.6.7#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v47.6.7)
