@@ -12,6 +12,7 @@
 ```
 |customcss=danoni_custom.css,(..)special.css| // 2つ目は作品ページと同じフォルダを参照
 |customcss=*,special.css|  // 1つ目は g_presetObj.customCss で指定したファイルを適用
+|customCss=https://cdn.jsdelivr.net/gh/cwtickle/kirizma-cw@v2/css/kstyle.css| // CDNサイト
 ```
 ### 説明
 既存のcssファイルとは別に読み込むcssファイルを指定します。  
