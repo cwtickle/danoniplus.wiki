@@ -13,6 +13,7 @@
 |imgType=classic,png|
 |imgType=classic,png$classic-thin,png|
 |imgType=$classic,png$classic-thin,png$note,svg,false,10|
+|imgType=kirizma,svg,true,0,https://cdn.jsdelivr.net/gh/cwtickle/kirizma-cw@v2/|
 ```
 ### 説明
 [共通設定ファイル設定](dos_setting)の[デフォルト画像セットの設定](dos-s0005-defaultDesign#デフォルト画像セットの設定-g_presetobjimagesets)の作品別設定版です。  
@@ -30,6 +31,7 @@ ver23.0.0より $区切り(ver27.5.0以降は改行区切りも可能)による�
 |2|png|使用する画像セットの拡張子。デフォルトはsvg形式。|
 |3|true|画像回転有無。デフォルトはtrue(回転する)。<br>矢印のように向きの関係のないオブジェクトの場合、回転が不要のためこのオプションが存在している。|
 |4|10|Flat時ステップ間隔。デフォルトは50(矢印サイズ)。<br>Scroll: Flat時、ステップゾーンの代わりに2つのバーが用意されるが、その2つのバー間隔をpx単位で設定できる。|
+|5||CDNサイトの絶対パス（ファイル名を除く）|
 
 #### 画像回転有無の設定例 (左：false, 右：true)
 <img src="./wiki/dos-h0082-01.png" width="50%"><img src="./wiki/dos-h0082-02.png" width="50%">
