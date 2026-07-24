@@ -49,6 +49,7 @@ g_presetObj.customCss = `init.css`;
 
 |Version|変更内容|
 |----|----|
+|[v40.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v40.6.0)|・CDNサイト(jsdelivr, unpkg)限定でURLのフル表記に対応|
 |[v32.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.7.0)|・キャメル表記での指定に対応<br>・言語別の設定に対応|
 |[v27.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.1.0)|・共通設定ファイルで指定した内容を略記指定できる機能を実装|
 |[v25.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v25.3.0)|・初回実装|
