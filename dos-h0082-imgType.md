@@ -48,6 +48,7 @@ ver23.0.0より $区切り(ver27.5.0以降は改行区切りも可能)による�
 
 |Version|変更内容|
 |----|----|
+|[v40.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v40.6.0)|・CDNサイト(jsdelivr, unpkg)の指定に対応|
 |[v27.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.5.0)|・$区切りの代替として改行区切りに対応|
 |[v23.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.0)|・無指定（デフォルト）指定に対応<br>・3番目、4番目項目を追加|
 |[v23.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.0.0)|・$区切りによる複数指定に対応|
