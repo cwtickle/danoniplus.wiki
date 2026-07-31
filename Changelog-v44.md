@@ -30,7 +30,7 @@
 
 ## v44.5.19 ([2026-07-31](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.19))
 
-[![support](https://img.shields.io/badge/support-v44-lightgray)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.5.19/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.5.19/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.5.19...support/v44#files_bucket)
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v44.5.19/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.5.19/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.5.19/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.5.19...support/v44#files_bucket)
 
 - 🐞 **B)** カスタムキー定義のlayerTransXについて、Reverse設定時に想定しない方向へステップゾーンや矢印が表示される問題を修正 ( PR [#2178](https://github.com/cwtickle/danoniplus/pull/2178) ) <- :boom: [**v39.1.0**](./Changelog-v39#v3910-2025-02-04)
 
