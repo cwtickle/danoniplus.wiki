@@ -4,13 +4,13 @@
 [^ Back to Update Info](./UpdateInfo#-v48-changelog)
 
 [**<- v49**](./Changelog-latest) | **v48** | [**v47 ->**](./Changelog-v47)  
-(**🔖 [14 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av48)** )
+(**🔖 [15 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av48)** )
 
 ## 🔃 Files changed (v48)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.5.4/danoni_main.js) | **v48.5.4** |
+| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.5.5/danoni_main.js) | **v48.5.5** |
 | /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.5.3/danoni_constants.js) | [v48.5.3](./Changelog-v48#v4853-2026-07-04) |
 | /css      | danoni_main.css     | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.0.0/danoni_main.css)       | [v48.0.0](./Changelog-v48#v4800-2026-05-17) |
 | /skin     | danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css   | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.0.0/skin_css.zip)          | [v48.0.0](./Changelog-v48#v4800-2026-05-17) |
@@ -27,6 +27,17 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v48.5.5 ([2026-07-31](https://github.com/cwtickle/danoniplus/releases/tag/v48.5.5))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v48.5.5/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.5.5/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v48.5.5/support/v48?style=social)](https://github.com/cwtickle/danoniplus/compare/v48.5.5...support/v48#files_bucket)
+
+- 🐞 **B)** カスタムキー定義のlayerTransXについて、Reverse設定時に想定しない方向へステップゾーンや矢印が表示される問題を修正 ( PR [#2178](https://github.com/cwtickle/danoniplus/pull/2178) ) <- :boom: [**v39.1.0**](./Changelog-v39#v3910-2025-02-04)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v48.5.5)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v48.5.4...v48.5.5#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v48.5.5)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.5.5/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.5.5/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v48.5.5/js/danoni_main.js)
+> / 🎣 [**v49.3.2**](./Changelog-latest#v4932-2026-07-31)
 
 ## v48.5.4 ([2026-07-18](https://github.com/cwtickle/danoniplus/releases/tag/v48.5.4))
 
