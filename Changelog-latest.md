@@ -6,14 +6,14 @@
 [^ Back to Update Info](./UpdateInfo#-v49-changelog)
 
 | **v49** | [**v48 ->**](./Changelog-v48)  
-(**🔖 [7 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av49)** )
+(**🔖 [8 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av49)** )
 
 ## 🔃 Files changed (v49)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.3.2/danoni_main.js) | **v49.3.2** |
-| /js/lib   | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.1.1/danoni_constants.js) | [v49.1.1](./Changelog-latest#v4911-2026-07-04)  |
+| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.3.3/danoni_main.js) | **v49.3.3** |
+| /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.3.3/danoni_constants.js) | **v49.3.3** |
 
 <details>
 <summary>Changed file list before v48</summary>
@@ -29,6 +29,16 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v49.3.3 ([2026-08-01](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.3))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v49.3.3/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.3.3/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v49.3.3/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v49.3.3...master#files_bucket)
+
+- 🐞 **B)** 11key, 11Lkeyの一部の別キーモードで割当先の譜面がおかしくなる問題を修正 ( PR [#2180](https://github.com/cwtickle/danoniplus/pull/2180), [#2181](https://github.com/cwtickle/danoniplus/pull/2181) ) <- :boom: [**v44.1.0**](./Changelog-v44#v4410-2026-02-08)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v49.3.3)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v49.3.2...v49.3.3#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v49.3.3)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.3.3/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.3.3/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v49.3.3/js/danoni_main.js) [🔵](https://github.com/cwtickle/danoniplus/blob/v49.3.3/js/lib/danoni_constants.js)<br>:heart: SKB ( @superkuppabros )
 
 ## v49.3.2 ([2026-07-31](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.2))
 
