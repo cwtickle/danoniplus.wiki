@@ -6,14 +6,14 @@
 [^ Back to Update Info](./UpdateInfo#-v49-changelog)
 
 | **v49** | [**v48 ->**](./Changelog-v48)  
-(**🔖 [8 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av49)** )
+(**🔖 [9 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av49)** )
 
 ## 🔃 Files changed (v49)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.3.3/danoni_main.js) | **v49.3.3** |
-| /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.3.3/danoni_constants.js) | **v49.3.3** |
+| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.4.1/danoni_main.js) | **v49.4.1** |
+| /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.4.1/danoni_constants.js) | **v49.4.1** |
 
 <details>
 <summary>Changed file list before v48</summary>
@@ -29,6 +29,16 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+## v49.4.1 ([2026-08-07](https://github.com/cwtickle/danoniplus/releases/tag/v49.4.1))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v49.4.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.4.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v49.4.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v49.4.1...master#files_bucket)
+
+- ⭐ デバッグモード時にレーンごとの変数名をキーコンフィグ画面上に表示する機能を追加 ( PR [#2183](https://github.com/cwtickle/danoniplus/pull/2183) )
+- ⭐ 別キーモード時に対応するキーのキーコンフィグを読み込みできる機能を実装 ( PR [#2185](https://github.com/cwtickle/danoniplus/pull/2185) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v49.4.1)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v49.3.3...v49.4.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v49.4.1)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.4.1/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.4.1/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v49.4.1/js/danoni_main.js) [🔵](https://github.com/cwtickle/danoniplus/blob/v49.4.1/js/lib/danoni_constants.js)
 
 ## v49.3.3 ([2026-08-01](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.3))
 
