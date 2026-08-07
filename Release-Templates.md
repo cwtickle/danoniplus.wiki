@@ -1,7 +1,9 @@
 
 # リリース作成時のプロンプト
 
-## リリースノートからChangelog生成 [Gemini用]
+## リリースノートからChangelog生成
+- Geminiは出力が安定せず、現在はClaude chatにて対応。
+- Claude chatではURLの読み込みができない箇所があるため、別途各バージョンとリリース日のリストが必要（後述）。
 
 ````md
 # 役割
@@ -173,6 +175,73 @@
 
 </details>
 ````
+
+### バージョンとリリース日の取得方法 [Chromeブラウザ実行]
+
+- Google Chrome などのブラウザで、対象のGitHub Wikiページ（どれでもOKです）を開いた状態で以下の手順を実施。
+  1. キーボードの F12 キー（Macは Cmd + Option + I）を押して、開発者ツール（デベロッパーツール）を開きます。
+  2. 上部のタブから Console（コンソール） を選択します。
+  3. 以下のコードをすべてコピーして貼り付け、Enter キーを押します。(4行目の**48**はバージョン数。必要に応じて変えること)
+
+```javascript
+(async () => {
+    console.log("抽出を開始します。数十秒かかります...");
+    const urls = ["https://github.com/cwtickle/danoniplus-docs/wiki/Changelog-latest"];
+    for (let i = 48; i >= 0; i--) {
+        urls.push(`https://github.com/cwtickle/danoniplus-docs/wiki/Changelog-v${i}`);
+    }
+
+    let resultText = "";
+    
+    // ページのHTML要素から直接見出しと日付を抽出（より確実な方法）
+    for (const url of urls) {
+        try {
+            const response = await fetch(url);
+            if (!response.ok) continue;
+            const html = await response.text();
+            
+            // 仮想のDOMを作成して解析
+            const parser = new DOMParser();
+            const doc = parser.parseFromString(html, "text/html");
+            
+            // Wikiの本文内にある h2 要素（## vXX.X.X... に対応）を取得
+            const headings = doc.querySelectorAll("#wiki-body h2, .markdown-body h2");
+            
+            headings.forEach(h2 => {
+                const text = h2.textContent.trim();
+                // 「v49.3.1 (2026-07-18)」のような形に正規化して抽出
+                // 見出しテキストからバージョン（vX.X.X）と日付（YYYY-MM-DD）を探す
+                const vMatch = text.match(/v\d+(?:\.\d+)*/);
+                const dMatch = text.match(/\d{4}-\d{2}-\d{2}/);
+                
+                if (vMatch && dMatch) {
+                    const line = `- ${vMatch[0]} (${dMatch[0]})`;
+                    console.log(line); // 画面に進捗を表示
+                    resultText += line + "\n";
+                }
+            });
+            
+            // サーバー負荷軽減のため少し待つ
+            await new Promise(resolve => setTimeout(resolve, 200));
+        } catch (e) {
+            // エラーは見逃して次へ
+        }
+    }
+
+    if (resultText === "") {
+        console.log("データが取得できませんでした。ログインが必要なページか、構造が変更されている可能性があります。");
+        return;
+    }
+
+    // テキストファイルとして自動ダウンロードさせる処理
+    const blob = new Blob([resultText], { type: "text/plain;charset=utf-8" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "changelog_list.txt";
+    a.click();
+    console.log("完了しました！『changelog_list.txt』がダウンロードされました。");
+})();
+```
 
 ## Pull Requestからリリースノート(Draft)の作成 [Claude chat用]
 
