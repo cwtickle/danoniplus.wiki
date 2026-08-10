@@ -1,5 +1,6 @@
 
 # リリース作成時のプロンプト
+[-> 参考) Claudeで保存したスキル](./Release-Templates-Claude)
 
 ## Pull Requestからリリースノート(Draft)の作成 [Claude chat用]
 
