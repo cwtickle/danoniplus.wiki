@@ -2,6 +2,79 @@
 
 - 以下は、2026.08.10時点でClaude側で出力したスキルの情報である。
 
+## Skill.md
+
+````markdown
+---
+name: danoniplus-release-docs
+description: Generation and formatting rules for danoniplus (Dancing☆Onigiri CW Edition) Release Notes and Changelog drafts. Use whenever the user asks to draft, update, or check a Release Notes or Changelog entry for danoniplus/danonicw, or mentions "Recent Changes", "Related Releases", "Files changed", or wiki release-note migration for this project. Always consult this skill for danoniplus release documentation tasks — it is the source of truth when output seems to drift from established conventions.
+---
+
+# danoniplus Release Notes / Changelog rules
+
+This skill is a backup/cross-check copy of the release-documentation workflow, kept alongside
+what's in memory. Purpose: if a chat's output starts drifting from established conventions,
+re-derive behavior from here instead of from conversational memory alone.
+
+## Which reference file to load
+
+- Drafting a **Release Notes** entry from merged PRs/diffs → load
+  `references/release-notes-generation.md` (full source prompt, sections 0–15).
+- Converting a finished Release Notes entry into the **Changelog** blocks (4 platform/language
+  patterns + Files changed table) → load `references/changelog-generation.md` (full source
+  prompt, sections 1–11 + output format). Needs a release-date source — ask the user for
+  `changelog_list.txt` (or equivalent) if it hasn't been supplied in the current conversation;
+  prefer it over fetching raw wiki files.
+
+Both reference files are the verbatim original prompts and are the authoritative detail —
+this SKILL.md only summarizes cross-cutting points and flags things worth double-checking.
+
+## Related Releases — confirmed rule (supersedes the source prompts' text)
+
+The source prompts (`release-notes-generation.md` §9/§13 and `changelog-generation.md` §4) say
+Related Releases applies only to past-major/support-vXX output. This has been **confirmed as
+outdated** by the user: the current rule is that Related Releases must be shown for a
+**latest-major (non-support) Release Notes too, whenever the release includes Bug Fixes** — not
+only for past-major releases. The reference files still contain the old wording inline (marked
+with a correction note at each spot) for traceability, but treat this summary as authoritative:
+
+- Show 🎣 Related Releases whenever the release has Bug Fixes, regardless of latest-major vs.
+  past-major.
+- Everything else about the section (content, link format, placement) is unchanged from the
+  source prompts.
+
+## Cross-cutting formatting rules (apply regardless of which prompt is active)
+
+- **Output wrapping**: wrap the entire Release Notes/Changelog markdown draft in four backticks
+  (\`\`\`\`) rather than three — Remarks sections may contain triple-backtick code blocks that
+  would otherwise break the outer fence.
+- **💡 Recent Changes** (Release Notes only): list only minor versions in `X.Y.0` format
+  (exclude patches), 5 entries, descending order. If an expected `X.Y.0` was never released
+  (scrapped), slide to the actual released patch version in that slot without asking each time.
+- **Related Releases link format**: list the versions where the same fix was applied, then
+  append the origin/root-cause version at the very end via
+  ` <- [origin version](releases/tag link)` — e.g.
+  `v49.1.1 / v48.5.3 / v47.6.6 / v44.5.18 <- v10.1.0`. (Subject to the conflict noted above for
+  *when* this section appears at all.)
+- **Link format split**: Release Notes drafts always use `releases/tag/vX.X.X` links, even for
+  past versions. Changelog drafts use the `Changelog-vXX` wiki-page link format for past-version
+  references instead. Don't mix the two.
+- **Changelog past-major badge**: in Changelog drafts, past-major (support/vXX) releases use the
+  same `GitHub Releases (by Release)` badge style as latest-major — not a `support-vXX-lightgray`
+  badge. (Note: this is specific to *Changelog* output; the Release Notes prompt's own past-major
+  template legitimately uses a different `support-{major}-lightgray` badge — that's not a
+  conflict, just a different document.)
+
+## When drift is suspected
+
+1. Identify which prompt (Release Notes vs Changelog) the current task falls under and load the
+   matching reference file.
+2. Point out the specific rule that appears to have been missed.
+3. Regenerate the affected section only, applying the rule explicitly.
+4. If the drift concerns Related Releases timing, mention the known conflict above instead of
+   silently resolving it.
+````
+
 ## Pull Requestからリリースノート(Draft)の作成
 ````markdown
 # Release Notes generation — full source prompt
