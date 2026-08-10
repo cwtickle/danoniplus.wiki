@@ -15,10 +15,12 @@
 - 譜面名の複数行・リサイズ対応
 - 楽曲読込処理と譜面データ読込処理の並列化
 - カスタムゲージ名の別名を指定する機能を追加
+- デバッグモード時にレーンごとの変数名をキーコンフィグ画面上に表示する機能を追加
+- 別キーモード時に対応するキーのキーコンフィグを読み込みできる機能を実装
 
 ### 💡 Feature Updates
 
-- [v49.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.0) / [v49.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v49.2.0) / [v49.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.0) / [**v49.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v49.0.0)
+- [v49.4.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.4.1) / [v49.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.0) / [v49.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v49.2.0) / [v49.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.0) / [**v49.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v49.0.0)
 
 ### 📔 Documentation
 
