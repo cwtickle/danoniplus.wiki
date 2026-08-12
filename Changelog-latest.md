@@ -6,13 +6,13 @@
 [^ Back to Update Info](./UpdateInfo#-v49-changelog)
 
 | **v49** | [**v48 ->**](./Changelog-v48)  
-(**🔖 [10 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av49)** )
+(**🔖 [11 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av49)** )
 
 ## 🔃 Files changed (v49)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.4.2/danoni_main.js) | **v49.4.2** |
+| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.5.0/danoni_main.js) | **v49.5.0** |
 | /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.4.1/danoni_constants.js) | [v49.4.1](./Changelog-latest#v4941-2026-08-07) |
 
 <details>
@@ -29,6 +29,16 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v49.5.0 ([2026-08-13](https://github.com/cwtickle/danoniplus/releases/tag/v49.5.0))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v49.5.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.5.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v49.5.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v49.5.0...master#files_bucket)
+
+- ⭐ キーコンフィグ画面で、レイヤーグループ(layerGroup)の設定に応じてキー表示を回転・縦位置調整するよう対応 ( PR [#2192](https://github.com/cwtickle/danoniplus/pull/2192) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v49.5.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v49.4.2...v49.5.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v49.5.0)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.5.0/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.5.0/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v49.5.0/js/danoni_main.js)
 
 ## v49.4.2 ([2026-08-12](https://github.com/cwtickle/danoniplus/releases/tag/v49.4.2))
 
