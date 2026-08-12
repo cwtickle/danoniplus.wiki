@@ -12,13 +12,13 @@
 
 ## v46
 - 11key, 11Lkeyの一部の別キーモードで割当先の譜面がおかしくなる ⇒ ( [v49.3.3](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/2180), [Fix2](https://github.com/cwtickle/danoniplus/pull/2181) )
-- カスタムキー定義のlayerTransXについて、Reverse設定時に想定しない方向へステップゾーンや矢印が表示される ⇒ ( [v49.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2178) )
+- カスタムキー定義のlayerTransXについて、Reverse設定時に想定しない方向へステップゾーンや矢印が表示される ⇒ ( [v49.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.2), [v49.4.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.4.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/2178), [Fix2](https://github.com/cwtickle/danoniplus/pull/2189) )
 - Ex-Setting画面で設定名が短い場合に、拡張ボタンの有無に応じてフォントサイズが変わらないため想定より小さく表示されたり、はみ出ることがある ⇒ ( [v49.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2174) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 
 ## v45
 - 11key, 11Lkeyの一部の別キーモードで割当先の譜面がおかしくなる ⇒ ( [v49.3.3](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/2180), [Fix2](https://github.com/cwtickle/danoniplus/pull/2181) )
-- カスタムキー定義のlayerTransXについて、Reverse設定時に想定しない方向へステップゾーンや矢印が表示される ⇒ ( [v49.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2178) )
+- カスタムキー定義のlayerTransXについて、Reverse設定時に想定しない方向へステップゾーンや矢印が表示される ⇒ ( [v49.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.2), [v49.4.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.4.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/2178), [Fix2](https://github.com/cwtickle/danoniplus/pull/2189) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - keyGroupOrderで指定した部分キーが空のときに無限ループが発生する ⇒ ( [v48.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2126) )
 
@@ -27,7 +27,7 @@
 ※ 座標計算方法が異なるため、同様の修正は不可。リンク先は参考
 
 ## v43
-- カスタムキー定義のlayerTransXについて、Reverse設定時に想定しない方向へステップゾーンや矢印が表示される ⇒ ( [v49.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2178) )
+- カスタムキー定義のlayerTransXについて、Reverse設定時に想定しない方向へステップゾーンや矢印が表示される ⇒ ( [v49.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.2), [v49.4.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.4.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/2178), [Fix2](https://github.com/cwtickle/danoniplus/pull/2189) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - keyGroupOrderで指定した部分キーが空のときに無限ループが発生する ⇒ ( [v48.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2126) )
 - Excessive設定の初期値誤りが発生する可能性がある ⇒ ( [v47.5.2](https://github.com/cwtickle/danoniplus/releases/tag/v47.5.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2095) )
@@ -37,7 +37,7 @@
 ※ 座標計算方法が異なるため、同様の修正は不可。リンク先は参考
 
 ## v42
-- カスタムキー定義のlayerTransXについて、Reverse設定時に想定しない方向へステップゾーンや矢印が表示される ⇒ ( [v49.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2178) )
+- カスタムキー定義のlayerTransXについて、Reverse設定時に想定しない方向へステップゾーンや矢印が表示される ⇒ ( [v49.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.2), [v49.4.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.4.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/2178), [Fix2](https://github.com/cwtickle/danoniplus/pull/2189) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - keyGroupOrderで指定した部分キーが空のときに無限ループが発生する ⇒ ( [v48.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2126) )
 - キーコンフィグ画面でプレイ画面ショートカットキー変更時に割り当て不可の組合せが反応してしまうことがある ⇒ ( [v46.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/2036) )
@@ -48,7 +48,7 @@
 - getTransform関数の定義に誤りがあり、利用できない ⇒ ( [v44.5.5](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.5) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.4...v44.5.5) )
 
 ## v41
-- カスタムキー定義のlayerTransXについて、Reverse設定時に想定しない方向へステップゾーンや矢印が表示される ⇒ ( [v49.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2178) )
+- カスタムキー定義のlayerTransXについて、Reverse設定時に想定しない方向へステップゾーンや矢印が表示される ⇒ ( [v49.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.2), [v49.4.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.4.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/2178), [Fix2](https://github.com/cwtickle/danoniplus/pull/2189) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - keyGroupOrderで指定した部分キーが空のときに無限ループが発生する ⇒ ( [v48.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2126) )
 - キーコンフィグ画面でプレイ画面ショートカットキー変更時に割り当て不可の組合せが反応してしまうことがある ⇒ ( [v46.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/2036) )
@@ -62,7 +62,7 @@
 - Displayオプションで右クリック操作時にundefinedが表示される ⇒ ( [v44.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.2.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1954) )
 
 ## v40
-- カスタムキー定義のlayerTransXについて、Reverse設定時に想定しない方向へステップゾーンや矢印が表示される ⇒ ( [v49.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2178) )
+- カスタムキー定義のlayerTransXについて、Reverse設定時に想定しない方向へステップゾーンや矢印が表示される ⇒ ( [v49.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.2), [v49.4.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.4.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/2178), [Fix2](https://github.com/cwtickle/danoniplus/pull/2189) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - keyGroupOrderで指定した部分キーが空のときに無限ループが発生する ⇒ ( [v48.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2126) )
 - キーコンフィグ画面でプレイ画面ショートカットキー変更時に割り当て不可の組合せが反応してしまうことがある ⇒ ( [v46.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/2036) )
@@ -78,7 +78,7 @@
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 
 ## v39
-- カスタムキー定義のlayerTransXについて、Reverse設定時に想定しない方向へステップゾーンや矢印が表示される ⇒ ( [v49.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2178) )
+- カスタムキー定義のlayerTransXについて、Reverse設定時に想定しない方向へステップゾーンや矢印が表示される ⇒ ( [v49.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.2), [v49.4.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.4.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/2178), [Fix2](https://github.com/cwtickle/danoniplus/pull/2189) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - keyGroupOrderで指定した部分キーが空のときに無限ループが発生する ⇒ ( [v48.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2126) )
 - StepAreaの一部設定でAppearanceフィルター位置が正しくないことがある ⇒ ( [v45.5.2](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2008) )  
