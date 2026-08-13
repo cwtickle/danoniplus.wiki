@@ -3,7 +3,7 @@
 | [< 実行時エラー一覧](./ErrorList) || **ID一覧** | [オブジェクト一覧 >](./ObjectReferenceIndex) |
 
 # IDリファレンス
-- Base Version: [**v49.0.0**](./Changelog-latest#4900-2026-06-23)  
+- Base Version: [**v49.5.0**](./Changelog-latest#4950-2026-08-13)  
 
 ## タイトル画面（通常モード）
 <img src="./wiki/id01_title.png" width="100%">
@@ -592,9 +592,11 @@
 - kcShuffleDesc - キーコンフィグ画面左下の説明エリア
 - keyconSprite
   - color*N*
-  - arrowShadow*N*
-  - arrow*N*
+  - keyGroup*N*
+    - arrowShadow*N*
+    - arrow*N*
   - sArrow*N*
+  - arrowChara*N*
   - keycon*N*_*P*
   - cursor
 - scMsg - ショートカットキーの説明エリア
@@ -647,6 +649,7 @@
 - btnReset [[lbl.b_reset](obj-v0015-g_lblNameObj#画面移動系ボタン)]
 - btnKeyLock
 - btnPlay [[lbl.b_play](obj-v0015-g_lblNameObj#画面移動系ボタン)]
+- btnPtnSelf
 
 ## ロード画面
 - divBack
