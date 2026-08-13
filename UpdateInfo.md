@@ -17,10 +17,11 @@
 - カスタムゲージ名の別名を指定する機能を追加
 - デバッグモード時にレーンごとの変数名をキーコンフィグ画面上に表示する機能を追加
 - 別キーモード時に対応するキーのキーコンフィグを読み込みできる機能を実装
+- キーコンフィグ画面で、レイヤーグループ(layerGroup)の設定に応じてキー表示を回転・縦位置調整するよう対応
 
 ### 💡 Feature Updates
 
-- [v49.4.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.4.1) / [v49.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.0) / [v49.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v49.2.0) / [v49.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.0) / [**v49.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v49.0.0)
+- [v49.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v49.5.0) / [v49.4.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.4.1) / [v49.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.0) / [v49.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v49.2.0) / [v49.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.0) / [**v49.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v49.0.0)
 
 ### 📔 Documentation
 
