@@ -99,8 +99,8 @@
 - 譜面ファイル分割時にゲージ設定が想定通りにならない ⇒ ( [v42.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v42.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1898) )
 
 ## v37
--- iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
- keyGroupOrderで指定した部分キーが空のときに無限ループが発生する ⇒ ( [v48.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2126) )
+- iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
+- keyGroupOrderで指定した部分キーが空のときに無限ループが発生する ⇒ ( [v48.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2126) )
 - ハイスコア表示でのCopyResultでExcessiveが前回のものを取得してしまう ⇒ ( [v46.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.0.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/2014) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - g_presetObj.lblRenamesのページ名プロパティが未指定の場合に元の名前が表示される ⇒ ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
