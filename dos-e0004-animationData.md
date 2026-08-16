@@ -115,7 +115,7 @@
 |2|Depth|0|背景の深度を数字で指定します。0以上の値を指定。<br>深度は大きくすることもできますが、その分背景スプライトの数が増えるので重くなる可能性があります。|
 |3|**Transform**|[t]translateX(50px) translateY(50px)|`[t]transform属性` の形式で指定します。<br>transform属性を2つ以上重ねたいときは半角スペースで区切るか、別のtransformIdで指定します。|
 |4|**TransformId**|back4_newId|transformId。階層ごとに独立。同じ値・同じ階層であれば上書きされる。デフォルトは`back もしくは mask + 階層の値`|
-|5|Priority|20|transformの優先順設定。値が小さいほど前に配置する。既定は1000。<br>同一の場合は挿入順になる。|
+|5|**Priority**|20|transformの優先順設定。値が小さいほど前に配置する。既定は1000。<br>同一の場合は挿入順になる。|
 
 
 #### 5. 表示の消去
