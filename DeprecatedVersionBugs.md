@@ -11,12 +11,14 @@
 また、最終パッチバージョン以前のバージョンでは、ここに掲載している以外の別の不具合が残っている可能性があります。  
 
 ## v46
+- 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - 11key, 11Lkeyの一部の別キーモードで割当先の譜面がおかしくなる ⇒ ( [v49.3.3](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/2180), [Fix2](https://github.com/cwtickle/danoniplus/pull/2181) )
 - カスタムキー定義のlayerTransXについて、Reverse設定時に想定しない方向へステップゾーンや矢印が表示される ⇒ ( [v49.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.2), [v49.4.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.4.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/2178), [Fix2](https://github.com/cwtickle/danoniplus/pull/2189) )
 - Ex-Setting画面で設定名が短い場合に、拡張ボタンの有無に応じてフォントサイズが変わらないため想定より小さく表示されたり、はみ出ることがある ⇒ ( [v49.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2174) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 
 ## v45
+- 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - 11key, 11Lkeyの一部の別キーモードで割当先の譜面がおかしくなる ⇒ ( [v49.3.3](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/2180), [Fix2](https://github.com/cwtickle/danoniplus/pull/2181) )
 - カスタムキー定義のlayerTransXについて、Reverse設定時に想定しない方向へステップゾーンや矢印が表示される ⇒ ( [v49.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.2), [v49.4.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.4.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/2178), [Fix2](https://github.com/cwtickle/danoniplus/pull/2189) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
@@ -27,6 +29,7 @@
 ※ 座標計算方法が異なるため、同様の修正は不可。リンク先は参考
 
 ## v43
+- 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - カスタムキー定義のlayerTransXについて、Reverse設定時に想定しない方向へステップゾーンや矢印が表示される ⇒ ( [v49.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.2), [v49.4.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.4.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/2178), [Fix2](https://github.com/cwtickle/danoniplus/pull/2189) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - keyGroupOrderで指定した部分キーが空のときに無限ループが発生する ⇒ ( [v48.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2126) )
@@ -37,6 +40,7 @@
 ※ 座標計算方法が異なるため、同様の修正は不可。リンク先は参考
 
 ## v42
+- 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - カスタムキー定義のlayerTransXについて、Reverse設定時に想定しない方向へステップゾーンや矢印が表示される ⇒ ( [v49.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.2), [v49.4.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.4.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/2178), [Fix2](https://github.com/cwtickle/danoniplus/pull/2189) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - keyGroupOrderで指定した部分キーが空のときに無限ループが発生する ⇒ ( [v48.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2126) )
@@ -48,6 +52,7 @@
 - getTransform関数の定義に誤りがあり、利用できない ⇒ ( [v44.5.5](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.5) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.4...v44.5.5) )
 
 ## v41
+- 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - カスタムキー定義のlayerTransXについて、Reverse設定時に想定しない方向へステップゾーンや矢印が表示される ⇒ ( [v49.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.2), [v49.4.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.4.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/2178), [Fix2](https://github.com/cwtickle/danoniplus/pull/2189) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - keyGroupOrderで指定した部分キーが空のときに無限ループが発生する ⇒ ( [v48.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2126) )
@@ -62,6 +67,7 @@
 - Displayオプションで右クリック操作時にundefinedが表示される ⇒ ( [v44.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.2.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1954) )
 
 ## v40
+- 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - カスタムキー定義のlayerTransXについて、Reverse設定時に想定しない方向へステップゾーンや矢印が表示される ⇒ ( [v49.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.2), [v49.4.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.4.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/2178), [Fix2](https://github.com/cwtickle/danoniplus/pull/2189) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - keyGroupOrderで指定した部分キーが空のときに無限ループが発生する ⇒ ( [v48.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2126) )
@@ -78,6 +84,7 @@
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 
 ## v39
+- 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - カスタムキー定義のlayerTransXについて、Reverse設定時に想定しない方向へステップゾーンや矢印が表示される ⇒ ( [v49.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.2), [v49.4.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.4.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/2178), [Fix2](https://github.com/cwtickle/danoniplus/pull/2189) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - keyGroupOrderで指定した部分キーが空のときに無限ループが発生する ⇒ ( [v48.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2126) )
@@ -85,6 +92,7 @@
 ※ 座標計算方法が異なるため、同様の修正は不可。リンク先は参考
 
 ## v38
+- 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - keyGroupOrderで指定した部分キーが空のときに無限ループが発生する ⇒ ( [v48.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2126) )
 - キーコンフィグ画面でプレイ画面ショートカットキー変更時に割り当て不可の組合せが反応してしまうことがある ⇒ ( [v46.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/2036) )
@@ -99,6 +107,7 @@
 - 譜面ファイル分割時にゲージ設定が想定通りにならない ⇒ ( [v42.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v42.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1898) )
 
 ## v37
+- 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - keyGroupOrderで指定した部分キーが空のときに無限ループが発生する ⇒ ( [v48.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2126) )
 - ハイスコア表示でのCopyResultでExcessiveが前回のものを取得してしまう ⇒ ( [v46.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.0.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/2014) )
@@ -111,6 +120,7 @@
 - 個別色変化先に初期色が含まれていると、意図しないタイミングで色変化してしまう ⇒ ( [v42.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1902) )
 
 ## v36
+- 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - keyGroupOrderで指定した部分キーが空のときに無限ループが発生する ⇒ ( [v48.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2126) )
 - ハイスコア表示でのCopyResultでExcessiveが前回のものを取得してしまう ⇒ ( [v46.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.0.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/2014) )
@@ -125,6 +135,7 @@
 - キーパターンが別キーモードで、デフォルトの曲中ショートカットが異なる場合に曲中ショートカットキーが変わらない ⇒ ( [v39.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v39.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1773) )
 
 ## v35
+- 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - keyGroupOrderで指定した部分キーが空のときに無限ループが発生する ⇒ ( [v48.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2126) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
@@ -138,12 +149,14 @@
 - 加算するモーションフレーム数の計算方法に問題があり、Motionオプションによってはステップゾーン上の位置からずれることがある ⇒ ( [v38.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v38.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1734) )
 
 ## v34
+- 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - g_presetObj.lblRenamesのページ名プロパティが未指定の場合に元の名前が表示される ⇒ ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 
 ## v33
+- 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - g_presetObj.lblRenamesのページ名プロパティが未指定の場合に元の名前が表示される ⇒ ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
@@ -160,6 +173,7 @@
 - ダミーフリーズアローヒット時に、開始矢印の塗りつぶし色が消えてしまう ⇒ ( [v37.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v37.0.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1680) )
 
 ## v32
+- 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - g_presetObj.lblRenamesのページ名プロパティが未指定の場合に元の名前が表示される ⇒ ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
@@ -179,6 +193,7 @@
 - フリーズアローの終点と始点が近いとき、キーを押しても次のフリーズアローが反応しないことがある ⇒ ( [v35.4.3](https://github.com/cwtickle/danoniplus/releases/tag/v35.4.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1627) )
 
 ## v31
+- 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - g_presetObj.lblRenamesのページ名プロパティが未指定の場合に元の名前が表示される ⇒ ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
@@ -197,6 +212,7 @@
 - HitPosition設定が機能していない ⇒ ( [v34.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v34.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1579) )
 
 ## v30
+- 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - g_presetObj.lblRenamesのページ名プロパティが未指定の場合に元の名前が表示される ⇒ ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
@@ -217,6 +233,7 @@
 - フリーズアローの終点と次のフリーズアローの始点が近い場合に先のフリーズアローで枠内NG判定を出すと、後のフリーズアローが反応しなくなる場合がある ⇒ ( [v33.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1530) )
 
 ## v29
+- 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - g_presetObj.lblRenamesのページ名プロパティが未指定の場合に元の名前が表示される ⇒ ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
@@ -227,6 +244,7 @@
 - 加算するモーションフレーム数の計算方法に問題があり、Motionオプションによってはステップゾーン上の位置からずれることがある ⇒ ( [v38.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v38.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1734) )
 
 ## v28
+- 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - g_presetObj.lblRenamesのページ名プロパティが未指定の場合に元の名前が表示される ⇒ ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
@@ -242,6 +260,7 @@
 - 譜面リストで、上下キーを使って選択した譜面がキー数違いのときにキーコンフィグ画面へ移動すると画面が止まる ⇒ ( [v31.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.1), [v31.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.6.0) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1446), [Fix2](https://github.com/cwtickle/danoniplus/pull/1470) )
 
 ## v27
+- 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - g_presetObj.lblRenamesのページ名プロパティが未指定の場合に元の名前が表示される ⇒ ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
@@ -258,6 +277,7 @@
 - カスタムキー定義におけるdivXが未定義のとき、ステップゾーンが横に並ばない ⇒ ( [v30.2.3](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1414) )
 
 ## v26
+- 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - g_presetObj.lblRenamesのページ名プロパティが未指定の場合に元の名前が表示される ⇒ ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
@@ -276,6 +296,7 @@
 - Motionオプションを使用し、フリーズアローについてタイミングをずらして押したとき、そのズレの中にストップが含まれていると、処理が止まる可能性がある ⇒ ( [v29.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1366) )
 
 ## v25
+- 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - g_presetObj.lblRenamesのページ名プロパティが未指定の場合に元の名前が表示される ⇒ ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
@@ -296,6 +317,7 @@
 - フリーズアローを強制削除した場合の判定関数の引数が判定対象の差分フレーム数になっていない ⇒ ( [v28.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1343) )
 
 ## v24
+- 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - g_presetObj.lblRenamesのページ名プロパティが未指定の場合に元の名前が表示される ⇒ ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
@@ -307,6 +329,7 @@
 - Chrome系のブラウザで右シフトキーを使ったショートカットが動作しない ⇒ ( [v34.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v34.5.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1593) )
 
 ## v23
+- 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - g_presetObj.lblRenamesのページ名プロパティが未指定の場合に元の名前が表示される ⇒ ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
@@ -325,6 +348,7 @@
 - 重複するID名があり、デザインをカスタムjs側から変更することができない場合がある ⇒ ( [v27.8.1](https://github.com/cwtickle/danoniplus/releases/tag/v27.8.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1300) )
 
 ## v22
+- 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - g_presetObj.lblRenamesのページ名プロパティが未指定の場合に元の名前が表示される ⇒ ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
@@ -342,6 +366,7 @@
 - 9Akeyでキーパターン移動中に9Bkeyを通過すると9Akey(Pattern: 1)の配色がおかしくなる ⇒ ( [v24.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v24.5.1) ) ※実装方法が異なるため、同様の修正が困難
 
 ## v21
+- 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - g_presetObj.lblRenamesのページ名プロパティが未指定の場合に元の名前が表示される ⇒ ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
@@ -358,6 +383,7 @@
 - 重複するID名があり、デザインをカスタムjs側から変更することができない場合がある ⇒ ( [v27.8.1](https://github.com/cwtickle/danoniplus/releases/tag/v27.8.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1300) )
 
 ## v20
+- 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - g_presetObj.lblRenamesのページ名プロパティが未指定の場合に元の名前が表示される ⇒ ( [v44.5.3](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1975) )
@@ -382,6 +408,7 @@
 - 遅めにフリーズアローを押し始めると、終端の直後に次のフリーズアローが存在する場合にのみ、最後まで押し切ってもイクナイ判定となってしまう ⇒ ( [v23.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1110) )
 
 ## v19
+- 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
@@ -396,6 +423,7 @@
 - フリーズアローを強制削除した場合の判定関数の引数が判定対象の差分フレーム数になっていない ⇒ ( [v28.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1343) )
 
 ## v18
+- 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
@@ -419,6 +447,7 @@
 - 空の矢印データを含む譜面にS-Randomをかけるとフルコン演出が早まって表示される ⇒ ( [v21.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1044) )
 
 ## v17
+- 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
@@ -442,6 +471,7 @@
 - 空の矢印データを含む譜面にS-Randomをかけるとフルコン演出が早まって表示される ⇒ ( [v21.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1044) )
 
 ## v16
+- 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
@@ -465,6 +495,7 @@
 - 空の矢印データを含む譜面にS-Randomをかけるとフルコン演出が早まって表示される ⇒ ( [v21.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1044) )
 
 ## v15
+- 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
@@ -495,6 +526,7 @@ ColorTypeの挙動により、Display:Colorの切り替えができてしまう 
 speed_changeが優先されてしまう ⇒ ( [v18.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.1.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/884) )
 
 ## v14
+- 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
@@ -515,6 +547,7 @@ speed_changeが優先されてしまう ⇒ ( [v18.1.0](https://github.com/cwtic
 - 遅めにフリーズアローを押し始めると、終端の直後に次のフリーズアローが存在する場合にのみ、最後まで押し切ってもイクナイ判定となってしまう ⇒ ( [v23.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1110) )
 
 ## v13
+- 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
@@ -547,6 +580,7 @@ speed_changeが優先されてしまう ⇒ ( [v18.1.0](https://github.com/cwtic
 - リトライ時に稀に早回しになる ⇒ ( [v16.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v16.2.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/810) )
 
 ## v12
+- 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
@@ -584,6 +618,7 @@ speed_changeが優先されてしまう ⇒ ( [v18.1.0](https://github.com/cwtic
 - 特殊キーの後に通常キーの譜面があると譜面選択ができなくなる ⇒ ( [v15.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/729) )
 
 ## v11
+- 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
@@ -621,6 +656,7 @@ speed_changeが優先されてしまう ⇒ ( [v18.1.0](https://github.com/cwtic
 差分フレーム数としてマイナス値が渡せていない ⇒ ( [v14.3.4](https://github.com/cwtickle/danoniplus/releases/tag/v14.3.4) / [Fix](https://github.com/cwtickle/danoniplus/pull/684) )
 
 ## v10
+- 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - キーパターンが別キーモードで、デフォルトの曲中ショートカットが異なる場合に曲中ショートカットキーが変わらない ⇒ ( [v39.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v39.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1773) )
@@ -661,6 +697,7 @@ speed_changeが優先されてしまう ⇒ ( [v18.1.0](https://github.com/cwtic
 - スコアを独自計算している場合、ハイスコア差分が計算されない ⇒ ( [v12.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v12.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/616) )
 
 ## v9
+- 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - キーパターンが別キーモードで、デフォルトの曲中ショートカットが異なる場合に曲中ショートカットキーが変わらない ⇒ ( [v39.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v39.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1773) )
 - フリーズアロー移動中のフリーズアロー長の計算誤り、フリーズアローの末尾付近に矢印がいる場合の判定不具合 ⇒ ( [v38.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v38.3.1), [Fix](https://github.com/cwtickle/danoniplus/pull/1744) )
@@ -677,6 +714,7 @@ speed_changeが優先されてしまう ⇒ ( [v18.1.0](https://github.com/cwtic
 - 空の矢印データを含む譜面にS-Randomをかけるとフルコン演出が早まって表示される ⇒ ( [v21.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1044) )
 
 ## v8
+- 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - キーパターンが別キーモードで、デフォルトの曲中ショートカットが異なる場合に曲中ショートカットキーが変わらない ⇒ ( [v39.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v39.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1773) )
 - フリーズアロー移動中のフリーズアロー長の計算誤り、フリーズアローの末尾付近に矢印がいる場合の判定不具合 ⇒ ( [v38.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v38.3.1), [Fix](https://github.com/cwtickle/danoniplus/pull/1744) )
@@ -712,6 +750,8 @@ speed_changeが優先されてしまう ⇒ ( [v18.1.0](https://github.com/cwtic
 - MacOS, iOS (Safari)においてエンコードした音楽データが再生できない ⇒ ( [v9.4.15](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.15) / [Fix](https://github.com/cwtickle/danoniplus/compare/v9.4.14...v9.4.15) )
 
 ## v7
+- 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
+- 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - キーパターンが別キーモードで、デフォルトの曲中ショートカットが異なる場合に曲中ショートカットキーが変わらない ⇒ ( [v39.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v39.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1773) )
 - フリーズアロー移動中のフリーズアロー長の計算誤り、フリーズアローの末尾付近に矢印がいる場合の判定不具合 ⇒ ( [v38.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v38.3.1), [Fix](https://github.com/cwtickle/danoniplus/pull/1744) )
@@ -743,6 +783,7 @@ speed_changeが優先されてしまう ⇒ ( [v18.1.0](https://github.com/cwtic
 - MacOS, iOS (Safari)においてWeb Audio APIが動作しない ⇒ ( [v10.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v10.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/527) )
 
 ## v6
+- 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - キーパターンが別キーモードで、デフォルトの曲中ショートカットが異なる場合に曲中ショートカットキーが変わらない ⇒ ( [v39.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v39.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1773) )
 - フリーズアロー移動中のフリーズアロー長の計算誤り、フリーズアローの末尾付近に矢印がいる場合の判定不具合 ⇒ ( [v38.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v38.3.1), [Fix](https://github.com/cwtickle/danoniplus/pull/1744) )
@@ -773,6 +814,7 @@ speed_changeが優先されてしまう ⇒ ( [v18.1.0](https://github.com/cwtic
 - MacOS, iOS (Safari)においてWeb Audio APIが動作しない ⇒ ( [v10.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v10.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/527) )
 
 ## v5
+- 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - キーパターンが別キーモードで、デフォルトの曲中ショートカットが異なる場合に曲中ショートカットキーが変わらない ⇒ ( [v39.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v39.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1773) )
 - フリーズアロー移動中のフリーズアロー長の計算誤り、フリーズアローの末尾付近に矢印がいる場合の判定不具合 ⇒ ( [v38.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v38.3.1), [Fix](https://github.com/cwtickle/danoniplus/pull/1744) )
@@ -801,6 +843,7 @@ speed_changeが優先されてしまう ⇒ ( [v18.1.0](https://github.com/cwtic
 - MacOS, iOS (Safari)においてエンコードした音楽データが再生できない ⇒ ( [v9.4.15](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.15) / [Fix](https://github.com/cwtickle/danoniplus/compare/v9.4.14...v9.4.15) )
 
 ## v4
+- 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - キーパターンが別キーモードで、デフォルトの曲中ショートカットが異なる場合に曲中ショートカットキーが変わらない ⇒ ( [v39.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v39.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1773) )
 - フリーズアロー移動中のフリーズアロー長の計算誤り、フリーズアローの末尾付近に矢印がいる場合の判定不具合 ⇒ ( [v38.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v38.3.1), [Fix](https://github.com/cwtickle/danoniplus/pull/1744) )
@@ -824,6 +867,7 @@ speed_changeが優先されてしまう ⇒ ( [v18.1.0](https://github.com/cwtic
 - MacOS, iOS (Safari)においてWeb Audio APIが動作しない ⇒ ( [v10.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v10.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/527) )
 
 ## v3
+- 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - フリーズアロー移動中のフリーズアロー長の計算誤り、フリーズアローの末尾付近に矢印がいる場合の判定不具合 ⇒ ( [v38.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v38.3.1), [Fix](https://github.com/cwtickle/danoniplus/pull/1744) )
 - カスタムキー定義におけるdivXが未定義のとき、ステップゾーンが横に並ばない ⇒ ( [v30.2.3](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1414) )
@@ -854,6 +898,7 @@ speed_changeが優先されてしまう ⇒ ( [v18.1.0](https://github.com/cwtic
 - フリーズアローのみの譜面が再生できない ⇒ ( [v5.12.2](https://github.com/cwtickle/danoniplus/releases/tag/v5.12.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/343) )
 
 ## v2
+- 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - フリーズアロー移動中のフリーズアロー長の計算誤り、フリーズアローの末尾付近に矢印がいる場合の判定不具合 ⇒ ( [v38.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v38.3.1), [Fix](https://github.com/cwtickle/danoniplus/pull/1744) )
 - カスタムキー定義におけるdivXが未定義のとき、ステップゾーンが横に並ばない ⇒ ( [v30.2.3](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1414) )
@@ -882,6 +927,7 @@ speed_changeが優先されてしまう ⇒ ( [v18.1.0](https://github.com/cwtic
 - フリーズアローのみの譜面が再生できない ⇒ ( [v5.12.2](https://github.com/cwtickle/danoniplus/releases/tag/v5.12.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/343) )
 
 ## v1
+- 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - フリーズアロー移動中のフリーズアロー長の計算誤り、フリーズアローの末尾付近に矢印がいる場合の判定不具合 ⇒ ( [v38.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v38.3.1), [Fix](https://github.com/cwtickle/danoniplus/pull/1744) )
 - カスタムキー定義におけるdivXが未定義のとき、ステップゾーンが横に並ばない ⇒ ( [v30.2.3](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1414) )
 - カスタムキー定義におけるdivXの第2要素がposX末尾要素の最大値で無い場合、キーコンフィグ保存後にステップゾーン（下段）がずれる ⇒ ( [v29.3.5](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.5) / [Fix](https://github.com/cwtickle/danoniplus/pull/1385) )
