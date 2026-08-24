@@ -1,6 +1,6 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/dos_header) | Japanese** 
 
-| [< Changelog](./Changelog-latest) || **譜面ヘッダー仕様** | [譜面本体仕様 >](./dos_score) |
+| [< Changelog](./Changelog-v49) || **譜面ヘッダー仕様** | [譜面本体仕様 >](./dos_score) |
 
 # 譜面ヘッダー仕様 (初期設定)
 ParaFla版をベースとしているため、ほとんどの項目はそのまま使えます。  
@@ -145,4 +145,4 @@ ParaFla版をベースとしているため、ほとんどの項目はそのま�
 - [**hashTag**](dos-h0018-hashTag) [:pencil:](dos-h0018-hashTag/_edit) ハッシュタグ
 - [releaseDate](dos-h0036-releaseDate) [:pencil:](dos-h0036-releaseDate/_edit) 作品公開日
 
-| [< Changelog](./Changelog-latest) || **譜面ヘッダー仕様** | [譜面本体仕様 >](./dos_score) |
+| [< Changelog](./Changelog-v49) || **譜面ヘッダー仕様** | [譜面本体仕様 >](./dos_score) |
