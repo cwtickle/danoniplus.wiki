@@ -5,18 +5,18 @@
 [^ Back to All Version List (Security Policy)](https://github.com/cwtickle/danoniplus/security/policy)  
 [^ Back to Update Info](./UpdateInfo#-v49-changelog)
 
-| **v49** | [**v48 ->**](./Changelog-v48)  
-(**🔖 [13 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av49)** )
+| **v50** | [**v49 ->**](./Changelog-v49)  
+(**🔖 [1 Release](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av50)** )
 
-## 🔃 Files changed (v49)
+## 🔃 Files changed (v50)
 
 | Directory | FileName            |                                                                                            | Last Updated |
 | --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.6.1/danoni_main.js) | **v49.6.1** |
-| /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.6.0/danoni_constants.js) | [v49.6.0](./Changelog-latest#v4960-2026-08-16) |
+| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.0.0/danoni_main.js) | **v50.0.0** |
+| /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.0.0/danoni_constants.js) | **v50.0.0** |
 
 <details>
-<summary>Changed file list before v48</summary>
+<summary>Changed file list before v49</summary>
 
 | Directory | FileName                                                                                                                                               |                                                                                              | Last Updated                                   |
 | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------- | ---------------------------------------------- |
@@ -30,154 +30,25 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
-## v49.6.1 ([2026-08-20](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1))
+## v50.0.0 ([2026-08-25](https://github.com/cwtickle/danoniplus/releases/tag/v50.0.0))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v49.6.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.6.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v49.6.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v49.6.1...master#files_bucket)
+[
 
-- 🐞 **A)** 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる問題を修正 ( PR [#2199](https://github.com/cwtickle/danoniplus/pull/2199) ) <- :boom: **initial**
+![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v50.0.0/)
 
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v49.6.1)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v49.6.0...v49.6.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v49.6.1)
-> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.6.1/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.6.1/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v49.6.1/js/danoni_main.js)<br>:heart: apoi, izkdic
+](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.0.0/archive.zip) [
 
-## v49.6.0 ([2026-08-16](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.0))
+![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v50.0.0/master?style=social)
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v49.6.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.6.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v49.6.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v49.6.0...master#files_bucket)
+](https://github.com/cwtickle/danoniplus/compare/v50.0.0...master#files_bucket)
 
-- ⭐ 背景・マスクモーションでカラーオブジェクトに対してレーン番号指定に対応 ( PR [#2195](https://github.com/cwtickle/danoniplus/pull/2195) )
-- ⭐ 背景・マスクモーションの階層ごとにtransform指定(transformIdの指定含む)が行える機能を追加 ( PR [#2195](https://github.com/cwtickle/danoniplus/pull/2195), [#2196](https://github.com/cwtickle/danoniplus/pull/2196) )
-- 🛠️ pxへの変換・小数への変換処理について、直接指定している箇所を既存関数(wUnit, setVal)へ一律適用 ( PR [#2193](https://github.com/cwtickle/danoniplus/pull/2193) )
+- ⭐ 特定のカスタムキー(系統)への切替時に、関連設定を自動的に入れ替え・復元する仕組み(registerKeyFamily/resolveKeyFamily)を追加 ( PR [#2203](https://github.com/cwtickle/danoniplus/pull/2203) )
 
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v49.6.0)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v49.5.0...v49.6.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v49.6.0)
-> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.6.0/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.6.0/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v49.6.0/js/danoni_main.js) [🔵](https://github.com/cwtickle/danoniplus/blob/v49.6.0/js/lib/danoni_constants.js)
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v50.0.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v50.0.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v50.0.0)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.0.0/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.0.0/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v50.0.0/js/danoni_main.js) [🔵](https://github.com/cwtickle/danoniplus/blob/v50.0.0/js/lib/danoni_constants.js)
 
-## v49.5.0 ([2026-08-13](https://github.com/cwtickle/danoniplus/releases/tag/v49.5.0))
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v49.5.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.5.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v49.5.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v49.5.0...master#files_bucket)
-
-- ⭐ キーコンフィグ画面で、レイヤーグループ(layerGroup)の設定に応じてキー表示を回転・縦位置調整するよう対応 ( PR [#2192](https://github.com/cwtickle/danoniplus/pull/2192) )
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v49.5.0)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v49.4.2...v49.5.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v49.5.0)
-> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.5.0/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.5.0/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v49.5.0/js/danoni_main.js)
-
-## v49.4.2 ([2026-08-12](https://github.com/cwtickle/danoniplus/releases/tag/v49.4.2))
-
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v49.4.2/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.4.2/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v49.4.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v49.4.2...master#files_bucket)
-
-- 🐞 **C)** カスタムキー定義のlayerTransX適用時、符号の変換処理が一部間違っている問題を修正 ( PR [#2189](https://github.com/cwtickle/danoniplus/pull/2189) ) <- :boom: [**v39.1.0**](./Changelog-v39#v3910-2025-02-04)
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v49.4.2)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v49.4.1...v49.4.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v49.4.2)
-> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.4.2/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.4.2/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v49.4.2/js/danoni_main.js)
-
-## v49.4.1 ([2026-08-07](https://github.com/cwtickle/danoniplus/releases/tag/v49.4.1))
-
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v49.4.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.4.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v49.4.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v49.4.1...master#files_bucket)
-
-- ⭐ デバッグモード時にレーンごとの変数名をキーコンフィグ画面上に表示する機能を追加 ( PR [#2183](https://github.com/cwtickle/danoniplus/pull/2183) )
-- ⭐ 別キーモード時に対応するキーのキーコンフィグを読み込みできる機能を実装 ( PR [#2185](https://github.com/cwtickle/danoniplus/pull/2185) )
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v49.4.1)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v49.3.3...v49.4.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v49.4.1)
-> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.4.1/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.4.1/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v49.4.1/js/danoni_main.js) [🔵](https://github.com/cwtickle/danoniplus/blob/v49.4.1/js/lib/danoni_constants.js)
-
-## v49.3.3 ([2026-08-01](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.3))
-
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v49.3.3/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.3.3/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v49.3.3/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v49.3.3...master#files_bucket)
-
-- 🐞 **B)** 11key, 11Lkeyの一部の別キーモードで割当先の譜面がおかしくなる問題を修正 ( PR [#2180](https://github.com/cwtickle/danoniplus/pull/2180), [#2181](https://github.com/cwtickle/danoniplus/pull/2181) ) <- :boom: [**v44.1.0**](./Changelog-v44#v4410-2026-02-08)
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v49.3.3)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v49.3.2...v49.3.3#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v49.3.3)
-> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.3.3/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.3.3/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v49.3.3/js/danoni_main.js) [🔵](https://github.com/cwtickle/danoniplus/blob/v49.3.3/js/lib/danoni_constants.js)<br>:heart: SKB ( @superkuppabros )
-
-## v49.3.2 ([2026-07-31](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.2))
-
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v49.3.2/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.3.2/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v49.3.2/master?style=social)](https://github.com/cwtickle/danoniplus/wiki/Changelog-latest#v4930-2026-07-12)
-
-- 🐞 **B)** カスタムキー定義のlayerTransXについて、Reverse設定時に想定しない方向へステップゾーンや矢印が表示される問題を修正 ( PR [#2178](https://github.com/cwtickle/danoniplus/pull/2178) ) <- :boom: [**v39.1.0**](./Changelog-v39#v3910-2025-02-04)
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v49.3.2)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v49.3.1...v49.3.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v49.3.2)
-> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.3.2/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.3.2/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v49.3.2/js/danoni_main.js)
-
-## v49.3.1 ([2026-07-18](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.1))
-
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v49.3.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.3.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v49.3.1/master?style=social)](https://github.com/cwtickle/danoniplus/wiki/Changelog-latest#v4930-2026-07-12)
-
-- 🐞 **C)** Ex-Setting画面で設定名が短い場合に、拡張ボタンの有無に応じてフォントサイズが変わるべきところ変わらなかった問題を修正 ( PR [#2174](https://github.com/cwtickle/danoniplus/pull/2174) ) <- :boom: [**v46.0.0**](./Changelog-v46#v4600-2026-03-12)
-- 🐞 **C)** 拡張設定ボタンがある場合に、設定名が長いと通常ボタン側のラベル幅に収まらない問題を修正 ( PR [#2174](https://github.com/cwtickle/danoniplus/pull/2174) ) <- :boom: [**v46.0.0**](./Changelog-v46#v4600-2026-03-12)
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v49.3.1)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v49.3.0...v49.3.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v49.3.1)
-> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.3.1/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.3.1/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v49.3.1/js/danoni_main.js)
-
-## v49.3.0 ([2026-07-12](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.0))
-
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v49.3.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.3.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v49.3.0/master?style=social)](https://github.com/cwtickle/danoniplus/wiki/Changelog-latest#v4930-2026-07-12)
-
-- ⭐ カスタムゲージ名の別名を指定する機能を追加 ( PR [#2169](https://github.com/cwtickle/danoniplus/pull/2169) )
-- 🛠️ キーコンフィグ画面でキーボードマッププレビュー表示時でもkeySwitchできるよう改善 ( PR [#2170](https://github.com/cwtickle/danoniplus/pull/2170) )
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v49.3.0)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v49.2.0...v49.3.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v49.3.0)
-> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.3.0/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.3.0/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v49.3.0/js/danoni_main.js)
-
-## v49.2.0 ([2026-07-07](https://github.com/cwtickle/danoniplus/releases/tag/v49.2.0))
-
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v49.2.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.2.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v49.2.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v49.2.0...master#files_bucket)
-
-- 🛠️ 楽曲読込処理と譜面データ読込処理の並列化 ( PR [#2165](https://github.com/cwtickle/danoniplus/pull/2165), [#2166](https://github.com/cwtickle/danoniplus/pull/2166), [#2167](https://github.com/cwtickle/danoniplus/pull/2167) )
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v49.2.0)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v49.1.1...v49.2.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v49.2.0)
-> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.2.0/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.2.0/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v49.2.0/js/danoni_main.js)
-
-## v49.1.1 ([2026-07-04](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1))
-
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v49.1.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.1.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v49.1.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v49.1.1...master#files_bucket)
-
-- 🐞 **B)** iPadOSかつSafariの場合のみプレイ中の音が鳴らない問題を修正 ( PR [#2163](https://github.com/cwtickle/danoniplus/pull/2163) ) <- :boom: [**v10.1.0**](./Changelog-v10#v1010-2019-11-10)
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v49.1.1)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v49.1.0...v49.1.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v49.1.1)
-> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.1.1/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.1.1/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v49.1.1/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v49.1.1/js/lib/danoni_constants.js)
-
-## v49.1.0 ([2026-07-02](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.0))
-
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v49.1.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.1.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v49.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v49.1.0...master#files_bucket)
-
-- 🛠️ BGM再生処理の高速化(AudioContext共有・デコード結果キャッシュ) ( PR [#2161](https://github.com/cwtickle/danoniplus/pull/2161) )
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v49.1.0)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v49.0.0...v49.1.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v49.1.0)
-> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.1.0/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.1.0/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v49.1.0/js/danoni_main.js)
-
-## v49.0.0 ([2026-06-23](https://github.com/cwtickle/danoniplus/releases/tag/v49.0.0))
-
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v49.0.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.0.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v49.0.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v49.0.0...master#files_bucket)
-
-- ⭐ キーコンフィグ画面にキー割り当てを無効にするモードを追加 ( PR [#2155](https://github.com/cwtickle/danoniplus/pull/2155), [#2156](https://github.com/cwtickle/danoniplus/pull/2156) )
-- ⭐ 8key（Pattern: 2）のEnterキーをTabキーに変更 ( PR [#2154](https://github.com/cwtickle/danoniplus/pull/2154) )
-- ⭐ 譜面名の複数行・リサイズ対応 ( PR [#2157](https://github.com/cwtickle/danoniplus/pull/2157) )
-- 🛠️ 15Akey, 15Bkeyを明示的に分離 ( PR [#2154](https://github.com/cwtickle/danoniplus/pull/2154) )
-- 🛠️ 保存したキーパターンが存在しない、もしくは別キーモードになっているときに保存したキーコンフィグを読み込まないように変更 ( PR [#2154](https://github.com/cwtickle/danoniplus/pull/2154) )
-- 🛠️ キーコンフィグ画面のキーボードプレビューについて、キーパターンやImgTypeが変わっても表示を維持するよう変更 ( PR [#2158](https://github.com/cwtickle/danoniplus/pull/2158) )
-- 🐞 **C)** 設定画面のヘルプボタンにより譜面名がボタンに重なる場合がある問題を修正 ( PR [#2157](https://github.com/cwtickle/danoniplus/pull/2157) ) <- :boom: [**v48.5.0**](./Changelog-v48#v4850-2026-06-14)
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v49.0.0)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v48.5.1...v49.0.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v49.0.0)
-> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.0.0/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.0.0/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v49.0.0/js/danoni_main.js)[🔵](https://github.com/cwtickle/danoniplus/blob/v49.0.0/js/lib/danoni_constants.js)
-
-<img width="50%" alt="image" src="https://github.com/user-attachments/assets/a708c4ea-6d0e-4ec1-a0c4-c4a59035b57e" /><img width="50%" alt="image" src="https://github.com/user-attachments/assets/bf9b4c97-dfb0-4b92-80bd-834c37f6c825" />
-
-<img width="50%" alt="image" src="https://github.com/user-attachments/assets/c9f452f7-9b99-462c-88ff-4803edc6efd4" />
-<img width="45%" alt="image" src="https://github.com/user-attachments/assets/2096c944-b169-4db5-b061-b59a824c11ac" />
-
-<img width="80%" alt="image" src="https://github.com/user-attachments/assets/06df7e37-f3e3-4b9d-914f-ce5e8fa20dbc" />
-
-| **v49** | [**v48 ->**](./Changelog-v48)  
+| **v50** | [**v49 ->**](./Changelog-v49)  
 
 | [< 更新を終了したバージョンの不具合情報](./DeprecatedVersionBugs) | **Changelog** || [譜面ヘッダー仕様 >](./dos_header) |
