@@ -30,7 +30,9 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
-## v50.0.0 ([2026-08-25](https://github.com/cwtickle/danoniplus/releases/tag/v50.0.0))[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v50.0.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.0.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v50.0.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v50.0.0...master#files_bucket)
+## v50.0.0 ([2026-08-25](https://github.com/cwtickle/danoniplus/releases/tag/v50.0.0))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v50.0.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.0.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v50.0.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v50.0.0...master#files_bucket)
 
 - ⭐ 特定のカスタムキー(系統)への切替時に、関連設定を自動的に入れ替え・復元する仕組み(registerKeyFamily/resolveKeyFamily)を追加 ( PR [#2203](https://github.com/cwtickle/danoniplus/pull/2203) )
 
