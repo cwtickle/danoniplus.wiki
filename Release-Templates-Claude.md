@@ -99,7 +99,7 @@ Load this file when actually drafting a Release Notes entry.
 
 これらから以下を導出する:
 - 今回リリースのメジャー番号が「現在の最新メジャー」と一致する → **最新メジャー扱い**
-  - ヘッダーは動的Releaseバッジ＋`archive.zip`リンク、commits-sinceは`master`基準、アンカーは`Changelog-v49`
+  - ヘッダーは動的Releaseバッジ＋`archive.zip`リンク、commits-sinceは`master`基準、アンカーは`Changelog-latest`
 - 一致しない(今回のメジャーが現在の最新メジャーより古い) → **過去メジャー(support/vXX)扱い**
   - ヘッダーは静的`support-vXX`バッジ＋`archive.zip`リンク、commits-sinceは`support/vXX`基準、アンカーは`Changelog-vXX`
   - このパターンでのみ、Related Releasesが登場しうる(後述)
@@ -234,7 +234,7 @@ Files changedは「メイン枠(今回のメジャーに入ってから更新実
 - {前メジャー}: 自メジャーから1引いた数(例: v48なら v47)
 - {リリース日}: YYYY-MM-DD形式
 - {TARGET_BRANCH}: 最新メジャー扱いなら `master`、過去メジャー扱いなら `support/{自メジャー}`
-- {WIKI_PAGE}: 最新メジャー扱いなら `Changelog-v49`、過去メジャー扱いなら `Changelog-{自メジャー}`
+- {WIKI_PAGE}: 最新メジャー扱いなら `Changelog-latest`、過去メジャー扱いなら `Changelog-{自メジャー}`
 
 ---
 
@@ -326,9 +326,9 @@ Files changedは「メイン枠(今回のメジャーに入ってから更新実
 # 14. 出力テンプレート(最新メジャー扱いの場合)
 
 ```markdown
-Changelog: [**English**](https://github.com/cwtickle/danoniplus-docs/wiki/Changelog-v49) | [**Japanese**](https://github.com/cwtickle/danoniplus/wiki/Changelog-v49)
+Changelog: [**English**](https://github.com/cwtickle/danoniplus-docs/wiki/Changelog-latest) | [**Japanese**](https://github.com/cwtickle/danoniplus/wiki/Changelog-latest)
 
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/{今回バージョン}/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/{今回バージョン}/archive.zip)  [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/{今回バージョン}/master?style=social)](https://github.com/cwtickle/danoniplus/wiki/Changelog-v49#{アンカー})
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/{今回バージョン}/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/{今回バージョン}/archive.zip)  [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/{今回バージョン}/master?style=social)](https://github.com/cwtickle/danoniplus/wiki/Changelog-latest#{アンカー})
 
 ▼ 更新用ファイルは下記 Files changed より
 ▼ [本体更新方法](https://github.com/cwtickle/danoniplus/wiki/HowToUpdate) / [サポートバージョン](https://github.com/cwtickle/danoniplus/security/policy) / [ソース構成](https://github.com/cwtickle/danoniplus/wiki/AboutSource) / [譜面の作成概要](https://github.com/cwtickle/danoniplus/wiki/HowtoMake)
@@ -417,7 +417,7 @@ yet in this conversation, since it isn't something this skill can retain on its 
 - **リリース日**: バッジリンク内の `#vXXXX-YYYY-MM-DD` 形式、または該当記述から抽出
 - **TARGET_BRANCH・最新版フラグの判定**:
   - Release Notes冒頭のChangelogリンク先URL末尾を確認
-  - 末尾が `Changelog-v49` ➔ 最新版リリース。`{TARGET_BRANCH}` = `master`
+  - 末尾が `Changelog-latest` ➔ 最新版リリース。`{TARGET_BRANCH}` = `master`
   - 末尾が `Changelog-vXX` ➔ 過去バージョンへの追記リリース。`{TARGET_BRANCH}` = `support/vXX`
   - どちらの場合も、Related Releasesの出力有無はルール4に従う（TARGET_BRANCHの種類そのものでは判定しない）
 
@@ -430,7 +430,7 @@ yet in this conversation, since it isn't something this skill can retain on its 
 ## 3. 不具合修正（Bug Fixes）の重要度・原因バージョン
 - `## 🐞 Bug Fixes` セクションがある場合、各項目について**「重要度（A/B/C）」と「原因バージョン（例: v48.5.0）」をユーザーに確認する**（絵文字は使わず、`🐞`のみで表現）
 - 原因バージョンが判明したら、以下のRawファイルURLからテキストを取得し、`## {原因バージョン} ([YYYY-MM-DD]` の行を検索して日付を抽出する:
-  - 最新メジャー属: `https://raw.githubusercontent.com/wiki/cwtickle/danoniplus/Changelog-v49.md`
+  - 最新メジャー属: `https://raw.githubusercontent.com/wiki/cwtickle/danoniplus/Changelog-latest.md`
   - 過去メジャー属（vXX）: `https://raw.githubusercontent.com/wiki/cwtickle/danoniplus/Changelog-vXX.md`
 - 出力フォーマット:
   `- 🐞 **{A/B/C})** {修正内容} ( PR [#XXXX](URL) ) <- :boom: [**{原因バージョン}**](./Changelog-vXX#v{ドットなし原因バージョン}-{日付})`
@@ -442,10 +442,10 @@ yet in this conversation, since it isn't something this skill can retain on its 
 ## 4. 関連リリース（Related Releases）
 - 元のRelease Notesに `## 🎣 Related Releases` セクションが**存在する場合のみ**適用する
 - [訂正: 以下の1行は古い記述。実際は公開バージョンが最新（latest-major）でも、Bug Fixesがあれば付与する。SKILL.mdの「Related Releases — confirmed rule」参照] ~~適用条件: 今回公開するバージョンが「後から上位バージョンがリリースされたことで関連バージョンとして参照される」過去バージョンである場合のみ付与する。公開バージョンが最上位（最新）の場合は付けない~~
-- 複数バージョンが記載されている場合、その中から最も新しいバージョン（例: v49.1.1）を特定し、`https://raw.githubusercontent.com/wiki/cwtickle/danoniplus/Changelog-v49.md` から `## {特定した最新バージョン} ([YYYY-MM-DD]` の行を検索して日付を取得する
+- 複数バージョンが記載されている場合、その中から最も新しいバージョン（例: v49.1.1）を特定し、`https://raw.githubusercontent.com/wiki/cwtickle/danoniplus/Changelog-latest.md` から `## {特定した最新バージョン} ([YYYY-MM-DD]` の行を検索して日付を取得する
 - 出力位置: Download行の直後
-  - GitHub版: `> / 🎣 [**{最新バージョン}**](./Changelog-v49#v{ドットなし}-{日付})`
-  - GitLab版: `> / 🎣 [**{最新バージョン}**](./Changelog-v49#v{ドットなし}-{日付})`（この行のみ `>` を付ける。下記ルール9参照）
+  - GitHub版: `> / 🎣 [**{最新バージョン}**](./Changelog-latest#v{ドットなし}-{日付})`
+  - GitLab版: `> / 🎣 [**{最新バージョン}**](./Changelog-latest#v{ドットなし}-{日付})`（この行のみ `>` を付ける。下記ルール9参照）
 
 ## 5. 貢献者（Contributors）
 - 元のRelease Notesに `## ❤️ Contributors` セクションがある場合のみ出力
@@ -457,7 +457,7 @@ yet in this conversation, since it isn't something this skill can retain on its 
 - **`<summary>`の動的置換**: `{PREV_MAJOR}` を用いて `<summary>Changed file list before {PREV_MAJOR}</summary>` に置換
 - **Last Updated列の置換ルール**:
   - 今回の最新バージョンと一致する行 ➔ リンクなし、太字のみ（例: `**v49.2.0**`）
-  - 一致しない行（過去バージョンのまま）➔ そのバージョンのRawデータ（`Changelog-v49.md` または該当 `Changelog-vXX.md`）から `## {バージョン} ([YYYY-MM-DD]` を検索し、日付を抽出してアンカーリンク化する（例: `[v48.0.0](./Changelog-v49#v4800-2026-05-17)`）
+  - 一致しない行（過去バージョンのまま）➔ そのバージョンのRawデータ（`Changelog-latest.md` または該当 `Changelog-vXX.md`）から `## {バージョン} ([YYYY-MM-DD]` を検索し、日付を抽出してアンカーリンク化する（例: `[v48.0.0](./Changelog-latest#v4800-2026-05-17)`）
   - **📥列（ダウンロード直リンク）はリリースノートの記載をそのまま転記する**（URLを生成し直さない）
 - **フォーマット**: 見出しは `## 🔃 Files changed ({CURRENT_MAJOR})`、列ヘッダーは `| Directory | FileName | | Last Updated |`、アイコンは `[📥]`、URLドメインは `dl-danoniplus.qu7-52m.workers.dev`
 
@@ -509,7 +509,7 @@ yet in this conversation, since it isn't something this skill can retain on its 
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/{前バージョン}...{最新バージョン}#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v={最新バージョン})
 > / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/{最新バージョン}/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/{最新バージョン}/archive.tar.gz) ){ルール8の絵文字リンク}{該当する場合、<br>:heart: Contributors}
 {過去バージョンかつ該当する場合のみ}
-> / 🎣 [**{関連最新バージョン}**](./Changelog-v49#{アンカー})
+> / 🎣 [**{関連最新バージョン}**](./Changelog-latest#{アンカー})
 
 ---
 ### 2. GitHub版 - 英語
@@ -526,7 +526,7 @@ yet in this conversation, since it isn't something this skill can retain on its 
 / :arrow_up_down: [**Diffs**](https://gitlab.com/cwtickle/danonicw/-/compare/{前バージョン}...{最新バージョン})
 / ▶️ [**Preview**](https://danonicw.skr.jp/?v={最新バージョン}) ( [Mirror](https://tickle.cloudfree.jp/?v={最新バージョン}) ) / :inbox_tray: **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danonicw/{最新バージョン}/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danonicw/{最新バージョン}/archive.tar.gz) / [tar.bz2](https://dl-danoniplus.qu7-52m.workers.dev/danonicw/{最新バージョン}/archive.tar.bz2) / [tar](https://dl-danoniplus.qu7-52m.workers.dev/danonicw/{最新バージョン}/archive.tar) ){ルール8の絵文字リンク}{該当する場合、<br>:heart: Contributors}
 {過去バージョンかつ該当する場合のみ}
-> / 🎣 [**{関連最新バージョン}**](./Changelog-v49#{アンカー})
+> / 🎣 [**{関連最新バージョン}**](./Changelog-latest#{アンカー})
 
 ---
 ### 4. GitLab版 - 英語
