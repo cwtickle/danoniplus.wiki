@@ -8,7 +8,19 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
-## ⭐ v49 ([Changelog](./Changelog-latest))
+## ⭐ v50 ([Changelog](./Changelog-latest))
+
+- 特定のカスタムキー(系統)への切替時に、関連設定を自動的に入れ替え・復元する仕組み(registerKeyFamily/resolveKeyFamily)を追加
+
+### 💡 Feature Updates
+
+- [**v50.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v49.0.0)
+
+### 📔 Documentation
+
+- [アップグレードガイド](./MigrationGuide)
+
+## ⭐ v49 ([Changelog](./Changelog-v49))
 
 - キーコンフィグ画面にキー割り当てを無効にするモードを追加
 - 8key（Pattern: 2）のEnterキーをTabキーに変更
