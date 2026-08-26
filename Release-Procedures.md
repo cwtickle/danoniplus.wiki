@@ -75,6 +75,8 @@
 
 ### 4. リリースノートの作成
 #### 4-1. 現行バージョンの場合
+⇒ **現在はClaudeによるリリースノートのドラフト作成を行っているため、ベースはドラフトをそのまま使用。**
+
 - リリースノートを1から作るのは手間のため、前回のリリースノートを編集してコピーする。
 <img src="https://user-images.githubusercontent.com/44026291/222430618-8f763030-ae2e-46c8-bf4f-69dd85d31a8c.png" width="60%">
 
@@ -122,6 +124,8 @@ Changelog-v29#v2941-2023-01-28
 「danoni_setting-template.js」に名前を変更してアップロードする。
 
 #### 4-2. 過去バージョン（サポートバージョン）の場合
+⇒ **現在はClaudeによるリリースノートのドラフト作成を行っているため、ベースはドラフトをそのまま使用。**
+
 - 基本的な流れは 4-1.と同じだが、参照するリリースノートは過去バージョンのものを使用すること。
 - リンク形式や仕様が他と異なっているため。
 
@@ -149,6 +153,8 @@ v29の場合、`support/v29`が比較対象となる。
 ```
 
 ### 5. Changelogの作成
+⇒ **現在はClaudeによるChangelogドラフト作成を行っているため、対応は各ページの追記のみ実施。**
+
 - リリースノートのうち、「File changed」「New Features」「Improvements」「Bug Fixes」と  
 コード一覧、前回バージョンとのDiff、ダウンロードリンクを含んだ情報をChangelogに反映する。
 <img src="https://user-images.githubusercontent.com/44026291/222436294-c00f581b-d616-408b-8638-21e416bf6dd1.png" width="70%">
@@ -196,6 +202,8 @@ https://github.com/cwtickle/danoniplus-docs/issues/1
 <img src="https://user-images.githubusercontent.com/44026291/226215973-ce8210b1-1ed4-4cb2-9738-89b71735d5ba.png" width="70%">
 
 ### 11. リリースノート(現行バージョン)のリンク先修正
+⇒ **現在はGitHub Actionの「Migrate Release Notes to Support Branch」により一括対応が可能。**
+
 - リリースノート(現行バージョン)にはmasterブランチとの比較用にリンクが張られているが、メジャーバージョンが上がると過去バージョンになるため、比較対象がsupportブランチに変わる。
 - Chrome拡張: [Find & Replace for Text Editing](https://chromewebstore.google.com/detail/find-replace-for-text-edi/mogefjlnnldblkakpbakdaffphhjfjba) を使って`master`を`support/v30`(ver30の場合)へ一斉置換する。
 - 同じく、Changelogのリンクも変わるため`latest`を`v30`(ver30の場合)に置換する。
@@ -204,6 +212,8 @@ https://github.com/cwtickle/danoniplus-docs/issues/1
 <img src="https://user-images.githubusercontent.com/44026291/226216379-ec45661c-c2d4-40d9-834b-7300803f94d7.png" width="70%">
 
 ### 12. Changelog-latest のデータ移動
+⇒ **現在はGitHub Actionの「Migrate Wiki Changelog Links to Support Branch」により一括対応が可能。**
+
 - 最新のChangelogが古くなるため、(ver30の場合)`Changelog-v30`を作成し`Changelog-latest`から引っ越しを行う。
 - Chrome拡張: [Find & Replace for Text Editing](https://chromewebstore.google.com/detail/find-replace-for-text-edi/mogefjlnnldblkakpbakdaffphhjfjba) を使って`master`を`support/v30`(ver30の場合)へ一斉置換する。
 - 同じく、Changelogのリンクも変わるため`latest`を`v30`(ver30の場合)に置換する。
@@ -211,6 +221,8 @@ https://github.com/cwtickle/danoniplus-docs/issues/1
 <img src="https://user-images.githubusercontent.com/44026291/226216817-76b7d33d-2ec6-4a56-afcc-b3f24f30ad6d.png" width="100%">
 
 ### 13. Changelog-latest関連のリンク変更
+⇒ **現在はGitHub Actionの「Migrate Wiki Changelog Links to Support Branch」により一括対応が可能。**
+
 - `Changelog-latest`から`Changelog-v30`にリンク変更したため、他のwikiの**全ページ**に対してリンク置換を行う。
 - なお、1つ1つに対してリンク変更するのは非常に手間のため、あらかじめwikiを`git clone`し、「Visual Studio Code」の「検索」から複数ファイルをまとめて置換する。
 
@@ -279,6 +291,7 @@ https://github.com/cwtickle/danoniplus-docs/issues/1
 
 ## その他
 ### 17. GitLab Wikiへの転記
+⇒ **現在はClaudeによるChangelogドラフト作成を行っているため、対応は各ページの追記のみ実施。**
 
 - GitHub Wikiのバックアップ先として、GitLab Wikiが使えるようにしている。  
 上記でWikiを修正した対象に対して、GitLab Wikiにも反映する。
@@ -319,6 +332,8 @@ GitLabで同じパスは利用できない（ミラーとしての利用のた�
 - このため、GitLab用のページを専用に用意している。
 
 ### 18. npmへの登録
+⇒ **現在はGitHub Actionによる自動反映に変わったため、対応不要。**
+
 - 本リポジトリは、リリースごとにnpmへの登録を行っている。
 - ルートパスに移動した後、以下のコマンドにて登録処理を実行している。
 - 手順1.にて変更したpackage.jsonに設定されているバージョン名が使われる。
