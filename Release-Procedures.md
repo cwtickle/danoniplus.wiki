@@ -352,6 +352,6 @@ npm publish --access=public --tag=legacy
 ### 19. プレビューサイトへの登録
 - プレビューサイトへのデータ反映のため、上で作成したリリースからモジュールをzip形式で取得。
 - WinSCPを使ってzipをWeb上で解凍し、`/v(メジャーバージョン名)/_preview/`配下に解凍したフォルダを配置すると表示される。  
-※danonicw-v(バージョン名) のフォルダで配置する必要がある。
+※danonicw-v(バージョン名) もしくはdanoniplus-v(バージョン名) のフォルダで配置する必要がある。
 
 | [< ライフサイクルポリシー](./LifecyclePolicy) | **リリースまでの流れ** || [Ruffleの使い方 >](./Ruffle) |
