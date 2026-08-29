@@ -11,13 +11,17 @@
 ## ⭐ v50 ([Changelog](./Changelog-latest))
 
 - 特定のカスタムキー(系統)への切替時に、関連設定を自動的に入れ替え・復元する仕組み(registerKeyFamily/resolveKeyFamily)を追加
+- タブがバックグラウンド中にプレイ中の音源とオブジェの一時停止に対応
+- Pauseキー(変更可)による一時停止に対応
 
 ### 💡 Feature Updates
 
-- [**v50.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v49.0.0)
+- [**v50.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v50.1.0) / [**v50.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v50.0.0)
 
 ### 📔 Documentation
 
+- [ゲーム内で使用できるショートカット](./Shortcut)
+- [キー数仕様](./keys)
 - [アップグレードガイド](./MigrationGuide)
 
 ## ⭐ v49 ([Changelog](./Changelog-v49))
