@@ -22,6 +22,7 @@
 
 - [ゲーム内で使用できるショートカット](./Shortcut)
 - [キー数仕様](./keys)
+- 譜面ヘッダー仕様 ( [keyPause](./dos-h0039-keyRetry) )
 - [アップグレードガイド](./MigrationGuide)
 
 ## ⭐ v49 ([Changelog](./Changelog-v49))
