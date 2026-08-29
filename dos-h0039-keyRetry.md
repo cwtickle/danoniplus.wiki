@@ -42,4 +42,4 @@
 |[v31.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.4.0)|・[KeyboardEvent.code](https://developer.mozilla.org/ja/docs/Web/API/KeyboardEvent/code)及び略記での指定に対応|
 |[v5.10.0](https://github.com/cwtickle/danoniplus/releases/tag/v5.10.0)|・初回実装 (keyRetry)|
 
-| [<- finishView](dos-h0023-finishView) | **keyRetry** | [keyTitleBack ->](dos-h0040-keyTitleBack) |
+| [<- finishView](dos-h0023-finishView) | **keyRetry / keyPause** | [keyTitleBack ->](dos-h0040-keyTitleBack) |
