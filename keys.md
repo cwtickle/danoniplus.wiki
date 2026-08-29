@@ -38,6 +38,7 @@ pos<b>11</b>_<b>0</b>
 |flatModeX_Y|フラットモード|`true`にするとステップゾーンを常時Flat化します。<br>デフォルトは`false`(Flat化しない)。|
 |keyRetryX_Y|リトライキー|プレイ中ショートカットで、リトライが行えるキーのキーコードを指定。<br>デフォルトは8(BackSpace)。|
 |keyTitleBackX_Y|タイトルバックキー|プレイ中ショートカットで、タイトルバックが行えるキーのキーコードを指定。<br>デフォルトは46(Delete)。|
+|keyPauseX_Y|一時停止／再開キー|プレイ中ショートカットでポーズが行えるキーのキーコードを指定。<br>デフォルトは19(Pause)。|
 |layerGroupX_Y|階層グループ|レーン別に割り当てる階層番号を指定。デフォルトは0。<br>階層は通常スクロールとリバーススクロールの2層あるが、2層分を1セットとして数える。|
 |layerTransX_Y|階層別のCSS Transition設定|階層別のCSS Transitionを指定。デフォルトは空。<br>**階層グループではなく、通常スクロールとリバーススクロールの2層分個々**で指定する（階層グループが3層あれば、6層分指定するということ）。|
 
@@ -197,6 +198,7 @@ pos<b>11</b>_<b>0</b>
 |transKeyX|transKey6=$6i|
 |keyRetryX|keyRetry6=9|
 |keyTitleBackX|keyTitleBack6=46|
+|keyPauseX|keyPause6=AltLeft|
 
 ### 使用例（トランスキー）
 - ここでは見やすくなるように改行区切りを使っています。改行区切りは`$`区切りの代わりとして使えます。
@@ -408,6 +410,7 @@ W,E,D3/D4,R,Space,U,I,D8/D9,O,S,D,F,V,B,N,J,K,L|
 
 |Version|変更内容|
 |----|----|
+|[v50.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.1.0)|・ポーズ用ショートカットキー設定(keyPauseX)を追加|
 |[v48.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v48.5.0)|・keyHelpX, keyHelpJaX, keyHelpEnXを追加|
 |[v45.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.3.0)|・initManualXについてmovLockXを指定する前提条件を削除|
 |[v45.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.2.0)|・movLockX, initManualXを追加|
