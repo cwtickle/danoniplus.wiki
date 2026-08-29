@@ -21,6 +21,7 @@
 ### 📔 Documentation
 
 - [ゲーム内で使用できるショートカット](./Shortcut)
+- [ID一覧](./IdReferenceIndex))
 - [キー数仕様](./keys)
 - 譜面ヘッダー仕様 ( [keyPause](./dos-h0039-keyRetry) )
 - [アップグレードガイド](./MigrationGuide)
