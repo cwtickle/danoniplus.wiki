@@ -3,7 +3,7 @@
 | [< 実行時エラー一覧](./ErrorList) || **ID一覧** | [オブジェクト一覧 >](./ObjectReferenceIndex) |
 
 # IDリファレンス
-- Base Version: [**v49.5.0**](./Changelog-v49#4950-2026-08-13)  
+- Base Version: [**v50.1.0**](./Changelog-latest#5010-2026-08-29)  
 
 ## タイトル画面（通常モード）
 <img src="./wiki/id01_title.png" width="100%">
@@ -488,6 +488,8 @@
       - lblRetrySc
       - lblTitleBack
       - lblTitleBackSc
+      - lblPause
+      - lblPauseSc
 
 \*A : 設定無効化時に表示  
 \*B : 設定有効化時に表示
@@ -602,6 +604,7 @@
 - scMsg - ショートカットキーの説明エリア
 - scTitleBack - タイトルバックのショートカットキー変更ボタン
 - scRetry - リトライのショートカットキー変更ボタン
+- scPause - ポーズのショートカットキー変更ボタン
 - kcMsg - 別キーモードの説明エリア
 - lblcolorType [[lbl.ColorType](obj-v0015-g_lblNameObj#キーコンフィグ画面)]
 - lnkColorType
@@ -709,6 +712,8 @@
   - lblRetrySc ※
   - lblTitleBack ※
   - lblTitleBackSc ※
+  - lblPause ※
+  - lblPauseSc ※
   - charaJ - 判定キャラクタ（矢印）
   - comboJ - コンボ数（矢印）
   - diffJ - Fast/Slow表示エリア（矢印）
@@ -721,6 +726,7 @@
   - maskSprite*N*
 - lblFrame - 現在のフレーム数
 - lblReady - Ready表示
+- lblPauseMark - Pause表示
 
 ※プレイ時ショートカットキーが既定と異なる場合のみ表示
 
