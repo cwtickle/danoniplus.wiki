@@ -6,29 +6,40 @@
 [^ Back to Update Info](./UpdateInfo#-v49-changelog)
 
 | **v50** | [**v49 ->**](./Changelog-v49)  
-(**🔖 [1 Release](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av50)** )
+(**🔖 [2 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av50)** )
 
 ## 🔃 Files changed (v50)
 
-| Directory | FileName            |                                                                                            | Last Updated |
-| --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.0.0/danoni_main.js) | **v50.0.0** |
-| /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.0.0/danoni_constants.js) | **v50.0.0** |
+| Directory | FileName |  | Last Updated |
+| :--- | :--- | :--- | :--- |
+| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.1.0/danoni_main.js) | **v50.1.0** |
+| /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.1.0/danoni_constants.js) | **v50.1.0** |
+| /css | danoni_main.css | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.1.0/danoni_main.css) | **v50.1.0** |
 
 <details>
 <summary>Changed file list before v49</summary>
 
-| Directory | FileName                                                                                                                                               |                                                                                              | Last Updated                                   |
-| --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------- | ---------------------------------------------- |
-| /js/lib   | danoni_localbinary.js                                                                                                                                  | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v15.1.0/danoni_localbinary.js) | [v15.1.0](./Changelog-v15#v1510-2020-05-21)    |
-| /css      | danoni_main.css     | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.0.0/danoni_main.css)       | [v48.0.0](./Changelog-latest#v4800-2026-05-17) |
-| /skin     | danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css   | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.0.0/skin_css.zip)          | [v48.0.0](./Changelog-latest#v4800-2026-05-17) |
-| /img      | aaShadow.svg<br>arrow.svg<br>arrowShadow.svg<br>borderline.svg<br>c.svg<br>cursor.svg<br>giko.svg<br>iyo.svg<br>monar.svg<br>morara.svg<br>onigiri.svg | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v15.1.0/img.zip)               | [v15.1.0](./Changelog-v15#v1510-2020-05-21)    |
+| Directory | FileName |  | Last Updated |
+| :--- | :--- | :--- | :--- |
+| /js/lib | danoni_localbinary.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v15.1.0/danoni_localbinary.js) | [v15.1.0](./Changelog-v15#v1510-2020-05-21) |
+| /skin | danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.0.0/skin_css.zip) | [v48.0.0](./Changelog-v48#v4800-2026-05-17) |
+| /img | aaShadow.svg<br>arrow.svg<br>arrowShadow.svg<br>borderline.svg<br>c.svg<br>cursor.svg<br>giko.svg<br>iyo.svg<br>monar.svg<br>morara.svg<br>onigiri.svg | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v15.1.0/img.zip) | [v15.1.0](./Changelog-v15#v1510-2020-05-21) |
 
 </details>
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v50.1.0 ([2026-08-29](https://github.com/cwtickle/danoniplus/releases/tag/v50.1.0))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v50.1.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.1.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v50.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v50.1.0...master#files_bucket)
+
+- ⭐ タブがバックグラウンド中にプレイ中の音源とオブジェの一時停止に対応 ( PR [#2205](https://github.com/cwtickle/danoniplus/pull/2205) )
+- ⭐ Pauseキー(変更可)による一時停止に対応 ( PR [#2205](https://github.com/cwtickle/danoniplus/pull/2205) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v50.1.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v50.0.0...v50.1.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v50.1.0)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.1.0/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.1.0/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v50.1.0/js/danoni_main.js) [🔵](https://github.com/cwtickle/danoniplus/blob/v50.1.0/js/lib/danoni_constants.js) [🔴](https://github.com/cwtickle/danoniplus/blob/v50.1.0/css/danoni_main.css)
 
 ## v50.0.0 ([2026-08-25](https://github.com/cwtickle/danoniplus/releases/tag/v50.0.0))
 
