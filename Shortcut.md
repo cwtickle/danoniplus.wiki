@@ -277,6 +277,7 @@
 |----|----|
 |<kbd>Delete</kbd>|タイトルバック(MacOS/iPadでは<kbd>Shift</kbd>+<kbd>Delete</kbd>)<br>Return to title (<kbd>Shift</kbd>+<kbd>Delete</kbd> in MacOS, iPad)|
 |<kbd>Backspace</kbd>|リトライ(MacOS/iPadでは<kbd>Delete</kbd>)<br>Play again (<kbd>Delete</kbd> in MacOS, iPad)|
+|<kbd>Pause</kbd>|一時停止／再開<br>Pause and Resume|
 |<kbd>PageUp</kbd>|Hidden+, Sudden+時、レーンカバーを奥側へ移動<br>When "Hidden+" or "Sudden+" is selected, the lane cover is moved to the far side.|
 |<kbd>PageDown</kbd>|Hidden+, Sudden+時、レーンカバーを手前側へ移動<br>When "Hidden+" or "Sudden+" is selected, the lane cover is moved to the front side.|
 |<kbd>Shift</kbd>+<kbd>PageUp</kbd>/<kbd>PageDown</kbd>|Hidden+, Sudden+時、レーンカバーの境界線を切り替え（移動量は<kbd>PageUp</kbd>/<kbd>PageDown</kbd>と同じ）<br>Toggle lane cover boundaries when Hidden+, Sudden+. (Direction of movement is the same as PageUp/PageDown)|
@@ -315,6 +316,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v50.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.1.0)|・プレイ画面において一時停止／再開のショートカットキーを追加|
 |[v48.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v48.5.0)|・設定画面のDifficultyで指定された多鍵のリンク表示用のショートカットキーを追加|
 |[v48.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v48.4.0)|・Display画面のプレビュー表示でHitPositionの値を変更するショートカットキーを追加|
 |[v48.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v48.3.0)|・Display画面のプレビュー表示で判定キャラクタ、ショートカット表示位置をリセットするショートカットキーを追加|
