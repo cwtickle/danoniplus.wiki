@@ -2,7 +2,7 @@
 
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [プレイ時の初期設定](dos_header#-プレイ時の初期設定) &gt; [画面表示・キーコントロール](dos_header#画面表示キーコントロール)
 
-| [<- readyHtml](dos-h0080-readyHtml) | **finishView** | [keyRetry ->](dos-h0039-keyRetry) |
+| [<- readyHtml](dos-h0080-readyHtml) | **finishView** | [keyRetry / keyPause ->](dos-h0039-keyRetry) |
 
 ## finishView
 - フルコンボ演出の有無設定
@@ -31,4 +31,4 @@
 |----|----|
 |[v1.15.0](https://github.com/cwtickle/danoniplus/releases/tag/v1.15.0)|・初回実装|
 
-| [<- readyHtml](dos-h0080-readyHtml) | **finishView** | [keyRetry ->](dos-h0039-keyRetry) |
+| [<- readyHtml](dos-h0080-readyHtml) | **finishView** | [keyRetry / keyPause ->](dos-h0039-keyRetry) |
