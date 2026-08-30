@@ -36,9 +36,6 @@
 
 ### 詳細比較
 
-
-### 詳細比較
-
 | 項目 | AudioPlayerクラス | 標準Audioインスタンス |
 | --- | --- | --- |
 | **内部実装** | Web Audio APIのAudioContext/AudioBufferSourceNodeをラップした独自クラス | ブラウザ標準のHTMLAudioElement |
