@@ -727,6 +727,7 @@
 - lblFrame - 現在のフレーム数
 - lblReady - Ready表示
 - lblPauseMark - Pause表示
+- lblResumeCountdown
 
 ※プレイ時ショートカットキーが既定と異なる場合のみ表示
 
