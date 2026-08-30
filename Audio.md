@@ -36,18 +36,21 @@
 
 ### 詳細比較
 
-||Web Audio API|HTML Audio|
--- | -- | --
-内部実装 | Web Audio APIのAudioContext/AudioBufferSourceNodeをラップした独自クラス | ブラウザ標準のHTMLAudioElement
-使用対象 | エンコード済み音源（.js/.txt、base64） | 通常の音源ファイル（url指定・非エンコード）
-音源読み込み | init(_arrayBuffer)でdecodeAudioDataを呼びバッファをデコード | .srcにURLをセットしloadedmetadataイベントを待つ
-再生開始 | play(_adjustmentTime)：AudioContext.currentTimeにg_scheduleLead＋調整値を加えてスケジューリング | .play()（標準API、即時）
-停止 | pause()はAudioBufferSourceNode.stop(0)、close()でノード自体を破棄 | .pause()＋removeAttribute('src')/.load()でリセット
-シーク（currentTime） | set currentTimeは実際には_fadeinPositionを更新するのみで、反映にはpause()→play()の再起動が必要 | ネイティブプロパティとして直接シーク可能（timeupdateイベントも発火）
-経過時間取得 | elapsedTimeゲッター：AudioContext.currentTimeと_scheduledTimeの差分から算出（playbackRate・g_scheduleLead・フェードイン位置を加味） | .currentTime（ブラウザ管理）
-ループ終了・区間監視 | timeupdateイベントが発火しないため、elapsedTimeをpoll関数でポーリング監視（repeatBGM） | timeupdateイベントでcurrentTime >= musicEndを判定
-ミュート | _gain.gain.valueを0/保存値に切り替える独自実装（_savedVolumeで音量を保持） | ネイティブ.mutedプロパティ
-その他インターフェース互換 | addEventListener/removeEventListener/load/dispatchEventなどを空実装または独自実装で提供し、Audioと同様のインターフェースを模倣 | ネイティブ実装
+
+### 詳細比較
+
+| 項目 | AudioPlayerクラス | 標準Audioインスタンス |
+| --- | --- | --- |
+| **内部実装** | Web Audio APIのAudioContext/AudioBufferSourceNodeをラップした独自クラス | ブラウザ標準のHTMLAudioElement |
+| **使用対象** | エンコード済み音源（.js/.txt、base64） | 通常の音源ファイル（url指定・非エンコード） |
+| **音源読み込み** | `init(_arrayBuffer)`でdecodeAudioDataを呼びバッファをデコード | `.src`にURLをセットしloadedmetadataイベントを待つ |
+| **再生開始** | `play(_adjustmentTime)`：AudioContext.currentTimeにg_scheduleLead＋調整値を加えてスケジューリング | `.play()`（標準API、即時） |
+| **停止** | `pause()`はAudioBufferSourceNode.stop(0)、`close()`でノード自体を破棄 | `.pause()`＋removeAttribute('src')/.load()でリセット |
+| **シーク（currentTime）** | set currentTimeは実際には`_fadeinPosition`を更新するのみで、反映には`pause()`→`play()`の再起動が必要 | ネイティブプロパティとして直接シーク可能（timeupdateイベントも発火） |
+| **経過時間取得** | `elapsedTime`ゲッター：AudioContext.currentTimeと`_scheduledTime`の差分から算出（playbackRate・g_scheduleLead・フェードイン位置を加味） | `.currentTime`（ブラウザ管理） |
+| **ループ終了・区間監視** | timeupdateイベントが発火しないため、elapsedTimeをpoll関数でポーリング監視（repeatBGM） | timeupdateイベントでcurrentTime >= musicEndを判定 |
+| **ミュート** | `_gain.gain.value`を0/保存値に切り替える独自実装（`_savedVolume`で音量を保持） | ネイティブ`.muted`プロパティ |
+| **その他インターフェース互換** | addEventListener/removeEventListener/load/dispatchEventなどを空実装または独自実装で提供し、Audioと同様のインターフェースを模倣 | ネイティブ実装 |
 
 ## iOSにおける開始方法の違い
 - iOSの場合、ユーザ操作無しに楽曲を自動再生することができません。  
