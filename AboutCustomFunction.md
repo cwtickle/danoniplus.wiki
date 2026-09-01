@@ -60,6 +60,7 @@ ver25.3.0より導入され、既存の関数もここで定義される形式�
 |judg_uwan|判定時（ウワァン）|customJudgeUwan|_difFrame, _j|
 |judg_kita|判定時（キター）|customJudgeKita|_difFrame, _j|
 |judg_iknai|判定時（イクナイ）|customJudgeIknai|_difFrame, _j|
+|judg_excessive|判定時（空押し/Excessive）|-|_difFrame, _j|
 |judg_frzHit|通常フリーズアローヒット時|-|_difFrame, _j|
 |judg_dummyFrzHit|ダミーフリーズアローヒット時|-|_difFrame, _j|
 |mainEnterFrame|プレイ画面（フレーム毎）|customMainEnterFrame||
@@ -132,6 +133,7 @@ ver25.3.0より導入され、既存の関数もここで定義される形式�
 
 |Version|変更内容|
 |----|----|
+|[v50.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.2.0)|・Excessive判定のカスタム関数を追加<br>　(g_customJsObj.judg_excessive)|
 |[v48.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v48.2.0)|・Display設定のプレビューでの割込み処理を追加<br>　(g_customJsObj.displayPreview)|
 |[v48.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v48.0.0)|・判定系カスタム関数にレーン番号を追加|
 |[v45.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.0)|・設定サマリー表示の割込み処理を追加<br>　(g_customJsObj.settingSummary)|
