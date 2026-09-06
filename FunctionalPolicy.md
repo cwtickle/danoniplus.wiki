@@ -31,10 +31,6 @@
 初期設定など固定値は`danoni_constants.js`に記載する。  
 過去の記載方法からの互換関数も`danoni_constants.js`に記載する。
 
-    - `danoni_main.js`は [CodeClimate](https://codeclimate.com/github/cwtickle/danoniplus) と連動している。  
-設定系を`danoni_main.js`に書いてしまうと、CodeClimateからの指摘に引っ掛かることがある。  
-`danoni_constants.js`は CodeClimate の対象外としており、冗長化を許容している。
-
 ## コード設計方針
 
 1. 原則、新たなグローバル定数・変数は定義しないこと。  
