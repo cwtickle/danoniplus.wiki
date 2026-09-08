@@ -48,6 +48,8 @@ ver25.3.0より導入され、既存の関数もここで定義される形式�
 |loading|ロード画面|customLoadingInit||
 |progress|音源読込中の動作|customLoadingProgress|_event|
 |main|プレイ画面（初期）|customMainInit||
+|preMakeArrow|矢印生成前(g_attrObj定義後)|-|_attrs, _arrowName, _name, _arrowCnt|
+|preMakeFrzArrow|フリーズアロー生成前(g_attrObj定義後)|-|_attrs, _arrowName, _name, _arrowCnt|
 |makeArrow|矢印生成時|-|_attrs, _arrowName, _name, _arrowCnt|
 |makeFrzArrow|フリーズアロー生成時|-|_attrs, _arrowName, _name, _arrowCnt|
 |dummyArrow|ダミー矢印判定時|customJudgeDummyArrow||
@@ -64,6 +66,7 @@ ver25.3.0より導入され、既存の関数もここで定義される形式�
 |judg_frzHit|通常フリーズアローヒット時|-|_difFrame, _j|
 |judg_dummyFrzHit|ダミーフリーズアローヒット時|-|_difFrame, _j|
 |mainEnterFrame|プレイ画面（フレーム毎）|customMainEnterFrame||
+|mainBeforeFrameTimer|プレイ画面（フレーム毎） ※タイマーの直前||{arrowCnts, frzCnts. dummyArrowCnts, dummyFrzCnts}|
 |result|結果画面（初期）|customResultInit||
 |resultEnterFrame|結果画面（フレーム毎）|customResultEnterFrame||
 
@@ -95,7 +98,7 @@ ver25.3.0より導入され、既存の関数もここで定義される形式�
 |_playingWidth|プレイ画面の横幅|
 |_playingHeight|プレイ画面の高さ|
 
-### g_customJsObj.makeArrow / makeFrzArrowで使える引数
+### g_customJsObj.makeArrow / makeFrzArrow / preMakeArrow / preMakeFrzArrow で使える引数
 
 |引数名|内容|
 |----|----|
@@ -111,6 +114,12 @@ ver25.3.0より導入され、既存の関数もここで定義される形式�
 |_topNum|上部のフィルターに対応するmainSpriteの番号|
 |_bottomNum|下部のフィルターに対応するmainSpriteの番号|
 
+
+### g_customJsObj.mainBeforeFrameTimer で使える引数
+
+|引数名|内容|
+|----|----|
+|(object)|arrowCnts (number[]): 現時点のレーン別の矢印最終番号<br>frzCnts (number[]): 現時点のレーン別のフリーズアロー最終番号<br>dummyArrowCnts (number[]): 現時点のレーン別のダミー矢印最終番号<br>dummyFrzCnts (number[]): 現時点のレーン別のダミーフリーズアロー最終番号|
 
 ## g_skinJsObj
 - スキンjsで定義した関数を格納しているオブジェクトです。  
@@ -133,6 +142,7 @@ ver25.3.0より導入され、既存の関数もここで定義される形式�
 
 |Version|変更内容|
 |----|----|
+|[v50.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.3.0)|・プレイ画面においてフレーム毎の後半と矢印・フリーズアロー生成の前半にカスタム関数を追加<br>　(g_customJsObj.mainBeforeFrameTimer, g_customJsObj.preMakeArrow, g_customJsObj.preMakeFrzArrow)|
 |[v50.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.2.0)|・Excessive判定のカスタム関数を追加<br>　(g_customJsObj.judg_excessive)|
 |[v48.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v48.2.0)|・Display設定のプレビューでの割込み処理を追加<br>　(g_customJsObj.displayPreview)|
 |[v48.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v48.0.0)|・判定系カスタム関数にレーン番号を追加|
