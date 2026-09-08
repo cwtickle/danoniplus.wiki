@@ -34,7 +34,7 @@
 
 [![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v50.3.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.3.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v50.3.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v50.3.0...master#files_bucket)
 
-- ⭐ フレーム毎の後半、矢印・フリーズアロー生成の前半にカスタムフックを追加 ( PR [#2216](https://github.com/cwtickle/danoniplus/pull/2216) )
+- ⭐ プレイ画面においてフレーム毎の後半、矢印・フリーズアロー生成の前半にカスタムフックを追加 ( PR [#2216](https://github.com/cwtickle/danoniplus/pull/2216) )
 - 🛠️ setInterval/setTimeout/requestAnimationFrameについて制御用のラッパー(g_timerHandler / g_rafHandler)を導入 ( PR [#2218](https://github.com/cwtickle/danoniplus/pull/2218) )
 - 🛠️ 既存のイベントリスナーのラッパー(g_handler)について指定した要素配下の一括削除・全削除に対応 ( PR [#2218](https://github.com/cwtickle/danoniplus/pull/2218) )
 
