@@ -6,13 +6,13 @@
 [^ Back to Update Info](./UpdateInfo#-v50-changelog)
 
 | **v50** | [**v49 ->**](./Changelog-v49)  
-(**🔖 [7 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av50)** )
+(**🔖 [8 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av50)** )
 
 ## 🔃 Files changed (v50)
 
 | Directory | FileName |  | Last Updated |
 | :--- | :--- | :--- | :--- |
-| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.3.1/danoni_main.js) | **v50.3.1** |
+| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.4.0/danoni_main.js) | **v50.4.0** |
 | /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.3.0/danoni_constants.js) | [v50.3.0](./Changelog-latest#v5030-2026-09-08) |
 | /css | danoni_main.css | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.1.0/danoni_main.css) | [v50.1.0](./Changelog-latest#v5010-2026-08-29) |
 
@@ -29,6 +29,17 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v50.4.0 ([2026-09-12](https://github.com/cwtickle/danoniplus/releases/tag/v50.4.0))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v50.4.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.4.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v50.4.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v50.4.0...master#files_bucket)
+
+- ⭐ 速度変化(逆走)により個別色変化、モーションデータ、スクロール反転の生成順序が崩れた場合に対応 ( PR [#2222](https://github.com/cwtickle/danoniplus/pull/2222) )
+- 🛠️ 速度変化(逆走)により矢印の生成・到達の順序が崩れた場合の対応で、不要になった変数を整理 ( PR [#2222](https://github.com/cwtickle/danoniplus/pull/2222) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v50.4.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v50.3.1...v50.4.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v50.4.0)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.4.0/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.4.0/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v50.4.0/js/danoni_main.js)
 
 ## v50.3.1 ([2026-09-11](https://github.com/cwtickle/danoniplus/releases/tag/v50.3.1))
 
