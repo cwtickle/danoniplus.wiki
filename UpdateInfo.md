@@ -16,10 +16,11 @@
 - Excessive判定時にカスタムJSを挟めるようにカスタムフックを追加
 - プレイ画面においてフレーム毎の後半、矢印・フリーズアロー生成の前半にカスタムフックを追加
 - setInterval/setTimeout/requestAnimationFrameについて制御用のラッパー(g_timerHandler / g_rafHandler)を導入
+- 速度変化(逆走)により個別色変化、モーションデータ、スクロール反転の生成順序が崩れた場合に対応 
 
 ### 💡 Feature Updates
 
-- [v50.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.3.0) / [v50.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.2.0) / [**v50.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v50.1.0) / [**v50.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v50.0.0)
+- [v50.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.4.0) / [v50.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.3.0) / [v50.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.2.0) / [**v50.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v50.1.0) / [**v50.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v50.0.0)
 
 ### 📔 Documentation
 
