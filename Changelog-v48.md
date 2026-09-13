@@ -4,14 +4,14 @@
 [^ Back to Update Info](./UpdateInfo#-v48-changelog)
 
 [**<- v49**](./Changelog-v49) | **v48** | [**v47 ->**](./Changelog-v47)  
-(**🔖 [18 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av48)** )
+(**🔖 [19 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av48)** )
 
 ## 🔃 Files changed (v48)
 
-| Directory | FileName            |                                                                                            | Last Updated |
-| --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.5.8/danoni_main.js) | **v48.5.8** |
-| /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.5.6/danoni_constants.js) | [v48.5.6](./Changelog-v48#v4856-2026-08-01) |
+| Directory | FileName |  | Last Updated |
+| :--- | :--- | :--- | :--- |
+| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.5.9/danoni_main.js) | **v48.5.9** |
+| /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.5.9/danoni_constants.js) | **v48.5.9** |
 | /css | danoni_main.css | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.0.0/danoni_main.css) | [v48.0.0](./Changelog-v48#v4800-2026-05-17) |
 | /skin | danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.0.0/skin_css.zip) | [v48.0.0](./Changelog-v48#v4800-2026-05-17) |
 
@@ -28,6 +28,21 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v48.5.9 ([2026-09-13](https://github.com/cwtickle/danoniplus/releases/tag/v48.5.9))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v48.5.9/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.5.9/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v48.5.9/support/v48?style=social)](https://github.com/cwtickle/danoniplus/compare/v48.5.9...support/v48#files_bucket)
+
+- 🛠️ 結果画面のリザルト画像コピーが失敗する場合のガードを追加 ( PR [#2224](https://github.com/cwtickle/danoniplus/pull/2224) )
+- 🛠️ キーコンフィグ画面からの離脱時に明示的にdisposeするように変更 ( PR [#2224](https://github.com/cwtickle/danoniplus/pull/2224) )
+- 🐞 **C)** カラーピッカーの作成処理で入力値のsetColorが10を超えた場合にエラーが出る可能性があった問題を修正 ( PR [#2224](https://github.com/cwtickle/danoniplus/pull/2224) ) <- :boom: [**v36.3.0**](./Changelog-v36#v3630-2024-05-08)
+- 🐞 **C)** makeInfoWindowに引数が無いことにより、無音時のメッセージ位置が想定と異なる問題を修正 ( PR [#2224](https://github.com/cwtickle/danoniplus/pull/2224), [#2225](https://github.com/cwtickle/danoniplus/pull/2225) ) <- :boom: [**v33.4.0**](./Changelog-v33#v3340-2023-08-27) / [**v33.6.0**](./Changelog-v33#v3360-2023-09-07)
+- 🐞 **C)** 選曲画面で、曲の切り替え時に一時的に古い音楽が再生されることがあり、キー設定の操作を繰り返すと、切り離されたプレビューリソースが残ってしまうことがある問題を修正 ( PR [#2224](https://github.com/cwtickle/danoniplus/pull/2224) ) <- :boom: [**v41.2.0**](./Changelog-v41#v4120-2025-05-09)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v48.5.9)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v48.5.8...v48.5.9#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v48.5.9)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.5.9/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.5.9/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v48.5.9/js/danoni_main.js) [🔵](https://github.com/cwtickle/danoniplus/blob/v48.5.9/js/lib/danoni_constants.js)
+> / 🎣 [**v50.5.0**](./Changelog-latest#v5050-2026-09-13)
 
 ## v48.5.8 ([2026-08-20](https://github.com/cwtickle/danoniplus/releases/tag/v48.5.8))
 
