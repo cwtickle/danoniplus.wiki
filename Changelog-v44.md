@@ -4,14 +4,14 @@
 [^ Back to Update Info](./UpdateInfo#-v44-changelog)
 
 [**<- v45**](./Changelog-v45) | **v44** | [**v43 ->**](./Changelog-v43)  
-(**🔖 [30 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av44)** )
+(**🔖 [31 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av44)** )
 
 ## 🔃 Files changed (v44)
 
-| Directory | FileName            |                                                                                            | Last Updated |
-| --------- | ------------------- | ------------------------------------------------------------------------------------------ | ------------ |
-| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.5.23/danoni_main.js) | **v44.5.23** |
-| /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.5.21/danoni_constants.js) | [v44.5.21](./Changelog-v44#v44521-2026-08-01) |
+| Directory | FileName |  | Last Updated |
+| :--- | :--- | :--- | :--- |
+| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.5.24/danoni_main.js) | **v44.5.24** |
+| /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.5.24/danoni_constants.js) | **v44.5.24** |
 
 <details>
 <summary>Changed file list before v43</summary>
@@ -27,6 +27,20 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v44.5.24 ([2026-09-13](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.24))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v44.5.24/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.5.24/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.5.24/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.5.24...support/v44#files_bucket)
+
+- 🛠️ 結果画面のリザルト画像コピーが失敗する場合のガードを追加 ( PR [#2224](https://github.com/cwtickle/danoniplus/pull/2224) )
+- 🐞 **C)** カラーピッカーの作成処理で入力値のsetColorが10を超えた場合にエラーが出る可能性があった問題を修正 ( PR [#2224](https://github.com/cwtickle/danoniplus/pull/2224) ) <- :boom: [**v36.3.0**](./Changelog-v36#v3630-2024-05-08)
+- 🐞 **C)** makeInfoWindowに引数が無いことにより、無音時のメッセージ位置が想定と異なる問題を修正 ( PR [#2224](https://github.com/cwtickle/danoniplus/pull/2224), [#2225](https://github.com/cwtickle/danoniplus/pull/2225) ) <- :boom: [**v33.4.0**](./Changelog-v33#v3340-2023-08-27) / [**v33.6.0**](./Changelog-v33#v3360-2023-09-07)
+- 🐞 **C)** 選曲画面で、曲の切り替え時に一時的に古い音楽が再生されることがあり、キー設定の操作を繰り返すと、切り離されたプレビューリソースが残ってしまうことがある問題を修正 ( PR [#2224](https://github.com/cwtickle/danoniplus/pull/2224) ) <- :boom: [**v41.2.0**](./Changelog-v41#v4120-2025-05-09)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v44.5.24)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v44.5.23...v44.5.24#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v44.5.24)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.5.24/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.5.24/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v44.5.24/js/danoni_main.js) [🔵](https://github.com/cwtickle/danoniplus/blob/v44.5.24/js/lib/danoni_constants.js)
+> / 🎣 [**v50.5.0**](./Changelog-latest#v5050-2026-09-13)
 
 ## v44.5.23 ([2026-08-20](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.23))
 
