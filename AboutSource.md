@@ -26,6 +26,13 @@ Dancing☆Onigiri(CW Edition)ソースの各ファイルの詳細説明です。
 |img|onigiri.svg(png)|*|AA(おにぎり)|
 |img|aaShadow.svg(png)|*|AAキャラクタの裏側描画用。フリーズアローで使う。|
 |js|---|*|Dancing☆Onigiri(CW Edition)のソースの多くはここで記載されている。<br>danoni_main.jsは必須。他のcustomファイルは作品別に設定を分けたり、名前を変えたりできる。[譜面ヘッダー#customjs](dos-h0019-customjs)にて設定が可能。|
+|js|lib/dosConverter.js|*|譜面データを分割してグローバル変数に格納する処理群|
+|js|lib/title.js|*|タイトル画面（＋選曲処理）、データ管理画面、デバッグ画面|
+|js|lib/settings.js|*|Settings, Display, Ex-Settings画面|
+|js|lib/keyconfig.js|*|キーコンフィグ画面|
+|js|lib/dataLoader.js|*|譜面及び楽曲データの読込・変換処理|
+|js|lib/playWindow.js|*|プレイ画面|
+|js|lib/result.js|*|結果画面|
 |js|lib/danoni_constants.js|*|定数管理ファイル。danoni_main.jsとセットで更新される場合がある。|
 |js|lib/legacy_functions.js||過去互換関数。customで利用していない限りは不要。|
 |js|lib/danoni_localbinary.js||ローカル起動用のデフォルト画像セット。<br>このファイルはサーバーにアップする必要はありません。|
