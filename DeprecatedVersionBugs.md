@@ -11,9 +11,14 @@
 また、最終パッチバージョン以前のバージョンでは、ここに掲載している以外の別の不具合が残っている可能性があります。  
 
 ## v47
-- (現状なし)
+- カラーピッカーの作成処理で入力値のsetColorが10を超えた場合にエラーが出る可能性がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
+- makeInfoWindowに引数が無いことにより、無音時のメッセージ位置が想定と異なる場合がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
+- 選曲画面で、曲の切り替え時に一時的に古い音楽が再生されることがあり、キー設定の操作を繰り返すと、切り離されたプレビューリソースが残ってしまうことがある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 
 ## v46
+- カラーピッカーの作成処理で入力値のsetColorが10を超えた場合にエラーが出る可能性がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
+- makeInfoWindowに引数が無いことにより、無音時のメッセージ位置が想定と異なる場合がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
+- 選曲画面で、曲の切り替え時に一時的に古い音楽が再生されることがあり、キー設定の操作を繰り返すと、切り離されたプレビューリソースが残ってしまうことがある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - 11key, 11Lkeyの一部の別キーモードで割当先の譜面がおかしくなる ⇒ ( [v49.3.3](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/2180), [Fix2](https://github.com/cwtickle/danoniplus/pull/2181) )
 - カスタムキー定義のlayerTransXについて、Reverse設定時に想定しない方向へステップゾーンや矢印が表示される ⇒ ( [v49.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.2), [v49.4.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.4.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/2178), [Fix2](https://github.com/cwtickle/danoniplus/pull/2189) )
@@ -21,6 +26,9 @@
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 
 ## v45
+- カラーピッカーの作成処理で入力値のsetColorが10を超えた場合にエラーが出る可能性がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
+- makeInfoWindowに引数が無いことにより、無音時のメッセージ位置が想定と異なる場合がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
+- 選曲画面で、曲の切り替え時に一時的に古い音楽が再生されることがあり、キー設定の操作を繰り返すと、切り離されたプレビューリソースが残ってしまうことがある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - 11key, 11Lkeyの一部の別キーモードで割当先の譜面がおかしくなる ⇒ ( [v49.3.3](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/2180), [Fix2](https://github.com/cwtickle/danoniplus/pull/2181) )
 - カスタムキー定義のlayerTransXについて、Reverse設定時に想定しない方向へステップゾーンや矢印が表示される ⇒ ( [v49.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.2), [v49.4.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.4.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/2178), [Fix2](https://github.com/cwtickle/danoniplus/pull/2189) )
@@ -32,6 +40,9 @@
 ※ 座標計算方法が異なるため、同様の修正は不可。リンク先は参考
 
 ## v43
+- カラーピッカーの作成処理で入力値のsetColorが10を超えた場合にエラーが出る可能性がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
+- makeInfoWindowに引数が無いことにより、無音時のメッセージ位置が想定と異なる場合がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
+- 選曲画面で、曲の切り替え時に一時的に古い音楽が再生されることがあり、キー設定の操作を繰り返すと、切り離されたプレビューリソースが残ってしまうことがある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - カスタムキー定義のlayerTransXについて、Reverse設定時に想定しない方向へステップゾーンや矢印が表示される ⇒ ( [v49.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.2), [v49.4.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.4.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/2178), [Fix2](https://github.com/cwtickle/danoniplus/pull/2189) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
@@ -43,6 +54,9 @@
 ※ 座標計算方法が異なるため、同様の修正は不可。リンク先は参考
 
 ## v42
+- カラーピッカーの作成処理で入力値のsetColorが10を超えた場合にエラーが出る可能性がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
+- makeInfoWindowに引数が無いことにより、無音時のメッセージ位置が想定と異なる場合がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
+- 選曲画面で、曲の切り替え時に一時的に古い音楽が再生されることがあり、キー設定の操作を繰り返すと、切り離されたプレビューリソースが残ってしまうことがある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - カスタムキー定義のlayerTransXについて、Reverse設定時に想定しない方向へステップゾーンや矢印が表示される ⇒ ( [v49.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.2), [v49.4.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.4.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/2178), [Fix2](https://github.com/cwtickle/danoniplus/pull/2189) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
@@ -55,6 +69,9 @@
 - getTransform関数の定義に誤りがあり、利用できない ⇒ ( [v44.5.5](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.5) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.4...v44.5.5) )
 
 ## v41
+- カラーピッカーの作成処理で入力値のsetColorが10を超えた場合にエラーが出る可能性がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
+- makeInfoWindowに引数が無いことにより、無音時のメッセージ位置が想定と異なる場合がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
+- 選曲画面で、曲の切り替え時に一時的に古い音楽が再生されることがあり、キー設定の操作を繰り返すと、切り離されたプレビューリソースが残ってしまうことがある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - カスタムキー定義のlayerTransXについて、Reverse設定時に想定しない方向へステップゾーンや矢印が表示される ⇒ ( [v49.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.2), [v49.4.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.4.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/2178), [Fix2](https://github.com/cwtickle/danoniplus/pull/2189) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
@@ -70,6 +87,8 @@
 - Displayオプションで右クリック操作時にundefinedが表示される ⇒ ( [v44.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.2.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1954) )
 
 ## v40
+- カラーピッカーの作成処理で入力値のsetColorが10を超えた場合にエラーが出る可能性がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
+- makeInfoWindowに引数が無いことにより、無音時のメッセージ位置が想定と異なる場合がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - カスタムキー定義のlayerTransXについて、Reverse設定時に想定しない方向へステップゾーンや矢印が表示される ⇒ ( [v49.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.2), [v49.4.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.4.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/2178), [Fix2](https://github.com/cwtickle/danoniplus/pull/2189) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
@@ -87,6 +106,8 @@
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 
 ## v39
+- カラーピッカーの作成処理で入力値のsetColorが10を超えた場合にエラーが出る可能性がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
+- makeInfoWindowに引数が無いことにより、無音時のメッセージ位置が想定と異なる場合がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - カスタムキー定義のlayerTransXについて、Reverse設定時に想定しない方向へステップゾーンや矢印が表示される ⇒ ( [v49.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.2), [v49.4.2](https://github.com/cwtickle/danoniplus/releases/tag/v49.4.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/2178), [Fix2](https://github.com/cwtickle/danoniplus/pull/2189) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
@@ -95,6 +116,8 @@
 ※ 座標計算方法が異なるため、同様の修正は不可。リンク先は参考
 
 ## v38
+- カラーピッカーの作成処理で入力値のsetColorが10を超えた場合にエラーが出る可能性がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
+- makeInfoWindowに引数が無いことにより、無音時のメッセージ位置が想定と異なる場合がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - keyGroupOrderで指定した部分キーが空のときに無限ループが発生する ⇒ ( [v48.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2126) )
@@ -110,6 +133,8 @@
 - 譜面ファイル分割時にゲージ設定が想定通りにならない ⇒ ( [v42.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v42.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1898) )
 
 ## v37
+- カラーピッカーの作成処理で入力値のsetColorが10を超えた場合にエラーが出る可能性がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
+- makeInfoWindowに引数が無いことにより、無音時のメッセージ位置が想定と異なる場合がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - keyGroupOrderで指定した部分キーが空のときに無限ループが発生する ⇒ ( [v48.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2126) )
@@ -123,6 +148,8 @@
 - 個別色変化先に初期色が含まれていると、意図しないタイミングで色変化してしまう ⇒ ( [v42.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1902) )
 
 ## v36
+- カラーピッカーの作成処理で入力値のsetColorが10を超えた場合にエラーが出る可能性がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
+- makeInfoWindowに引数が無いことにより、無音時のメッセージ位置が想定と異なる場合がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - keyGroupOrderで指定した部分キーが空のときに無限ループが発生する ⇒ ( [v48.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2126) )
@@ -138,6 +165,7 @@
 - キーパターンが別キーモードで、デフォルトの曲中ショートカットが異なる場合に曲中ショートカットキーが変わらない ⇒ ( [v39.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v39.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1773) )
 
 ## v35
+- makeInfoWindowに引数が無いことにより、無音時のメッセージ位置が想定と異なる場合がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - keyGroupOrderで指定した部分キーが空のときに無限ループが発生する ⇒ ( [v48.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2126) )
@@ -152,6 +180,7 @@
 - 加算するモーションフレーム数の計算方法に問題があり、Motionオプションによってはステップゾーン上の位置からずれることがある ⇒ ( [v38.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v38.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1734) )
 
 ## v34
+- makeInfoWindowに引数が無いことにより、無音時のメッセージ位置が想定と異なる場合がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
@@ -159,6 +188,7 @@
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 
 ## v33
+- makeInfoWindowに引数が無いことにより、無音時のメッセージ位置が想定と異なる場合がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
