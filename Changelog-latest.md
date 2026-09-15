@@ -6,21 +6,21 @@
 [^ Back to Update Info](./UpdateInfo#-v50-changelog)
 
 | **v50** | [**v49 ->**](./Changelog-v49)  
-(**🔖 [9 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av50)** )
+(**🔖 [10 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av50)** )
 
 ## 🔃 Files changed (v50)
 
 | Directory | FileName |  | Last Updated |
 | :--- | :--- | :--- | :--- |
-| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.0/danoni_main.js) | **v50.5.0** |
-| /js/lib | dosConverter.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.0/dosConverter.js) | **v50.5.0** |
-| /js/lib | title.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.0/title.js) | **v50.5.0** |
-| /js/lib | settings.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.0/settings.js) | **v50.5.0** |
-| /js/lib | keyconfig.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.0/keyconfig.js) | **v50.5.0** |
-| /js/lib | dataLoader.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.0/dataLoader.js) | **v50.5.0** |
-| /js/lib | mainWindow.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.0/mainWindow.js) | **v50.5.0** |
-| /js/lib | result.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.0/result.js) | **v50.5.0** |
-| /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.0/danoni_constants.js) | **v50.5.0** |
+| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.1/danoni_main.js) | **v50.5.1** |
+| /js/lib | dosConverter.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.0/dosConverter.js) | [v50.5.0](./Changelog-latest#v5050-2026-09-13) |
+| /js/lib | title.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.0/title.js) | [v50.5.0](./Changelog-latest#v5050-2026-09-13) |
+| /js/lib | settings.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.1/settings.js) | **v50.5.1** |
+| /js/lib | keyconfig.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.1/keyconfig.js) | **v50.5.1** |
+| /js/lib | dataLoader.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.0/dataLoader.js) | [v50.5.0](./Changelog-latest#v5050-2026-09-13) |
+| /js/lib | mainWindow.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.0/mainWindow.js) | [v50.5.0](./Changelog-latest#v5050-2026-09-13) |
+| /js/lib | result.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.1/result.js) | **v50.5.1** |
+| /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.0/danoni_constants.js) | [v50.5.0](./Changelog-latest#v5050-2026-09-13) |
 | /css | danoni_main.css | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.1.0/danoni_main.css) | [v50.1.0](./Changelog-latest#v5010-2026-08-29) |
 
 <details>
@@ -36,6 +36,16 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v50.5.1 ([2026-09-15](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.1))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v50.5.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v50.5.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v50.5.1...master#files_bucket)
+
+- 🛠️ Canvas作成周りの共通処理を整理し、ヘルパー関数(createCanvas/setCtxProp/applyCanvasSize/fillCanvasTextRaw/fillCanvasText)を追加 ( PR [#2227](https://github.com/cwtickle/danoniplus/pull/2227) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v50.5.1)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v50.5.0...v50.5.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v50.5.1)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.1/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.1/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v50.5.1/js/danoni_main.js)
 
 ## v50.5.0 ([2026-09-13](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0))
 
