@@ -499,13 +499,13 @@ Changelog: [**English**](https://github.com/cwtickle/danoniplus-docs/wiki/Change
 - Google Chrome などのブラウザで、対象のGitHub Wikiページ（どれでもOK）を開いた状態で以下の手順を実施。
   1. キーボードの F12 キー（Macは Cmd + Option + I）を押して、開発者ツール（デベロッパーツール）を開きます。
   2. 上部のタブから Console（コンソール） を選択します。
-  3. 以下のコードをすべてコピーして貼り付け、Enter キーを押します。(4行目の**48**はバージョン数。必要に応じて変えること)
+  3. 以下のコードをすべてコピーして貼り付け、Enter キーを押します。(4行目の**49**はバージョン数。必要に応じて変えること)
 
 ```javascript
 (async () => {
     console.log("抽出を開始します。数十秒かかります...");
     const urls = ["https://github.com/cwtickle/danoniplus/wiki/Changelog-latest"];
-    for (let i = 48; i >= 0; i--) {
+    for (let i = 49; i >= 0; i--) {
         urls.push(`https://github.com/cwtickle/danoniplus/wiki/Changelog-v${i}`);
     }
 
