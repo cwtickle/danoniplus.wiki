@@ -2,6 +2,8 @@
 
 - 以下は、2026.08.10時点でClaude側で出力したスキルの情報である。
 
+※2026-09-19更新
+
 ## Skill.md
 
 ````markdown
@@ -9,42 +11,85 @@
 name: danoniplus-release-docs
 description: Generation and formatting rules for danoniplus (Dancing☆Onigiri CW Edition) Release Notes and Changelog drafts. Use whenever the user asks to draft, update, or check a Release Notes or Changelog entry for danoniplus/danonicw, or mentions "Recent Changes", "Related Releases", "Files changed", or wiki release-note migration for this project. Always consult this skill for danoniplus release documentation tasks — it is the source of truth when output seems to drift from established conventions.
 ---
-
+ 
 # danoniplus Release Notes / Changelog rules
-
+ 
 This skill is a backup/cross-check copy of the release-documentation workflow, kept alongside
 what's in memory. Purpose: if a chat's output starts drifting from established conventions,
 re-derive behavior from here instead of from conversational memory alone.
-
+ 
 ## Which reference file to load
-
+ 
 - Drafting a **Release Notes** entry from merged PRs/diffs → load
   `references/release-notes-generation.md` (full source prompt, sections 0–15).
 - Converting a finished Release Notes entry into the **Changelog** blocks (4 platform/language
   patterns + Files changed table) → load `references/changelog-generation.md` (full source
   prompt, sections 1–11 + output format). Needs a release-date source — ask the user for
   `changelog_list.txt` (or equivalent) if it hasn't been supplied in the current conversation;
-  prefer it over fetching raw wiki files.
-
+  prefer it over fetching raw wiki files. Do not embed the date list itself in this SKILL.md —
+  it is data, not a rule, and grows with every release; keep it as a separate uploaded/reference
+  file only.
 Both reference files are the verbatim original prompts and are the authoritative detail —
 this SKILL.md only summarizes cross-cutting points and flags things worth double-checking.
-
-## Related Releases — confirmed rule (supersedes the source prompts' text)
-
+ 
+## Related Releases — confirmed rules (supersedes the source prompts' text)
+ 
 The source prompts (`release-notes-generation.md` §9/§13 and `changelog-generation.md` §4) say
 Related Releases applies only to past-major/support-vXX output. This has been **confirmed as
 outdated** by the user: the current rule is that Related Releases must be shown for a
 **latest-major (non-support) Release Notes too, whenever the release includes Bug Fixes** — not
 only for past-major releases. The reference files still contain the old wording inline (marked
 with a correction note at each spot) for traceability, but treat this summary as authoritative:
-
+ 
 - Show 🎣 Related Releases whenever the release has Bug Fixes, regardless of latest-major vs.
   past-major.
+- **Exception — omit when publishing the newest version in the list.** If the version currently
+  being published is the top/newest entry among the versions listed in its own Related Releases
+  line (i.e. it is not itself a past-version cross-reference to something newer), omit the 🎣
+  Related Releases section from the Changelog output entirely for that version, even though the
+  source Release Notes may still contain the section. Confirmed repeatedly across v49.3.1,
+  v49.3.3, v49.4.2, v50.1.1, v50.1.2, v50.2.0, v50.3.1, and v50.5.0.
 - Everything else about the section (content, link format, placement) is unchanged from the
   source prompts.
 
-## Cross-cutting formatting rules (apply regardless of which prompt is active)
+## Bug Fixes — origin version edge cases
+ 
+- **Multiple origin versions for one fix**: if a single Bug Fix item traces back to more than one
+  root-cause version (e.g. the fix corrects behavior introduced across two prior releases), list
+  all of them after `<- :boom:`, separated by ` / `, each as its own bolded link:
+  `<- :boom: [**v33.4.0**](link) / [**v33.6.0**](link)`.
+- **No traceable origin version**: if a Bug Fix has no identifiable root-cause version (e.g. it
+  was present since the feature's initial/original implementation and there is nothing earlier
+  to cite), write `<- :boom: **initial**` — bold text, no link — in place of a version reference.
 
+## Changelog past-version link targeting
+ 
+When a Files-changed row or a Bug Fix's origin-version reference points at a past version, the
+Changelog page it links to depends on that version's own major, not the major of the version
+currently being published:
+ 
+- If the referenced version's major is itself the current latest/master major line, link to
+  `./Changelog-latest#...`.
+- Otherwise, link to that version's own major's page, `./Changelog-vXX#...` (XX = the referenced
+  version's major, not the major of the release being drafted).
+
+## Split/family files (e.g. the v50.5.0 danoni_main.js split)
+ 
+When a file is a logical split-out of `danoni_main.js` (or another tracked file) rather than an
+unrelated new file:
+ 
+- It inherits `danoni_main.js`'s severity/status for Bug Fix cause-version purposes — i.e. don't
+  treat it as a separate thing to ask the user about.
+- It **is** listed as its own row in the Files changed table whenever it is modified in a given
+  release, with the same Last-Updated logic (bold + no link for the current version, linked past
+  version otherwise) as any other tracked file.
+- It does **not** get its own dedicated end-of-download-line emoji link. The fixed ⚪🔵🔴 emoji
+  set (rule 8 in `changelog-generation.md`) stays limited to exactly `danoni_main.js` (⚪),
+  `danoni_constants.js` (🔵), and `danoni_main.css` (🔴) — split-out files are never added to
+  that set even when they change in the same release.
+
+## Cross-cutting formatting rules (apply regardless of which prompt is active)
+ 
 - **Output wrapping**: wrap the entire Release Notes/Changelog markdown draft in four backticks
   (\`\`\`\`) rather than three — Remarks sections may contain triple-backtick code blocks that
   would otherwise break the outer fence.
@@ -54,11 +99,12 @@ with a correction note at each spot) for traceability, but treat this summary as
 - **Related Releases link format**: list the versions where the same fix was applied, then
   append the origin/root-cause version at the very end via
   ` <- [origin version](releases/tag link)` — e.g.
-  `v49.1.1 / v48.5.3 / v47.6.6 / v44.5.18 <- v10.1.0`. (Subject to the conflict noted above for
-  *when* this section appears at all.)
+  `v49.1.1 / v48.5.3 / v47.6.6 / v44.5.18 <- v10.1.0`. (Subject to the display-timing rules noted
+  above — both the latest-major inclusion and the newest-version omission.)
 - **Link format split**: Release Notes drafts always use `releases/tag/vX.X.X` links, even for
   past versions. Changelog drafts use the `Changelog-vXX` wiki-page link format for past-version
-  references instead. Don't mix the two.
+  references instead (see "Changelog past-version link targeting" above for which major's page).
+  Don't mix the two.
 - **Changelog past-major badge**: in Changelog drafts, past-major (support/vXX) releases use the
   same `GitHub Releases (by Release)` badge style as latest-major — not a `support-vXX-lightgray`
   badge. (Note: this is specific to *Changelog* output; the Release Notes prompt's own past-major
@@ -66,13 +112,14 @@ with a correction note at each spot) for traceability, but treat this summary as
   conflict, just a different document.)
 
 ## When drift is suspected
-
+ 
 1. Identify which prompt (Release Notes vs Changelog) the current task falls under and load the
    matching reference file.
 2. Point out the specific rule that appears to have been missed.
 3. Regenerate the affected section only, applying the rule explicitly.
-4. If the drift concerns Related Releases timing, mention the known conflict above instead of
-   silently resolving it.
+4. If the drift concerns Related Releases timing, mention the known conflict/exception rules
+   above instead of silently resolving it.
+ 
 ````
 
 ## Pull Requestからリリースノート(Draft)の作成
