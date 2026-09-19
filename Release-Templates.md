@@ -529,7 +529,7 @@ Changelog: [**English**](https://github.com/cwtickle/danoniplus-docs/wiki/Change
                 const text = h2.textContent.trim();
                 // 「v49.3.1 (2026-07-18)」のような形に正規化して抽出
                 // 見出しテキストからバージョン（vX.X.X）と日付（YYYY-MM-DD）を探す
-                const vMatch = text.match(/v\d+(?:\.\d+)*/);
+                const vMatch = text.match(/v\d+(?:\.[\dx]+)*/i);
                 const dMatch = text.match(/\d{4}-\d{2}-\d{2}/);
                 
                 if (vMatch && dMatch) {
