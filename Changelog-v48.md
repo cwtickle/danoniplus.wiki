@@ -4,14 +4,14 @@
 [^ Back to Update Info](./UpdateInfo#-v48-changelog)
 
 [**<- v49**](./Changelog-v49) | **v48** | [**v47 ->**](./Changelog-v47)  
-(**🔖 [19 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av48)** )
+(**🔖 [20 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av48)** )
 
 ## 🔃 Files changed (v48)
 
 | Directory | FileName |  | Last Updated |
 | :--- | :--- | :--- | :--- |
-| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.5.9/danoni_main.js) | **v48.5.9** |
-| /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.5.9/danoni_constants.js) | **v48.5.9** |
+| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.5.10/danoni_main.js) | **v48.5.10** |
+| /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.5.9/danoni_constants.js) | [v48.5.9](./Changelog-v48#v4859-2026-09-13) |
 | /css | danoni_main.css | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.0.0/danoni_main.css) | [v48.0.0](./Changelog-v48#v4800-2026-05-17) |
 | /skin | danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.0.0/skin_css.zip) | [v48.0.0](./Changelog-v48#v4800-2026-05-17) |
 
@@ -28,6 +28,20 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## [Warning] 更新終了後の不具合情報
+- [更新を終了したバージョンの不具合情報#v48](./DeprecatedVersionBugs#v48) を参照
+
+## v48.5.10 ([2026-09-23](https://github.com/cwtickle/danoniplus/releases/tag/v48.5.10))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v48.5.10/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.5.10/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v48.5.10/support/v48?style=social)](https://github.com/cwtickle/danoniplus/compare/v48.5.10...support/v48#files_bucket)
+
+- 🐞 **C)** カスタムゲージでOriginalとNormalが混在している場合で、Original -> Normalの順にしていてもNormalが表示されてしまう問題を修正 ( PR [#2232](https://github.com/cwtickle/danoniplus/pull/2232), [#2235](https://github.com/cwtickle/danoniplus/pull/2235) ) <- :boom: [**v9.4.0**](./Changelog-v9#v940-2019-10-20)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v48.5.10)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v48.5.9...v48.5.10#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v48.5.10)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.5.10/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.5.10/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v48.5.10/js/danoni_main.js)
+> / 🎣 [**v51.0.0**](./Changelog-latest#v5100-2026-09-23)
 
 ## v48.5.9 ([2026-09-13](https://github.com/cwtickle/danoniplus/releases/tag/v48.5.9))
 
