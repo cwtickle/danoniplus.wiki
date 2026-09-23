@@ -8,6 +8,19 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
+## ⭐ v51 ([Changelog](./Changelog-latest))
+
+- カスタムゲージ及びゲージ個別設定について1譜面目のみ適用できるヘッダーを追加
+- ゲージ設定周りのコード整理、g_gaugeOptionObjの構造見直し
+
+### 💡 Feature Updates
+
+- [**v51.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.0)
+
+### 📔 Documentation
+
+- [アップグレードガイド](./MigrationGuide)
+
 ## ⭐ v50 ([Changelog](./Changelog-v50))
 
 - 特定のカスタムキー(系統)への切替時に、関連設定を自動的に入れ替え・復元する仕組み(registerKeyFamily/resolveKeyFamily)を追加
