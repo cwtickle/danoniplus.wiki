@@ -6,7 +6,7 @@
 [^ Back to Update Info](./UpdateInfo#-v51-changelog)
 
 | **v51** | [**v50 ->**](./Changelog-v50)  
-(**🔖 [1 Release](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av50)** )
+(**🔖 [1 Release](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av51)** )
 
 ## 🔃 Files changed (v51)
 
