@@ -6,6 +6,180 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases)をご覧ください。
 - 更新情報の概要については[更新情報(UpdateInfo)](./UpdateInfo)もご覧ください。
 
+## ⭐ v50 -> v51
+ReleasesのFiles Changedの項目を参照してください。
+
+### 1. ゲージ設定（g_gaugeOptionObj）の定義変更
+
+- ゲージ設定を格納しているg_gaugeOptionObjの役割がv51から変わりました。
+
+#### 1-1. ライフ・ノルマ制でのデフォルト定義順設定
+- 変更なし。
+
+```js
+const g_gaugeOptionObj = {
+    survival: [`Original`, `Heavy`, `NoRecovery`, `SuddenDeath`, `Practice`, `Light`],
+    border: [`Normal`, `Hard`, `SuddenDeath`, `Easy`],
+}
+```
+
+#### 1-2. カスタムゲージでの定義順設定
+- 対応するオブジェクトが`g_gaugeSelObj`に変わります。
+- `g_gaugeSelObj`では、譜面別の順序と回復・ダメージ設定などをまとめて設定します。
+
+##### 変更前
+```js
+const g_gaugeOptionObj = {
+    // カスタムゲージ定義処理にて動的に作成される
+
+    // 共通
+    custom: [`Original`, `Escape`, `NoRecovery`],
+
+    // 譜面別
+    custom0: [`Original`, `Escape`, `NoRecovery`],
+    custom1: [`Normal`, `Hard`, `ExHard`],
+    custom2: [`Normal`, `Hard`, `ExHard`],
+}
+```
+
+##### 変更後
+```js
+const g_gaugeSelObj = {
+    // カスタムゲージ定義処理にて動的に作成される
+
+    // 共通（customGaugeで指定した内容）
+    default: {
+        __order: [`Original`, `Escape`, `NoRecovery`],
+        Original: { Variable: "OFF" },
+        Escape: { Variable: "ON" },
+        NoRecovery: { Variable: "OFF" },
+    },
+
+    // 譜面別
+    0: {
+        __order: [`Original`, `Escape`, `NoRecovery`],
+        Original: {
+            Border: `x`, Recovery: 2, Damage: 20, Init: 25, Variable: "OFF",
+        },
+        Escape: {
+            Border: 0, Recovery: 2, Damage: 100, Init: 100, Variable: "ON",
+        },
+        NoRecovery: {
+            Variable: "OFF",
+        },
+    },
+    1: {},
+    2: {},
+}
+```
+
+#### 1-3. ゲージ種類別の回復・ダメージ量などの初期値設定
+- 対応するオブジェクトが`g_gaugeDefObj`に変更になります。
+- データの持ち方が順序別ではなく、項目別に変わります。
+
+##### 変更前
+```js
+const g_gaugeOptionObj = {
+    initSurvival: [25, 50, 100, 100, 50, 25],
+    rcvSurvival: [6, 2, 0, 0, 0, 12],
+    dmgSurvival: [40, 50, 50, C_LFE_MAXLIFE, 0, 40],
+    typeSurvival: [C_LFE_SURVIVAL, C_LFE_SURVIVAL, C_LFE_SURVIVAL, C_LFE_SURVIVAL, C_LFE_SURVIVAL, C_LFE_SURVIVAL],
+    varSurvival: [C_FLG_OFF, C_FLG_OFF, C_FLG_OFF, C_FLG_OFF, C_FLG_OFF, C_FLG_OFF],
+    clearSurvival: [0, 0, 0, 0, 0, 0],
+
+    initBorder: [25, 100, 100, 25],
+    rcvBorder: [2, 1, 0, 4],
+    dmgBorder: [7, 50, C_LFE_MAXLIFE, 7],
+    typeBorder: [C_LFE_BORDER, C_LFE_BORDER, C_LFE_SURVIVAL, C_LFE_BORDER],
+    varBorder: [C_FLG_ON, C_FLG_ON, C_FLG_OFF, C_FLG_ON],
+    clearBorder: [70, 0, 0, 70],
+```
+
+##### 変更後
+```js
+const g_gaugeDefObj = {
+    Original: { Border: `x`, Recovery: 6, Damage: 40, Init: 25, Variable: C_FLG_OFF, headerOverridable: true },
+    Heavy: { Border: `x`, Recovery: 2, Damage: 50, Init: 50, Variable: C_FLG_OFF },
+    NoRecovery: { Border: `x`, Recovery: 0, Damage: 50, Init: 100, Variable: C_FLG_OFF },
+    SuddenDeath: { Border: `x`, Recovery: 0, Damage: C_LFE_MAXLIFE, Init: 100, Variable: C_FLG_OFF },
+    Practice: { Border: `x`, Recovery: 0, Damage: 0, Init: 50, Variable: C_FLG_OFF },
+    Light: { Border: `x`, Recovery: 12, Damage: 40, Init: 25, Variable: C_FLG_OFF, headerOverridable: true, deriveRecoveryFrom: `Original` },
+
+    Normal: { Border: 70, Recovery: 2, Damage: 7, Init: 25, Variable: C_FLG_ON, headerOverridable: true },
+    Hard: { Border: 0, Recovery: 1, Damage: 50, Init: 100, Variable: C_FLG_ON },
+    Easy: { Border: 70, Recovery: 4, Damage: 7, Init: 25, Variable: C_FLG_ON, headerOverridable: true, deriveRecoveryFrom: `Normal` },
+};
+```
+
+#### 1-4. ゲージ種類別の回復・ダメージ量の譜面別設定
+- 対応するオブジェクトが`g_gaugeSelObj`に変わります。
+- `g_gaugeSelObj`の各種設定は、オーバーライドする値を指定するようにします。
+- 指定が無い場合は、従来の適用順の通りg_presetObj.gauge/gaugeCustomやdifDataなどの値から適用されます。  
+いずれも適用先が無い場合は、g_gaugeDefObjの値が使われます。
+
+##### 変更前
+```js
+const g_gaugeOptionObj = {
+    gaugeNormals = {
+        lifeBorders: [50, 70, 80],
+        lifeRecoverys: [2, 1, 0.5],
+        lifeDamages: [10, 10, 20],
+        lifeInits: [25, 25, 0],
+    },
+    gaugeHards: {},
+    gaugeNoRecoverys: {},
+}
+```
+##### 変更後
+```js
+const g_gaugeSelObj = {
+    // カスタムゲージ定義処理にて動的に作成される
+
+    // 共通（customGaugeで指定した内容）
+    default: {
+        __order: [`Original`, `Escape`, `NoRecovery`],
+        Original: { Variable: "OFF" },
+        Escape: { Variable: "ON" },
+        NoRecovery: { Variable: "OFF" },
+    },
+
+    // 譜面別
+    0: {
+        __order: [`Original`, `Escape`, `NoRecovery`],
+        Original: {
+            Border: `x`, Recovery: 2, Damage: 20, Init: 25, Variable: "OFF",
+        },
+        Escape: {
+            Border: 0, Recovery: 2, Damage: 100, Init: 100, Variable: "ON",
+        },
+        NoRecovery: {
+            ...,
+        },
+    },
+    1: {},
+    2: {},
+}
+```
+#### 🛠 修正事項
+
+- 既存のカスタムJSで直接値書き換えを行っている場合は、上記仕様に合わせて変更するか、互換関数を使って対応します。
+- 互換関数は`restoreLegacyGaugeReference`と`applyLegacyGaugeOverride`の2つがあります。
+- 以下の使い方を想定しています。
+```js
+g_customJsObj.preTitle.push(() => {
+    // g_gaugeOptionObjにinitXXX/rcvXXX/dmgXXX/clearXXX/typeXXX/varXXXのデフォルト値を展開
+    restoreLegacyGaugeReference();
+
+    // ここにゲージ計算用スクリプトを挟む
+    // 最終的に g_gaugeOptionObj.gaugeNormals/gaugeHardsなどのゲージ名毎の回復・ダメージ量などを設定
+
+    // この処理によって、新形式（g_gaugeSelObj[scoreId][_name]）へ書き出す
+    applyLegacyGaugeOverride();
+});
+```
+- 注意点として、従来動的に作成していた`custom/custom0/custom1/...`は作成しないため、  
+`custom/custom0/custom1/...`からの取得を行っている場合は、`g_gaugeSelObj.default`もしくは`g_gaugeSelObj[scoreId]`へ置き換えてください。
+
 ## ⭐ v49 -> v50
 ReleasesのFiles Changedの項目を参照してください。
 
