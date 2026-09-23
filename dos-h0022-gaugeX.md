@@ -99,6 +99,7 @@ Original, Light, Heavy, NoRecoveryゲージの設定です。
 
 |Version|変更内容|
 |----|----|
+|[v51.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.0)|・1譜面目用の個別設定としてgaugeXXX1が使えるよう変更|
 |[v38.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v38.0.0)|・数式と特殊変数の記述に対応|
 |[v27.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v27.5.0)|・$区切りの代替として改行区切りに対応|
 |[v21.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.1.0)|・2譜面目以降の分割書式に対応|
