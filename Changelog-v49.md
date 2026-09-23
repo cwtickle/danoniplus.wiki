@@ -3,7 +3,7 @@
 [^ Back to All Version List (Security Policy)](https://github.com/cwtickle/danoniplus/security/policy)  
 [^ Back to Update Info](./UpdateInfo#-v49-changelog)
 
-[**<- v50**](./Changelog-latest) | **v49** | [**v48 ->**](./Changelog-v48)  
+[**<- v50**](./Changelog-v50) | **v49** | [**v48 ->**](./Changelog-v48)  
 (**🔖 [14 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av49)** )
 
 ## 🔃 Files changed (v49)
@@ -41,7 +41,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v49.6.2)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v49.6.2)
 > / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.6.2/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.6.2/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v49.6.2/js/danoni_main.js) [🔵](https://github.com/cwtickle/danoniplus/blob/v49.6.2/js/lib/danoni_constants.js)
-> / 🎣 [**v50.5.0**](./Changelog-latest#v5050-2026-09-13)
+> / 🎣 [**v50.5.0**](./Changelog-v50#v5050-2026-09-13)
 
 ---
 
@@ -193,4 +193,4 @@
 
 <img width="80%" alt="image" src="https://github.com/user-attachments/assets/06df7e37-f3e3-4b9d-914f-ce5e8fa20dbc" />
 
-[**<- v50**](./Changelog-latest) | **v49** | [**v48 ->**](./Changelog-v48)  
+[**<- v50**](./Changelog-v50) | **v49** | [**v48 ->**](./Changelog-v48)  

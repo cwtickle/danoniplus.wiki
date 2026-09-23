@@ -8,7 +8,7 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
-## ⭐ v50 ([Changelog](./Changelog-latest))
+## ⭐ v50 ([Changelog](./Changelog-v50))
 
 - 特定のカスタムキー(系統)への切替時に、関連設定を自動的に入れ替え・復元する仕組み(registerKeyFamily/resolveKeyFamily)を追加
 - タブがバックグラウンド中にプレイ中の音源とオブジェの一時停止に対応
