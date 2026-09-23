@@ -19,6 +19,7 @@
 
 ### 📔 Documentation
 
+- 譜面ヘッダー仕様 ( [customGauge](./dos-h0053-customGauge) / [gaugeX](./dos-h0022-gaugeX) )
 - [アップグレードガイド](./MigrationGuide)
 
 ## ⭐ v50 ([Changelog](./Changelog-v50))
