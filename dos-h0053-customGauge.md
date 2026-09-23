@@ -80,6 +80,7 @@ g_presetObj.gaugeCustom = {
 
 |Version|変更内容|
 |----|----|
+|[v51.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.0)|・1譜面目用の個別設定としてcustomGauge1が使えるよう変更|
 |[v49.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v49.3.0)|・ゲージ名定義に表示名（3要素目、省略可）を追加|
 |[v21.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.1.0)|・2譜面目以降の個別設定、既存リスト継承設定に対応|
 |[v9.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.0)|・初回実装|
