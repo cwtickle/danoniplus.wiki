@@ -174,7 +174,9 @@ g_customJsObj.preTitle.push(() => {
     // 最終的に g_gaugeOptionObj.gaugeNormals/gaugeHardsなどのゲージ名毎の回復・ダメージ量などを設定
 
     // この処理によって、新形式（g_gaugeSelObj[scoreId][_name]）へ書き出す
-    applyLegacyGaugeOverride();
+    applyLegacyGaugeOverride(`Normal`);        // g_gaugeOptionObj.gaugeNormals
+    applyLegacyGaugeOverride(`Hard`);          // g_gaugeOptionObj.gaugeHards
+    applyLegacyGaugeOverride(`NoRecovery`);    // g_gaugeOptionObj.gaugeNoRecoverys
 });
 ```
 - 注意点として、従来動的に作成していた`custom/custom0/custom1/...`は作成しないため、  
