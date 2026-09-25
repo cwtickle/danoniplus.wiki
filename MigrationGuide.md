@@ -163,7 +163,8 @@ const g_gaugeSelObj = {
 #### 🛠 修正事項
 
 - 既存のカスタムJSで直接値書き換えを行っている場合は、上記仕様に合わせて変更するか、互換関数を使って対応します。
-- 互換関数は`restoreLegacyGaugeReference`と`applyLegacyGaugeOverride`の2つがあります。
+- 互換関数は参照用として`restoreLegacyGaugeReference`と`restoreLegacyGaugeHeaderReference`、  
+更新反映用として`applyLegacyGaugeOverride`の計3つがあります。
 - 以下の使い方を想定しています。
 ```js
 g_customJsObj.preTitle.push(() => {
