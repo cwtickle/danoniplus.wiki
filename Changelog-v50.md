@@ -4,18 +4,18 @@
 [^ Back to Update Info](./UpdateInfo#-v50-changelog)
 
 [**<- v51**](./Changelog-latest) | **v50** | [**v49 ->**](./Changelog-v49)  
-(**🔖 [12 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av50)** )
+(**🔖 [13 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av50)** )
 
 ## 🔃 Files changed (v50)
 
 | Directory | FileName |  | Last Updated |
 | :--- | :--- | :--- | :--- |
-| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.3/danoni_main.js) | **v50.5.3** |
+| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.4/danoni_main.js) | **v50.5.4** |
 | /js/lib | dosConverter.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.0/dosConverter.js) | [v50.5.0](./Changelog-v50#v5050-2026-09-13) |
 | /js/lib | title.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.0/title.js) | [v50.5.0](./Changelog-v50#v5050-2026-09-13) |
-| /js/lib | settings.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.2/settings.js) | [v50.5.2](./Changelog-v50#v5052-2026-09-23) |
+| /js/lib | settings.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.4/settings.js) | **v50.5.4** |
 | /js/lib | keyconfig.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.1/keyconfig.js) | [v50.5.1](./Changelog-v50#v5051-2026-09-15) |
-| /js/lib | dataLoader.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.3/dataLoader.js) | **v50.5.3** |
+| /js/lib | dataLoader.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.3/dataLoader.js) | [v50.5.3](./Changelog-v50#v5053-2026-09-23) |
 | /js/lib | mainWindow.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.0/mainWindow.js) | [v50.5.0](./Changelog-v50#v5050-2026-09-13) |
 | /js/lib | result.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.1/result.js) | [v50.5.1](./Changelog-v50#v5051-2026-09-15) |
 | /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.0/danoni_constants.js) | [v50.5.0](./Changelog-v50#v5050-2026-09-13) |
@@ -34,6 +34,17 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v50.5.4 ([2026-09-25](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.4))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v50.5.4/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.4/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v50.5.4/support/v50?style=social)](https://github.com/cwtickle/danoniplus/compare/v50.5.4...support/v50#files_bucket)
+
+- 🐞 **C)** 画面リセット時にゲージの設定が初期状態に戻ってしまう問題を修正 ( PR [#2238](https://github.com/cwtickle/danoniplus/pull/2238) ) <- :boom: [**v9.4.0**](./Changelog-v9#v940-2019-10-20)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v50.5.4)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v50.5.3...v50.5.4#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v50.5.4)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.4/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.4/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v50.5.4/js/danoni_main.js)
+> / 🎣 [**v51.0.2**](./Changelog-latest#v5102-2026-09-25)
 
 ## v50.5.3 ([2026-09-23](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.3))
 
