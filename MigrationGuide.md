@@ -170,6 +170,9 @@ g_customJsObj.preTitle.push(() => {
     // g_gaugeOptionObjにinitXXX/rcvXXX/dmgXXX/clearXXX/typeXXX/varXXXのデフォルト値を展開
     restoreLegacyGaugeReference();
 
+    // g_headerObjにlifeBorders/lifeRecoverys/lifeDamages/lifeInitsを展開　※v51.0.2以降使用可能
+    restoreLegacyGaugeHeaderReference();
+
     // ここにゲージ計算用スクリプトを挟む
     // 最終的に g_gaugeOptionObj.gaugeNormals/gaugeHardsなどのゲージ名毎の回復・ダメージ量などを設定
 
