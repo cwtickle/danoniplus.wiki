@@ -110,8 +110,28 @@ const g_gaugeDefObj = {
     Easy: { Border: 70, Recovery: 4, Damage: 7, Init: 25, Variable: C_FLG_ON, headerOverridable: true, deriveRecoveryFrom: `Normal` },
 };
 ```
+#### 1-4. 譜面ヘッダー（difData）、g_presetObj.gaugeにおけるゲージ設定
+- 対応するオブジェクトが`g_gaugeHeaderObj`に変わります。
+- 他と同じく、ゲージ種類別⇒譜面別の配列から、譜面別⇒ゲージ種類別のオブジェクトに変わります。
 
-#### 1-4. ゲージ種類別の回復・ダメージ量の譜面別設定
+##### 変更前
+```js
+g_headerObj.lifeBorders = [`x`, 70, 80];
+g_headerObj.lifeRecoverys = [4, 2, 1];
+g_headerObj.lifeDamages = [40, 10, 8];
+g_headerObj.lifeInits = [25, 25, 25];
+```
+
+##### 変更後
+```js
+g_gaugeHeaderObj = {
+    0: { Border: `x`, Recovery: 4, Damage: 40, Init: 25 },
+    1: { Border: 70, Recovery: 2, Damage: 10, Init: 25 },
+    2: { Border: 80, Recovery: 1, Damage: 8, Init: 25 },
+};
+```
+
+#### 1-5. ゲージ種類別の回復・ダメージ量の譜面別設定
 - 対応するオブジェクトが`g_gaugeSelObj`に変わります。
 - `g_gaugeSelObj`の各種設定は、オーバーライドする値を指定するようにします。
 - 指定が無い場合は、従来の適用順の通りg_presetObj.gauge/gaugeCustomやdifDataなどの値から適用されます。  
