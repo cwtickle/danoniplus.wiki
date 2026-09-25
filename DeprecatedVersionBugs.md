@@ -10,6 +10,9 @@
 このため、バージョン固有の不具合については未調査です。ご注意ください。
 また、最終パッチバージョン以前のバージョンでは、ここに掲載している以外の別の不具合が残っている可能性があります。  
 
+## v48
+- (現状なし)
+
 ## v47
 - カラーピッカーの作成処理で入力値のsetColorが10を超えた場合にエラーが出る可能性がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - makeInfoWindowに引数が無いことにより、無音時のメッセージ位置が想定と異なる場合がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
