@@ -50,7 +50,7 @@
 
 [![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v50.5.3/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.3/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v50.5.3/support/v50?style=social)](https://github.com/cwtickle/danoniplus/compare/v50.5.3...support/v50#files_bucket)
 
-- 🛠️ 矢印・フリーズアローがすべて流れ終わった後に限り、別タブ移動によるポーズをスキップするよう変更 ( PR [#2237](https://github.com/cwtickle/danoniplus/pull/2237) )
+- 🛠️ 矢印・フリーズアローがすべて流れ終わった後に限り、別タブ移動によるポーズをスキップするよう変更 ( PR [#2236](https://github.com/cwtickle/danoniplus/pull/2236) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v50.5.3)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v50.5.2...v50.5.3#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v50.5.3)
