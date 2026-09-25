@@ -4,13 +4,13 @@
 [^ Back to Update Info](./UpdateInfo#-v44-changelog)
 
 [**<- v45**](./Changelog-v45) | **v44** | [**v43 ->**](./Changelog-v43)  
-(**🔖 [32 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av44)** )
+(**🔖 [33 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av44)** )
 
 ## 🔃 Files changed (v44)
 
 | Directory | FileName |  | Last Updated |
 | :--- | :--- | :--- | :--- |
-| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.5.25/danoni_main.js) | **v44.5.25** |
+| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.5.26/danoni_main.js) | **v44.5.26** |
 | /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.5.24/danoni_constants.js) | [v44.5.24](./Changelog-v44#v44524-2026-09-13) |
 
 <details>
@@ -27,6 +27,17 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v44.5.26 ([2026-09-25](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.26))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v44.5.26/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.5.26/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v44.5.26/support/v44?style=social)](https://github.com/cwtickle/danoniplus/compare/v44.5.26...support/v44#files_bucket)
+
+- 🐞 **C)** 画面リセット時にゲージの設定が初期状態に戻ってしまう問題を修正 ( PR [#2238](https://github.com/cwtickle/danoniplus/pull/2238) ) <- :boom: [**v9.4.0**](./Changelog-v9#v940-2019-10-20)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v44.5.26)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v44.5.25...v44.5.26#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v44.5.26)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.5.26/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.5.26/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v44.5.26/js/danoni_main.js)
+> / 🎣 [**v51.0.2**](./Changelog-latest#v5102-2026-09-25)
 
 ## v44.5.25 ([2026-09-23](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.25))
 
