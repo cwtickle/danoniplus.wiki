@@ -4,13 +4,13 @@
 [^ Back to Update Info](./UpdateInfo#-v49-changelog)
 
 [**<- v50**](./Changelog-v50) | **v49** | [**v48 ->**](./Changelog-v48)  
-(**🔖 [15 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av49)** )
+(**🔖 [16 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av49)** )
 
 ## 🔃 Files changed (v49)
 
 | Directory | FileName |  | Last Updated |
 | :--- | :--- | :--- | :--- |
-| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.6.3/danoni_main.js) | **v49.6.3** |
+| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.6.4/danoni_main.js) | **v49.6.4** |
 | /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.6.2/danoni_constants.js) | [v49.6.2](./Changelog-v49#v4962-2026-09-13) |
 
 <details>
@@ -27,6 +27,17 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v49.6.4 ([2026-09-25](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.4))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v49.6.4/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.6.4/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v49.6.4/support/v49?style=social)](https://github.com/cwtickle/danoniplus/compare/v49.6.4...support/v49#files_bucket)
+
+- 🐞 **C)** 画面リセット時にゲージの設定が初期状態に戻ってしまう問題を修正 ( PR [#2238](https://github.com/cwtickle/danoniplus/pull/2238) ) <- :boom: [**v9.4.0**](./Changelog-v9#v940-2019-10-20)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v49.6.4)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v49.6.3...v49.6.4#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v49.6.4)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.6.4/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.6.4/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v49.6.4/js/danoni_main.js)
+> / 🎣 [**v51.0.2**](./Changelog-latest#v5102-2026-09-25)
 
 ## v49.6.3 ([2026-09-23](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.3))
 
