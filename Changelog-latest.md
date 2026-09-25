@@ -6,21 +6,21 @@
 [^ Back to Update Info](./UpdateInfo#-v51-changelog)
 
 | **v51** | [**v50 ->**](./Changelog-v50)  
-(**🔖 [2 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av51)** )
+(**🔖 [3 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av51)** )
 
 ## 🔃 Files changed (v51)
 
 | Directory | FileName |  | Last Updated |
 | :--- | :--- | :--- | :--- |
-| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v51.0.1/danoni_main.js) | **v51.0.1** |
-| /js/lib | dosConverter.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v51.0.0/dosConverter.js) | [v51.0.0](./Changelog-latest#v5100-2026-09-23) |
+| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v51.0.2/danoni_main.js) | **v51.0.2** |
+| /js/lib | dosConverter.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v51.0.2/dosConverter.js) | **v51.0.2** |
 | /js/lib | title.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v51.0.0/title.js) | [v51.0.0](./Changelog-latest#v5100-2026-09-23) |
-| /js/lib | settings.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v51.0.0/settings.js) | [v51.0.0](./Changelog-latest#v5100-2026-09-23) |
+| /js/lib | settings.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v51.0.2/settings.js) | **v51.0.2** |
 | /js/lib | keyconfig.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v51.0.0/keyconfig.js) | [v51.0.0](./Changelog-latest#v5100-2026-09-23) |
-| /js/lib | dataLoader.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v51.0.1/dataLoader.js) | **v51.0.1** |
+| /js/lib | dataLoader.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v51.0.1/dataLoader.js) | [v51.0.1](./Changelog-latest#v5101-2026-09-23) |
 | /js/lib | mainWindow.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v51.0.0/mainWindow.js) | [v51.0.0](./Changelog-latest#v5100-2026-09-23) |
 | /js/lib | result.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v51.0.0/result.js) | [v51.0.0](./Changelog-latest#v5100-2026-09-23) |
-| /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v51.0.0/danoni_constants.js) | [v51.0.0](./Changelog-latest#v5100-2026-09-23) |
+| /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v51.0.2/danoni_constants.js) | **v51.0.2** |
 
 <details>
 <summary>Changed file list before v50</summary>
@@ -36,6 +36,18 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v51.0.2 ([2026-09-25](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v51.0.2/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v51.0.2/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v51.0.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v51.0.2...master#files_bucket)
+
+- 🛠️ 譜面ヘッダー(difData)、g_presetObj.gauge由来のゲージ管理を他の構造に合わせる対応 ( PR [#2239](https://github.com/cwtickle/danoniplus/pull/2239) )
+- 🐞 **B)** difDataが未定義のときにゲージのborder値が正しく反映されない問題を修正 ( PR [#2238](https://github.com/cwtickle/danoniplus/pull/2238) ) <- :boom: [**v51.0.0**](./Changelog-latest#v5100-2026-09-23)
+- 🐞 **C)** 画面リセット時にゲージの設定が初期状態に戻ってしまう問題を修正 ( PR [#2238](https://github.com/cwtickle/danoniplus/pull/2238) ) <- :boom: [**v9.4.0**](./Changelog-v9#v940-2019-10-20)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v51.0.2)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v51.0.1...v51.0.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v51.0.2)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v51.0.2/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v51.0.2/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v51.0.2/js/danoni_main.js) [🔵](https://github.com/cwtickle/danoniplus/blob/v51.0.2/js/lib/danoni_constants.js)
 
 ## v51.0.1 ([2026-09-23](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.1))
 
