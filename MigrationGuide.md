@@ -184,23 +184,21 @@ const g_gaugeSelObj = {
 
 - 既存のカスタムJSで直接値書き換えを行っている場合は、上記仕様に合わせて変更するか、互換関数を使って対応します。
 - 互換関数は参照用として`restoreLegacyGaugeReference`と`restoreLegacyGaugeHeaderReference`、  
-更新反映用として`applyLegacyGaugeOverride`の計3つがあります。
-- 以下の使い方を想定しています。
+更新反映用として`applyLegacyGaugeOverrides`の計3つがあります。
+- 以下の使い方を想定しています。（v51.1.0以降）
 ```js
 g_customJsObj.preTitle.push(() => {
     // g_gaugeOptionObjにinitXXX/rcvXXX/dmgXXX/clearXXX/typeXXX/varXXXのデフォルト値を展開
     restoreLegacyGaugeReference();
 
-    // g_headerObjにlifeBorders/lifeRecoverys/lifeDamages/lifeInitsを展開　※v51.0.2以降使用可能
+    // g_headerObjにlifeBorders/lifeRecoverys/lifeDamages/lifeInitsを展開
     restoreLegacyGaugeHeaderReference();
 
     // ここにゲージ計算用スクリプトを挟む
     // 最終的に g_gaugeOptionObj.gaugeNormals/gaugeHardsなどのゲージ名毎の回復・ダメージ量などを設定
 
-    // この処理によって、新形式（g_gaugeSelObj[scoreId][_name]）へ書き出す
-    applyLegacyGaugeOverride(`Normal`);        // g_gaugeOptionObj.gaugeNormals
-    applyLegacyGaugeOverride(`Hard`);          // g_gaugeOptionObj.gaugeHards
-    applyLegacyGaugeOverride(`NoRecovery`);    // g_gaugeOptionObj.gaugeNoRecoverys
+    // この処理によって、新形式（g_gaugeResolvedObj[scoreId][_name]）へ書き出す
+    applyLegacyGaugeOverrides();
 });
 ```
 - 注意点として、従来動的に作成していた`custom/custom0/custom1/...`は作成しないため、  
