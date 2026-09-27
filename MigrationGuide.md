@@ -13,6 +13,15 @@ ReleasesのFiles Changedの項目を参照してください。
 
 - ゲージ設定を格納しているg_gaugeOptionObjの役割がv51から変わりました。
 
+|オブジェクト|役割|
+|----|----|
+|g_gaugeOptionObj|ライフ・ノルマ制でのデフォルト定義順|
+|g_gaugeDefObj|なにも定義が無い場合のデフォルト（最大ライフ値以外はデフォルトの値）|
+|g_gaugeHeaderObj|譜面ヘッダー(difData)、g_presetObj.gauge由来の譜面別定義　（適用先は不定で、g_gaugeDefObjのプロパティでheaderOverridable＝trueのものかつゲージ名順序が前のものが置き換えられる）|
+|g_gaugeSelObj.default|カスタムゲージ定義＋g_presetObj.gaugeCustom由来の定義|
+|g_gaugeSelObj[scoreId]|譜面別のゲージ定義。優先度は最も高い|
+|g_gaugeResolvedObj[scoreId]|譜面別のゲージ定義（最終反映版）|
+
 #### 1-1. ライフ・ノルマ制でのデフォルト定義順設定
 - 変更なし。
 
