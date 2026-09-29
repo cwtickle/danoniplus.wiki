@@ -4,16 +4,16 @@
 [^ Back to Update Info](./UpdateInfo#-v50-changelog)
 
 [**<- v51**](./Changelog-latest) | **v50** | [**v49 ->**](./Changelog-v49)  
-(**🔖 [13 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av50)** )
+(**🔖 [14 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av50)** )
 
 ## 🔃 Files changed (v50)
 
 | Directory | FileName |  | Last Updated |
 | :--- | :--- | :--- | :--- |
-| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.4/danoni_main.js) | **v50.5.4** |
+| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.5/danoni_main.js) | **v50.5.5** |
 | /js/lib | dosConverter.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.0/dosConverter.js) | [v50.5.0](./Changelog-v50#v5050-2026-09-13) |
-| /js/lib | title.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.0/title.js) | [v50.5.0](./Changelog-v50#v5050-2026-09-13) |
-| /js/lib | settings.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.4/settings.js) | **v50.5.4** |
+| /js/lib | title.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.5/title.js) | **v50.5.5** |
+| /js/lib | settings.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.4/settings.js) | [v50.5.4](./Changelog-v50#v5054-2026-09-25) |
 | /js/lib | keyconfig.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.1/keyconfig.js) | [v50.5.1](./Changelog-v50#v5051-2026-09-15) |
 | /js/lib | dataLoader.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.3/dataLoader.js) | [v50.5.3](./Changelog-v50#v5053-2026-09-23) |
 | /js/lib | mainWindow.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.0/mainWindow.js) | [v50.5.0](./Changelog-v50#v5050-2026-09-13) |
@@ -34,6 +34,17 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v50.5.5 ([2026-09-29](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.5))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v50.5.5/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.5/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v50.5.5/support/v50?style=social)](https://github.com/cwtickle/danoniplus/compare/v50.5.5...support/v50#files_bucket)
+
+- 🐞 **C)** 選曲時のフォントサイズ指定方法の誤りを修正 ( PR [#2248](https://github.com/cwtickle/danoniplus/pull/2248) ) <- :boom: [**v41.0.0**](./Changelog-v41#v4100-2025-04-12)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v50.5.5)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v50.5.4...v50.5.5#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v50.5.5)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.5/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.5/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v50.5.5/js/danoni_main.js)
+> / 🎣 [**v51.1.1**](./Changelog-latest#v5111-2026-09-29)
 
 ## v50.5.4 ([2026-09-25](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.4))
 
