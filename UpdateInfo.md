@@ -12,10 +12,11 @@
 
 - カスタムゲージ及びゲージ個別設定について1譜面目のみ適用できるヘッダーを追加
 - ゲージ設定周りのコード整理、g_gaugeOptionObjの構造見直し
+- ショートカットキーのローカルストレージ保存に対応
 
 ### 💡 Feature Updates
 
-- [v51.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.0) / [v51.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v51.1.0) / [**v51.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.0)
+- [v51.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v51.3.0) / [v51.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.0) / [v51.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v51.1.0) / [**v51.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.0)
 
 ### 📔 Documentation
 
