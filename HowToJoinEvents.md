@@ -39,9 +39,9 @@
 - Dancing☆Onigiri (CW Edition)では、譜面中に[hashTag](./dos-h0018-hashTag)項目を入れるだけでOKです。  
 ※イベントのハッシュタグ名はイベントにより異なります。
 ```
-|hashTag=#festa7_26|
-|hashTag=#kirizma #festa7_26|　※キリズマの場合
-|hashTag=#punpane #festa7_26|　※パンパネの場合
+|hashTag=#festa7_26w|
+|hashTag=#kirizma #festa7_26w|　※キリズマの場合
+|hashTag=#punpane #festa7_26w|　※パンパネの場合
 ```
 
 ### 5. 本体のバージョンアップを行う
@@ -87,8 +87,9 @@
 - 作品提出締切を過ぎてから数日間のみ設定されます。このタイミングでは作品の追加はできません。
 
 ### 3. 飛び入り作品の投稿
-- 多鍵祭 '26では、飛び入り作品の提出は、原則として[専用のフォーム](https://docs.google.com/forms/d/e/1FAIpQLSceVS2q7j1iQwz4xEU8KO5XuRU7Hrp0I3FEEOZ4P-Bq1N1OOQ/viewform)から行って下さい。
-- 投稿できる期間に制限がありますので、イベントページを確認してください。
+- 多鍵祭 '26 Winterでは、飛び入り作品の提出は、原則としてから専用のフォームまたはダンおにDiscordサーバーの#新作情報 チャンネルで行って下さい。
+- X（旧Twitter）のみでの投稿は、運営が捕捉しそこねる可能性があるため、お控えください。
+- 投稿できる期間に制限がありますので、イベントページから最新の情報をご確認ください。
 
 <!--
 - 開催日以降に作品投稿する場合、Twitterから投稿します。  
