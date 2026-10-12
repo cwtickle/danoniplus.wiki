@@ -3,7 +3,7 @@
 | [< 実行時エラー一覧](./ErrorList) || **ID一覧** | [オブジェクト一覧 >](./ObjectReferenceIndex) |
 
 # IDリファレンス
-- Base Version: [**v50.1.0**](./Changelog-v50#5010-2026-08-29)  
+- Base Version: [**v51.4.0**](./Changelog-latest#5140-2026-10-13)  
 
 ## タイトル画面（通常モード）
 <img src="./wiki/id01_title.png" width="100%">
@@ -348,8 +348,8 @@
   - scKeyConfig
 - btnPlay [[lbl.b_play](obj-v0015-g_lblNameObj#画面移動系ボタン)]
   - scPlay
-- btnDisplay
-  - scDisplay
+- btnNextSetting
+  - scNextSetting
 - btnSave [[lbl.dataSave](obj-v0015-g_lblNameObj#固定ボタン)]
   - scSave
 - btnReset - ローカルストレージのデータ管理遷移ボタン
@@ -430,8 +430,8 @@
   - scKeyConfig
 - btnPlay [[lbl.b_play](obj-v0015-g_lblNameObj#画面移動系ボタン)]
   - scPlay
-- btnSettings
-  - scSettings
+- btnNextSetting
+  - scNextSetting
 - btnSave [[lbl.dataSave](obj-v0015-g_lblNameObj#固定ボタン)]
   - scSave
 - btnReset - ローカルストレージのデータ管理遷移ボタン
@@ -566,8 +566,8 @@
   - scKeyConfig
 - btnPlay [[lbl.b_play](obj-v0015-g_lblNameObj#画面移動系ボタン)]
   - scPlay
-- btnexSetting
-  - scexSetting
+- btnNextSetting
+  - scNextSetting
 - btnSave [[lbl.dataSave](obj-v0015-g_lblNameObj#固定ボタン)]
   - scSave
 - btnReset - ローカルストレージのデータ管理遷移ボタン
