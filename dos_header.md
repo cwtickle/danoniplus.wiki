@@ -43,6 +43,7 @@ ParaFla版をベースとしているため、ほとんどの項目はそのま�
    - motionUse, scrollUse, shuffleUse, ... etc
 - [displayUse](dos-h0057-displayUse) ([🔧](dos-s0006-settingUse#オプション有効化設定-g_presetobjsettinguse)) [:pencil:](dos-h0057-displayUse/_edit) Display項目の利用有無, 初期値設定
    - stepZoneUse, judgmentUse, fastSlowUse, ... etc
+- [displayWindowUse / exSettingWindowUse](./dos-h0106-displayWindowUse) [:pencil:](./dos-h0106-displayWindowUse/_edit) Display画面及びEx-Settings画面そのものの非表示設定
 - [displayChainOFF](dos-h0064-displayChainOFF) [:pencil:](dos-h0064-displayChainOFF/_edit) Display項目の連動OFF設定
    - backgroundChainOFF, arrowEffectChainOFF, specialChainOFF, ... etc
 - [transKeyUse](dos-h0024-transKeyUse) (◇) [:pencil:](dos-h0024-transKeyUse/_edit) 別キーモードの利用有無
