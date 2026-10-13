@@ -90,6 +90,7 @@
 |setShadowColorX|["#66666660", "#6666ff60", "#3366cc60", "#99339960", "#99333360"]|カスタムキー(Xkey)における色番号毎の矢印色（影矢印）|
 |frzColorX|[<br>　["#cccccc","#999999","#cccc33","#999933"],<br>　["#ff66e3","#0011ff","#cccc33","#999933"],<br>　["#66ffff","#6600ff","#cccc33","#999933"],<br>　["#cc99cc","#ff99ff","#cccc33","#999933"],<br>　["#ff6666","#ff9999","#cccc33","#999933"]<br>]|カスタムキー(Xkey)における色番号毎のフリーズアロー色（通常時の本体・帯、ヒット時の本体・帯）|
 |frzShadowColorX|ー|カスタムキー(Xkey)における色番号毎のフリーズアロー色（影矢印）※枠だけあるが現状未使用|
+|shortcutX|{ Retry: 144, TitleBack: 27 }|ショートカット情報（変化があった場合のみ）|
 
 #### 作品別 (廃止項目)
 
@@ -119,11 +120,13 @@
 |setShadowColor|["#66666660", "#6666ff60", "#3366cc60", "#99339960", "#99333360"]|色番号毎の矢印色（影矢印）|
 |frzColor|[<br>　["#cccccc","#999999","#cccc33","#999933"],<br>　["#ff66e3","#0011ff","#cccc33","#999933"],<br>　["#66ffff","#6600ff","#cccc33","#999933"],<br>　["#cc99cc","#ff99ff","#cccc33","#999933"],<br>　["#ff6666","#ff9999","#cccc33","#999933"]<br>]|色番号毎のフリーズアロー色（通常時の本体・帯、ヒット時の本体・帯）|
 |frzShadowColor|ー|色番号毎のフリーズアロー色（影矢印）※枠だけあるが現状未使用|
+|shortcut|{ Retry: 144, TitleBack: 27 }|ショートカット情報（変化があった場合のみ）|
 
 ### 更新履歴
 
 |Version|変更内容|
 |----|----|
+|[v51.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v51.4.0)|・キー別及び作品別のカスタムキーにショートカットキーを追加|
 |[v48.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v48.3.0)|・作品別のキーについて、判定キャラクタ位置とショートカット表示位置を追加|
 |[v41.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v41.3.0)|・ロケール(共通)設定に選曲用BGM音量を追加|
 |[v41.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v41.0.0)|・作品別のキーについて、選曲モード用に区別できるよう変更|
