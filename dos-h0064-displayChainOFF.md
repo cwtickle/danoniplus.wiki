@@ -2,7 +2,7 @@
 
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [設定時の初期設定](dos_header#-設定時の初期設定)
 
-| [<- displayUse](dos-h0057-displayUse) | **displayChainOFF** | [transKeyUse ->](dos-h0024-transKeyUse) |
+| [<- displayWindowUse / exSettingWindowUse](dos-h0106-displayWindowUse) | **displayChainOFF** | [transKeyUse ->](dos-h0024-transKeyUse) |
 
 ## displayChainOFF<br>(stepZone, judgment, lifeGauge, score, musicInfo, filterLine, velocity, color, background, arrowEffect, special)
 - Display項目の連動OFF設定
@@ -49,4 +49,4 @@ Displayオプションの設定をONにしたときに、
 |[v45.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.0.0)|・名称変更により、speedChainOFFをvelocityChainOFFに変更|
 |[v14.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v14.0.2)|・初回実装|
 
-| [<- displayUse](dos-h0057-displayUse) | **displayChainOFF** | [transKeyUse ->](dos-h0024-transKeyUse) |
+| [<- displayWindowUse / exSettingWindowUse](dos-h0106-displayWindowUse) | **displayChainOFF** | [transKeyUse ->](dos-h0024-transKeyUse) |
