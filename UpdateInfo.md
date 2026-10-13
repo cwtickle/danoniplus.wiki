@@ -22,7 +22,9 @@
 
 ### 📔 Documentation
 
-- 譜面ヘッダー仕様 ( [customGauge](./dos-h0053-customGauge) / [gaugeX](./dos-h0022-gaugeX) )
+- [ID一覧](./IdReferenceIndex)
+- 譜面ヘッダー仕様 ( [customGauge](./dos-h0053-customGauge) / [gaugeX](./dos-h0022-gaugeX) / [displayWindowUse / exSettingWindowUse](./dos-h0106-displayWindowUse) )
+- [ローカルストレージ仕様](./LocalStorage)
 - [アップグレードガイド](./MigrationGuide)
 
 ## ⭐ v50 ([Changelog](./Changelog-v50))
