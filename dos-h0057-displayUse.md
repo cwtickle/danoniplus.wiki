@@ -2,7 +2,7 @@
 
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [設定時の初期設定](dos_header#-設定時の初期設定)
 
-| [<- settingUse](dos-h0035-settingUse) | **displayUse** | [displayChainOFF ->](dos-h0064-displayChainOFF) |
+| [<- settingUse](dos-h0035-settingUse) | **displayUse** | [displayWindowUse / exSettingWindowUse ->](dos-h0106-displayWindowUse) |
 
 ## displayUse<br>(stepZone, judgment, lifeGauge, score, musicInfo, filterLine, velocity, color, background, arrowEffect, special)
 - Display項目の利用有無, 初期値設定
@@ -86,4 +86,4 @@ g_presetObj.settingUse = {
 |[v13.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v13.4.0)|・Display:Judgmentの種別細分化に伴う項目追加|
 |[v11.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v11.0.0)|・初回実装|
 
-| [<- settingUse](dos-h0035-settingUse) | **displayUse** | [displayChainOFF ->](dos-h0064-displayChainOFF) |
+| [<- settingUse](dos-h0035-settingUse) | **displayUse** | [displayWindowUse / exSettingWindowUse ->](dos-h0106-displayWindowUse) |
