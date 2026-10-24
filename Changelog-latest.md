@@ -6,28 +6,28 @@
 [^ Back to Update Info](./UpdateInfo#-v51-changelog)
 
 | **v51** | [**v50 ->**](./Changelog-v50)  
-(**🔖 [11 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av51)** )
+(**🔖 [12 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av51)** )
 
 ## 🔃 Files changed (v51)
 
 | Directory | FileName |  | Last Updated |
 | :--- | :--- | :--- | :--- |
-| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v51.4.1/danoni_main.js) | **v51.4.1** |
+| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v51.4.2/danoni_main.js) | **v51.4.2** |
 | /js/lib | dosConverter.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v51.4.0/dosConverter.js) | [v51.4.0](./Changelog-latest#v5140-2026-10-13) |
 | /js/lib | title.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v51.1.1/title.js) | [v51.1.1](./Changelog-latest#v5111-2026-09-29) |
 | /js/lib | settings.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v51.4.0/settings.js) | [v51.4.0](./Changelog-latest#v5140-2026-10-13) |
 | /js/lib | keyconfig.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v51.4.0/keyconfig.js) | [v51.4.0](./Changelog-latest#v5140-2026-10-13) |
-| /js/lib | dataLoader.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v51.4.1/dataLoader.js) | **v51.4.1** |
-| /js/lib | mainWindow.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v51.4.1/mainWindow.js) | **v51.4.1** |
+| /js/lib | dataLoader.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v51.4.1/dataLoader.js) | [v51.4.1](./Changelog-latest#v5141-2026-10-21) |
+| /js/lib | mainWindow.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v51.4.2/mainWindow.js) | **v51.4.2** |
 | /js/lib | result.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v51.0.0/result.js) | [v51.0.0](./Changelog-latest#v5100-2026-09-23) |
-| /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v51.4.1/danoni_constants.js) | **v51.4.1** |
+| /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v51.4.2/danoni_constants.js) | **v51.4.2** |
 
 <details>
 <summary>Changed file list before v50</summary>
 
 | Directory | FileName |  | Last Updated |
 | :--- | :--- | :--- | :--- |
-| /css | danoni_main.css | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.1.0/danoni_main.css) | [v50.1.0](./Changelog-latest#v5010-2026-08-29) |
+| /css | danoni_main.css | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.1.0/danoni_main.css) | [v50.1.0](./Changelog-v50#v5010-2026-08-29) |
 | /js/lib | danoni_localbinary.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v15.1.0/danoni_localbinary.js) | [v15.1.0](./Changelog-v15#v1510-2020-05-21) |
 | /skin | danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.0.0/skin_css.zip) | [v48.0.0](./Changelog-v48#v4800-2026-05-17) |
 | /img | aaShadow.svg<br>arrow.svg<br>arrowShadow.svg<br>borderline.svg<br>c.svg<br>cursor.svg<br>giko.svg<br>iyo.svg<br>monar.svg<br>morara.svg<br>onigiri.svg | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v15.1.0/img.zip) | [v15.1.0](./Changelog-v15#v1510-2020-05-21) |
@@ -36,6 +36,16 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v51.4.2 ([2026-10-24](https://github.com/cwtickle/danoniplus/releases/tag/v51.4.2))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v51.4.2/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v51.4.2/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v51.4.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v51.4.2...master#files_bucket)
+
+- 🐞 **B)** StepArea設定の一部設定（Mismatchedなど）が機能していない問題を修正 ( PR [#2271](https://github.com/cwtickle/danoniplus/pull/2271) ) <- :boom: [**v51.2.0**](./Changelog-latest#v5120-2026-10-03)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v51.4.2)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v51.4.1...v51.4.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v51.4.2)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v51.4.2/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v51.4.2/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v51.4.2/js/danoni_main.js) [🔵](https://github.com/cwtickle/danoniplus/blob/v51.4.2/js/lib/danoni_constants.js)
 
 ## v51.4.1 ([2026-10-21](https://github.com/cwtickle/danoniplus/releases/tag/v51.4.1))
 
