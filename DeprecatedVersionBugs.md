@@ -11,14 +11,19 @@
 また、最終パッチバージョン以前のバージョンでは、ここに掲載している以外の別の不具合が残っている可能性があります。  
 
 ## v48
-- (現状なし)
+- キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
+- 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒ ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 
 ## v47
+- キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
+- 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - カラーピッカーの作成処理で入力値のsetColorが10を超えた場合にエラーが出る可能性がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - makeInfoWindowに引数が無いことにより、無音時のメッセージ位置が想定と異なる場合がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - 選曲画面で、曲の切り替え時に一時的に古い音楽が再生されることがあり、キー設定の操作を繰り返すと、切り離されたプレビューリソースが残ってしまうことがある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 
 ## v46
+- キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
+- 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - カラーピッカーの作成処理で入力値のsetColorが10を超えた場合にエラーが出る可能性がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - makeInfoWindowに引数が無いことにより、無音時のメッセージ位置が想定と異なる場合がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - 選曲画面で、曲の切り替え時に一時的に古い音楽が再生されることがあり、キー設定の操作を繰り返すと、切り離されたプレビューリソースが残ってしまうことがある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
@@ -29,6 +34,8 @@
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 
 ## v45
+- キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
+- 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - カラーピッカーの作成処理で入力値のsetColorが10を超えた場合にエラーが出る可能性がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - makeInfoWindowに引数が無いことにより、無音時のメッセージ位置が想定と異なる場合がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - 選曲画面で、曲の切り替え時に一時的に古い音楽が再生されることがあり、キー設定の操作を繰り返すと、切り離されたプレビューリソースが残ってしまうことがある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
@@ -43,6 +50,8 @@
 ※ 座標計算方法が異なるため、同様の修正は不可。リンク先は参考
 
 ## v43
+- キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
+- 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - カラーピッカーの作成処理で入力値のsetColorが10を超えた場合にエラーが出る可能性がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - makeInfoWindowに引数が無いことにより、無音時のメッセージ位置が想定と異なる場合がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - 選曲画面で、曲の切り替え時に一時的に古い音楽が再生されることがあり、キー設定の操作を繰り返すと、切り離されたプレビューリソースが残ってしまうことがある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
@@ -57,6 +66,8 @@
 ※ 座標計算方法が異なるため、同様の修正は不可。リンク先は参考
 
 ## v42
+- キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
+- 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - カラーピッカーの作成処理で入力値のsetColorが10を超えた場合にエラーが出る可能性がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - makeInfoWindowに引数が無いことにより、無音時のメッセージ位置が想定と異なる場合がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - 選曲画面で、曲の切り替え時に一時的に古い音楽が再生されることがあり、キー設定の操作を繰り返すと、切り離されたプレビューリソースが残ってしまうことがある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
@@ -72,6 +83,8 @@
 - getTransform関数の定義に誤りがあり、利用できない ⇒ ( [v44.5.5](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.5) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.4...v44.5.5) )
 
 ## v41
+- キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
+- 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - カラーピッカーの作成処理で入力値のsetColorが10を超えた場合にエラーが出る可能性がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - makeInfoWindowに引数が無いことにより、無音時のメッセージ位置が想定と異なる場合がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - 選曲画面で、曲の切り替え時に一時的に古い音楽が再生されることがあり、キー設定の操作を繰り返すと、切り離されたプレビューリソースが残ってしまうことがある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
@@ -90,6 +103,8 @@
 - Displayオプションで右クリック操作時にundefinedが表示される ⇒ ( [v44.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.2.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1954) )
 
 ## v40
+- キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
+- 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - カラーピッカーの作成処理で入力値のsetColorが10を超えた場合にエラーが出る可能性がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - makeInfoWindowに引数が無いことにより、無音時のメッセージ位置が想定と異なる場合がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
@@ -109,6 +124,8 @@
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 
 ## v39
+- キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
+- 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - カラーピッカーの作成処理で入力値のsetColorが10を超えた場合にエラーが出る可能性がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - makeInfoWindowに引数が無いことにより、無音時のメッセージ位置が想定と異なる場合がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
@@ -119,6 +136,8 @@
 ※ 座標計算方法が異なるため、同様の修正は不可。リンク先は参考
 
 ## v38
+- キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
+- 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - カラーピッカーの作成処理で入力値のsetColorが10を超えた場合にエラーが出る可能性がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - makeInfoWindowに引数が無いことにより、無音時のメッセージ位置が想定と異なる場合がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
@@ -136,6 +155,8 @@
 - 譜面ファイル分割時にゲージ設定が想定通りにならない ⇒ ( [v42.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v42.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1898) )
 
 ## v37
+- キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
+- 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - カラーピッカーの作成処理で入力値のsetColorが10を超えた場合にエラーが出る可能性がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - makeInfoWindowに引数が無いことにより、無音時のメッセージ位置が想定と異なる場合がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
@@ -151,6 +172,8 @@
 - 個別色変化先に初期色が含まれていると、意図しないタイミングで色変化してしまう ⇒ ( [v42.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1902) )
 
 ## v36
+- キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
+- 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - カラーピッカーの作成処理で入力値のsetColorが10を超えた場合にエラーが出る可能性がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - makeInfoWindowに引数が無いことにより、無音時のメッセージ位置が想定と異なる場合がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
@@ -168,6 +191,8 @@
 - キーパターンが別キーモードで、デフォルトの曲中ショートカットが異なる場合に曲中ショートカットキーが変わらない ⇒ ( [v39.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v39.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1773) )
 
 ## v35
+- キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
+- 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - makeInfoWindowに引数が無いことにより、無音時のメッセージ位置が想定と異なる場合がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
@@ -183,6 +208,8 @@
 - 加算するモーションフレーム数の計算方法に問題があり、Motionオプションによってはステップゾーン上の位置からずれることがある ⇒ ( [v38.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v38.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1734) )
 
 ## v34
+- キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
+- 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - makeInfoWindowに引数が無いことにより、無音時のメッセージ位置が想定と異なる場合がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
@@ -191,6 +218,8 @@
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 
 ## v33
+- キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
+- 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - makeInfoWindowに引数が無いことにより、無音時のメッセージ位置が想定と異なる場合がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 - 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
@@ -209,6 +238,8 @@
 - ダミーフリーズアローヒット時に、開始矢印の塗りつぶし色が消えてしまう ⇒ ( [v37.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v37.0.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1680) )
 
 ## v32
+- キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
+- 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
@@ -229,6 +260,8 @@
 - フリーズアローの終点と始点が近いとき、キーを押しても次のフリーズアローが反応しないことがある ⇒ ( [v35.4.3](https://github.com/cwtickle/danoniplus/releases/tag/v35.4.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1627) )
 
 ## v31
+- キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
+- 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
@@ -248,6 +281,8 @@
 - HitPosition設定が機能していない ⇒ ( [v34.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v34.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1579) )
 
 ## v30
+- キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
+- 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
@@ -269,6 +304,8 @@
 - フリーズアローの終点と次のフリーズアローの始点が近い場合に先のフリーズアローで枠内NG判定を出すと、後のフリーズアローが反応しなくなる場合がある ⇒ ( [v33.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v33.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1530) )
 
 ## v29
+- キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
+- 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
@@ -280,6 +317,8 @@
 - 加算するモーションフレーム数の計算方法に問題があり、Motionオプションによってはステップゾーン上の位置からずれることがある ⇒ ( [v38.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v38.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/1734) )
 
 ## v28
+- キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
+- 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
@@ -296,6 +335,8 @@
 - 譜面リストで、上下キーを使って選択した譜面がキー数違いのときにキーコンフィグ画面へ移動すると画面が止まる ⇒ ( [v31.0.1](https://github.com/cwtickle/danoniplus/releases/tag/v31.0.1), [v31.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v31.6.0) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1446), [Fix2](https://github.com/cwtickle/danoniplus/pull/1470) )
 
 ## v27
+- キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
+- 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
@@ -313,6 +354,8 @@
 - カスタムキー定義におけるdivXが未定義のとき、ステップゾーンが横に並ばない ⇒ ( [v30.2.3](https://github.com/cwtickle/danoniplus/releases/tag/v30.2.3) / [Fix](https://github.com/cwtickle/danoniplus/pull/1414) )
 
 ## v26
+- キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
+- 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
@@ -332,6 +375,8 @@
 - Motionオプションを使用し、フリーズアローについてタイミングをずらして押したとき、そのズレの中にストップが含まれていると、処理が止まる可能性がある ⇒ ( [v29.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v29.3.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1366) )
 
 ## v25
+- キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
+- 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
@@ -353,6 +398,8 @@
 - フリーズアローを強制削除した場合の判定関数の引数が判定対象の差分フレーム数になっていない ⇒ ( [v28.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1343) )
 
 ## v24
+- キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
+- 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
@@ -365,6 +412,8 @@
 - Chrome系のブラウザで右シフトキーを使ったショートカットが動作しない ⇒ ( [v34.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v34.5.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1593) )
 
 ## v23
+- キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
+- 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
@@ -384,6 +433,8 @@
 - 重複するID名があり、デザインをカスタムjs側から変更することができない場合がある ⇒ ( [v27.8.1](https://github.com/cwtickle/danoniplus/releases/tag/v27.8.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1300) )
 
 ## v22
+- キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
+- 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
@@ -402,6 +453,8 @@
 - 9Akeyでキーパターン移動中に9Bkeyを通過すると9Akey(Pattern: 1)の配色がおかしくなる ⇒ ( [v24.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v24.5.1) ) ※実装方法が異なるため、同様の修正が困難
 
 ## v21
+- キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
+- 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
@@ -419,6 +472,8 @@
 - 重複するID名があり、デザインをカスタムjs側から変更することができない場合がある ⇒ ( [v27.8.1](https://github.com/cwtickle/danoniplus/releases/tag/v27.8.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1300) )
 
 ## v20
+- キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
+- 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
@@ -444,6 +499,8 @@
 - 遅めにフリーズアローを押し始めると、終端の直後に次のフリーズアローが存在する場合にのみ、最後まで押し切ってもイクナイ判定となってしまう ⇒ ( [v23.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1110) )
 
 ## v19
+- キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
+- 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
@@ -459,6 +516,8 @@
 - フリーズアローを強制削除した場合の判定関数の引数が判定対象の差分フレーム数になっていない ⇒ ( [v28.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v28.5.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1343) )
 
 ## v18
+- キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
+- 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
@@ -483,6 +542,8 @@
 - 空の矢印データを含む譜面にS-Randomをかけるとフルコン演出が早まって表示される ⇒ ( [v21.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1044) )
 
 ## v17
+- キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
+- 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
@@ -507,6 +568,8 @@
 - 空の矢印データを含む譜面にS-Randomをかけるとフルコン演出が早まって表示される ⇒ ( [v21.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1044) )
 
 ## v16
+- キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
+- 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
@@ -531,6 +594,8 @@
 - 空の矢印データを含む譜面にS-Randomをかけるとフルコン演出が早まって表示される ⇒ ( [v21.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1044) )
 
 ## v15
+- キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
+- 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
@@ -562,6 +627,8 @@ ColorTypeの挙動により、Display:Colorの切り替えができてしまう 
 speed_changeが優先されてしまう ⇒ ( [v18.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v18.1.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/884) )
 
 ## v14
+- キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
+- 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
@@ -583,6 +650,8 @@ speed_changeが優先されてしまう ⇒ ( [v18.1.0](https://github.com/cwtic
 - 遅めにフリーズアローを押し始めると、終端の直後に次のフリーズアローが存在する場合にのみ、最後まで押し切ってもイクナイ判定となってしまう ⇒ ( [v23.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v23.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1110) )
 
 ## v13
+- キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
+- 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
@@ -616,6 +685,8 @@ speed_changeが優先されてしまう ⇒ ( [v18.1.0](https://github.com/cwtic
 - リトライ時に稀に早回しになる ⇒ ( [v16.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v16.2.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/810) )
 
 ## v12
+- キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
+- 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
@@ -654,6 +725,8 @@ speed_changeが優先されてしまう ⇒ ( [v18.1.0](https://github.com/cwtic
 - 特殊キーの後に通常キーの譜面があると譜面選択ができなくなる ⇒ ( [v15.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v15.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/729) )
 
 ## v11
+- キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
+- 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - 譜面ヘッダーでspeedUse=falseを指定するとSpeedとDisplay設定内のVelocityがどちらも無効になる ⇒ ( [v44.5.4](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.4) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.3...v44.5.4) )
@@ -692,6 +765,8 @@ speed_changeが優先されてしまう ⇒ ( [v18.1.0](https://github.com/cwtic
 差分フレーム数としてマイナス値が渡せていない ⇒ ( [v14.3.4](https://github.com/cwtickle/danoniplus/releases/tag/v14.3.4) / [Fix](https://github.com/cwtickle/danoniplus/pull/684) )
 
 ## v10
+- キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
+- 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
@@ -733,6 +808,8 @@ speed_changeが優先されてしまう ⇒ ( [v18.1.0](https://github.com/cwtic
 - スコアを独自計算している場合、ハイスコア差分が計算されない ⇒ ( [v12.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v12.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/616) )
 
 ## v9
+- キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
+- 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - キーパターンが別キーモードで、デフォルトの曲中ショートカットが異なる場合に曲中ショートカットキーが変わらない ⇒ ( [v39.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v39.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1773) )
@@ -750,6 +827,7 @@ speed_changeが優先されてしまう ⇒ ( [v18.1.0](https://github.com/cwtic
 - 空の矢印データを含む譜面にS-Randomをかけるとフルコン演出が早まって表示される ⇒ ( [v21.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v21.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1044) )
 
 ## v8
+- キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
 - 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - キーパターンが別キーモードで、デフォルトの曲中ショートカットが異なる場合に曲中ショートカットキーが変わらない ⇒ ( [v39.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v39.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1773) )
@@ -786,6 +864,7 @@ speed_changeが優先されてしまう ⇒ ( [v18.1.0](https://github.com/cwtic
 - MacOS, iOS (Safari)においてエンコードした音楽データが再生できない ⇒ ( [v9.4.15](https://github.com/cwtickle/danoniplus/releases/tag/v9.4.15) / [Fix](https://github.com/cwtickle/danoniplus/compare/v9.4.14...v9.4.15) )
 
 ## v7
+- キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
 - 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
@@ -819,6 +898,7 @@ speed_changeが優先されてしまう ⇒ ( [v18.1.0](https://github.com/cwtic
 - MacOS, iOS (Safari)においてWeb Audio APIが動作しない ⇒ ( [v10.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v10.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/527) )
 
 ## v6
+- キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
 - 初回プレイ時、別タブから復帰時などのケースで音源のオフセットずれが起きる ⇒ ( [v49.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2199) )
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 - キーパターンが別キーモードで、デフォルトの曲中ショートカットが異なる場合に曲中ショートカットキーが変わらない ⇒ ( [v39.6.1](https://github.com/cwtickle/danoniplus/releases/tag/v39.6.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1773) )
