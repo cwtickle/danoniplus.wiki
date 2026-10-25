@@ -4,21 +4,21 @@
 [^ Back to Update Info](./UpdateInfo#-v50-changelog)
 
 [**<- v51**](./Changelog-latest) | **v50** | [**v49 ->**](./Changelog-v49)  
-(**🔖 [16 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av50)** )
+(**🔖 [17 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av50)** )
 
 ## 🔃 Files changed (v50)
 
 | Directory | FileName |  | Last Updated |
 | :--- | :--- | :--- | :--- |
-| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.7/danoni_main.js) | **v50.5.7** |
+| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.8/danoni_main.js) | **v50.5.8** |
 | /js/lib | dosConverter.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.0/dosConverter.js) | [v50.5.0](./Changelog-v50#v5050-2026-09-13) |
 | /js/lib | title.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.5/title.js) | [v50.5.5](./Changelog-v50#v5055-2026-09-29) |
 | /js/lib | settings.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.4/settings.js) | [v50.5.4](./Changelog-v50#v5054-2026-09-25) |
 | /js/lib | keyconfig.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.1/keyconfig.js) | [v50.5.1](./Changelog-v50#v5051-2026-09-15) |
-| /js/lib | dataLoader.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.7/dataLoader.js) | **v50.5.7** |
-| /js/lib | mainWindow.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.7/mainWindow.js) | **v50.5.7** |
+| /js/lib | dataLoader.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.7/dataLoader.js) | [v50.5.7](./Changelog-v50#v5057-2026-10-21) |
+| /js/lib | mainWindow.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.8/mainWindow.js) | **v50.5.8** |
 | /js/lib | result.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.1/result.js) | [v50.5.1](./Changelog-v50#v5051-2026-09-15) |
-| /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.0/danoni_constants.js) | [v50.5.0](./Changelog-v50#v5050-2026-09-13) |
+| /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.8/danoni_constants.js) | **v50.5.8** |
 | /css | danoni_main.css | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.1.0/danoni_main.css) | [v50.1.0](./Changelog-v50#v5010-2026-08-29) |
 
 <details>
@@ -34,6 +34,17 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v50.5.8 ([2026-10-25](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.8))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v50.5.8/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.8/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v50.5.8/support/v50?style=social)](https://github.com/cwtickle/danoniplus/compare/v50.5.8...support/v50#files_bucket)
+
+- 🐞 **B)** ショートカット表示やplayingWidth/Heightなどの設定により、PlayWindow設定時に位置ズレが生じることがある問題を修正 ( PR [#2273](https://github.com/cwtickle/danoniplus/pull/2273) ) <- :boom: [**v45.0.0**](./Changelog-v45#v4500-2026-02-26)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v50.5.8)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v50.5.7...v50.5.8#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v50.5.8)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.8/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v50.5.8/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v50.5.8/js/danoni_main.js) [🔵](https://github.com/cwtickle/danoniplus/blob/v50.5.8/js/lib/danoni_constants.js)
+> / 🎣 [**v51.4.3**](./Changelog-latest#v5143-2026-10-25)
 
 ## v50.5.7 ([2026-10-21](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.7))
 
