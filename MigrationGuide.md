@@ -6,6 +6,19 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases)をご覧ください。
 - 更新情報の概要については[更新情報(UpdateInfo)](./UpdateInfo)もご覧ください。
 
+## ⭐ v51 -> v52
+ReleasesのFiles Changedの項目を参照してください。
+
+### 1. 設定プレビュー画面追加に伴う説明文の変更
+
+- 設定プレビュー画面実装に伴い、g_msgObj（g_lang_msgObj）での設定毎のメッセージが詳細になりました。
+- そのまま上書きしている場合、設定プレビュー画面内の説明文もその内容に置き換えられます。
+
+#### 🛠 修正事項
+
+- danoni_constants.jsに定義しているg_lang_msgObjの内容を参考に、カスタムで変更している場合は見直してください。
+- メッセージ内容が3行以上、もしくは120文字を超えると設定プレビュー画面の切替対象になります。
+
 ## ⭐ v50 -> v51
 ReleasesのFiles Changedの項目を参照してください。
 
