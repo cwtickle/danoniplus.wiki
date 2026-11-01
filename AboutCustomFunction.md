@@ -42,6 +42,8 @@ ver25.3.0より導入され、既存の関数もここで定義される形式�
 |settingsDisplay|Display設定画面（初期）|customSettingsDisplayInit||
 |displayPreview|Display設定のプレビュー|-|_parent, _playingWidth, _playingHeight|
 |exSetting|拡張設定画面（初期）|-||
+|helpOverlay|詳細ヘルプ初期表示|-||
+|helpOverlay|詳細ヘルププレビュー切替|-|_key, selected, { pvFrame, mainSprite, stepSprites, arrowSprites, playW, playH }|
 |settingSummary|設定サマリー表示|-||
 |keyconfig|キーコンフィグ画面（初期）|customKeyConfigInit||
 |preloading|ロード開始時|customPreloadingInit||
@@ -97,6 +99,19 @@ ver25.3.0より導入され、既存の関数もここで定義される形式�
 |_parent|Display設定のプレビューの親要素|
 |_playingWidth|プレイ画面の横幅|
 |_playingHeight|プレイ画面の高さ|
+
+### g_customJsObj.helpPreview で使える引数
+
+|引数名|内容|
+|----|----|
+|_key|設定項目名|
+|_selected|オプション名|
+|options.pvFrame|ミニプレイ画面|
+|options.mainSprite|ミニプレイ画面内のmainSprite|
+|options.stepSprites|ミニプレイ画面内のstepSprites|
+|options.arrowSprites|ミニプレイ画面内のarrowSprites|
+|options.playW|ミニプレイ画面の幅|
+|options.playH|ミニプレイ画面の高さ|
 
 ### g_customJsObj.makeArrow / makeFrzArrow / preMakeArrow / preMakeFrzArrow で使える引数
 
