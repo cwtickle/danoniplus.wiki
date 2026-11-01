@@ -8,6 +8,21 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
+## ⭐ v52 ([Changelog](./Changelog-latest))
+
+- 設定画面の項目別説明と、一部設定の画面プレビューを表示する「設定プレビュー画面」を追加
+- 設定プレビュー画面にカスタムフック (helpOverlay, helpPreview) を追加
+
+### 💡 Feature Updates
+
+- [**v52.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v52.0.0)
+
+### 📔 Documentation
+
+- [ID一覧](./IdReferenceIndex)
+- [カスタム関数の定義](./AboutCustomFunction)
+- [アップグレードガイド](./MigrationGuide)
+
 ## ⭐ v51 ([Changelog](./Changelog-v51))
 
 - カスタムゲージ及びゲージ個別設定について1譜面目のみ適用できるヘッダーを追加
