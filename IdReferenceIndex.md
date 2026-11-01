@@ -632,7 +632,7 @@
 \*A : プレビューを持つ設定のみ (Motion, Scroll, Appearance, PlayWindow, StepArea, Shaking, FrzReturn, Effect, Swapping)  
 \*B : メイン画面と同じID。設定画面には存在しないため、プレビュー表示中のみ作成される  
 \*C : Scrollで`Flat`を含む選択肢のみ  
-\*D : Effectのフリーズアロー表示のみ  
+\*D : フリーズアロー表示ありの場合のみ  
 \*E : Appearanceのみ
 
 ## キーコンフィグ画面
