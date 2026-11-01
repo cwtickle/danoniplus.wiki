@@ -48,6 +48,12 @@
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v51.4.3...v52.0.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v52.0.0)
 > / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.0.0/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.0.0/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v52.0.0/js/danoni_main.js) [🔵](https://github.com/cwtickle/danoniplus/blob/v52.0.0/js/lib/danoni_constants.js)
 
+<img width="45%" alt="image" src="https://github.com/user-attachments/assets/5edbc931-8695-4319-987c-6e2bffb20318" /><img width="45%" alt="image" src="https://github.com/user-attachments/assets/d2344bbb-769b-4e8a-8fa8-5d96af970368" />
+
+<img width="45%" alt="image" src="https://github.com/user-attachments/assets/918ea833-92f2-4421-83e8-269f42bcabd8" /><img width="45%" alt="image" src="https://github.com/user-attachments/assets/db914372-954e-49ed-b508-056b7b9e34af" />
+
+<img width="45%" alt="image" src="https://github.com/user-attachments/assets/319eac22-f436-44c0-b70e-1f1285feeab1" />
+
 | **v52** | [**v51 ->**](./Changelog-v51)  
 
 | [< 更新を終了したバージョンの不具合情報](./DeprecatedVersionBugs) | **Changelog** || [譜面ヘッダー仕様 >](./dos_header) |
