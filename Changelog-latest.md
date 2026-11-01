@@ -3,7 +3,7 @@
 | [< 更新を終了したバージョンの不具合情報](./DeprecatedVersionBugs) | **Changelog** || [譜面ヘッダー仕様 >](./dos_header) |
 
 [^ Back to All Version List (Security Policy)](https://github.com/cwtickle/danoniplus/security/policy)  
-[^ Back to Update Info](./UpdateInfo#-v51-changelog)
+[^ Back to Update Info](./UpdateInfo#-v52-changelog)
 
 | **v52** | [**v51 ->**](./Changelog-v51)  
 (**🔖 [1 Release](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av52)** )
