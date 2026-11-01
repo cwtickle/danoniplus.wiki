@@ -8,7 +8,7 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
-## ⭐ v51 ([Changelog](./Changelog-latest))
+## ⭐ v51 ([Changelog](./Changelog-v51))
 
 - カスタムゲージ及びゲージ個別設定について1譜面目のみ適用できるヘッダーを追加
 - ゲージ設定周りのコード整理、g_gaugeOptionObjの構造見直し

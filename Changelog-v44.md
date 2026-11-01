@@ -38,7 +38,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v44.5.28)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v44.5.27...v44.5.28#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v44.5.28)
 > / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.5.28/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.5.28/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v44.5.28/js/danoni_main.js)<br>:heart: Anupam Mediratta ( @anupamme ), izkdic, イトトン ( @ittn-exe )
-> / 🎣 [**v51.2.2**](./Changelog-latest#v5122-2026-10-07)
+> / 🎣 [**v51.2.2**](./Changelog-v51#v5122-2026-10-07)
 
 ## v44.5.27 ([2026-09-29](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.27))
 
@@ -49,7 +49,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v44.5.27)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v44.5.26...v44.5.27#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v44.5.27)
 > / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.5.27/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.5.27/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v44.5.27/js/danoni_main.js)
-> / 🎣 [**v51.1.1**](./Changelog-latest#v5111-2026-09-29)
+> / 🎣 [**v51.1.1**](./Changelog-v51#v5111-2026-09-29)
 
 ## v44.5.26 ([2026-09-25](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.26))
 
@@ -60,7 +60,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v44.5.26)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v44.5.25...v44.5.26#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v44.5.26)
 > / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.5.26/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.5.26/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v44.5.26/js/danoni_main.js)
-> / 🎣 [**v51.0.2**](./Changelog-latest#v5102-2026-09-25)
+> / 🎣 [**v51.0.2**](./Changelog-v51#v5102-2026-09-25)
 
 ## v44.5.25 ([2026-09-23](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.25))
 
@@ -71,7 +71,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v44.5.25)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v44.5.24...v44.5.25#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v44.5.25)
 > / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.5.25/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v44.5.25/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v44.5.25/js/danoni_main.js)
-> / 🎣 [**v51.0.0**](./Changelog-latest#v5100-2026-09-23)
+> / 🎣 [**v51.0.0**](./Changelog-v51#v5100-2026-09-23)
 
 ## v44.5.24 ([2026-09-13](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.24))
 
