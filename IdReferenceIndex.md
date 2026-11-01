@@ -450,23 +450,31 @@
 - displayPreviewOverlay
   - lblDisplayPreview
   - btnDisplayPreview2
+  - btnDisplayReset
+    - scDisplayPreviewReset
   - lblDisplayPreviewMsg
+  - lblDisplayPreviewMsg2 (\*C)
   - previewFrame
     - previewDisableBox_StepZone (\*A)
     - previewDisableBox_StepZone_Rev (\*A)
     - previewStep*N* (\*B)
     - previewStepR*N* (\*B)
+    - previewHitPosLine - HitPositionの判定基準ライン（通常スクロール）
+      - previewHitPosTitle
+      - previewHitPosTitle2
+      - previewHitPosText
+    - previewHitPosLineRev - HitPositionの判定基準ライン（リバース）
     - previewDisableBox_Judgment (\*A)
-    - previewGrp_jdgJ (\*B)
-      - previewChara_jdgJ (\*B)
-      - previewCombo_jdgJ (\*B)
-      - previewDiff_jdgJ (\*B)
-      - lblHandle_jdgJ (\*B)
-    - previewGrp_jdgFJ (\*B)
-      - previewChara_jdgFJ (\*B)
-      - previewCombo_jdgFJ (\*B)
-      - previewDiff_jdgFJ (\*B)
-      - lblHandle_jdgFJ (\*B)
+    - previewGrp_arrowJdg (\*B)
+      - previewChara_arrowJdg (\*B)
+      - previewCombo_arrowJdg (\*B)
+      - previewDiff_arrowJdg (\*B)
+      - lblHandle_arrowJdg (\*B)
+    - previewGrp_frzJdg (\*B)
+      - previewChara_frzJdg (\*B)
+      - previewCombo_frzJdg (\*B)
+      - previewDiff_frzJdg (\*B)
+      - lblHandle_frzJdg (\*B)
     - previewDisableBox_LifeGauge (\*A)
     - previewLifeBack (\*B)
     - previewLifeBar (\*B)
@@ -490,9 +498,11 @@
       - lblTitleBackSc
       - lblPause
       - lblPauseSc
+- previewToast - 判定キャラクタ・ショートカット表示の座標更新時に表示するトースト (一時表示)
 
 \*A : 設定無効化時に表示  
 \*B : 設定有効化時に表示
+\*C : `scAreaWidth` が 0 より大きいときのみ表示
 
 ## 拡張設定画面 (Ex-Settings)
 
