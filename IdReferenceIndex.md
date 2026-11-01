@@ -584,6 +584,57 @@
   - lblSummaryDisplayInfo
   - lblSummaryDisplay2Info
 
+## 詳細ヘルプ画面
+<!-- スクリーンショットは後で追加 -->
+
+設定画面・Display画面・拡張設定画面の設定名ラベル(Motion, Shaking など)をクリックすると開く全画面オーバーレイです。  
+プレビューを持つ設定 (\*A) では、本文の下にミニプレイ画面と選択肢ボタンが表示されます。
+
+- helpOverlay
+  - helpBody - 説明文エリア（各行にIDはありません）
+  - helpPreview - プレビュー領域 (\*A)
+    - pvScale
+      - pvFrame - ミニプレイ画面の枠
+        - mainSprite (\*B)
+          - mainSprite*N*
+            - stepSprite*N*
+              - pvStep*N* - ステップゾーン
+              - pvStepHit*N* - ヒット時のオブジェクト
+              - pvFlatBar*N*_*K* - Flat時のステップゾーンの代わり (\*C)
+            - arrowSprite*N*
+              - pvNote*C* - 矢印本体、フリーズアロー本体
+                - pvSub*C*
+                  - pvNoteTop*C* - 矢印
+                  - pvBar*C* - フリーズアローの帯 (\*D)
+                  - pvTopRoot*C* (\*D)
+                    - pvTop*C*
+                  - pvBtmRoot*C* (\*D)
+                    - pvBtm*C*
+            - frzHitSprite*N*
+              - pvFrzHit*N* - フリーズアローヒット部分
+                - pvFrzHitShadow*N* - 矢印名指定のステップのみ
+                - pvFrzHitTop*N*
+          - pvFilterBar*N* - Appearanceの境界線フィルター (\*E)
+          - pvFilterView - Appearanceの表示率 (\*E)
+        - infoSprite (\*B)
+          - pvLifeBack
+          - pvLifeBar
+        - judgeSprite (\*B)
+          - pvChara - 判定キャラクタ
+          - pvCombo - コンボ数
+    - pvChip*N* - 選択肢ボタン (設定の選択肢の数だけ作成)
+  - lblHelpTitle
+  - btnHelpClose [[lbl.b_back](obj-v0015-g_lblNameObj#画面移動系ボタン)]
+    - scHelpClose
+  - btnHelpPrev - ショートカットキー専用（非表示）。プレビューの選択肢を前へ
+  - btnHelpNext - ショートカットキー専用（非表示）。プレビューの選択肢を次へ
+
+\*A : プレビューを持つ設定のみ (Motion, Scroll, Appearance, PlayWindow, StepArea, Shaking, FrzReturn, Effect, Swapping)  
+\*B : メイン画面と同じID。設定画面には存在しないため、プレビュー表示中のみ作成される  
+\*C : Scrollで`Flat`を含む選択肢のみ  
+\*D : Effectのフリーズアロー表示のみ  
+\*E : Appearanceのみ
+
 ## キーコンフィグ画面
 <img src="https://user-images.githubusercontent.com/44026291/226300303-dc94b7fa-37ce-4740-8c94-8eb38d1f7738.png" width="70%">  
 <img src="https://user-images.githubusercontent.com/44026291/226300458-69eab142-a16a-49f6-b505-07d7b5111bdc.png" width="70%">  
