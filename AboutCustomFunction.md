@@ -43,7 +43,7 @@ ver25.3.0より導入され、既存の関数もここで定義される形式�
 |displayPreview|Display設定のプレビュー|-|_parent, _playingWidth, _playingHeight|
 |exSetting|拡張設定画面（初期）|-||
 |helpOverlay|詳細ヘルプ初期表示|-||
-|helpOverlay|詳細ヘルププレビュー切替|-|_key, selected, { pvFrame, mainSprite, stepSprites, arrowSprites, playW, playH }|
+|helpPreview|詳細ヘルププレビュー切替|-|_key, selected, { pvFrame, mainSprite, stepSprites, arrowSprites, playW, playH }|
 |settingSummary|設定サマリー表示|-||
 |keyconfig|キーコンフィグ画面（初期）|customKeyConfigInit||
 |preloading|ロード開始時|customPreloadingInit||
