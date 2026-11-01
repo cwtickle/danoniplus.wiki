@@ -1,7 +1,5 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/Changelog-v51) | Japanese**
 
-| [< 更新を終了したバージョンの不具合情報](./DeprecatedVersionBugs) | **Changelog** || [譜面ヘッダー仕様 >](./dos_header) |
-
 [^ Back to All Version List (Security Policy)](https://github.com/cwtickle/danoniplus/security/policy)  
 [^ Back to Update Info](./UpdateInfo#-v51-changelog)
 
@@ -192,5 +190,3 @@
 
 
 [**<- v52**](./Changelog-latest) | **v51** | [**v50 ->**](./Changelog-v50)  
-
-| [< 更新を終了したバージョンの不具合情報](./DeprecatedVersionBugs) | **Changelog** || [譜面ヘッダー仕様 >](./dos_header) |
