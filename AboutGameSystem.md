@@ -362,6 +362,6 @@ Type1～4では、左側のカラーパレットを使用することでグル�
 
 ## Screen Transition Diagram / 画面遷移図
 
-<img width="1700" height="860" alt="danoniplus_screen_flow_ja" src="https://github.com/user-attachments/assets/1d4bf533-090f-45cc-9310-0716d4841ce2" />
+<img width="100%" alt="danoniplus_screen_flow_ja" src="https://github.com/user-attachments/assets/1d4bf533-090f-45cc-9310-0716d4841ce2" />
 
 | [< 用途別アクセスマップ](./AccessMap) | **ゲーム画面の説明** | [ゲーム内ショートカット >](./Shortcut) |
