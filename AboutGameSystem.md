@@ -362,7 +362,7 @@ Type1～4では、左側のカラーパレットを使用することでグル�
 
 ## Screen Transition Diagram / 画面遷移図
 
-<img width="100%" alt="danoniplus_screen_flow_ja" src="https://github.com/user-attachments/assets/998af928-ba5e-4ff5-bd54-43650e61d70e" />
+<img width="100%" alt="danoniplus_screen_flow_ja" src="https://github.com/user-attachments/assets/6008e936-8166-45d7-8ce2-a2095d53a71d" />
 
 <img width="80%" alt="danoniplus_screen_flow_sub_ja" src="https://github.com/user-attachments/assets/60633253-1876-4827-a6c8-c611b432e53a" />
 
