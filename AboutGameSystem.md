@@ -362,59 +362,6 @@ Type1～4では、左側のカラーパレットを使用することでグル�
 
 ## Screen Transition Diagram / 画面遷移図
 
-```mermaid
- graph LR;
-   GameTitle--ClickHere-->Settings/Display/ExSettings;
-   GameTitle--DataManagement-->DataManagement;
-   DataManagement--Back-->GameTitle;
-   Settings/Display/ExSettings--Back-->GameTitle;
-   Settings/Display/ExSettings--KeyConfig-->KeyConfig;
-   Settings/Display/ExSettings--Play-->Main;
-   Settings/Display/ExSettings--DataManagement-->DataManagement;
-   DataManagement--Back-->Settings/Display/ExSettings;
-   KeyConfig--Play-->Main;
-   KeyConfig--ToSettings-->Settings/Display/ExSettings;
-   Main-->Result;
-   Result--Retry-->Main;
-   Result--Back-->GameTitle;
-   Result--CopyResult-->Result;
-```
-
-### 設定画面詳細
-
-```mermaid
- graph LR;
-   GameTitle--ClickHere-->Settings;
-   Settings--&gt;-->Display;
-   Display--&gt;-->ExSettings;
-   ExSettings--&gt;-->Settings;
-   Settings--Back-->GameTitle;
-   Display--Back-->GameTitle;
-   ExSettings--Back-->GameTitle;
-   Settings--KeyConfig-->KeyConfig;
-   Display--KeyConfig-->KeyConfig;
-   ExSettings--KeyConfig-->KeyConfig;
-   Settings--PLAY-->Main;
-   Display--PLAY-->Main;
-   ExSettings--PLAY-->Main;
-   KeyConfig--PLAY-->Main;
-   Settings--i-->VelocityGraph;
-   VelocityGraph--Density-->DensityGraph;
-   VelocityGraph--DifLevel-->DifficultyLevel;
-   VelocityGraph--Highscore-->HighscoreView;
-   VelocityGraph--i-->Settings;
-   DensityGraph--Velocity-->VelocityGraph;
-   DensityGraph--DifLevel-->DifficultyLevel;
-   DensityGraph--Highscore-->HighscoreView;
-   DensityGraph--i-->Settings;
-   DifficultyLevel--Velocity-->VelocityGraph;
-   DifficultyLevel--Density-->DensityGraph;
-   DifficultyLevel--Highscore-->HighscoreView;
-   DifficultyLevel--i-->Settings;
-   HighscoreView--Velocity-->VelocityGraph;
-   HighscoreView--Density-->DensityGraph;
-   HighscoreView--DifLevel-->DifficultyLevel;
-   HighscoreView--i-->Settings;
-```
+<img width="1700" height="860" alt="danoniplus_screen_flow_ja" src="https://github.com/user-attachments/assets/1d4bf533-090f-45cc-9310-0716d4841ce2" />
 
 | [< 用途別アクセスマップ](./AccessMap) | **ゲーム画面の説明** | [ゲーム内ショートカット >](./Shortcut) |
