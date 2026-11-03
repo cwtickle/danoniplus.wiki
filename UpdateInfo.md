@@ -12,10 +12,11 @@
 
 - 設定画面の項目別説明と、一部設定の画面プレビューを表示する「設定プレビュー画面」を追加
 - 設定プレビュー画面にカスタムフック (helpOverlay, helpPreview) を追加
+- 設定プレビュー画面で、PlayWindow, FrzReturn設定のサブ設定のプレビュー表示に対応
 
 ### 💡 Feature Updates
 
-- [**v52.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v52.0.0)
+- [**v52.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v52.1.0) / [**v52.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v52.0.0)
 
 ### 📔 Documentation
 
