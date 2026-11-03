@@ -4,6 +4,8 @@
 
 # カスタム関数の定義
 
+<img width="100%" alt="danoniplus_hook_map_ja" src="https://github.com/user-attachments/assets/97d47656-5aec-4eba-beb1-a7e0722fdeeb" />
+
 ## カスタム関数（任意）の追加方法
 ```javascript
 function anotherCustomFunction() {
@@ -152,9 +154,6 @@ ver25.3.0より導入され、既存の関数もここで定義される形式�
 |preloading|ロード開始時|skinPreloadingInit|
 |main|プレイ画面（初期）|skinMainInit|
 |result|結果画面（初期）|skinResultInit|
-
-<img width="100%" alt="danoniplus_hook_map_ja" src="https://github.com/user-attachments/assets/97d47656-5aec-4eba-beb1-a7e0722fdeeb" />
-
 
 ## 更新履歴
 
