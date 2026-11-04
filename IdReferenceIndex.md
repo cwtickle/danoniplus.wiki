@@ -3,7 +3,7 @@
 | [< 実行時エラー一覧](./ErrorList) || **ID一覧** | [オブジェクト一覧 >](./ObjectReferenceIndex) |
 
 # IDリファレンス
-- Base Version: [**v52.0.0**](./Changelog-latest#5200-2026-11-01)  
+- Base Version: [**v52.1.0**](./Changelog-latest#5210-2026-11-03)  
 
 ## タイトル画面（通常モード）
 <img src="./wiki/id01_title.png" width="100%">
@@ -632,12 +632,17 @@
         - judgeSprite (\*B)
           - pvChara - 判定キャラクタ
           - pvCombo - コンボ数
-    - pvChip*N* - 選択肢ボタン (設定の選択肢の数だけ作成)
+    - pvColMain
+      - pvChip*N* - 選択肢ボタン (設定の選択肢の数だけ作成)
+    - pvColSub
+      - pvSubChip*N* - 選択肢ボタン (設定の選択肢の数だけ作成)
   - lblHelpTitle
   - btnHelpClose [[lbl.b_back](obj-v0015-g_lblNameObj#画面移動系ボタン)]
     - scHelpClose
   - btnHelpPrev - ショートカットキー専用（非表示）。プレビューの選択肢を前へ
   - btnHelpNext - ショートカットキー専用（非表示）。プレビューの選択肢を次へ
+  - btnHelpLeft - ショートカットキー専用（非表示）。プレビューの選択肢をメイン側へ
+  - btnHelpRight - ショートカットキー専用（非表示）。プレビューの選択肢をサブ側へ
 
 \*A : プレビューを持つ設定のみ (Motion, Scroll, Appearance, PlayWindow, StepArea, Shaking, FrzReturn, Effect, Swapping)  
 \*B : メイン画面と同じID。設定画面には存在しないため、プレビュー表示中のみ作成される  
