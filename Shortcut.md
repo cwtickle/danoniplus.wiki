@@ -253,7 +253,7 @@
 |<kbd>Tab</kbd>|設定画面（Settings）へ<br>Go to settings screen|
 |<kbd>U</kbd>|設定内容のサマリーを表示<br>Toggle showing/hiding the settings summary|
 
-#### Help Preview / 詳細ヘルプ表示
+### Help Preview / 詳細ヘルプ表示
 
 |対応キー|操作|
 |----|----|
