@@ -253,6 +253,16 @@
 |<kbd>Tab</kbd>|設定画面（Settings）へ<br>Go to settings screen|
 |<kbd>U</kbd>|設定内容のサマリーを表示<br>Toggle showing/hiding the settings summary|
 
+#### Help Preview / 詳細ヘルプ表示
+
+|対応キー|操作|
+|----|----|
+|<kbd>Escape</kbd>|画面を閉じる<br>Close window|
+|<kbd>↑</kbd>|プレビューの選択肢を前へ<br>Go back one option in the preview|
+|<kbd>↓</kbd>|プレビューの選択肢を次へ<br>Go forward one option in the preview|
+|<kbd>←</kbd>|プレビューの選択肢を前へ<br>Go main side one option in the preview|
+|<kbd>→</kbd>|プレビューの選択肢を次へ<br>Go sub side one option in the preview|
+
 ## KeyConfig / キーコンフィグ（矢印に対応するキーの割り当て）
 
 <img width="70%" alt="image" src="https://github.com/user-attachments/assets/c4017dde-ecd5-4693-b942-460f33939e69" />
@@ -316,6 +326,8 @@
 
 |Version|変更内容|
 |----|----|
+|[v52.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v52.1.0)|・ヘルプ詳細表示画面においてプレビューのメイン/サブを切り替えるショートカットを追加|
+|[v52.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v52.0.0)|・ヘルプ詳細表示画面追加に伴い、ショートカットキーを追加|
 |[v50.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.1.0)|・プレイ画面において一時停止／再開のショートカットキーを追加|
 |[v48.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v48.5.0)|・設定画面のDifficultyで指定された多鍵のリンク表示用のショートカットキーを追加|
 |[v48.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v48.4.0)|・Display画面のプレビュー表示でHitPositionの値を変更するショートカットキーを追加|
