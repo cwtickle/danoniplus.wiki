@@ -21,6 +21,7 @@
 ### 📔 Documentation
 
 - [ID一覧](./IdReferenceIndex)
+- [ゲーム内で使用できるショートカット](./Shortcut)
 - [カスタム関数の定義](./AboutCustomFunction)
 - [アップグレードガイド](./MigrationGuide)
 
