@@ -164,7 +164,7 @@ ver25.3.0より導入され、既存の関数もここで定義される形式�
 
 |Version|変更内容|
 |----|----|
-|[v52.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v52.2.0)|・リングノート用の判定カスタム関数を追加<br>　(g_customJsObj.judg_ring_ii / judg_ring_shakin / judg_ring_matari / judg_ring_shobon / judg_ring_uwan)|
+|[v52.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v52.2.1)|・リングノート用の判定カスタム関数を追加<br>　(g_customJsObj.judg_ring_ii / judg_ring_shakin / judg_ring_matari / judg_ring_shobon / judg_ring_uwan)|
 |[v52.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v52.0.0)|・詳細ヘルプ画面関連のカスタム関数を追加<br>　(g_customJsObj.helpOverlay, helpPreview)|
 |[v50.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.3.0)|・プレイ画面においてフレーム毎の後半と矢印・フリーズアロー生成の前半にカスタム関数を追加<br>　(g_customJsObj.mainBeforeFrameTimer, g_customJsObj.preMakeArrow, g_customJsObj.preMakeFrzArrow)|
 |[v50.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.2.0)|・Excessive判定のカスタム関数を追加<br>　(g_customJsObj.judg_excessive)|
