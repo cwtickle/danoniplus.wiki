@@ -194,6 +194,10 @@
 |<kbd>T</kbd>|HitPosition (左回り、1刻み / Previous item, every 1px)|
 |<kbd>Shift</kbd>+<kbd>B</kbd>|HitPosition (右回り、5刻み / Next item, every 5px)|
 |<kbd>Shift</kbd>+<kbd>T</kbd>|HitPosition (左回り、5刻み / Previous item, every 5px)|
+|<kbd>S</kbd>|RingSpeed (右回り / Next item)|
+|<kbd>Shift</kbd>+<kbd>S</kbd>|RingSpeed (左回り / Previous item)|
+|<kbd>G</kbd>|RingGuide (右回り / Next item)|
+|<kbd>Shift</kbd>+<kbd>G</kbd>|RingGuide (左回り / Previous item)|
 |<kbd>P</kbd>|プレビュー表示<br>Display preview|
 |<kbd>Z</kbd>|セーブ有無切替<br>Switch with or without save|
 |<kbd>Escape</kbd>|前の画面へ(もしくは<kbd>Shift</kbd>+<kbd>Tab</kbd>)<br>Go to the previous screen (can also use <kbd>Shift</kbd>+<kbd>Tab</kbd>)|
@@ -326,6 +330,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v52.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v52.2.0)|・RingSpeed, RingGuide設定用のショートカットを追加|
 |[v52.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v52.1.0)|・ヘルプ詳細表示画面においてプレビューのメイン/サブを切り替えるショートカットを追加|
 |[v52.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v52.0.0)|・ヘルプ詳細表示画面追加に伴い、ショートカットキーを追加|
 |[v50.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.1.0)|・プレイ画面において一時停止／再開のショートカットキーを追加|
