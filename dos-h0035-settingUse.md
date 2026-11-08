@@ -20,6 +20,8 @@
 |excessiveUse=false|
 |excessiveUse=false,ON$true,OFF|  // Excessiveのみ譜面別・初期設定が可能(v43以降)
 |appearanceUse=false|
+|ringSpeedUse=false|
+|ringGuideUse=false|
 
 |playWindowUse=false|
 |stepAreaUse=false|
@@ -52,6 +54,8 @@ settingUseという設定があるわけではなく、実際には各項目別�
 |gaugeUse|Gauge|`true`: Gaugeを有効化<br>`false`: Gaugeを無効化|
 |excessiveUse|Excessive<br>(空押し判定)|`true`: 空押し判定を有効化<br>`false`: 空押し判定を無効化|
 |appearanceUse|Appearance|`true`: Appearanceを有効化<br>`false`: Appearanceを無効化|
+|ringSpeedUse|RingSpeed|`true`: RingSpeedを有効化<br>`false`: RingSpeedを無効化|
+|ringGuideUse|RingGuide|`true`: RingGuideを有効化<br>`false`: RingGuideを無効化|
 |playWindowUse|PlayWindow|`true`: PlayWindowを有効化<br>`false`: PlayWindowを無効化|
 |stepAreaUse|StepArea|`true`: StepAreaを有効化<br>`false`: StepAreaを無効化|
 |frzReturnUse|FrzReturn|`true`: FrzReturnを有効化<br>`false`: FrzReturnを無効化|
@@ -105,6 +109,7 @@ g_presetObj.settingUse = {
 
 |Version|変更内容|
 |----|----|
+|[v52.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v52.2.1)|・RingSpeed, RingGuide設定の利用有無設定を追加|
 |[v46.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.0.0)|・Camoufrageの拡張設定の利用有無設定を追加|
 |[v45.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.0.0)|・Speedの利用有無設定を追加|
 |[v43.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v43.0.0)|・Excessiveについて、拡張設定を追加|
