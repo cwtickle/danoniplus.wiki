@@ -27,4 +27,4 @@
 |----|----|
 |[v52.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v52.2.1)|・初回実装|
 
-| [<- musicNo](./dos-h0012-musicNo) | **musicGroup** | [musicFolder ->](./dos-h0013-musicFolder) |
+| [<- musicGroup](./dos-h0102-musicGroup) | **ringSound** | [musicFolder ->](./dos-h0013-musicFolder) |
