@@ -19,7 +19,7 @@
 
 ### 💡 Feature Updates
 
-- [**v52.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v52.2.0) / [**v52.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v52.1.0) / [**v52.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v52.0.0)
+- [**v52.2.1**](https://github.com/cwtickle/danoniplus/releases/tag/v52.2.1) / [**v52.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v52.1.0) / [**v52.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v52.0.0)
 
 ### 📔 Documentation
 
