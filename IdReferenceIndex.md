@@ -3,7 +3,7 @@
 | [< 実行時エラー一覧](./ErrorList) || **ID一覧** | [オブジェクト一覧 >](./ObjectReferenceIndex) |
 
 # IDリファレンス
-- Base Version: [**v52.1.0**](./Changelog-latest#5210-2026-11-03)  
+- Base Version: [**v52.2.0**](./Changelog-latest#5220-2026-11-08)  
 
 ## タイトル画面（通常モード）
 <img src="./wiki/id01_title.png" width="100%">
@@ -138,6 +138,7 @@
     - lnkDifficultyR
     - lnkDifficultyL
     - scDifficulty
+    - scDifficultyList - 譜面リストの表示ショートカット (difSelectorUse=true のときのみ)
     - btnKeymodeHelp
   - speedSprite
     - lblSpeed [[lbl.Speed](obj-v0015-g_lblNameObj#設定画面ラベル)]
@@ -151,6 +152,7 @@
     - scSpeed
     - btnGraph - 譜面詳細子画面の開閉ボタン
       - scGraph
+    - btnGraphB - ショートカットキー専用（非表示）。譜面詳細を閉じる側のカーソル
     - scDifficulty
   - motionSprite
     - lblMotion [[lbl.Motion](obj-v0015-g_lblNameObj#設定画面ラベル)]
@@ -205,6 +207,7 @@
     - scGauge
     - lblExcessive
     - lnkExcessive - 空押し判定の有効/無効設定
+      - scExcessive
   - adjustmentSprite
     - lblAdjustment [[lbl.Adjustment](obj-v0015-g_lblNameObj#設定画面ラベル)]
     - lnkAdjustment
@@ -254,10 +257,6 @@
       - databoostS
       - lblavgS [[lbl.s_avg](obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
       - dataavgS
-      - lblavgDspeed [[lbl.s_avgDspeed](obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
-      - dataavgDspeed
-      - lblavgDboost [[lbl.s_avgDboost](obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
-      - dataavgDboost
       - lblSpdHeader
       - lblSpdBase
       - lblSpdOverall
@@ -276,9 +275,11 @@
       - dataArrow
       - lblFrz [[lbl.s_frz](obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
       - dataFrz
+      - lblRing [[lbl.s_ring](obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
+      - dataRing
     - detailToolDif - レベル計算ツール値描画エリア
-      - lblToolDif [[lbl.s_level](obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
-      - dataToolDif
+      - lblTooldif [[lbl.s_level](obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
+      - dataTooldif
       - lblDouji [[lbl.s_douji](obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
       - lblTate [[lbl.s_tate](obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
       - dataDouji
@@ -323,14 +324,14 @@
       - lblHDateTime
       - lblHMarks
       - lblHClearLamps
-      - lblHShuffle
-      - lblHAssist
-      - lblHAnother
+      - lblHShuffleS
+      - lblHAssistS
+      - lblHAnotherS
       - lnkResetHighScore - Resetボタン [[lbl.s_resetResult](./obj-v0015-g_lblNameObj)]
       - lnkHighScore - CopyResultボタン [[lbl.s_result](./obj-v0015-g_lblNameObj)]
     - detailMiniMap - 譜面ミニマップ表示エリア
-      - detailMiniMapHeader
-      - detailMiniMapSub
+      - detailMiniMapHeader - キー名の見出し (リングノートを含む譜面は右端に`Ring`見出しの帯を追加)
+      - detailMiniMapSub - 譜面本体 (リングノートは右端の専用帯に出現位置のみ表示)
   - difList - 譜面選択用セレクター(右側)
     - dif*N*
   - difCover - 譜面選択用セレクター(左側)
@@ -395,12 +396,27 @@
     - lnkHitPositionRR
     - lnkHitPositionLL
     - scHitPosition
+  - ringSpeedSprite - リングノートを含む譜面のみ
+    - lblRingSpeed [[lbl.RingSpeed](obj-v0015-g_lblNameObj#設定画面display画面)]
+    - lnkRingSpeed
+    - lnkRingSpeedR
+    - lnkRingSpeedL
+    - lnkRingSpeedRR
+    - lnkRingSpeedLL
+    - scRingSpeed
+  - ringGuideSprite - リングノートを含む譜面のみ
+    - lblRingGuide [[lbl.RingGuide](obj-v0015-g_lblNameObj#設定画面display画面)]
+    - lnkRingGuide
+    - lnkRingGuideR
+    - lnkRingGuideL
+    - scRingGuide
   - displaySprite
     - lnkstepZone [[lbl.d_StepZone](obj-v0015-g_lblNameObj#設定画面display画面)]
       - scstepZone
     - lnkstepZoneR
     - lnkjudgment [[lbl.d_Judgment](obj-v0015-g_lblNameObj#設定画面display画面)]
       - scjudgment
+    - lnkjudgmentR
     - lnklifeGauge [[lbl.d_LifeGauge](obj-v0015-g_lblNameObj#設定画面display画面)]
       - sclifeGauge
     - lnkscore [[lbl.d_Score](obj-v0015-g_lblNameObj#設定画面display画面)]
@@ -416,6 +432,7 @@
       - sccolor
     - lnkbackground [[lbl.d_Background](obj-v0015-g_lblNameObj#設定画面display画面)]
       - scbackground
+    - lnkbackgroundR
     - lnkarrowEffect [[lbl.d_ArrowEffect](obj-v0015-g_lblNameObj#設定画面display画面)]
       - scarrowEffect
     - lnkspecial [[lbl.d_Special](obj-v0015-g_lblNameObj#設定画面display画面)]
@@ -469,12 +486,12 @@
       - previewChara_arrowJdg (\*B)
       - previewCombo_arrowJdg (\*B)
       - previewDiff_arrowJdg (\*B)
-      - lblHandle_arrowJdg (\*B)
+      - handle_previewGrp_arrowJdg (\*B)
     - previewGrp_frzJdg (\*B)
       - previewChara_frzJdg (\*B)
       - previewCombo_frzJdg (\*B)
       - previewDiff_frzJdg (\*B)
-      - lblHandle_frzJdg (\*B)
+      - handle_previewGrp_frzJdg (\*B)
     - previewDisableBox_LifeGauge (\*A)
     - previewLifeBack (\*B)
     - previewLifeBar (\*B)
@@ -492,6 +509,7 @@
     - previewTime2 (\*B)
     - previewGauge (\*B)
     - previewScGroup
+      - handle_previewScGroup
       - lblRetry
       - lblRetrySc
       - lblTitleBack
@@ -598,12 +616,12 @@
 <!-- スクリーンショットは後で追加 -->
 
 設定画面・Display画面・拡張設定画面の設定名ラベル(Motion, Shaking など)をクリックすると開く全画面オーバーレイです。  
-プレビューを持つ設定 (\*A) では、本文の下にミニプレイ画面と選択肢ボタンが表示されます。
+プレビューを持つ設定 (\*A, \*F) では、本文の下にミニプレイ画面と選択肢ボタンが表示されます。
 
 - helpOverlay
   - helpBody - 説明文エリア（各行にIDはありません）
-  - helpPreview - プレビュー領域 (\*A)
-    - pvScale
+  - helpPreview - プレビュー領域 (\*A, \*F)
+    - pvScale (\*A)
       - pvFrame - ミニプレイ画面の枠
         - mainSprite (\*B)
           - mainSprite*N*
@@ -632,10 +650,17 @@
         - judgeSprite (\*B)
           - pvChara - 判定キャラクタ
           - pvCombo - コンボ数
+    - pvRingScale (\*F)
+      - pvRingFrame - リング用ミニプレイ画面の枠
+        - pvRingSprite
+          - pvRingGuide*N* - ガイド円 (出現のたびに作成、到達後に削除)
+          - pvRingBody*N* - 収束する本体円 (出現のたびに作成、到達後に削除)
     - pvColMain
-      - pvChip*N* - 選択肢ボタン (設定の選択肢の数だけ作成)
-    - pvColSub
-      - pvSubChip*N* - 選択肢ボタン (設定の選択肢の数だけ作成)
+      - pvChip*N* - 選択肢ボタン (設定の選択肢の数だけ作成) (\*A)
+      - pvRingChip*N* - 選択肢ボタン (RingSpeedは0.5x刻みの代表値のみ) (\*F)
+      - pvRingInfo - 現在のRingSpeedと出現～到達フレーム数の表示 (\*F, RingSpeedのみ文字あり)
+    - pvColSub (\*A, Typeを持つ設定のみ)
+       - pvSubChip*N* - 選択肢ボタン (設定の選択肢の数だけ作成)
   - lblHelpTitle
   - btnHelpClose [[lbl.b_back](obj-v0015-g_lblNameObj#画面移動系ボタン)]
     - scHelpClose
@@ -649,6 +674,7 @@
 \*C : Scrollで`Flat`を含む選択肢のみ  
 \*D : フリーズアロー表示ありの場合のみ  
 \*E : Appearanceのみ
+\*F : リングノート設定のプレビュー (RingSpeed, RingGuide)。リングノートを含む譜面のみ。ゲーム側のリング描画を縮小再現
 
 ## キーコンフィグ画面
 <img src="https://user-images.githubusercontent.com/44026291/226300303-dc94b7fa-37ce-4740-8c94-8eb38d1f7738.png" width="70%">  
@@ -724,6 +750,7 @@
 ## ロード画面
 - divBack
 - lblLoading
+- loader - 音源ダウンロード進捗バー (オンライン時のみ)
 - lblWarning - 警告メッセージエリア
 - btnPlay [[lbl.b_play](obj-v0015-g_lblNameObj#画面移動系ボタン)]
 
@@ -735,6 +762,7 @@
   - filterView - Appearance(Hidden+/Sudden+)の表示率
   - mainSprite*N*
     - filterBar*N* - Appearance用の境界線フィルター
+    - filterBar*N*_HS - Hid&Sud+やStepArea使用時に追加されるフィルターバー
     - stepSprite*N*
       - stepRoot*N* - ステップゾーン
         - stepShadow*N* - 本体の影部分
@@ -768,9 +796,6 @@
   - lifeBorderObj - ライフのノルマライン
   - lifeBackFrzObj - FrzReturn用のライフ背景。FrzReturn有効時のみ作成
   - lifeBarFrz - FrzReturn用のライフ本体。FrzReturn有効時のみ作成
-- judgeSprite
-  - wordSprite - 歌詞表示エリア
-    - lblword*N*
   - lblCredit - 楽曲クレジット
   - lblDifName - 譜面名（一部楽曲クレジット）
   - lblTime1 - 現在の経過時間
@@ -781,17 +806,23 @@
   - lblTitleBackSc ※
   - lblPause ※
   - lblPauseSc ※
+  - lbl*Judge* - 判定別数 (lblIi, lblShakin, lblMatari, lblShobon, lblUwan, lblMCombo, lblKita, lblIknai, lblFCombo)
+- ringSprite - リングノート表示エリア (リングノートを含む譜面のみ)
+  - ringGuide*N* - ガイド円 (出現順の通し番号。判定後に削除)
+  - ringBody*N* - 収束する本体円 (出現順の通し番号。判定後に削除)
+- judgeSprite
+  - wordSprite - 歌詞表示エリア
+    - lblword*N*
   - charaJ - 判定キャラクタ（矢印）
   - comboJ - コンボ数（矢印）
   - diffJ - Fast/Slow表示エリア（矢印）
   - charaFJ - 判定キャラクタ（フリーズアロー）
   - comboFJ - コンボ数（フリーズアロー）
   - diffFJ - Fast/Slow表示エリア（フリーズアロー始点）
-  - lbl*Judge* - 判定別数
   - finishView - 終了時演出
 - maskSprite - マスクモーション(メイン)
   - maskSprite*N*
-- lblFrame - 現在のフレーム数
+- lblFrame - 現在のフレーム数 (デバッグ時のみ表示)
 - lblReady - Ready表示
 - lblPauseMark - Pause表示
 - lblResumeCountdown
