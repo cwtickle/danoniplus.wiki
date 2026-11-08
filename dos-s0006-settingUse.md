@@ -22,8 +22,8 @@ g_presetObj.settingUse = {
 	gauge: `true`,
 	excessive: `true`,
 	appearance: `true`,
-        ringSpeed: `true`,
-        ringGuide: `true`,
+	ringSpeed: `true`,
+	ringGuide: `true`,
 
 	stepZone: `true`,
 	judgment: `true`,
