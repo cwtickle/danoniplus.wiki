@@ -52,6 +52,10 @@
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v52.1.0...v52.2.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v52.2.1)
 > / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.2.1/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.2.1/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v52.2.1/js/danoni_main.js) [🔵](https://github.com/cwtickle/danoniplus/blob/v52.2.1/js/lib/danoni_constants.js) [🔴](https://github.com/cwtickle/danoniplus/blob/v52.2.1/css/danoni_main.css)
 
+<img width="45%" alt="image" src="https://github.com/user-attachments/assets/4e0ba13b-48dc-46f0-b4e4-ed6ae7c8f6d8" /><img width="45%" alt="image" src="https://github.com/user-attachments/assets/765527cb-da81-454b-9d55-a7fc676a2e0d" />
+
+<img width="45%" alt="image" src="https://github.com/user-attachments/assets/a40a743e-4042-4375-aa9b-464f8e615998" /><img width="45%" alt="image" src="https://github.com/user-attachments/assets/313c5b79-bf67-48d1-944f-70a11f39c141" />
+
 ## v52.1.0 ([2026-11-03](https://github.com/cwtickle/danoniplus/releases/tag/v52.1.0))
 
 [![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v52.1.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.1.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v52.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v52.1.0...master#files_bucket)
