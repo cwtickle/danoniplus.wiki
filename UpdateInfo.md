@@ -13,15 +13,19 @@
 - 設定画面の項目別説明と、一部設定の画面プレビューを表示する「設定プレビュー画面」を追加
 - 設定プレビュー画面にカスタムフック (helpOverlay, helpPreview) を追加
 - 設定プレビュー画面で、PlayWindow, FrzReturn設定のサブ設定のプレビュー表示に対応
+- リングノートを実装
+- リングノート用の設定 (RingSpeed, RingGuide) を追加
+- リングノート用の判定別カスタムフック (judg_ring_**) を追加
 
 ### 💡 Feature Updates
 
-- [**v52.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v52.1.0) / [**v52.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v52.0.0)
+- [**v52.2.0**](https://github.com/cwtickle/danoniplus/releases/tag/v52.2.0) / [**v52.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v52.1.0) / [**v52.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v52.0.0)
 
 ### 📔 Documentation
 
 - [ID一覧](./IdReferenceIndex)
 - [ゲーム内で使用できるショートカット](./Shortcut)
+- 譜面エフェクト仕様 ( [リングノート](./dos-e0008-ring-note) )
 - [カスタム関数の定義](./AboutCustomFunction)
 - [アップグレードガイド](./MigrationGuide)
 
