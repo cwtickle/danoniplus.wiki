@@ -25,6 +25,8 @@
 
 - [ID一覧](./IdReferenceIndex)
 - [ゲーム内で使用できるショートカット](./Shortcut)
+- 譜面ヘッダー仕様 ( [settingUse](./dos-h0035-settingUse) / [ringSound](./dos-h0107-ringSound) )
+- 共通設定ファイル仕様 ( [オプション有効化](./dos-s0006-settingUse) )
 - 譜面エフェクト仕様 ( [リングノート](./dos-e0008-ring-note) )
 - [カスタム関数の定義](./AboutCustomFunction)
 - [アップグレードガイド](./MigrationGuide)
