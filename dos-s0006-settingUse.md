@@ -54,13 +54,13 @@ g_presetObj.settingUse = {
 
 |Version|変更内容|
 |----|----|
-|[v52.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v52.2.1)|・オプション有効化設定 (g_presetObj.settingUse)について<br>　RingSpeed, RingGuideを追加|
+|[v52.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v52.2.1)|・オプション有効化設定 (g_presetObj.settingUse)についてRingSpeed, RingGuideを追加|
 |[v48.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.0)|・オプション有効化設定 (g_presetObj.settingUse)について<br>　機能統合によりfastSlow, lyricsを削除|
 |[v46.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.0.0)|・オプション有効化設定 (g_presetObj.settingUse)について<br>　Camoufrageの拡張設定 (camoufrageType)を追加|
-|[v45.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.0.0)|・オプション有効化設定 (g_presetObj.settingUse)について<br>　speed, velocityを追加|
+|[v45.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.0.0)|・オプション有効化設定 (g_presetObj.settingUse)についてSpeed, Velocityを追加|
 |[v39.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v39.0.0)|・オプション有効化設定 (g_presetObj.settingUse)について<br>　PlayWindow, StepArea, FrzReturn, Shaking, Effect, Camoufrage, Swapping, JudgRange, AutoRetryの設定有無を追加|
-|[v37.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.5.0)|・オプション有効化設定 (g_presetObj.settingUse)について<br>　Reverseの設定有無を追加|
-|[v32.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.5.0)|・オプション有効化設定 (g_presetObj.settingUse)について<br>　Excessiveの設定有無を追加|
+|[v37.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v37.5.0)|・オプション有効化設定 (g_presetObj.settingUse)についてReverseの設定有無を追加|
+|[v32.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v32.5.0)|・オプション有効化設定 (g_presetObj.settingUse)についてExcessiveの設定有無を追加|
 |[v26.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1)|・変数名変更<br>　・g_presetSettingUse -> g_presetObj.settingUse|
 |[v14.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v14.0.2)|・オプション有効化設定 (g_presetSettingUse)のDisplayオプションについて、<br>　デフォルトOFF設定及び有効/無効化設定を実装|
 |[v13.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v13.4.0)|・オプション有効化設定 (g_presetSettingUse)について<br>　Displayオプションも指定できるように変更|
