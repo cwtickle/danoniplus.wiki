@@ -13,21 +13,21 @@
 - backTitleSprite - 背景モーション(タイトル)
   - backTitleSprite*N*
 - lblTitle
-- lblmusicTitle [[musicTitle](dos-h0001-musicTitle)] - 曲名
+- lblmusicTitle [[musicTitle](./dos-h0001-musicTitle)] - 曲名
   - lblmusicTitle1 - 曲名(1行目)
   - lblmusicTitle2 - 曲名(2行目)
 - lblWarning - 警告メッセージエリア
-- btnStart [[lbl.clickHere](obj-v0015-g_lblNameObj#ページタイトル)] - スタートボタン
+- btnStart [[lbl.clickHere](./obj-v0015-g_lblNameObj#ページタイトル)] - スタートボタン
   - scStart
 - btnReset - ローカルストレージのデータ管理遷移ボタン
 - btnReload - リロードボタン
 - btnHelp - ゲーム画面説明へのリンクボタン　※ver18.8.0より
-- lnkMaker [[tuning](dos-h0017-tuning)] - 制作者リンク
-- lnkArtist [[musicTitle](dos-h0001-musicTitle)]- アーティストリンク
-- lnkVersion [[releaseDate](dos-h0036-releaseDate)]- バージョン番号、GitHubリンク
+- lnkMaker [[tuning](./dos-h0017-tuning)] - 制作者リンク
+- lnkArtist [[musicTitle](./dos-h0001-musicTitle)]- アーティストリンク
+- lnkVersion [[releaseDate](./dos-h0036-releaseDate)]- バージョン番号、GitHubリンク
 - lnkComparison - セキュリティポリシーリンク
-- lblComment [[commentVal](dos-h0066-commentVal)] - コメントエリア
-- btnComment [[lbl.comment](obj-v0015-g_lblNameObj#ページタイトル)] - コメントエリアの表示有無ボタン
+- lblComment [[commentVal](./dos-h0066-commentVal)] - コメントエリア
+- btnComment [[lbl.comment](./obj-v0015-g_lblNameObj#ページタイトル)] - コメントエリアの表示有無ボタン
 - maskTitleSprite - マスクモーション(タイトル)
   - maskTitleSprite*N*
 
@@ -49,7 +49,7 @@
   - btnKeyTitle*N*
 - lblMusicSelect
 - lblMusicSelectDetail
-- btnStart [[lbl.clickHere](obj-v0015-g_lblNameObj#ページタイトル)] - スタートボタン
+- btnStart [[lbl.clickHere](./obj-v0015-g_lblNameObj#ページタイトル)] - スタートボタン
   - scStart
 - btnMusicSelectPrev
 - btnMusicSelectNext
@@ -133,7 +133,7 @@
 - lblTitle
 - optionsprite - 設定描画エリア
   - difficultySprite
-    - lblDifficulty [[lbl.Difficulty](obj-v0015-g_lblNameObj#設定画面ラベル)]
+    - lblDifficulty [[lbl.Difficulty](./obj-v0015-g_lblNameObj#設定画面ラベル)]
     - lnkDifficulty
     - lnkDifficultyR
     - lnkDifficultyL
@@ -141,7 +141,7 @@
     - scDifficultyList - 譜面リストの表示ショートカット (difSelectorUse=true のときのみ)
     - btnKeymodeHelp
   - speedSprite
-    - lblSpeed [[lbl.Speed](obj-v0015-g_lblNameObj#設定画面ラベル)]
+    - lblSpeed [[lbl.Speed](./obj-v0015-g_lblNameObj#設定画面ラベル)]
     - lnkSpeed
     - lnkSpeedR
     - lnkSpeedL
@@ -155,46 +155,46 @@
     - btnGraphB - ショートカットキー専用（非表示）。譜面詳細を閉じる側のカーソル
     - scDifficulty
   - motionSprite
-    - lblMotion [[lbl.Motion](obj-v0015-g_lblNameObj#設定画面ラベル)]
+    - lblMotion [[lbl.Motion](./obj-v0015-g_lblNameObj#設定画面ラベル)]
     - lnkMotion
     - lnkMotionR
     - lnkMotionL
     - scMotion
   - reverseSprite - Reverse設定エリア：拡張スクロール設定(Scroll)が無効時にscrollSpriteの代わりに使用
-    - lblReverse [[lbl.Reverse](obj-v0015-g_lblNameObj#設定画面ラベル)]
+    - lblReverse [[lbl.Reverse](./obj-v0015-g_lblNameObj#設定画面ラベル)]
     - lnkReverse
     - lnkReverseR
     - lnkReverseL
     - scReverse
   - scrollSprite - Scroll設定エリア
-    - lblScroll [[lbl.Scroll](obj-v0015-g_lblNameObj#設定画面ラベル)]
+    - lblScroll [[lbl.Scroll](./obj-v0015-g_lblNameObj#設定画面ラベル)]
     - lnkScroll
     - lnkScrollR
     - lnkScrollL
     - btnReverse
     - scScroll
   - shuffleSprite
-    - lblShuffle [[lbl.Shuffle](obj-v0015-g_lblNameObj#設定画面ラベル)]
+    - lblShuffle [[lbl.Shuffle](./obj-v0015-g_lblNameObj#設定画面ラベル)]
     - lnkShuffle
     - lnkShuffleR
     - lnkShuffleL
     - scShuffle
   - autoPlaySprite
-    - lblAutoPlay [[lbl.AutoPlay](obj-v0015-g_lblNameObj#設定画面ラベル)]
+    - lblAutoPlay [[lbl.AutoPlay](./obj-v0015-g_lblNameObj#設定画面ラベル)]
     - lnkAutoPlay
     - lnkAutoPlayR
     - lnkAutoPlayL
     - scAutoPlay
   - gaugeSprite
-    - lblGauge [[lbl.Gauge](obj-v0015-g_lblNameObj#設定画面ラベル)]
+    - lblGauge [[lbl.Gauge](./obj-v0015-g_lblNameObj#設定画面ラベル)]
     - lblGauge2
        - gaugeDivCover
          - lblGaugeDivTable - ゲージ詳細画面ヘッダー
-           - lblGaugeStart [[lbl.g_start](obj-v0015-g_lblNameObj#設定画面ゲージ詳細表示)]
-           - lblGaugeBorder [[lbl.g_border](obj-v0015-g_lblNameObj#設定画面ゲージ詳細表示)]
-           - lblGaugeRecovery [[lbl.g_recovery](obj-v0015-g_lblNameObj#設定画面ゲージ詳細表示)]
-           - lblGaugeDamage [[lbl.g_damage](obj-v0015-g_lblNameObj#設定画面ゲージ詳細表示)]
-           - lblGaugeRate [[lbl.g_rate](obj-v0015-g_lblNameObj#設定画面ゲージ詳細表示)]
+           - lblGaugeStart [[lbl.g_start](./obj-v0015-g_lblNameObj#設定画面ゲージ詳細表示)]
+           - lblGaugeBorder [[lbl.g_border](./obj-v0015-g_lblNameObj#設定画面ゲージ詳細表示)]
+           - lblGaugeRecovery [[lbl.g_recovery](./obj-v0015-g_lblNameObj#設定画面ゲージ詳細表示)]
+           - lblGaugeDamage [[lbl.g_damage](./obj-v0015-g_lblNameObj#設定画面ゲージ詳細表示)]
+           - lblGaugeRate [[lbl.g_rate](./obj-v0015-g_lblNameObj#設定画面ゲージ詳細表示)]
          - dataGaugeDivTable - ゲージ詳細画面数値部分
            - dataGaugeStart
            - dataGaugeBorder
@@ -209,7 +209,7 @@
     - lnkExcessive - 空押し判定の有効/無効設定
       - scExcessive
   - adjustmentSprite
-    - lblAdjustment [[lbl.Adjustment](obj-v0015-g_lblNameObj#設定画面ラベル)]
+    - lblAdjustment [[lbl.Adjustment](./obj-v0015-g_lblNameObj#設定画面ラベル)]
     - lnkAdjustment
     - lnkAdjustment1 - playbackRateが1以外のときのみ表示
     - lnkAdjustment2 - playbackRateが1以外のときのみ表示
@@ -223,14 +223,14 @@
     - lnkAdjustmentHL - ショートカットキー専用（非表示）
     - scAdjustment
   - fadeinSprite
-    - lblFadein [[lbl.Fadein](obj-v0015-g_lblNameObj#設定画面ラベル)]
+    - lblFadein [[lbl.Fadein](./obj-v0015-g_lblNameObj#設定画面ラベル)]
     - lnkFadein
     - lnkFadeinR
     - lnkFadeinL
     - lblFadeinBar
     - fadeinSlider
   - volumeSprite
-    - lblVolume [[lbl.Volume](obj-v0015-g_lblNameObj#設定画面ラベル)]
+    - lblVolume [[lbl.Volume](./obj-v0015-g_lblNameObj#設定画面ラベル)]
     - lnkVolume
     - lnkVolumeR
     - lnkVolumeL
@@ -251,11 +251,11 @@
     - detailSpeed - 速度変化グラフ描画エリア
       - graphSpeed
       - graphSpeed2
-      - lblspeedS [[lbl.s_speed](obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
+      - lblspeedS [[lbl.s_speed](./obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
       - dataspeedS
-      - lblboostS [[lbl.s_boost](obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
+      - lblboostS [[lbl.s_boost](./obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
       - databoostS
-      - lblavgS [[lbl.s_avg](obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
+      - lblavgS [[lbl.s_avg](./obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
       - dataavgS
       - lblSpdHeader
       - lblSpdBase
@@ -267,28 +267,28 @@
       - btnSpdCursorR
     - detailDensity - 譜面密度グラフ描画エリア
       - graphDensity
-      - lblAPM [[lbl.s_apm](obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
+      - lblAPM [[lbl.s_apm](./obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
       - dataAPM
-      - lblTime [[lbl.s_time](obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
+      - lblTime [[lbl.s_time](./obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
       - dataTime
-      - lblArrow [[lbl.s_arrow](obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
+      - lblArrow [[lbl.s_arrow](./obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
       - dataArrow
-      - lblFrz [[lbl.s_frz](obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
+      - lblFrz [[lbl.s_frz](./obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
       - dataFrz
-      - lblRing [[lbl.s_ring](obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
+      - lblRing [[lbl.s_ring](./obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
       - dataRing
     - detailToolDif - レベル計算ツール値描画エリア
-      - lblTooldif [[lbl.s_level](obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
+      - lblTooldif [[lbl.s_level](./obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
       - dataTooldif
-      - lblDouji [[lbl.s_douji](obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
-      - lblTate [[lbl.s_tate](obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
+      - lblDouji [[lbl.s_douji](./obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
+      - lblTate [[lbl.s_tate](./obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
       - dataDouji
       - dataTate
-      - lblArrowInfo [[lbl.s_cnts](obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
+      - lblArrowInfo [[lbl.s_cnts](./obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
       - dataArrowInfo
-      - lblArrowInfo2 [[lbl.s_linecnts](obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
+      - lblArrowInfo2 [[lbl.s_linecnts](./obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
       - dataArrowInfo2
-      - lnkDifInfo [[lbl.s_print](obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
+      - lnkDifInfo [[lbl.s_print](./obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
         - scDifInfo
     - detailHighScore - ハイスコア表示描画エリア
       - lblHIi
@@ -343,15 +343,15 @@
   - btnDifU
   - btnDifD
 - lblBaseSpd
-- btnBack [[lbl.b_back](obj-v0015-g_lblNameObj#画面移動系ボタン)]
+- btnBack [[lbl.b_back](./obj-v0015-g_lblNameObj#画面移動系ボタン)]
   - scBack
-- btnKeyConfig [[lbl.b_keyConfig](obj-v0015-g_lblNameObj#画面移動系ボタン)]
+- btnKeyConfig [[lbl.b_keyConfig](./obj-v0015-g_lblNameObj#画面移動系ボタン)]
   - scKeyConfig
-- btnPlay [[lbl.b_play](obj-v0015-g_lblNameObj#画面移動系ボタン)]
+- btnPlay [[lbl.b_play](./obj-v0015-g_lblNameObj#画面移動系ボタン)]
   - scPlay
 - btnNextSetting
   - scNextSetting
-- btnSave [[lbl.dataSave](obj-v0015-g_lblNameObj#固定ボタン)]
+- btnSave [[lbl.dataSave](./obj-v0015-g_lblNameObj#固定ボタン)]
   - scSave
 - btnReset - ローカルストレージのデータ管理遷移ボタン
 - btnPrecond
@@ -374,7 +374,7 @@
 - lblTitle
 - optionsprite - 設定描画エリア
   - appearanceSprite
-    - lblAppearance [[lbl.Appearance](obj-v0015-g_lblNameObj#設定画面display画面)]
+    - lblAppearance [[lbl.Appearance](./obj-v0015-g_lblNameObj#設定画面display画面)]
     - lnkAppearance
     - lnkAppearanceR
     - lnkAppearanceL
@@ -383,13 +383,13 @@
     - lblAppearanceBar
     - lnkLockBtn
   - opacitySprite
-    - lblOpacity [[lbl.Opacity](obj-v0015-g_lblNameObj#設定画面display画面)]
+    - lblOpacity [[lbl.Opacity](./obj-v0015-g_lblNameObj#設定画面display画面)]
     - lnkOpacity
     - lnkOpacityR
     - lnkOpacityL
     - scOpacity
   - hitPositionSprite
-    - lblHitPosition [[lbl.Opacity](obj-v0015-g_lblNameObj#設定画面display画面)]
+    - lblHitPosition [[lbl.Opacity](./obj-v0015-g_lblNameObj#設定画面display画面)]
     - lnkHitPosition
     - lnkHitPositionR
     - lnkHitPositionL
@@ -397,7 +397,7 @@
     - lnkHitPositionLL
     - scHitPosition
   - ringSpeedSprite - リングノートを含む譜面のみ
-    - lblRingSpeed [[lbl.RingSpeed](obj-v0015-g_lblNameObj#設定画面display画面)]
+    - lblRingSpeed [[lbl.RingSpeed](./obj-v0015-g_lblNameObj#設定画面display画面)]
     - lnkRingSpeed
     - lnkRingSpeedR
     - lnkRingSpeedL
@@ -405,51 +405,51 @@
     - lnkRingSpeedLL
     - scRingSpeed
   - ringGuideSprite - リングノートを含む譜面のみ
-    - lblRingGuide [[lbl.RingGuide](obj-v0015-g_lblNameObj#設定画面display画面)]
+    - lblRingGuide [[lbl.RingGuide](./obj-v0015-g_lblNameObj#設定画面display画面)]
     - lnkRingGuide
     - lnkRingGuideR
     - lnkRingGuideL
     - scRingGuide
   - displaySprite
-    - lnkstepZone [[lbl.d_StepZone](obj-v0015-g_lblNameObj#設定画面display画面)]
+    - lnkstepZone [[lbl.d_StepZone](./obj-v0015-g_lblNameObj#設定画面display画面)]
       - scstepZone
     - lnkstepZoneR
-    - lnkjudgment [[lbl.d_Judgment](obj-v0015-g_lblNameObj#設定画面display画面)]
+    - lnkjudgment [[lbl.d_Judgment](./obj-v0015-g_lblNameObj#設定画面display画面)]
       - scjudgment
     - lnkjudgmentR
-    - lnklifeGauge [[lbl.d_LifeGauge](obj-v0015-g_lblNameObj#設定画面display画面)]
+    - lnklifeGauge [[lbl.d_LifeGauge](./obj-v0015-g_lblNameObj#設定画面display画面)]
       - sclifeGauge
-    - lnkscore [[lbl.d_Score](obj-v0015-g_lblNameObj#設定画面display画面)]
+    - lnkscore [[lbl.d_Score](./obj-v0015-g_lblNameObj#設定画面display画面)]
       - scscore
-    - lnkmusicInfo [[lbl.d_MusicInfo](obj-v0015-g_lblNameObj#設定画面display画面)]
+    - lnkmusicInfo [[lbl.d_MusicInfo](./obj-v0015-g_lblNameObj#設定画面display画面)]
       - scmusicInfo
-    - lnkfilterLine [[lbl.d_FilterLine](obj-v0015-g_lblNameObj#設定画面display画面)]
+    - lnkfilterLine [[lbl.d_FilterLine](./obj-v0015-g_lblNameObj#設定画面display画面)]
       - scfilterLine
-    - lnkvelocity [[lbl.d_Velocity](obj-v0015-g_lblNameObj#設定画面display画面)]
+    - lnkvelocity [[lbl.d_Velocity](./obj-v0015-g_lblNameObj#設定画面display画面)]
       - scvelocity
     - lnkvelocityR
-    - lnkcolor [[lbl.d_Color](obj-v0015-g_lblNameObj#設定画面display画面)]
+    - lnkcolor [[lbl.d_Color](./obj-v0015-g_lblNameObj#設定画面display画面)]
       - sccolor
-    - lnkbackground [[lbl.d_Background](obj-v0015-g_lblNameObj#設定画面display画面)]
+    - lnkbackground [[lbl.d_Background](./obj-v0015-g_lblNameObj#設定画面display画面)]
       - scbackground
     - lnkbackgroundR
-    - lnkarrowEffect [[lbl.d_ArrowEffect](obj-v0015-g_lblNameObj#設定画面display画面)]
+    - lnkarrowEffect [[lbl.d_ArrowEffect](./obj-v0015-g_lblNameObj#設定画面display画面)]
       - scarrowEffect
-    - lnkspecial [[lbl.d_Special](obj-v0015-g_lblNameObj#設定画面display画面)]
+    - lnkspecial [[lbl.d_Special](./obj-v0015-g_lblNameObj#設定画面display画面)]
       - scspecial
 - sdDesc - Display画面の説明エリア
 - scMsg - Display画面の注意点表示エリア
 - btnDisplayPreview
   - scDisplayPreview
-- btnBack [[lbl.b_back](obj-v0015-g_lblNameObj#画面移動系ボタン)]
+- btnBack [[lbl.b_back](./obj-v0015-g_lblNameObj#画面移動系ボタン)]
   - scBack
-- btnKeyConfig [[lbl.b_keyConfig](obj-v0015-g_lblNameObj#画面移動系ボタン)]
+- btnKeyConfig [[lbl.b_keyConfig](./obj-v0015-g_lblNameObj#画面移動系ボタン)]
   - scKeyConfig
-- btnPlay [[lbl.b_play](obj-v0015-g_lblNameObj#画面移動系ボタン)]
+- btnPlay [[lbl.b_play](./obj-v0015-g_lblNameObj#画面移動系ボタン)]
   - scPlay
 - btnNextSetting
   - scNextSetting
-- btnSave [[lbl.dataSave](obj-v0015-g_lblNameObj#固定ボタン)]
+- btnSave [[lbl.dataSave](./obj-v0015-g_lblNameObj#固定ボタン)]
   - scSave
 - btnReset - ローカルストレージのデータ管理遷移ボタン
 - btnPrecond
@@ -588,15 +588,15 @@
     - lnkAutoRetryR
     - lnkAutoRetryL
     - scAutoRetry
-- btnBack [[lbl.b_back](obj-v0015-g_lblNameObj#画面移動系ボタン)]
+- btnBack [[lbl.b_back](./obj-v0015-g_lblNameObj#画面移動系ボタン)]
   - scBack
-- btnKeyConfig [[lbl.b_keyConfig](obj-v0015-g_lblNameObj#画面移動系ボタン)]
+- btnKeyConfig [[lbl.b_keyConfig](./obj-v0015-g_lblNameObj#画面移動系ボタン)]
   - scKeyConfig
-- btnPlay [[lbl.b_play](obj-v0015-g_lblNameObj#画面移動系ボタン)]
+- btnPlay [[lbl.b_play](./obj-v0015-g_lblNameObj#画面移動系ボタン)]
   - scPlay
 - btnNextSetting
   - scNextSetting
-- btnSave [[lbl.dataSave](obj-v0015-g_lblNameObj#固定ボタン)]
+- btnSave [[lbl.dataSave](./obj-v0015-g_lblNameObj#固定ボタン)]
   - scSave
 - btnReset - ローカルストレージのデータ管理遷移ボタン
 - btnPrecond
@@ -662,7 +662,7 @@
     - pvColSub (\*A, Typeを持つ設定のみ)
        - pvSubChip*N* - 選択肢ボタン (設定の選択肢の数だけ作成)
   - lblHelpTitle
-  - btnHelpClose [[lbl.b_back](obj-v0015-g_lblNameObj#画面移動系ボタン)]
+  - btnHelpClose [[lbl.b_back](./obj-v0015-g_lblNameObj#画面移動系ボタン)]
     - scHelpClose
   - btnHelpPrev - ショートカットキー専用（非表示）。プレビューの選択肢を前へ
   - btnHelpNext - ショートカットキー専用（非表示）。プレビューの選択肢を次へ
@@ -698,23 +698,23 @@
 - scRetry - リトライのショートカットキー変更ボタン
 - scPause - ポーズのショートカットキー変更ボタン
 - kcMsg - 別キーモードの説明エリア
-- lblcolorType [[lbl.ColorType](obj-v0015-g_lblNameObj#キーコンフィグ画面)]
+- lblcolorType [[lbl.ColorType](./obj-v0015-g_lblNameObj#キーコンフィグ画面)]
 - lnkColorType
 - lnkColorTypeL
 - lnkColorTypeR
-- lblImgType [[lbl.ImgType](obj-v0015-g_lblNameObj#キーコンフィグ画面)]
+- lblImgType [[lbl.ImgType](./obj-v0015-g_lblNameObj#キーコンフィグ画面)]
 - lnkImgType
 - lnkImgTypeL
 - lnkImgTypeR
-- lblcolorGroup [[lbl.ColorGroup](obj-v0015-g_lblNameObj#キーコンフィグ画面)]
+- lblcolorGroup [[lbl.ColorGroup](./obj-v0015-g_lblNameObj#キーコンフィグ画面)]
 - lnkColorGroup
 - lnkColorGroupL
 - lnkColorGroupR
-- lblshuffleGroup [[lbl.ShuffleGroup](obj-v0015-g_lblNameObj#キーコンフィグ画面)]
+- lblshuffleGroup [[lbl.ShuffleGroup](./obj-v0015-g_lblNameObj#キーコンフィグ画面)]
 - lnkShuffleGroup
 - lnkShuffleGroupL
 - lnkShuffleGroupR
-- lblstepRtnGroup [[lbl.StepRtnGroup](obj-v0015-g_lblNameObj#キーコンフィグ画面)]
+- lblstepRtnGroup [[lbl.StepRtnGroup](./obj-v0015-g_lblNameObj#キーコンフィグ画面)]
 - lnkStepRtnGroup
 - lnkStepRtnGroupL
 - lnkStepRtnGroupR
@@ -737,14 +737,14 @@
   - kbCanvasMap
 - btnBack
   - scBack
-- lblPattern [[lbl.KeyPattern](obj-v0015-g_lblNameObj#キーコンフィグ画面)]
+- lblPattern [[lbl.KeyPattern](./obj-v0015-g_lblNameObj#キーコンフィグ画面)]
 - btnPtnChangeR
 - btnPtnChangeL
 - btnPtnChangeRR
 - btnPtnChangeLL
-- btnReset [[lbl.b_reset](obj-v0015-g_lblNameObj#画面移動系ボタン)]
+- btnReset [[lbl.b_reset](./obj-v0015-g_lblNameObj#画面移動系ボタン)]
 - btnKeyLock
-- btnPlay [[lbl.b_play](obj-v0015-g_lblNameObj#画面移動系ボタン)]
+- btnPlay [[lbl.b_play](./obj-v0015-g_lblNameObj#画面移動系ボタン)]
 - btnPtnSelf
 
 ## ロード画面
@@ -752,7 +752,7 @@
 - lblLoading
 - loader - 音源ダウンロード進捗バー (オンライン時のみ)
 - lblWarning - 警告メッセージエリア
-- btnPlay [[lbl.b_play](obj-v0015-g_lblNameObj#画面移動系ボタン)]
+- btnPlay [[lbl.b_play](./obj-v0015-g_lblNameObj#画面移動系ボタン)]
 
 ## メイン画面
 - divBack
@@ -848,15 +848,15 @@
   - lblDisplayData - Display設定（1行目）
   - lblDisplay2Data - Display設定（2行目）
 - resultWindow
-  - lbl*Judge* [[lbl.j_ii, ...](obj-v0015-g_lblNameObj#判定キャラクタパーフェクト演出)] - 判定キャラクタ
+  - lbl*Judge* [[lbl.j_ii, ...](./obj-v0015-g_lblNameObj#判定キャラクタパーフェクト演出)] - 判定キャラクタ
   - lbl*Judge*S - 判定キャラクタに対する判定数
-  - lblFast [[lbl.j_fast](obj-v0015-g_lblNameObj#判定キャラクタパーフェクト演出)] - Fast（ラベル）
-  - lblSlow [[lbl.j_slow](obj-v0015-g_lblNameObj#判定キャラクタパーフェクト演出)] - Slow（ラベル）
+  - lblFast [[lbl.j_fast](./obj-v0015-g_lblNameObj#判定キャラクタパーフェクト演出)] - Fast（ラベル）
+  - lblSlow [[lbl.j_slow](./obj-v0015-g_lblNameObj#判定キャラクタパーフェクト演出)] - Slow（ラベル）
   - lblFastS - Fast値
   - lblSlowS - Slow値
-  - lblAdj [[lbl.j_adj](obj-v0015-g_lblNameObj#判定キャラクタパーフェクト演出)] - 推定Adj値（ラベル）
+  - lblAdj [[lbl.j_adj](./obj-v0015-g_lblNameObj#判定キャラクタパーフェクト演出)] - 推定Adj値（ラベル）
   - lblAdjS - 推定Adj値
-  - lblExcessive [[lbl.j_excessive](obj-v0015-g_lblNameObj#判定キャラクタパーフェクト演出)] - 空押し数（ラベル）
+  - lblExcessive [[lbl.j_excessive](./obj-v0015-g_lblNameObj#判定キャラクタパーフェクト演出)] - 空押し数（ラベル）
   - lblExcessiveS - 空押し数
   - lblRank - ランク
   - lbl*Judge*L1 - ハイスコア差分（左括弧）
@@ -871,15 +871,15 @@
   - graphGaugeTransition2
   - btnGaugeTrL
   - btnGaugeTrR
-- btnBack [[lbl.b_back](obj-v0015-g_lblNameObj#画面移動系ボタン)]
+- btnBack [[lbl.b_back](./obj-v0015-g_lblNameObj#画面移動系ボタン)]
   - scBack
-- btnCopy [[lbl.b_copy](obj-v0015-g_lblNameObj#画面移動系ボタン)] - リザルトデータをクリップボードへコピーするボタン
+- btnCopy [[lbl.b_copy](./obj-v0015-g_lblNameObj#画面移動系ボタン)] - リザルトデータをクリップボードへコピーするボタン
   - scCopy
-- btnTweet [[lbl.b_tweet](obj-v0015-g_lblNameObj#画面移動系ボタン)] - Twitterへリザルトデータを転送するボタン
+- btnTweet [[lbl.b_tweet](./obj-v0015-g_lblNameObj#画面移動系ボタン)] - Twitterへリザルトデータを転送するボタン
   - scTweet
-- btnGitter [[lbl.b_gitter](obj-v0015-g_lblNameObj#画面移動系ボタン)] - Discord（得点報告用）へのリンクボタン　※ver18.8.0より
+- btnGitter [[lbl.b_gitter](./obj-v0015-g_lblNameObj#画面移動系ボタン)] - Discord（得点報告用）へのリンクボタン　※ver18.8.0より
   - scGitter
-- btnRetry [[lbl.b_retry](obj-v0015-g_lblNameObj#画面移動系ボタン)] - リトライボタン
+- btnRetry [[lbl.b_retry](./obj-v0015-g_lblNameObj#画面移動系ボタン)] - リトライボタン
   - scRetry
 - btnCopyImage - リザルト画像コピー用ボタン
 - maskResultSprite - マスクモーション(メイン)
