@@ -22,6 +22,8 @@ g_presetObj.settingUse = {
 	gauge: `true`,
 	excessive: `true`,
 	appearance: `true`,
+        ringSpeed: `true`,
+        ringGuide: `true`,
 
 	stepZone: `true`,
 	judgment: `true`,
@@ -52,6 +54,7 @@ g_presetObj.settingUse = {
 
 |Version|変更内容|
 |----|----|
+|[v52.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v52.2.1)|・オプション有効化設定 (g_presetObj.settingUse)について<br>　RingSpeed, RingGuideを追加|
 |[v48.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.0)|・オプション有効化設定 (g_presetObj.settingUse)について<br>　機能統合によりfastSlow, lyricsを削除|
 |[v46.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.0.0)|・オプション有効化設定 (g_presetObj.settingUse)について<br>　Camoufrageの拡張設定 (camoufrageType)を追加|
 |[v45.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.0.0)|・オプション有効化設定 (g_presetObj.settingUse)について<br>　speed, velocityを追加|
