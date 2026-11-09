@@ -37,7 +37,9 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
-## v52.3.0 ([2026-11-09](https://github.com/cwtickle/danoniplus/releases/tag/v52.3.0))[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v52.3.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.3.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v52.3.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v52.3.0...master#files_bucket)
+## v52.3.0 ([2026-11-09](https://github.com/cwtickle/danoniplus/releases/tag/v52.3.0))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v52.3.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.3.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v52.3.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v52.3.0...master#files_bucket)
 
 - ⭐ リングノートの途中変速に対応する `ring_speed_data` を追加し、個別加速の設定を `ring_boost_data` へ変更 ( PR [#2288](https://github.com/cwtickle/danoniplus/pull/2288) )
 - 🛠️ リングノートで Motion, PlayWindow, Shaking, Effect 設定に対応 ( PR [#2288](https://github.com/cwtickle/danoniplus/pull/2288) )
