@@ -18,6 +18,6 @@ ParaFlaソースとの共用項目には(★)をつけています。
 - [矢印・フリーズアローモーション (arrowMotion_data, frzMotion_data)](dos-e0005-motionData) [:pencil:](dos-e0005-motionData/_edit) 
 - [キー数変化 (keych_data)](dos-e0006-keychData) [:pencil:](dos-e0006-keychData/_edit)
 - [スクロール反転・階層移動 (scrollch_data)](dos-e0007-scrollchData) [:pencil:](dos-e0007-scrollchData/_edit)
-- [リングノート (ring_data / ringspeed_data)](dos-e0008-ring-note) [:pencil:](dos-e0008-ring-note/_edit)
+- [リングノート (ring_data)](dos-e0008-ring-note) [:pencil:](dos-e0008-ring-note/_edit)
 
 | [< 譜面本体仕様](./dos_score) | **譜面エフェクト仕様 (速度/ 色/ 背景)** | [グラデーション仕様 >](./dos-c0001-gradation) |
