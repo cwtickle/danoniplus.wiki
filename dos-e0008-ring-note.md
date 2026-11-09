@@ -4,10 +4,10 @@
 
 | [< スクロール反転・階層移動](./dos-e0007-scrollchData) | **リングノート** || [速度変化 >](./dos-e0001-speedData) |
 
-## リングノート ( ring_data, ringspeed_data )
+## リングノート ( ring_data )
 ### 概要
 - ガイドリングと重なったときにマウスカーソルで取ることができるリングノートを配置できます。
-- リング速度を途中で変更する場合は ringspeed_data で対応できます。
+- リング速度を途中で変更する場合は ring_speed_data / ring_boost_data で対応できます。
 
 <img width="45%" alt="image" src="https://github.com/user-attachments/assets/4e0ba13b-48dc-46f0-b4e4-ed6ae7c8f6d8" />
 
@@ -29,11 +29,16 @@
 960,150,350,3,40,#ff9966
 1020,250,250,4,80,#ffff66
 |
- 
-|ringspeed_data=
+
+|ring_speed_data=
 0,1
 700,2
 1000,0.5
+|
+
+|ring_boost_data=
+400,2
+800,1
 |
 
 |ring2_data=
@@ -53,8 +58,8 @@
 |6|リング色|#9999ff||リングの色を指定します。指定が無い場合は白（明背景時は黒）です。|
 |7|到達までのフレーム数|80||リングが出現してから到達までのフレーム数。<br>指定が無い場合はリング半径によって自動で決まります。|
 
-### 記述仕様（ringspeed_data）
-- ここでの速度変化は矢印で言うところの個別加速に当たります。
+### 記述仕様（ring_speed_data / ring_boost_data）
+- ring_speed_dataが途中変速、ring_boost_dataが個別加速です。
 
 |番号|論理名|設定例|必須|内容|
 |----|----|----|----|----|
@@ -65,6 +70,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v52.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v52.3.0)|・リングノートの途中変速を実装 (ring_speed_data)<br>・リングノートの個別加速の名前を変更 (ringspeed_data -> ring_boost_data)|
 |[v52.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v52.2.1)|・初回実装|
 
 | [< スクロール反転・階層移動](./dos-e0007-scrollchData) | **リングノート** || [速度変化 >](./dos-e0001-speedData) |
