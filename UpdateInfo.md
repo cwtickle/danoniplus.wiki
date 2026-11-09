@@ -16,10 +16,11 @@
 - リングノートを実装
 - リングノート用の設定 (RingSpeed, RingGuide) を追加
 - リングノート用の判定別カスタムフック (judg_ring_**) を追加
+- リングノートの途中変速に対応する `ring_speed_data` を追加し、個別加速の設定を `ring_boost_data` へ変更
 
 ### 💡 Feature Updates
 
-- [**v52.2.1**](https://github.com/cwtickle/danoniplus/releases/tag/v52.2.1) / [**v52.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v52.1.0) / [**v52.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v52.0.0)
+- [**v52.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v52.3.0) / [**v52.2.1**](https://github.com/cwtickle/danoniplus/releases/tag/v52.2.1) / [**v52.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v52.1.0) / [**v52.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v52.0.0)
 
 ### 📔 Documentation
 
