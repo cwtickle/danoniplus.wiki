@@ -159,7 +159,7 @@
 
 ## Display Settings / 画面の見え方
 
-<img width="70%" alt="image" src="https://github.com/user-attachments/assets/aa299063-e481-452d-b5ab-07f79f0bdbe0" />
+<img width="55%" alt="image" src="https://github.com/user-attachments/assets/aa299063-e481-452d-b5ab-07f79f0bdbe0" /><img width="40%" alt="image" src="https://github.com/user-attachments/assets/71b54994-476b-4656-bd78-2a9fae9679bc" />
 
 |対応キー|操作|
 |----|----|
