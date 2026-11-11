@@ -6,7 +6,7 @@
 - Base Version: [**v52.4.0**](./Changelog-latest#5240-2026-11-11)  
 
 ## タイトル画面（通常モード）
-<img src="../wiki/id01_title.png" width="100%">
+<img src="./wiki/id01_title.png" width="100%">
 
 - divBack
 - lblArrow
@@ -843,7 +843,7 @@
 ※プレイ時ショートカットキーが既定と異なる場合のみ表示
 
 ## 結果画面
-<img src="../wiki/id07_result.png" width="100%">
+<img src="./wiki/id07_result.png" width="100%">
 
 - divBack
 - backResultSprite - 背景モーション(結果)
