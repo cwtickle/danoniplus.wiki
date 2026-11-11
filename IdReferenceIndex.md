@@ -3,10 +3,10 @@
 | [< 実行時エラー一覧](./ErrorList) || **ID一覧** | [オブジェクト一覧 >](./ObjectReferenceIndex) |
 
 # IDリファレンス
-- Base Version: [**v52.2.1**](./Changelog-latest#5220-2026-11-08)  
+- Base Version: [**v52.4.0**](./Changelog-latest#5240-2026-11-11)  
 
 ## タイトル画面（通常モード）
-<img src="./wiki/id01_title.png" width="100%">
+<img src="../wiki/id01_title.png" width="100%">
 
 - divBack
 - lblArrow
@@ -60,7 +60,7 @@
   - lblDiffiInfoM
   - lblNotesInfoM
   - lblCommentInfoM
-- lblComment [[commentVal](dos-h0066-commentVal)] - コメントエリア
+- lblComment [[commentVal](./dos-h0066-commentVal)] - コメントエリア
 - lblBgmVolume
 - btnBgmMute
 - btnBgmVolume
@@ -68,13 +68,13 @@
 - btnBgmVolumeR
 - mSelectTitleSprite
   - lblArrow
-  - lblmusicTitle [[musicTitle](dos-h0001-musicTitle)] - 曲名
+  - lblmusicTitle [[musicTitle](./dos-h0001-musicTitle)] - 曲名
     - lblmusicTitle1 - 曲名(1行目)
     - lblmusicTitle2 - 曲名(2行目)
 - btnReset - ローカルストレージのデータ管理遷移ボタン
 - btnReload - リロードボタン
 - btnHelp - ゲーム画面説明へのリンクボタン
-- lnkVersion [[releaseDate](dos-h0036-releaseDate)]- バージョン番号、GitHubリンク
+- lnkVersion [[releaseDate](./dos-h0036-releaseDate)]- バージョン番号、GitHubリンク
 - lnkComparison - セキュリティポリシーリンク
 - maskTitleSprite - マスクモーション(タイトル)
   - maskTitleSprite*N*
@@ -356,6 +356,7 @@
 - btnReset - ローカルストレージのデータ管理遷移ボタン
 - btnPrecond
 - btnSettingSummary
+  - scSettingSummary 
 - settingSumSprite
   - lblSummaryHeader
   - lblSummaryEnvironment
@@ -454,6 +455,7 @@
 - btnReset - ローカルストレージのデータ管理遷移ボタン
 - btnPrecond
 - btnSettingSummary
+  - scSettingSummary 
 - settingSumSprite
   - lblSummaryHeader
   - lblSummaryEnvironment
@@ -601,6 +603,7 @@
 - btnReset - ローカルストレージのデータ管理遷移ボタン
 - btnPrecond
 - btnSettingSummary
+  - scSettingSummary 
 - settingSumSprite
   - lblSummaryHeader
   - lblSummaryEnvironment
@@ -647,6 +650,11 @@
         - infoSprite (\*B)
           - pvLifeBack
           - pvLifeBar
+        - ringSprite
+          - pvRingGuide*N* - ガイド円 (出現のたびに作成、到達後に削除)
+          - pvRingRoot*N*
+            - pvRingBody*N* - 収束する本体円 (出現のたびに作成、到達後に削除)
+          - pvRingFx*N*
         - judgeSprite (\*B)
           - pvChara - 判定キャラクタ
           - pvCombo - コンボ数
@@ -654,7 +662,9 @@
       - pvRingFrame - リング用ミニプレイ画面の枠
         - pvRingSprite
           - pvRingGuide*N* - ガイド円 (出現のたびに作成、到達後に削除)
-          - pvRingBody*N* - 収束する本体円 (出現のたびに作成、到達後に削除)
+          - pvRingRoot*N*
+            - pvRingBody*N* - 収束する本体円 (出現のたびに作成、到達後に削除)
+          - pvRingFx*N*
     - pvColMain
       - pvChip*N* - 選択肢ボタン (設定の選択肢の数だけ作成) (\*A)
       - pvRingChip*N* - 選択肢ボタン (RingSpeedは0.5x刻みの代表値のみ) (\*F)
@@ -809,7 +819,9 @@
   - lbl*Judge* - 判定別数 (lblIi, lblShakin, lblMatari, lblShobon, lblUwan, lblMCombo, lblKita, lblIknai, lblFCombo)
 - ringSprite - リングノート表示エリア (リングノートを含む譜面のみ)
   - ringGuide*N* - ガイド円 (出現順の通し番号。判定後に削除)
-  - ringBody*N* - 収束する本体円 (出現順の通し番号。判定後に削除)
+  - ringEffect*N*
+    - ringBody*N* - 収束する本体円 (出現順の通し番号。判定後に削除)
+  - ringFx*N*
 - judgeSprite
   - wordSprite - 歌詞表示エリア
     - lblword*N*
@@ -822,15 +834,16 @@
   - finishView - 終了時演出
 - maskSprite - マスクモーション(メイン)
   - maskSprite*N*
-- lblFrame - 現在のフレーム数 (デバッグ時のみ表示)
+- lblframe - 現在のフレーム数 (デバッグ時のみ表示)
 - lblReady - Ready表示
+- lblRingHint
 - lblPauseMark - Pause表示
 - lblResumeCountdown
 
 ※プレイ時ショートカットキーが既定と異なる場合のみ表示
 
 ## 結果画面
-<img src="./wiki/id07_result.png" width="100%">
+<img src="../wiki/id07_result.png" width="100%">
 
 - divBack
 - backResultSprite - 背景モーション(結果)
