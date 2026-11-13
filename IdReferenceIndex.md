@@ -3,7 +3,7 @@
 | [< 実行時エラー一覧](./ErrorList) || **ID一覧** | [オブジェクト一覧 >](./ObjectReferenceIndex) |
 
 # IDリファレンス
-- Base Version: [**v52.4.0**](./Changelog-latest#5240-2026-11-11)  
+- Base Version: [**v52.5.0**](./Changelog-latest#5250-2026-11-13)  
 
 ## タイトル画面（通常モード）
 <img src="./wiki/id01_title.png" width="100%">
@@ -265,6 +265,7 @@
       - lblSpdFrame
       - btnSpdCursorL
       - btnSpdCursorR
+      - lnkSpeedTarget
     - detailDensity - 譜面密度グラフ描画エリア
       - graphDensity
       - lblAPM [[lbl.s_apm](./obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
