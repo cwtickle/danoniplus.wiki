@@ -19,10 +19,11 @@
 - リングノートの途中変速に対応する `ring_speed_data` を追加し、個別加速の設定を `ring_boost_data` へ変更
 - リングノートにヒットモーションを追加
 - リングノートがある譜面で、速度変化グラフの表示対象を矢印・フリーズアローとリングノートで切り替える機能を追加
+- リングノートで Reverse (拡張スクロール) 用に別の譜面 (ringRev_data) を指定できるように変更
 
 ### 💡 Feature Updates
 
-- [v52.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v52.5.0) / [v52.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v52.4.0) / [**v52.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v52.3.0) / [**v52.2.1**](https://github.com/cwtickle/danoniplus/releases/tag/v52.2.1) / [**v52.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v52.1.0) / [**v52.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v52.0.0)
+- [v52.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v52.6.0) / [v52.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v52.5.0) / [v52.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v52.4.0) / [**v52.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v52.3.0) / [**v52.2.1**](https://github.com/cwtickle/danoniplus/releases/tag/v52.2.1) / [**v52.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v52.1.0) / [**v52.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v52.0.0)
 
 ### 📔 Documentation
 
