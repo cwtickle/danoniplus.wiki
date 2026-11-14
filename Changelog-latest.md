@@ -6,19 +6,19 @@
 [^ Back to Update Info](./UpdateInfo#-v52-changelog)
 
 | **v52** | [**v51 ->**](./Changelog-v51)  
-(**🔖 [8 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av52)** )
+(**🔖 [9 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av52)** )
 
 ## 🔃 Files changed (v52)
 
 | Directory | FileName |  | Last Updated |
 | :--- | :--- | :--- | :--- |
-| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.6.0/danoni_main.js) | **v52.6.0** |
-| /js/lib | settings.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.6.0/settings.js) | **v52.6.0** |
+| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.6.1/danoni_main.js) | **v52.6.1** |
+| /js/lib | settings.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.6.1/settings.js) | **v52.6.1** |
 | /js/lib | dosConverter.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.5.0/dosConverter.js) | [v52.5.0](./Changelog-latest#v5250-2026-11-13) |
-| /js/lib | dataLoader.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.6.0/dataLoader.js) | **v52.6.0** |
-| /js/lib | mainWindow.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.6.0/mainWindow.js) | **v52.6.0** |
+| /js/lib | dataLoader.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.6.0/dataLoader.js) | [v52.6.0](./Changelog-latest#v5260-2026-11-14) |
+| /js/lib | mainWindow.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.6.0/mainWindow.js) | [v52.6.0](./Changelog-latest#v5260-2026-11-14) |
 | /js/lib | result.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.2.1/result.js) | [v52.2.1](./Changelog-latest#v5221-2026-11-08) |
-| /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.6.0/danoni_constants.js) | **v52.6.0** |
+| /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.6.0/danoni_constants.js) | [v52.6.0](./Changelog-latest#v5260-2026-11-14) |
 | /css | danoni_main.css | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.2.1/danoni_main.css) | [v52.2.1](./Changelog-latest#v5221-2026-11-08) |
 | /skin | danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.2.1/skin_css.zip) | [v52.2.1](./Changelog-latest#v5221-2026-11-08) |
 
@@ -36,6 +36,16 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v52.6.1 ([2026-11-15](https://github.com/cwtickle/danoniplus/releases/tag/v52.6.1))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v52.6.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.6.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v52.6.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v52.6.1...master#files_bucket)
+
+- 🐞 **C)** 設定プレビュー画面で、キー変化を伴うキーモードのときに Shuffle 設定で表示が重なる問題を修正 ( PR [#2306](https://github.com/cwtickle/danoniplus/pull/2306) ) <- :boom: [**v52.6.0**](./Changelog-latest#v5260-2026-11-14)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v52.6.1)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v52.6.0...v52.6.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v52.6.1)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.6.1/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.6.1/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v52.6.1/js/danoni_main.js)
 
 ## v52.6.0 ([2026-11-14](https://github.com/cwtickle/danoniplus/releases/tag/v52.6.0))
 
