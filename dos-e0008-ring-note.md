@@ -58,6 +58,18 @@
 |6|リング色|#9999ff||リングの色を指定します。指定が無い場合は白（明背景時は黒）です。|
 |7|到達までのフレーム数|80||リングが出現してから到達までのフレーム数。<br>指定が無い場合はリング半径によって自動で決まります。|
 
+#### スクロール別指定及び優先度について
+
+- Reverseや拡張スクロール用にリングノート譜面を分けることができます。
+- 優先順は次の通りです。
+- `|ringRev_data=ring_data|`とすれば、ring_dataの値をそのままReverseへ適用することが可能です。
+- `ringXXX{譜面番号}_data`の`XXX`の指定が無い場合、Reverse時リングノートは自動でX軸回転となります。
+
+|適用順|適用モーション|意味|
+|----|----|----|
+|1|ringRev2_data|Reverse時の２譜面目|
+|2|ring2_data|通常時の２譜面目|
+
 ### 記述仕様（ring_speed_data / ring_boost_data）
 - ring_speed_dataが途中変速、ring_boost_dataが個別加速です。
 
@@ -70,6 +82,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v52.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v52.6.0)|・リングノートについてReverse及び拡張スクロール用の譜面指定に対応|
 |[v52.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v52.3.0)|・リングノートの途中変速を実装 (ring_speed_data)<br>・リングノートの個別加速の名前を変更 (ringspeed_data -> ring_boost_data)|
 |[v52.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v52.2.1)|・初回実装|
 
