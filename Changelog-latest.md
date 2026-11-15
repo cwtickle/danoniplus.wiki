@@ -37,16 +37,6 @@
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
 
-## v52.6.2 ([2026-11-15](https://github.com/cwtickle/danoniplus/releases/tag/v52.6.2))
-
-[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v52.6.2/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.6.2/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v52.6.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v52.6.2...master#files_bucket)
-
-- 🐞 **C)** 設定プレビュー画面の Shuffle 設定で、Scroll が Flat 系のときにステップゾーンやレーン番号表示が重なる問題を修正 ( PR [#2308](https://github.com/cwtickle/danoniplus/pull/2308) ) <- :boom: [**v52.6.0**](./Changelog-latest#v5260-2026-11-14)
-
-> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v52.6.2)
-> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v52.6.1...v52.6.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v52.6.2)
-> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.6.2/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.6.2/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v52.6.2/js/danoni_main.js)
-
 ## v52.7.0 ([2026-11-16](https://github.com/cwtickle/danoniplus/releases/tag/v52.7.0))
 
 [![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v52.7.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v52.7.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v52.7.0...master#files_bucket)
@@ -58,6 +48,16 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v52.7.0)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v52.6.2...v52.7.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v52.7.0)
 > / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.0/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.0/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v52.7.0/js/danoni_main.js)
+
+## v52.6.2 ([2026-11-15](https://github.com/cwtickle/danoniplus/releases/tag/v52.6.2))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v52.6.2/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.6.2/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v52.6.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v52.6.2...master#files_bucket)
+
+- 🐞 **C)** 設定プレビュー画面の Shuffle 設定で、Scroll が Flat 系のときにステップゾーンやレーン番号表示が重なる問題を修正 ( PR [#2308](https://github.com/cwtickle/danoniplus/pull/2308) ) <- :boom: [**v52.6.0**](./Changelog-latest#v5260-2026-11-14)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v52.6.2)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v52.6.1...v52.6.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v52.6.2)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.6.2/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.6.2/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v52.6.2/js/danoni_main.js)
 
 ## v52.6.1 ([2026-11-15](https://github.com/cwtickle/danoniplus/releases/tag/v52.6.1))
 
