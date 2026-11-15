@@ -23,7 +23,7 @@
 
 ### 💡 Feature Updates
 
-- [v52.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v52.6.0) / [v52.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v52.5.0) / [v52.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v52.4.0) / [**v52.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v52.3.0) / [**v52.2.1**](https://github.com/cwtickle/danoniplus/releases/tag/v52.2.1) / [**v52.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v52.1.0) / [**v52.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v52.0.0)
+- [v52.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v52.7.0) / [v52.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v52.6.0) / [v52.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v52.5.0) / [v52.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v52.4.0) / [**v52.3.0**](https://github.com/cwtickle/danoniplus/releases/tag/v52.3.0) / [**v52.2.1**](https://github.com/cwtickle/danoniplus/releases/tag/v52.2.1) / [**v52.1.0**](https://github.com/cwtickle/danoniplus/releases/tag/v52.1.0) / [**v52.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v52.0.0)
 
 ### 📔 Documentation
 
