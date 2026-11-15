@@ -6,16 +6,16 @@
 [^ Back to Update Info](./UpdateInfo#-v52-changelog)
 
 | **v52** | [**v51 ->**](./Changelog-v51)  
-(**🔖 [10 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av52)** )
+(**🔖 [11 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av52)** )
 
 ## 🔃 Files changed (v52)
 
 | Directory | FileName |  | Last Updated |
 | :--- | :--- | :--- | :--- |
-| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.6.2/danoni_main.js) | **v52.6.2** |
-| /js/lib | settings.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.6.2/settings.js) | **v52.6.2** |
+| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.0/danoni_main.js) | **v52.7.0** |
+| /js/lib | settings.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.0/settings.js) | **v52.7.0** |
 | /js/lib | dosConverter.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.5.0/dosConverter.js) | [v52.5.0](./Changelog-latest#v5250-2026-11-13) |
-| /js/lib | dataLoader.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.6.0/dataLoader.js) | [v52.6.0](./Changelog-latest#v5260-2026-11-14) |
+| /js/lib | dataLoader.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.0/dataLoader.js) | **v52.7.0** |
 | /js/lib | mainWindow.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.6.0/mainWindow.js) | [v52.6.0](./Changelog-latest#v5260-2026-11-14) |
 | /js/lib | result.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.2.1/result.js) | [v52.2.1](./Changelog-latest#v5221-2026-11-08) |
 | /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.6.0/danoni_constants.js) | [v52.6.0](./Changelog-latest#v5260-2026-11-14) |
@@ -46,6 +46,18 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v52.6.2)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v52.6.1...v52.6.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v52.6.2)
 > / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.6.2/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.6.2/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v52.6.2/js/danoni_main.js)
+
+## v52.7.0 ([2026-11-16](https://github.com/cwtickle/danoniplus/releases/tag/v52.7.0))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v52.7.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v52.7.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v52.7.0...master#files_bucket)
+
+- ⭐ 設定プレビュー画面で Camoufrage のプレビュー表示に対応 ( PR [#2311](https://github.com/cwtickle/danoniplus/pull/2311) )
+- 🛠️ 設定プレビュー画面でレイヤー回転を伴うキーモードの表示に対応 ( PR [#2310](https://github.com/cwtickle/danoniplus/pull/2310) )
+- 🛠️ 設定プレビュー画面で Swapping のプレビュー表示を実際のキーに合わせるよう変更 ( PR [#2311](https://github.com/cwtickle/danoniplus/pull/2311) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v52.7.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v52.6.2...v52.7.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v52.7.0)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.0/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.0/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v52.7.0/js/danoni_main.js)
 
 ## v52.6.1 ([2026-11-15](https://github.com/cwtickle/danoniplus/releases/tag/v52.6.1))
 
