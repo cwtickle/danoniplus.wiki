@@ -6,14 +6,14 @@
 [^ Back to Update Info](./UpdateInfo#-v52-changelog)
 
 | **v52** | [**v51 ->**](./Changelog-v51)  
-(**🔖 [9 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av52)** )
+(**🔖 [10 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av52)** )
 
 ## 🔃 Files changed (v52)
 
 | Directory | FileName |  | Last Updated |
 | :--- | :--- | :--- | :--- |
-| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.6.1/danoni_main.js) | **v52.6.1** |
-| /js/lib | settings.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.6.1/settings.js) | **v52.6.1** |
+| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.6.2/danoni_main.js) | **v52.6.2** |
+| /js/lib | settings.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.6.2/settings.js) | **v52.6.2** |
 | /js/lib | dosConverter.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.5.0/dosConverter.js) | [v52.5.0](./Changelog-latest#v5250-2026-11-13) |
 | /js/lib | dataLoader.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.6.0/dataLoader.js) | [v52.6.0](./Changelog-latest#v5260-2026-11-14) |
 | /js/lib | mainWindow.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.6.0/mainWindow.js) | [v52.6.0](./Changelog-latest#v5260-2026-11-14) |
@@ -36,6 +36,16 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v52.6.2 ([2026-11-15](https://github.com/cwtickle/danoniplus/releases/tag/v52.6.2))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v52.6.2/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.6.2/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v52.6.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v52.6.2...master#files_bucket)
+
+- 🐞 **C)** 設定プレビュー画面の Shuffle 設定で、Scroll が Flat 系のときにステップゾーンやレーン番号表示が重なる問題を修正 ( PR [#2308](https://github.com/cwtickle/danoniplus/pull/2308) ) <- :boom: [**v52.6.0**](./Changelog-latest#v5260-2026-11-14)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v52.6.2)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v52.6.1...v52.6.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v52.6.2)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.6.2/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.6.2/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v52.6.2/js/danoni_main.js)
 
 ## v52.6.1 ([2026-11-15](https://github.com/cwtickle/danoniplus/releases/tag/v52.6.1))
 
