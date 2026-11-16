@@ -3,7 +3,7 @@
 | [< 実行時エラー一覧](./ErrorList) || **ID一覧** | [オブジェクト一覧 >](./ObjectReferenceIndex) |
 
 # IDリファレンス
-- Base Version: [**v52.5.0**](./Changelog-latest#5250-2026-11-13)  
+- Base Version: [**v52.7.0**](./Changelog-latest#5270-2026-11-15)  
 
 ## タイトル画面（通常モード）
 <img src="./wiki/id01_title.png" width="100%">
@@ -265,7 +265,8 @@
       - lblSpdFrame
       - btnSpdCursorL
       - btnSpdCursorR
-      - lnkSpeedTarget
+      - lnkSpeedTarget - 速度変化の表示対象切替ボタン (リングノートを含む譜面のみ)
+        - scSpeedTarget
     - detailDensity - 譜面密度グラフ描画エリア
       - graphDensity
       - lblAPM [[lbl.s_apm](./obj-v0015-g_lblNameObj#設定画面速度密度グラフツール値表示)]
@@ -398,7 +399,7 @@
     - lnkHitPositionRR
     - lnkHitPositionLL
     - scHitPosition
-  - ringSpeedSprite - リングノートを含む譜面のみ
+  - ringSpeedSprite - スプライト自体は常に作成。中身はリングノートを含む譜面のみ
     - lblRingSpeed [[lbl.RingSpeed](./obj-v0015-g_lblNameObj#設定画面display画面)]
     - lnkRingSpeed
     - lnkRingSpeedR
@@ -406,7 +407,7 @@
     - lnkRingSpeedRR
     - lnkRingSpeedLL
     - scRingSpeed
-  - ringGuideSprite - リングノートを含む譜面のみ
+  - ringGuideSprite - スプライト自体は常に作成。中身はリングノートを含む譜面のみ
     - lblRingGuide [[lbl.RingGuide](./obj-v0015-g_lblNameObj#設定画面display画面)]
     - lnkRingGuide
     - lnkRingGuideR
@@ -414,31 +415,31 @@
     - scRingGuide
   - displaySprite
     - lnkstepZone [[lbl.d_StepZone](./obj-v0015-g_lblNameObj#設定画面display画面)]
-      - scstepZone
+      - scStepZone
     - lnkstepZoneR
     - lnkjudgment [[lbl.d_Judgment](./obj-v0015-g_lblNameObj#設定画面display画面)]
-      - scjudgment
+      - scJudgment
     - lnkjudgmentR
     - lnklifeGauge [[lbl.d_LifeGauge](./obj-v0015-g_lblNameObj#設定画面display画面)]
-      - sclifeGauge
+      - scLifeGauge
     - lnkscore [[lbl.d_Score](./obj-v0015-g_lblNameObj#設定画面display画面)]
-      - scscore
+      - scScore
     - lnkmusicInfo [[lbl.d_MusicInfo](./obj-v0015-g_lblNameObj#設定画面display画面)]
-      - scmusicInfo
+      - scMusicInfo
     - lnkfilterLine [[lbl.d_FilterLine](./obj-v0015-g_lblNameObj#設定画面display画面)]
-      - scfilterLine
+      - scFilterLine
     - lnkvelocity [[lbl.d_Velocity](./obj-v0015-g_lblNameObj#設定画面display画面)]
-      - scvelocity
+      - scVelocity
     - lnkvelocityR
     - lnkcolor [[lbl.d_Color](./obj-v0015-g_lblNameObj#設定画面display画面)]
-      - sccolor
+      - scColor
     - lnkbackground [[lbl.d_Background](./obj-v0015-g_lblNameObj#設定画面display画面)]
-      - scbackground
+      - scBackground
     - lnkbackgroundR
     - lnkarrowEffect [[lbl.d_ArrowEffect](./obj-v0015-g_lblNameObj#設定画面display画面)]
-      - scarrowEffect
+      - scArrowEffect
     - lnkspecial [[lbl.d_Special](./obj-v0015-g_lblNameObj#設定画面display画面)]
-      - scspecial
+      - scSpecial
 - sdDesc - Display画面の説明エリア
 - scMsg - Display画面の注意点表示エリア
 - btnDisplayPreview
@@ -646,12 +647,14 @@
               - pvFrzHit*N* - フリーズアローヒット部分
                 - pvFrzHitShadow*N* - 矢印名指定のステップのみ
                 - pvFrzHitTop*N*
+            - pvSrc*N* - Shuffle: 元レーンの見出し (グループ番号。ノーツ出現時に点灯) (\*G)
+            - pvKey*N* - Swapping / Camoufrage: ステップゾーン付近のキー名表示 (\*H)
           - pvFilterBar*N* - Appearanceの境界線フィルター (\*E)
           - pvFilterView - Appearanceの表示率 (\*E)
         - infoSprite (\*B)
           - pvLifeBack
           - pvLifeBar
-        - ringSprite
+        - ringSprite - (\*I)
           - pvRingGuide*N* - ガイド円 (出現のたびに作成、到達後に削除)
           - pvRingRoot*N*
             - pvRingBody*N* - 収束する本体円 (出現のたびに作成、到達後に削除)
@@ -680,12 +683,15 @@
   - btnHelpLeft - ショートカットキー専用（非表示）。プレビューの選択肢をメイン側へ
   - btnHelpRight - ショートカットキー専用（非表示）。プレビューの選択肢をサブ側へ
 
-\*A : プレビューを持つ設定のみ (Motion, Scroll, Appearance, PlayWindow, StepArea, Shaking, FrzReturn, Effect, Swapping)  
+\*A : プレビューを持つ設定のみ (Motion, Scroll, Shuffle, Appearance, PlayWindow, StepArea, Shaking, FrzReturn, Effect, Camoufrage, Swapping) 
 \*B : メイン画面と同じID。設定画面には存在しないため、プレビュー表示中のみ作成される  
-\*C : Scrollで`Flat`を含む選択肢のみ  
+\*C : \*C : Scrollで`Flat`を含む選択肢のみ。Shuffle / Camoufrage / Swappingでは現在のScroll設定が`Flat`系のときのみ
 \*D : フリーズアロー表示ありの場合のみ  
 \*E : Appearanceのみ  
 \*F : リングノート設定のプレビュー (RingSpeed, RingGuide)。リングノートを含む譜面のみ。ゲーム側のリング描画を縮小再現
+\*G : Shuffleのみ  
+\*H : Swapping / Camoufrageのみ  
+\*I : Motion / PlayWindow / Shaking / Effect で、リングノートを含む譜面のみ作成
 
 ## キーコンフィグ画面
 <img src="https://user-images.githubusercontent.com/44026291/226300303-dc94b7fa-37ce-4740-8c94-8eb38d1f7738.png" width="70%">  
