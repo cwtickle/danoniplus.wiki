@@ -3,7 +3,7 @@
 [^ Back to All Version List (Security Policy)](https://github.com/cwtickle/danoniplus/security/policy)  
 [^ Back to Update Info](./UpdateInfo#-v51-changelog)
 
-[**<- v52**](./Changelog-latest) | **v51** | [**v50 ->**](./Changelog-v50)  
+[**<- v52**](./Changelog-v52) | **v51** | [**v50 ->**](./Changelog-v50)  
 (**🔖 [13 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av51)** )
 
 ## 🔃 Files changed (v51)
@@ -189,4 +189,4 @@
 > / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v51.0.0/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v51.0.0/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v51.0.0/js/danoni_main.js) [🔵](https://github.com/cwtickle/danoniplus/blob/v51.0.0/js/lib/danoni_constants.js)
 
 
-[**<- v52**](./Changelog-latest) | **v51** | [**v50 ->**](./Changelog-v50)  
+[**<- v52**](./Changelog-v52) | **v51** | [**v50 ->**](./Changelog-v50)  

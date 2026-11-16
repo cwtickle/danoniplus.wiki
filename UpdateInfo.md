@@ -8,7 +8,7 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
-## ⭐ v52 ([Changelog](./Changelog-latest))
+## ⭐ v52 ([Changelog](./Changelog-v52))
 
 - 設定画面の項目別説明と、一部設定の画面プレビューを表示する「設定プレビュー画面」を追加
 - 設定プレビュー画面にカスタムフック (helpOverlay, helpPreview) を追加
