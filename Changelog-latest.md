@@ -13,14 +13,14 @@
 | Directory | FileName |  | Last Updated |
 | :--- | :--- | :--- | :--- |
 | /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.0.0/danoni_main.js) | **v53.0.0** |
+| /js/lib | title.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.0.0/title.js) | **v53.0.0** |
 | /js/lib | settings.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.0.0/settings.js) | **v53.0.0** |
 | /js/lib | dosConverter.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.0.0/dosConverter.js) | **v53.0.0** |
 | /js/lib | dataLoader.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.0.0/dataLoader.js) | **v53.0.0** |
+| /js/lib | keyconfig.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.0.0/keyconfig.js) | **v53.0.0** |
 | /js/lib | mainWindow.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.0.0/mainWindow.js) | **v53.0.0** |
 | /js/lib | result.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.0.0/result.js) | **v53.0.0** |
 | /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.0.0/danoni_constants.js) | **v53.0.0** |
-| /js/lib | title.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.0.0/title.js) | **v53.0.0** |
-| /js/lib | keyconfig.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.0.0/keyconfig.js) | **v53.0.0** |
 | /js/lib | pseudoFullscreen.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.0.0/pseudoFullscreen.js) | **v53.0.0** |
 | /css | danoni_main.css | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.0.0/danoni_main.css) | **v53.0.0** |
 
