@@ -685,10 +685,10 @@
 
 \*A : プレビューを持つ設定のみ (Motion, Scroll, Shuffle, Appearance, PlayWindow, StepArea, Shaking, FrzReturn, Effect, Camoufrage, Swapping) 
 \*B : メイン画面と同じID。設定画面には存在しないため、プレビュー表示中のみ作成される  
-\*C : \*C : Scrollで`Flat`を含む選択肢のみ。Shuffle / Camoufrage / Swappingでは現在のScroll設定が`Flat`系のときのみ
+\*C : Scrollで`Flat`を含む選択肢のみ。Shuffle / Camoufrage / Swappingでは現在のScroll設定が`Flat`系のときのみ  
 \*D : フリーズアロー表示ありの場合のみ  
 \*E : Appearanceのみ  
-\*F : リングノート設定のプレビュー (RingSpeed, RingGuide)。リングノートを含む譜面のみ。ゲーム側のリング描画を縮小再現
+\*F : リングノート設定のプレビュー (RingSpeed, RingGuide)。リングノートを含む譜面のみ。ゲーム側のリング描画を縮小再現  
 \*G : Shuffleのみ  
 \*H : Swapping / Camoufrageのみ  
 \*I : Motion / PlayWindow / Shaking / Effect で、リングノートを含む譜面のみ作成
