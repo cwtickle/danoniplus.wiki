@@ -8,6 +8,21 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
+## ⭐ v53 ([Changelog](./Changelog-v53))
+
+- 疑似フルスクリーン機能を追加
+- ステップゾーン周辺のタッチ判定を追加し、通常ノーツをタップで判定できるように変更
+- KeyConfig 画面にレーンの幅を変更する LaneSpread 設定を追加
+
+### 💡 Feature Updates
+
+- [**v53.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v53.0.0)
+
+### 📔 Documentation
+
+- [ID一覧](./IdReferenceIndex)
+- [アップグレードガイド](./MigrationGuide)
+
 ## ⭐ v52 ([Changelog](./Changelog-v52))
 
 - 設定画面の項目別説明と、一部設定の画面プレビューを表示する「設定プレビュー画面」を追加
