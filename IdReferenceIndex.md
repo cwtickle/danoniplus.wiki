@@ -119,8 +119,10 @@
 - divBack
 - lblTitle
 - lblPrecondView
+- btnPrecondView - 表示内容のコピーボタン
 - btnPrecond*N*
 - btnPrecondNext
+- btnReset - データ管理画面への遷移ボタン
 - btnBack
   - scBack
 
@@ -716,6 +718,7 @@
 - scRetry - リトライのショートカットキー変更ボタン
 - scPause - ポーズのショートカットキー変更ボタン
 - kcMsg - 別キーモードの説明エリア
+- kcMsg2 - ColorType の注意メッセージ表示エリア
 - lblcolorType [[lbl.ColorType](./obj-v0015-g_lblNameObj#キーコンフィグ画面)]
 - lnkColorType
 - lnkColorTypeL
@@ -758,7 +761,7 @@
   - kbCanvasBase
   - kbCanvasMap
 - btnBack
-  - scBack
+  - scKeyConfigBack
 - lblPattern [[lbl.KeyPattern](./obj-v0015-g_lblNameObj#キーコンフィグ画面)]
 - btnPtnChangeR
 - btnPtnChangeL
@@ -767,6 +770,7 @@
 - btnReset [[lbl.b_reset](./obj-v0015-g_lblNameObj#画面移動系ボタン)]
 - btnKeyLock
 - btnPlay [[lbl.b_play](./obj-v0015-g_lblNameObj#画面移動系ボタン)]
+  - scPlay
 - btnPtnSelf
 
 ## ロード画面
