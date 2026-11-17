@@ -3,7 +3,7 @@
 | [< 実行時エラー一覧](./ErrorList) || **ID一覧** | [オブジェクト一覧 >](./ObjectReferenceIndex) |
 
 # IDリファレンス
-- Base Version: [**v52.7.0**](./Changelog-v52#5270-2026-11-16)  
+- Base Version: [**v53.0.0**](./Changelog-v52#5270-2026-11-17)  
 
 ## タイトル画面（通常モード）
 <img src="./wiki/id01_title.png" width="100%">
@@ -21,6 +21,7 @@
   - scStart
 - btnReset - ローカルストレージのデータ管理遷移ボタン
 - btnReload - リロードボタン
+- btnFullscreen - 疑似フルスクリーン切替ボタン
 - btnHelp - ゲーム画面説明へのリンクボタン　※ver18.8.0より
 - lnkMaker [[tuning](./dos-h0017-tuning)] - 制作者リンク
 - lnkArtist [[musicTitle](./dos-h0001-musicTitle)]- アーティストリンク
@@ -723,6 +724,10 @@
 - lnkImgType
 - lnkImgTypeL
 - lnkImgTypeR
+- lblLaneSpread [[lbl.LaneSpread](./obj-v0015-g_lblNameObj#キーコンフィグ画面)]
+- lnkLaneSpread
+- lnkLaneSpreadL
+- lnkLaneSpreadR
 - lblcolorGroup [[lbl.ColorGroup](./obj-v0015-g_lblNameObj#キーコンフィグ画面)]
 - lnkColorGroup
 - lnkColorGroupL
@@ -904,5 +909,15 @@
 - btnCopyImage - リザルト画像コピー用ボタン
 - maskResultSprite - マスクモーション(メイン)
   - maskResultSprite*N*
+
+## 疑似フルスクリーン
+- `body` 直下に作成されます（`divRoot` 配下ではありません）。表示中は `html` に `danoni-pseudo-fullscreen` クラスが付与されます。
+
+- danoniPseudoFullscreenBackdrop - 背景
+- danoniPseudoFullscreenExit - 終了ボタン
+- danoniPseudoFullscreenControls - プレイ画面用ボタン群（メイン画面のみ表示）
+  - danoniPseudoFullscreenBack - タイトルバック
+  - danoniPseudoFullscreenRetry - リトライ
+  - danoniPseudoFullscreenPause - ポーズ
 
 | [< 実行時エラー一覧](./ErrorList) || **ID一覧** | [オブジェクト一覧 >](./ObjectReferenceIndex) |
