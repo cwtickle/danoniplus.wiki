@@ -6,6 +6,9 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases)をご覧ください。
 - 更新情報の概要については[更新情報(UpdateInfo)](./UpdateInfo)もご覧ください。
 
+## ⭐ v52 -> v53
+ReleasesのFiles Changedの項目を参照してください。
+
 ## ⭐ v51 -> v52
 ReleasesのFiles Changedの項目を参照してください。
 
@@ -18,6 +21,18 @@ ReleasesのFiles Changedの項目を参照してください。
 
 - danoni_constants.jsに定義しているg_lang_msgObjの内容を参考に、カスタムで変更している場合は見直してください。
 - メッセージ内容が3行以上、もしくは120文字を超えると設定プレビュー画面の切替対象になります。
+
+### 2. リングノート用カスタム判定関数の導入（ver52.2.1以降）
+
+- リングノート用実装に伴い、リングノート用の判定別カスタムJSを追加しています。
+  - judg_ring_ii / judg_ring_shakin / judg_ring_matari / judg_ring_shobon / judg_ring_uwan
+- 判定は矢印と同じものを流用しますが、カスタム関数は異なるため注意が必要です。  
+引数は同じです。レーン番号は-1固定になります。
+
+#### 🛠 修正事項
+
+- リングノートで譜面を作成する場合で、判定用カスタム関数を使用する場合、上記のカスタムJSを必要に応じて差し込んでください。
+
 
 ## ⭐ v50 -> v51
 ReleasesのFiles Changedの項目を参照してください。
