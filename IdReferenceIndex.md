@@ -3,7 +3,7 @@
 | [< 実行時エラー一覧](./ErrorList) || **ID一覧** | [オブジェクト一覧 >](./ObjectReferenceIndex) |
 
 # IDリファレンス
-- Base Version: [**v53.0.0**](./Changelog-latest#5300-2026-11-17)  
+- Base Version: [**v53.1.0**](./Changelog-latest#5310-2026-11-19)  
 
 ## タイトル画面（通常モード）
 <img src="./wiki/id01_title.png" width="100%">
@@ -826,12 +826,12 @@
   - lblDifName - 譜面名（一部楽曲クレジット）
   - lblTime1 - 現在の経過時間
   - lblTime2 - 総時間
-  - lblRetry ※
-  - lblRetrySc ※
-  - lblTitleBack ※
-  - lblTitleBackSc ※
-  - lblPause ※
-  - lblPauseSc ※
+  - lblRetry ※1
+  - lblRetrySc ※1
+  - lblTitleBack ※1
+  - lblTitleBackSc ※1
+  - lblPause ※1
+  - lblPauseSc ※1
   - lbl*Judge* - 判定別数 (lblIi, lblShakin, lblMatari, lblShobon, lblUwan, lblMCombo, lblKita, lblIknai, lblFCombo)
 - ringSprite - リングノート表示エリア (リングノートを含む譜面のみ)
   - ringGuide*N* - ガイド円 (出現順の通し番号。判定後に削除)
@@ -854,9 +854,14 @@
 - lblReady - Ready表示
 - lblRingHint
 - lblPauseMark - Pause表示
+- pauseMenu - ポーズメニュー (※2)
+  - btnPauseBack - タイトルバック
+  - btnPauseResume - プレイ再開
+  - btnPauseRetry - リトライ
 - lblResumeCountdown
 
-※プレイ時ショートカットキーが既定と異なる場合のみ表示
+※1 プレイ時ショートカットキーが既定と異なる場合のみ表示
+※2 疑似フルスクリーン表示中のポーズ時のみ表示
 
 ## 結果画面
 <img src="./wiki/id07_result.png" width="100%">
@@ -918,10 +923,10 @@
 - `body` 直下に作成されます（`divRoot` 配下ではありません）。表示中は `html` に `danoni-pseudo-fullscreen` クラスが付与されます。
 
 - danoniPseudoFullscreenBackdrop - 背景
-- danoniPseudoFullscreenExit - 終了ボタン
-- danoniPseudoFullscreenControls - プレイ画面用ボタン群（メイン画面のみ表示）
-  - danoniPseudoFullscreenBack - タイトルバック
-  - danoniPseudoFullscreenRetry - リトライ
-  - danoniPseudoFullscreenPause - ポーズ
+- danoniPseudoFullscreenExit - 右上ボタン（画面に応じて表示内容が切り替わる）
+  - タイトル画面: 疑似フルスクリーン終了
+  - プレイ画面: ポーズ
+  - ポーズ中: プレイ再開
+  - 上記以外の画面: 非表示
 
 | [< 実行時エラー一覧](./ErrorList) || **ID一覧** | [オブジェクト一覧 >](./ObjectReferenceIndex) |
