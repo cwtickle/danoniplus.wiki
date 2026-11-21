@@ -13,10 +13,11 @@
 - 疑似フルスクリーン機能を追加
 - ステップゾーン周辺のタッチ判定を追加し、通常ノーツをタップで判定できるように変更
 - KeyConfig 画面にレーンの幅を変更する LaneSpread 設定を追加
+- デバッグ時限定でID付き要素を可視化する機能を追加
 
 ### 💡 Feature Updates
 
-- [v53.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.1.0) / [**v53.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v53.0.0)
+- [v53.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.2.0) / [v53.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.1.0) / [**v53.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v53.0.0)
 
 ### 📔 Documentation
 
