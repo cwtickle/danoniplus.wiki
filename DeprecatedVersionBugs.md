@@ -10,6 +10,9 @@
 このため、バージョン固有の不具合については未調査です。ご注意ください。
 また、最終パッチバージョン以前のバージョンでは、ここに掲載している以外の別の不具合が残っている可能性があります。  
 
+## v50
+- (現状なし)
+
 ## v48
 - キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
 - 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒ ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
