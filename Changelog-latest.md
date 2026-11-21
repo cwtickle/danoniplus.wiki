@@ -49,6 +49,8 @@
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v53.1.0...v53.2.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v53.2.0)
 > / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.2.0/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.2.0/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v53.2.0/js/danoni_main.js) [🔵](https://github.com/cwtickle/danoniplus/blob/v53.2.0/js/lib/danoni_constants.js)
 
+<img width="45%" alt="image" src="https://github.com/user-attachments/assets/8e6dd99f-22c4-44ca-995c-8b8656dac67e" /><img width="45%" alt="image" src="https://github.com/user-attachments/assets/9c0a6127-2f68-4d01-b4aa-df33a6c22039" />
+
 ## v53.1.0 ([2026-11-19](https://github.com/cwtickle/danoniplus/releases/tag/v53.1.0))
 
 [![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v53.1.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.1.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v53.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v53.1.0...master#files_bucket)
@@ -58,6 +60,8 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v53.1.0)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v53.0.0...v53.1.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v53.1.0)
 > / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.1.0/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.1.0/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v53.1.0/js/danoni_main.js) [🔵](https://github.com/cwtickle/danoniplus/blob/v53.1.0/js/lib/danoni_constants.js) [🔴](https://github.com/cwtickle/danoniplus/blob/v53.1.0/css/danoni_main.css)<br>:heart: すずめ ( @suzme )
+
+<img width="45%" alt="プレイ中" src="https://github.com/user-attachments/assets/83b3d500-5eaa-4d1e-b3a6-9d17d07d8265" /><img width="45%" alt="ポーズ中" src="https://github.com/user-attachments/assets/7227be14-4bbd-4d46-aab8-f91c3697820a" />
 
 ## v53.0.0 ([2026-11-17](https://github.com/cwtickle/danoniplus/releases/tag/v53.0.0))
 
