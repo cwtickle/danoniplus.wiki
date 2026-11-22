@@ -2,7 +2,7 @@
 
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [楽曲・譜面情報](dos_header#-楽曲譜面情報)
 
-| [<- musicFolder](dos-h0013-musicFolder) | **dummyId** | [scoreIdOrder ->](dos-h0108-scoreIdOrder) |
+| [<- musicFolder](./dos-h0013-musicFolder) | **dummyId** | [scoreIdOrder ->](./dos-h0108-scoreIdOrder) |
 
 ## dummyId
 - ダミー譜面に割り当てる譜面番号の設定
@@ -29,4 +29,4 @@
 |----|----|
 |[v6.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v6.0.0)|・初回実装|
 
-| [<- musicFolder](dos-h0013-musicFolder) | **dummyId** | [scoreIdOrder ->](dos-h0108-scoreIdOrder) |
+| [<- musicFolder](./dos-h0013-musicFolder) | **dummyId** | [scoreIdOrder ->](./dos-h0108-scoreIdOrder) |
