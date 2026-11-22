@@ -2,7 +2,7 @@
 
 [Home](./) &gt; [譜面ヘッダー仕様](./dos_header) &gt; [楽曲・譜面情報](./dos_header#-楽曲譜面情報)
 
-| [<- dummyId](./dos-h0042-dummyId) | **difColor** | [difCustomLink ->](dos-h0105-difCustomLink) |
+| [<- scoreIdOrder](./dos-h0108-scoreIdOrder) | **difColor** | [difCustomLink ->](./dos-h0105-difCustomLink) |
 
 ## difColor
 - 選曲画面で使用する難易度別の色の設定
@@ -44,4 +44,4 @@ g_headerObj.difColorList = [
 |----|----|
 |[v46.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.6.0)|・初回実装|
 
-| [<- dummyId](./dos-h0042-dummyId) | **difColor** | [difCustomLink ->](dos-h0105-difCustomLink) |
+| [<- scoreIdOrder](./dos-h0108-scoreIdOrder) | **difColor** | [difCustomLink ->](./dos-h0105-difCustomLink) |
