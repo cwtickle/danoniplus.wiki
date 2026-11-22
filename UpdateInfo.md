@@ -8,7 +8,7 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
-## ⭐ v53 ([Changelog](./Changelog-v53))
+## ⭐ v53 ([Changelog](./Changelog-latest))
 
 - 疑似フルスクリーン機能を追加
 - ステップゾーン周辺のタッチ判定を追加し、通常ノーツをタップで判定できるように変更
