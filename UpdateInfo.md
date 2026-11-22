@@ -14,14 +14,18 @@
 - ステップゾーン周辺のタッチ判定を追加し、通常ノーツをタップで判定できるように変更
 - KeyConfig 画面にレーンの幅を変更する LaneSpread 設定を追加
 - デバッグ時限定でID付き要素を可視化する機能を追加
+- 譜面ヘッダー scoreIdOrder を追加し、譜面の並び順の設定と、数字以外を指定した譜面の除外ができるように変更
+- URLクエリに dif を追加し、キー種・譜面名・製作者名から譜面を特定できる仕様に変更
+- リザルトコピーでのURL組み立て時、原則 dif クエリで組み立てるように変更
 
 ### 💡 Feature Updates
 
-- [v53.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.2.0) / [v53.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.1.0) / [**v53.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v53.0.0)
+- [**v53.3.1**](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.1) / [v53.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.2.0) / [v53.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.1.0) / [**v53.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v53.0.0)
 
 ### 📔 Documentation
 
 - [ID一覧](./IdReferenceIndex)
+- 譜面ヘッダー仕様 ( [scoreIdOrder](./dos-h0108-scoreIdOrder) )
 - [アップグレードガイド](./MigrationGuide)
 
 ## ⭐ v52 ([Changelog](./Changelog-v52))
