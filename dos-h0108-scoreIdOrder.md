@@ -53,7 +53,6 @@ Easy → Normal → Hard → Another の順に表示されます。
 ### 関連項目
 - [difData](./dos-h0021-difData) [:pencil:](./dos-h0021-difData/_edit) 譜面情報
 - [musicGroup](./dos-h0102-musicGroup) [:pencil:](./dos-h0102-musicGroup/_edit) 選曲モード時の楽曲グループ設定
-- [URLパラメーター](./AboutGameSystem) 譜面を指定するURLパラメーター（`scoreId`, `dif`）
 
 ### 更新履歴
 
