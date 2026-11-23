@@ -27,6 +27,7 @@
 - [ボタン処理の拡張・上書き](tips-0005-button-expansion) [:pencil:](tips-0005-button-expansion/_edit)
 - [ボタン処理のコピー](tips-0014-copy-button-process) [:pencil:](tips-0014-copy-button-process/_edit)
 - [イベントリスナーの追加・削除](tips-0012-event-listener) [:pencil:](tips-0012-event-listener/_edit)
+- [IDインスペクタの使い方](./tips-0027-id-inspector) [:pencil:](./tips-0027-id-inspector/_edit)
 
 ## プレイ画面のカスタマイズ
 - [スキップボタンの作成方法(タイトル画面)](tips-0013-titleskip) [:pencil:](tips-0013-titleskip/_edit)
