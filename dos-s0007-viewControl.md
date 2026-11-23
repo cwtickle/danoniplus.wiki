@@ -104,11 +104,19 @@ g_presetObj.playingHeight = 570;
 
 <img src="https://user-images.githubusercontent.com/44026291/199850377-f4516af7-d8c4-452e-8561-4f6f4eade429.png" width="100%">
 
+### リング領域描画の横幅 (g_presetObj.ringWidth)
+⇒ 指定があった場合に優先される譜面ヘッダー：[ringWidth](dos-h0071-playingWidth)
+- プレイ画面のうち、リング描画エリアの横幅を指定します。  
+デフォルトは600pxで、それに満たない横幅の場合はその横幅までです。
+```javascript
+g_presetObj.ringWidth = 550;
+```
 
 ## 更新履歴
 
 |Version|変更内容|
 |----|----|
+|[v52.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v52.3.0)|・リング描画エリアの横幅設定(g_presetObj.ringWidth)を追加|
 |[v33.7.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.7.0)|・ゲーム表示エリアのX, Y座標位置設定(g_presetObj.playingX, g_presetObj.playingY), 横幅、高さ設定(g_presetObj.playingWidth, g_presetObj.playingHeight)を追加|
 |[v33.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.4.0)|・ショートカットキーエリアの横幅拡張設定(g_presetObj.scAreaWidth), プレイ画面の表示レイアウト設定(g_presetObj.playingLayout)を追加|
 |[v26.3.1](https://github.com/cwtickle/danoniplus/releases/tag/v26.3.1)|・変数名変更<br>　・g_presetWordAutoReverse -> g_presetObj.wordAutoReverse<br>　・g_presetUnStockCategories -> g_presetObj.unStockCategories<br>　・g_presetStockForceDelList -> g_presetObj.stockForceDelList|
