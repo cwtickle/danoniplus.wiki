@@ -2,7 +2,7 @@
 
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [プレイ時の初期設定](dos_header#-プレイ時の初期設定) &gt; [プレイ画面位置の設定](dos_header#プレイ画面位置の設定)
 
-| [<- playingWidth / playingHeight](dos-h0071-playingWidth) | **customCreditWidth** | [scArea ->](dos-h0096-scArea) |
+| [<- playingWidth / playingHeight / ringWidth](dos-h0071-playingWidth) | **customCreditWidth** | [scArea ->](dos-h0096-scArea) |
 
 ## customCreditWidth (customViewWidth)
 - カスタムクレジットエリアの横幅設定
@@ -27,4 +27,4 @@
 |----|----|
 |[v23.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v23.4.0)|・初回実装|
 
-| [<- playingWidth / playingHeight](dos-h0071-playingWidth) | **customCreditWidth** | [scArea ->](dos-h0096-scArea) |
+| [<- playingWidth / playingHeight / ringWidth](dos-h0071-playingWidth) | **customCreditWidth** | [scArea ->](dos-h0096-scArea) |
