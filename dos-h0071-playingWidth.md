@@ -6,7 +6,7 @@
 
 ## playingWidth / playingHeight / ringWidth
 - ゲーム表示エリアの横幅／高さ設定、リング描画領域の横幅設定
-- 共通設定 ⇒ [g_presetObj.playingWidth, playingHeight](dos-s0007-viewControl#ゲーム表示エリアの横幅高さ-g_presetobjplayingwidth-g_presetobjplayingheight)
+- 共通設定 ⇒ [g_presetObj.playingWidth, playingHeight, ringWidth](dos-s0007-viewControl#ゲーム表示エリアの横幅高さ-g_presetobjplayingwidth-g_presetobjplayingheight)
 
 ### 使い方
 ```
