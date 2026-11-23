@@ -28,6 +28,7 @@
 - 譜面ヘッダー仕様 ( [scoreIdOrder](./dos-h0108-scoreIdOrder) )
 - [作品URLのクエリパラメーター仕様](./QueryParameter)
 - [アップグレードガイド](./MigrationGuide)
+- [IDインスペクタの使い方](./tips-0027-id-inspector)
 
 ## ⭐ v52 ([Changelog](./Changelog-v52))
 
