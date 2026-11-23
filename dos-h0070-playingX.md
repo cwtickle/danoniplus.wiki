@@ -2,7 +2,7 @@
 
 [Home](./) &gt; [譜面ヘッダー仕様](dos_header) &gt; [プレイ時の初期設定](dos_header#-プレイ時の初期設定) &gt; [プレイ画面位置の設定](dos_header#プレイ画面位置の設定)
 
-| [<- frzScopeFromAC](dos-h0088-frzScopeFromAC) || **playingX / playingY** | [playingWidth / playingHeight ->](dos-h0071-playingWidth) |
+| [<- frzScopeFromAC](dos-h0088-frzScopeFromAC) || **playingX / playingY** | [playingWidth / playingHeight / ringWidth ->](dos-h0071-playingWidth) |
 
 ## playingX / playingY
 - ゲーム表示エリアのX座標, Y座標の設定
@@ -34,4 +34,4 @@
 |[v33.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v33.6.0)|・初回実装 (playingY)|
 |[v16.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v16.0.0)|・初回実装 (playingX)|
 
-| [<- frzScopeFromAC](dos-h0088-frzScopeFromAC) || **playingX / playingY** | [playingWidth / playingHeight ->](dos-h0071-playingWidth) |
+| [<- frzScopeFromAC](dos-h0088-frzScopeFromAC) || **playingX / playingY** | [playingWidth / playingHeight / ringWidth ->](dos-h0071-playingWidth) |
