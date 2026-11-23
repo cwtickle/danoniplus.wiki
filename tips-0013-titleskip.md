@@ -1,7 +1,7 @@
 
 [^ Tips Indexに戻る](./tips-index)
 
-| < [イベントリスナーの追加・削除](./tips-0012-event-listener) || **スキップボタンの作成方法** | [背景の表示方法](./tips-0002-background) > |
+| < [IDインスペクタの使い方](./tips-0027-id-inspector) || **スキップボタンの作成方法** | [背景の表示方法](./tips-0002-background) > |
 
 # スキップボタンの作成方法(タイトル画面)
 - タイトルのアニメーションが長い場合などに、スキップボタンがあると便利な場合があります。
@@ -65,4 +65,4 @@ g_customJsObj.titleEnterFrame.push(() => {
 
 [^ Tips Indexに戻る](./tips-index)
 
-| < [イベントリスナーの追加・削除](./tips-0012-event-listener) || **スキップボタンの作成方法** | [背景の表示方法](./tips-0002-background) > |
+| < [IDインスペクタの使い方](./tips-0027-id-inspector) || **スキップボタンの作成方法** | [背景の表示方法](./tips-0002-background) > |
