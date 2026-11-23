@@ -1,7 +1,7 @@
 
 [^ Tips Indexに戻る](./tips-index)
 
-| < [ボタン処理のコピー](./tips-0014-copy-button-process) | **イベントリスナーの追加・削除** || [スキップボタンの作成方法](./tips-0013-titleskip) > |
+| < [ボタン処理のコピー](./tips-0014-copy-button-process) | **イベントリスナーの追加・削除** | [IDインスペクタの使い方](./tips-0027-id-inspector) > |
 
 # イベントリスナーの追加・削除
 - イベントリスナーはキーを押す(keyDown)、クリックする(click)といったイベントが発生したときに実行する処理を紐づけます。
@@ -55,4 +55,4 @@ g_stateObj.currentListenerKey = g_handler.addListener(div, `keydown`, _ => execu
 
 [^ Tips Indexに戻る](./tips-index)
 
-| < [ボタン処理のコピー](./tips-0014-copy-button-process) | **イベントリスナーの追加・削除** || [スキップボタンの作成方法](./tips-0013-titleskip) > |
+| < [ボタン処理のコピー](./tips-0014-copy-button-process) | **イベントリスナーの追加・削除** | [IDインスペクタの使い方](./tips-0027-id-inspector) > |
