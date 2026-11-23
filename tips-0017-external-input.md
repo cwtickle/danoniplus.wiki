@@ -1,7 +1,7 @@
 
 [^ Tips Indexに戻る](./tips-index)
 
-| < [ブックマークレット集](./tips-0019-bookmarklet) | **プレイ画面外のテキスト入力を有効にする** | [ゲージ名重複回避方法](./tips-t0026-gauge-name) > |
+| < [ブックマークレット集](./tips-0019-bookmarklet) | **プレイ画面外のテキスト入力を有効にする** | [ゲージ名重複回避方法](./tips-0026-gauge-name) > |
 
 # プレイ画面外のテキスト入力を有効にする
 - Dancing☆Onigiri (CW Edition)の画面では、プレイ中に想定しない動作が発生することを防ぐため、  
@@ -51,4 +51,4 @@ const dfCxt = evt => true;
 
 [^ Tips Indexに戻る](./tips-index)
 
-| < [ブックマークレット集](./tips-0019-bookmarklet) | **プレイ画面外のテキスト入力を有効にする** | [ゲージ名重複回避方法](./tips-t0026-gauge-name) > |
+| < [ブックマークレット集](./tips-0019-bookmarklet) | **プレイ画面外のテキスト入力を有効にする** | [ゲージ名重複回避方法](./tips-0026-gauge-name) > |
