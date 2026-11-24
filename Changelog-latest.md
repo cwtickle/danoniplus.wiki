@@ -6,22 +6,22 @@
 [^ Back to Update Info](./UpdateInfo#-v53-changelog)
 
 | **v53** | [**v52 ->**](./Changelog-v52)  
-(**🔖 [4 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av53)** )
+(**🔖 [5 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av53)** )
 
 ## 🔃 Files changed (v53)
 
 | Directory | FileName |  | Last Updated |
 | :--- | :--- | :--- | :--- |
-| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.3.1/danoni_main.js) | **v53.3.1** |
-| /js/lib | dosConverter.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.3.1/dosConverter.js) | **v53.3.1** |
+| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.3.2/danoni_main.js) | **v53.3.2** |
+| /js/lib | dosConverter.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.3.1/dosConverter.js) | [v53.3.1](./Changelog-latest#v5331-2026-11-22) |
 | /js/lib | pseudoFullscreen.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.1.0/pseudoFullscreen.js) | [v53.1.0](./Changelog-latest#v5310-2026-11-19) |
-| /js/lib | title.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.3.1/title.js) | **v53.3.1** |
-| /js/lib | settings.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.3.1/settings.js) | **v53.3.1** |
+| /js/lib | title.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.3.1/title.js) | [v53.3.1](./Changelog-latest#v5331-2026-11-22) |
+| /js/lib | settings.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.3.1/settings.js) | [v53.3.1](./Changelog-latest#v5331-2026-11-22) |
 | /js/lib | dataLoader.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.0.0/dataLoader.js) | [v53.0.0](./Changelog-latest#v5300-2026-11-17) |
 | /js/lib | keyconfig.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.0.0/keyconfig.js) | [v53.0.0](./Changelog-latest#v5300-2026-11-17) |
 | /js/lib | mainWindow.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.1.0/mainWindow.js) | [v53.1.0](./Changelog-latest#v5310-2026-11-19) |
-| /js/lib | result.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.3.1/result.js) | **v53.3.1** |
-| /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.3.1/danoni_constants.js) | **v53.3.1** |
+| /js/lib | result.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.3.2/result.js) | **v53.3.2** |
+| /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.3.1/danoni_constants.js) | [v53.3.1](./Changelog-latest#v5331-2026-11-22) |
 | /css | danoni_main.css | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.1.0/danoni_main.css) | [v53.1.0](./Changelog-latest#v5310-2026-11-19) |
 
 <details>
@@ -37,6 +37,16 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v53.3.2 ([2026-11-24](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.2))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v53.3.2/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.3.2/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v53.3.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v53.3.2...master#files_bucket)
+
+- 🐞 **B)** ハイスコア未登録の状態で1ノーツ以上、0点でクリアすると結果画面で止まる問題を修正 ( PR [#2328](https://github.com/cwtickle/danoniplus/pull/2328) ) <- :boom: [**v36.2.0**](./Changelog-v36#v3620-2024-05-01)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v53.3.2)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v53.3.1...v53.3.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v53.3.2)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.3.2/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.3.2/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v53.3.2/js/danoni_main.js)<br>:heart: FUJI
 
 ## v53.3.1 ([2026-11-22](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.1))
 
