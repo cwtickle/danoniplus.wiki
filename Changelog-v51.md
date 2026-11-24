@@ -46,6 +46,8 @@
 > / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v51.4.4/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v51.4.4/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v51.4.4/js/danoni_main.js)
 > / 🎣 [**v53.3.2**](./Changelog-latest#v5332-2026-11-24)<br>:heart: FUJI
 
+---
+
 ## v51.4.3 ([2026-10-25](https://github.com/cwtickle/danoniplus/releases/tag/v51.4.3))
 
 [![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v51.4.3/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v51.4.3/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v51.4.3/support/v51?style=social)](https://github.com/cwtickle/danoniplus/compare/v51.4.3...support/v51#files_bucket)
