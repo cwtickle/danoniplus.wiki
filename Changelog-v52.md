@@ -4,18 +4,18 @@
 [^ Back to Update Info](./UpdateInfo#-v52-changelog)
 
 [**<- v53**](./Changelog-latest) | **v52** | [**v51 ->**](./Changelog-v51)  
-(**🔖 [11 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av52)** )
+(**🔖 [12 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av52)** )
 
 ## 🔃 Files changed (v52)
 
 | Directory | FileName |  | Last Updated |
 | :--- | :--- | :--- | :--- |
-| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.0/danoni_main.js) | **v52.7.0** |
-| /js/lib | settings.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.0/settings.js) | **v52.7.0** |
+| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.1/danoni_main.js) | **v52.7.1** |
+| /js/lib | settings.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.0/settings.js) | [v52.7.0](./Changelog-v52#v5270-2026-11-16) |
 | /js/lib | dosConverter.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.5.0/dosConverter.js) | [v52.5.0](./Changelog-v52#v5250-2026-11-13) |
-| /js/lib | dataLoader.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.0/dataLoader.js) | **v52.7.0** |
+| /js/lib | dataLoader.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.0/dataLoader.js) | [v52.7.0](./Changelog-v52#v5270-2026-11-16) |
 | /js/lib | mainWindow.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.6.0/mainWindow.js) | [v52.6.0](./Changelog-v52#v5260-2026-11-14) |
-| /js/lib | result.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.2.1/result.js) | [v52.2.1](./Changelog-v52#v5221-2026-11-08) |
+| /js/lib | result.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.1/result.js) | **v52.7.1** |
 | /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.6.0/danoni_constants.js) | [v52.6.0](./Changelog-v52#v5260-2026-11-14) |
 | /css | danoni_main.css | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.2.1/danoni_main.css) | [v52.2.1](./Changelog-v52#v5221-2026-11-08) |
 | /skin | danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.2.1/skin_css.zip) | [v52.2.1](./Changelog-v52#v5221-2026-11-08) |
@@ -34,6 +34,19 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v52.7.1 ([2026-11-24](https://github.com/cwtickle/danoniplus/releases/tag/v52.7.1))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v52.7.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v52.7.1/support/v52?style=social)](https://github.com/cwtickle/danoniplus/compare/v52.7.1...support/v52#files_bucket)
+
+- 🐞 **B)** ハイスコア未登録の状態で1ノーツ以上、0点でクリアすると結果画面で止まる問題を修正 ( PR [#2328](https://github.com/cwtickle/danoniplus/pull/2328) ) <- :boom: [**v36.2.0**](./Changelog-v36#v3620-2024-05-01)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v52.7.1)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v52.7.0...v52.7.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v52.7.1)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.1/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.1/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v52.7.1/js/danoni_main.js)<br>:heart: FUJI
+> / 🎣 [**v53.3.2**](./Changelog-latest#v5332-2026-11-24)
+
+---
 
 ## v52.7.0 ([2026-11-16](https://github.com/cwtickle/danoniplus/releases/tag/v52.7.0))
 
