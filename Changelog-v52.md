@@ -43,8 +43,8 @@
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v52.7.1)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v52.7.0...v52.7.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v52.7.1)
-> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.1/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.1/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v52.7.1/js/danoni_main.js)<br>:heart: FUJI
-> / 🎣 [**v53.3.2**](./Changelog-latest#v5332-2026-11-24)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.1/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.1/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v52.7.1/js/danoni_main.js)
+> / 🎣 [**v53.3.2**](./Changelog-latest#v5332-2026-11-24)<br>:heart: FUJI
 
 ---
 
