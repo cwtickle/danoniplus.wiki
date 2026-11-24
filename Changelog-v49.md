@@ -4,14 +4,14 @@
 [^ Back to Update Info](./UpdateInfo#-v49-changelog)
 
 [**<- v50**](./Changelog-v50) | **v49** | [**v48 ->**](./Changelog-v48)  
-(**🔖 [19 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av49)** )
+(**🔖 [20 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av49)** )
 
 ## 🔃 Files changed (v49)
 
 | Directory | FileName |  | Last Updated |
 | :--- | :--- | :--- | :--- |
-| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.6.7/danoni_main.js) | **v49.6.7** |
-| /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.6.7/danoni_constants.js) | **v49.6.7** |
+| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.6.8/danoni_main.js) | **v49.6.8** |
+| /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.6.7/danoni_constants.js) | [v49.6.7](./Changelog-v49#v4967-2026-10-25) |
 
 <details>
 <summary>Changed file list before v48</summary>
@@ -27,6 +27,17 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v49.6.8 ([2026-11-24](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.8))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v49.6.8/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.6.8/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v49.6.8/support/v49?style=social)](https://github.com/cwtickle/danoniplus/compare/v49.6.8...support/v49#files_bucket)
+
+- 🐞 **B)** ハイスコア未登録の状態で1ノーツ以上、0点でクリアすると結果画面で止まる問題を修正 ( PR [#2328](https://github.com/cwtickle/danoniplus/pull/2328) ) <- :boom: [**v36.2.0**](./Changelog-v36#v3620-2024-05-01)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v49.6.8)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v49.6.7...v49.6.8#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v49.6.8)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.6.8/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.6.8/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v49.6.8/js/danoni_main.js)
+> / 🎣 [**v53.3.2**](./Changelog-latest#v5332-2026-11-24)<br>:heart: FUJI
 
 ## v49.6.7 ([2026-10-25](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.7))
 
