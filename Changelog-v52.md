@@ -4,18 +4,18 @@
 [^ Back to Update Info](./UpdateInfo#-v52-changelog)
 
 [**<- v53**](./Changelog-latest) | **v52** | [**v51 ->**](./Changelog-v51)  
-(**🔖 [12 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av52)** )
+(**🔖 [13 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av52)** )
 
 ## 🔃 Files changed (v52)
 
 | Directory | FileName |  | Last Updated |
 | :--- | :--- | :--- | :--- |
-| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.1/danoni_main.js) | **v52.7.1** |
-| /js/lib | settings.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.0/settings.js) | [v52.7.0](./Changelog-v52#v5270-2026-11-16) |
-| /js/lib | dosConverter.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.5.0/dosConverter.js) | [v52.5.0](./Changelog-v52#v5250-2026-11-13) |
-| /js/lib | dataLoader.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.0/dataLoader.js) | [v52.7.0](./Changelog-v52#v5270-2026-11-16) |
+| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.2/danoni_main.js) | **v52.7.2** |
+| /js/lib | dosConverter.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.2/dosConverter.js) | **v52.7.2** |
+| /js/lib | settings.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.2/settings.js) | **v52.7.2** |
+| /js/lib | dataLoader.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.2/dataLoader.js) | **v52.7.2** |
 | /js/lib | mainWindow.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.6.0/mainWindow.js) | [v52.6.0](./Changelog-v52#v5260-2026-11-14) |
-| /js/lib | result.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.1/result.js) | **v52.7.1** |
+| /js/lib | result.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.1/result.js) | [v52.7.1](./Changelog-v52#v5271-2026-11-24) |
 | /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.6.0/danoni_constants.js) | [v52.6.0](./Changelog-v52#v5260-2026-11-14) |
 | /css | danoni_main.css | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.2.1/danoni_main.css) | [v52.2.1](./Changelog-v52#v5221-2026-11-08) |
 | /skin | danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.2.1/skin_css.zip) | [v52.2.1](./Changelog-v52#v5221-2026-11-08) |
@@ -34,6 +34,17 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v52.7.2 ([2026-11-27](https://github.com/cwtickle/danoniplus/releases/tag/v52.7.2))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v52.7.2/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.2/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v52.7.2/support/v52?style=social)](https://github.com/cwtickle/danoniplus/compare/v52.7.2...support/v52#files_bucket)
+
+- 🐞 **C)** registerKeyFamily関数で強制指定した設定がローカルストレージ保存対象のときの問題を修正 ( PR [#2333](https://github.com/cwtickle/danoniplus/pull/2333) ) <- :boom: [**v50.0.0**](./Changelog-v50#v5000-2026-08-25)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v52.7.2)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v52.7.1...v52.7.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v52.7.2)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.2/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.2/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v52.7.2/js/danoni_main.js)
+> / 🎣 [**v53.4.0**](./Changelog-latest#v5340-2026-11-27)
 
 ## v52.7.1 ([2026-11-24](https://github.com/cwtickle/danoniplus/releases/tag/v52.7.1))
 
