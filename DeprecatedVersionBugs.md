@@ -11,13 +11,15 @@
 また、最終パッチバージョン以前のバージョンでは、ここに掲載している以外の別の不具合が残っている可能性があります。  
 
 ## v50
-- (現状なし)
+- ハイスコア未登録の状態で1ノーツ以上、0点でクリアすると結果画面で止まる ⇒ ( [v53.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2328) )
 
 ## v48
+- ハイスコア未登録の状態で1ノーツ以上、0点でクリアすると結果画面で止まる ⇒ ( [v53.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2328) )
 - キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
 - 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒ ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 
 ## v47
+- ハイスコア未登録の状態で1ノーツ以上、0点でクリアすると結果画面で止まる ⇒ ( [v53.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2328) )
 - キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
 - 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - カラーピッカーの作成処理で入力値のsetColorが10を超えた場合にエラーが出る可能性がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
@@ -25,6 +27,7 @@
 - 選曲画面で、曲の切り替え時に一時的に古い音楽が再生されることがあり、キー設定の操作を繰り返すと、切り離されたプレビューリソースが残ってしまうことがある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 
 ## v46
+- ハイスコア未登録の状態で1ノーツ以上、0点でクリアすると結果画面で止まる ⇒ ( [v53.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2328) )
 - キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
 - 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - カラーピッカーの作成処理で入力値のsetColorが10を超えた場合にエラーが出る可能性がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
@@ -37,6 +40,7 @@
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 
 ## v45
+- ハイスコア未登録の状態で1ノーツ以上、0点でクリアすると結果画面で止まる ⇒ ( [v53.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2328) )
 - キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
 - 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - カラーピッカーの作成処理で入力値のsetColorが10を超えた場合にエラーが出る可能性がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
@@ -49,10 +53,12 @@
 - keyGroupOrderで指定した部分キーが空のときに無限ループが発生する ⇒ ( [v48.1.2](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2126) )
 
 ## v44
+- ハイスコア未登録の状態で1ノーツ以上、0点でクリアすると結果画面で止まる ⇒ ( [v53.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2328) )
 - StepAreaの一部設定でAppearanceフィルター位置が正しくないことがある ⇒ ( [v45.5.2](https://github.com/cwtickle/danoniplus/releases/tag/v45.5.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2008) )  
 ※ 座標計算方法が異なるため、同様の修正は不可。リンク先は参考
 
 ## v43
+- ハイスコア未登録の状態で1ノーツ以上、0点でクリアすると結果画面で止まる ⇒ ( [v53.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2328) )
 - キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
 - 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - カラーピッカーの作成処理で入力値のsetColorが10を超えた場合にエラーが出る可能性がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
@@ -69,6 +75,7 @@
 ※ 座標計算方法が異なるため、同様の修正は不可。リンク先は参考
 
 ## v42
+- ハイスコア未登録の状態で1ノーツ以上、0点でクリアすると結果画面で止まる ⇒ ( [v53.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2328) )
 - キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
 - 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - カラーピッカーの作成処理で入力値のsetColorが10を超えた場合にエラーが出る可能性がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
@@ -86,6 +93,7 @@
 - getTransform関数の定義に誤りがあり、利用できない ⇒ ( [v44.5.5](https://github.com/cwtickle/danoniplus/releases/tag/v44.5.5) / [Fix](https://github.com/cwtickle/danoniplus/compare/v44.5.4...v44.5.5) )
 
 ## v41
+- ハイスコア未登録の状態で1ノーツ以上、0点でクリアすると結果画面で止まる ⇒ ( [v53.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2328) )
 - キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
 - 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - カラーピッカーの作成処理で入力値のsetColorが10を超えた場合にエラーが出る可能性がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
@@ -106,6 +114,7 @@
 - Displayオプションで右クリック操作時にundefinedが表示される ⇒ ( [v44.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v44.2.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1954) )
 
 ## v40
+- ハイスコア未登録の状態で1ノーツ以上、0点でクリアすると結果画面で止まる ⇒ ( [v53.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2328) )
 - キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
 - 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - カラーピッカーの作成処理で入力値のsetColorが10を超えた場合にエラーが出る可能性がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
@@ -127,6 +136,7 @@
 - 環境により数フレーム曲再生がずれることがある ⇒ ( [v43.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v43.2.2) / [Fix1](https://github.com/cwtickle/danoniplus/pull/1926), [Fix2](https://github.com/cwtickle/danoniplus/pull/1928) )
 
 ## v39
+- ハイスコア未登録の状態で1ノーツ以上、0点でクリアすると結果画面で止まる ⇒ ( [v53.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2328) )
 - キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
 - 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - カラーピッカーの作成処理で入力値のsetColorが10を超えた場合にエラーが出る可能性がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
@@ -139,6 +149,7 @@
 ※ 座標計算方法が異なるため、同様の修正は不可。リンク先は参考
 
 ## v38
+- ハイスコア未登録の状態で1ノーツ以上、0点でクリアすると結果画面で止まる ⇒ ( [v53.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2328) )
 - キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
 - 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - カラーピッカーの作成処理で入力値のsetColorが10を超えた場合にエラーが出る可能性がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
@@ -158,6 +169,7 @@
 - 譜面ファイル分割時にゲージ設定が想定通りにならない ⇒ ( [v42.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v42.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/1898) )
 
 ## v37
+- ハイスコア未登録の状態で1ノーツ以上、0点でクリアすると結果画面で止まる ⇒ ( [v53.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2328) )
 - キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
 - 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - カラーピッカーの作成処理で入力値のsetColorが10を超えた場合にエラーが出る可能性がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
@@ -175,6 +187,7 @@
 - 個別色変化先に初期色が含まれていると、意図しないタイミングで色変化してしまう ⇒ ( [v42.5.1](https://github.com/cwtickle/danoniplus/releases/tag/v42.5.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/1902) )
 
 ## v36
+- ハイスコア未登録の状態で1ノーツ以上、0点でクリアすると結果画面で止まる ⇒ ( [v53.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2328) )
 - キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
 - 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 - カラーピッカーの作成処理で入力値のsetColorが10を超えた場合にエラーが出る可能性がある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
