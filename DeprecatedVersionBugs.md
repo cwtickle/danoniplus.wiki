@@ -11,6 +11,7 @@
 また、最終パッチバージョン以前のバージョンでは、ここに掲載している以外の別の不具合が残っている可能性があります。  
 
 ## v50
+- registerKeyFamily関数で強制指定した設定がローカルストレージ保存対象のとき、強制指定した設定がローカルストレージに保存されてしまう ⇒ ( [v53.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/2333) )
 - ハイスコア未登録の状態で1ノーツ以上、0点でクリアすると結果画面で止まる ⇒ ( [v53.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2328) )
 
 ## v48
