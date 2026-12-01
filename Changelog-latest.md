@@ -6,22 +6,22 @@
 [^ Back to Update Info](./UpdateInfo#-v53-changelog)
 
 | **v53** | [**v52 ->**](./Changelog-v52)  
-(**🔖 [7 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av53)** )
+(**🔖 [8 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av53)** )
 
 ## 🔃 Files changed (v53)
 
 | Directory | FileName |  | Last Updated |
 | :--- | :--- | :--- | :--- |
-| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.4.1/danoni_main.js) | **v53.4.1** |
+| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.4.2/danoni_main.js) | **v53.4.2** |
 | /js/lib | dosConverter.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.4.0/dosConverter.js) | [v53.4.0](./Changelog-latest#v5340-2026-11-27) |
 | /js/lib | pseudoFullscreen.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.1.0/pseudoFullscreen.js) | [v53.1.0](./Changelog-latest#v5310-2026-11-19) |
 | /js/lib | title.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.3.1/title.js) | [v53.3.1](./Changelog-latest#v5331-2026-11-22) |
-| /js/lib | settings.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.4.1/settings.js) | **v53.4.1** |
+| /js/lib | settings.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.4.1/settings.js) | [v53.4.1](./Changelog-latest#v5341-2026-11-29) |
 | /js/lib | dataLoader.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.4.0/dataLoader.js) | [v53.4.0](./Changelog-latest#v5340-2026-11-27) |
 | /js/lib | keyconfig.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.0.0/keyconfig.js) | [v53.0.0](./Changelog-latest#v5300-2026-11-17) |
 | /js/lib | mainWindow.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.4.0/mainWindow.js) | [v53.4.0](./Changelog-latest#v5340-2026-11-27) |
 | /js/lib | result.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.3.2/result.js) | [v53.3.2](./Changelog-latest#v5332-2026-11-24) |
-| /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.4.1/danoni_constants.js) | **v53.4.1** |
+| /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.4.1/danoni_constants.js) | [v53.4.1](./Changelog-latest#v5341-2026-11-29) |
 | /css | danoni_main.css | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.1.0/danoni_main.css) | [v53.1.0](./Changelog-latest#v5310-2026-11-19) |
 
 <details>
@@ -33,11 +33,21 @@
 | /skin | danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.2.1/skin_css.zip) | [v52.2.1](./Changelog-v52#v5221-2026-11-08) |
 | /img | aaShadow.svg<br>arrow.svg<br>arrowShadow.svg<br>borderline.svg<br>c.svg<br>cursor.svg<br>giko.svg<br>iyo.svg<br>monar.svg<br>morara.svg<br>onigiri.svg | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v15.1.0/img.zip) | [v15.1.0](./Changelog-v15#v1510-2020-05-21) |
 
-
 </details>
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v53.4.2 ([2026-12-01](https://github.com/cwtickle/danoniplus/releases/tag/v53.4.2))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v53.4.2/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.4.2/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v53.4.2/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v53.4.2...master#files_bucket)
+
+- 🛠️ ID付き要素の可視化情報にfontsize, alignを追加 ( PR [#2347](https://github.com/cwtickle/danoniplus/pull/2347) )
+- 🛠️ ID付き要素の可視化情報で、サイズが取得できない場合に矩形情報から取得するよう変更 ( PR [#2347](https://github.com/cwtickle/danoniplus/pull/2347) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v53.4.2)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v53.4.1...v53.4.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v53.4.2)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.4.2/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.4.2/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v53.4.2/js/danoni_main.js)
 
 ## v53.4.1 ([2026-11-29](https://github.com/cwtickle/danoniplus/releases/tag/v53.4.1))
 
