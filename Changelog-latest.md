@@ -6,22 +6,22 @@
 [^ Back to Update Info](./UpdateInfo#-v53-changelog)
 
 | **v53** | [**v52 ->**](./Changelog-v52)  
-(**🔖 [8 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av53)** )
+(**🔖 [9 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av53)** )
 
 ## 🔃 Files changed (v53)
 
 | Directory | FileName |  | Last Updated |
 | :--- | :--- | :--- | :--- |
-| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.4.2/danoni_main.js) | **v53.4.2** |
+| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.5.0/danoni_main.js) | **v53.5.0** |
 | /js/lib | dosConverter.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.4.0/dosConverter.js) | [v53.4.0](./Changelog-latest#v5340-2026-11-27) |
 | /js/lib | pseudoFullscreen.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.1.0/pseudoFullscreen.js) | [v53.1.0](./Changelog-latest#v5310-2026-11-19) |
 | /js/lib | title.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.3.1/title.js) | [v53.3.1](./Changelog-latest#v5331-2026-11-22) |
-| /js/lib | settings.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.4.1/settings.js) | [v53.4.1](./Changelog-latest#v5341-2026-11-29) |
+| /js/lib | settings.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.5.0/settings.js) | **v53.5.0** |
 | /js/lib | dataLoader.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.4.0/dataLoader.js) | [v53.4.0](./Changelog-latest#v5340-2026-11-27) |
 | /js/lib | keyconfig.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.0.0/keyconfig.js) | [v53.0.0](./Changelog-latest#v5300-2026-11-17) |
 | /js/lib | mainWindow.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.4.0/mainWindow.js) | [v53.4.0](./Changelog-latest#v5340-2026-11-27) |
 | /js/lib | result.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.3.2/result.js) | [v53.3.2](./Changelog-latest#v5332-2026-11-24) |
-| /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.4.1/danoni_constants.js) | [v53.4.1](./Changelog-latest#v5341-2026-11-29) |
+| /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.5.0/danoni_constants.js) | **v53.5.0** |
 | /css | danoni_main.css | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.1.0/danoni_main.css) | [v53.1.0](./Changelog-latest#v5310-2026-11-19) |
 
 <details>
@@ -37,6 +37,18 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v53.5.0 ([2026-12-04](https://github.com/cwtickle/danoniplus/releases/tag/v53.5.0))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v53.5.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.5.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v53.5.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v53.5.0...master#files_bucket)
+
+- ⭐ 初回のみ設定画面のガイドを表示する仕様に変更 ( PR [#2359](https://github.com/cwtickle/danoniplus/pull/2359) )
+- ⭐ 詳細ヘルプ表示にReverse設定を追加 ( PR [#2359](https://github.com/cwtickle/danoniplus/pull/2359) )
+- 🛠️ 2: chore: GitHub Actionのリリース系の名前を実行順に変更 ( PR [#2356](https://github.com/cwtickle/danoniplus/pull/2356) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v53.5.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v53.4.2...v53.5.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v53.5.0)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.5.0/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.5.0/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v53.5.0/js/danoni_main.js) [🔵](https://github.com/cwtickle/danoniplus/blob/v53.5.0/js/lib/danoni_constants.js)
 
 ## v53.4.2 ([2026-12-01](https://github.com/cwtickle/danoniplus/releases/tag/v53.4.2))
 
