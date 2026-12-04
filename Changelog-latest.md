@@ -44,7 +44,6 @@
 
 - ⭐ 初回のみ設定画面のガイドを表示する仕様に変更 ( PR [#2359](https://github.com/cwtickle/danoniplus/pull/2359) )
 - ⭐ 詳細ヘルプ表示にReverse設定を追加 ( PR [#2359](https://github.com/cwtickle/danoniplus/pull/2359) )
-- 🛠️ 2: chore: GitHub Actionのリリース系の名前を実行順に変更 ( PR [#2356](https://github.com/cwtickle/danoniplus/pull/2356) )
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v53.5.0)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v53.4.2...v53.5.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v53.5.0)
