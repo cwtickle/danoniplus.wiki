@@ -17,10 +17,12 @@
 - 譜面ヘッダー scoreIdOrder を追加し、譜面の並び順の設定と、数字以外を指定した譜面の除外ができるように変更
 - URLクエリに dif を追加し、キー種・譜面名・製作者名から譜面を特定できる仕様に変更
 - リザルトコピーでのURL組み立て時、原則 dif クエリで組み立てるように変更
+- 初回のみ設定画面のガイドを表示する仕様に変更
+- 詳細ヘルプ表示にReverse設定を追加
 
 ### 💡 Feature Updates
 
-- [**v53.3.1**](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.1) / [v53.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.2.0) / [v53.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.1.0) / [**v53.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v53.0.0)
+- [v53.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.5.0) / [**v53.3.1**](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.1) / [v53.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.2.0) / [v53.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.1.0) / [**v53.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v53.0.0)
 
 ### 📔 Documentation
 
