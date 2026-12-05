@@ -97,6 +97,7 @@
 |<kbd>Enter</kbd> or <kbd>NumEnter</kbd>|次の画面へ<br>Go to next screen|
 |<kbd>Tab</kbd>|設定画面（Display）へ<br>Go to display setting screen|
 |<kbd>U</kbd>|設定内容のサマリーを表示<br>Toggle showing/hiding the settings summary|
+|<kbd>H</kbd>|ガイドを表示<br>Show guide|
 
 #### 廃止されたショートカットキー 
 
@@ -155,7 +156,6 @@
 |<kbd>Enter</kbd> or <kbd>NumEnter</kbd>|次の画面へ<br>Go to next screen|
 |<kbd>Tab</kbd>|設定画面（Display）へ<br>Go to display setting screen|
 |<kbd>U</kbd>|設定内容のサマリーを表示<br>Toggle showing/hiding the settings summary|
-
 
 ## Display Settings / 画面の見え方
 
@@ -267,6 +267,16 @@
 |<kbd>←</kbd>|プレビューの選択肢を前へ<br>Go main side one option in the preview|
 |<kbd>→</kbd>|プレビューの選択肢を次へ<br>Go sub side one option in the preview|
 
+### Setting Guide / ガイド表示
+
+<img width="45%" alt="image" src="https://github.com/user-attachments/assets/6d9758d5-52bb-470b-8580-5b129ff0110e" /><img width="45%" alt="image" src="https://github.com/user-attachments/assets/5fb6367f-4268-4cc0-bbaa-145ba35e86d5" />
+
+|対応キー|操作|
+|----|----|
+|<kbd>Escape</kbd>|ガイドをスキップ／画面を閉じる<br>Close window|
+|<kbd>Enter</kbd> or <kbd>NumEnter</kbd><br>or<kbd>→</kbd>|次のガイドへ<br>Go forward guide|
+|<kbd>←</kbd>|前のガイドへ<br>Go backward guide|
+
 ## KeyConfig / キーコンフィグ（矢印に対応するキーの割り当て）
 
 <img width="70%" alt="image" src="https://github.com/user-attachments/assets/c4017dde-ecd5-4693-b942-460f33939e69" />
@@ -330,6 +340,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v53.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.5.0)|・設定画面のガイド及びガイドを表示するショートカットを追加|
 |[v52.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v52.2.0)|・RingSpeed, RingGuide設定用のショートカットを追加|
 |[v52.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v52.1.0)|・ヘルプ詳細表示画面においてプレビューのメイン/サブを切り替えるショートカットを追加|
 |[v52.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v52.0.0)|・ヘルプ詳細表示画面追加に伴い、ショートカットキーを追加|
