@@ -259,13 +259,15 @@
 
 ### Help Preview / 詳細ヘルプ表示
 
+<img width="45%" alt="image" src="https://github.com/user-attachments/assets/6cd684cc-6418-4cb3-ba70-dd3e58fdc9ab" /><img width="45%" alt="image" src="https://github.com/user-attachments/assets/25d86662-1740-4458-8728-7c16130ba8af" />
+
 |対応キー|操作|
 |----|----|
 |<kbd>Escape</kbd>|画面を閉じる<br>Close window|
 |<kbd>↑</kbd>|プレビューの選択肢を前へ<br>Go back one option in the preview|
 |<kbd>↓</kbd>|プレビューの選択肢を次へ<br>Go forward one option in the preview|
-|<kbd>←</kbd>|プレビューの選択肢を前へ<br>Go main side one option in the preview|
-|<kbd>→</kbd>|プレビューの選択肢を次へ<br>Go sub side one option in the preview|
+|<kbd>←</kbd>|プレビューの選択肢をメイン側へ<br>Go main side one option in the preview|
+|<kbd>→</kbd>|プレビューの選択肢をサブ側へ<br>Go sub side one option in the preview|
 
 ### Setting Guide / ガイド表示
 
