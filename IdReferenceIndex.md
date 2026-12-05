@@ -687,7 +687,7 @@
   - btnHelpLeft - ショートカットキー専用（非表示）。プレビューの選択肢をメイン側へ
   - btnHelpRight - ショートカットキー専用（非表示）。プレビューの選択肢をサブ側へ
 
-\*A : プレビューを持つ設定のみ (Motion, Scroll, Shuffle, Appearance, PlayWindow, StepArea, Shaking, FrzReturn, Effect, Camoufrage, Swapping) 
+\*A : プレビューを持つ設定のみ (Motion, Scroll, Shuffle, Appearance, PlayWindow, StepArea, Shaking, FrzReturn, Effect, Camoufrage, Swapping)  
 \*B : メイン画面と同じID。設定画面には存在しないため、プレビュー表示中のみ作成される  
 \*C : Scrollで`Flat`を含む選択肢のみ。Shuffle / Camoufrage / Swappingでは現在のScroll設定が`Flat`系のときのみ  
 \*D : フリーズアロー表示ありの場合のみ  
