@@ -19,10 +19,12 @@
 - リザルトコピーでのURL組み立て時、原則 dif クエリで組み立てるように変更
 - 初回のみ設定画面のガイドを表示する仕様に変更
 - 詳細ヘルプ表示にReverse設定を追加
+- キーコンフィグ画面用の初回ガイドを追加
+- Display画面用の初回ガイドを追加
 
 ### 💡 Feature Updates
 
-- [v53.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.5.0) / [v53.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.4.0) / [**v53.3.1**](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.1) / [v53.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.2.0) / [v53.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.1.0) / [**v53.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v53.0.0)
+- [v53.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.6.0) / [v53.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.5.0) / [v53.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.4.0) / [**v53.3.1**](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.1) / [v53.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.2.0) / [v53.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.1.0) / [**v53.0.0**](https://github.com/cwtickle/danoniplus/releases/tag/v53.0.0)
 
 ### 📔 Documentation
 
@@ -30,6 +32,7 @@
 - 譜面ヘッダー仕様 ( [scoreIdOrder](./dos-h0108-scoreIdOrder) )
 - [作品URLのクエリパラメーター仕様](./QueryParameter)
 - [アップグレードガイド](./MigrationGuide)
+- [ゲーム内で使用できるショートカット](./Shortcut)
 - [IDインスペクタの使い方](./tips-0027-id-inspector)
 
 ## ⭐ v52 ([Changelog](./Changelog-v52))
