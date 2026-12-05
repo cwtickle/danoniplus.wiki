@@ -372,6 +372,7 @@
   - lblSummaryDisplayHeader
   - lblSummaryDisplayInfo
   - lblSummaryDisplay2Info
+- btnGuide
 
 ## Display画面
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/f98c6277-65c0-459e-979d-730a53e67953" width="100%">
@@ -695,6 +696,18 @@
 \*G : Shuffleのみ  
 \*H : Swapping / Camoufrageのみ  
 \*I : Motion / PlayWindow / Shaking / Effect で、リングノートを含む譜面のみ作成
+
+## ガイド画面
+
+- settingGuide
+  - guideSpot
+  - guidePopup
+    - guideMessage
+    - guideControls
+      - lblGuideCount
+      - btnGuideSkip
+      - btnGuideBack
+      - btnGuideNext
 
 ## キーコンフィグ画面
 <img src="https://user-images.githubusercontent.com/44026291/226300303-dc94b7fa-37ce-4740-8c94-8eb38d1f7738.png" width="70%">  
