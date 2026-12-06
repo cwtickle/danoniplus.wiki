@@ -1,6 +1,6 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/DeprecatedVersionBugs) | Japanese** 
 
-| [< 更新情報概要](./UpdateInfo) | **更新を終了したバージョンの不具合情報** | [Changelog >](./Changelog-v49) |
+| [< 更新情報概要](./UpdateInfo) | **更新を終了したバージョンの不具合情報** | [Changelog >](./Changelog-latest) |
 
 # 更新を終了したバージョンの不具合情報
 - 可能であれば、[アップグレードガイド](MigrationGuide)を参考にサポートバージョンへの更新を推奨しますが、  
@@ -1078,4 +1078,4 @@ speed_changeが優先されてしまう ⇒ ( [v18.1.0](https://github.com/cwtic
 ※v1ではWeb Audio APIを使用していないため、  
 　フェードイン時に譜面がずれることがあります。(Web Audio APIはv2以降の対応)
 
-| [< 更新情報概要](./UpdateInfo) | **更新を終了したバージョンの不具合情報** | [Changelog >](./Changelog-v49) |
+| [< 更新情報概要](./UpdateInfo) | **更新を終了したバージョンの不具合情報** | [Changelog >](./Changelog-latest) |
