@@ -1,7 +1,5 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/Changelog-latest) | Japanese**
 
-| [< 更新を終了したバージョンの不具合情報](./DeprecatedVersionBugs) | **Changelog** || [譜面ヘッダー仕様 >](./dos_header) |
-
 [^ Back to All Version List (Security Policy)](https://github.com/cwtickle/danoniplus/security/policy)  
 [^ Back to Update Info](./UpdateInfo#-v53-changelog)
 
@@ -157,5 +155,3 @@
 > / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.0.0/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.0.0/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v53.0.0/js/danoni_main.js) [🔵](https://github.com/cwtickle/danoniplus/blob/v53.0.0/js/lib/danoni_constants.js) [🔴](https://github.com/cwtickle/danoniplus/blob/v53.0.0/css/danoni_main.css)<br>:heart: すずめ ( @suzme )
 
 | **v53** | [**v52 ->**](./Changelog-v52)  
-
-| [< 更新を終了したバージョンの不具合情報](./DeprecatedVersionBugs) | **Changelog** || [譜面ヘッダー仕様 >](./dos_header) |
