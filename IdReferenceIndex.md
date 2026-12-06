@@ -3,7 +3,7 @@
 | [< 実行時エラー一覧](./ErrorList) || **ID一覧** | [オブジェクト一覧 >](./ObjectReferenceIndex) |
 
 # IDリファレンス
-- Base Version: [**v53.5.0**](./Changelog-latest#v5350-2026-12-04)  
+- Base Version: [**v53.6.0**](./Changelog-latest#v5360-2026-12-05)  
 
 ## タイトル画面（通常モード）
 <img src="./wiki/id01_title.png" width="100%">
@@ -524,6 +524,7 @@
       - lblTitleBackSc
       - lblPause
       - lblPauseSc
+- btnGuide
 - previewToast - 判定キャラクタ・ショートカット表示の座標更新時に表示するトースト (一時表示)
 
 \*A : 設定無効化時に表示  
