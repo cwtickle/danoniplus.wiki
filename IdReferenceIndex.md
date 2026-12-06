@@ -783,9 +783,11 @@
 - btnPtnChangeLL
 - btnReset [[lbl.b_reset](./obj-v0015-g_lblNameObj#画面移動系ボタン)]
 - btnKeyLock
+- btnGuide
 - btnPlay [[lbl.b_play](./obj-v0015-g_lblNameObj#画面移動系ボタン)]
   - scPlay
 - btnPtnSelf
+- btnGuide
 
 ## ロード画面
 - divBack
