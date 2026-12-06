@@ -1,5 +1,7 @@
 **[English](https://github.com/cwtickle/danoniplus-docs/wiki/AboutReleaseInfo) | Japanese** 
 
+| [< Security Policy](https://github.com/cwtickle/danoniplus/security/policy) | **リリース情報の構造** || [譜面ヘッダー仕様 >](./dos_header) |
+
 # リリース情報の構造
 
 - Dancing☆Onigiri (CW Edition) は更新頻度が不定のため、更新が追い付かない場合があります。
@@ -35,4 +37,5 @@
 
 <img width="80%" alt="image" src="https://github.com/user-attachments/assets/36b62fa5-9a97-452c-a3ac-91aa7394414a" />
 
+| [< Security Policy](https://github.com/cwtickle/danoniplus/security/policy) | **リリース情報の構造** || [譜面ヘッダー仕様 >](./dos_header) |
 
