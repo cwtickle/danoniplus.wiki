@@ -24,6 +24,7 @@
 * [アップグレードガイド](MigrationGuide) [:pencil:](MigrationGuide/_edit)
 * [更新情報概要](UpdateInfo) [:pencil:](UpdateInfo/_edit)
 * [更新を終了したバージョンの不具合情報](DeprecatedVersionBugs) [:pencil:](DeprecatedVersionBugs/_edit)
+* [Security Policy](https://github.com/cwtickle/danoniplus/security/policy)
 * [Changelog](Changelog-latest) [:pencil:](Changelog-latest/_edit)
 * [リリース情報の構造](AboutReleaseInfo) [:pencil:](AboutReleaseInfo/_edit)
 
