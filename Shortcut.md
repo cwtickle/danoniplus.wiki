@@ -205,6 +205,7 @@
 |<kbd>Enter</kbd> or <kbd>NumEnter</kbd>|次の画面へ<br>Go to next screen|
 |<kbd>Tab</kbd>|拡張設定画面（Ex-Settings）へ<br>Go to expansion settings screen|
 |<kbd>U</kbd>|設定内容のサマリーを表示<br>Toggle showing/hiding the settings summary|
+|<kbd>H</kbd>|ガイドを表示<br>Show guide|
 
 ### Display Preview
 
@@ -342,6 +343,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v53.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.6.0)|・Display画面のガイドを表示するショートカットを追加|
 |[v53.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.5.0)|・設定画面のガイド及びガイドを表示するショートカットを追加|
 |[v52.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v52.2.0)|・RingSpeed, RingGuide設定用のショートカットを追加|
 |[v52.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v52.1.0)|・ヘルプ詳細表示画面においてプレビューのメイン/サブを切り替えるショートカットを追加|
