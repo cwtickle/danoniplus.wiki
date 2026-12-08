@@ -11,6 +11,7 @@
 ### 使い方
 ```
 |speedUse=false| ※v45.0.0以降で利用可
+|speedChangeUse=false|
 |motionUse=false|
 |scrollUse=false|
 |reverseUse=false|
