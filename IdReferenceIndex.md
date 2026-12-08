@@ -157,6 +157,10 @@
       - scGraph
     - btnGraphB - ショートカットキー専用（非表示）。譜面詳細を閉じる側のカーソル
     - scDifficulty
+  - speedChangeSprite
+    - lblSpeedChange
+    - lnkSpeedChange
+    - scSpeedChange
   - motionSprite
     - lblMotion [[lbl.Motion](./obj-v0015-g_lblNameObj#設定画面ラベル)]
     - lnkMotion
@@ -678,6 +682,9 @@
       - pvChip*N* - 選択肢ボタン (設定の選択肢の数だけ作成) (\*A)
       - pvRingChip*N* - 選択肢ボタン (RingSpeedは0.5x刻みの代表値のみ) (\*F)
       - pvRingInfo - 現在のRingSpeedと出現～到達フレーム数の表示 (\*F, RingSpeedのみ文字あり)
+      - lblPvSpeed (Speedオプションのみ)
+      - btnPvSpeedUp (Speedオプションのみ)
+      - btnPvSpeedDown (Speedオプションのみ)
     - pvColSub (\*A, Typeを持つ設定のみ)
        - pvSubChip*N* - 選択肢ボタン (設定の選択肢の数だけ作成)
   - lblHelpTitle
