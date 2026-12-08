@@ -8,6 +8,14 @@
 - 最新の情報は[Release](https://github.com/cwtickle/danoniplus/releases) もしくは Changelog(下記バージョン別リンク) をご利用ください。
 - アップグレードについては[アップグレードガイド(Migration Guide)](MigrationGuide)もご覧ください。
 
+## ⭐ v54 ([Changelog](./Changelog-latest))
+
+- プレイ中に最大2倍まで個別加速を行える機能(Home/End)を追加
+
+### 💡 Feature Updates
+
+- [v54.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v54.0.0)
+
 ## ⭐ v53 ([Changelog](./Changelog-v53))
 
 - 疑似フルスクリーン機能を追加
