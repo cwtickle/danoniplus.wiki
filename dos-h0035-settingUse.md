@@ -111,7 +111,7 @@ g_presetObj.settingUse = {
 
 |Version|変更内容|
 |----|----|
-|[v54.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v54.0.0)|・オプション有効化設定 (g_presetObj.settingUse)について速度の途中変更(In-play)の設定有無を追加|
+|[v54.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v54.0.0)|・速度の途中変更(In-play)の設定有無を追加|
 |[v52.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v52.2.1)|・RingSpeed, RingGuide設定の利用有無設定を追加|
 |[v46.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.0.0)|・Camoufrageの拡張設定の利用有無設定を追加|
 |[v45.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v45.0.0)|・Speedの利用有無設定を追加|
