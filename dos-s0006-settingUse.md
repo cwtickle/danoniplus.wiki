@@ -55,6 +55,7 @@ g_presetObj.settingUse = {
 
 |Version|変更内容|
 |----|----|
+|[v54.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v54.0.0)|・オプション有効化設定 (g_presetObj.settingUse)について速度の途中変更(In-play)の設定有無を追加|
 |[v52.2.1](https://github.com/cwtickle/danoniplus/releases/tag/v52.2.1)|・オプション有効化設定 (g_presetObj.settingUse)についてRingSpeed, RingGuideを追加|
 |[v48.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v48.1.0)|・オプション有効化設定 (g_presetObj.settingUse)について機能統合によりfastSlow, lyricsを削除|
 |[v46.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v46.0.0)|・オプション有効化設定 (g_presetObj.settingUse)について<br>　Camoufrageの拡張設定 (camoufrageType)を追加|
