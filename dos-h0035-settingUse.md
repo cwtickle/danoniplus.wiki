@@ -46,6 +46,7 @@ settingUseという設定があるわけではなく、実際には各項目別�
 |譜面ヘッダー名|制御対象|値と概要|
 |----|----|----|
 |speedUse|Speed|`true`: Speedを有効化<br>`false`: Speedを無効化|
+|speedChangeUse|曲中変更(In-play)|`true`: 速度の曲中変更を有効化<br>`false`: 速度の曲中変更を無効化|
 |motionUse|Motion|`true`: Motionを有効化<br>`false`: Motionを無効化|
 |scrollUse|Scroll|`true`: Scrollを有効化<br>`false`: Scrollを無効化 (Reverseは無効化しない)|
 |reverseUse|Reverse|`true`: Reverseを有効化<br>`false`: Reverseを無効化|
