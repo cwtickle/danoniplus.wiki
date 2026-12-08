@@ -14,6 +14,12 @@
 |locale|Ja|言語(Ja: 日本語, En: 英語)|
 |safeMode|OFF|セーフモード(ONで読込時にローカルストレージ情報を使用しない)|
 |bgmVolume|50|選曲画面でのBGM音量(％単位)|
+|GuideSeenOptionJa|true|Settings画面のガイド表示有無(Ja)|
+|GuideSeenSettingsDisplayJa|true|Display画面のガイド表示有無(Ja)|
+|GuideSeenKeyConfigJa|true|KeyConfig画面のガイド表示有無(Ja)|
+|GuideSeenOptionEn|true|Settings画面のガイド表示有無(En)|
+|GuideSeenSettingsDisplayEn|true|Display画面のガイド表示有無(En)|
+|GuideSeenKeyConfigEn|true|KeyConfig画面のガイド表示有無(En)|
 
 ## 作品別
 - キー：作品URL (https://.../.html?musicId=x)  
@@ -28,6 +34,7 @@
 
 |キー|設定値の例|補足|
 |----|----|----|
+|speedChange|0|作品別の速度曲中変更可否の初期値|
 |adjustment|0|作品別のAdjustmentの初期値|
 |volume|75|作品別のVolume(音量)の初期値|
 |appearance|Visible|Appearanceの初期値|
@@ -126,6 +133,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v53.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.6.0)|・ロケール(共通)設定にガイド表示状態を追加|
 |[v51.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v51.4.0)|・キー別及び作品別のカスタムキーにショートカットキーを追加|
 |[v48.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v48.3.0)|・作品別のキーについて、判定キャラクタ位置とショートカット表示位置を追加|
 |[v41.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v41.3.0)|・ロケール(共通)設定に選曲用BGM音量を追加|
