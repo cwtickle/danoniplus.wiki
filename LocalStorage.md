@@ -34,7 +34,7 @@
 
 |キー|設定値の例|補足|
 |----|----|----|
-|speedChange|0|作品別の速度曲中変更可否の初期値|
+|speedChange|ON|作品別の速度曲中変更可否の初期値|
 |adjustment|0|作品別のAdjustmentの初期値|
 |volume|75|作品別のVolume(音量)の初期値|
 |appearance|Visible|Appearanceの初期値|
