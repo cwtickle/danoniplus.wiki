@@ -13,7 +13,8 @@ Displayオプションの場合は、`(無効化の設定),(初期値)`の順に
 使い方は譜面ヘッダー：[settingUse](dos-h0035-settingUse)や[displayUse](dos-h0057-displayUse)をご確認ください。
 ```javascript
 g_presetObj.settingUse = {
-        speed: `true`,
+	speed: `true`,
+	speedChange: `true`,
 	motion: `true`,
 	scroll: `true`,
 	reverse: `true`,
