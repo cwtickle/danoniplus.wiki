@@ -59,6 +59,7 @@
 |<kbd>Shift</kbd>+<kbd>←</kbd>|Speed (左回り、1x刻み / Previous item, every 1x)|
 |<kbd>Alt</kbd>+<kbd>→</kbd>|Speed (右回り、0.05x刻み / Next item, every 0.05x)|
 |<kbd>Alt</kbd>+<kbd>←</kbd>|Speed (左回り、0.05x刻み / Previous item, every 0.05x)|
+|<kbd>Y</kbd>|速度途中変更 (Speed in-play)|
 |<kbd>M</kbd>|Motion (右回り / Next item)|
 |<kbd>Shift</kbd>+<kbd>M</kbd>|Motion (左回り / Previous item)|
 |<kbd>R</kbd>|Reverse|
@@ -343,6 +344,7 @@
 
 |Version|変更内容|
 |----|----|
+|[v54.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v54.0.0)|・設定画面のSpeedの途中変更のON/OFFを切り替えるショートカットを追加|
 |[v53.6.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.6.0)|・Display画面のガイドを表示するショートカットを追加|
 |[v53.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.5.0)|・設定画面のガイド及びガイドを表示するショートカットを追加|
 |[v52.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v52.2.0)|・RingSpeed, RingGuide設定用のショートカットを追加|
