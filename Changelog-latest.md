@@ -26,8 +26,8 @@
 | /js/lib | pseudoFullscreen.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.1.0/pseudoFullscreen.js) | [v53.1.0](./Changelog-v53#v5310-2026-11-19) |
 | /js/lib | title.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.3.1/title.js) | [v53.3.1](./Changelog-v53#v5331-2026-11-22) |
 | /js/lib | dataLoader.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.4.0/dataLoader.js) | [v53.4.0](./Changelog-v53#v5340-2026-11-27) |
-| /css | danoni_main.css | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.1.0/danoni_main.css) | [v53.1.0](./Changelog-v53#v5310-2026-11-19) |
 | /js/lib | danoni_localbinary.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v15.1.0/danoni_localbinary.js) | [v15.1.0](./Changelog-v15#v1510-2020-05-21) |
+| /css | danoni_main.css | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v53.1.0/danoni_main.css) | [v53.1.0](./Changelog-v53#v5310-2026-11-19) |
 | /skin | danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.2.1/skin_css.zip) | [v52.2.1](./Changelog-v52#v5221-2026-11-08) |
 | /img | aaShadow.svg<br>arrow.svg<br>arrowShadow.svg<br>borderline.svg<br>c.svg<br>cursor.svg<br>giko.svg<br>iyo.svg<br>monar.svg<br>morara.svg<br>onigiri.svg | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v15.1.0/img.zip) | [v15.1.0](./Changelog-v15#v1510-2020-05-21) |
 
