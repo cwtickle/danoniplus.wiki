@@ -3,7 +3,7 @@
 [^ Back to All Version List (Security Policy)](https://github.com/cwtickle/danoniplus/security/policy)  
 [^ Back to Update Info](./UpdateInfo#-v52-changelog)
 
-[**<- v53**](./Changelog-latest) | **v52** | [**v51 ->**](./Changelog-v51)  
+[**<- v53**](./Changelog-v53) | **v52** | [**v51 ->**](./Changelog-v51)  
 (**🔖 [13 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av52)** )
 
 ## 🔃 Files changed (v52)
@@ -44,7 +44,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v52.7.2)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v52.7.1...v52.7.2#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v52.7.2)
 > / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.2/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.2/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v52.7.2/js/danoni_main.js)
-> / 🎣 [**v53.4.0**](./Changelog-latest#v5340-2026-11-27)
+> / 🎣 [**v53.4.0**](./Changelog-v53#v5340-2026-11-27)
 
 ## v52.7.1 ([2026-11-24](https://github.com/cwtickle/danoniplus/releases/tag/v52.7.1))
 
@@ -55,7 +55,7 @@
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v52.7.1)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v52.7.0...v52.7.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v52.7.1)
 > / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.1/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.1/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v52.7.1/js/danoni_main.js)
-> / 🎣 [**v53.3.2**](./Changelog-latest#v5332-2026-11-24)<br>:heart: FUJI
+> / 🎣 [**v53.3.2**](./Changelog-v53#v5332-2026-11-24)<br>:heart: FUJI
 
 ---
 
@@ -208,4 +208,4 @@
 
 <img width="45%" alt="image" src="https://github.com/user-attachments/assets/319eac22-f436-44c0-b70e-1f1285feeab1" />
 
-[**<- v53**](./Changelog-latest) | **v52** | [**v51 ->**](./Changelog-v51)  
+[**<- v53**](./Changelog-v53) | **v52** | [**v51 ->**](./Changelog-v51)  
