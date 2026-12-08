@@ -16,6 +16,15 @@
 
 - [v54.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v54.0.0)
 
+### 📔 Documentation
+
+- 譜面ヘッダー仕様 ( [settingUse](./dos-h0035-settingUse) )
+- 共通設定ファイル仕様 ( [オプション有効化](./dos-s0006-settingUse) )
+- [ID一覧](./IdReferenceIndex)
+- [ローカルストレージ仕様](./LocalStorage)
+- [アップグレードガイド](./MigrationGuide)
+- [ゲーム内で使用できるショートカット](./Shortcut)
+
 ## ⭐ v53 ([Changelog](./Changelog-v53))
 
 - 疑似フルスクリーン機能を追加
