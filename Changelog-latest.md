@@ -49,4 +49,6 @@
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v53.6.0...v54.0.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v54.0.0)
 > / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.0.0/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.0.0/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v54.0.0/js/danoni_main.js) [🔵](https://github.com/cwtickle/danoniplus/blob/v54.0.0/js/lib/danoni_constants.js)
 
+<img width="45%" alt="image" src="https://github.com/user-attachments/assets/099b696d-9bc5-4ddd-bf85-ce8f7d46e5d3" /><img width="45%" alt="image" src="https://github.com/user-attachments/assets/a854a7fb-280b-440e-8adf-1b4a53f622e3" />
+
 | **v54** | [**v53 ->**](./Changelog-v53)  
