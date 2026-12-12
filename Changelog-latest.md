@@ -4,19 +4,19 @@
 [^ Back to Update Info](./UpdateInfo#-v54-changelog)
 
 | **v54** | [**v53 ->**](./Changelog-v53)  
-(**🔖 [1 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av54)** )
+(**🔖 [2 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av54)** )
 
 ## 🔃 Files changed (v54)
 
 | Directory | FileName |  | Last Updated |
 | :--- | :--- | :--- | :--- |
-| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.0.0/danoni_main.js) | **v54.0.0** |
-| /js/lib | dosConverter.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.0.0/dosConverter.js) | **v54.0.0** |
-| /js/lib | settings.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.0.0/settings.js) | **v54.0.0** |
-| /js/lib | keyconfig.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.0.0/keyconfig.js) | **v54.0.0** |
-| /js/lib | mainWindow.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.0.0/mainWindow.js) | **v54.0.0** |
-| /js/lib | result.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.0.0/result.js) | **v54.0.0** |
-| /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.0.0/danoni_constants.js) | **v54.0.0** |
+| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.1.0/danoni_main.js) | **v54.1.0** |
+| /js/lib | dosConverter.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.1.0/dosConverter.js) | **v54.1.0** |
+| /js/lib | settings.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.1.0/settings.js) | **v54.1.0** |
+| /js/lib | keyconfig.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.1.0/keyconfig.js) | **v54.1.0** |
+| /js/lib | mainWindow.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.1.0/mainWindow.js) | **v54.1.0** |
+| /js/lib | result.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.0.0/result.js) | [v54.0.0](./Changelog-latest#v5400-2026-12-08) |
+| /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.1.0/danoni_constants.js) | **v54.1.0** |
 
 <details>
 <summary>Changed file list before v53</summary>
@@ -35,6 +35,20 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v54.1.0 ([2026-12-12](https://github.com/cwtickle/danoniplus/releases/tag/v54.1.0))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v54.1.0/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.1.0/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v54.1.0/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v54.1.0...master#files_bucket)
+
+- ⭐ 速度の曲中変更表示をDisplay設定のプレビューで調整できる機能を実装 ( PR [#2371](https://github.com/cwtickle/danoniplus/pull/2371) )
+- 🛠️ 共通ボタンの支援技術対応と、無効状態の表現の統一 ( PR [#2372](https://github.com/cwtickle/danoniplus/pull/2372) )
+- 🛠️ 設定項目・Display の無効化表示の統一 (xxxUse=false / リングのみ譜面) ( PR [#2372](https://github.com/cwtickle/danoniplus/pull/2372) )
+- 🛠️ ヘルプのプレビュー Speed の境界処理を整理 ( PR [#2372](https://github.com/cwtickle/danoniplus/pull/2372) )
+- 🐞 **C)** サブ設定の無効設定がヘッダーから読み込まれず機能していなかった問題を修正 ( PR [#2372](https://github.com/cwtickle/danoniplus/pull/2372) ) <- :boom: [**v45.4.0**](./Changelog-v45#v4540-2026-03-04)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v54.1.0)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v54.0.0...v54.1.0#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v54.1.0)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.1.0/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.1.0/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v54.1.0/js/danoni_main.js) [🔵](https://github.com/cwtickle/danoniplus/blob/v54.1.0/js/lib/danoni_constants.js)
 
 ## v54.0.0 ([2026-12-08](https://github.com/cwtickle/danoniplus/releases/tag/v54.0.0))
 
