@@ -4,16 +4,16 @@
 [^ Back to Update Info](./UpdateInfo#-v52-changelog)
 
 [**<- v53**](./Changelog-v53) | **v52** | [**v51 ->**](./Changelog-v51)  
-(**🔖 [13 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av52)** )
+(**🔖 [14 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av52)** )
 
 ## 🔃 Files changed (v52)
 
 | Directory | FileName |  | Last Updated |
 | :--- | :--- | :--- | :--- |
-| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.2/danoni_main.js) | **v52.7.2** |
-| /js/lib | dosConverter.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.2/dosConverter.js) | **v52.7.2** |
-| /js/lib | settings.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.2/settings.js) | **v52.7.2** |
-| /js/lib | dataLoader.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.2/dataLoader.js) | **v52.7.2** |
+| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.3/danoni_main.js) | **v52.7.3** |
+| /js/lib | dosConverter.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.3/dosConverter.js) | **v52.7.3** |
+| /js/lib | settings.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.2/settings.js) | [v52.7.2](./Changelog-v52#v5272-2026-11-27) |
+| /js/lib | dataLoader.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.2/dataLoader.js) | [v52.7.2](./Changelog-v52#v5272-2026-11-27) |
 | /js/lib | mainWindow.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.6.0/mainWindow.js) | [v52.6.0](./Changelog-v52#v5260-2026-11-14) |
 | /js/lib | result.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.1/result.js) | [v52.7.1](./Changelog-v52#v5271-2026-11-24) |
 | /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.6.0/danoni_constants.js) | [v52.6.0](./Changelog-v52#v5260-2026-11-14) |
@@ -34,6 +34,17 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v52.7.3 ([2026-12-12](https://github.com/cwtickle/danoniplus/releases/tag/v52.7.3))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v52.7.3/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.3/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v52.7.3/support/v52?style=social)](https://github.com/cwtickle/danoniplus/compare/v52.7.3...support/v52#files_bucket)
+
+- 🐞 **C)** xxxTypeUse=false がヘッダーから読み込まれず機能していなかった問題を修正 ( PR [#2372](https://github.com/cwtickle/danoniplus/pull/2372) ) <- :boom: [**v45.4.0**](./Changelog-v45#v4540-2026-03-04)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v52.7.3)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v52.7.2...v52.7.3#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v52.7.3)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.3/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.3/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v52.7.3/js/danoni_main.js)
+> / 🎣 [**v54.1.0**](./Changelog-latest#v5410-2026-12-12)
 
 ## v52.7.2 ([2026-11-27](https://github.com/cwtickle/danoniplus/releases/tag/v52.7.2))
 
