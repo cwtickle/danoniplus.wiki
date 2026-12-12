@@ -39,7 +39,7 @@
 
 [![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v52.7.3/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v52.7.3/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v52.7.3/support/v52?style=social)](https://github.com/cwtickle/danoniplus/compare/v52.7.3...support/v52#files_bucket)
 
-- 🐞 **C)** xxxTypeUse=false がヘッダーから読み込まれず機能していなかった問題を修正 ( PR [#2372](https://github.com/cwtickle/danoniplus/pull/2372) ) <- :boom: [**v45.4.0**](./Changelog-v45#v4540-2026-03-04)
+- 🐞 **C)** サブ設定の無効設定がヘッダーから読み込まれず機能していなかった問題を修正 ( PR [#2372](https://github.com/cwtickle/danoniplus/pull/2372) ) <- :boom: [**v45.4.0**](./Changelog-v45#v4540-2026-03-04)
 
 > 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v52.7.3)
 > / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v52.7.2...v52.7.3#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v52.7.3)
