@@ -4,29 +4,39 @@
 [^ Back to Update Info](./UpdateInfo#-v49-changelog)
 
 [**<- v50**](./Changelog-v50) | **v49** | [**v48 ->**](./Changelog-v48)  
-(**🔖 [20 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av49)** )
+(**🔖 [21 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av49)** )
 
 ## 🔃 Files changed (v49)
 
 | Directory | FileName |  | Last Updated |
 | :--- | :--- | :--- | :--- |
-| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.6.8/danoni_main.js) | **v49.6.8** |
+| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.6.9/danoni_main.js) | **v49.6.9** |
 | /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.6.7/danoni_constants.js) | [v49.6.7](./Changelog-v49#v4967-2026-10-25) |
 
 <details>
 <summary>Changed file list before v48</summary>
 
-| Directory | FileName                                                                                                                                               |                                                                                              | Last Updated                                   |
-| --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------- | ---------------------------------------------- |
-| /js/lib   | danoni_localbinary.js                                                                                                                                  | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v15.1.0/danoni_localbinary.js) | [v15.1.0](./Changelog-v15#v1510-2020-05-21)    |
-| /css      | danoni_main.css     | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.0.0/danoni_main.css)       | [v48.0.0](./Changelog-v49#v4800-2026-05-17) |
-| /skin     | danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css   | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.0.0/skin_css.zip)          | [v48.0.0](./Changelog-v49#v4800-2026-05-17) |
-| /img      | aaShadow.svg<br>arrow.svg<br>arrowShadow.svg<br>borderline.svg<br>c.svg<br>cursor.svg<br>giko.svg<br>iyo.svg<br>monar.svg<br>morara.svg<br>onigiri.svg | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v15.1.0/img.zip)               | [v15.1.0](./Changelog-v15#v1510-2020-05-21)    |
+| Directory | FileName |  | Last Updated |
+| :--- | :--- | :--- | :--- |
+| /js/lib | danoni_localbinary.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v15.1.0/danoni_localbinary.js) | [v15.1.0](./Changelog-v15#v1510-2020-05-21) |
+| /css | danoni_main.css | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.0.0/danoni_main.css) | [v48.0.0](./Changelog-v48#v4800-2026-05-17) |
+| /skin | danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v48.0.0/skin_css.zip) | [v48.0.0](./Changelog-v48#v4800-2026-05-17) |
+| /img | aaShadow.svg<br>arrow.svg<br>arrowShadow.svg<br>borderline.svg<br>c.svg<br>cursor.svg<br>giko.svg<br>iyo.svg<br>monar.svg<br>morara.svg<br>onigiri.svg | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v15.1.0/img.zip) | [v15.1.0](./Changelog-v15#v1510-2020-05-21) |
 
 </details>
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v49.6.9 ([2026-12-12](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.9))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v49.6.9/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.6.9/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v49.6.9/support/v49?style=social)](https://github.com/cwtickle/danoniplus/compare/v49.6.9...support/v49#files_bucket)
+
+- 🐞 **C)** xxxTypeUse=false がヘッダーから読み込まれず機能していなかった問題を修正 ( PR [#2372](https://github.com/cwtickle/danoniplus/pull/2372) ) <- :boom: [**v45.4.0**](./Changelog-v45#v4540-2026-03-04)
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v49.6.9)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v49.6.8...v49.6.9#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v49.6.9)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.6.9/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v49.6.9/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v49.6.9/js/danoni_main.js)
 
 ## v49.6.8 ([2026-11-24](https://github.com/cwtickle/danoniplus/releases/tag/v49.6.8))
 
