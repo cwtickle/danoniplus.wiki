@@ -11,18 +11,21 @@
 また、最終パッチバージョン以前のバージョンでは、ここに掲載している以外の別の不具合が残っている可能性があります。  
 
 ## v51
-- (現状なし)
+- サブ設定の無効設定がヘッダーから読み込まれず機能していない ⇒ ( [v54.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v54.1.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v53.6.0...v53.6.1) )
 
 ## v50
+- サブ設定の無効設定がヘッダーから読み込まれず機能していない ⇒ ( [v54.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v54.1.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v53.6.0...v53.6.1) )
 - registerKeyFamily関数で強制指定した設定がローカルストレージ保存対象のとき、強制指定した設定がローカルストレージに保存されてしまう ⇒ ( [v53.4.0](https://github.com/cwtickle/danoniplus/releases/tag/v53.4.0) / [Fix](https://github.com/cwtickle/danoniplus/pull/2333) )
 - ハイスコア未登録の状態で1ノーツ以上、0点でクリアすると結果画面で止まる ⇒ ( [v53.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2328) )
 
 ## v48
+- サブ設定の無効設定がヘッダーから読み込まれず機能していない ⇒ ( [v54.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v54.1.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v53.6.0...v53.6.1) )
 - ハイスコア未登録の状態で1ノーツ以上、0点でクリアすると結果画面で止まる ⇒ ( [v53.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2328) )
 - キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
 - 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒ ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
 
 ## v47
+- サブ設定の無効設定がヘッダーから読み込まれず機能していない ⇒ ( [v54.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v54.1.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v53.6.0...v53.6.1) )
 - ハイスコア未登録の状態で1ノーツ以上、0点でクリアすると結果画面で止まる ⇒ ( [v53.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2328) )
 - キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
 - 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
@@ -31,6 +34,7 @@
 - 選曲画面で、曲の切り替え時に一時的に古い音楽が再生されることがあり、キー設定の操作を繰り返すと、切り離されたプレビューリソースが残ってしまうことがある ⇒ ( [v50.5.0](https://github.com/cwtickle/danoniplus/releases/tag/v50.5.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v49.6.1...v49.6.2) )
 
 ## v46
+- サブ設定の無効設定がヘッダーから読み込まれず機能していない ⇒ ( [v54.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v54.1.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v53.6.0...v53.6.1) )
 - ハイスコア未登録の状態で1ノーツ以上、0点でクリアすると結果画面で止まる ⇒ ( [v53.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2328) )
 - キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
 - 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
@@ -44,6 +48,7 @@
 - iPadOSかつSafariの場合のみプレイ中の音が鳴らない ⇒ ( [v49.1.1](https://github.com/cwtickle/danoniplus/releases/tag/v49.1.1) / [Fix](https://github.com/cwtickle/danoniplus/pull/2163) )
 
 ## v45
+- サブ設定の無効設定がヘッダーから読み込まれず機能していない ⇒ ( [v54.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v54.1.0) / [Fix](https://github.com/cwtickle/danoniplus/compare/v53.6.0...v53.6.1) )
 - ハイスコア未登録の状態で1ノーツ以上、0点でクリアすると結果画面で止まる ⇒ ( [v53.3.2](https://github.com/cwtickle/danoniplus/releases/tag/v53.3.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2328) )
 - キーコンフィグ画面でキーを変更した後、リトライして戻ると変更したキーが元に戻ってしまう ⇒ ( [v51.2.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.2.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2256) )
 - 画面リセット時にゲージの設定が初期状態に戻ってしまう ⇒  ( [v51.0.2](https://github.com/cwtickle/danoniplus/releases/tag/v51.0.2) / [Fix](https://github.com/cwtickle/danoniplus/pull/2238) )
