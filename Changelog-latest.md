@@ -4,19 +4,19 @@
 [^ Back to Update Info](./UpdateInfo#-v54-changelog)
 
 | **v54** | [**v53 ->**](./Changelog-v53)  
-(**🔖 [2 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av54)** )
+(**🔖 [3 Releases](https://github.com/cwtickle/danoniplus/releases?q=tag%3Av54)** )
 
 ## 🔃 Files changed (v54)
 
 | Directory | FileName |  | Last Updated |
 | :--- | :--- | :--- | :--- |
-| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.1.0/danoni_main.js) | **v54.1.0** |
-| /js/lib | dosConverter.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.1.0/dosConverter.js) | **v54.1.0** |
-| /js/lib | settings.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.1.0/settings.js) | **v54.1.0** |
-| /js/lib | keyconfig.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.1.0/keyconfig.js) | **v54.1.0** |
-| /js/lib | mainWindow.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.1.0/mainWindow.js) | **v54.1.0** |
-| /js/lib | result.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.0.0/result.js) | [v54.0.0](./Changelog-latest#v5400-2026-12-08) |
-| /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.1.0/danoni_constants.js) | **v54.1.0** |
+| /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.1.1/danoni_main.js) | **v54.1.1** |
+| /js/lib | dosConverter.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.1.0/dosConverter.js) | [v54.1.0](./Changelog-latest#v5410-2026-12-12) |
+| /js/lib | settings.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.1.0/settings.js) | [v54.1.0](./Changelog-latest#v5410-2026-12-12) |
+| /js/lib | keyconfig.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.1.0/keyconfig.js) | [v54.1.0](./Changelog-latest#v5410-2026-12-12) |
+| /js/lib | mainWindow.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.1.0/mainWindow.js) | [v54.1.0](./Changelog-latest#v5410-2026-12-12) |
+| /js/lib | result.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.1.1/result.js) | **v54.1.1** |
+| /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.1.0/danoni_constants.js) | [v54.1.0](./Changelog-latest#v5410-2026-12-12) |
 
 <details>
 <summary>Changed file list before v53</summary>
@@ -35,6 +35,17 @@
 
 ⭐ New Features / 🛠️ Improvements / 🐞 Bug Fixes  
 ( Files changed: ⚪ danoni_main.js / 🔵 danoni_constants.js / 🔴 css files )
+
+## v54.1.1 ([2026-12-14](https://github.com/cwtickle/danoniplus/releases/tag/v54.1.1))
+
+[![GitHub Releases (by Release)](https://dl-danoniplus.qu7-52m.workers.dev/badge/danoniplus/v54.1.1/)](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.1.1/archive.zip) [![GitHub commits since tagged version (branch)](https://img.shields.io/github/commits-since/cwtickle/danoniplus/v54.1.1/master?style=social)](https://github.com/cwtickle/danoniplus/compare/v54.1.1...master#files_bucket)
+
+- 🛠️ danoni_localbinary.jsの呼び出しをファイル起動時に限定するよう変更 ( PR [#2382](https://github.com/cwtickle/danoniplus/pull/2382) )
+- 🛠️ リングノートのみの場合の結果画面の速度表記を変更 ( PR [#2383](https://github.com/cwtickle/danoniplus/pull/2383) )
+
+> 📁 [**Tree**](https://github.com/cwtickle/danoniplus/tree/v54.1.1)
+> / ↕️ [**Diffs**](https://github.com/cwtickle/danoniplus/compare/v54.1.0...v54.1.1#files_bucket) / ▶️ [**Preview**](https://danonicw.skr.jp/?v=v54.1.1)
+> / 📥 **Download** ( [zip](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.1.1/archive.zip) / [tar.gz](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.1.1/archive.tar.gz) ) [⚪](https://github.com/cwtickle/danoniplus/blob/v54.1.1/js/danoni_main.js)
 
 ## v54.1.0 ([2026-12-12](https://github.com/cwtickle/danoniplus/releases/tag/v54.1.0))
 
