@@ -3,7 +3,7 @@
 | [< 実行時エラー一覧](./ErrorList) || **ID一覧** | [オブジェクト一覧 >](./ObjectReferenceIndex) |
 
 # IDリファレンス
-- Base Version: [**v54.0.0**](./Changelog-latest#v5400-2026-12-08)  
+- Base Version: [**v54.1.1**](./Changelog-latest#v5411-2026-12-14)  
 
 ## タイトル画面（通常モード）
 <img src="./wiki/id01_title.png" width="100%">
@@ -29,6 +29,7 @@
 - lnkComparison - セキュリティポリシーリンク
 - lblComment [[commentVal](./dos-h0066-commentVal)] - コメントエリア
 - btnComment [[lbl.comment](./obj-v0015-g_lblNameObj#ページタイトル)] - コメントエリアの表示有無ボタン
+  - scComment
 - maskTitleSprite - マスクモーション(タイトル)
   - maskTitleSprite*N*
 
@@ -55,7 +56,9 @@
 - btnMusicSelectPrev
 - btnMusicSelectNext
 - btnMusicSelectRandom
+  - scMusicSelectRandom
 - lblMusicCnt
+- btnComment
 - lblCommentM
   - lblDifNameInfoM
   - lblDiffiInfoM
@@ -74,6 +77,7 @@
     - lblmusicTitle2 - 曲名(2行目)
 - btnReset - ローカルストレージのデータ管理遷移ボタン
 - btnReload - リロードボタン
+- btnFullscreen
 - btnHelp - ゲーム画面説明へのリンクボタン
 - lnkVersion [[releaseDate](./dos-h0036-releaseDate)]- バージョン番号、GitHubリンク
 - lnkComparison - セキュリティポリシーリンク
@@ -159,7 +163,7 @@
     - scDifficulty
   - speedChangeSprite
     - lblSpeedChange
-    - lnkSpeedChange
+    - btnSpeedChange
     - scSpeedChange
   - motionSprite
     - lblMotion [[lbl.Motion](./obj-v0015-g_lblNameObj#設定画面ラベル)]
@@ -377,6 +381,7 @@
   - lblSummaryDisplayInfo
   - lblSummaryDisplay2Info
 - btnGuide
+  - scGuide
 
 ## Display画面
 <img src="https://github.com/cwtickle/danoniplus/assets/44026291/f98c6277-65c0-459e-979d-730a53e67953" width="100%">
@@ -392,6 +397,7 @@
     - scAppearance
     - lblAppearancePos
     - lblAppearanceBar
+      - appearanceSlider
     - lnkLockBtn
   - opacitySprite
     - lblOpacity [[lbl.Opacity](./obj-v0015-g_lblNameObj#設定画面display画面)]
@@ -422,32 +428,43 @@
     - lnkRingGuideL
     - scRingGuide
   - displaySprite
-    - lnkstepZone [[lbl.d_StepZone](./obj-v0015-g_lblNameObj#設定画面display画面)]
+    - lnkstepZone [[lbl.d_StepZone](./obj-v0015-g_lblNameObj)]
       - scStepZone
     - lnkstepZoneR
-    - lnkjudgment [[lbl.d_Judgment](./obj-v0015-g_lblNameObj#設定画面display画面)]
+    - lnkstepZoneDisabled
+    - lnkjudgment [[lbl.d_Judgment](./obj-v0015-g_lblNameObj)]
       - scJudgment
     - lnkjudgmentR
-    - lnklifeGauge [[lbl.d_LifeGauge](./obj-v0015-g_lblNameObj#設定画面display画面)]
+    - lnkjudgmentDisabled
+    - lnklifeGauge [[lbl.d_LifeGauge](./obj-v0015-g_lblNameObj)]
       - scLifeGauge
-    - lnkscore [[lbl.d_Score](./obj-v0015-g_lblNameObj#設定画面display画面)]
+    - lnklifeGaugeDisabled
+    - lnkscore [[lbl.d_Score](./obj-v0015-g_lblNameObj)]
       - scScore
-    - lnkmusicInfo [[lbl.d_MusicInfo](./obj-v0015-g_lblNameObj#設定画面display画面)]
+    - lnkscoreDisabled
+    - lnkmusicInfo [[lbl.d_MusicInfo](./obj-v0015-g_lblNameObj)]
       - scMusicInfo
-    - lnkfilterLine [[lbl.d_FilterLine](./obj-v0015-g_lblNameObj#設定画面display画面)]
+    - lnkmusicInfoDisabled
+    - lnkfilterLine [[lbl.d_FilterLine](./obj-v0015-g_lblNameObj)]
       - scFilterLine
-    - lnkvelocity [[lbl.d_Velocity](./obj-v0015-g_lblNameObj#設定画面display画面)]
+    - lnkfilterLineDisabled
+    - lnkvelocity [[lbl.d_Velocity](./obj-v0015-g_lblNameObj)]
       - scVelocity
     - lnkvelocityR
-    - lnkcolor [[lbl.d_Color](./obj-v0015-g_lblNameObj#設定画面display画面)]
+    - lnkvelocityDisabled
+    - lnkcolor [[lbl.d_Color](./obj-v0015-g_lblNameObj)]
       - scColor
-    - lnkbackground [[lbl.d_Background](./obj-v0015-g_lblNameObj#設定画面display画面)]
+    - lnkcolorDisabled
+    - lnkbackground [[lbl.d_Background](./obj-v0015-g_lblNameObj)]
       - scBackground
     - lnkbackgroundR
-    - lnkarrowEffect [[lbl.d_ArrowEffect](./obj-v0015-g_lblNameObj#設定画面display画面)]
+    - lnkbackgroundDisabled
+    - lnkarrowEffect [[lbl.d_ArrowEffect](./obj-v0015-g_lblNameObj)]
       - scArrowEffect
-    - lnkspecial [[lbl.d_Special](./obj-v0015-g_lblNameObj#設定画面display画面)]
+    - lnkarrowEffectDisabled
+    - lnkspecial [[lbl.d_Special](./obj-v0015-g_lblNameObj)]
       - scSpecial
+    - lnkspecialDisabled
 - sdDesc - Display画面の説明エリア
 - scMsg - Display画面の注意点表示エリア
 - btnDisplayPreview
@@ -528,7 +545,11 @@
       - lblTitleBackSc
       - lblPause
       - lblPauseSc
+    - previewSpeedGroup
+      - handle_previewSpeedGroup
+      - lblSpeedChange0
 - btnGuide
+  - scGuide
 - previewToast - 判定キャラクタ・ショートカット表示の座標更新時に表示するトースト (一時表示)
 
 \*A : 設定無効化時に表示  
@@ -707,7 +728,7 @@
 
 ## ガイド画面
 
-- settingGuide
+- settingsGuide
   - guideSpot
   - guidePopup
     - guideMessage
@@ -734,6 +755,7 @@
   - arrowChara*N*
   - keycon*N*_*P*
   - cursor
+    - cursorimg
 - scMsg - ショートカットキーの説明エリア
 - scTitleBack - タイトルバックのショートカットキー変更ボタン
 - scRetry - リトライのショートカットキー変更ボタン
@@ -774,7 +796,7 @@
   - pickarrowShadow*N*
   - pickfrz*N*
   - pickfrzBar*N*
-- lblKey
+- lblkey
 - key*N*
 - btnKbPreview
 - kbPreviewArea
@@ -882,6 +904,9 @@
   - btnPauseResume - プレイ再開
   - btnPauseRetry - リトライ
 - lblResumeCountdown
+- pauseSpeedMenu
+  - btnPauseSpdDown
+  - btnPauseSpdUp
 
 ※1 プレイ時ショートカットキーが既定と異なる場合のみ表示
 ※2 疑似フルスクリーン表示中のポーズ時のみ表示
@@ -923,6 +948,7 @@
 - lblResultPre - Clear/Failed表示（モーション付き）
 - lblResultPre2 - Clear/Failed表示（固定）
 - btnGaugeTransition
+  - scGaugeTransition
 - gaugeTransitionWindow
   - graphGaugeTransition
   - graphGaugeTransition2
