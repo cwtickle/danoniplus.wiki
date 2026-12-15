@@ -59,6 +59,7 @@
   - scMusicSelectRandom
 - lblMusicCnt
 - btnComment
+  - scComment
 - lblCommentM
   - lblDifNameInfoM
   - lblDiffiInfoM
