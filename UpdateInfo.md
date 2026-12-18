@@ -12,10 +12,11 @@
 
 - プレイ中に最大2倍まで個別加速を行える機能(Home/End)を追加
 - 速度の曲中変更表示をDisplay設定のプレビューで調整できる機能を実装
+- Display設定のVelocity / Color / Background / ArrowEffectに詳細ヘルプを追加
 
 ### 💡 Feature Updates
 
-- [v54.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v54.1.0) / [v54.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v54.0.0)
+- [v54.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v54.2.0) / [v54.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v54.1.0) / [v54.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v54.0.0)
 
 ### 📔 Documentation
 
