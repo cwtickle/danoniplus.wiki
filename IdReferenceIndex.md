@@ -3,7 +3,7 @@
 | [< 実行時エラー一覧](./ErrorList) || **ID一覧** | [オブジェクト一覧 >](./ObjectReferenceIndex) |
 
 # IDリファレンス
-- Base Version: [**v54.1.1**](./Changelog-latest#v5411-2026-12-14)  
+- Base Version: [**v54.2.0**](./Changelog-latest#v5420-2026-12-18)  
 
 ## タイトル画面（通常モード）
 <img src="./wiki/id01_title.png" width="100%">
@@ -466,6 +466,10 @@
     - lnkspecial [[lbl.d_Special](./obj-v0015-g_lblNameObj)]
       - scSpecial
     - lnkspecialDisabled
+    - btnHelpVelocity
+    - btnHelpColor
+    - btnHelpBackground
+    - btnHelpArrowEffect
 - sdDesc - Display画面の説明エリア
 - scMsg - Display画面の注意点表示エリア
 - btnDisplayPreview
@@ -709,6 +713,7 @@
       - btnPvSpeedDown (Speedオプションのみ)
     - pvColSub (\*A, Typeを持つ設定のみ)
        - pvSubChip*N* - 選択肢ボタン (設定の選択肢の数だけ作成)
+    - helpPreviewCanvas (Displayオプションのみ)
   - lblHelpTitle
   - btnHelpClose [[lbl.b_back](./obj-v0015-g_lblNameObj#画面移動系ボタン)]
     - scHelpClose
