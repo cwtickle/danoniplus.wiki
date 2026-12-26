@@ -23,6 +23,7 @@
 - btnReload - リロードボタン
 - btnFullscreen - 疑似フルスクリーン切替ボタン
 - btnHelp - ゲーム画面説明へのリンクボタン　※ver18.8.0より
+- btnSkinType - スキン切替ボタン (skinTypeで候補が複数指定されている場合のみ表示)
 - lnkMaker [[tuning](./dos-h0017-tuning)] - 制作者リンク
 - lnkArtist [[musicTitle](./dos-h0001-musicTitle)]- アーティストリンク
 - lnkVersion [[releaseDate](./dos-h0036-releaseDate)]- バージョン番号、GitHubリンク
@@ -80,6 +81,7 @@
 - btnReload - リロードボタン
 - btnFullscreen
 - btnHelp - ゲーム画面説明へのリンクボタン
+- btnSkinType - スキン切替ボタン (skinTypeで候補が複数指定されている場合のみ表示)
 - lnkVersion [[releaseDate](./dos-h0036-releaseDate)]- バージョン番号、GitHubリンク
 - lnkComparison - セキュリティポリシーリンク
 - maskTitleSprite - マスクモーション(タイトル)
@@ -499,6 +501,7 @@
   - lblSummaryDisplayInfo
   - lblSummaryDisplay2Info
 - displayPreviewOverlay
+  - displayPreviewPane - Displayプレビュー領域
   - lblDisplayPreview
   - btnDisplayPreview2
   - btnDisplayReset
@@ -714,6 +717,7 @@
     - pvColSub (\*A, Typeを持つ設定のみ)
        - pvSubChip*N* - 選択肢ボタン (設定の選択肢の数だけ作成)
     - helpPreviewCanvas (Displayオプションのみ)
+    - pvDisplayChip*N* - 選択肢ボタン (Displayオプションのみ、設定の選択肢の数だけ作成)
   - lblHelpTitle
   - btnHelpClose [[lbl.b_back](./obj-v0015-g_lblNameObj#画面移動系ボタン)]
     - scHelpClose
