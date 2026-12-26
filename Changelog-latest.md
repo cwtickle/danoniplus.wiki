@@ -12,13 +12,13 @@
 | :--- | :--- | :--- | :--- |
 | /js | danoni_main.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.3.0/danoni_main.js) | **v54.3.0** |
 | /js/lib | dosConverter.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.3.0/dosConverter.js) | **v54.3.0** |
+| /js/lib | title.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.3.0/title.js) | **v54.3.0** |
 | /js/lib | settings.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.3.0/settings.js) | **v54.3.0** |
 | /js/lib | keyconfig.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.1.0/keyconfig.js) | [v54.1.0](./Changelog-latest#v5410-2026-12-12) |
+| /js/lib | dataLoader.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.3.0/dataLoader.js) | **v54.3.0** |
 | /js/lib | mainWindow.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.1.0/mainWindow.js) | [v54.1.0](./Changelog-latest#v5410-2026-12-12) |
 | /js/lib | result.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.3.0/result.js) | **v54.3.0** |
 | /js/lib | danoni_constants.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.3.0/danoni_constants.js) | **v54.3.0** |
-| /js/lib | title.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.3.0/title.js) | **v54.3.0** |
-| /js/lib | dataLoader.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.3.0/dataLoader.js) | **v54.3.0** |
 | /css | danoni_main.css | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.3.0/danoni_main.css) | **v54.3.0** |
 | /skin | danoni_skin_default.css<br>danoni_skin_light.css<br>danoni_skin_skyblue.css<br>danoni_skin_sidemenu.css<br>danoni_skin_sidemenu.js | [📥](https://dl-danoniplus.qu7-52m.workers.dev/danoniplus/v54.3.0/skin_css.zip) | **v54.3.0** |
 
