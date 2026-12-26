@@ -1,7 +1,7 @@
 
 [^ Tips Indexに戻る](./tips-index)
 
-| < [設定追加の実装例](./tips-0025-freeze-return) || **タイトルや歌詞表示に半角コンマ(,)を使う** | [ブックマークレット集](./tips-0019-bookmarklet) > |
+| < [sidemenuスキンで見る設定部品の使い方](./tips-0028-sidemenu-setting-components) || **タイトルや歌詞表示に半角コンマ(,)を使う** | [ブックマークレット集](./tips-0019-bookmarklet) > |
 
 # タイトルや歌詞表示に半角コンマ(,)を使う
 半角コンマは区切り文字として使用しているため、  
@@ -55,4 +55,4 @@
 
 [^ Tips Indexに戻る](./tips-index)
 
-| < [設定追加の実装例](./tips-0025-freeze-return) || **タイトルや歌詞表示に半角コンマ(,)を使う** | [ブックマークレット集](./tips-0019-bookmarklet) > |
+| < [sidemenuスキンで見る設定部品の使い方](./tips-0028-sidemenu-setting-components) || **タイトルや歌詞表示に半角コンマ(,)を使う** | [ブックマークレット集](./tips-0019-bookmarklet) > |

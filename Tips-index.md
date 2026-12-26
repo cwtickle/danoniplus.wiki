@@ -37,6 +37,7 @@
 - [スコアドラムロールの作成](tips-0023-score-drum-roll) [:pencil:](tips-0023-score-drum-roll/_edit)
 - [カスタム画面の作成](tips-0024-custom-window) [:pencil:](tips-0024-custom-window/_edit)
 - [設定追加の実装例](tips-0025-freeze-return) [:pencil:](tips-0025-freeze-return/_edit)
+- [sidemenuスキンで見る設定部品の使い方](tips-0028-sidemenu-setting-components) [:pencil:](tips-0028-sidemenu-setting-components/_edit)
 
 ## その他
 - [タイトルや歌詞表示に半角コンマ(,)を使う](tips-0001-comma) [:pencil:](tips-0001-comma/_edit)
