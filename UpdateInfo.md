@@ -13,10 +13,16 @@
 - プレイ中に最大2倍まで個別加速を行える機能(Home/End)を追加
 - 速度の曲中変更表示をDisplay設定のプレビューで調整できる機能を実装
 - Display設定のVelocity / Color / Background / ArrowEffectに詳細ヘルプを追加
+- スキンJSにレイアウト調整用フック(g_skinJsObj.layout)を追加
+- 設定項目の横位置・幅・非表示を g_settingPos で指定可能に変更
+- Display設定の詳細ヘルプの選択肢をボタンにし、設定へ反映できるように変更
+- 設定リスト部品 `createSettingList` を追加
+- サイドメニュー型のサンプルスキン (sidemenu) を追加
+- タイトル画面でスキンを切り替えられるようにする
 
 ### 💡 Feature Updates
 
-- [v54.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v54.2.0) / [v54.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v54.1.0) / [v54.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v54.0.0)
+- [v54.3.0](https://github.com/cwtickle/danoniplus/releases/tag/v54.3.0) / [v54.2.0](https://github.com/cwtickle/danoniplus/releases/tag/v54.2.0) / [v54.1.0](https://github.com/cwtickle/danoniplus/releases/tag/v54.1.0) / [v54.0.0](https://github.com/cwtickle/danoniplus/releases/tag/v54.0.0)
 
 ### 📔 Documentation
 
